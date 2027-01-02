@@ -1,0 +1,45 @@
+{
+  "term": "AR occlusion",
+  "aka": ["real-world occlusion", "occlusion"],
+  "meaning": "A virtual creature walks behind my real sofa and is properly hidden by it, instead of being pasted on top of everything.",
+  "definition": "Occlusion of virtual content by real objects in augmented reality, usually using depth sensing.",
+  "phrases": [
+    "virtual pet shows in front of my couch when it should be behind",
+    "make digital objects disappear behind real furniture",
+    "creature on my phone hides behind a real tree in the park",
+    "my digital dog is drawn over the person who walks in front of it",
+    "in pokémon go a bench covers half of pikachu when he stands farther back",
+    "i hold my hand before the camera and the fake robot still covers it",
+    "real things cover virtual things",
+    "film compositor asks how a phone masks people in front of a digital monster live"
+  ],
+  "examples": [
+    {
+      "work": "Peridot",
+      "kind": "game",
+      "year": 2022,
+      "how": "Virtual pets can pass behind real objects in the camera view."
+    },
+    {
+      "work": "Pokémon GO",
+      "kind": "game",
+      "year": 2016,
+      "how": "On supported phones, creatures can be partly hidden by real objects."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Occlusion",
+      "url": "https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@5.0/manual/features/occlusion.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spatial mapping",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/spatial-mapping",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

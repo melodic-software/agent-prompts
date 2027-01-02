@@ -1,0 +1,44 @@
+{
+  "term": "Treemap",
+  "aka": [],
+  "meaning": "A big rectangle filled with smaller rectangles, grouped inside each other, where a larger box means a larger share.",
+  "definition": "Hierarchy chart of nested rectangles with areas proportional to value.",
+  "phrases": [
+    "boxes of different sizes packed in a rectangle, bigger means more",
+    "see which folders use the most disk space at a glance",
+    "stock market picture with green and red blocks sized by company",
+    "i have 300 budget items in groups and a cake chart can't fit them",
+    "WinDirStat window full of shiny colored boxes, one for every file",
+    "a square completely filled with boxes, and the big box says food",
+    "boxes in boxes by size",
+    "fields seen from a plane, the bigger the field the more money, as a graph"
+  ],
+  "examples": [
+    {
+      "work": "Finviz",
+      "kind": "website",
+      "year": null,
+      "how": "Its market map sizes companies by value and colors them by price change."
+    },
+    {
+      "work": "WinDirStat",
+      "kind": "software",
+      "year": null,
+      "how": "Shows every file on a disk as a box sized by its space."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Treemaps for space-constrained visualization of hierarchies - University of Maryland",
+      "url": "https://www.cs.umd.edu/hcil/treemap-history/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Treemapping - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Treemap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

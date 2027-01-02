@@ -1,0 +1,56 @@
+{
+  "term": "Perspective projection",
+  "aka": ["central projection", "perspective view"],
+  "meaning": "Things look smaller the farther away they are, and the two edges of a straight road seem to meet in the distance.",
+  "definition": "Projection whose sight lines converge at one point, making distant objects appear smaller.",
+  "phrases": [
+    "make far things look smaller in my 3D scene",
+    "railway tracks that run together toward the horizon in a picture",
+    "my 3D game looks flat because distant houses stay the same size",
+    "my corridor looks like wallpaper, it has to get narrower toward the end",
+    "leonardo's last supper, where all the ceiling lines run to one point",
+    "i look down the hallway and the doors get tinier and tinier",
+    "far small, near big, vanishing point",
+    "kid asking why a whole tower fits under my thumb"
+  ],
+  "examples": [
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "Distant blocks look smaller than near ones."
+    },
+    {
+      "work": "Quake",
+      "kind": "game",
+      "year": 1996,
+      "how": "Corridors narrow toward the distance as the player looks down them."
+    },
+    {
+      "work": "The Last Supper (Leonardo da Vinci)",
+      "kind": "artwork",
+      "year": 1498,
+      "how": "The lines of the painted room run together behind Christ."
+    }
+  ],
+  "sources": [
+    {
+      "title": "3D projection",
+      "url": "https://en.wikipedia.org/wiki/3D_projection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visualizing Depth Precision",
+      "url": "https://developer.nvidia.com/blog/visualizing-depth-precision/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "VoxelSpace: Terrain rendering algorithm",
+      "url": "https://github.com/s-macke/VoxelSpace",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

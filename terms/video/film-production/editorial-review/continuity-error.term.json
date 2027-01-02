@@ -1,0 +1,56 @@
+{
+  "term": "Continuity error",
+  "aka": ["continuity mistake"],
+  "meaning": "Something in a movie changes from one view to the next without reason, such as a full glass suddenly half empty or a scar switching sides.",
+  "definition": "Unintended mismatch between shots in props, wardrobe, positions, light or story facts that should stay consistent.",
+  "phrases": [
+    "the glass is full, then half empty, then full again in one conversation",
+    "I want to catch things that change between views by accident",
+    "in Pretty Woman her croissant suddenly becomes a pancake",
+    "her hair is tied up, then loose, then tied again, how do i avoid that",
+    "dorothy's hair in the wizard of oz gets longer and shorter within one talk",
+    "he holds the cup in his left hand, cut, now it is in the right",
+    "movie goof, objects change between views",
+    "spot the difference, but it happened by mistake in a film"
+  ],
+  "examples": [
+    {
+      "work": "Pulp Fiction",
+      "kind": "film",
+      "year": 1994,
+      "how": "Bullet holes are visible in a wall before the shots are fired."
+    },
+    {
+      "work": "Pretty Woman",
+      "kind": "film",
+      "year": 1990,
+      "how": "At breakfast, a croissant in her hand becomes a pancake."
+    },
+    {
+      "work": "Commando",
+      "kind": "film",
+      "year": 1985,
+      "how": "A badly damaged yellow sports car is suddenly undamaged."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Continuity (fiction)",
+      "url": "https://en.wikipedia.org/wiki/Continuity_(fiction)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nielsen Norman Group: Change Blindness in UX",
+      "url": "https://www.nngroup.com/articles/change-blindness-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Watching you watch There Will Be Blood (David Bordwell's website on cinema)",
+      "url": "https://www.davidbordwell.net/blog/2011/02/14/watching-you-watch-there-will-be-blood/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

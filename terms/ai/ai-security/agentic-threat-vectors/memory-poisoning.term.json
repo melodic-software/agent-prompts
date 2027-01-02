@@ -1,0 +1,44 @@
+{
+  "term": "Memory poisoning",
+  "aka": ["Agent memory poisoning"],
+  "meaning": "An attacker sneaks a false fact or command into what an AI assistant remembers between conversations, so it keeps acting wrongly in later sessions.",
+  "definition": "Attack that persists malicious data in agent memory to influence future sessions or other users.",
+  "phrases": [
+    "AI assistant remembers something false that I never told it",
+    "protect an AI agent's saved notes from planted lies",
+    "days after I opened a bad web page, my assistant still acts strangely",
+    "a website got my assistant to save a lie about me, it returns every week",
+    "the man in memento follows a false note for days, just like my ai",
+    "new chat, new day, and it still insists on copying my mails to some address",
+    "fake entry in assistant's notebook",
+    "somebody wrote in the robot's diary at night and in the morning it believes it"
+  ],
+  "examples": [
+    {
+      "work": "OWASP Top 10 for Agentic Applications",
+      "kind": "standard",
+      "year": 2025,
+      "how": "Lists memory and context poisoning among the main risks."
+    },
+    {
+      "work": "AgentPoison",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Attacks agents by poisoning their memory or knowledge base."
+    }
+  ],
+  "sources": [
+    {
+      "title": "AgentLAB: Benchmarking LLM Agents against Long-Horizon Attacks",
+      "url": "https://arxiv.org/pdf/2602.16901",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI Agent Security Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

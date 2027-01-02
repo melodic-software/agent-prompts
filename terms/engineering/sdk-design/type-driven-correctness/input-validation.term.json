@@ -1,0 +1,38 @@
+{
+  "term": "Input validation",
+  "aka": [],
+  "meaning": "Before a program uses what somebody sent, it checks that it has the expected kind, length and range, and refuses it if not.",
+  "definition": "Checking that input meets expected type, format, length and range before processing it.",
+  "phrases": [
+    "form accepted a birth date in the future",
+    "refuse orders with a negative quantity before they reach the database",
+    "red message under the field says the phone number is too short",
+    "customers enter letters in the zip code and the order breaks later",
+    "excel refuses my entry because the cell only takes whole numbers from 1 to 10",
+    "i typed my age as 300 and the page would not let me go on",
+    "check form entries before saving",
+    "like the baby toy where only the right shape fits through the hole, but for forms"
+  ],
+  "examples": [
+    {
+      "work": "Heartbleed",
+      "kind": "event",
+      "year": 2014,
+      "how": "Servers trusted a length from the sender without checking it"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CWE-20: Improper Input Validation",
+      "url": "https://cwe.mitre.org/data/definitions/20.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data validation",
+      "url": "https://en.wikipedia.org/wiki/Data_validation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

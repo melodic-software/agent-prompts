@@ -1,0 +1,44 @@
+{
+  "term": "Semantic memory",
+  "aka": [],
+  "meaning": "An AI helper keeps general facts it has learned, such as \"this customer is vegetarian\", without the story of when or how it learned them.",
+  "definition": "Agent memory of facts and concepts, independent of when they were learned.",
+  "phrases": [
+    "AI should remember facts about me, not whole old chats",
+    "store what the assistant knows, separate from what happened",
+    "assistant still knows my allergy weeks after I mentioned it once",
+    "it should know our company has three warehouses, no matter when i said so",
+    "chatgpt keeps a list like 'has two cats, lives in hamburg'",
+    "i open its list about me and see short lines, no dates, no stories",
+    "ai keeps plain facts, no events",
+    "quiz champion bot knows the capital of peru but not where it learned it"
+  ],
+  "examples": [
+    {
+      "work": "Cognitive Architectures for Language Agents",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Divides the long-term memory of language agents into episodic, semantic and procedural."
+    },
+    {
+      "work": "LangGraph",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation sorts agent memory into semantic, episodic and procedural."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cognitive Architectures for Language Agents",
+      "url": "https://arxiv.org/html/2309.02427",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is AI agent memory? (IBM)",
+      "url": "https://www.ibm.com/think/topics/ai-agent-memory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

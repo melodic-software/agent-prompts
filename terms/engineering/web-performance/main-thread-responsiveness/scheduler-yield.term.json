@@ -1,0 +1,31 @@
+{
+  "term": "scheduler.yield",
+  "aka": [],
+  "meaning": "A command that lets a long-running piece of page code pause, so the browser can react to clicks, and then carry on ahead of other waiting work.",
+  "definition": "Method that yields to the main thread, then resumes the task ahead of similar queued tasks.",
+  "phrases": [
+    "pause my long loop so clicks still get handled",
+    "let the browser breathe, then continue my code before other jobs",
+    "filtering a big table in my web app blocks typing",
+    "when i pause my loop with settimeout, other scripts jump in and my work finishes late",
+    "new chrome function i can await in the middle of a loop to let clicks through",
+    "i write await every few rows and the buttons work again",
+    "await pause in loop, keep place",
+    "a quick question may go ahead of me, but then it is my turn again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Use scheduler.yield() to break up long tasks - Chrome for Developers",
+      "url": "https://developer.chrome.com/blog/use-scheduler-yield",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scheduler: yield() method - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Scheduler/yield",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

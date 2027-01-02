@@ -1,0 +1,31 @@
+{
+  "term": "Container query",
+  "aka": ["CSS container query"],
+  "meaning": "A card on a web page changes its arrangement depending on how much room its own slot gives it, not on how big the whole window is.",
+  "definition": "CSS conditional rule applying styles according to a containing element's size, style or scroll state.",
+  "phrases": [
+    "My card looks fine in the main area but breaks in the sidebar",
+    "I want a component to adapt to its slot, not the screen",
+    "The same teaser is stacked in a narrow column, wide elsewhere",
+    "teaser must switch to a row when its slot is wide enough, window width does not help me",
+    "the newer @container thing in css next to @media",
+    "i drag the side panel wider and only the box in it rearranges",
+    "component reacts to parent width",
+    "a cat fits itself to whichever box it sits in, my card should do that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Conditional Rules Module Level 5",
+      "url": "https://www.w3.org/TR/css-conditional-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS container queries (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

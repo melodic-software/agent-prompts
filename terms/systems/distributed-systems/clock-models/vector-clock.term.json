@@ -1,0 +1,50 @@
+{
+  "term": "Vector clock",
+  "aka": [],
+  "meaning": "Every machine keeps a list of counters, one per machine, and attaches it to messages, to tell whether one event could have influenced another or both were independent.",
+  "definition": "Per-process vector of logical counters that reveals whether events are causally ordered or concurrent.",
+  "phrases": [
+    "find out whether two events were independent or one caused the other",
+    "server times differ, so I cannot tell what influenced what",
+    "label messages so I can see which ones knew of each other",
+    "server clocks are off, and i have to know which message could have caused which",
+    "the shiviz tool wants logs with a row of counters on every line",
+    "each process has a row of numbers and keeps the larger ones when a message arrives",
+    "counter per process, causality between events",
+    "everyone in the rumor chain notes how much they have heard from each person"
+  ],
+  "examples": [
+    {
+      "work": "Dynamo: Amazon's Highly Available Key-value Store",
+      "kind": "paper",
+      "year": 2007,
+      "how": "Uses such lists to tell versions of an item apart."
+    },
+    {
+      "work": "Timestamps in Message-Passing Systems That Preserve the Partial Ordering",
+      "kind": "paper",
+      "year": 1988,
+      "how": "Colin Fidge describes the method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vector clock (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Vector_clock",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamo: Amazon's Highly Available Key-value Store",
+      "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

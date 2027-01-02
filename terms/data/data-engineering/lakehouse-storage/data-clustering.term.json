@@ -1,0 +1,44 @@
+{
+  "term": "Data clustering",
+  "aka": ["Clustering"],
+  "meaning": "Rows with similar values are stored next to each other in a large table, so that a search for one customer or date skips most of it.",
+  "definition": "Physical data layout that colocates rows with similar column values, so queries can skip irrelevant data.",
+  "phrases": [
+    "my query reads the entire huge table to find one customer",
+    "store rows that belong together side by side so searches cost less",
+    "cloud warehouse asks by which fields to group the stored rows",
+    "cloud bill is huge because looking up one customer scans terabytes",
+    "bigquery lets me pick a few columns whose similar values are saved near each other",
+    "i laid the big table out differently and the same question reads only a tenth",
+    "keep similar rows together on disk",
+    "all the socks in one aisle, so you needn't walk through the whole warehouse"
+  ],
+  "examples": [
+    {
+      "work": "Google BigQuery",
+      "kind": "software",
+      "year": null,
+      "how": "Tables can be clustered by chosen columns to reduce the data read."
+    },
+    {
+      "work": "Snowflake",
+      "kind": "software",
+      "year": null,
+      "how": "Large tables can have a clustering key that guides how rows are stored."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Micro-partitions & Data Clustering, Snowflake documentation",
+      "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to clustered tables, BigQuery documentation",
+      "url": "https://cloud.google.com/bigquery/docs/clustered-tables",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

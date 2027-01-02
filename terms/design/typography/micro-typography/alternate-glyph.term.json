@@ -1,0 +1,38 @@
+{
+  "term": "Alternate glyph",
+  "aka": ["glyph alternate", "alternate character"],
+  "meaning": "The same letter comes in several drawn versions inside one font, so I can swap a plain one for a fancier or clearer shape.",
+  "definition": "Glyph a font offers as an alternative to a character's default form.",
+  "phrases": [
+    "can I switch to a different looking a in the same font",
+    "my font has hidden extra versions of some letters",
+    "wedding invitation where the same letter has several different shapes",
+    "the r in my logo looks boring, has this font got another one hidden",
+    "gabriola in word can show the same words with wilder and wilder swirls",
+    "i clicked a letter in my design program and five other shapes of it popped up",
+    "different version same letter font",
+    "with a pen i know three ways to draw an e, can a font do that"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Illustrator",
+      "kind": "software",
+      "year": null,
+      "how": "Its Glyphs panel offers other shapes for a selected letter."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenType registered features, a to e",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/features_ae",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Fonts Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

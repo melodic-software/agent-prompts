@@ -1,0 +1,44 @@
+{
+  "term": "Coordinated omission",
+  "aka": [],
+  "meaning": "A measuring mistake: the test tool pauses whenever the server freezes, so the requests that would have suffered most are never sent and the report looks far too good.",
+  "definition": "Latency measurement error in which the load generator stalls with the system, omitting samples from slow periods.",
+  "phrases": [
+    "test report says everything is fast but users waited for seconds",
+    "server froze for ten seconds yet only one slow request was recorded",
+    "why do my worst response times look better than they really are",
+    "customers complain about freezes, yet our worst measured time is 50 milliseconds",
+    "gil tene's talk about the tester that stops asking while the server hangs",
+    "my script waits during the hang, so only one bad number lands in the list",
+    "test tool hides server freeze",
+    "nobody could board while the bus was stuck, so the delay is missing from our statistics"
+  ],
+  "examples": [
+    {
+      "work": "HdrHistogram",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a way to fill in results missed during stalls."
+    },
+    {
+      "work": "wrk2",
+      "kind": "software",
+      "year": null,
+      "how": "A load tool built to avoid this measuring mistake."
+    }
+  ],
+  "sources": [
+    {
+      "title": "On Coordinated Omission",
+      "url": "https://www.scylladb.com/2021/04/22/on-coordinated-omission/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wrk2",
+      "url": "https://github.com/giltene/wrk2",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

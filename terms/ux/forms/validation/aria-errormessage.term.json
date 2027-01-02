@@ -1,0 +1,38 @@
+{
+  "term": "aria-errormessage",
+  "aka": ["aria-errormessage attribute"],
+  "meaning": "A code link from a wrongly filled form field to the text that says what is wrong, valid only while the field is marked as wrong.",
+  "definition": "ARIA attribute referencing the element that holds the error message for a field marked invalid.",
+  "phrases": [
+    "connect the red message under a field to that field in code",
+    "I want the screen reader to find the message for a wrong email",
+    "blind user hears the field is wrong but not why",
+    "\"wrong postcode\" shows in red, but the code does not tie it to the box",
+    "like aria-describedby, but only for the text about a mistake",
+    "i leave the box empty, red words appear below and the voice ignores them",
+    "link field to its mistake text",
+    "my red circle needs an arrow to the note in the margin, in html"
+  ],
+  "examples": [
+    {
+      "work": "WAI-ARIA 1.1",
+      "kind": "standard",
+      "year": 2017,
+      "how": "The version of the standard that introduced the attribute."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Core Accessibility API Mappings 1.2",
+      "url": "https://www.w3.org/TR/core-aam-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aria-errormessage",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-errormessage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

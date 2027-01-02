@@ -1,0 +1,31 @@
+{
+  "term": "Layout containment",
+  "aka": [],
+  "meaning": "You promise the browser that nothing inside a box can move anything outside it, and the other way round, so a change there never rearranges the whole page.",
+  "definition": "CSS containment making an element's internal layout and the outside layout independent.",
+  "phrases": [
+    "changing one widget makes the browser recalculate positions on the whole page",
+    "keep size changes inside a card from affecting everything outside it",
+    "dashboard with many live tiles gets slow whenever one tile updates",
+    "chat box grows while i type and the side menu gets measured again",
+    "things in an iframe cannot shove the outside around, can plain css do that",
+    "i set contain and the floating picture no longer sticks out into the next text",
+    "inside cannot push outside css",
+    "kids may move furniture in their room but not the hallway, how for web boxes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Containment Module Level 1",
+      "url": "https://www.w3.org/TR/css-contain-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using CSS containment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Using_CSS_containment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

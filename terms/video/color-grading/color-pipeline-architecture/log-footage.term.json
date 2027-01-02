@@ -1,0 +1,44 @@
+{
+  "term": "Log footage",
+  "aka": ["log video"],
+  "meaning": "Camera recordings that look gray, flat and washed out at first, because they keep extra detail in dark and bright parts for later coloring.",
+  "definition": "Video recorded with a logarithmic transfer function, preserving wide dynamic range and looking flat until transformed.",
+  "phrases": [
+    "my camera's video looks gray and flat straight from the card",
+    "which recording setting keeps the most room for coloring later",
+    "drone clips look washed out until someone converts them",
+    "tried the pro setting on my new camera and now all my clips look like fog",
+    "iphone 15 pro can record that pale gray picture meant for editing later",
+    "clips look as if milk was poured over them until i add a conversion file",
+    "flat gray camera recording for editing",
+    "is there unseasoned video, bland on purpose, that you spice up afterwards"
+  ],
+  "examples": [
+    {
+      "work": "ARRI ALEXA",
+      "kind": "device",
+      "year": null,
+      "how": "Cinema camera that records with the maker's own log curve."
+    },
+    {
+      "work": "iPhone 15 Pro",
+      "kind": "device",
+      "year": null,
+      "how": "Can record video with Apple's log curve."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Log profile",
+      "url": "https://en.wikipedia.org/wiki/Log_profile",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Choose the Right Codec for Every Project",
+      "url": "https://blog.frame.io/2017/02/15/choose-the-right-codec/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

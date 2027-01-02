@@ -1,0 +1,62 @@
+{
+  "term": "Crafting system",
+  "aka": ["crafting"],
+  "meaning": "You gather wood, stone or herbs and combine them into tools, weapons, potions or furniture instead of only finding or buying them.",
+  "definition": "Rules for combining gathered materials into new items, usually by recipe and often at a workbench.",
+  "phrases": [
+    "collect wood and stone and turn them into tools",
+    "let players make their own weapons from things they find",
+    "the grid in Minecraft where you put sticks and planks",
+    "i'm sick of shops, i want to build my gear out of junk i pick up",
+    "terraria workbench, made myself a bow out of wood",
+    "i punched a tree, got some logs and now i have a pickaxe",
+    "gather materials make tools recipes",
+    "arts and crafts in a survival game, glue stuff together and get an axe"
+  ],
+  "examples": [
+    {
+      "work": "Stardew Valley",
+      "kind": "game",
+      "year": 2016,
+      "how": "Farm and mine materials become machines, fences and tools."
+    },
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "Materials placed in a grid become tools and blocks."
+    },
+    {
+      "work": "Terraria",
+      "kind": "game",
+      "year": 2011,
+      "how": "Players stand near workstations to make items from gathered materials."
+    },
+    {
+      "work": "The Elder Scrolls V: Skyrim",
+      "kind": "game",
+      "year": 2011,
+      "how": "Forges make weapons, and alchemy tables make potions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/gaming/playfab/features/economy-v2/tutorials/craftinggame/game-context",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inventory - Minecraft Wiki",
+      "url": "https://minecraft.wiki/w/Inventory",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

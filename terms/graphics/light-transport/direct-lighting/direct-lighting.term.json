@@ -1,0 +1,37 @@
+{
+  "term": "Direct lighting",
+  "aka": ["Direct illumination"],
+  "meaning": "Only the light that travels straight from a lamp or the sun to a surface, without first bouncing off anything else; places the lamp cannot see stay black.",
+  "definition": "Light reaching a surface straight from a light source, without any intermediate bounce.",
+  "phrases": [
+    "rooms are black wherever the lamp does not shine straight in",
+    "render only the light that comes straight from the lamps",
+    "separate the first hit of light from all the bounces",
+    "i want to see just what the lamps themselves hit, nothing thrown back by walls",
+    "doom 3 is pitch black around the corner because no wall passes light on",
+    "under the table it's totally black although the bulb hangs right above it",
+    "light without any bounces",
+    "billiards where only the first hit counts, no cushions, but with sunshine"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Direct Lighting, Physically Based Rendering",
+      "url": "https://pbr-book.org/3ed-2018/Light_Transport_I_Surface_Reflection/Direct_Lighting",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "light field probes final",
+      "url": "https://research.nvidia.com/sites/default/files/pubs/2017-02_Real-Time-Global-Illumination/light-field-probes-final.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Global illumination",
+      "url": "https://en.wikipedia.org/wiki/Indirect_illumination",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

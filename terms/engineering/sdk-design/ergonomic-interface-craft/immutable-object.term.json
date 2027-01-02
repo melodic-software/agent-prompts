@@ -1,0 +1,50 @@
+{
+  "term": "Immutable object",
+  "aka": ["Immutable value"],
+  "meaning": "Something in the program that can never be altered after it is made; whoever wants a different version gets a new one.",
+  "definition": "Object whose state cannot be modified after construction.",
+  "phrases": [
+    "make sure nobody can alter this after it was made",
+    "date changed by itself because another part of the program edited it",
+    "share data between threads without locks",
+    "somebody mutates my config halfway through and i can't find who",
+    "strings in java and python are like this, and so are records",
+    "i tried to change one letter in a python string and got an error",
+    "frozen read only after creation",
+    "written in stone: if you want it different, carve another one"
+  ],
+  "examples": [
+    {
+      "work": "Effective Java",
+      "kind": "book",
+      "year": 2001,
+      "how": "Advises keeping classes unchangeable where possible."
+    },
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "Its text strings cannot be changed after creation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Python documentation",
+      "url": "https://docs.python.org/3/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Immutable object",
+      "url": "https://en.wikipedia.org/wiki/Immutable_object",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Immutable, MDN Glossary",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Immutable",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

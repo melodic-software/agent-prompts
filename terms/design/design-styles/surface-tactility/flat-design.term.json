@@ -1,0 +1,50 @@
+{
+  "term": "Flat design",
+  "aka": [],
+  "meaning": "Screens made only of plain colors, simple shapes and clean lettering, with no shadows, shine, textures or anything that imitates real materials.",
+  "definition": "Minimalist design language of solid colors and simple shapes, without shadows, textures or other depth cues.",
+  "phrases": [
+    "app look with plain colors and no shadows or gloss",
+    "simplify my icons to solid shapes without any 3D",
+    "Windows 8 start screen with plain colored tiles",
+    "my icons look dated with all that shine, i want one color and no tricks",
+    "when ios 7 threw out the leather and shine from the iphone",
+    "just colored squares with white symbols, nothing sticks out anywhere",
+    "solid colors no depth icons",
+    "like pictures cut from colored paper and glued down"
+  ],
+  "examples": [
+    {
+      "work": "iOS 7",
+      "kind": "software",
+      "year": null,
+      "how": "Replaced imitated materials and glossy icons with simpler shapes and colors."
+    },
+    {
+      "work": "Windows 8",
+      "kind": "software",
+      "year": null,
+      "how": "Its start screen was made of plain colored tiles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Flat design",
+      "url": "https://en.wikipedia.org/wiki/Flat_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Smashing Magazine: Claymorphism in User Interfaces",
+      "url": "https://www.smashingmagazine.com/2022/03/claymorphism-css-ui-design-trend/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nielsen Norman Group: Flat Design, Its Origins, Its Problems",
+      "url": "https://www.nngroup.com/articles/flat-design/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

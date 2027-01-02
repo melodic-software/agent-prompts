@@ -1,0 +1,44 @@
+{
+  "term": "Classifier-free guidance",
+  "aka": ["CFG"],
+  "meaning": "At each step, a picture-making AI calculates once with your words and once without them, then exaggerates the difference so that the image follows your words more closely.",
+  "definition": "Guidance that extrapolates from the unconditional toward the conditional prediction of one diffusion model, strengthening prompt adherence.",
+  "phrases": [
+    "which setting makes the picture stick closer to what I wrote",
+    "my generated pictures look burnt and too colorful",
+    "the scale slider in Stable Diffusion, what does it really do",
+    "the ai ignores half of my sentence, can i make it listen more",
+    "the number that starts at 7 in automatic1111, what does it do",
+    "i turned it to 20 and colors got harsh, at 2 it did whatever it wanted",
+    "how strictly ai follows my words",
+    "like a dog leash for the painter: short leash, he does exactly what i say"
+  ],
+  "examples": [
+    {
+      "work": "Classifier-Free Diffusion Guidance",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Introduces guidance without a separate classifier."
+    },
+    {
+      "work": "Stable Diffusion web UI",
+      "kind": "software",
+      "year": null,
+      "how": "Shows a slider for the strength of this method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Classifier-Free Diffusion Guidance",
+      "url": "https://arxiv.org/abs/2207.12598",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Diffusion model - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Diffusion_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

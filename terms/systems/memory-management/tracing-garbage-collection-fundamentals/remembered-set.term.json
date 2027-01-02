@@ -1,0 +1,44 @@
+{
+  "term": "Remembered set",
+  "aka": ["RSet"],
+  "meaning": "A list kept for one part of memory that notes which places elsewhere point into it, so cleaning that part needs no search through everything.",
+  "definition": "Garbage collector record of references pointing into a separately collected heap region from outside it.",
+  "phrases": [
+    "clean one part of memory without checking all the rest for links",
+    "know which old objects still point to new ones",
+    "Java server spends much extra memory tracking links between heap blocks",
+    "collector empties one block but must know who outside still points into it",
+    "like the what links here page on wikipedia, but for a piece of memory",
+    "i make an old object point at a new one, and that gets written in a list",
+    "incoming links list per memory area",
+    "caretaker keeps a list of who outside has keys to this floor before clearing it"
+  ],
+  "examples": [
+    {
+      "work": "The Garbage Collection Handbook",
+      "kind": "book",
+      "year": 2011,
+      "how": "Explains how collectors record pointers between generations."
+    },
+    {
+      "work": "Java HotSpot VM",
+      "kind": "software",
+      "year": null,
+      "how": "The G1 collector keeps track of references into its regions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Garbage-First (G1) Garbage Collector (Oracle)",
+      "url": "https://docs.oracle.com/en/java/javase/21/gctuning/garbage-first-g1-garbage-collector1.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: Glossary R",
+      "url": "https://www.memorymanagement.org/glossary/r.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

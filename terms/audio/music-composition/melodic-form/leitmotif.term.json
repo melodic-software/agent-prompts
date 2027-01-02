@@ -1,0 +1,62 @@
+{
+  "term": "Leitmotif",
+  "aka": ["leitmotiv"],
+  "meaning": "A short tune belongs to a character, place or idea, and returns in changed form whenever that character or idea matters.",
+  "definition": "Recurring motif associated with a character, place, object or idea.",
+  "phrases": [
+    "each character in the movie has their own tune",
+    "how does the music tell me the villain is near",
+    "tunes in Star Wars that come back for certain people",
+    "i want players to sense the witch is close by melody, before they see her",
+    "lord of the rings, that cosy whistle tune whenever the shire comes up",
+    "i heard the music and knew who would walk in",
+    "theme tune for one character",
+    "do the people in the film wear their music as a name tag"
+  ],
+  "examples": [
+    {
+      "work": "Undertale",
+      "kind": "game",
+      "year": 2015,
+      "how": "Character melodies return in changed form across the soundtrack."
+    },
+    {
+      "work": "The Lord of the Rings: The Fellowship of the Ring",
+      "kind": "film",
+      "year": 2001,
+      "how": "Peoples, places and the Ring have their own themes."
+    },
+    {
+      "work": "Star Wars",
+      "kind": "film",
+      "year": 1977,
+      "how": "Main characters and the Force have recurring themes."
+    },
+    {
+      "work": "Der Ring des Nibelungen by Wagner",
+      "kind": "music",
+      "year": 1876,
+      "how": "Dozens of short themes stand for characters, objects and ideas."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Leitmotif",
+      "url": "https://en.wikipedia.org/wiki/Leitmotif",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.wikipedia.com/wiki/Motivic",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/game-platforms/storytelling-in-games-and-interactive-media-chapter-6-time-and-space",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

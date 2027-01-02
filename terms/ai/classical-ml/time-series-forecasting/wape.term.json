@@ -1,0 +1,38 @@
+{
+  "term": "WAPE",
+  "aka": ["Weighted absolute percentage error", "WMAPE"],
+  "meaning": "Adding up all forecast misses and dividing by total actual sales, giving one percentage in which big sellers count more than rarely sold items.",
+  "definition": "Forecast error metric: sum of absolute errors divided by sum of absolute actual values.",
+  "phrases": [
+    "percentage error explodes for products that sell zero or one piece",
+    "one overall percent figure for how wrong our demand forecast was",
+    "forecast accuracy where the big products should count the most",
+    "boss wants one figure for how far off we were, slow sellers should not spoil it",
+    "amazon forecast lists this percentage beside the others, all gaps over everything sold",
+    "i add up the gaps, add up the sales, then divide one by the other",
+    "all misses as share of sales",
+    "greengrocer ordered 30 crates wrong across 600 sold, how bad is that overall"
+  ],
+  "examples": [
+    {
+      "work": "Amazon Forecast",
+      "kind": "software",
+      "year": null,
+      "how": "Reports it among the accuracy metrics of a trained predictor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Evaluating Predictor Accuracy, Amazon Forecast",
+      "url": "https://docs.aws.amazon.com/forecast/latest/dg/metrics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WMAPE",
+      "url": "https://en.wikipedia.org/wiki/WMAPE",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

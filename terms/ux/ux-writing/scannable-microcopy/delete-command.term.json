@@ -1,0 +1,44 @@
+{
+  "term": "Delete command",
+  "aka": ["delete", "delete action"],
+  "meaning": "The button that destroys a file or message itself, so that it is gone everywhere and not merely taken off a list.",
+  "definition": "Command that destroys a stored object, immediately or after holding it in trash.",
+  "phrases": [
+    "does this wipe the photo itself or only take it out of the album",
+    "what should the button say if the file is really gone afterwards",
+    "a trash can icon that made my document vanish",
+    "users lost their invoices because they thought the button only hid them",
+    "whatsapp lets me take a message away on everybody's phone, not just mine",
+    "i pressed the bin, it asked 'are you sure', and the picture was gone for good",
+    "destroy it forever button",
+    "office clerk: which button is the shredder and not just the out tray"
+  ],
+  "examples": [
+    {
+      "work": "Gmail",
+      "kind": "website",
+      "year": null,
+      "how": "Puts messages in the trash, which is emptied after a while."
+    },
+    {
+      "work": "Microsoft Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Files usually go to the Recycle Bin, from which they can be restored."
+    }
+  ],
+  "sources": [
+    {
+      "title": "delete - Microsoft Writing Style Guide",
+      "url": "https://learn.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/d/delete",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Client-side storage",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Client-side_storage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

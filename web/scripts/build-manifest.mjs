@@ -10,6 +10,7 @@ import { splitTableRow } from "../src/domain/tableRow.ts";
 import { buildCards } from "./build-cards-manifest.mjs";
 import { buildGuides } from "./build-guides-manifest.mjs";
 import { readStarters, selectComposerStarters } from "./build-starters-manifest.mjs";
+import { buildTerms } from "./build-terms.mjs";
 import {
   buildVocabData,
   buildVocabFlows,
@@ -40,6 +41,7 @@ const defaultRepoDir = path.resolve(webDir, "..");
 const outDir = path.join(webDir, "src", "generated");
 const outFile = path.join(outDir, "manifest.json");
 const catalogFile = path.join(webDir, "public", "catalog.json");
+const termsFile = path.join(webDir, "public", "terms.json");
 
 function assertLexicalContainment(allowedRoot, candidatePath, label) {
   const resolvedRoot = path.resolve(allowedRoot);
@@ -452,9 +454,11 @@ function buildManifest() {
     if (outputMode) checkOutputModes(outputMode, taxonomy.outputModes, slug);
   }
   const adapterCount = Object.keys(manifest.adapters).length;
+  const library = buildTerms(defaultRepoDir, manifest.vocabularies);
 
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(outFile, `${JSON.stringify(manifest, null, 2)}\n`, "utf8");
+  fs.writeFileSync(termsFile, JSON.stringify(library), "utf8");
   if (hasCommit(manifest)) {
     fs.writeFileSync(catalogFile, `${JSON.stringify(buildCatalog(manifest), null, 2)}\n`, "utf8");
   } else {
@@ -462,7 +466,7 @@ function buildManifest() {
     process.stderr.write("warning: no Git commit found; catalog.json is not written.\n");
   }
   process.stdout.write(
-    `manifest: repo=${manifest.repo} head=${manifest.headSha} prompts=${manifest.prompts.length} adapters=${adapterCount} rules=${manifest.rulesDocs.length} cards=${manifest.cards.length} domains=${manifest.vocabDomains.length} vocabs=${manifest.vocabularies.length} presets=${manifest.vocabPresets.length} flows=${manifest.vocabFlows.length} guides=${manifest.guides.length}\n`,
+    `manifest: repo=${manifest.repo} head=${manifest.headSha} prompts=${manifest.prompts.length} adapters=${adapterCount} rules=${manifest.rulesDocs.length} cards=${manifest.cards.length} domains=${manifest.vocabDomains.length} vocabs=${manifest.vocabularies.length} terms=${library.terms.length} presets=${manifest.vocabPresets.length} flows=${manifest.vocabFlows.length} guides=${manifest.guides.length}\n`,
   );
 }
 

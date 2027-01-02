@@ -1,0 +1,50 @@
+{
+  "term": "Lost update",
+  "aka": ["lost update problem", "lost update anomaly"],
+  "meaning": "Two people open the same record, both change it and both save. The second save silently wipes out the first, as if that work had never happened.",
+  "definition": "Anomaly in which concurrent read-modify-write cycles on one item let one update silently overwrite another.",
+  "phrases": [
+    "my colleague's edit vanished when I saved the same record",
+    "stop two people from silently overwriting each other's changes",
+    "a counter went up by one although two people clicked at once",
+    "both of us raised the stock from 10, it says 11 but should be 12",
+    "two of us saved the same word file on the shared drive, only the last survived",
+    "pressed save, looked fine, and a minute later my text was gone without any warning",
+    "last save wins, earlier edit gone",
+    "mom and dad both rewrote the old shopping list, now dad's milk is missing"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Explains the error and compares ways to prevent it."
+    },
+    {
+      "work": "A Critique of ANSI SQL Isolation Levels",
+      "kind": "paper",
+      "year": 1995,
+      "how": "Describes it among the errors that the standard had left out."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Critique of ANSI SQL Isolation Levels",
+      "url": "https://arxiv.org/pdf/cs/0701157",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Concurrency_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "P4: Lost update, Jepsen",
+      "url": "https://jepsen.io/consistency/phenomena/p4",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

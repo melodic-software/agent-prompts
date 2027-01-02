@@ -1,0 +1,44 @@
+{
+  "term": "Rich domain model",
+  "aka": [],
+  "meaning": "The code's business things carry their own rules and actions, such as an order that refuses changes after shipping, rather than being mere data holders steered from outside.",
+  "definition": "Domain model whose domain entities and value objects hold both data and business behavior.",
+  "phrases": [
+    "my classes only have getters and setters, all logic lives elsewhere",
+    "put the rules inside the order itself so nobody can bypass them",
+    "bank account class that itself refuses to be overdrawn",
+    "anyone can set an order's status from outside, how do i stop that",
+    "chess program where each piece knows by itself which moves it may make",
+    "i call order.cancel() and the order decides whether that is still possible",
+    "classes with behavior, not just fields",
+    "teacher says my objects are only bags of values and should do something themselves"
+  ],
+  "examples": [
+    {
+      "work": "Implementing Domain-Driven Design",
+      "kind": "book",
+      "year": 2013,
+      "how": "Contrasts behavior-rich objects with mere data holders."
+    },
+    {
+      "work": "Patterns of Enterprise Application Architecture",
+      "kind": "book",
+      "year": 2002,
+      "how": "Describes objects that combine business data and behavior."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Design a microservice domain model",
+      "url": "https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/microservice-domain-model",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Anemic Domain Model (Martin Fowler)",
+      "url": "https://martinfowler.com/bliki/AnemicDomainModel.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

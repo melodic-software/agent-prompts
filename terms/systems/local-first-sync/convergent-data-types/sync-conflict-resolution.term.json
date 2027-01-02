@@ -1,0 +1,44 @@
+{
+  "term": "Sync conflict resolution",
+  "aka": ["Conflict resolution", "Replication conflict resolution"],
+  "meaning": "Deciding what the result should be when the same item was changed differently on two devices before they could compare notes.",
+  "definition": "Rules that reconcile concurrent changes from different replicas into one agreed result.",
+  "phrases": [
+    "same note changed on phone and laptop, which one counts",
+    "choose how to combine two different versions of one item",
+    "file folder shows a second 'conflicted copy' of my document",
+    "both of us edited the same appointment offline, now the app must settle on something",
+    "steam asks whether to keep the save from the cloud or from this computer",
+    "a window pops up with two versions and asks which i want to keep",
+    "two devices disagree, pick final version",
+    "mom wrote dinner at six, dad wrote seven on his calendar, who is right"
+  ],
+  "examples": [
+    {
+      "work": "CouchDB",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps conflicting revisions so that the app can settle them."
+    },
+    {
+      "work": "Dropbox",
+      "kind": "software",
+      "year": null,
+      "how": "Saves a conflicted copy when two people change the same file."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Replication and conflict model",
+      "url": "https://docs.couchdb.org/en/stable/replication/conflicts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Eventual consistency",
+      "url": "https://en.wikipedia.org/wiki/Eventual_consistency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

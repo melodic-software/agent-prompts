@@ -1,0 +1,56 @@
+{
+  "term": "Living document",
+  "aka": ["Evergreen document"],
+  "meaning": "A text that is never declared finished: people keep revising the same copy as things change, instead of issuing it once and filing it away.",
+  "definition": "Document continually revised so its current version reflects present knowledge or agreement.",
+  "phrases": [
+    "a team handbook that everyone keeps updating forever",
+    "our plan was written once and nobody touched it since",
+    "the HTML specification has no final edition and is changed continuously",
+    "we hand out version 1 and it's outdated the next day, so never call it finished",
+    "like a wikipedia article that is never final, but for our team rules",
+    "top says last changed yesterday, and the page has been there for years",
+    "never finished, always revised text",
+    "my plan is a garden, i trim and plant in it every week"
+  ],
+  "examples": [
+    {
+      "work": "HTML Living Standard",
+      "kind": "website",
+      "year": null,
+      "how": "The specification is updated continuously, without a final edition"
+    },
+    {
+      "work": "The GitLab Handbook",
+      "kind": "website",
+      "year": null,
+      "how": "A company's public handbook that staff edit continually"
+    },
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Articles stay open to revision and keep their history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Guide to the Go Garbage Collector",
+      "url": "https://go.dev/doc/gc-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Living document - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Living_document",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Content Modelling: A Master Skill, A List Apart",
+      "url": "https://alistapart.com/article/content-modelling-a-master-skill/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

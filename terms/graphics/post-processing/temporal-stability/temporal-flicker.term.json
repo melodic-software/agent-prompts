@@ -1,0 +1,31 @@
+{
+  "term": "Temporal flicker",
+  "aka": ["Flicker", "Flickering", "temporal flickering"],
+  "meaning": "Each single frame looks fine, but when the video plays, brightness, edges or small details jump unsteadily from one frame to the next.",
+  "definition": "Unwanted frame-to-frame variation in brightness or detail that nothing in the scene explains.",
+  "phrases": [
+    "AI video looks fine paused but jitters when playing",
+    "cutout edges jump around from frame to frame",
+    "brightness of my rendered animation keeps changing slightly every frame",
+    "i colored my clip picture by picture and now the sky keeps twitching",
+    "early ai cartoon filters where the hair pattern changed twenty times a second",
+    "pause and it looks good, press play and everything is nervous",
+    "video details jump between frames",
+    "wedding film trembles like a candle, though no candle is in it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Temporal Super Resolution, Unreal Engine documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/temporal-super-resolution-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

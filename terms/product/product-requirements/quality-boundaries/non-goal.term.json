@@ -1,0 +1,38 @@
+{
+  "term": "Non-goal",
+  "aka": ["no-go"],
+  "meaning": "Something a project could reasonably try to achieve, but the plan says openly that it deliberately will not, so nobody expects it or starts working on it.",
+  "definition": "Reasonable goal explicitly excluded from a project's scope.",
+  "phrases": [
+    "write down what we are deliberately not going to do",
+    "team keeps adding things we never planned, how to say so upfront",
+    "design document section listing what the project won't try to solve",
+    "how do i stop people from expecting things we never promised",
+    "google design docs have a part that says what they won't bother with",
+    "in our plan i write: no tablets this time, on purpose",
+    "deliberately left out of the plan",
+    "today we build a sand castle and we are not digging a moat, that's decided"
+  ],
+  "examples": [
+    {
+      "work": "Shape Up",
+      "kind": "book",
+      "year": 2019,
+      "how": "Every pitch names what is deliberately left out."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Design Docs at Google",
+      "url": "https://www.industrialempathy.com/posts/design-docs-at-google/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Write the Pitch - Shape Up",
+      "url": "https://basecamp.com/shapeup/1.5-chapter-06",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

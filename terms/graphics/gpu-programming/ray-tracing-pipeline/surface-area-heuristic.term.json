@@ -1,0 +1,50 @@
+{
+  "term": "Surface area heuristic",
+  "aka": ["SAH"],
+  "meaning": "When sorting a scene's triangles into nested boxes, I need a rule for where to split, guessing the cost from each box's outer surface and how many triangles it holds.",
+  "definition": "Bounding volume hierarchy split cost that estimates hit probability from surface area, weighted by primitive count.",
+  "phrases": [
+    "where should I cut the boxes so light rays test fewer triangles",
+    "splitting triangles down the middle makes my ray tracer slow",
+    "how do film renderers decide which triangles share a box",
+    "cutting the triangles in the middle puts one huge floor in with all the little screws",
+    "the cost formula in the pbrt book for cutting a group of triangles in two",
+    "it tries several cuts, multiplies box skin by number of triangles, and keeps the cheapest",
+    "box split cost area times count",
+    "gift wrapper's rule: pack things so that the least paper is needed and no parcel gets too full"
+  ],
+  "examples": [
+    {
+      "work": "Physically Based Rendering",
+      "kind": "book",
+      "year": 2004,
+      "how": "Explains the cost estimate and uses it to build ray tracing trees."
+    },
+    {
+      "work": "Embree",
+      "kind": "software",
+      "year": null,
+      "how": "Intel's ray tracing library uses it to build high-quality trees."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Bounding Volume Hierarchies",
+      "url": "https://pbr-book.org/4ed/Primitives_and_Intersection_Acceleration/Bounding_Volume_Hierarchies",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bounding volume hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Bounding_volume_hierarchy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "meshoptimizer documentation",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

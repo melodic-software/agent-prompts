@@ -1,0 +1,50 @@
+{
+  "term": "Text segmentation",
+  "aka": ["Unicode text segmentation"],
+  "meaning": "Software has to find where each visible letter, word or sentence starts and ends, also in writing without spaces or with emoji made of several parts.",
+  "definition": "Division of text into grapheme clusters, words or sentences by rules or dictionaries.",
+  "phrases": [
+    "deleting one family emoji leaves several smaller people behind",
+    "count letters properly when a name has accents and emoji",
+    "double-clicking in Thai selects the entire line, not one word",
+    "our character limit counts one flag emoji as several letters",
+    "chrome marks one japanese word on double click although there are no spaces, how",
+    "the cursor stops in the middle of an emoji",
+    "find word borders without spaces",
+    "where do i cut, asks the butcher, when a chinese sentence has no gaps between its words"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Double-clicking selects one word, also in languages without spaces."
+    },
+    {
+      "work": "Swift",
+      "kind": "software",
+      "year": null,
+      "how": "Counts text by visible characters instead of by stored codes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "UAX #29: Unicode Text Segmentation",
+      "url": "https://www.unicode.org/reports/tr29/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boundary Analysis, ICU User Guide",
+      "url": "https://unicode-org.github.io/icu/userguide/boundaryanalysis/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Text segmentation (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Text_segmentation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Mesh decal",
+  "aka": ["floating geometry decal"],
+  "meaning": "Scratches, screws, seams or labels added to a 3D object as thin separate pieces that float just above its surface, like stickers with their own shape.",
+  "definition": "Decal built as thin geometry floating just above a mesh, adding blended surface detail.",
+  "phrases": [
+    "add screws and panel seams without cutting them into the spaceship model",
+    "thin floating strips that carry scratches and labels on a 3D object",
+    "sticker pieces flicker where they touch the wall in my game",
+    "need a vent and bolts on my hull but do not want to cut the shape",
+    "star citizen ships with crisp panel lines, bolts and warnings as floating strips",
+    "the scratch hovers a hair above the door and has its own outline",
+    "hovering bolts seams on hull",
+    "water slide transfers from my model kits, but each a thin cut-out shape"
+  ],
+  "examples": [
+    {
+      "work": "DECALmachine",
+      "kind": "software",
+      "year": null,
+      "how": "Adds bolts, panel lines and labels to models as thin pieces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DECALmachine documentation",
+      "url": "https://machin3.io/DECALmachine/docs/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Decal",
+      "url": "https://wiki.polycount.com/wiki/Decal",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

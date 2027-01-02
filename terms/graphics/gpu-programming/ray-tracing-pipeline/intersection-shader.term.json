@@ -1,0 +1,44 @@
+{
+  "term": "Intersection shader",
+  "aka": [],
+  "meaning": "Your own small program that tells the graphics card whether, and how far along, a traced line of light hits a shape described by a formula instead of triangles.",
+  "definition": "Ray tracing shader that tests a ray against a procedural primitive inside its bounding box.",
+  "phrases": [
+    "my traced sphere looks like a box because only its surrounding box is tested",
+    "trace perfectly round spheres with light rays without building them from triangles",
+    "custom hit test for hair strands or fractals in hardware light tracing",
+    "my rays stop at the box, i want to say myself where the egg inside gets struck",
+    "microsoft's raytracing sample with metaballs and a fractal pyramid, the code that reports the distance",
+    "i write the sphere equation, solve it, and report how far along the line it is",
+    "custom formula ray hit test code",
+    "math teacher: where can i put my quadratic equation so that the card uses it for light"
+  ],
+  "examples": [
+    {
+      "work": "DirectX Raytracing",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Defines this shader type for procedural shapes inside bounding boxes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DirectX Raytracing (DXR) Functional Spec",
+      "url": "https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pipelines (Vulkan Specification)",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/pipelines.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The RTX Shader Binding Table Three Ways",
+      "url": "https://www.willusher.io/graphics/2019/11/20/the-sbt-three-ways/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

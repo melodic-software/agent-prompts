@@ -1,0 +1,44 @@
+{
+  "term": "Adaptive controller",
+  "aka": ["Accessibility controller", "Accessible controller"],
+  "meaning": "A gamepad for people who cannot hold or use a normal one: large pads, with sockets for extra switches, pedals or joysticks placed wherever the body can reach.",
+  "definition": "Configurable game controller for players with limited mobility, typically with large buttons and external switch ports.",
+  "phrases": [
+    "gamepad for someone with limited hand movement",
+    "big buttons you can plug foot pedals and switches into",
+    "how can my brother play on console with one weak hand",
+    "i can only use my chin and one foot, how do i play xbox",
+    "super bowl ad with kids playing xbox on a white board with two big black pads",
+    "flat white thing with two giant round buttons and many holes for cables at the back",
+    "gamepad external switches disability",
+    "occupational therapist looking for a console pad my patient can press with his elbow"
+  ],
+  "examples": [
+    {
+      "work": "Access controller",
+      "kind": "device",
+      "year": null,
+      "how": "Sony's round kit with swappable buttons for PlayStation 5."
+    },
+    {
+      "work": "Xbox Adaptive Controller",
+      "kind": "device",
+      "year": null,
+      "how": "Two large pads and a row of ports for external switches."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gaze and commit - Mixed Reality, Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/gaze-and-commit",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.org",
+      "url": "https://Www.Wikipedia.org/wiki/Game_accessibility",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

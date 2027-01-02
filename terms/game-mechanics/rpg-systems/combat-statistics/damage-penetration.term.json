@@ -1,0 +1,44 @@
+{
+  "term": "Damage penetration",
+  "aka": [],
+  "meaning": "Your attacks ignore part of the enemy's protection, so heavily protected enemies hurt almost as much as soft ones, without their protection itself getting lower.",
+  "definition": "Offensive stat ignoring part of a target's armor or resistance during damage calculation.",
+  "phrases": [
+    "ignore some of the enemy armor when I hit",
+    "my hits are tiny against armored enemies, which bonus helps",
+    "League of Legends item that makes attacks go through armor",
+    "knights in full metal laugh at my daggers, i want to stab right past the plates",
+    "raiden shogun's second upgrade in genshin impact skips most of the enemy's defense",
+    "the item text says my hits treat his armor as if it were thirty lower",
+    "bypass part of enemy defense",
+    "a can opener for knights that leaves the can in one piece"
+  ],
+  "examples": [
+    {
+      "work": "Path of Exile",
+      "kind": "game",
+      "year": 2013,
+      "how": "Some bonuses let elemental hits ignore part of a resistance."
+    },
+    {
+      "work": "League of Legends",
+      "kind": "game",
+      "year": 2009,
+      "how": "Items let attacks ignore part of a champion's armor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Penetration",
+      "url": "https://www.poewiki.net/wiki/Penetration",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Armor penetration (League of Legends Wiki)",
+      "url": "https://wiki.leagueoflegends.com/en-us/Armor_penetration",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

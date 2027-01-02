@@ -1,0 +1,44 @@
+{
+  "term": "Visibility of system status",
+  "aka": ["System status visibility"],
+  "meaning": "You always know what is going on: the program shows that it heard you, what it is doing now, how far it is and where you are.",
+  "definition": "Nielsen's usability heuristic: timely, appropriate feedback keeps users informed of what is happening.",
+  "phrases": [
+    "I clicked and nothing tells me whether it is working",
+    "show people what is happening so they do not click again",
+    "pizza order page shows when it is in the oven",
+    "people pay twice because the page doesn't say it is still working",
+    "two grey ticks in whatsapp tell me the message got there",
+    "a bar fills up and it says 3 of 10 photos sent",
+    "progress and feedback always shown",
+    "train passenger: standing in the tunnel with no announcement, programs do that to me too"
+  ],
+  "examples": [
+    {
+      "work": "Domino's Tracker",
+      "kind": "website",
+      "year": null,
+      "how": "Shows customers which stage their pizza order has reached."
+    },
+    {
+      "work": "Uber",
+      "kind": "software",
+      "year": null,
+      "how": "Shows riders the approaching car and its expected arrival."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Usability",
+      "url": "https://en.wikipedia.org/wiki/Usability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visibility of System Status (Usability Heuristic #1)",
+      "url": "https://www.nngroup.com/articles/visibility-system-status/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

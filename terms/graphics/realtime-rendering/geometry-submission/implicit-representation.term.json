@@ -1,0 +1,50 @@
+{
+  "term": "Implicit representation",
+  "aka": ["implicit geometry"],
+  "meaning": "A shape is not stored as a list of points or triangles but as a formula that tells for any point in space whether it is inside or outside.",
+  "definition": "Shape representation by a function whose zero level set is the surface, not by explicit triangles.",
+  "phrases": [
+    "describe a 3D shape by a formula instead of triangles",
+    "blobs that melt into each other smoothly when they touch",
+    "demos where a whole 3D world comes from a short formula",
+    "round holes and soft joins are painful with triangles, can i store shapes another way",
+    "dreams on playstation lets me sculpt with shapes that melt together, no polygons",
+    "i ask about any point and get minus for inside, positive for outside",
+    "inside outside function surface zero",
+    "everything within a meter of here is my ball, no drawing needed, just the rule"
+  ],
+  "examples": [
+    {
+      "work": "Dreams",
+      "kind": "game",
+      "year": 2019,
+      "how": "Sculptures are built by blending and cutting soft shapes described by distance."
+    },
+    {
+      "work": "DeepSDF",
+      "kind": "paper",
+      "year": 2019,
+      "how": "A neural network learns shapes as functions that return distance."
+    },
+    {
+      "work": "Shadertoy",
+      "kind": "website",
+      "year": null,
+      "how": "Many scenes are drawn entirely from distance formulas."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2210.11277",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Solid modeling",
+      "url": "https://en.wikipedia.org/wiki/Solid_modeling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

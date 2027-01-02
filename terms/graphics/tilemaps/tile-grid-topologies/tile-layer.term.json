@@ -1,0 +1,44 @@
+{
+  "term": "Tile layer",
+  "aka": ["tilemap layer"],
+  "meaning": "One of several see-through sheets of squares stacked to form a game map, for example ground below, furniture above it and roofs on top.",
+  "definition": "Tilemap layer holding one grid of tiles in the draw order; empty cells reveal layers below.",
+  "phrases": [
+    "put furniture on the floor without erasing the floor picture",
+    "split my level into ground, objects and roofs stacked up",
+    "stacked sheets of squares in a level editor",
+    "i want a rug and then a table over it on the very same square",
+    "the tiled editor has a list at the side where i can hide roofs or ground",
+    "i click the little eye and all the trees are gone, but the grass stays",
+    "stacked transparent map sheets",
+    "like the clear foils on my old school projector, one map on top of another"
+  ],
+  "examples": [
+    {
+      "work": "Stardew Valley",
+      "kind": "game",
+      "year": 2016,
+      "how": "Maps stack ground, buildings and parts in front of the player."
+    },
+    {
+      "work": "Tiled",
+      "kind": "software",
+      "year": null,
+      "how": "Maps are built from a list of stacked layers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Working with Layers, Tiled documentation",
+      "url": "https://doc.mapeditor.org/en/stable/manual/layers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Room templates - Edgar for Unity",
+      "url": "https://ondrejnepozitek.github.io/Edgar-Unity/docs/basics/room-templates/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

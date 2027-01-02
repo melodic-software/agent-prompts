@@ -1,0 +1,38 @@
+{
+  "term": "Detail map",
+  "aka": ["detail texture"],
+  "meaning": "A second, small, often repeated picture laid over the main surface picture, so walls or skin still look crisp when the camera comes very close.",
+  "definition": "Small tiling texture layered over base textures to add fine close-up detail.",
+  "phrases": [
+    "wall turns blurry when I walk right up to it",
+    "add fine grain close up without a huge picture file",
+    "fabric threads appear only when the camera is near",
+    "the cliff looks like smeared butter when my player leans against it",
+    "unreal from 1998 had walls that got extra grain when you walked up",
+    "when i move the camera in, a second fine pattern appears on the wood",
+    "extra fine texture for close range",
+    "from afar the suit is just blue, a tailor's nose on it sees threads"
+  ],
+  "examples": [
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Its standard material has slots for secondary maps with fine grain."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Secondary Maps (Detail Maps) & Detail Mask (Unity Manual)",
+      "url": "https://docs.unity3d.com/Manual/StandardShaderMaterialParameterDetail.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Fixed-function pipeline",
+      "url": "https://en.wikipedia.org/wiki/Fixed-function_pipeline",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

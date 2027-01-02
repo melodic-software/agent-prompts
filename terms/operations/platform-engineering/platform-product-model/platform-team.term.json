@@ -1,0 +1,44 @@
+{
+  "term": "Platform team",
+  "aka": [],
+  "meaning": "The group in a company that builds and runs the shared in-house tools and services on which all the other programming groups build their products.",
+  "definition": "Team Topologies team providing internal services that let stream-aligned teams deliver autonomously.",
+  "phrases": [
+    "group that runs the shared tools for all our developers",
+    "product teams spend too much time on servers, who takes over",
+    "our company wants one group for common infrastructure services",
+    "every product group runs its own servers badly, should a few people do it for all",
+    "netflix has people who only make tools for the other engineers",
+    "i don't work on the app itself, i make the stuff my coder colleagues use every day",
+    "engineers who build tooling for engineers",
+    "we are like the stage crew, no audience knows us but every show at the firm needs us"
+  ],
+  "examples": [
+    {
+      "work": "Platform Engineering",
+      "kind": "book",
+      "year": 2024,
+      "how": "Covers how such teams are staffed, led and measured."
+    },
+    {
+      "work": "Team Topologies",
+      "kind": "book",
+      "year": 2019,
+      "how": "Describes it as one of four fundamental types of team."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CNCF Platforms White Paper",
+      "url": "https://tag-app-delivery.cncf.io/whitepapers/platforms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Key concepts",
+      "url": "https://teamtopologies.com/key-concepts",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

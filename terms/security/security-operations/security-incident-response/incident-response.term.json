@@ -1,0 +1,50 @@
+{
+  "term": "Incident response",
+  "aka": ["IR", "Cybersecurity incident response"],
+  "meaning": "The organized way a company deals with a hacker break-in, from noticing it, through stopping the damage and cleaning up, to learning from it afterward.",
+  "definition": "Organized handling of security incidents: preparation, detection, analysis, containment, eradication, recovery and lessons learned.",
+  "phrases": [
+    "we have been hacked, what is the whole process of dealing with it",
+    "want a team and a plan ready for when someone breaks into our systems",
+    "company called in outside specialists the night its customer data was stolen",
+    "we got hacked last night and nobody knows who does what from start to finish",
+    "what equifax should have done from the first minute to the last after its data leak",
+    "a special crew came, found the hacker, threw him out and wrote down the lessons",
+    "handling a cyberattack start to finish",
+    "is there a fire brigade for computer break-ins"
+  ],
+  "examples": [
+    {
+      "work": "Sandworm",
+      "kind": "book",
+      "year": 2019,
+      "how": "Follows investigators and companies dealing with the NotPetya attack."
+    },
+    {
+      "work": "The Cuckoo's Egg",
+      "kind": "book",
+      "year": 1989,
+      "how": "An astronomer detects, tracks and helps stop an intruder in laboratory computers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Incident response overview (Microsoft)",
+      "url": "https://learn.microsoft.com/en-us/security/operations/incident-response-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Computer Security Incident Handling Guide (NIST SP 800-61 Rev. 2)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r2.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Computer security",
+      "url": "https://en.wikipedia.org/wiki/Computer_security",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

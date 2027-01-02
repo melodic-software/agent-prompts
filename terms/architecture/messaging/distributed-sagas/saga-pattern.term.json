@@ -1,0 +1,44 @@
+{
+  "term": "Saga pattern",
+  "aka": ["saga", "distributed saga"],
+  "meaning": "A job across several systems runs as a chain of separately saved steps; if one fails, earlier ones are reversed by opposite actions, like canceling a booked hotel.",
+  "definition": "Sequence of local transactions across services, undone by compensating transactions if a step fails.",
+  "phrases": [
+    "flight booked but hotel failed, now the flight must be canceled",
+    "keep data right across several databases without locking them all",
+    "undo the earlier steps when a later system says no",
+    "stock was reserved, then the card got refused, and now the stock stays blocked",
+    "aws step functions example that books a trip and cancels the car if the flight fails",
+    "step three failed and the program went back through two and one to clean up",
+    "chain of steps undo across services",
+    "calling off the band and returning the cake when the wedding hall says no"
+  ],
+  "examples": [
+    {
+      "work": "Microservices Patterns",
+      "kind": "book",
+      "year": 2018,
+      "how": "Devotes a chapter to managing transactions with sagas."
+    },
+    {
+      "work": "Sagas",
+      "kind": "paper",
+      "year": 1987,
+      "how": "Introduced the idea for long-lived database transactions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Saga design pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pattern: Saga",
+      "url": "https://microservices.io/patterns/data/saga.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

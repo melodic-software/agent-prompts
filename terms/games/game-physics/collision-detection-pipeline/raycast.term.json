@@ -1,0 +1,50 @@
+{
+  "term": "Raycast",
+  "aka": ["line trace"],
+  "meaning": "The game sends an invisible straight line from a point in some direction and reports the first thing it hits, for example what lies under the crosshair.",
+  "definition": "Scene query along a ray that reports the collider hit, hit point and distance.",
+  "phrases": [
+    "find out which object the player is looking at",
+    "check whether a wall blocks the guard's view of me",
+    "how does the game know what my mouse click hit in 3D",
+    "how do i know which button in my 3d room the player points at",
+    "minecraft outlines the block you look at, how does it find that block",
+    "an unseen laser goes from my eye and tells me what it touches",
+    "invisible laser first thing touched",
+    "like a blind man's cane, poke straight ahead and learn what is there"
+  ],
+  "examples": [
+    {
+      "work": "Box2D",
+      "kind": "software",
+      "year": null,
+      "how": "The world can be asked what a line hits."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Its physics functions include this query."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Offers the same query under the name line trace."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PhysX: Scene Queries",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/SceneQueries.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physics.Raycast",
+      "url": "https://docs.unity3d.com/ScriptReference/Physics.Raycast.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

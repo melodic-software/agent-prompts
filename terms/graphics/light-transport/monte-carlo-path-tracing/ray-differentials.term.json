@@ -1,0 +1,44 @@
+{
+  "term": "Ray differentials",
+  "aka": [],
+  "meaning": "Along with each line of sight, the computer tracks how its neighbors in the next pixels drift away, so it knows how blurred a pattern should be there.",
+  "definition": "Derivatives of a ray across neighboring pixels, used to estimate texture filtering footprints.",
+  "phrases": [
+    "distant checkered floor sparkles in my ray tracer, also inside mirrors",
+    "pick the right blur level for an image seen through a curved mirror",
+    "my ray tracer has no neighboring pixels to choose the texture size from",
+    "my ray tracer always reads the full size image and the floor in the mirror flickers",
+    "how pixar picked pattern blur for the chrome in the first cars film",
+    "each line carries two little neighbors, and i see how far apart they land",
+    "track neighboring lines spread, choose blur",
+    "two fishing lines cast side by side, how fast do they drift apart after the curved mirror"
+  ],
+  "examples": [
+    {
+      "work": "Physically Based Rendering",
+      "kind": "book",
+      "year": 2004,
+      "how": "Its renderer carries them with camera rays to filter textures."
+    },
+    {
+      "work": "Tracing Ray Differentials",
+      "kind": "paper",
+      "year": 1999,
+      "how": "Introduced the method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tracing Ray Differentials",
+      "url": "https://graphics.stanford.edu/papers/trd/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Based Rendering: Rays",
+      "url": "https://pbr-book.org/3ed-2018/Geometry_and_Transformations/Rays",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

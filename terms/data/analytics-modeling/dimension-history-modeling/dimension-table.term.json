@@ -1,0 +1,44 @@
+{
+  "term": "Dimension table",
+  "aka": [],
+  "meaning": "Next to the table with the sales numbers, I need the tables that say who, what, where and when, so I can filter and group by them.",
+  "definition": "Table of descriptive attributes giving context to facts, used to filter and group them.",
+  "phrases": [
+    "table that describes the products behind the sales numbers",
+    "where do customer name, city and age group go",
+    "filter a sales report by brand, shop or weekday",
+    "my sales rows only say customer 8812, where do i look up who that is",
+    "cluedo has cards for who, where and with what, my sales need such lists",
+    "few rows, many columns with text like colour, size and brand",
+    "lookup list describing customers or products",
+    "the cast list in the theater program says who is who, the play is elsewhere"
+  ],
+  "examples": [
+    {
+      "work": "The Data Warehouse Toolkit",
+      "kind": "book",
+      "year": 1996,
+      "how": "Builds every example from fact and dimension tables."
+    },
+    {
+      "work": "Power BI",
+      "kind": "software",
+      "year": null,
+      "how": "Its modeling guidance separates descriptive tables from tables of measurements."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understand star schema and the importance for Power BI - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dimension (data warehouse) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dimension_(data_warehouse)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

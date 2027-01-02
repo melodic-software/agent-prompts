@@ -1,0 +1,44 @@
+{
+  "term": "Flick stick",
+  "aka": [],
+  "meaning": "Push the right thumbstick toward a side and your view snaps there at once; then sweep it around the rim to keep turning.",
+  "definition": "Right-stick control scheme where stick direction sets camera heading, typically paired with gyro aiming.",
+  "phrases": [
+    "tilt the right thumbstick backward and instantly face behind me",
+    "turn instantly with the thumbstick and aim finely by tilting the gamepad",
+    "Fortnite setting where the thumbstick points where I want to face",
+    "turning round takes too long with a thumb, i want to face the noise instantly",
+    "that steam deck option where the right stick works like a compass for my view",
+    "i push it to the left and zack, i look left, no waiting",
+    "stick angle sets facing immediately",
+    "clock hands: thumb on six o'clock and i'm already looking behind me"
+  ],
+  "examples": [
+    {
+      "work": "Fortnite",
+      "kind": "game",
+      "year": 2017,
+      "how": "Offers it to players who aim by tilting the gamepad."
+    },
+    {
+      "work": "Steam Input",
+      "kind": "software",
+      "year": null,
+      "how": "Lets players use it in games that lack it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Flick Stick",
+      "url": "https://en.wikipedia.org/wiki/Flick_Stick",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JoyShockMapper, GitHub",
+      "url": "https://github.com/JibbSmart/JoyShockMapper",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

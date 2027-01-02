@@ -1,0 +1,50 @@
+{
+  "term": "Image forensics",
+  "aka": ["digital image forensics", "photo forensics"],
+  "meaning": "Experts examine a photo's file, noise, shadows and perspective like evidence, to find out which camera took it, where it came from and whether it is genuine.",
+  "definition": "Discipline analyzing digital image traces to establish origin, processing history, and authenticity.",
+  "phrases": [
+    "how do experts prove where a photo really came from",
+    "find out which camera took this picture from the file itself",
+    "court needs to know whether a photo can be trusted as evidence",
+    "customer sent an insurance photo, i need an expert to examine the file",
+    "on csi they squeeze every clue out of a photo, what's the real job called",
+    "she studies grain, file details and shadows and then writes a report",
+    "photo evidence lab examination",
+    "my son wants to be a detective for pictures, what do you study for that"
+  ],
+  "examples": [
+    {
+      "work": "Fake Photos",
+      "kind": "book",
+      "year": 2019,
+      "how": "Hany Farid explains to general readers how doctored photos are exposed."
+    },
+    {
+      "work": "Photo Forensics",
+      "kind": "book",
+      "year": 2016,
+      "how": "Hany Farid's textbook on techniques for authenticating digital photographs."
+    },
+    {
+      "work": "Amped Authenticate",
+      "kind": "software",
+      "year": null,
+      "how": "Investigators use it to examine the origin and authenticity of photos."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Image forgery detection: a survey, Hany Farid",
+      "url": "https://farid.berkeley.edu/downloads/publications/spm09.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Digital image forensics, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Digital_image_forensics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

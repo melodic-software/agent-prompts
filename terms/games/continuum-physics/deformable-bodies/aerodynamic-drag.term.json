@@ -1,0 +1,50 @@
+{
+  "term": "Aerodynamic drag",
+  "aka": ["air drag", "air resistance", "drag"],
+  "meaning": "The air pushes back against anything moving through it, harder the faster it goes, so cars and falling people stop gaining speed.",
+  "definition": "Drag that air exerts on a moving body, roughly proportional to speed squared at high Reynolds number.",
+  "phrases": [
+    "why does my car stop getting faster on a long straight",
+    "make a falling object slow down when it opens a parachute",
+    "cyclists ride close behind each other to save strength",
+    "e-bike battery empties twice as fast at high speed on flat ground",
+    "rocket with a flat top hardly gets faster near the ground in kerbal space program",
+    "i hold my hand out of the car window and it gets pushed back",
+    "wind force against speed car shape",
+    "why does a feather come down slower than a stone, my kid wants to know"
+  ],
+  "examples": [
+    {
+      "work": "Gran Turismo 7",
+      "kind": "game",
+      "year": 2022,
+      "how": "Driving close behind another car reduces it and brings more speed."
+    },
+    {
+      "work": "Kerbal Space Program",
+      "kind": "game",
+      "year": 2011,
+      "how": "Blunt rockets lose speed in the atmosphere; parachutes slow landings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "help.figma.com",
+      "url": "https://help.figma.com/hc/en-us/articles/41238219562007",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2609.08249",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Drag (physics) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Drag_(physics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "PSNR",
+  "aka": ["Peak signal-to-noise ratio"],
+  "meaning": "A score in decibels that says how close a compressed picture is to the original, based only on pixel-by-pixel error. Higher is better, yet it can disagree with the eye.",
+  "definition": "Image quality metric: ratio of peak signal to mean squared error, in decibels.",
+  "phrases": [
+    "score in decibels for how much my compressed picture differs from the original",
+    "number says the picture is good but it looks blurry to me",
+    "the dB column in tables of papers about image restoration",
+    "boss wants one number that proves our photo shrinking lost almost nothing",
+    "the old decibel number netflix found too simple before it made its own score",
+    "program printed 38 db after comparing my two photos, is that good",
+    "pixel error rating in db",
+    "i know hiss against signal from radios, is there that for a squeezed photo"
+  ],
+  "examples": [
+    {
+      "work": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+      "kind": "paper",
+      "year": 2020,
+      "how": "Its result tables compare methods by this score."
+    },
+    {
+      "work": "FFmpeg",
+      "kind": "software",
+      "year": null,
+      "how": "A built-in filter reports the score between two videos."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/html/2512.04496v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Peak signal-to-noise ratio",
+      "url": "https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

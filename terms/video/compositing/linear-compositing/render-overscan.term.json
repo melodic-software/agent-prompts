@@ -1,0 +1,44 @@
+{
+  "term": "Render overscan",
+  "aka": ["Overscan"],
+  "meaning": "Making a computer-generated picture larger than the final frame, so that there is spare image around the borders when it is later shaken, bent or blurred.",
+  "definition": "Pixels rendered beyond the final frame as margin for later reframing, warping or blurring.",
+  "phrases": [
+    "black edges show up when I add camera shake to my 3D shot",
+    "make my 3D picture a bit bigger than the frame for later changes",
+    "empty corners after bending the picture to fit a wide lens",
+    "blur at the frame border looks wrong because my 3d picture has nothing beyond it",
+    "old tvs cut off the outside, i need such spare picture around my 3d output",
+    "set the 3d output to 110 percent so there is something left to crop",
+    "extra border pixels 3d output",
+    "tailor leaves a seam allowance, how do i get that around my computer picture"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its real-time renderer can render a margin around the frame."
+    },
+    {
+      "work": "Nuke",
+      "kind": "software",
+      "year": null,
+      "how": "The ScanlineRender node can render extra pixels beyond the frame."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ScanlineRender, Nuke Reference Guide",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/3d_nodes/scanlinerender.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cinematic Rendering Image Quality Settings - Epic Games",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/cinematic-rendering-image-quality-settings-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

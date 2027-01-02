@@ -1,0 +1,50 @@
+{
+  "term": "Key rotation",
+  "aka": ["Cryptographic key rotation"],
+  "meaning": "Regularly retiring a secret key and putting a new one into service, so that a stolen one is useful only for a while.",
+  "definition": "Replacement of a cryptographic key, scheduled or after compromise, while existing data remains readable.",
+  "phrases": [
+    "how often should we swap our secret keys",
+    "replace the webhook signing secret without rejecting valid messages",
+    "cloud console offers to replace my encryption key every year",
+    "same api secret since 2019, half the company has seen it, we need a routine",
+    "like an office that changes the door code every quarter, but for our servers",
+    "there are two active keys in the panel, one marked old and one marked new",
+    "change secret keys on schedule",
+    "put a new padlock on the shed every spring, even if nobody broke in"
+  ],
+  "examples": [
+    {
+      "work": "DNSSEC root key rollover",
+      "kind": "event",
+      "year": 2018,
+      "how": "The internet's root signing key was replaced for the first time."
+    },
+    {
+      "work": "AWS Key Management Service",
+      "kind": "software",
+      "year": null,
+      "how": "Can replace key material on a schedule automatically."
+    },
+    {
+      "work": "Google Cloud KMS",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps several versions of a key and can add new ones automatically."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Re-wrap data, HashiCorp Vault",
+      "url": "https://developer.hashicorp.com/vault/tutorials/encryption-as-a-service/eaas-transit-rewrap",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Envelope encryption, Google Cloud KMS",
+      "url": "https://cloud.google.com/kms/docs/envelope-encryption",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

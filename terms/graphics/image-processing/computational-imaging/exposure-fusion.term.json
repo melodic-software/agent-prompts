@@ -1,0 +1,44 @@
+{
+  "term": "Exposure fusion",
+  "aka": [],
+  "meaning": "Several shots of one scene, from too dark to too bright, are blended directly into one ordinary picture keeping the best-looking parts of each, without rebuilding the true light levels.",
+  "definition": "Direct blending of bracketed exposures by per-pixel quality weights, without building an HDR image.",
+  "phrases": [
+    "window is pure white or the room is black, mix several shots",
+    "blend dark and bright photos into one without the fake look",
+    "real estate photo where both the room and the garden look right",
+    "church with dark benches and glowing windows, want one natural picture from three shots",
+    "enfuse in hugin mixes my bracketed shots without any hdr step",
+    "took one too dark, one normal, one too bright and the program picked the best bits",
+    "blend bracketed shots no hdr",
+    "like taking the best smile from each group photo, but with brightness"
+  ],
+  "examples": [
+    {
+      "work": "Exposure Fusion (Mertens, Kautz and Van Reeth)",
+      "kind": "paper",
+      "year": 2007,
+      "how": "Introduced the method with contrast, saturation and exposedness weights."
+    },
+    {
+      "work": "Enfuse",
+      "kind": "software",
+      "year": null,
+      "how": "Blends bracketed photos straight into one image."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Exposure fusion - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Exposure_fusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exposure fusion: local tonemapping for real-time rendering, Bart Wronski",
+      "url": "https://bartwronski.com/2022/02/28/exposure-fusion-local-tonemapping-for-real-time-rendering/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

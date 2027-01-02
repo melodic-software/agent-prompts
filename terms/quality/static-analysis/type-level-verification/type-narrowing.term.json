@@ -1,0 +1,44 @@
+{
+  "term": "Type narrowing",
+  "aka": ["Narrowing"],
+  "meaning": "After a test in the code, such as \"is this a text?\", the compiler knows more exactly what the value can be inside that branch.",
+  "definition": "Refinement of a variable's declared type to a more specific one by control-flow checks.",
+  "phrases": [
+    "after checking for null, the editor stops complaining about it",
+    "make the compiler believe my check that this is a string",
+    "hover in TypeScript shows a different type inside the if",
+    "value is text or number, how do i use the text functions without a cast",
+    "python's mypy sees my isinstance line and then allows the string methods",
+    "red squiggle disappears as soon as i put typeof x === 'string' around it",
+    "typeof check union inside branch",
+    "playing guess who, each question leaves fewer people it could be, same with variables"
+  ],
+  "examples": [
+    {
+      "work": "mypy",
+      "kind": "software",
+      "year": null,
+      "how": "An isinstance check gives a Python variable a more specific type."
+    },
+    {
+      "work": "TypeScript",
+      "kind": "software",
+      "year": null,
+      "how": "Checks such as typeof refine a variable's type within a branch."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Narrowing - TypeScript documentation",
+      "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Type narrowing - mypy documentation",
+      "url": "https://mypy.readthedocs.io/en/stable/type_narrowing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

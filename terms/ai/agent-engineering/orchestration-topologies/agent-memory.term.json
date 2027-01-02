@@ -1,0 +1,56 @@
+{
+  "term": "Agent memory",
+  "aka": [],
+  "meaning": "An AI helper keeps facts, past events and your preferences so that it can use them later, instead of starting from zero every time.",
+  "definition": "Agent capability to store information and recall it later, within a task or across sessions.",
+  "phrases": [
+    "assistant still knows my preferences from last week's conversation",
+    "I want the AI to stop asking me the same things every session",
+    "see and delete what the chatbot has stored about me",
+    "what kinds of things can an assistant store about me and our work",
+    "chatgpt has a settings page with everything it has kept about me",
+    "it noted my name, my last order and how i like my mails",
+    "ai that doesn't forget me",
+    "the robot needs a diary and an address book in one"
+  ],
+  "examples": [
+    {
+      "work": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Simulated townspeople store experiences and recall them to plan their days."
+    },
+    {
+      "work": "MemGPT: Towards LLMs as Operating Systems",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Moves information between a limited context and outside storage."
+    },
+    {
+      "work": "ChatGPT",
+      "kind": "software",
+      "year": null,
+      "how": "Can carry details about a user from one chat to another."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "url": "https://arxiv.org/html/2304.03442",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is AI agent memory? (IBM)",
+      "url": "https://www.ibm.com/think/topics/ai-agent-memory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "When AI Remembers Too Much",
+      "url": "https://unit42.paloaltonetworks.com/indirect-prompt-injection-poisons-ai-longterm-memory/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

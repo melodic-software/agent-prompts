@@ -1,0 +1,44 @@
+{
+  "term": "Cryptographic hash function",
+  "aka": ["Cryptographic hash"],
+  "meaning": "A calculation that turns any file into a short fixed-length fingerprint; the slightest change gives a totally different one, and nobody can work backward or forge a match.",
+  "definition": "Hash function with fixed-length output, providing preimage resistance, second-preimage resistance and collision resistance.",
+  "phrases": [
+    "download page shows a long SHA-256 code next to the file, what makes it",
+    "get a short fingerprint of a file that nobody can fake",
+    "changing one letter completely changes the resulting code of letters and numbers",
+    "i need a code per file that is the same every time but tells nothing about the content",
+    "the long number git shows for every commit, what kind of calculation makes it",
+    "i typed hello and got 64 strange characters, typed hallo and everything was different",
+    "one way file fingerprint calculation",
+    "a blender for words: same fruit, same smoothie, but you never get the fruit back"
+  ],
+  "examples": [
+    {
+      "work": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+      "kind": "paper",
+      "year": 2008,
+      "how": "Links blocks of transactions by their hashes."
+    },
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Identifies every commit and file version by its hash."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 6056: Recommendations for Transport-Protocol Port Randomization",
+      "url": "https://www.rfc-editor.org/rfc/rfc6056.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cryptographic hash function",
+      "url": "https://en.wikipedia.org/wiki/Cryptographic_hash_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

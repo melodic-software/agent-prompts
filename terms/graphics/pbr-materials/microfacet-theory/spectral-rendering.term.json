@@ -1,0 +1,44 @@
+{
+  "term": "Spectral rendering",
+  "aka": [],
+  "meaning": "Compute the colors in a picture from the full rainbow mix of lamps and materials instead of only red, green and blue, so they shift as in reality.",
+  "definition": "Rendering that computes light transport per wavelength and converts to display color at the end.",
+  "phrases": [
+    "colors in my render look wrong under a sodium street lamp",
+    "compute light with the whole rainbow instead of three color values",
+    "two fabrics that match in daylight but differ in the shop",
+    "shop lamps change my fabric's color in real life but not on my computer",
+    "the prism on the dark side of the moon cover, calculated instead of painted",
+    "i enter the lamp's measured color curve instead of picking a color",
+    "wavelengths instead of three colors",
+    "i dye wool, two reds match in the sun and clash under tubes, can software show that"
+  ],
+  "examples": [
+    {
+      "work": "Avatar: The Way of Water",
+      "kind": "film",
+      "year": 2022,
+      "how": "Wētā FX's renderer Manuka calculates light by wavelength."
+    },
+    {
+      "work": "Mitsuba",
+      "kind": "software",
+      "year": null,
+      "how": "The research renderer can calculate with wavelengths instead of three color values."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenPBR Surface specification",
+      "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spectral rendering",
+      "url": "https://en.wikipedia.org/wiki/Spectral_rendering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

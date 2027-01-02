@@ -1,0 +1,44 @@
+{
+  "term": "Largest Contentful Paint",
+  "aka": ["LCP"],
+  "meaning": "The time from opening a page until the biggest picture or block of text in the visible area has appeared.",
+  "definition": "Core Web Vital for loading: time until the largest image or text block in the viewport renders.",
+  "phrases": [
+    "how long until the big top photo of my page is visible",
+    "make the main part of the page appear sooner",
+    "Google says my main content takes over four seconds to show",
+    "visitors wait for the product photo, not the small stuff around it, measure that",
+    "google wants it under 2.5 seconds, the one about the biggest thing on screen",
+    "logo, menu, then finally the huge photo, i stop my watch there",
+    "seconds until main picture shows",
+    "when does the wedding cake come in, not the first cookie, for websites"
+  ],
+  "examples": [
+    {
+      "work": "Lighthouse",
+      "kind": "software",
+      "year": null,
+      "how": "Counts it toward the performance score and points out the element."
+    },
+    {
+      "work": "PageSpeed Insights",
+      "kind": "website",
+      "year": null,
+      "how": "Shows the value for real users and for a test run."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Largest Contentful Paint (LCP) - web.dev",
+      "url": "https://web.dev/articles/lcp",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PerformancePaintTiming - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/PerformancePaintTiming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

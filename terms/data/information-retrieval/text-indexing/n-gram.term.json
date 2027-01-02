@@ -1,0 +1,44 @@
+{
+  "term": "N-gram",
+  "aka": [],
+  "meaning": "Text is cut into short overlapping runs of neighboring letters or words, always the same number at a time, so that parts of words or word pairs can be matched.",
+  "definition": "Contiguous sequence of n items, such as characters or words, from a text.",
+  "phrases": [
+    "cut words into overlapping three letter pieces so partial words can be found",
+    "what do you call every group of two words next to each other",
+    "chart of how often a short run of words appears in old books",
+    "search inside long german words by matching little bits of them",
+    "early swiftkey keyboard guessing my next word from the two before it",
+    "i slide a small window along a sentence and note what is in it each time",
+    "sliding window letter chunks",
+    "like a caterpillar crawling over a word, always covering three letters"
+  ],
+  "examples": [
+    {
+      "work": "A Mathematical Theory of Communication",
+      "kind": "paper",
+      "year": 1948,
+      "how": "Imitates English by using the statistics of neighboring letters and words."
+    },
+    {
+      "work": "Google Books Ngram Viewer",
+      "kind": "website",
+      "year": null,
+      "how": "Charts how often short runs of words appear in printed books over time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Elasticsearch: N-gram tokenizer",
+      "url": "https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-ngram-tokenizer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "N-gram",
+      "url": "https://en.wikipedia.org/wiki/N-gram",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

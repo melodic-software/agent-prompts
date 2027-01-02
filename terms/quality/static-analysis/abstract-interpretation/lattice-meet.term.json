@@ -1,0 +1,38 @@
+{
+  "term": "Lattice meet",
+  "aka": ["Meet", "Greatest lower bound", "Infimum"],
+  "meaning": "Two partial descriptions of a value are both true at once, and you want the single loosest description that satisfies both, keeping only what they share.",
+  "definition": "Greatest lower bound of two lattice elements.",
+  "phrases": [
+    "how to combine two facts about a variable when both hold",
+    "want only the overlap of two value ranges a code checker found",
+    "checker knows x is above 0 and below 10, how does it merge",
+    "i have two separate facts on the same number and my analyzer throws one of them away",
+    "typescript type with the & sign, the value must fit both sides",
+    "upside down cup on the slide, 0 to 10 and 5 to 20 gives 5 to 10",
+    "two true facts, keep the overlap",
+    "finding a date that suits both calendars, same idea for what a variable can be"
+  ],
+  "examples": [
+    {
+      "work": "Abstract Interpretation: A Unified Lattice Model for Static Analysis of Programs",
+      "kind": "paper",
+      "year": 1977,
+      "how": "Orders facts about programs in lattices that have joins and meets."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Join and meet",
+      "url": "https://en.wikipedia.org/wiki/Meet_(mathematics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

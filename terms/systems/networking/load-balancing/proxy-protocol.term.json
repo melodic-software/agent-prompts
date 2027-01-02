@@ -1,0 +1,50 @@
+{
+  "term": "PROXY protocol",
+  "aka": ["HAProxy PROXY protocol"],
+  "meaning": "Behind a machine that passes connections on, every visitor seems to come from that machine; a short note up front tells the real address.",
+  "definition": "Header that a proxy prepends to a connection to convey the client's original address and port.",
+  "phrases": [
+    "server logs show only the load balancer's address, never the visitor's",
+    "pass the visitor's real address along for any connection, not only web",
+    "put a line with the original address before the first byte",
+    "fail2ban banned my own front machine because every attacker seems to be it",
+    "minecraft server behind a tunnel thinks all players have the same address",
+    "strange first line with tcp4 and two addresses shows up before the real request",
+    "original client address for raw tcp",
+    "secretary puts calls through but first says who is really on the line"
+  ],
+  "examples": [
+    {
+      "work": "AWS Network Load Balancer",
+      "kind": "software",
+      "year": null,
+      "how": "Can add the header to connections it passes to servers."
+    },
+    {
+      "work": "HAProxy",
+      "kind": "software",
+      "year": null,
+      "how": "Its developers created the format; it can send and accept it."
+    },
+    {
+      "work": "NGINX",
+      "kind": "software",
+      "year": null,
+      "how": "Can read the header to learn the client's address."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HAProxy: The PROXY protocol",
+      "url": "https://www.haproxy.org/download/1.8/doc/proxy-protocol.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NGINX: Accepting the PROXY Protocol",
+      "url": "https://docs.nginx.com/nginx/admin-guide/load-balancer/using-proxy-protocol/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

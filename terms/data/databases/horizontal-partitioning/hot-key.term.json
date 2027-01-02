@@ -1,0 +1,44 @@
+{
+  "term": "Hot key",
+  "aka": ["hot key problem"],
+  "meaning": "One single entry, such as a superstar's profile, is requested so much more often than all others that the machine holding it is overwhelmed.",
+  "definition": "Single key receiving a disproportionate share of requests, overloading the node that holds it.",
+  "phrases": [
+    "one celebrity's profile overloads a single server",
+    "everyone requests the same item at the same moment",
+    "flash sale: one product's record slows down the whole store",
+    "one cache entry gets half of all requests and adding servers changes nothing",
+    "instagram's justin bieber problem, one account's likes hammered the servers",
+    "monitoring shows a single id at the top, a thousand times above the next",
+    "one popular item overloads cache node",
+    "everybody in class wants the same crayon while the other boxes sit untouched"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Describes celebrity accounts that overload one partition."
+    },
+    {
+      "work": "Redis",
+      "kind": "software",
+      "year": null,
+      "how": "Its command-line tool can search for the most requested keys."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ar5iv.labs.arxiv.org",
+      "url": "https://ar5iv.labs.arxiv.org/html/2006.08067",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "par.nsf.gov",
+      "url": "https://par.nsf.gov/servlets/purl/10297716",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

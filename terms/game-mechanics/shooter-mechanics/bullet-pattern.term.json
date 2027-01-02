@@ -1,0 +1,57 @@
+{
+  "term": "Bullet pattern",
+  "aka": ["Danmaku pattern"],
+  "meaning": "The arrangement of enemy shots that fly in ordered shapes such as rings, fans and spirals, which you learn to recognize and weave through.",
+  "definition": "Ordered spatial and temporal arrangement of enemy bullets, designed to be read, learned and dodged.",
+  "phrases": [
+    "enemy shots make beautiful flower shapes that I have to weave through",
+    "design a boss attack made of rings and fans of shots",
+    "how do people remember all the shot shapes in Touhou",
+    "how do i arrange hundreds of shots so it looks nice and can still be dodged",
+    "undertale, the little heart in a box while shapes fly around it",
+    "pink circles open up, then a fan comes, and it's the same order each time",
+    "spirals rings fans enemy fire design",
+    "grandma says the enemy shots on my screen look like her crochet doilies"
+  ],
+  "examples": [
+    {
+      "work": "NieR: Automata",
+      "kind": "game",
+      "year": 2017,
+      "how": "Machines fire slow glowing orbs in ordered shapes."
+    },
+    {
+      "work": "Undertale",
+      "kind": "game",
+      "year": 2015,
+      "how": "The player moves a small heart through each enemy's shapes."
+    },
+    {
+      "work": "Touhou: Perfect Cherry Blossom",
+      "kind": "game",
+      "year": 2003,
+      "how": "Bosses fire large, flower-like arrangements with names."
+    },
+    {
+      "work": "DoDonPachi",
+      "kind": "game",
+      "year": 1997,
+      "how": "Dense ordered waves of bullets cover the screen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bullet hell",
+      "url": "https://en.wikipedia.org/wiki/Bullet_hell",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - Shmups Wiki",
+      "url": "https://shmups.wiki/library/Help:Glossary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

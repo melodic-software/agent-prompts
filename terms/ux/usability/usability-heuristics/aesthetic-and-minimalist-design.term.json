@@ -1,0 +1,38 @@
+{
+  "term": "Aesthetic and minimalist design",
+  "aka": [],
+  "meaning": "The screen shows only what I need right now. Nothing decorative or rarely needed competes with the important parts, and it still looks pleasant.",
+  "definition": "Nielsen's usability heuristic excluding irrelevant or rarely needed information, which competes with relevant information.",
+  "phrases": [
+    "this page is so cluttered I can't find the one button I need",
+    "rule for removing everything from a screen that doesn't help the user",
+    "search page with just a logo and one box, what principle is that",
+    "boss wants ten more banners on the page, i need an argument against it",
+    "the first ipod, hardly anything on it and still lovely to look at",
+    "it's calm here, i see three things and all three matter",
+    "less clutter only necessary information",
+    "tidy the room, whatever nobody plays with goes out, and it still looks nice"
+  ],
+  "examples": [
+    {
+      "work": "Google Search",
+      "kind": "website",
+      "year": null,
+      "how": "The start page is mostly a logo and a search box."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Usability",
+      "url": "https://en.wikipedia.org/wiki/Usability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "10 Usability Heuristics for User Interface Design - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

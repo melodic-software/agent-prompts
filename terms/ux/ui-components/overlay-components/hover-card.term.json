@@ -1,0 +1,50 @@
+{
+  "term": "Hover card",
+  "aka": ["preview card"],
+  "meaning": "Rest the mouse on a name or a blue word and a small box appears with a picture and summary of what you would find there.",
+  "definition": "Popover previewing a link's destination on pointer hover.",
+  "phrases": [
+    "small profile pops up when my mouse rests on a name",
+    "let readers peek at an article before they click through",
+    "box with picture and first lines over blue words in Wikipedia",
+    "readers want to know who the commenter is without leaving the thread",
+    "on twitter my pointer stops on someone's name and i see bio and followers",
+    "i didn't click anything, just left the arrow on the name, and a box came up",
+    "preview box on mouse over",
+    "like the small sign beside a painting that lights up when i stop in front of it"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Resting on a user name shows a short profile."
+    },
+    {
+      "work": "LinkedIn",
+      "kind": "website",
+      "year": null,
+      "how": "Resting on a person's name shows a short profile."
+    },
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Resting on a link to an article previews its opening and picture."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hover Card, Radix Primitives",
+      "url": "https://www.radix-ui.com/primitives/docs/components/hover-card",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hovercard, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hovercard",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

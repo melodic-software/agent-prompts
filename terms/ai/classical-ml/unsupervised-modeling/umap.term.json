@@ -1,0 +1,44 @@
+{
+  "term": "UMAP",
+  "aka": ["Uniform manifold approximation and projection"],
+  "meaning": "A quick flat map of complicated data, made by linking each item to its nearest neighbors and unfolding that web, so that new items can be added later.",
+  "definition": "Nonlinear dimensionality reduction that optimizes a low-dimensional layout of a nearest-neighbor graph, based on manifold learning.",
+  "phrases": [
+    "map of thousands of cells in colored blobs from a biology paper",
+    "faster way to draw a neighbor map of a very large dataset",
+    "flatten data to two dimensions and place new points on it later",
+    "i want a rough chart of a million songs before lunch, similar ones side by side",
+    "the mammoth skeleton squashed flat on that google page with the sliders",
+    "each dot holds hands with its 15 closest friends, then the whole net is laid flat",
+    "quick flat layout from closest friends",
+    "sounds like you map, those colored clouds of cells from my biology class"
+  ],
+  "examples": [
+    {
+      "work": "UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction",
+      "kind": "paper",
+      "year": 2018,
+      "how": "McInnes, Healy and Melville introduce the method."
+    },
+    {
+      "work": "Embedding Projector",
+      "kind": "website",
+      "year": null,
+      "how": "Offers it as one of the ways to map embeddings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "UMAP documentation",
+      "url": "https://umap-learn.readthedocs.io/en/latest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction",
+      "url": "https://arxiv.org/abs/1802.03426",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

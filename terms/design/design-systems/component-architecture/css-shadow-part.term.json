@@ -1,0 +1,38 @@
+{
+  "term": "CSS shadow part",
+  "aka": ["shadow part", "::part()"],
+  "meaning": "A sealed web component gives one of its inner pieces a public name, so that outside style rules may change that piece and nothing else inside.",
+  "definition": "Shadow tree element exposed through a part attribute for outside styling with ::part().",
+  "phrases": [
+    "my styles can't reach the button inside this component",
+    "let others restyle just one inner piece of my widget",
+    "style the slider handle inside a third-party element",
+    "customers want to recolor just the close button of our sealed widget",
+    "shoelace components let me restyle the inside of a button by its given name",
+    "my styles work on the outside of the tag but the label within ignores them",
+    "style named piece inside web component",
+    "locked display case with one little hatch where visitors may paint, for a homemade tag"
+  ],
+  "examples": [
+    {
+      "work": "Shoelace",
+      "kind": "software",
+      "year": null,
+      "how": "Its web components document named parts for styling from outside."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Shadow Parts",
+      "url": "https://www.w3.org/TR/css-shadow-parts-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "::part()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/::part",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Remote code execution",
+  "aka": ["RCE"],
+  "meaning": "An attacker far away can make your computer run any program they like, over the internet, without ever touching it or having an account.",
+  "definition": "Attacker's ability to run arbitrary code on a target machine over a network.",
+  "phrases": [
+    "stranger on the internet can run their own programs on our machine",
+    "how urgent is a hole that lets outsiders run anything",
+    "a chat message in Minecraft took over the computer hosting the game",
+    "update says attackers can take full control without a password, must i install it tonight",
+    "wannacry in 2017 started itself on windows machines without anyone clicking",
+    "i did nothing and someone else's coin miner is running on my server",
+    "outsider starts any program over internet",
+    "as if a stranger on another continent sat at my keyboard and started whatever he likes"
+  ],
+  "examples": [
+    {
+      "work": "Log4Shell",
+      "kind": "event",
+      "year": 2021,
+      "how": "A logged line of text made Java servers load and run foreign code."
+    },
+    {
+      "work": "WannaCry",
+      "kind": "event",
+      "year": 2017,
+      "how": "The worm ran itself on other Windows computers over the network."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Multi-tenancy",
+      "url": "https://kubernetes.io/docs/concepts/security/multi-tenancy/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Arbitrary code execution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Arbitrary_code_execution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

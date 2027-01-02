@@ -1,0 +1,50 @@
+{
+  "term": "Achromatic contrast",
+  "aka": ["Luminance contrast"],
+  "meaning": "How strongly two areas differ in lightness alone, no matter their hue. It is what remains visible in a black-and-white photo and makes small text readable.",
+  "definition": "Contrast from luminance differences alone, independent of hue and saturation, which chiefly carries fine detail and text legibility.",
+  "phrases": [
+    "my colored text disappears when I view the design in gray",
+    "I want text that is readable even for color-blind people",
+    "difference between light and dark parts in a black-and-white movie",
+    "light yellow letters on white are impossible to read, what exactly is missing",
+    "the 4.5 to 1 number that website checkers complain about",
+    "i switch the phone to gray and the button vanishes into the page",
+    "light versus dark difference ignoring hue",
+    "my colorblind uncle sees the sign only if one part is much darker"
+  ],
+  "examples": [
+    {
+      "work": "WCAG 2.0",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Requires a minimum light-dark difference between text and its background."
+    },
+    {
+      "work": "The Third Man",
+      "kind": "film",
+      "year": 1949,
+      "how": "Black-and-white night streets are built from strong light and deep shadow."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 1.4.3: Contrast (Minimum) - W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Contrast (vision)",
+      "url": "https://en.wikipedia.org/wiki/Contrast_(vision)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "APCA Easy Intro",
+      "url": "https://git.apcacontrast.com/documentation/APCAeasyIntro",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

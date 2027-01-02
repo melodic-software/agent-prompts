@@ -1,0 +1,57 @@
+{
+  "term": "Deck-building game",
+  "aka": ["deckbuilder", "DBG"],
+  "meaning": "Everyone begins with the same few weak cards, buys better ones while playing, and shuffles them in, so the pile they draw from keeps getting stronger.",
+  "definition": "Card or board game in which building your own deck during play is a central mechanism.",
+  "phrases": [
+    "game where you start with bad cards and buy better ones as you go",
+    "card game where bought cards get shuffled into your own pile",
+    "what kind of game is Dominion",
+    "like collecting trading cards, but all in one evening and everyone starts equal",
+    "in slay the spire i add to my starting ten cards and throw bad ones out",
+    "i bought a good card, put it with my used ones and drew it later",
+    "buy cards, improve own draw pile",
+    "start with a poor squad, sign better players, they turn up in the lineup, as cards"
+  ],
+  "examples": [
+    {
+      "work": "Slay the Spire",
+      "kind": "game",
+      "year": 2017,
+      "how": "After fights you add cards to the deck you fight with."
+    },
+    {
+      "work": "Clank!",
+      "kind": "game",
+      "year": 2016,
+      "how": "Cards bought for your deck move you through a dungeon."
+    },
+    {
+      "work": "Star Realms",
+      "kind": "game",
+      "year": 2014,
+      "how": "Two players buy ships and bases into their decks."
+    },
+    {
+      "work": "Dominion",
+      "kind": "game",
+      "year": 2008,
+      "how": "Players buy from shared piles of cards to improve their decks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deck-building game",
+      "url": "https://en.wikipedia.org/wiki/Deck-building_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.wikipedia.com/wiki/Roguelike",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

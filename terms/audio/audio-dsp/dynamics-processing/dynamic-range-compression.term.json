@@ -1,0 +1,50 @@
+{
+  "term": "Dynamic range compression",
+  "aka": ["DRC", "compression"],
+  "meaning": "Loud parts are automatically turned down so that whispers and shouts end up closer in level and the whole can be made louder.",
+  "definition": "Dynamics processing that reduces dynamic range by changing gain according to signal level and a threshold.",
+  "phrases": [
+    "Singer is too quiet in the verse and far too loud in the chorus",
+    "Make a voice recording stay at an even level automatically",
+    "Movie dialogue is too quiet and explosions wake the neighbors at night",
+    "my podcast guest whispers, then laughs and blows my ears out",
+    "every voice on fm radio sounds so close and even, how do they do that",
+    "a needle dips each time i sing loud and my level gets pulled back",
+    "even out loud and quiet singing",
+    "like a teacher who hushes only the noisy kids so you can hear the shy ones"
+  ],
+  "examples": [
+    {
+      "work": "Web Audio API",
+      "kind": "standard",
+      "year": 2021,
+      "how": "Includes a ready-made node that evens out levels in the browser."
+    },
+    {
+      "work": "One More Time",
+      "kind": "music",
+      "year": 2000,
+      "how": "Daft Punk's track audibly pumps as the level ducks around the beat."
+    },
+    {
+      "work": "Teletronix LA-2A",
+      "kind": "device",
+      "year": null,
+      "how": "Classic studio unit known for gently leveling vocals."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic range compression (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_range_compression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

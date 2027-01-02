@@ -1,0 +1,44 @@
+{
+  "term": "Meter",
+  "aka": ["gauge"],
+  "meaning": "A bar or dial that shows how full or how high something is right now between a fixed lowest and highest value, such as storage space or battery charge.",
+  "definition": "Graphical display of a scalar value within a known range, not task progress.",
+  "phrases": [
+    "a bar that turns red when my disk is almost full",
+    "show how much of the storage limit is already used",
+    "the colored bar under a new password that shows how strong it is",
+    "show tenants on our website how close the water tank is to overflowing",
+    "the health bar in street fighter that goes from full to empty",
+    "the strip stands at 70 of 100 and only moves when the level changes",
+    "how full or how high display",
+    "like the fuel needle in my truck, but on a web page"
+  ],
+  "examples": [
+    {
+      "work": "Windows File Explorer",
+      "kind": "software",
+      "year": null,
+      "how": "A bar below each drive shows how much space is used."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Meter Pattern (ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/meter/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The HTML Meter element (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Bidirectional text",
+  "aka": ["bidi text", "mixed-direction text", "bidi"],
+  "meaning": "One line contains both Hebrew or Arabic, read from the right, and English words or numbers, read from the left.",
+  "definition": "Text mixing right-to-left and left-to-right runs, such as Hebrew containing English words or numbers.",
+  "phrases": [
+    "cursor jumps around when I select a sentence with Hebrew and English",
+    "display Arabic sentences that contain English brand names correctly",
+    "Arabic news article with English names in the middle of a line",
+    "my arabic manual is full of english part numbers and each line gets confusing",
+    "hebrew wikipedia sentences that switch to latin letters and back",
+    "i hold the arrow key and the cursor suddenly runs the other way in mid line",
+    "hebrew and english mixed same line",
+    "my eyes go left, then right, then left again to read one sentence"
+  ],
+  "examples": [
+    {
+      "work": "The Unicode Standard",
+      "kind": "standard",
+      "year": 1991,
+      "how": "Specifies how text of both directions is ordered for display"
+    },
+    {
+      "work": "Google Docs",
+      "kind": "software",
+      "year": null,
+      "how": "Handles paragraphs that mix Hebrew or Arabic with English"
+    }
+  ],
+  "sources": [
+    {
+      "title": "UAX #9: Unicode Bidirectional Algorithm",
+      "url": "https://www.unicode.org/reports/tr9/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bidirectional text (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bidirectional_text",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

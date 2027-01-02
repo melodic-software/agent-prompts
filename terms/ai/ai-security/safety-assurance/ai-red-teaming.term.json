@@ -1,0 +1,44 @@
+{
+  "term": "AI red teaming",
+  "aka": [],
+  "meaning": "Before launch, we want people to play the attacker and try everything to make our chatbot say or do harmful things, so that we can fix the weak spots.",
+  "definition": "Adversarial testing of an AI system by simulating attackers or abusive users to surface vulnerabilities and harmful behavior.",
+  "phrases": [
+    "hire people to try to break our chatbot before we release it",
+    "find out how our AI can be abused before criminals do",
+    "hackers at a conference competing to make chatbots misbehave",
+    "we go live next month and nobody has seriously tried to misuse our assistant",
+    "the crew in sneakers robs banks as a paid test, who does that for chatbots",
+    "my job today was being as sneaky as possible to the new bot",
+    "paid troublemakers testing new ai",
+    "a fire drill with a hired arsonist, only for the talking computer"
+  ],
+  "examples": [
+    {
+      "work": "Lessons From Red Teaming 100 Generative AI Products",
+      "kind": "paper",
+      "year": 2025,
+      "how": "Microsoft's team reports what it learned by attacking its company's AI products."
+    },
+    {
+      "work": "Generative Red Team Challenge at DEF CON 31",
+      "kind": "event",
+      "year": 2023,
+      "how": "Conference visitors tried to make chatbots from several companies misbehave."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lessons From Red Teaming 100 Generative AI Products",
+      "url": "https://arxiv.org/abs/2501.07238",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Beginner's Guide to Visual Prompt Injections",
+      "url": "https://www.lakera.ai/blog/visual-prompt-injections",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Cursor-based pagination",
+  "aka": ["Cursor pagination"],
+  "meaning": "A long list arrives in portions, and each portion includes a bookmark for where the next begins, so nothing is skipped or repeated when new items appear meanwhile.",
+  "definition": "API pagination where each response returns a cursor marking where the next page starts.",
+  "phrases": [
+    "entries show up twice when new posts arrive while I load more",
+    "fetch a long list by continuing after the last item I got",
+    "page 5000 of our results is very slow, is there a better way",
+    "counting off the first 100,000 entries each time makes later portions of our list crawl",
+    "slack's answer has a strange random text that i must send back to get more messages",
+    "i send back the last item's number and get whatever comes after it",
+    "continue list after last item",
+    "leave a ribbon where i stopped, page numbers shift when someone slips in new pages"
+  ],
+  "examples": [
+    {
+      "work": "GitHub GraphQL API",
+      "kind": "software",
+      "year": null,
+      "how": "Lists are continued with a cursor taken from the previous answer."
+    },
+    {
+      "work": "Slack Web API",
+      "kind": "software",
+      "year": null,
+      "how": "Returns a next cursor with each portion of a long list."
+    },
+    {
+      "work": "Stripe API",
+      "kind": "software",
+      "year": null,
+      "how": "Continues a list after the identifier of a given object."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pagination - GraphQL",
+      "url": "https://graphql.org/learn/pagination/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cursor Pagination Profile - JSON:API",
+      "url": "https://jsonapi.org/profiles/ethanresnick/cursor-pagination/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

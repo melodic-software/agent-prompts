@@ -1,0 +1,50 @@
+{
+  "term": "Cubic Bézier curve",
+  "aka": ["Cubic Bezier"],
+  "meaning": "A smooth curved line between two end points, bent by two extra handles, one for each end, that the line leans toward but usually does not touch.",
+  "definition": "Bézier curve of degree three, defined by two endpoints and two intermediate control points.",
+  "phrases": [
+    "the curve leans toward two handles but never touches them",
+    "I want to bend a line with one handle at each end",
+    "what are the lines with two handles in the pen tool of drawing programs",
+    "one handle is not enough, i need an s-shaped road between two towns",
+    "those four numbers for custom button timing in css animations",
+    "i pull the left end's lever up and the right one's down and get an s",
+    "curve, two ends, two levers",
+    "like a rope held at both ends while two magnets tug at it"
+  ],
+  "examples": [
+    {
+      "work": "Scalable Vector Graphics",
+      "kind": "standard",
+      "year": 2001,
+      "how": "Its path data has a command for this curve."
+    },
+    {
+      "work": "Adobe Illustrator",
+      "kind": "software",
+      "year": null,
+      "how": "The pen tool draws segments with a handle at each end."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Curve objects can be shaped by points with two handles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bézier curve",
+      "url": "https://en.wikipedia.org/wiki/Cubic_B%C3%A9zier_curve",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3, Chapter 25: Rendering Vector Art on the GPU",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-iv-image-effects/chapter-25-rendering-vector-art-gpu",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

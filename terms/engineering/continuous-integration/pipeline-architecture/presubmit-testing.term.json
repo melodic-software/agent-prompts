@@ -1,0 +1,44 @@
+{
+  "term": "Presubmit testing",
+  "aka": ["presubmit", "pre-merge testing"],
+  "meaning": "Before my change may join everyone's shared code, automatic checks try it out and keep it out until they all pass.",
+  "definition": "Automated testing of a proposed change before merge, blocking it on failure.",
+  "phrases": [
+    "my change cannot go in until all the automatic checks are green",
+    "keep broken changes out of the code that everyone shares",
+    "the proposal page shows checks running before anyone can accept it",
+    "someone merged with failing tests again, the button should be locked until they pass",
+    "github merge button is grey because the required checks have not finished",
+    "yellow dots turn green one after the other, then i am allowed to merge",
+    "tests before merge required pull request",
+    "kids must pass the swim test before joining the others in the deep pool, for code"
+  ],
+  "examples": [
+    {
+      "work": "Software Engineering at Google",
+      "kind": "book",
+      "year": 2020,
+      "how": "Explains which tests belong before a change is submitted and why."
+    },
+    {
+      "work": "Prow",
+      "kind": "software",
+      "year": null,
+      "how": "Kubernetes' automation system has a job type that tests proposed changes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ProwJobs (Prow documentation)",
+      "url": "https://docs.prow.k8s.io/docs/jobs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Engineering at Google: Continuous Integration",
+      "url": "https://abseil.io/resources/swe-book/html/ch23.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

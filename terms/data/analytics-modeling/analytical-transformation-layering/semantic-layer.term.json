@@ -1,0 +1,50 @@
+{
+  "term": "Semantic layer",
+  "aka": ["Metrics layer", "Metrics store"],
+  "meaning": "A shared middle level between the stored data and all report tools, where each business number is set up once, so every tool gives the same answer.",
+  "definition": "Business representation of data defining shared metrics, joins and dimensions for all consuming tools.",
+  "phrases": [
+    "every dashboard tool calculates revenue differently, set it up once",
+    "let staff ask for sales by region without knowing the database",
+    "chatbot and spreadsheet should give the same profit figure",
+    "i fixed the profit formula in one dashboard and the other six are still wrong",
+    "in business objects i dragged friendly words like revenue and the tool found the data itself",
+    "i pick sales and region from a menu, and every report shows the same figure",
+    "one place for all business formulas",
+    "one recipe book for all our kitchens so the soup tastes alike, just with company numbers"
+  ],
+  "examples": [
+    {
+      "work": "dbt",
+      "kind": "software",
+      "year": null,
+      "how": "Teams serve shared metrics to several tools."
+    },
+    {
+      "work": "Looker",
+      "kind": "software",
+      "year": null,
+      "how": "Modelers describe business terms once for all reports."
+    },
+    {
+      "work": "Power BI",
+      "kind": "software",
+      "year": null,
+      "how": "Reports share a semantic model with common measures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dbt Semantic Layer - dbt Developer Hub",
+      "url": "https://docs.getdbt.com/docs/use-dbt-semantic-layer/dbt-sl",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Semantic layer - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Semantic_layer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

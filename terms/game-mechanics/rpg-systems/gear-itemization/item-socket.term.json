@@ -1,0 +1,57 @@
+{
+  "term": "Item socket",
+  "aka": ["socket", "gem socket", "gem slot"],
+  "meaning": "A weapon or piece of armor has an empty hole into which you put a jewel to give it an extra bonus.",
+  "definition": "Equipment slot accepting a gem, rune or similar insert that adds its effect.",
+  "phrases": [
+    "my sword has round holes, what do I put in them",
+    "let players place jewels into armor to choose its bonus",
+    "colored circles on gear that hold stones in Path of Exile",
+    "found a ruby but my helmet has nowhere to put it",
+    "diablo 2 larzuk punches a hole in my armor so i can stick a ruby in",
+    "there is an empty round spot on the picture of my shield",
+    "empty hole for jewel in weapon",
+    "a jeweler would call it the setting, what is it on a game sword"
+  ],
+  "examples": [
+    {
+      "work": "Path of Exile",
+      "kind": "game",
+      "year": 2013,
+      "how": "Gear holds skill gems in colored, sometimes linked, holes."
+    },
+    {
+      "work": "Diablo II",
+      "kind": "game",
+      "year": 2000,
+      "how": "Gems placed in gear add bonuses that depend on the item type."
+    },
+    {
+      "work": "Final Fantasy VII",
+      "kind": "game",
+      "year": 1997,
+      "how": "Weapons and armor have holes for Materia that grant abilities."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Item socket - PoE Wiki",
+      "url": "https://www.poewiki.net/wiki/Item_socket",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "www.tvtropes.org",
+      "url": "https://www.tvtropes.org/pmwiki/pmwiki.php/Main/SocketedEquipment",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "poe2wiki.net",
+      "url": "https://poe2wiki.net/wiki/Runes",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

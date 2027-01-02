@@ -1,0 +1,38 @@
+{
+  "term": "Relative luminance",
+  "aka": [],
+  "meaning": "A number from 0 for black to 1 for white that says how much light a color gives to the eye, with green counting most and blue least.",
+  "definition": "Luminance normalized so that the reference white is 1 or 100.",
+  "phrases": [
+    "pure blue seems so much darker than pure green at full strength",
+    "calculate how light a color is to check text is readable",
+    "the number behind the web accessibility contrast check",
+    "which of these two text colors passes, i need the 4.5 to 1 sum by hand",
+    "wcag page with 0.2126, 0.7152 and 0.0722, what is the result called",
+    "i type in a hex color and the checker shows 0.18, what is that",
+    "zero to one color lightness, contrast",
+    "how white is this pink on a scale where snow is one and coal is zero"
+  ],
+  "examples": [
+    {
+      "work": "Web Content Accessibility Guidelines 2.0",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Its contrast ratio is calculated from this value for text and background."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 1.4.3: Contrast (Minimum) - W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Relative luminance (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Relative_luminance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

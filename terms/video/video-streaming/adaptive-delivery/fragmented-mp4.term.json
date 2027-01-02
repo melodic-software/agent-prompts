@@ -1,0 +1,50 @@
+{
+  "term": "Fragmented MP4",
+  "aka": ["fMP4"],
+  "meaning": "A common movie file, rearranged into many small chunks that each carry their own index, so it can start playing or be added to before the whole file exists.",
+  "definition": "MP4 structured as successive fragments, each with its own movie fragment metadata and media data.",
+  "phrases": [
+    "browser will not play my video when I feed it in pieces",
+    "record so that a crash does not ruin the whole video file",
+    "what are the .m4s files that my streaming site downloads",
+    "power went out while recording and now the mp4 has no ending, how do i prevent that",
+    "obs offers a crash-proof kind of mp4 next to mkv",
+    "one init file first, then lots of little m4s",
+    "mp4 in pieces, moof mdat",
+    "a book where every chapter has its own table of contents, but it's a movie file"
+  ],
+  "examples": [
+    {
+      "work": "CMAF",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Builds its shared streaming segments on this file structure."
+    },
+    {
+      "work": "OBS Studio",
+      "kind": "software",
+      "year": null,
+      "how": "Can record in this form so that a crash spares the recording."
+    }
+  ],
+  "sources": [
+    {
+      "title": "C2PA Technical Specification",
+      "url": "https://spec.c2pa.org/specifications/specifications/2.1/specs/C2PA_Specification.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg formats documentation",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transcoding assets for Media Source Extensions - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Media_Source_Extensions_API/Transcoding_assets_for_MSE",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

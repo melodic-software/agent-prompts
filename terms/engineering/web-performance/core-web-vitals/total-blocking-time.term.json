@@ -1,0 +1,44 @@
+{
+  "term": "Total Blocking Time",
+  "aka": ["TBT"],
+  "meaning": "In a test run, the added-up milliseconds during loading in which the browser was too busy with code to answer clicks, counting only the excess of each long job.",
+  "definition": "Lab metric summing long tasks' time beyond 50 milliseconds between FCP and TTI.",
+  "phrases": [
+    "add up how long the page is frozen while loading",
+    "test score for how much code keeps the page from reacting",
+    "speed report says my homepage is busy for 900 milliseconds",
+    "my test score is red although the page appears fast, because scripts keep it busy",
+    "the number that makes up 30 percent of the lighthouse score",
+    "the test says for 1,200 ms i could not have clicked anything",
+    "sum of overlong jobs during load",
+    "count only the minutes each meeting ran over, then add them all up"
+  ],
+  "examples": [
+    {
+      "work": "Lighthouse",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it as a major part of the performance score."
+    },
+    {
+      "work": "PageSpeed Insights",
+      "kind": "website",
+      "year": null,
+      "how": "Lists it among the lab results of a tested page."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Total Blocking Time (TBT) - web.dev",
+      "url": "https://web.dev/articles/tbt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Total Blocking Time - Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/lighthouse/performance/lighthouse-total-blocking-time",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

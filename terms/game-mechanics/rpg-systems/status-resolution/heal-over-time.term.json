@@ -1,0 +1,44 @@
+{
+  "term": "Heal over time",
+  "aka": ["HoT", "healing over time"],
+  "meaning": "A spell does not mend an injured friend at once; it gives back a little every few seconds until it runs out.",
+  "definition": "Healing applied in repeated ticks over time rather than all at once.",
+  "phrases": [
+    "green numbers keep popping up on my friend long after the spell",
+    "I want a cure that works slowly in small portions",
+    "druid spell that keeps mending the tank while I do something else",
+    "my friend takes small hits all the time, i want something that tops him up steadily",
+    "in new vegas hardcore mode the stimpak works slowly instead of at once",
+    "plus 40, plus 40, plus 40 over her head, and i cast only once",
+    "slow cure every few seconds",
+    "like a drip in hospital rather than one big pill"
+  ],
+  "examples": [
+    {
+      "work": "Final Fantasy XIV",
+      "kind": "game",
+      "year": 2010,
+      "how": "Healers place spells that restore health in ticks."
+    },
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Druids keep spells such as Rejuvenation running on several allies."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Crowd control (video games)",
+      "url": "https://en.wikipedia.org/wiki/Crowd_control_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Heal over time - Warcraft Wiki",
+      "url": "https://warcraft.wiki.gg/wiki/Heal_over_time",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

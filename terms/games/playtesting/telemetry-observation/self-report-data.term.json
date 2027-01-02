@@ -1,0 +1,38 @@
+{
+  "term": "Self-report data",
+  "aka": ["self-reported data"],
+  "meaning": "Findings made only of what people say about themselves, such as how often they exercise, rather than what anyone measured or watched.",
+  "definition": "Data participants report about their own behavior, feelings or opinions, without independent measurement.",
+  "phrases": [
+    "people say they use it daily but the logs disagree",
+    "what do you call answers people give about their own habits",
+    "the doctor's form asks me how much I drink each week",
+    "all i have is what patients tell me about their sleep, nobody measured it",
+    "dr house never relies on what patients say about themselves, what is that kind of info called",
+    "i tick how many hours i sleep and how stressed i am, no one checks it",
+    "people's own answers, nothing measured",
+    "my watch counts steps, my buddy just tells me a number, what's the second kind"
+  ],
+  "examples": [
+    {
+      "work": "Kinsey",
+      "kind": "film",
+      "year": 2004,
+      "how": "Researchers build a large study on what people tell them about themselves."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Duration neglect",
+      "url": "https://en.wikipedia.org/wiki/Duration_neglect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "First Rule of Usability? Don't Listen to Users",
+      "url": "https://www.nngroup.com/articles/first-rule-of-usability-dont-listen-to-users/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

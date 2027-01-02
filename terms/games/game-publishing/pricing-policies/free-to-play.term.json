@@ -1,0 +1,56 @@
+{
+  "term": "Free-to-play",
+  "aka": ["F2P"],
+  "meaning": "The whole game costs nothing to download and start, and the company earns by selling optional things inside, such as outfits or faster progress.",
+  "definition": "Business model with no upfront price, monetized through in-app purchases or advertising.",
+  "phrases": [
+    "game costs nothing but keeps selling outfits",
+    "how can a game earn money without a price",
+    "how does Fortnite make money if nobody pays for it",
+    "my son installed it without paying and now there are forty charges for skins",
+    "genshin impact, i never paid a cent and still play the whole story",
+    "install button where the price should be, then a shop full of gems inside",
+    "zero price, earns through optional extras",
+    "why is the big game a present but the hat in it costs money"
+  ],
+  "examples": [
+    {
+      "work": "Genshin Impact",
+      "kind": "game",
+      "year": 2020,
+      "how": "Free to start, and sells chances to get characters."
+    },
+    {
+      "work": "Fortnite",
+      "kind": "game",
+      "year": 2017,
+      "how": "Its battle royale costs nothing, and the shop sells outfits."
+    },
+    {
+      "work": "League of Legends",
+      "kind": "game",
+      "year": 2009,
+      "how": "Free matches, with champions and looks for sale."
+    }
+  ],
+  "sources": [
+    {
+      "title": "wipo.int",
+      "url": "https://Wipo.Int/edocs/mdocs/enforcement/en/wipo_ace_15/wipo_ace_15_4.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/en/resources/game-economy-design-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Free-to-play",
+      "url": "https://en.wikipedia.org/wiki/Free-to-play",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

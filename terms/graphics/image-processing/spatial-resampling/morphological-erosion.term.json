@@ -1,0 +1,38 @@
+{
+  "term": "Morphological erosion",
+  "aka": ["Erosion", "Erode"],
+  "meaning": "A white shape loses a few dots all along its edge, so it gets thinner, small specks disappear and holes get bigger.",
+  "definition": "Morphological operation that shrinks bright regions by taking the minimum under the structuring element.",
+  "phrases": [
+    "pull my cut-out mask in by a pixel to lose the fringe",
+    "remove tiny white specks from a black-and-white picture",
+    "separate coins that barely touch by making them thinner",
+    "pasted figure has a thin white line around it, shave one pixel off everywhere",
+    "like contract selection in photoshop, but on a black and white picture",
+    "thin strokes vanished and the fat ones became slim",
+    "shrink white shape by pixels",
+    "licking a lollipop evenly from all sides until the small ones are gone"
+  ],
+  "examples": [
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "Provides it as a function named erode."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenCV: Morphological Transformations",
+      "url": "https://docs.opencv.org/4.x/d9/d61/tutorial_py_morphological_ops.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Erosion (morphology) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Erosion_(morphology)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

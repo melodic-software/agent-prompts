@@ -1,0 +1,38 @@
+{
+  "term": "Kolmogorov-Smirnov test",
+  "aka": ["KS test"],
+  "meaning": "I want to check whether two sets of numbers come from the same source by finding the largest gap between their running-total curves.",
+  "definition": "Nonparametric test comparing two distributions by the largest gap between their cumulative distribution functions.",
+  "phrases": [
+    "did the incoming numbers change compared with last month's",
+    "compare two whole sets of measurements, not just their averages",
+    "biggest vertical gap between two cumulative curves, is it just chance",
+    "are the waiting times of both clinics alike in every respect, not only on average",
+    "bank scorecards that report the widest gap between good and bad payers",
+    "two staircase curves climb from 0 to 1, where are they farthest apart",
+    "two samples, same source, biggest gap",
+    "two sacks of potatoes, every one weighed, do they come from the same field"
+  ],
+  "examples": [
+    {
+      "work": "SciPy",
+      "kind": "software",
+      "year": null,
+      "how": "Its statistics module offers the test for one or two samples."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kolmogorov-Smirnov Goodness-of-Fit Test",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35g.htm",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kolmogorov–Smirnov test",
+      "url": "https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Smirnov_test",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

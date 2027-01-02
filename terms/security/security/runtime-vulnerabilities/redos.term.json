@@ -1,0 +1,44 @@
+{
+  "term": "ReDoS",
+  "aka": ["regular expression denial of service"],
+  "meaning": "One short, specially made piece of text keeps a program's text-pattern check busy for minutes or longer, so the whole website stops answering.",
+  "definition": "Algorithmic complexity attack using input that triggers catastrophic backtracking in a regular expression.",
+  "phrases": [
+    "website freezes when somebody enters a long row of the same letter",
+    "make our email address check safe against text that takes forever",
+    "one bad text-matching rule took a huge web company offline",
+    "one user's long input keeps the processor at 100 percent in a regex",
+    "stack overflow was down in 2016 because of a post with twenty thousand spaces",
+    "i sent a long odd email address and the page kept spinning forever",
+    "nested plus signs regex endless time",
+    "the checker walks back to the start of the maze at each letter and never finishes"
+  ],
+  "examples": [
+    {
+      "work": "Cloudflare outage",
+      "kind": "event",
+      "year": 2019,
+      "how": "A new firewall pattern used up the processors, without any attacker."
+    },
+    {
+      "work": "Stack Overflow outage",
+      "kind": "event",
+      "year": 2016,
+      "how": "A post with very many spaces overloaded a trimming pattern."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ReDoS (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/ReDoS",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Regular expression Denial of Service - ReDoS (OWASP)",
+      "url": "https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

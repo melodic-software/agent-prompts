@@ -1,0 +1,38 @@
+{
+  "term": "Smoothstep",
+  "aka": [],
+  "meaning": "A ready-made rule with two limits: below the first it gives 0, above the second 1, and between them a soft S-shaped rise instead of a straight ramp.",
+  "definition": "Clamped cubic Hermite interpolation from 0 to 1 between two edges, with zero slope at both.",
+  "phrases": [
+    "soft edge between two limits instead of a hard cut in my shader",
+    "fade that starts slowly, speeds up and ends slowly, in one function",
+    "which function gives 0 below one value and 1 above another, softly",
+    "circle in my shader has jagged edges, they should fade over two pixels",
+    "built-in glsl function that half of shadertoy uses for soft circle borders",
+    "zero until here, one from there on, and a gentle slide in the middle",
+    "shader soft threshold with two edges",
+    "dimmer stays dark up to one mark, brightens gently, is full at the second"
+  ],
+  "examples": [
+    {
+      "work": "Shadertoy",
+      "kind": "website",
+      "year": null,
+      "how": "Shaders there often use it for soft edges and fades."
+    }
+  ],
+  "sources": [
+    {
+      "title": "smoothstep, OpenGL reference",
+      "url": "https://registry.khronos.org/OpenGL-Refpages/gl4/html/smoothstep.xhtml",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Smoothstep",
+      "url": "https://en.wikipedia.org/wiki/Smoothstep",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

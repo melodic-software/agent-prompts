@@ -1,0 +1,44 @@
+{
+  "term": "Greybox fuzzing",
+  "aka": ["gray-box fuzzing"],
+  "meaning": "Crash hunting with random inputs in the middle between blind and all-knowing: the tool gets only cheap hints from inside the running program, without analyzing its logic.",
+  "definition": "Fuzzing guided by lightweight instrumentation, such as code coverage, without program analysis.",
+  "phrases": [
+    "random crash testing with a little feedback from inside the program",
+    "something between blind random testing and full code analysis",
+    "how does AFL find crashes without understanding the code",
+    "blind junk finds nothing, clever analysis takes forever, is there a cheap way between",
+    "the afl screen counts new paths while it throws junk at my program",
+    "the tool keeps junk files that reached new code and changes those further",
+    "crash finder guided by code reached",
+    "hide and seek where somebody only calls warmer or colder, but for software crashes"
+  ],
+  "examples": [
+    {
+      "work": "American Fuzzy Lop (AFL)",
+      "kind": "software",
+      "year": null,
+      "how": "It steers random changes by light feedback from the program."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fuzzing, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fuzzing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Greybox Fuzzing - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/GreyboxFuzzer.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Structure-Aware Fuzzing with libFuzzer",
+      "url": "https://github.com/google/fuzzing/blob/master/docs/structure-aware-fuzzing.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Participating media",
+  "aka": [],
+  "meaning": "Anything you can see into that changes light on its way through, such as fog, smoke, dusty air or murky water, as opposed to clear air or a solid surface.",
+  "definition": "Media that absorb, scatter or emit light throughout their volume, such as fog and smoke.",
+  "phrases": [
+    "general word for fog, smoke and murky water that change light",
+    "want the air itself to dim and spread light, not only surfaces",
+    "the underwater view is crystal clear but should look murky",
+    "my renderer treats the space between the walls as empty, i want it to matter",
+    "the orange dust air in blade runner 2049, what do programmers call such stuff",
+    "between me and the wall is something that dims and brightens the light",
+    "see-through stuff smoke water rendering",
+    "one word for soup, steam and dirty bathwater when light goes through them"
+  ],
+  "examples": [
+    {
+      "work": "Physically Based Rendering, 4th edition",
+      "kind": "book",
+      "year": 2023,
+      "how": "Describes how to render smoke, clouds and other light-changing volumes."
+    },
+    {
+      "work": "Blade Runner 2049",
+      "kind": "film",
+      "year": 2017,
+      "how": "Thick orange haze swallows the ruined buildings of Las Vegas."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Volume Scattering Processes - Physically Based Rendering",
+      "url": "https://pbr-book.org/4ed/Volume_Scattering/Volume_Scattering_Processes",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Path tracing - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Path_tracing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Scalable and Production Ready Sky and Atmosphere Rendering Technique",
+      "url": "https://sebh.github.io/publications/egsr2020.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

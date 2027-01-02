@@ -1,0 +1,38 @@
+{
+  "term": "Replace temp with query",
+  "aka": [],
+  "meaning": "A long function stores a calculated value in a local variable just to use it later. I want a small function that works it out whenever asked, usable elsewhere too.",
+  "definition": "Refactoring that replaces a temporary variable holding a computed value with a call to a query function.",
+  "phrases": [
+    "turn a local variable into a small function that calculates it",
+    "too many local variables stop me from splitting this function",
+    "other methods need the base price this method stores locally",
+    "i compute the total at the top and three other functions calculate it again themselves",
+    "excel cell works out the total by formula, can a stored variable become that",
+    "i delete the variable and call a little function wherever it was used",
+    "function call instead of local variable",
+    "don't write the sum on a sticky note, ask the cashier each time, in code"
+  ],
+  "examples": [
+    {
+      "work": "Refactoring",
+      "kind": "book",
+      "year": 1999,
+      "how": "Catalog entry, also used in the opening worked example."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Replace Temp with Query",
+      "url": "https://refactoring.com/catalog/replaceTempWithQuery.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Extract Method - Refactoring.Guru",
+      "url": "https://refactoring.guru/extract-method",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

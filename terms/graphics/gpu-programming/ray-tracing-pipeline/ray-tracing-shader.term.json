@@ -1,0 +1,38 @@
+{
+  "term": "Ray tracing shader",
+  "aka": ["Ray tracing shader stage"],
+  "meaning": "The family of small graphics card programs that work when light is followed through a scene: one sends lines out, others answer a hit or a miss.",
+  "definition": "Shader belonging to a ray tracing pipeline stage, such as ray generation, intersection, hit or miss.",
+  "phrases": [
+    "which programs run when a traced light path hits something",
+    "what are raygen, closest-hit and miss programs called together",
+    "what code do I write for RTX reflections",
+    "what do i need to learn to write my own traced reflections for the card",
+    "the new kinds of programs that came with directx raytracing and the first rtx cards",
+    "there is one file for the camera, one for hits and one for the sky",
+    "gpu programs for traced light family",
+    "a play with several roles: one throws the light, one catches it, one speaks when nobody does"
+  ],
+  "examples": [
+    {
+      "work": "Quake II RTX",
+      "kind": "game",
+      "year": 2019,
+      "how": "Traces its light and reflections with these programs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vulkan Specification: Ray Tracing",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shader: Ray tracing shaders (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ray_tracing_shader",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

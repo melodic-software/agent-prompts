@@ -1,0 +1,44 @@
+{
+  "term": "Subagent",
+  "aka": [],
+  "meaning": "A main AI hands a side job to a helper AI that starts with an empty head, works on its own and reports back only the result.",
+  "definition": "Agent spawned by another for a delegated task, with its own context window, returning its result.",
+  "phrases": [
+    "main AI sends out a helper that returns only a short summary",
+    "keep long searches from filling up my main AI chat",
+    "coding assistant started several helpers to look through the project",
+    "my main chat gets cluttered when it reads fifty files, can someone else do that part",
+    "claude code sends off an explore task and later just gets a report back",
+    "my ai started another ai that knows nothing of what we talked about",
+    "ai delegates errand to second ai",
+    "the chef sends the kitchen boy to the cellar and only wants the wine, same with computers"
+  ],
+  "examples": [
+    {
+      "work": "Claude Code",
+      "kind": "software",
+      "year": null,
+      "how": "Can start helper agents with their own context for searches and side jobs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Effective context engineering for AI agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Agent teams (Claude Code documentation)",
+      "url": "https://code.claude.com/docs/en/agent-teams",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context engineering for agents (LangChain)",
+      "url": "https://blog.langchain.com/context-engineering-for-agents/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

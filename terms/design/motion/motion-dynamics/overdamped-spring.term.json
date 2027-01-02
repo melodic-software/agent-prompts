@@ -1,0 +1,31 @@
+{
+  "term": "Overdamped spring",
+  "aka": ["Overdamped"],
+  "meaning": "A moving thing creeps slowly into its final place and never swings past it, because too much braking makes it slower than necessary.",
+  "definition": "Spring with damping ratio above one, settling without overshoot and slower than critical damping.",
+  "phrases": [
+    "my sliding panel crawls into place and feels sluggish",
+    "settle without any bounce, slowly and heavily",
+    "door with a closer that creeps shut without swinging",
+    "my drawer takes forever over the last few pixels, like moving through honey",
+    "soft-close toilet lid that sinks down for ages without a bang",
+    "the box goes slower and slower and i wait until it finally sits",
+    "too much brake, no bounce, slow",
+    "car mechanic: this window feels like shock absorbers set far too hard"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "motion.dev",
+      "url": "https://motion.dev/docs/vue-transitions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Damping, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Damping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

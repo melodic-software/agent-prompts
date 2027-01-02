@@ -1,0 +1,38 @@
+{
+  "term": "Half-leading",
+  "aka": [],
+  "meaning": "The extra strip of empty space that browsers add above and below each row of words, split equally, so text never sits flush.",
+  "definition": "Half of CSS leading, added equally above and below text in a line box.",
+  "phrases": [
+    "why is there a gap above my heading even with zero margin",
+    "text in my button looks off although the padding is equal",
+    "designer's spacing never matches the browser, always a few pixels more",
+    "set 10 pixels of padding, measured 14 above the words, where do the others come from",
+    "browser inspector shows my text box taller than the letters, same amount on top and bottom",
+    "i colored the paragraph and there's a strip of color over the first line",
+    "css line height surplus above below",
+    "butter on both sides of the slice: why does every line get some up and down"
+  ],
+  "examples": [
+    {
+      "work": "Cascading Style Sheets, level 1",
+      "kind": "standard",
+      "year": 1996,
+      "how": "Describes how extra line space is divided above and below."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Inline Layout Module Level 3",
+      "url": "https://www.w3.org/TR/css-inline-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Leading - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Leading",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Micro-frontend",
+  "aka": [],
+  "meaning": "One website is cut into separate parts, such as search, product and checkout, each built and released by its own team, yet visitors see a single site.",
+  "definition": "Independently built and deployed frontend slice, composed with others into one application.",
+  "phrases": [
+    "several teams want to release their part of one website independently",
+    "split our huge web app so each team owns a piece",
+    "every small change to the checkout means releasing the whole website",
+    "forty developers in one frontend repo and we keep blocking each other's releases",
+    "spotify's old desktop player, where every panel was its own little web app",
+    "the shop looks like one site, but the basket is made by other people than the search",
+    "separate teams one website independent deploys",
+    "a mall where each shop is run by someone else but it all looks like one building"
+  ],
+  "examples": [
+    {
+      "work": "Building Micro-Frontends",
+      "kind": "book",
+      "year": 2021,
+      "how": "Luca Mezzalira's book explains how to split and combine them."
+    },
+    {
+      "work": "single-spa",
+      "kind": "software",
+      "year": null,
+      "how": "A framework that runs several separately built apps on one page."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Micro frontend, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Micro_frontend",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Micro Frontends, Martin Fowler",
+      "url": "https://martinfowler.com/articles/micro-frontends.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

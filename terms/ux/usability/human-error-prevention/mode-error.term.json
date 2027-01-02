@@ -1,0 +1,44 @@
+{
+  "term": "Mode error",
+  "aka": [],
+  "meaning": "Someone does the right thing for one state of a device, but it is in another state, so the same key or button does something unwanted.",
+  "definition": "Slip in which an action suited to one mode is performed in another, with unwanted results.",
+  "phrases": [
+    "I typed my password and caps lock was still on",
+    "stop people pressing a button that does something different right now",
+    "pilot entered a number but the autopilot took it as something else",
+    "staff weigh in grams while the scale is set to ounces",
+    "typed a note in vim and it deleted lines instead",
+    "i press the same button as yesterday but now it opens the radio instead of the map",
+    "right key, wrong setting active",
+    "grandpa zaps channels but the remote is still set for the dvd player"
+  ],
+  "examples": [
+    {
+      "work": "Air Inter Flight 148",
+      "kind": "event",
+      "year": 1992,
+      "how": "Investigators thought the crew probably set a descent angle in the descent-speed setting."
+    },
+    {
+      "work": "Vim",
+      "kind": "software",
+      "year": null,
+      "how": "Newcomers type text while the editor still reads keys as commands."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mode (user interface) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mode_(user_interface)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modes in User Interfaces: When They Help and When They Hurt Users (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/modes/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

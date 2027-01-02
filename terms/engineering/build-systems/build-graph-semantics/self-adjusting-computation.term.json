@@ -1,0 +1,44 @@
+{
+  "term": "Self-adjusting computation",
+  "aka": [],
+  "meaning": "After a small change to the input, an ordinary-looking program updates its earlier result by itself, redoing only the affected steps instead of starting over.",
+  "definition": "Computation that records data dependencies so input changes propagate incrementally to outputs.",
+  "phrases": [
+    "changing one number makes my program recalculate absolutely everything",
+    "want results to update automatically and redo only the affected steps",
+    "sorted list of a million items, one changes, avoid sorting again",
+    "one road changes on my map and the whole route calculation starts from zero",
+    "excel recalculates only the cells that depend on my change, i want that in normal code",
+    "i changed one number in the input and the new answer was there at once",
+    "redo only what the change touches",
+    "i am a baker: new icing, so only redo the icing and not the entire cake, for programs"
+  ],
+  "examples": [
+    {
+      "work": "Adaptive Functional Programming",
+      "kind": "paper",
+      "year": 2002,
+      "how": "Introduces change propagation over a recorded graph of dependencies."
+    },
+    {
+      "work": "Incremental",
+      "kind": "software",
+      "year": null,
+      "how": "Jane Street's OCaml library updates large calculations when their inputs change."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Build Systems à la Carte",
+      "url": "https://www.microsoft.com/en-us/research/uploads/prod/2018/03/build-systems.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introducing Incremental - Jane Street Blog",
+      "url": "https://blog.janestreet.com/introducing-incremental/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

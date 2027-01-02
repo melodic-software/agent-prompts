@@ -1,0 +1,50 @@
+{
+  "term": "Hierarchical task network",
+  "aka": ["HTN", "HTN planning"],
+  "meaning": "A character breaks a big job into smaller and smaller jobs, using recipes its designers wrote, until only simple steps remain to carry out.",
+  "definition": "Planning method that recursively decomposes compound tasks, via authored methods, into primitive tasks.",
+  "phrases": [
+    "character splits a large job into smaller jobs using written recipes",
+    "plan several steps ahead but keep designers in control of the order",
+    "robot machines in Horizon Zero Dawn decide their next moves how",
+    "i want 'defend the base' to fall apart into orders my designers approved",
+    "killzone 2 computer soldiers break their orders down into small steps, how",
+    "at the top it says 'make dinner', below that chop, below that get knife",
+    "recipe based planning for game characters",
+    "foreman here, 'build wall' becomes mix mortar and lay bricks, do robots plan that way"
+  ],
+  "examples": [
+    {
+      "work": "Horizon Zero Dawn",
+      "kind": "game",
+      "year": 2017,
+      "how": "Machines and their groups plan their behavior this way."
+    },
+    {
+      "work": "Transformers: Fall of Cybertron",
+      "kind": "game",
+      "year": 2012,
+      "how": "Enemy characters plan their actions this way."
+    },
+    {
+      "work": "Killzone 2",
+      "kind": "game",
+      "year": 2009,
+      "how": "Computer-controlled soldiers and squads plan their actions this way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hierarchical task network - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hierarchical_task_network",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exploring HTN Planners through Example - Game AI Pro",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter12_Exploring_HTN_Planners_through_Example.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Canonical URL",
+  "aka": [],
+  "meaning": "The same page can be reached under several web addresses, and its owner names one of them as the official one that search engines should list.",
+  "definition": "URL designated as representative among duplicate or near-duplicate pages.",
+  "phrases": [
+    "search engine lists the wrong version of my page's address",
+    "tell search engines which of several identical pages is the main one",
+    "shop product has five addresses depending on the category I came from",
+    "google shows the print version of my article instead of the normal one",
+    "medium setting that says the original of this story is on my own blog",
+    "same article opens with www, without www and with a question mark behind it",
+    "preferred address, identical pages, google",
+    "i have three nicknames but one name in my passport, can a web page have that"
+  ],
+  "examples": [
+    {
+      "work": "RFC 6596: The Canonical Link Relation",
+      "kind": "standard",
+      "year": 2012,
+      "how": "Defines how a page names its preferred address."
+    },
+    {
+      "work": "Google Search Console",
+      "kind": "software",
+      "year": null,
+      "how": "Reports which address Google chose to represent a page."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is URL canonicalization",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Canonical link element, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Canonical_URL",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Black-box monitoring",
+  "aka": ["blackbox monitoring"],
+  "meaning": "Watching a system only from the outside, as a user would see it, without any knowledge of what happens inside.",
+  "definition": "Monitoring of externally visible behavior, as users experience it, without access to system internals.",
+  "phrases": [
+    "all servers look healthy but customers say the site is down",
+    "check our service the way customers experience it, not its internals",
+    "watching a supplier's system when I cannot look inside it",
+    "our own dashboards say fine, i want a second opinion from out on the internet",
+    "google's sre book contrasts two kinds of watching, the one that sees only what visitors see",
+    "i only notice whether the page comes up, not what the machine is doing",
+    "outside view only, no server access",
+    "vet can't ask the cat, only watches how it behaves, same thing for servers"
+  ],
+  "examples": [
+    {
+      "work": "Site Reliability Engineering",
+      "kind": "book",
+      "year": 2016,
+      "how": "Defines it and contrasts it with monitoring from the inside."
+    },
+    {
+      "work": "Pingdom",
+      "kind": "website",
+      "year": null,
+      "how": "Checks from outside whether websites respond."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alerting | Prometheus",
+      "url": "https://prometheus.io/docs/practices/alerting/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monitoring Distributed Systems - Google SRE Book",
+      "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dora.dev",
+      "url": "https://dora.dev/capabilities/monitoring-and-observability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

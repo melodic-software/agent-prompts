@@ -1,0 +1,50 @@
+{
+  "term": "Variable-ratio schedule",
+  "aka": ["variable-ratio reinforcement", "VR schedule"],
+  "meaning": "Each try might pay off, but nobody knows how many it will take, so people keep trying quickly and find it hard to stop.",
+  "definition": "Reinforcement schedule delivering a reinforcer after an unpredictable number of responses varying around an average.",
+  "phrases": [
+    "cannot stop pulling the lever, the next one could win",
+    "how to make players repeat an action many times",
+    "killing the same monster again for a rare item",
+    "i keep buying one more pack of cards, the shiny one must come soon",
+    "hunting a shiny pokemon, could be the next one or take thousands of encounters",
+    "i scratch ticket after ticket and cannot put the coin down",
+    "random number of tries pays off",
+    "i sell door to door, any bell could be the sale, so i ring faster"
+  ],
+  "examples": [
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Rare items drop by chance, so players repeat the same fights."
+    },
+    {
+      "work": "Diablo",
+      "kind": "game",
+      "year": 1996,
+      "how": "Any defeated monster may drop something valuable."
+    },
+    {
+      "work": "Slot machine",
+      "kind": "device",
+      "year": null,
+      "how": "Any play can win, and nobody knows which one will."
+    }
+  ],
+  "sources": [
+    {
+      "title": "6.3 Operant Conditioning - OpenStax Psychology 2e",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Positive reinforcement - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Positive_reinforcement",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

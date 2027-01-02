@@ -1,0 +1,38 @@
+{
+  "term": "Retrospective prime directive",
+  "aka": ["prime directive"],
+  "meaning": "Words read aloud before the team looks back, to prevent blame: whatever we find, everybody did their best with what they knew and had at the time.",
+  "definition": "Norman Kerth's blameless premise for retrospectives: everyone did their best, given what they knew.",
+  "phrases": [
+    "text to read at the start so the meeting does not turn into blame",
+    "statement that everyone did the best job they could",
+    "our look-back meetings end in finger-pointing, what can I say first",
+    "junior fears being blamed for the outage in tomorrow's look-back, what do i read out",
+    "norm kerth's paragraph that we truly believe everyone did their best",
+    "the host shows the same kind paragraph on a slide every two weeks",
+    "no blame opening statement for meetings",
+    "named like the star trek rule about not interfering, but for team meetings"
+  ],
+  "examples": [
+    {
+      "work": "Project Retrospectives: A Handbook for Team Reviews",
+      "kind": "book",
+      "year": 2001,
+      "how": "Norman Kerth's book introduced the statement."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PrimingPrimeDirective",
+      "url": "https://martinfowler.com/bliki/PrimingPrimeDirective.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Prime Directive",
+      "url": "https://retrospectivewiki.org/index.php?title=The_Prime_Directive",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

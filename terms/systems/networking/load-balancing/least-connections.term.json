@@ -1,0 +1,44 @@
+{
+  "term": "Least connections",
+  "aka": ["least-connections load balancing", "least-connection scheduling"],
+  "meaning": "Each new visitor is sent to whichever server is serving the fewest people at that moment, like joining the shortest checkout line.",
+  "definition": "Load-balancing algorithm that sends each new connection to the server with the fewest active connections.",
+  "phrases": [
+    "send new visitors to the server with the fewest open sessions",
+    "some servers are stuck with long sessions while others are idle",
+    "spread long-lived chat sessions evenly over machines",
+    "downloads last from one second to an hour, so handing them out by turns goes wrong",
+    "haproxy manual recommends this for long sql sessions instead of taking turns",
+    "new people always land on the machine that currently has the shortest list of open users",
+    "fewest active users gets next",
+    "hairdresser: next customer goes to the chair with nobody waiting behind it, for servers"
+  ],
+  "examples": [
+    {
+      "work": "HAProxy",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it under the name leastconn."
+    },
+    {
+      "work": "NGINX",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as one of its balancing methods."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HTTP Load Balancing, NGINX documentation",
+      "url": "https://docs.nginx.com/nginx/admin-guide/load-balancer/http-load-balancer/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Load balancing (computing)",
+      "url": "https://en.wikipedia.org/wiki/Load_balancing_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

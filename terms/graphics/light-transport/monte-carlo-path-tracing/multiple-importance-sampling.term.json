@@ -1,0 +1,50 @@
+{
+  "term": "Multiple importance sampling",
+  "aka": ["MIS"],
+  "meaning": "Making a cleaner picture by choosing random light rays in several ways, some toward lamps, some along the shine, and blending them so each counts where it works best.",
+  "definition": "Technique weighting samples from several sampling strategies to reduce variance.",
+  "phrases": [
+    "grain in shiny reflections of big lamps but not on matte walls",
+    "combine aiming rays at lamps with following the reflection",
+    "test picture of lamps reflected in plates from mirror-like to rough",
+    "aiming at lamps works for matte stuff, following the shine for mirrors, i want both",
+    "blender lamp checkbox that helps with big lamps on glossy floors",
+    "one try is grainy on the left, the other on the right, mixed together it is clean",
+    "blend two ray choosing strategies",
+    "two witnesses, one sees well up close and one far away, trust each where he is good"
+  ],
+  "examples": [
+    {
+      "work": "Physically Based Rendering",
+      "kind": "book",
+      "year": 2004,
+      "how": "Uses it for direct light and full light paths."
+    },
+    {
+      "work": "Optimally Combining Sampling Techniques for Monte Carlo Rendering",
+      "kind": "paper",
+      "year": 1995,
+      "how": "Veach and Guibas introduced the method here."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "The Cycles renderer uses it for lamps and glossy surfaces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Improving Efficiency - Physically Based Rendering, 4th edition",
+      "url": "https://www.pbr-book.org/4ed/Monte_Carlo_Integration/Improving_Efficiency",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Path tracing - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Path_tracing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

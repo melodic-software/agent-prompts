@@ -1,0 +1,38 @@
+{
+  "term": "Satellite table",
+  "aka": ["Data Vault satellite", "Satellite"],
+  "meaning": "For each customer number, a separate history list keeps the describing details, such as name and address, and adds a dated row whenever something changes.",
+  "definition": "Data Vault table holding a hub's or link's descriptive attributes with full load-dated history.",
+  "phrases": [
+    "keep name and address history apart from the customer number itself",
+    "add a dated row whenever a source sends changed details",
+    "two systems send different customer details, keep both histories",
+    "the id never changes but the name and phone do, where do i put the changing stuff",
+    "behind a wikipedia title the dated versions pile up, want that beside each customer id",
+    "i see the customer number in one list and all dated descriptions in another one",
+    "dated descriptions separate from key",
+    "patient number on the folder, and dated sheets with the changing details clipped behind it"
+  ],
+  "examples": [
+    {
+      "work": "Building a Scalable Data Warehouse with Data Vault 2.0",
+      "kind": "book",
+      "year": 2015,
+      "how": "Describes it as one of the three basic table types."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Point In Time tables - AutomateDV documentation",
+      "url": "https://automate-dv.readthedocs.io/en/latest/tutorial/tut_point_in_time/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data vault modeling - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Data_vault_modeling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

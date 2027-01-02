@@ -1,0 +1,50 @@
+{
+  "term": "Descriptor set",
+  "aka": ["bind group", "descriptor table"],
+  "meaning": "A bundle of references to the actual pictures, samplers and number blocks that a graphics program needs, prepared in advance and attached with one command.",
+  "definition": "Group of descriptors, each locating a resource and how to access it, bound to a pipeline together.",
+  "phrases": [
+    "switch all pictures and settings of a material with a single command",
+    "connect my texture and my numbers to the shader in Vulkan",
+    "attaching resources one at a time before each draw is slow",
+    "i want to hand the shader all of one material's pictures and numbers in a single go",
+    "vulkan tutorial step where the shader finally gets to see the statue picture",
+    "i fill in slot 0 with camera numbers, slot 1 with the picture, then attach it",
+    "vulkan resources bundle slots material",
+    "like a packed tool tray: the nurse hands over one tray, not each instrument"
+  ],
+  "examples": [
+    {
+      "work": "Vulkan",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Shaders reach their resources by set and binding number."
+    },
+    {
+      "work": "WebGPU",
+      "kind": "software",
+      "year": null,
+      "how": "The same idea is called a bind group."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vulkan Specification: Resource Descriptors",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/descriptorsets.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU",
+      "url": "https://www.w3.org/TR/webgpu/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The OpenGL Shading Language 4.60 Specification",
+      "url": "https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

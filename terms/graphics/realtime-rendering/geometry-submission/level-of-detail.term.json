@@ -1,0 +1,50 @@
+{
+  "term": "Level of detail",
+  "aka": ["LOD"],
+  "meaning": "Things far from the viewer should be drawn with simpler shapes, because nobody can see the fine parts from there; near things keep everything.",
+  "definition": "Reducing geometric or shading complexity for objects that are distant, small on screen or unimportant.",
+  "phrases": [
+    "character gets coarser as it walks away from the camera",
+    "use simpler models for things that are far away",
+    "distant mountains and houses in an open-world game look rough",
+    "a statue with a million triangles is tiny on screen, what a waste",
+    "buildings in gta san andreas swap from crude to fine as i drive up",
+    "when i walk up to the house, window frames suddenly appear",
+    "swap simpler mesh by distance",
+    "painter: faces in front get eyelashes, people at the back just a dab"
+  ],
+  "examples": [
+    {
+      "work": "Grand Theft Auto V",
+      "kind": "game",
+      "year": 2013,
+      "how": "Distant buildings are simple models that gain detail as you approach."
+    },
+    {
+      "work": "Spyro the Dragon",
+      "kind": "game",
+      "year": 1998,
+      "how": "Distant landscape is drawn in simple, untextured versions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cg.tuwien.ac.at",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2013/JAHRMANN-2013-IGR/JAHRMANN-2013-IGR-paper.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Level of detail (computer graphics), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Level_of_detail_(computer_graphics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "VoxelSpace: Terrain rendering algorithm",
+      "url": "https://github.com/s-macke/VoxelSpace",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Visibilitychange",
+  "aka": ["visibilitychange event"],
+  "meaning": "The signal a page receives when someone switches to another tab, minimizes the window or comes back, so it can pause or save.",
+  "definition": "Event fired when a document becomes hidden or visible, such as on tab switching.",
+  "phrases": [
+    "pause the video when someone switches to another tab",
+    "best moment to save data before a phone user leaves",
+    "browser game should stop when the tab goes to the background",
+    "my online quiz should notice when a student goes to another tab",
+    "page title changes to come back, we miss you, when i look at another tab",
+    "i locked my phone and the web stopwatch went on, it should stop",
+    "javascript detect tab hidden or shown",
+    "teacher steps out and the lesson pauses until she is back, for a web page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Page Lifecycle API",
+      "url": "https://developer.chrome.com/docs/web-platform/page-lifecycle-api",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Document: visibilitychange event",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Document/visibilitychange_event",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

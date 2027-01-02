@@ -1,0 +1,51 @@
+{
+  "term": "Lock-on targeting",
+  "aka": ["Lock-on", "target lock", "Z-targeting"],
+  "meaning": "Press a button and your view and your hero stay turned toward one chosen enemy while you circle around it.",
+  "definition": "Targeting mode keeping camera and character facing fixed on one enemy until released or switched.",
+  "phrases": [
+    "I want the camera to stay on one enemy while I circle it",
+    "I keep losing sight of the boss when it jumps around",
+    "button that makes Link always face the same monster",
+    "camera spins everywhere and i end up swinging at thin air with my back to him",
+    "clicking the right stick in dark souls puts a white dot on the enemy",
+    "a little dot sticks on the boss and the picture always follows him",
+    "camera stays fixed on one enemy",
+    "like a sunflower, my hero keeps his face turned to the same guy"
+  ],
+  "examples": [
+    {
+      "work": "Elden Ring",
+      "kind": "game",
+      "year": 2022,
+      "how": "The camera holds on one foe while the player circles."
+    },
+    {
+      "work": "Kingdom Hearts",
+      "kind": "game",
+      "year": 2002,
+      "how": "The hero can keep one enemy targeted during fast fights."
+    },
+    {
+      "work": "The Legend of Zelda: Ocarina of Time",
+      "kind": "game",
+      "year": 1998,
+      "how": "Z-targeting made this way of fighting in 3D famous."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dl.digra.org",
+      "url": "https://dl.digra.org/index.php/dl/article/download/2805/2789/2848",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Legend of Zelda: Ocarina of Time (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

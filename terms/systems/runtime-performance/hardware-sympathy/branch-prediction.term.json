@@ -1,0 +1,44 @@
+{
+  "term": "Branch prediction",
+  "aka": [],
+  "meaning": "The processor guesses from past behavior which way an if will go, and works ahead on that path before the answer is known.",
+  "definition": "Processor speculation that guesses a branch's outcome before it resolves, keeping the pipeline full.",
+  "phrases": [
+    "how does a chip keep working before it knows an if's result",
+    "why are regular patterns of decisions faster than random ones",
+    "read about a processor security hole caused by guessing ahead",
+    "does the chip learn which way my if usually goes",
+    "the guessing part inside intel chips that spectre tricked",
+    "true true true true false, and the processor had got used to the trues",
+    "cpu guesses if outcome ahead",
+    "my dog runs to the door because it's usually walk time, do processors do that"
+  ],
+  "examples": [
+    {
+      "work": "Spectre Attacks: Exploiting Speculative Execution",
+      "kind": "paper",
+      "year": 2018,
+      "how": "Shows how trained guesses of the processor can leak secrets."
+    },
+    {
+      "work": "Computer Architecture: A Quantitative Approach",
+      "kind": "book",
+      "year": 1990,
+      "how": "Covers the hardware schemes that guess the next path."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Branch predictor",
+      "url": "https://en.wikipedia.org/wiki/Branch_predictor",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data Locality, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/data-locality.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Adaptive trace sampling",
+  "aka": ["adaptive sampling"],
+  "meaning": "The share of requests whose full journey gets recorded goes up and down by itself: rare kinds are kept more often, very busy kinds less often.",
+  "definition": "Trace sampling that automatically adjusts sampling rates to traffic and a target volume.",
+  "phrases": [
+    "recordings of rare requests are missing because busy ones crowd them out",
+    "automatically record fewer request journeys when traffic gets heavy",
+    "setting the recording share by hand for every service in Jaeger",
+    "health checks fill our trace storage while the weekly payment job never shows up",
+    "application insights drops some of my requests by itself when the site is busy",
+    "yesterday it kept every request, today under load only one in fifty",
+    "automatic recording rate per endpoint",
+    "birdwatcher: photograph every rare bird, but only each hundredth pigeon, adjusting as i go"
+  ],
+  "examples": [
+    {
+      "work": "AWS X-Ray",
+      "kind": "software",
+      "year": null,
+      "how": "Offers sampling that raises its rate for a while when anomalies appear."
+    },
+    {
+      "work": "Jaeger",
+      "kind": "software",
+      "year": null,
+      "how": "Can recalculate sampling odds per service and operation from observed traffic."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sampling (Jaeger documentation)",
+      "url": "https://www.jaegertracing.io/docs/1.60/sampling/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/previous-versions/azure/azure-monitor/app/sampling-classic-api",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

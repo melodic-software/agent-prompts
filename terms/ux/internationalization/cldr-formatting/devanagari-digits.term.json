@@ -1,0 +1,44 @@
+{
+  "term": "Devanagari digits",
+  "aka": ["Devanagari numerals"],
+  "meaning": "Number shapes used with Hindi, Marathi and Nepali writing, with their own signs for zero to nine instead of 0 to 9.",
+  "definition": "Digits ०१२३४५६७८९ of the Devanagari script, used for Hindi, Marathi and Nepali.",
+  "phrases": [
+    "what are the number signs on Nepali license plates",
+    "show page numbers in the number shapes of Marathi readers",
+    "form rejects numbers typed on a Hindi keyboard",
+    "our calendar for readers in kathmandu needs the local number signs",
+    "indian 500 rupee notes show the value a second time in strange signs",
+    "in my hindi book the sign for one looks like our nine",
+    "hindi marathi nepali number signs",
+    "i build clocks and a customer wants the dial as in indian schoolbooks"
+  ],
+  "examples": [
+    {
+      "work": "The Unicode Standard",
+      "kind": "standard",
+      "year": 1991,
+      "how": "Encodes these ten digits in the Devanagari block"
+    },
+    {
+      "work": "Nepali Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Writes numbers in articles with these digits"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Language Tags and Locale Identifiers for the World Wide Web",
+      "url": "https://www.w3.org/TR/ltli/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Devanagari numerals",
+      "url": "https://en.wikipedia.org/wiki/Devanagari_numerals",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

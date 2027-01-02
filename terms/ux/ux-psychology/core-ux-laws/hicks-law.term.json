@@ -1,0 +1,44 @@
+{
+  "term": "Hick's law",
+  "aka": ["Hick–Hyman law"],
+  "meaning": "The more equally likely options people face, the longer they take to pick one, though each added option adds less time than the last.",
+  "definition": "Model of choice reaction time rising logarithmically with the number of equally probable alternatives.",
+  "phrases": [
+    "long menu makes me freeze before I pick anything",
+    "want faster decisions by offering fewer buttons at once",
+    "television remote with fifty buttons takes me ages to use",
+    "our till screen shows 30 buttons, staff need forever for each order",
+    "the cheesecake factory menu is a book, ordering takes me three times as long as elsewhere",
+    "with two doors i choose at once, with eight doors i stand there for a while",
+    "more options, longer decision time",
+    "my goalie reacts slower when the striker could shoot into any of four corners, not just two"
+  ],
+  "examples": [
+    {
+      "work": "Laws of UX",
+      "kind": "book",
+      "year": 2020,
+      "how": "Explains why interfaces should limit choices when a quick response matters."
+    },
+    {
+      "work": "On the Rate of Gain of Information",
+      "kind": "paper",
+      "year": 1952,
+      "how": "Measured how reaction time grew with the number of possible lamps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hick's law",
+      "url": "https://en.wikipedia.org/wiki/Hick's_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hick's Law",
+      "url": "https://lawsofux.com/hicks-law/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

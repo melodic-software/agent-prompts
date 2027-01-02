@@ -1,0 +1,44 @@
+{
+  "term": "AABB",
+  "aka": ["axis-aligned bounding box"],
+  "meaning": "The upright, unturned box a game wraps around an object to check quickly for touching; when the object tilts, the box grows instead of tilting with it.",
+  "definition": "Smallest box aligned to the world axes that encloses an object; it never rotates with the object.",
+  "phrases": [
+    "why does the box around my object get bigger when I rotate it",
+    "cheapest box shape to check whether two things overlap",
+    "upright box around each mob in a block-building game",
+    "my first platformer has nothing tilted in it, simplest way to check for bumping",
+    "minecraft f3 and b shows white outlines around mobs that never turn with them",
+    "compare left, right, top and bottom of both frames to see whether they overlap",
+    "unrotated box min and max corner",
+    "smallest carton for a tilted vase, its sides always parallel to the shelf"
+  ],
+  "examples": [
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "Players, mobs and blocks touch each other as upright boxes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Character Controllers (NVIDIA PhysX documentation)",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.1.0/docs/CharacterControllers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Minimum bounding box",
+      "url": "https://en.wikipedia.org/wiki/Axis-aligned_bounding_box",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mouse Picking with Ray Casting",
+      "url": "https://antongerdelan.net/opengl/raycasting.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

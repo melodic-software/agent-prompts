@@ -1,0 +1,44 @@
+{
+  "term": "Hard navigation",
+  "aka": ["Cross-document navigation"],
+  "meaning": "Following a link makes the browser throw the old page away and load a completely new one from the address, rather than just exchanging the content.",
+  "definition": "Navigation in which the browser loads a new document, unlike a soft navigation.",
+  "phrases": [
+    "clicking a link reloads everything instead of only changing the content",
+    "difference between a full page load and an in-app page change",
+    "my music player stops whenever I go to another page",
+    "my half-filled form is gone because a menu link reloaded the entire app",
+    "wikipedia fetches everything fresh per link, gmail doesn't, what's the wikipedia way called",
+    "screen goes white and the circle in the tab spins with every link",
+    "link causes complete page reload",
+    "they tear down the whole stage for every scene, on websites"
+  ],
+  "examples": [
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Following a link between articles normally loads a new document."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Measuring soft navigations - Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/web-platform/soft-navigations-experiment",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parallel Routes, Next.js",
+      "url": "https://nextjs.org/docs/app/api-reference/file-conventions/parallel-routes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "View Transition API, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

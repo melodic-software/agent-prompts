@@ -1,0 +1,50 @@
+{
+  "term": "Physical light units",
+  "aka": ["photometric light units", "Photometric units"],
+  "meaning": "Setting virtual lamps and sun with the same real-world measures found on bulb boxes and light meters, instead of made-up strength numbers that only fit one scene.",
+  "definition": "Real-world photometric units, such as lumens, candelas, lux and nits, for specifying light intensity.",
+  "phrases": [
+    "what brightness number should my virtual sun have compared with a bulb",
+    "use values from a real light meter in my 3D scene",
+    "picture went completely white after I entered real sun values",
+    "my lamps look right in one scene and absurd in the next, the numbers mean nothing",
+    "unity's high-end mode wants about 100000 for the sun and 800 for a bulb",
+    "i type the number from the bulb box and the room looks right with normal camera settings",
+    "lux lumen candela in 3d engine",
+    "can i set your computer lamps like my real studio ones, with my meter"
+  ],
+  "examples": [
+    {
+      "work": "Moving Frostbite to Physically Based Rendering",
+      "kind": "paper",
+      "year": 2014,
+      "how": "Explains why and how a game engine adopted real light measures."
+    },
+    {
+      "work": "Godot",
+      "kind": "software",
+      "year": null,
+      "how": "Offers real measures for lights and camera as a project option."
+    },
+    {
+      "work": "Unity High Definition Render Pipeline",
+      "kind": "software",
+      "year": null,
+      "how": "Lights are set in lumens, candela, lux or nits."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physical light and camera units - Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/physical_light_and_camera_units.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physical Light Units - Unity HDRP",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Physical-Light-Units.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

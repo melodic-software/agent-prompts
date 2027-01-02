@@ -1,0 +1,44 @@
+{
+  "term": "Path-based gesture",
+  "aka": [],
+  "meaning": "A finger movement where the route or direction matters, not just start and end, such as swiping to the side or drawing a shape, which shaky hands find hard.",
+  "definition": "Pointer gesture whose result depends on the path or direction travelled, such as a swipe.",
+  "phrases": [
+    "swiping sideways is the only way to see the next photo",
+    "my hand shakes and I cannot draw the unlock shape",
+    "offer arrow buttons instead of a swipe",
+    "my patient can tap but loses the line halfway when he has to slide",
+    "gliding over the letters to write a word on gboard, what kind of touch is that",
+    "i drag my finger along a line and if i drift off it doesn't count",
+    "finger must follow certain line",
+    "like icing a name on a cake in one go, my hand can't, the app insists"
+  ],
+  "examples": [
+    {
+      "work": "Android",
+      "kind": "software",
+      "year": null,
+      "how": "A pattern drawn across dots can unlock the screen."
+    },
+    {
+      "work": "Gboard",
+      "kind": "software",
+      "year": null,
+      "how": "Sliding a finger from letter to letter types a word."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.5.1: Pointer Gestures - W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/pointer-gestures",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Xbox Accessibility Guideline 107: Input",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/107",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

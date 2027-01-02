@@ -1,0 +1,44 @@
+{
+  "term": "Separating axis theorem",
+  "aka": ["SAT", "separating axis test"],
+  "meaning": "Checking whether two box-like or many-sided shapes touch: if you can find one direction in which their shadows do not overlap, there is a gap between them.",
+  "definition": "Theorem that two convex shapes are disjoint exactly when their projections onto some axis do not overlap.",
+  "phrases": [
+    "how to tell if two rotated rectangles overlap",
+    "need the push direction when two tilted boxes collide",
+    "comparing the shadows of two polygons along each edge direction",
+    "my spaceships are slanted rectangles and the plain box check says hit when there is air",
+    "the collision tutorial by the makers of the ninja game n, with projected shapes",
+    "shine a lamp from each side, if there is light between, they do not touch",
+    "project polygons look for gap",
+    "can i push a sheet of cardboard between the two crates, then they are not touching"
+  ],
+  "examples": [
+    {
+      "work": "Box2D",
+      "kind": "software",
+      "year": null,
+      "how": "This physics engine tests polygons against each other with it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SAT (Separating Axis Theorem)",
+      "url": "https://dyn4j.org/2010/01/sat/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Box2D: Ghost Collisions",
+      "url": "https://box2d.org/posts/2020/06/ghost-collisions/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hyperplane separation theorem (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Separating_axis_theorem",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

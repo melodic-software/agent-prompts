@@ -1,0 +1,50 @@
+{
+  "term": "stale-while-revalidate",
+  "aka": ["SWR"],
+  "meaning": "The saved, slightly old version appears instantly, while a newer one is fetched quietly in the background for the next time.",
+  "definition": "Cache-Control extension letting caches serve a stale response while revalidating it in the background.",
+  "phrases": [
+    "show old content right away and update it behind the scenes",
+    "page appears instantly, then the numbers change a moment later",
+    "dashboard shows a spinner each time although it has earlier data",
+    "users hate waiting, give them whatever we have and get the fresh one meanwhile",
+    "react data library from vercel with the three letters, shows old stuff first then reloads",
+    "first i see the old number, and on my next visit it is right",
+    "instant old page, refresh in background",
+    "waiter brings yesterday's soup at once while the new pot is already cooking"
+  ],
+  "examples": [
+    {
+      "work": "RFC 5861: HTTP Cache-Control Extensions for Stale Content",
+      "kind": "standard",
+      "year": 2010,
+      "how": "Defines the directive."
+    },
+    {
+      "work": "SWR",
+      "kind": "software",
+      "year": null,
+      "how": "This React library for data fetching is named after the pattern."
+    },
+    {
+      "work": "TanStack Query",
+      "kind": "software",
+      "year": null,
+      "how": "Shows cached data while it refetches in the background."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 5861: HTTP Cache-Control Extensions for Stale Content",
+      "url": "https://www.rfc-editor.org/rfc/rfc5861.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keeping things fresh with stale-while-revalidate, web.dev",
+      "url": "https://web.dev/articles/stale-while-revalidate",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

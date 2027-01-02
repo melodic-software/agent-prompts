@@ -1,0 +1,50 @@
+{
+  "term": "Limited inventory",
+  "aka": ["inventory limit"],
+  "meaning": "I can only carry a few things, so whenever I find something useful, I must decide what to leave behind or put in storage.",
+  "definition": "Inventory design capping how much a character can carry, forcing choices about each pickup.",
+  "phrases": [
+    "bag is full and I have to leave good stuff behind",
+    "make players choose which few items to take along",
+    "scary mansion game where I keep running back to the storage box",
+    "how do i make players think hard about what they take into the cave",
+    "resident evil, chris has six spaces, do i take herbs or bullets",
+    "it says i can't carry any more and the key stays on the floor",
+    "few bag spaces tough choices",
+    "hiker here: packing a tiny rucksack where every piece counts, but in a game"
+  ],
+  "examples": [
+    {
+      "work": "Resident Evil 4",
+      "kind": "game",
+      "year": 2005,
+      "how": "Weapons and supplies must physically fit in a briefcase."
+    },
+    {
+      "work": "Darkest Dungeon",
+      "kind": "game",
+      "year": 2015,
+      "how": "Torches, food and treasure compete for the same few spaces."
+    },
+    {
+      "work": "Resident Evil",
+      "kind": "game",
+      "year": 1996,
+      "how": "A few item spaces force trips to storage boxes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1908.03591",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Survival horror",
+      "url": "https://en.wikipedia.org/wiki/Survival_horror",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

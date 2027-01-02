@@ -1,0 +1,44 @@
+{
+  "term": "Rec. 2100",
+  "aka": ["BT.2100", "ITU-R BT.2100"],
+  "meaning": "The international rules for television with very bright highlights and deep shadows, which allow two ways of turning brightness into numbers.",
+  "definition": "ITU-R recommendation for HDR television, specifying PQ and HLG transfer functions with Rec. 2020 primaries.",
+  "phrases": [
+    "bright video looks gray and flat on a TV that reads it wrongly",
+    "official standard for broadcasting pictures with much brighter highlights",
+    "sports broadcast in 4K with sun glints that really shine",
+    "our station wants to switch to brighter pictures, which document do the engineers need",
+    "davinci resolve menu entry followed by either st2084 or hlg, which document is it",
+    "the paper allows two curves, one fixed in nits and one that adapts",
+    "itu document extra bright television",
+    "2020 is for colors, and what is the newer one that covers brightness too"
+  ],
+  "examples": [
+    {
+      "work": "ITU-R Recommendation BT.2100",
+      "kind": "standard",
+      "year": 2016,
+      "how": "The document that defines it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Timed Text Markup Language 2 - W3C",
+      "url": "https://www.w3.org/TR/ttml2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rec. 2100 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rec._2100",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

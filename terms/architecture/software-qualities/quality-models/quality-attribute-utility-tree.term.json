@@ -1,0 +1,44 @@
+{
+  "term": "Quality attribute utility tree",
+  "aka": ["Utility tree"],
+  "meaning": "A branching chart that splits \"good system\" into goals like speed or security, then into concrete situations, each ranked by importance and by how hard it is.",
+  "definition": "ATAM tree refining overall utility into quality attributes and quality attribute scenarios, ranked by importance and difficulty.",
+  "phrases": [
+    "how do we rank which qualities of our system matter most",
+    "chart that breaks \"good\" down into testable situations with high, medium, low",
+    "architecture review workshop where we voted on importance and difficulty",
+    "everybody says their goal comes first, we need one picture with ranks for the architecture",
+    "step five of that carnegie mellon architecture evaluation, with h and m pairs on the leaves",
+    "i start with the word good on the left and it forks into speed, safety, then examples",
+    "goals branch into ranked concrete examples",
+    "a family tree, but of what we want from the system, marked urgent and tricky"
+  ],
+  "examples": [
+    {
+      "work": "Evaluating Software Architectures",
+      "kind": "book",
+      "year": 2001,
+      "how": "Uses the tree as a step of its architecture evaluation method."
+    },
+    {
+      "work": "Software Architecture in Practice",
+      "kind": "book",
+      "year": 1998,
+      "how": "Shows the tree as a way to gather and rank key requirements."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arc42 documentation, section 10: Quality requirements",
+      "url": "https://docs.arc42.org/section-10/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecture tradeoff analysis method (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Architecture_tradeoff_analysis_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

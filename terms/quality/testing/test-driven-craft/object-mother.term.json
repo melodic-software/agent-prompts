@@ -1,0 +1,31 @@
+{
+  "term": "Object Mother",
+  "aka": [],
+  "meaning": "One shared place in the checking code that hands out ready-made example people or orders by name, such as a typical customer or one with unpaid bills.",
+  "definition": "Test helper class whose factory methods return ready-made example objects.",
+  "phrases": [
+    "stop copying the same example customer into every check",
+    "I want to ask for a typical unpaid invoice in one call",
+    "thirty lines of preparation before every check, always the same example order",
+    "every test needs a standard customer and we build him from scratch each time",
+    "martin fowler's page about standard people like john who just got hired, for tests",
+    "i write give me a customer with debts and the helper hands one over",
+    "factory class with ready-made test people",
+    "casting agency class that hands my tests a grumpy regular or a new client"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ObjectMother (Martin Fowler)",
+      "url": "https://martinfowler.com/bliki/ObjectMother.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "blog.ploeh.dk",
+      "url": "https://blog.ploeh.dk/2017/08/15/test-data-builders-in-c/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

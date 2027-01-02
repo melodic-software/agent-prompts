@@ -1,0 +1,44 @@
+{
+  "term": "Detection as code",
+  "aka": ["DaC"],
+  "meaning": "Keeping the rules that raise security warnings in text files with change history, review and automatic tests, the same way programmers handle their programs.",
+  "definition": "Managing detection rules as version-controlled code, with peer review, automated testing and deployment.",
+  "phrases": [
+    "Someone edited a security warning rule and nobody knows what changed",
+    "I want our alarm rules reviewed and tested before they go live",
+    "Security team keeps its warning rules in Git with pull requests",
+    "an alarm rule was clicked away on the web page and the old one is lost",
+    "sigma rules on github that get tested whenever someone proposes a change",
+    "i change a text file, tests run, a colleague approves and the new alarm goes live",
+    "alarm rules in git with tests",
+    "recipes for catching burglars in one book, where each change is signed and can be undone"
+  ],
+  "examples": [
+    {
+      "work": "Elastic detection-rules",
+      "kind": "software",
+      "year": null,
+      "how": "Public repository with security rules and tools to test them."
+    },
+    {
+      "work": "Sigma",
+      "kind": "software",
+      "year": null,
+      "how": "Shared rules are kept as text files in a public repository."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Detection as Code reference",
+      "url": "https://dac-reference.readthedocs.io/en/latest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Awesome Detection Engineering",
+      "url": "https://github.com/infosecB/awesome-detection-engineering",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

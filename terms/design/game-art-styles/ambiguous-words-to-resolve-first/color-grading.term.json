@@ -1,0 +1,50 @@
+{
+  "term": "Color grading",
+  "aka": ["Grading"],
+  "meaning": "Adjusting the colors, brightness and contrast of a finished film or video to set its mood and make all its scenes fit together.",
+  "definition": "Post-production stage in which a colorist adjusts color and contrast shot by shot to create the look.",
+  "phrases": [
+    "my video looks flat and dull compared with real movies",
+    "how do films get that golden or cold blue mood afterward",
+    "the old-time yellow look of a whole movie set in Mississippi",
+    "my short film is cut but feels lifeless, which step gives it a mood",
+    "amelie, everything green and red and golden, how did they do that",
+    "he turns three colored wheels and the scene gets colder and darker",
+    "change movie colors mood editing",
+    "what i do to photos in lightroom, but for a whole movie"
+  ],
+  "examples": [
+    {
+      "work": "Mad Max: Fury Road",
+      "kind": "film",
+      "year": 2015,
+      "how": "Intense orange desert and blue night scenes were shaped after filming."
+    },
+    {
+      "work": "Amélie",
+      "kind": "film",
+      "year": 2001,
+      "how": "Warm greens, reds and golds give Paris a storybook mood."
+    },
+    {
+      "work": "O Brother, Where Art Thou?",
+      "kind": "film",
+      "year": 2000,
+      "how": "Green summer landscapes were digitally turned into dry yellow."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Color grading",
+      "url": "https://en.wikipedia.org/wiki/Color_grading",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cloudinary.com",
+      "url": "https://cloudinary.com/glossary/color-grading",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

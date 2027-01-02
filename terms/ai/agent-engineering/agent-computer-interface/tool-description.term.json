@@ -1,0 +1,38 @@
+{
+  "term": "Tool description",
+  "aka": ["Function description"],
+  "meaning": "A short text tells an AI what a function offered to it does and when to use it, so that it picks the right one.",
+  "definition": "Natural-language part of a tool definition stating what the tool does and when to use it.",
+  "phrases": [
+    "AI keeps picking the wrong function for the job",
+    "explain to the AI when it should use which function",
+    "two similar search functions, and the AI mixes them up",
+    "what do i write next to my function so the model knows when to go for it",
+    "like the hover text over a photoshop icon, but written for the ai",
+    "there's a sentence under the function name, and when i change it the ai behaves differently",
+    "explain function purpose to model",
+    "a toolbox with a note on every drawer so the robot apprentice opens the proper one"
+  ],
+  "examples": [
+    {
+      "work": "Model Context Protocol",
+      "kind": "standard",
+      "year": 2024,
+      "how": "Every tool can carry a human-readable description of what it does."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Writing effective tools for agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Handoffs (OpenAI Agents SDK)",
+      "url": "https://openai.github.io/openai-agents-python/handoffs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

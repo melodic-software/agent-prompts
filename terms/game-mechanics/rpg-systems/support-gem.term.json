@@ -1,0 +1,45 @@
+{
+  "term": "Support gem",
+  "aka": [],
+  "meaning": "An add-on stone that does nothing alone; connected to one of your attacks, it changes that attack, for example making a fireball split into three.",
+  "definition": "Gem granting no skill itself that modifies linked skill gems.",
+  "phrases": [
+    "make my fireball split into three with an add-on",
+    "add-ons that change an attack instead of being one",
+    "connecting stones to change attacks in Path of Exile",
+    "my arrow is fine but i'd like it to pierce without replacing it",
+    "which stones to link to my cyclone in path of exile so it hits harder",
+    "put a stone next to my attack, by itself it did nothing, now three arrows fly",
+    "linked stone modifies another attack",
+    "guitarist here, i mean the effect pedals that make no sound alone, but for spells"
+  ],
+  "examples": [
+    {
+      "work": "Path of Exile 2",
+      "kind": "game",
+      "year": 2024,
+      "how": "Modifying gems are placed into the sockets of a skill."
+    },
+    {
+      "work": "Path of Exile",
+      "kind": "game",
+      "year": 2013,
+      "how": "Gems in linked sockets change the skills that they are connected to."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Path of Exile",
+      "url": "https://en.wikipedia.org/wiki/Path_of_Exile",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Support gem, Path of Exile Wiki",
+      "url": "https://www.poewiki.net/wiki/Support_gem",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

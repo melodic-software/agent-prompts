@@ -1,0 +1,57 @@
+{
+  "term": "Random encounter",
+  "aka": ["random battle"],
+  "meaning": "While you walk across a map, a fight with monsters you could not see suddenly starts by chance.",
+  "definition": "Chance combat or event during travel, with no visible enemy beforehand.",
+  "phrases": [
+    "walking through tall grass and suddenly a fight starts",
+    "monsters attack every few steps although I see nobody",
+    "the game master rolls dice for what attacks us on the road",
+    "can't cross the cave without being stopped by bats every ten seconds",
+    "old final fantasy, screen swirls on the world map and there are goblins",
+    "i just walk, nothing there, then whoosh, battle music",
+    "invisible enemies sudden fights walking",
+    "like mosquitoes on a hike, you never see them coming, but with wolves"
+  ],
+  "examples": [
+    {
+      "work": "Dungeons & Dragons",
+      "kind": "game",
+      "year": 1974,
+      "how": "Game masters roll on tables for wandering monsters."
+    },
+    {
+      "work": "Bravely Default",
+      "kind": "game",
+      "year": 2012,
+      "how": "Players can set how often such fights happen."
+    },
+    {
+      "work": "Pokémon Red and Blue",
+      "kind": "game",
+      "year": 1996,
+      "how": "Wild creatures attack in tall grass and caves."
+    },
+    {
+      "work": "Final Fantasy VII",
+      "kind": "game",
+      "year": 1997,
+      "how": "Fights interrupt walking on the map and in dungeons."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Random encounter",
+      "url": "https://en.wikipedia.org/wiki/Random_encounter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/more-than-design-part-2-writing-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Time to Interactive",
+  "aka": ["TTI"],
+  "meaning": "An older loading measure: the moment from which a page not only looks ready but has also calmed down enough to answer clicks reliably.",
+  "definition": "Lab metric: time until content has rendered and the main thread is quiet enough to respond.",
+  "phrases": [
+    "page looks finished but buttons do nothing for seconds",
+    "how long until a loading page reliably reacts to taps",
+    "old speed report had a number for when the page was usable",
+    "users tap the menu too early, from which moment is the page really awake",
+    "lighthouse showed this number until version 10, about when a page can be used",
+    "i see the whole page but it takes five seconds until the buttons wake up",
+    "old metric when page gets usable",
+    "the shop lights are on, but when will somebody finally stand at the counter"
+  ],
+  "examples": [
+    {
+      "work": "Lighthouse",
+      "kind": "software",
+      "year": null,
+      "how": "Earlier versions scored pages with this metric."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Time to Interactive (TTI) - web.dev",
+      "url": "https://web.dev/articles/tti",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Time to Interactive - Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/lighthouse/performance/interactive",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "FLIP animation",
+  "aka": ["FLIP", "FLIP technique"],
+  "meaning": "A programming trick for web pages: measure where an item was and where it ends up, put it visually back, then let it glide to its new place.",
+  "definition": "Layout animation technique (First, Last, Invert, Play) that animates position changes with transforms.",
+  "phrases": [
+    "list items should glide to new places when I sort them",
+    "animate a layout change smoothly without animating width and top",
+    "web cards jump to new positions when I filter the grid",
+    "my shopping list re-sorts but the rows teleport instead of travelling",
+    "paul lewis's trick: jump to the end first, then pretend you never left",
+    "i shuffle the cards and each slides over from its old spot",
+    "old position, new position, javascript slide",
+    "warehouse worker: note old shelf, note new shelf, then roll the box over"
+  ],
+  "examples": [
+    {
+      "work": "GSAP",
+      "kind": "software",
+      "year": null,
+      "how": "Has a plugin named after the technique"
+    },
+    {
+      "work": "Vue",
+      "kind": "software",
+      "year": null,
+      "how": "TransitionGroup uses it to move list items to new places"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Paul Lewis: FLIP Your Animations",
+      "url": "https://aerotwist.com/blog/flip-your-animations/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS-Tricks: Animating Layouts with the FLIP Technique",
+      "url": "https://css-tricks.com/animating-layouts-with-the-flip-technique/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

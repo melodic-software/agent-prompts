@@ -1,0 +1,50 @@
+{
+  "term": "Problem Details",
+  "aka": ["Problem Details for HTTP APIs", "RFC 9457"],
+  "meaning": "Instead of every web service inventing its own layout for failure replies, all use one standard set of entries: kind, title, status, explanation and the specific occurrence.",
+  "definition": "IETF standard format for HTTP API error bodies, with type, title, status, detail and instance members.",
+  "phrases": [
+    "every web service reports failures differently, is there a common layout",
+    "which standard entries should a failed web request return",
+    "reply has type, title, status, detail and instance, what format is that",
+    "i write a new parser for each supplier's failure reply, is there really no norm",
+    "spring boot answers with type about:blank and title bad request",
+    "failed call comes back as application/problem+json, never seen that before",
+    "standard json layout for failures",
+    "every hospital has its own accident form, web services surely have one common form"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9457: Problem Details for HTTP APIs",
+      "kind": "standard",
+      "year": 2023,
+      "how": "Defines the format and replaces RFC 7807."
+    },
+    {
+      "work": "ASP.NET Core",
+      "kind": "software",
+      "year": null,
+      "how": "Can return this format for failed API requests."
+    },
+    {
+      "work": "Spring Framework",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a ProblemDetail class for error responses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9457: Problem Details for HTTP APIs",
+      "url": "https://www.rfc-editor.org/rfc/rfc9457.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Asynchronous Request-Reply pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/async-request-reply",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

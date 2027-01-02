@@ -1,0 +1,44 @@
+{
+  "term": "Color LUT",
+  "aka": ["Color lookup table", "LUT"],
+  "meaning": "A ready-made table that swaps every color for another, so a whole film or game gets a certain look at once; it can be shared as a small file.",
+  "definition": "Lookup table that remaps input colors to output colors, as a 1D LUT or 3D LUT.",
+  "phrases": [
+    "file you load to give video footage a finished movie look",
+    "I want to apply the same color look to all my clips at once",
+    "small colorful strip or cube image that changes the mood of a whole game",
+    "want dusk mood over my entire game without relighting every level, swap colors by table",
+    "reshade uses a small colored strip picture to recolor any game",
+    "i replace the tiny rainbow picture in the folder and the game turns brownish",
+    "table that swaps every color",
+    "a codebook that says for each color, use that one instead"
+  ],
+  "examples": [
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "Loads them to convert or style footage."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Uses them in post-processing to color the final image."
+    }
+  ],
+  "sources": [
+    {
+      "title": "mobile passthrough customization",
+      "url": "https://developers.meta.com/vr/documentation/native/android/mobile-passthrough-customization/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D lookup table",
+      "url": "https://en.wikipedia.org/wiki/3D_lookup_table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

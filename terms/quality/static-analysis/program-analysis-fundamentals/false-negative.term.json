@@ -1,0 +1,44 @@
+{
+  "term": "False negative",
+  "aka": [],
+  "meaning": "A real bug is in the code, but the checker stays silent and says everything is fine.",
+  "definition": "Real problem that an analysis or test fails to report.",
+  "phrases": [
+    "scanner found nothing, but we got hacked through that exact line",
+    "why did the checker not report this obvious bug",
+    "everything was green, yet the crash was in the code all along",
+    "paid for a scanner and then a tester found a hole by hand that it never mentioned",
+    "heartbleed sat in openssl for two years and the code scanners didn't say a word",
+    "no red marks anywhere, i press start and it breaks anyway",
+    "missed bug no warning",
+    "airport gate doesn't beep although there is a knife in the bag"
+  ],
+  "examples": [
+    {
+      "work": "The Matter of Heartbleed",
+      "kind": "paper",
+      "year": 2014,
+      "how": "Studies a serious OpenSSL flaw that had stayed unnoticed for about two years."
+    },
+    {
+      "work": "OWASP Benchmark",
+      "kind": "software",
+      "year": null,
+      "how": "Measures how many planted weaknesses a scanner misses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "False positives and false negatives",
+      "url": "https://en.wikipedia.org/wiki/False_positives_and_false_negatives",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Code Analysis (OWASP)",
+      "url": "https://owasp.org/www-community/controls/Static_Code_Analysis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

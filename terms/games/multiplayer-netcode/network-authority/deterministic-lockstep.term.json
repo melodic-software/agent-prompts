@@ -1,0 +1,50 @@
+{
+  "term": "Deterministic lockstep",
+  "aka": ["lockstep", "lockstep networking"],
+  "meaning": "Huge armies online over a slow connection: the computers send each other only the players' commands, and each calculates exactly the same battle step by step.",
+  "definition": "Synchronization model in which machines exchange only inputs and each runs an identical deterministic simulation.",
+  "phrases": [
+    "how can thousands of units work online over slow internet",
+    "strategy game waits for everyone when one player has a slow computer",
+    "send only the clicks and let every computer calculate the same battle",
+    "1500 soldiers and everyone on a modem, i can't send all their positions",
+    "age of empires sent just the orders and every pc worked out the fight alike",
+    "i click, it takes a moment, then the tanks on all our screens start at once",
+    "same commands same turn every computer",
+    "two orchestras in different cities play from one score, bar by bar, nobody goes ahead"
+  ],
+  "examples": [
+    {
+      "work": "StarCraft II",
+      "kind": "game",
+      "year": 2010,
+      "how": "Players' machines exchange commands and calculate the same battle."
+    },
+    {
+      "work": "StarCraft",
+      "kind": "game",
+      "year": 1998,
+      "how": "Large battles run online because only commands are exchanged."
+    },
+    {
+      "work": "Age of Empires",
+      "kind": "game",
+      "year": 1997,
+      "how": "It ran battles with many hundreds of units over modem connections."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deterministic Lockstep (Gaffer On Games)",
+      "url": "https://gafferongames.com/post/deterministic_lockstep/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Desynchronization (Factorio Wiki)",
+      "url": "https://wiki.factorio.com/Desynchronization",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

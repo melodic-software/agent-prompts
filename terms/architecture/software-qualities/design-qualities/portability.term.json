@@ -1,0 +1,56 @@
+{
+  "term": "Portability",
+  "aka": ["Software portability"],
+  "meaning": "I want the same program to run on other computers and systems too, without rewriting much of it for each one.",
+  "definition": "Degree to which software can be transferred from one hardware, operating system or runtime environment to another.",
+  "phrases": [
+    "program works only on Windows and we need it on Linux",
+    "old shooter that people get running on every gadget",
+    "move our software to another platform with little work",
+    "half the students have macs and our course program starts only on the lab pcs",
+    "skyrim came out on nearly everything, pc, playstation, xbox, even the switch",
+    "i copied the program to my friend's computer with another system and it won't start",
+    "runs on windows, mac, linux alike",
+    "a tent you can pitch on any ground, not a house, but it's a program"
+  ],
+  "examples": [
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "Famous for being ported to a huge range of devices"
+    },
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "Compiled programs run wherever a Java virtual machine exists"
+    },
+    {
+      "work": "SQLite",
+      "kind": "software",
+      "year": null,
+      "how": "The same library runs on phones, computers and embedded devices"
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Every Computer Scientist Should Know About Floating-Point Arithmetic",
+      "url": "https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HDFS Architecture",
+      "url": "https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software portability – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Software_portability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

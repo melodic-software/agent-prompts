@@ -1,0 +1,38 @@
+{
+  "term": "Wander behavior",
+  "aka": ["Wander", "Wander steering"],
+  "meaning": "An idle animal strolls about without a goal, drifting gently left and right instead of changing direction in sudden jerks.",
+  "definition": "Steering behavior producing aimless, smooth motion by randomly perturbing the steering direction a little each step.",
+  "phrases": [
+    "sheep should stroll around aimlessly when nothing happens",
+    "random movement looks nervous and twitchy, I want smooth drifting",
+    "townspeople who walk about without going anywhere in particular",
+    "my villagers pick a spot, walk there, stop and pick another, it looks artificial",
+    "animal crossing neighbors stroll around town with nothing to do",
+    "the cow goes a bit this way, then slowly a bit that way",
+    "aimless idle walking gentle turns",
+    "grandpa strolls through the garden after lunch, no plan, no hurry"
+  ],
+  "examples": [
+    {
+      "work": "Steering Behaviors For Autonomous Characters",
+      "kind": "paper",
+      "year": 1999,
+      "how": "Describes it with a random target on a circle ahead."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glue Constraint Relationship, Houdini documentation",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/glueconrel.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Steering Behaviors For Autonomous Characters (Craig Reynolds)",
+      "url": "https://www.red3d.com/cwr/steer/gdc99/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

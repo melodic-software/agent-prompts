@@ -1,0 +1,45 @@
+{
+  "term": "Mill",
+  "aka": ["Milling"],
+  "meaning": "Cards move from the top of someone's draw pile straight into their discard pile, often so that the pile runs out and they lose.",
+  "definition": "Moving cards from the top of a player's draw pile directly to their discard pile.",
+  "phrases": [
+    "opponent keeps throwing away the top of my deck without me seeing it",
+    "I want to win by emptying the other player's deck instead of attacking",
+    "Magic card that puts your library straight into the graveyard",
+    "can i beat someone without touching their health, just by making their stack disappear",
+    "yu-gi-oh needle worm sends five cards from the top of my deck away",
+    "he made me flip my top ten straight onto the used pile",
+    "deck top cards dumped unseen",
+    "like tearing pages out of my book before i've read them, with cards"
+  ],
+  "examples": [
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "Some decks force draws until the opponent has no cards left."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Spells put the top cards of a library into the graveyard."
+    }
+  ],
+  "sources": [
+    {
+      "title": "List of Magic: The Gathering keywords",
+      "url": "https://en.wikipedia.org/wiki/List_of_Magic:_The_Gathering_keywords",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mill",
+      "url": "https://mtg.wiki/page/Mill",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

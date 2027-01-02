@@ -1,0 +1,44 @@
+{
+  "term": "Object permanence",
+  "aka": [],
+  "meaning": "Things still exist while you cannot see them: a cup hidden behind a passing person, or left out of view, is there unchanged when the view clears.",
+  "definition": "Persistence of occluded or out-of-frame objects, so they reappear unchanged in generated video.",
+  "phrases": [
+    "in AI videos a dog walks behind a tree and comes out different",
+    "want things to still be there when the camera turns back",
+    "AI-made Minecraft world changes whenever I look away",
+    "camera pans away from the table and back, and the vase is gone",
+    "peekaboo with a baby, does the ai know mommy is still there",
+    "a man walks in front of the cat, and afterwards there is no cat",
+    "covered things must not vanish",
+    "my toy car drove into the tunnel and another car came out"
+  ],
+  "examples": [
+    {
+      "work": "Oasis",
+      "kind": "game",
+      "year": 2024,
+      "how": "The AI-generated block world can change when the player looks away."
+    },
+    {
+      "work": "Genie 3",
+      "kind": "software",
+      "year": null,
+      "how": "Generated worlds keep off-screen places for a limited time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Video generation models as world simulators",
+      "url": "https://openai.com/index/video-generation-models-as-world-simulators/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Object permanence",
+      "url": "https://en.wikipedia.org/wiki/Object_permanence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

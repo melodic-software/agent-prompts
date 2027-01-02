@@ -1,0 +1,38 @@
+{
+  "term": "Tree testing",
+  "aka": ["tree test", "reverse card sorting"],
+  "meaning": "Checking whether people can find things in a menu structure by giving them only its bare words to click through, without any page design.",
+  "definition": "Task-based findability test of an information architecture's hierarchy and labels, using a text-only tree.",
+  "phrases": [
+    "will people find the return policy under these menu names",
+    "how to check our new menu before anything is designed",
+    "I had to click through plain category names to find a product",
+    "customers can't find stuff, is it the category names or the layout",
+    "that optimal workshop tool where you click through a plain outline and say i'd find it here",
+    "there are no pictures, only folders with words, and i open them until i think it's in there",
+    "menu structure check without design",
+    "which aisle is the honey in, if the shop has only signs and no shelves yet"
+  ],
+  "examples": [
+    {
+      "work": "Treejack",
+      "kind": "software",
+      "year": null,
+      "how": "Lets participants look for items in a text-only menu."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tree testing",
+      "url": "https://en.wikipedia.org/wiki/Tree_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tree Testing: Fast, Iterative Evaluation of Menu Labels and Categories",
+      "url": "https://www.nngroup.com/articles/tree-testing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

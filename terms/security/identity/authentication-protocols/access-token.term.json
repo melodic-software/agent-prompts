@@ -1,0 +1,38 @@
+{
+  "term": "Access token",
+  "aka": [],
+  "meaning": "After I approve an app, it gets a digital pass that it shows with every request for my data, instead of my password.",
+  "definition": "Credential, with limited scope and lifetime, that a client presents to access protected resources.",
+  "phrases": [
+    "what does an app send each time to prove it may read my calendar",
+    "let a program call a service for me without storing my password",
+    "calls to the music service fail because the pass has expired",
+    "where does my program keep the proof that the user said yes",
+    "spotify gives my program a long code that stops working after an hour",
+    "after i clicked allow, the app got a long scrambled text and keeps sending it",
+    "temporary pass for app requests",
+    "like a festival wristband, show it at each stage and nobody asks your name"
+  ],
+  "examples": [
+    {
+      "work": "OAuth 2.0 (RFC 6749)",
+      "kind": "standard",
+      "year": 2012,
+      "how": "Defines how apps obtain and use these tokens."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 6749: The OAuth 2.0 Authorization Framework",
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OAuth 2.0 access tokens",
+      "url": "https://oauth.net/2/access-tokens/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

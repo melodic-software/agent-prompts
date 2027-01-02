@@ -1,0 +1,56 @@
+{
+  "term": "Request-reply",
+  "aka": ["request-reply messaging"],
+  "meaning": "One program sends another a message with a question and gets a second message back with the answer, possibly much later, instead of just sending and forgetting.",
+  "definition": "Message exchange pattern of a request message and a reply, usually over separate channels.",
+  "phrases": [
+    "I send a message but also need an answer back",
+    "ask another program something through a queue and get the result",
+    "price check sent by message, answer must return to the shop",
+    "shop must know whether the credit check passed, but we only have queues",
+    "nats has a request command that waits for somebody to respond, how does that work",
+    "i send a message and then sit there until another one comes back",
+    "two-way messaging question then answer",
+    "like a walkie-talkie, i ask, say over, and the other one talks back"
+  ],
+  "examples": [
+    {
+      "work": "Enterprise Integration Patterns",
+      "kind": "book",
+      "year": 2003,
+      "how": "Describes it as a pattern with two messages and two channels."
+    },
+    {
+      "work": "NATS",
+      "kind": "software",
+      "year": null,
+      "how": "Offers request-reply on top of its publish-subscribe messaging."
+    },
+    {
+      "work": "ZeroMQ",
+      "kind": "software",
+      "year": null,
+      "how": "Has a pair of socket types for requests and replies."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Publisher-Subscriber pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Remote procedure call (RPC) - RabbitMQ",
+      "url": "https://www.rabbitmq.com/tutorials/tutorial-six-python",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Request-Reply - Enterprise Integration Patterns",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/RequestReply.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "FIDO2",
+  "aka": [],
+  "meaning": "The industry's shared set of rules that lets one small security key or my phone sign me in to many websites without a password.",
+  "definition": "FIDO Alliance standards, WebAuthn and CTAP, for public-key authentication with authenticators.",
+  "phrases": [
+    "which standard must a USB security key support to work everywhere",
+    "buy one key for my keyring that logs me in without passwords",
+    "what makes the same fingerprint login work across browsers and websites",
+    "my old security key only does the second step, newer ones replace the password how",
+    "which letters on the yubikey 5 box mean signing in with no password",
+    "i plug in a little stick, touch the gold circle, type a pin, done",
+    "common standard usb key phone login",
+    "login standard that sounds like a dog's name, for those usb keys"
+  ],
+  "examples": [
+    {
+      "work": "Windows Hello",
+      "kind": "software",
+      "year": null,
+      "how": "Can act as the built-in device for signing in to websites."
+    },
+    {
+      "work": "YubiKey",
+      "kind": "device",
+      "year": null,
+      "how": "Security keys of this family can sign users in under the standard."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Passkeys",
+      "url": "https://fidoalliance.org/passkeys/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conditional Access authentication strength",
+      "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FIDO2",
+      "url": "https://en.wikipedia.org/wiki/FIDO2",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

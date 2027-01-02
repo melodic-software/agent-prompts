@@ -1,0 +1,50 @@
+{
+  "term": "Chat transcription",
+  "aka": ["Voice chat transcription", "Voice-to-text chat", "Speech-to-text chat"],
+  "meaning": "What your teammates say into their microphones appears as written words on your screen, so you can follow without hearing them.",
+  "definition": "Speech-to-text feature that displays other players' voice chat as on-screen text.",
+  "phrases": [
+    "I'm deaf and my team only talks on the mic",
+    "turn what teammates say into text",
+    "read my friends' talking in a party instead of listening",
+    "hard of hearing and kicked from raids because i miss the callouts",
+    "xbox party has a setting that writes out what my friends say",
+    "someone speaks and a second later his sentence is standing in a small window",
+    "voice to text team game",
+    "like a court stenographer for my squad's microphones"
+  ],
+  "examples": [
+    {
+      "work": "Halo Infinite",
+      "kind": "game",
+      "year": 2021,
+      "how": "Spoken team talk can be shown as text."
+    },
+    {
+      "work": "Apex Legends",
+      "kind": "game",
+      "year": 2019,
+      "how": "An option converts incoming voice talk to text."
+    },
+    {
+      "work": "Xbox party chat",
+      "kind": "software",
+      "year": null,
+      "how": "A party can show what its members say as text."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Xbox Accessibility Guideline 119: Speech-to-text and text-to-speech chat",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/119",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video game accessibility",
+      "url": "https://en.wikipedia.org/wiki/Game_accessibility",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

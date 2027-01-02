@@ -1,0 +1,70 @@
+{
+  "term": "Prestige system",
+  "aka": [
+    "Prestige",
+    "prestige mechanic",
+    "prestige reset",
+    "rebirth",
+    "ascension",
+    "prestige mode"
+  ],
+  "meaning": "You give up everything you built and start again from zero on purpose, because you get a lasting bonus or badge that makes the next round better.",
+  "definition": "Voluntary progress reset in exchange for permanent bonuses or status.",
+  "phrases": [
+    "restart my clicker game from scratch to grow faster next time",
+    "why would I wipe my maximum level for a little badge",
+    "give players a reason to start over after reaching the end",
+    "my idle game is dead once everything is bought, what then",
+    "call of duty, reach the top level, go back to one and get a new emblem",
+    "i click start over, all my farms are gone, but now everything earns twice as much",
+    "reset progress for permanent bonus",
+    "going back to first grade on purpose because you may keep the big kids' bike"
+  ],
+  "examples": [
+    {
+      "work": "AdVenture Capitalist",
+      "kind": "game",
+      "year": 2014,
+      "how": "Starting over brings angel investors who raise all profits."
+    },
+    {
+      "work": "Clicker Heroes",
+      "kind": "game",
+      "year": 2014,
+      "how": "Ascending resets the heroes and grants souls that raise damage."
+    },
+    {
+      "work": "Cookie Clicker",
+      "kind": "game",
+      "year": 2013,
+      "how": "Ascending trades the bakery for permanent prestige levels."
+    },
+    {
+      "work": "Call of Duty 4: Modern Warfare",
+      "kind": "game",
+      "year": 2007,
+      "how": "Players at the top rank can restart for a new emblem."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Incremental game",
+      "url": "https://en.wikipedia.org/wiki/Incremental_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/design/the-math-of-idle-games-part-iii",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dev.to",
+      "url": "https://dev.to/tanishpaul1106/aura-data-and-prestige-designing-the-economy-of-doomscroll-2077-2e49",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

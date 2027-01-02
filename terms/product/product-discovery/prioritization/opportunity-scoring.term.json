@@ -1,0 +1,38 @@
+{
+  "term": "Opportunity scoring",
+  "aka": ["opportunity algorithm"],
+  "meaning": "Customers rate how important each need is and how well it is met today; the needs that matter most and are met worst come first.",
+  "definition": "Prioritization method ranking customer needs by rated importance and unmet satisfaction.",
+  "phrases": [
+    "find out what customers care about but are still unhappy with",
+    "survey with two questions per need: how much it matters, how satisfied",
+    "we keep improving things that people are already happy with",
+    "which customer troubles are big and nobody has solved well yet",
+    "tony ulwick's formula that finds what people need but don't get",
+    "i grade every wish twice, then look for high on the first and low on the second",
+    "important needs badly met, ranking",
+    "waiter asks what matters to guests and where we fail, then fixes the widest gap first"
+  ],
+  "examples": [
+    {
+      "work": "What Customers Want",
+      "kind": "book",
+      "year": 2005,
+      "how": "Anthony Ulwick explains how to rank needs by importance and satisfaction."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Outcome-Driven Innovation (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Outcome-Driven_Innovation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Opportunity Scoring (ProductPlan)",
+      "url": "https://www.productplan.com/glossary/opportunity-scoring/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

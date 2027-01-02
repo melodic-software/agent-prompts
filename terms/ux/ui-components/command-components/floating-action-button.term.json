@@ -1,0 +1,50 @@
+{
+  "term": "Floating action button",
+  "aka": ["FAB"],
+  "meaning": "A round colored button that hovers in the bottom corner of an app, above the scrolling list, for the one thing you do most there.",
+  "definition": "Elevated button floating above content that triggers a screen's primary action.",
+  "phrases": [
+    "round plus button in the corner that stays while I scroll",
+    "keep the main action of my phone app always within thumb reach",
+    "round button for a new note in the corner of Google Keep",
+    "writing a new post is what everybody does, but they have to scroll up to find it",
+    "old gmail on android had a red circle with a pencil in the corner",
+    "a circle with a plus hovers over my list and never scrolls away",
+    "round plus corner android app",
+    "the bubble that follows me down in the corner, i poke it to add something"
+  ],
+  "examples": [
+    {
+      "work": "Gmail",
+      "kind": "software",
+      "year": null,
+      "how": "The compose button floats over the mail list in the phone app."
+    },
+    {
+      "work": "Google Calendar",
+      "kind": "software",
+      "year": null,
+      "how": "The phone app adds events through a floating plus button."
+    },
+    {
+      "work": "Google Keep",
+      "kind": "software",
+      "year": null,
+      "how": "A button in the bottom corner creates a new note."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Floating action button, Android Developers",
+      "url": "https://developer.android.com/develop/ui/compose/components/fab",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Floating Action Button, Material UI",
+      "url": "https://mui.com/material-ui/react-floating-action-button/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

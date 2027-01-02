@@ -1,0 +1,44 @@
+{
+  "term": "Shift and reset",
+  "aka": ["shift/reset"],
+  "meaning": "A pair of commands: one marks a boundary in a calculation, the other grabs the unfinished work up to that boundary as a function to call never, once or repeatedly.",
+  "definition": "Delimited-continuation operators: reset installs the prompt; shift captures the continuation up to it.",
+  "phrases": [
+    "capture the rest of a calculation, but only up to a marked point",
+    "want to run the remaining part of an expression twice with different values",
+    "Scheme example where code in the middle grabs the work around it",
+    "one word in the middle of my expression should run the rest for every choice",
+    "the two control operators by danvy and filinski",
+    "k (k 5) in the middle, the plus one around it happens twice and i get 7",
+    "scheme pair: mark boundary, grab rest",
+    "two buttons: one puts down a marker, the other copies everything from here to the marker"
+  ],
+  "examples": [
+    {
+      "work": "Abstracting Control",
+      "kind": "paper",
+      "year": 1990,
+      "how": "Danvy and Filinski present the two operators."
+    },
+    {
+      "work": "Racket",
+      "kind": "software",
+      "year": null,
+      "how": "Its control library offers both operators."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Koka language documentation",
+      "url": "https://koka-lang.github.io/koka/doc/book.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Delimited continuation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Delimited_continuation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

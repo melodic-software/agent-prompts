@@ -1,0 +1,38 @@
+{
+  "term": "C4 model",
+  "aka": [],
+  "meaning": "A way of drawing software like an online map, with four zoom steps from the whole system and its users down to the code.",
+  "definition": "Simon Brown's notation-independent model for architecture diagrams, hierarchical: system context, container, component and code.",
+  "phrases": [
+    "simple way to draw our software for both managers and developers",
+    "our box-and-arrow drawings confuse everyone, need a common method",
+    "software drawings that zoom in step by step like a map",
+    "every team draws our system differently and managers get lost in the details",
+    "google maps for software, country then city then street then house",
+    "first picture only shows users and our system as one box, the next opens the box",
+    "four drawings, big picture to code",
+    "the thing that sounds like the explosive but is about drawing computer systems"
+  ],
+  "examples": [
+    {
+      "work": "Structurizr",
+      "kind": "software",
+      "year": null,
+      "how": "Tool by the same author, made for these diagrams."
+    }
+  ],
+  "sources": [
+    {
+      "title": "C4 model",
+      "url": "https://en.wikipedia.org/wiki/C4_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The C4 model for visualising software architecture",
+      "url": "https://c4model.com/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

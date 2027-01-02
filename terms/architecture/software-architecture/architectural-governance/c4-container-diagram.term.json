@@ -1,0 +1,38 @@
+{
+  "term": "C4 container diagram",
+  "aka": ["container diagram"],
+  "meaning": "The second of four zoom steps in drawing a software system: which apps, services and databases it consists of, and how they talk.",
+  "definition": "Level two of the C4 model: applications and data stores making up one software system.",
+  "phrases": [
+    "one picture with our website, mobile app, server and database",
+    "show which technologies our system uses and how the parts connect",
+    "overview drawing for developers, one level below the big picture",
+    "auditor wants one page with every app and database we run and who calls whom",
+    "second zoom of that map-like drawing method by simon brown, with apps and databases",
+    "boxes for browser app, api and postgres with arrows that say reads from",
+    "apps and databases overview drawing arrows",
+    "not the shipping box or docker kind, the drawing that shows our apps and data stores"
+  ],
+  "examples": [
+    {
+      "work": "Structurizr",
+      "kind": "software",
+      "year": null,
+      "how": "Draws this level from a text description of the system."
+    }
+  ],
+  "sources": [
+    {
+      "title": "C4 model",
+      "url": "https://en.wikipedia.org/wiki/C4_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Container diagram",
+      "url": "https://c4model.com/diagrams/container",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

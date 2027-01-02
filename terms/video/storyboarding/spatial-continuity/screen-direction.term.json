@@ -1,0 +1,44 @@
+{
+  "term": "Screen direction",
+  "aka": [],
+  "meaning": "Whether something moves or faces left or right in the picture, kept the same from one shot to the next so the journey makes sense.",
+  "definition": "Left or right direction in which subjects move or face within the frame.",
+  "phrases": [
+    "the car drives right, then left, as if it turned around",
+    "make a long journey feel like it always goes forward",
+    "film on a train where moving right means going ahead",
+    "my hero walks home, but it looks as if he is going back to work",
+    "mad max fury road, the trucks race one way across the picture until they turn back",
+    "the boat always sails to the right until they reach the island",
+    "travel left to right every shot",
+    "in mario you always run to the right, should my film people do that too"
+  ],
+  "examples": [
+    {
+      "work": "Snowpiercer",
+      "kind": "film",
+      "year": 2013,
+      "how": "Moving right mostly means going toward the front of the train."
+    },
+    {
+      "work": "Lawrence of Arabia",
+      "kind": "film",
+      "year": 1962,
+      "how": "Journeys through the desert mostly go from left to right."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Screen direction - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Screen_direction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "davidbordwell.net",
+      "url": "https://www.davidbordwell.net/blog/wp-json/wp/v2/posts/33299",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

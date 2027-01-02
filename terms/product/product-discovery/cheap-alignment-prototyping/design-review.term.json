@@ -1,0 +1,38 @@
+{
+  "term": "Design review",
+  "aka": [],
+  "meaning": "At a set checkpoint, the responsible people examine a proposed solution against its requirements and decide whether it may go ahead.",
+  "definition": "Milestone evaluating a design against its requirements before the project commits to further work.",
+  "phrases": [
+    "formal meeting where the plans are checked before we may continue",
+    "who signs off the drawings before building starts",
+    "spacecraft plans judged by a panel before the next phase",
+    "we found a mistake in the drawings after ordering parts, who should have checked them",
+    "on the bridge project, a panel went through every drawing and said go or no go",
+    "i present the plans, serious people compare them to a list and decide if i may continue",
+    "official check of plans before building",
+    "like a driving examiner, but for blueprints, pass or come back later"
+  ],
+  "examples": [
+    {
+      "work": "IEC 61160",
+      "kind": "standard",
+      "year": 1992,
+      "how": "International guidance on how to plan and run one."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Design review",
+      "url": "https://en.wikipedia.org/wiki/Design_review",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Docs at Google",
+      "url": "https://www.industrialempathy.com/posts/design-docs-at-google/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

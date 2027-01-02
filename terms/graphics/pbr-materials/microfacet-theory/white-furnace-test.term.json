@@ -1,0 +1,44 @@
+{
+  "term": "White furnace test",
+  "aka": ["furnace test"],
+  "meaning": "A check for a digital material: put a perfectly white object in evenly bright surroundings; if it does not vanish into the background, it loses or invents light.",
+  "definition": "Energy conservation check: a white object under uniform light should vanish into the background.",
+  "phrases": [
+    "check if my shader loses light or creates too much",
+    "white ball in an all-white room should become invisible",
+    "rough metal gets too dark in my renderer, how to prove it",
+    "quick scene to prove my material doesn't send out more light than it gets",
+    "polar bear in a snowstorm, if you still see him the shader is wrong",
+    "i put a pale ball on a pale background and still see a gray edge",
+    "ball disappears even light shader check",
+    "bookkeeper's view, does all the light that goes into this material come back out"
+  ],
+  "examples": [
+    {
+      "work": "Understanding the Masking-Shadowing Function in Microfacet-Based BRDFs",
+      "kind": "paper",
+      "year": 2014,
+      "how": "Eric Heitz uses a version of the test to check formulas"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenPBR Surface specification",
+      "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image Based Lighting with Multiple Scattering",
+      "url": "https://bruop.github.io/ibl/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Revisiting Physically Based Shading at Imageworks (slides)",
+      "url": "https://blog.selfshadow.com/publications/s2017-shading-course/imageworks/s2017_pbs_imageworks_slides_v2.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

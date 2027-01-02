@@ -1,0 +1,38 @@
+{
+  "term": "Open redirect",
+  "aka": ["unvalidated redirect", "open redirection"],
+  "meaning": "A link begins with the address of a website you trust, but that site passes you on to any other address written in the link, even a fake login page.",
+  "definition": "Vulnerability in which a site redirects to a user-supplied URL without validating it.",
+  "phrases": [
+    "link starts with my bank's address but lands on a fake page",
+    "stop our login page from sending people to any address",
+    "scam email link went through a real website first",
+    "scammers send mails with our own web address that end on their page",
+    "spam with a google amp link that carries you on to a fake login",
+    "i changed the part after next= in the link and landed on a different website",
+    "trusted link forwards to any site",
+    "the taxi has the bank's logo but drives wherever the note says"
+  ],
+  "examples": [
+    {
+      "work": "OWASP Top 10 2013",
+      "kind": "standard",
+      "year": 2013,
+      "how": "Lists unvalidated redirects and forwards as its tenth risk."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CWE-601: Open Redirect",
+      "url": "https://cwe.mitre.org/data/definitions/601.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Open redirect (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Open_redirect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Hotfix",
+  "aka": [],
+  "meaning": "Something in the live game is badly broken, and the makers send out a small repair within hours or days instead of waiting for the next planned update.",
+  "definition": "Small urgent patch fixing a serious problem outside the regular update schedule.",
+  "phrases": [
+    "a bug lets people copy gold and it must be stopped today",
+    "game crashes for everyone after the update, when is the emergency fix",
+    "small unplanned repair released the day after a big update",
+    "nobody can log in since this morning's release, we need a repair tonight",
+    "cyberpunk 2077 got little emergency repairs right after its december launch",
+    "yesterday the big update, today a small one again that cures a crash",
+    "urgent small repair between updates",
+    "plumber: tape on the burst pipe tonight, proper job next month, for a game"
+  ],
+  "examples": [
+    {
+      "work": "Borderlands 3",
+      "kind": "game",
+      "year": 2019,
+      "how": "Small fixes and balance changes load from the internet at the main menu."
+    },
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "The studio publishes lists of fixes made between larger patches."
+    }
+  ],
+  "sources": [
+    {
+      "title": "We’ll Fix It in Post: What Do Bug Fixes in Video Game Update Notes Tell Us?",
+      "url": "https://ar5iv.labs.arxiv.org/html/2103.03997",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hotfix",
+      "url": "https://en.wikipedia.org/wiki/Hotfix",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

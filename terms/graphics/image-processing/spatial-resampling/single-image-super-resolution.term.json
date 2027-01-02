@@ -1,0 +1,44 @@
+{
+  "term": "Single-image super-resolution",
+  "aka": ["SISR"],
+  "meaning": "A trained program enlarges one small, blurry picture and invents likely fine detail, such as skin or leaves, that was never in the file.",
+  "definition": "Reconstruction of a higher-resolution image from one low-resolution input, now usually by neural networks.",
+  "phrases": [
+    "make a tiny old photo large and sharp with a neural network",
+    "enlarged face looks sharp but is no longer the same person",
+    "enlarge my old cartoon picture without it getting blurry",
+    "only have a thumbnail of my late father and want him on the wall",
+    "in csi they say enhance and the blurry face gets clear, does that exist",
+    "gave it a stamp-sized photo and it drew eyelashes that were not there",
+    "bigger photo with made-up detail",
+    "like an artist who redraws my passport photo as a poster and guesses the pores"
+  ],
+  "examples": [
+    {
+      "work": "Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network",
+      "kind": "paper",
+      "year": 2016,
+      "how": "Shows four times enlarged photos with convincing invented texture."
+    },
+    {
+      "work": "waifu2x",
+      "kind": "software",
+      "year": null,
+      "how": "Enlarges anime-style pictures with a neural network."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Image Super-Resolution Using Deep Convolutional Networks",
+      "url": "https://arxiv.org/abs/1501.00092",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image scaling",
+      "url": "https://en.wikipedia.org/wiki/Image_scaling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

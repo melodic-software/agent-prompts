@@ -1,0 +1,44 @@
+{
+  "term": "Destination-out",
+  "aka": ["Dst-out"],
+  "meaning": "Using a newly drawn shape as an eraser: wherever it lands, the picture already there becomes see-through, and the shape itself stays invisible.",
+  "definition": "Porter-Duff operator that keeps the destination only where the source is transparent, without drawing the source.",
+  "phrases": [
+    "draw a circle that punches a transparent hole in my canvas",
+    "make a scratch card where the finger rubs the top layer away",
+    "how do eraser brushes in web drawing apps work",
+    "fog of war in my browser game, i need to wipe holes into the black cover",
+    "html canvas setting that makes my brush remove paint instead of adding it",
+    "everything i paint turns the layer below invisible and my brush has no color",
+    "canvas drawing mode that erases",
+    "cookie cutter that leaves a hole in the dough, and the cookie gets thrown away"
+  ],
+  "examples": [
+    {
+      "work": "Compositing Digital Images",
+      "kind": "paper",
+      "year": 1984,
+      "how": "Porter and Duff define the out operator among their compositing operators."
+    },
+    {
+      "work": "HTML Canvas",
+      "kind": "software",
+      "year": null,
+      "how": "Accepts destination-out as a compositing mode, often used for erasers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Compositing and Blending Level 1",
+      "url": "https://www.w3.org/TR/compositing-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CanvasRenderingContext2D: globalCompositeOperation property",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/globalCompositeOperation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

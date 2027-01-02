@@ -1,0 +1,38 @@
+{
+  "term": "Matryoshka embeddings",
+  "aka": ["Matryoshka representation learning", "MRL"],
+  "meaning": "Number lists that stand for a text's meaning and can simply be cut short to save space, because the most important information comes first.",
+  "definition": "Embeddings trained so that truncated leading dimensions remain usable as shorter embeddings.",
+  "phrases": [
+    "AI search takes too much memory, can I just shorten the number lists",
+    "meaning codes that still work when I keep only the first part",
+    "quick rough search first, then exact comparison with the same data",
+    "storage bill explodes because every text has 3000 numbers, do i need all of them",
+    "openai's newer search model lets you ask for 256 numbers and not all 3072",
+    "i chop off the tail of each row and the hits stay almost the same",
+    "shorter vectors, almost same quality",
+    "wooden dolls inside dolls, but with numbers, even the small one is complete"
+  ],
+  "examples": [
+    {
+      "work": "Matryoshka Representation Learning",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Introduces the training method and its name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Matryoshka Embedding Models (Hugging Face)",
+      "url": "https://huggingface.co/blog/matryoshka",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Matryoshka Representation Learning",
+      "url": "https://arxiv.org/abs/2205.13147",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

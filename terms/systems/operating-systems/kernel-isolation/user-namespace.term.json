@@ -1,0 +1,50 @@
+{
+  "term": "User namespace",
+  "aka": ["userns"],
+  "meaning": "An isolated environment with its own accounts, in which a process can be the all-powerful administrator while having no special rights on the rest of the machine.",
+  "definition": "Linux namespace isolating user IDs, group IDs and capabilities from the host.",
+  "phrases": [
+    "run containers without being the administrator of the machine",
+    "whoami says root in the container but it cannot change the host",
+    "Linux feature that gives a process its own private set of accounts",
+    "let students play root on a shared server without giving them sudo",
+    "chrome on ubuntu says no usable sandbox until i allow something for unprivileged users",
+    "i typed unshare -r, my prompt says root, but i still cannot reboot",
+    "fake root in its own world",
+    "king of the sandpit: the kid rules in there, but outside mom decides"
+  ],
+  "examples": [
+    {
+      "work": "Flatpak",
+      "kind": "software",
+      "year": null,
+      "how": "Its sandbox tool can use it to isolate desktop applications."
+    },
+    {
+      "work": "Podman",
+      "kind": "software",
+      "year": null,
+      "how": "Relies on it to run containers as an ordinary user."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bazel: Sandboxing",
+      "url": "https://bazel.build/docs/sandboxing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "user_namespaces(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/user_namespaces.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Linux namespaces (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Linux_namespaces",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

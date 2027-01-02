@@ -1,0 +1,44 @@
+{
+  "term": "ORPO",
+  "aka": ["odds ratio preference optimization"],
+  "meaning": "Teach a raw language AI to follow instructions and to prefer the better of two answers in one single training stage, without keeping a second copy for comparison.",
+  "definition": "Direct alignment algorithm adding an odds-ratio preference penalty to SFT, with no reference model.",
+  "phrases": [
+    "teach answering and good taste in one training stage",
+    "learn from better and worse answers without a second AI in memory",
+    "two training rounds for my chatbot take too long, combine them",
+    "not enough memory for dpo because it also needs a frozen reference model",
+    "the trainer in hugging face trl that needs no reference model",
+    "base model plus pairs of chosen and rejected replies, can i train just once",
+    "instruction and preference tuning combined reference-free",
+    "learn to cook and learn what tastes good in the same class"
+  ],
+  "examples": [
+    {
+      "work": "ORPO: Monolithic Preference Optimization without Reference Model",
+      "kind": "paper",
+      "year": 2024,
+      "how": "The paper that introduced the method."
+    },
+    {
+      "work": "Hugging Face TRL",
+      "kind": "software",
+      "year": null,
+      "how": "The training library offers a trainer for this method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ORPO Trainer - TRL",
+      "url": "https://huggingface.co/docs/trl/orpo_trainer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ORPO: Monolithic Preference Optimization without Reference Model",
+      "url": "https://arxiv.org/abs/2403.07691",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

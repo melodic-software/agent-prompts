@@ -1,0 +1,44 @@
+{
+  "term": "Accelerator",
+  "aka": [],
+  "meaning": "Experienced users have quicker ways to do frequent tasks, such as key combinations, swipes or saved steps, while beginners can ignore them and use the ordinary menus.",
+  "definition": "Expert shortcut, unseen by novices, that speeds a frequent task alongside the standard interaction.",
+  "phrases": [
+    "I do this fifty times a day and clicking through menus is slow",
+    "give regular users a faster route without confusing newcomers",
+    "mail program where old hands fly through messages without the mouse",
+    "our call center staff know the program by heart and the menus hold them back",
+    "in photoshop the pros just hit b, v, m while i search the tool panel",
+    "my colleague types something quickly and it's done, i need five clicks for that",
+    "fast routes for expert users",
+    "regulars at the pub just nod and get their beer, new guests read the card"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Tools have letter keys, and recorded actions repeat a series of steps."
+    },
+    {
+      "work": "Gmail",
+      "kind": "software",
+      "year": null,
+      "how": "Optional single-key commands let regular users handle mail without the mouse."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Usability",
+      "url": "https://en.wikipedia.org/wiki/Usability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accelerators Maximize Efficiency in User Interfaces, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/ui-accelerators/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Server-side cursor",
+  "aka": ["database cursor"],
+  "meaning": "The database holds my place in a huge answer and hands me the next few rows whenever I ask, instead of sending everything at once.",
+  "definition": "Database-held position in a query result from which the client fetches rows in batches.",
+  "phrases": [
+    "my script runs out of memory when a query returns millions of rows",
+    "fetch a big query result a thousand rows at a time",
+    "psycopg loads the entire result into memory before my loop starts",
+    "export of the whole orders table eats all my ram before the first line is written",
+    "postgres declare and then fetch forward 100, again and again",
+    "i ask for the next hundred rows and the database remembers where i was",
+    "stream huge query result in chunks",
+    "like a waiter bringing one plate at a time instead of the entire buffet"
+  ],
+  "examples": [
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "DECLARE and FETCH read a result in portions."
+    },
+    {
+      "work": "Psycopg",
+      "kind": "software",
+      "year": null,
+      "how": "Named cursors leave the result on the server and fetch it in parts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Psycopg documentation: Cursor types",
+      "url": "https://www.psycopg.org/psycopg3/docs/advanced/cursors.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hibernate ORM User Guide",
+      "url": "https://docs.jboss.org/hibernate/orm/current/userguide/html_single/Hibernate_User_Guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

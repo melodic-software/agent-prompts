@@ -1,0 +1,44 @@
+{
+  "term": "User requirements",
+  "aka": [],
+  "meaning": "What the people who will work with a product need to be able to do with it in their real situation, stated from their side and before any technical solution.",
+  "definition": "Needs users must meet in their context of use, derived from user research to guide design.",
+  "phrases": [
+    "what do the people using it need, before we talk technology",
+    "turn interviews and observation into a list of what people need",
+    "nurses wear gloves, so the screen must work for them",
+    "we built what the bosses asked for and the people at the counter can't work with it",
+    "oxo peeler began with somebody whose hands hurt, the need came before the product",
+    "i ride along with the drivers and note what they must be able to do",
+    "needs of people who'll use it",
+    "i'm a farmer, i must read it in bright sun with muddy hands"
+  ],
+  "examples": [
+    {
+      "work": "ISO 9241-210",
+      "kind": "standard",
+      "year": 2010,
+      "how": "Makes specifying them one of the main activities of human-centered design."
+    },
+    {
+      "work": "Software Requirements",
+      "kind": "book",
+      "year": 1999,
+      "how": "Karl Wiegers places them between business and functional requirements."
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C: Web Sustainability Guidelines",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Usability",
+      "url": "https://en.wikipedia.org/wiki/Usability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

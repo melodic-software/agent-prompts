@@ -1,0 +1,44 @@
+{
+  "term": "HDRI",
+  "aka": ["Light probe image", "HDR environment map"],
+  "meaning": "One picture of a real place in every direction that keeps true brightness, from dim corners to blazing sun, ready to light digital objects.",
+  "definition": "High-dynamic-range omnidirectional image recording incident light, used for image-based lighting.",
+  "phrases": [
+    "360 photo of a place that stores how bright the sun really was",
+    "download a sky picture to light my 3D model",
+    "the wraparound photos on Poly Haven for lighting scenes",
+    "normal panorama photos light my model flat because all the bright parts are just white",
+    "the surround pictures blender ships with for previewing materials",
+    "i open the file and it looks like a stretched world map of a street with sky",
+    "sphere panorama merged exposures exr file",
+    "i shot seven exposures in a circle around me, what do i get after merging them"
+  ],
+  "examples": [
+    {
+      "work": "Rendering Synthetic Objects into Real Scenes",
+      "kind": "paper",
+      "year": 1998,
+      "how": "Captures a place's light with a mirrored ball."
+    },
+    {
+      "work": "Poly Haven",
+      "kind": "website",
+      "year": null,
+      "how": "Offers free all-around images for lighting 3D scenes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2406.07520",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Light Probe Image Gallery, Paul Debevec",
+      "url": "https://www.pauldebevec.com/Probes/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

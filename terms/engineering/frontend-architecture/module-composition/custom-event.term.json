@@ -1,0 +1,38 @@
+{
+  "term": "Custom event",
+  "aka": [],
+  "meaning": "One part of a web page announces something of its own making, such as \"item added to cart\", and other parts listen for it as they would for a click.",
+  "definition": "Developer-named DOM event, dispatched like native events, that can carry data in its detail property.",
+  "phrases": [
+    "let two separate parts of a page tell each other something",
+    "send my own signal with data, like a click but self-made",
+    "update the cart counter when another widget adds a product",
+    "price must change when a date is picked, but the two boxes stay strangers",
+    "jquery let me trigger a made-up name, how in plain javascript",
+    "i shout cartfull in one script and hear it in the other",
+    "send own named message with data",
+    "can i invent my own bell on a web page and whoever cares listens"
+  ],
+  "examples": [
+    {
+      "work": "htmx",
+      "kind": "software",
+      "year": null,
+      "how": "The library announces each stage of a request with events of its own."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DOM Standard",
+      "url": "https://dom.spec.whatwg.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CustomEvent (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/CustomEvent",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Trilinear interpolation",
+  "aka": [],
+  "meaning": "Estimating a value at a point inside a small cube from the values at its eight corners, by straight blending along each of the three directions.",
+  "definition": "Interpolation within a 3D grid cell by successive lerps of its eight corner values along each axis.",
+  "phrases": [
+    "estimate the value inside a cube when I only know its eight corners",
+    "smooth out blocky 3D fog that is stored in a coarse grid",
+    "read a color between the stored entries of a 3D color table",
+    "eight light probes around my character like a box, how much of each to use",
+    "minecraft computes terrain only at some spots and fills in between in all three directions",
+    "each corner of a dice has a number and i want the one inside",
+    "blend eight corner values 3d grid",
+    "thermometers in all eight corners of the greenhouse, how warm is it at my tomatoes"
+  ],
+  "examples": [
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "It can use this method to read 3D color tables."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Trilinear interpolation",
+      "url": "https://en.wikipedia.org/wiki/Trilinear_interpolation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Lookup Tables to Accelerate Color Transformations - GPU Gems 2, NVIDIA",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-iii-high-quality-rendering/chapter-24-using-lookup-tables-accelerate-color",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Smooth Voxel Terrain (Part 2)",
+      "url": "https://0fps.net/2012/07/12/smooth-voxel-terrain-part-2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

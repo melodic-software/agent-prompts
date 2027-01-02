@@ -1,0 +1,56 @@
+{
+  "term": "Approximate nearest neighbor search",
+  "aka": ["ANN", "ANN search"],
+  "meaning": "Finding the most similar items among millions almost instantly by checking only a promising part of them, and accepting that now and then a slightly better match is missed.",
+  "definition": "Similarity search that finds most of a query's nearest vectors without comparing all, trading some recall for speed.",
+  "phrases": [
+    "comparing against every stored item is too slow with millions of pictures",
+    "find very similar items fast, a few misses are fine",
+    "similar photo lookup sometimes skips the best match but answers instantly",
+    "our photo app takes 30 seconds to find lookalikes, close enough would be fine",
+    "spotify finds songs like mine out of millions in a blink, how does it skip most",
+    "the quick lookup gave me nine of the ten closest ones, one was missing",
+    "fast similarity lookup, good enough matches",
+    "i cast extras, quickly find a face close enough among millions without seeing them all"
+  ],
+  "examples": [
+    {
+      "work": "DiskANN",
+      "kind": "paper",
+      "year": 2019,
+      "how": "Searches a billion points on one machine with a solid-state drive."
+    },
+    {
+      "work": "Faiss",
+      "kind": "software",
+      "year": null,
+      "how": "Library offering many index types for fast similarity search."
+    },
+    {
+      "work": "pgvector",
+      "kind": "software",
+      "year": null,
+      "how": "Adds approximate vector indexes to the PostgreSQL database."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nearest neighbor search, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Approximate_nearest_neighbor_search",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM Powered Autonomous Agents (Lilian Weng)",
+      "url": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Binary Quantization, Qdrant",
+      "url": "https://qdrant.tech/articles/binary-quantization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

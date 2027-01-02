@@ -1,0 +1,56 @@
+{
+  "term": "Directed acyclic graph",
+  "aka": ["DAG"],
+  "meaning": "Points joined by one-way arrows, where following the arrows never leads back to where you started, so there is always a valid order from first to last.",
+  "definition": "Directed graph with no cycles.",
+  "phrases": [
+    "structure for tasks where some must finish before others can start",
+    "diagram with arrows that never run in a circle",
+    "what is the shape of Git's commit history called",
+    "i need to store courses where each one requires earlier courses",
+    "airflow shows my jobs as boxes with arrows and refuses loops",
+    "boxes and arrows, and you can never come back to the same box",
+    "arrows between points without loops",
+    "river splits and joins but never flows back uphill, what do mathematicians call that"
+  ],
+  "examples": [
+    {
+      "work": "Apache Airflow",
+      "kind": "software",
+      "year": null,
+      "how": "Workflows are defined as tasks with one-way dependencies."
+    },
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Commits point to their parents and form such a graph."
+    },
+    {
+      "work": "Make",
+      "kind": "software",
+      "year": null,
+      "how": "Targets and their prerequisites form such a graph."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Python: graphlib",
+      "url": "https://docs.python.org/3/library/graphlib.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rush: Phantom dependencies",
+      "url": "https://rushjs.io/pages/advanced/phantom_deps/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Directed acyclic graph",
+      "url": "https://en.wikipedia.org/wiki/Directed_acyclic_graph",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

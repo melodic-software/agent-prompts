@@ -1,0 +1,50 @@
+{
+  "term": "Edit distance",
+  "aka": [],
+  "meaning": "A number for how different two words are: the fewest small changes, such as adding, removing or swapping a letter, that turn one into the other.",
+  "definition": "String metric counting the fewest allowed edit operations that turn one string into another.",
+  "phrases": [
+    "count how many letters must change to turn one word into another",
+    "find the dictionary word closest to my typo",
+    "number showing how different two names are, like Meier and Meyer",
+    "two customer lists spell names differently, i need a number for how far apart they are",
+    "like the puzzle turning cat into dog one letter at a time, count the moves",
+    "i typed teh instead of the, is that one mistake or two",
+    "fewest changes between two strings",
+    "biologist here, how many letters differ between two pieces of dna, with gaps"
+  ],
+  "examples": [
+    {
+      "work": "Introduction to Information Retrieval",
+      "kind": "book",
+      "year": 2008,
+      "how": "Uses it to correct misspelled search words."
+    },
+    {
+      "work": "Elasticsearch",
+      "kind": "software",
+      "year": null,
+      "how": "Lets a search allow a small number of letter changes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Edit distance, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Edit_distance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/word-game-mechanics",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

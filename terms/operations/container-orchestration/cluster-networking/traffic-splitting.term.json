@@ -1,0 +1,44 @@
+{
+  "term": "Traffic splitting",
+  "aka": ["weighted routing", "traffic shifting"],
+  "meaning": "Incoming visitors are divided between two running versions by set percentages, such as ninety to the old one and ten to the new one.",
+  "definition": "Routing of requests between service versions by weighted percentages.",
+  "phrases": [
+    "send 10 percent of visitors to the new version",
+    "divide requests between two servers by percentage",
+    "on Google App Engine, run two versions and share visitors between them",
+    "how do i let only every tenth visitor land on the new server",
+    "google cloud run asks me for a percentage next to each revision",
+    "i type 80 next to one version and 20 next to the other, together 100",
+    "visitors by percentage, two versions",
+    "the policeman at the fork sends nine cars left and one right, can a website do that"
+  ],
+  "examples": [
+    {
+      "work": "Google App Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Can divide visitors between versions of an application"
+    },
+    {
+      "work": "Istio",
+      "kind": "software",
+      "year": null,
+      "how": "Routes requests to service versions by weight"
+    }
+  ],
+  "sources": [
+    {
+      "title": "HTTP traffic splitting",
+      "url": "https://gateway-api.sigs.k8s.io/guides/traffic-splitting/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Controlled experiments on the web: survey and practical guide",
+      "url": "https://ai.stanford.edu/~ronnyk/2009controlledExperimentsOnTheWebSurvey.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

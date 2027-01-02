@@ -1,0 +1,38 @@
+{
+  "term": "User story mapping",
+  "aka": ["story mapping", "user story map"],
+  "meaning": "Laying out cards on a wall: the steps people take from left to right, with details below, then cutting rows into releases.",
+  "definition": "Arranging user stories by user activity sequence and priority, then slicing them into releases.",
+  "phrases": [
+    "flat to-do list hides how people actually use our product",
+    "sticky notes in order of what the customer does, details underneath",
+    "how to choose what goes into the first release together",
+    "our backlog has 300 tickets and nobody sees the big picture anymore",
+    "workshop where you lay out your morning from waking up to leaving on sticky notes",
+    "we put cards along the wall and pull a string under version one",
+    "customer journey cards cut into releases",
+    "a comic strip of the customer's day with to-dos hanging under each picture"
+  ],
+  "examples": [
+    {
+      "work": "User Story Mapping",
+      "kind": "book",
+      "year": 2014,
+      "how": "Jeff Patton explains the method with many examples."
+    }
+  ],
+  "sources": [
+    {
+      "title": "User story - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/User_story",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The New User Story Backlog is a Map (Jeff Patton)",
+      "url": "https://jpattonassociates.com/the-new-backlog/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

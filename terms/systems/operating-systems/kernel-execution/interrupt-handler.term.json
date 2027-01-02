@@ -1,0 +1,50 @@
+{
+  "term": "Interrupt handler",
+  "aka": ["Interrupt service routine", "ISR"],
+  "meaning": "The short piece of system code that runs the moment a device calls for attention, such as the routine that fetches a pressed key from the keyboard.",
+  "definition": "Kernel function run when a particular interrupt arrives, doing the urgent work quickly.",
+  "phrases": [
+    "what code runs first when my network card receives data",
+    "want my own function called as soon as a button pin changes",
+    "microcontroller freezes when I do slow work in the button callback",
+    "where do i put code that reads the byte as soon as the serial chip has it",
+    "the function you pass to attachinterrupt on an arduino",
+    "i press the button and a little function runs in the middle of my loop",
+    "code that runs when device calls",
+    "fireman's job in code: alarm rings, slide down, be quick, go back to sleep"
+  ],
+  "examples": [
+    {
+      "work": "Arduino",
+      "kind": "device",
+      "year": null,
+      "how": "Sketches register their own with the function attachInterrupt."
+    },
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Device drivers register theirs with the kernel."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Linux generic IRQ handling (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/core-api/genericirq.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interrupt handler (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Interrupt_handler",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event Queue, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/event-queue.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

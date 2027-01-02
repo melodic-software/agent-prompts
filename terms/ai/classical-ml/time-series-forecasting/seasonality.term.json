@@ -1,0 +1,44 @@
+{
+  "term": "Seasonality",
+  "aka": ["Seasonal component"],
+  "meaning": "The numbers go up and down in the same way at the same time every year, week or day, like ice cream sales each summer.",
+  "definition": "Time series pattern repeating at a fixed, known period, such as a week or year.",
+  "phrases": [
+    "my sales jump every December and drop every January",
+    "how to predict numbers that repeat the same pattern each year",
+    "website visits always dip on weekends, what is that called",
+    "heating oil orders explode each autumn and i never have enough drivers",
+    "google trends line for pumpkin spice shoots up every fall",
+    "the same bump comes back in my chart at the same spot every twelve months",
+    "regular yearly ups and downs",
+    "farmer, hens lay less each winter, is there a word for numbers like that"
+  ],
+  "examples": [
+    {
+      "work": "Google Trends",
+      "kind": "website",
+      "year": null,
+      "how": "Searches for holidays and seasonal goods peak at the same time each year."
+    },
+    {
+      "work": "Keeling Curve",
+      "kind": "website",
+      "year": null,
+      "how": "Carbon dioxide readings rise and fall once every year along a climbing line."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Time series patterns, Forecasting: Principles and Practice",
+      "url": "https://otexts.com/fpp3/tspatterns.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Seasonality",
+      "url": "https://en.wikipedia.org/wiki/Seasonality",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

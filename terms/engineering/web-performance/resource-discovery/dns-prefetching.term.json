@@ -1,0 +1,38 @@
+{
+  "term": "DNS prefetching",
+  "aka": ["dns-prefetch"],
+  "meaning": "The browser looks up the numeric address behind another site's name ahead of time, but does not connect to it or download anything yet.",
+  "definition": "Resource hint that resolves a domain name before any request, without opening a connection.",
+  "phrases": [
+    "First request to another site's name always wastes time on lookup",
+    "Look up outside addresses early, before anyone clicks a link",
+    "Page uses many outside services and each name lookup adds delay",
+    "finding the payment site's number takes time, do it beforehand without connecting",
+    "chrome used to look up the names behind all links in advance",
+    "i put the other site's name in the head, yet nothing is downloaded",
+    "resolve other domains ahead of time",
+    "look the number up in the phone book already, but don't dial"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Can resolve the domains of links on a page in advance."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Using dns-prefetch - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/dns-prefetch",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Link prefetching",
+      "url": "https://en.wikipedia.org/wiki/Link_prefetching",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

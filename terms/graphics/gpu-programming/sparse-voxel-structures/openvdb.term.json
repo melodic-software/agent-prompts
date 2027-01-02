@@ -1,0 +1,50 @@
+{
+  "term": "OpenVDB",
+  "aka": [],
+  "meaning": "The name of the film industry's free toolkit and file format for clouds, smoke and explosions, which stores only the filled parts of an enormous 3D grid.",
+  "definition": "Open-source C++ library and file format for sparse volumetric data, based on the VDB tree.",
+  "phrases": [
+    "file format for exchanging smoke and clouds between film effects programs",
+    "edit huge 3D clouds without storing all the empty air",
+    "files from Houdini that contain an explosion as a 3D grid",
+    "i want to move a simulated cloud from houdini to blender, which file do i save",
+    "dreamworks made it for the clouds in puss in boots and gives it away",
+    "a folder full of numbered smoke files, one for each picture of my explosion",
+    "free film smoke volume library",
+    "open vbd or vdb, the puff files that my effects colleague keeps sending me"
+  ],
+  "examples": [
+    {
+      "work": "VDB: High-Resolution Sparse Volumes with Dynamic Topology",
+      "kind": "paper",
+      "year": 2013,
+      "how": "Describes the data structure behind the library."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Imports and renders volume files in this format."
+    },
+    {
+      "work": "Houdini",
+      "kind": "software",
+      "year": null,
+      "how": "Creates, edits and exports volumes in this format."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenVDB",
+      "url": "https://www.openvdb.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenVDB",
+      "url": "https://en.wikipedia.org/wiki/OpenVDB",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

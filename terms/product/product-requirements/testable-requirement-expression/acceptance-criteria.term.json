@@ -1,0 +1,38 @@
+{
+  "term": "Acceptance criteria",
+  "aka": [],
+  "meaning": "A short checklist attached to one piece of planned work, saying exactly what it must do before the person who asked for it will agree that it is finished.",
+  "definition": "Pass-or-fail conditions a work item must satisfy to be accepted by a user, customer or product owner.",
+  "phrases": [
+    "developer says it's finished but it doesn't do what I asked",
+    "checklist for one feature so we agree when it counts as done",
+    "task tickets with a list of conditions under the description",
+    "we keep fighting about whether a ticket is finished or not",
+    "given when then lines at the bottom of a jira ticket, what are those",
+    "i tick off each point on the card and then the customer says okay",
+    "conditions for signing off one ticket",
+    "before i paint the room we agree what you will look at before paying"
+  ],
+  "examples": [
+    {
+      "work": "User Stories Applied",
+      "kind": "book",
+      "year": 2004,
+      "how": "Pairs each story with the tests that decide whether it is accepted."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Example Mapping - Cucumber documentation",
+      "url": "https://cucumber.io/docs/bdd/example-mapping/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Acceptance criteria - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Acceptance_criteria",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

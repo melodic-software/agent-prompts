@@ -1,0 +1,37 @@
+{
+  "term": "Anisotropic filtering",
+  "aka": ["AF"],
+  "meaning": "Road markings and floor tiles that stretch away at a shallow angle stay sharp in the distance instead of turning into a blurry smear.",
+  "definition": "Texture filtering that takes extra samples along the axis of greatest compression on obliquely viewed surfaces.",
+  "phrases": [
+    "the road gets blurry a few meters ahead of my car",
+    "keep floor tiles sharp when seen at a flat angle",
+    "game graphics menu setting from 2x to 16x, what does it do",
+    "lane markings turn into gray mush a short way down the highway",
+    "setting in the skyrim launcher that makes cobblestone paths crisp far away",
+    "the wall straight ahead is sharp, but the ground stretching away is smeared",
+    "ground texture sharpness at grazing angle",
+    "if i lay a newspaper flat and look along it, the game version goes fuzzy"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CanvasItem - Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_canvasitem.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Anisotropic filtering (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anisotropic_filtering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crafting a Next-Gen Material Pipeline for The Order: 1886",
+      "url": "https://blog.selfshadow.com/publications/s2013-shading-course/rad/s2013_pbs_rad_notes.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

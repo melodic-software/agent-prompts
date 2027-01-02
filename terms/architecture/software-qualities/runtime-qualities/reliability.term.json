@@ -1,0 +1,50 @@
+{
+  "term": "Reliability",
+  "aka": [],
+  "meaning": "It keeps doing its job correctly for as long as you depend on it, without breaking down under normal conditions.",
+  "definition": "Quality attribute: ability to perform specified functions under stated conditions for a given period without failure.",
+  "phrases": [
+    "app works most days but fails at random, I need to count on it",
+    "want software that gives the right result every single time for months",
+    "ticket machine at the station breaks down every few days",
+    "i can't plan my day around a tool that works only when it's in the mood",
+    "my old nokia 3310 simply worked, day after day, for years",
+    "i press start a hundred times and it starts a hundred times",
+    "keeps working, rarely breaks, every day",
+    "our old milkman came every morning for thirty years, i want a program like him"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Presents it as one of three main concerns for data systems."
+    },
+    {
+      "work": "Site Reliability Engineering",
+      "kind": "book",
+      "year": 2016,
+      "how": "Describes how Google keeps large services dependable."
+    },
+    {
+      "work": "ISO/IEC 25010",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Lists it as a main characteristic of product quality."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reliability, availability and serviceability (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Reliability,_availability_and_serviceability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "atlassian.com",
+      "url": "https://www.atlassian.com/incident-management/kpis/reliability-vs-availability",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

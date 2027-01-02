@@ -1,0 +1,38 @@
+{
+  "term": "Privacy Zuckering",
+  "aka": [],
+  "meaning": "A service gets you to reveal more about yourself than you meant to, through confusing choices and sharing that is switched on from the start.",
+  "definition": "Deceptive pattern tricking users into disclosing more personal data than intended; named after Mark Zuckerberg.",
+  "phrases": [
+    "my posts were public and I never realized it",
+    "help people share only what they really intend to share",
+    "social network made me reveal more about myself than I wanted",
+    "i told this app far more than i planned, how did it get that out of me",
+    "named after the facebook boss: tricking people into telling more than they want",
+    "i filled in my profile and now strangers know my school and birthday",
+    "tricked into oversharing personal stuff",
+    "chatty hairdresser asks little things until she knows my whole life, app version"
+  ],
+  "examples": [
+    {
+      "work": "Facebook",
+      "kind": "website",
+      "year": null,
+      "how": "Its early sharing settings inspired the name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "An Ontology of Dark Patterns Knowledge (Gray et al.)",
+      "url": "https://arxiv.org/pdf/2309.09640",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Dark pattern",
+      "url": "https://en.wikipedia.org/wiki/Dark_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

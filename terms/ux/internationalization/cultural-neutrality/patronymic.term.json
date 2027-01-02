@@ -1,0 +1,50 @@
+{
+  "term": "Patronymic",
+  "aka": [],
+  "meaning": "Part of someone's name is made from their father's first name, so brother and sister can have different endings, and it is not a family surname.",
+  "definition": "Name component derived from the given name of the father or an earlier male ancestor.",
+  "phrases": [
+    "why do Icelandic siblings have different last names",
+    "our sign-up form wrongly treats the father's name as a surname",
+    "Russian novel characters all have a middle name ending in -ovich or -ovna",
+    "my danish ancestors are called something else in every generation, how do i trace them",
+    "singer björk's second name just means daughter of guðmundur",
+    "his name ends in -son, his sister's in -dóttir, same parents",
+    "son of daughter of names",
+    "if my dad is called jon, am i jonsson then"
+  ],
+  "examples": [
+    {
+      "work": "Thor",
+      "kind": "film",
+      "year": 2011,
+      "how": "The hero is called Odinson, son of Odin."
+    },
+    {
+      "work": "Anna Karenina",
+      "kind": "book",
+      "year": 1878,
+      "how": "Characters politely address each other by first name and father's name."
+    },
+    {
+      "work": "Crime and Punishment",
+      "kind": "book",
+      "year": 1866,
+      "how": "The hero Rodion Romanovich carries his father's name, Roman."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Personal names around the world (W3C)",
+      "url": "https://www.w3.org/International/questions/qa-personal-names",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Patronymic",
+      "url": "https://en.wikipedia.org/wiki/Patronymic",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

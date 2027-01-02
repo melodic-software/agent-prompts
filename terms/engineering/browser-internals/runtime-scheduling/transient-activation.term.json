@@ -1,0 +1,31 @@
+{
+  "term": "Transient activation",
+  "aka": ["Transient user activation"],
+  "meaning": "For only a few moments after a click or key press, a page may open a pop-up or go fullscreen; if it waits too long, the browser refuses.",
+  "definition": "Short-lived user activation state, following a click or key press, that gates certain APIs.",
+  "phrases": [
+    "pop-up is blocked when I open it after a slow server reply",
+    "fullscreen works right after the click but not some seconds later",
+    "how long after a click can a page still open a window",
+    "share button asks my server first and then the browser says not allowed",
+    "safari refuses to copy to the clipboard after my await, though i did click",
+    "i press the button, wait five seconds, and the new window does not come",
+    "click permission expires after seconds",
+    "door buzzer: push quickly or it locks again, but for pop-ups on a website"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: User interaction",
+      "url": "https://html.spec.whatwg.org/multipage/interaction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transient activation",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Transient_activation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

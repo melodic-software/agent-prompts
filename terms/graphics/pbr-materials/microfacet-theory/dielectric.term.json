@@ -1,0 +1,31 @@
+{
+  "term": "Dielectric",
+  "aka": ["nonmetal", "insulator"],
+  "meaning": "The class of materials such as plastic, wood, glass, stone and skin: their shine is weak and keeps the lamp's color, while their own color comes from below it.",
+  "definition": "Electrically insulating material: weak, untinted specular reflection, with remaining light refracting inside.",
+  "phrases": [
+    "why is the shine on red plastic white, not red",
+    "what group are wood, skin and plastic in, opposite of gold",
+    "which value do I set so paint does not look like steel",
+    "my painted wood looks like tin, the highlight took on the paint color",
+    "the red balls in snooker on tv, always with white lamp spots on them",
+    "the lamp spot on my apple is white even though the apple is red",
+    "rubber ceramic paint, not steel",
+    "electricians call the insulating stuff that, what does it mean for shine"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dielectric BSDF, Physically Based Rendering, 4th edition",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Dielectric_BSDF",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

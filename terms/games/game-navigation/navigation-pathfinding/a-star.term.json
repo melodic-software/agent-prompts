@@ -1,0 +1,44 @@
+{
+  "term": "A*",
+  "aka": ["A* search", "A* algorithm", "A-star"],
+  "meaning": "The computer finds the cheapest route between two places by trying the spots first that seem to lead toward the destination, instead of searching evenly in all directions.",
+  "definition": "Best-first pathfinding ordering nodes by cost so far plus a heuristic estimate of remaining cost.",
+  "phrases": [
+    "how do units find the shortest way around walls so quickly",
+    "make my enemy find the cheapest route to the player without checking everything",
+    "strategy game soldiers walk around a lake straight to where I clicked",
+    "my route finder looks behind the start too, it should lean toward the target",
+    "maze videos where colored squares creep from start to finish, mostly toward the goal",
+    "it adds the steps so far to a guess of how many are left",
+    "cheapest route plus guessed remaining distance",
+    "taxi driver tries the streets that lead roughly to the airport first"
+  ],
+  "examples": [
+    {
+      "work": "F.E.A.R.",
+      "kind": "game",
+      "year": 2005,
+      "how": "Enemies use it to find routes and also to plan their actions."
+    },
+    {
+      "work": "A Formal Basis for the Heuristic Determination of Minimum Cost Paths",
+      "kind": "paper",
+      "year": 1968,
+      "how": "The paper that introduced the method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A* search algorithm (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/A*_search_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to the A* Algorithm (Red Blob Games)",
+      "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

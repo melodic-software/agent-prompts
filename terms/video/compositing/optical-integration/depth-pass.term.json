@@ -1,0 +1,44 @@
+{
+  "term": "Depth pass",
+  "aka": ["Depth map", "Z-depth", "Z-depth pass", "Z-pass"],
+  "meaning": "A gray version of a picture in which brightness means how far away each thing is, used later to add fog or blur to distant parts.",
+  "definition": "Render pass storing each pixel's distance from the camera.",
+  "phrases": [
+    "gray picture where near things are light and far things dark",
+    "add fog only to distant parts of a finished 3D image",
+    "phone photo whose background blur can be changed later",
+    "i want to change the blur of my 3d shot later without computing it all again",
+    "facebook 3d photos, the hidden gray picture that knows what is close",
+    "one of my render files is just white up front fading to black far away",
+    "grayscale distance image per pixel",
+    "like shading on a sea chart, except it says how far each thing is from the camera"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Renders can include the distance of every pixel."
+    },
+    {
+      "work": "iPhone",
+      "kind": "device",
+      "year": null,
+      "how": "Portrait photos store depth, so blur can be changed afterward."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2304.07743",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Depth map, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Depth_map",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

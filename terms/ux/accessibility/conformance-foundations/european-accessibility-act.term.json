@@ -1,0 +1,38 @@
+{
+  "term": "European Accessibility Act",
+  "aka": ["EAA"],
+  "meaning": "The EU-wide law that makes companies offer things like online shops, banking, e-books, phones and ticket machines in a form disabled people can use.",
+  "definition": "EU Directive 2019/882 setting common accessibility requirements for certain products and services, applied since June 2025.",
+  "phrases": [
+    "since 2025 our online shop must work for disabled customers in Europe",
+    "which EU law forces banks and shops to serve disabled people online",
+    "are e-book readers legally required to work for blind people in Europe",
+    "small web shop in austria, do we get fined if blind people cannot order",
+    "everybody talked about june 2025 and shops that must serve disabled customers",
+    "my spanish bank changes its app because of new brussels rules for disabled people",
+    "eu law disabled customers online shops",
+    "do our bus ticket machines have to talk now that brussels has decided"
+  ],
+  "examples": [
+    {
+      "work": "Directive (EU) 2019/882",
+      "kind": "standard",
+      "year": 2019,
+      "how": "The text of the law itself, adopted by the European Union."
+    }
+  ],
+  "sources": [
+    {
+      "title": "WCAG 2 Overview",
+      "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "European Accessibility Act",
+      "url": "https://en.wikipedia.org/wiki/European_Accessibility_Act",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Value clamping",
+  "aka": ["clamping", "clamp"],
+  "meaning": "Keeping a number inside a lowest and a highest limit: anything beyond a limit is set to exactly that limit, and everything between stays as it is.",
+  "definition": "Restriction of a value to a range by setting out-of-range values to the nearest bound.",
+  "phrases": [
+    "health should never go below zero or above the maximum",
+    "number keeps growing past its limit, hold it at the edge",
+    "stop the camera from tilting further than straight up or down",
+    "volume shows 11 when i keep pressing, it should just stay at 10",
+    "potion in pokemon at almost full health, it only fills up to the maximum",
+    "if more than 100 make it 100, if less than 0 make it 0",
+    "limit number between min and max",
+    "turn the radiator knob as you like, never below one or above five"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Clamp (function)",
+      "url": "https://en.wikipedia.org/wiki/Clamp_(function)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modern Fluid Typography Using CSS Clamp - Smashing Magazine",
+      "url": "https://www.smashingmagazine.com/2022/01/modern-fluid-typography-css-clamp/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

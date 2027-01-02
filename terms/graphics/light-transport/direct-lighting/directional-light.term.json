@@ -1,0 +1,50 @@
+{
+  "term": "Directional light",
+  "aka": ["Distant light"],
+  "meaning": "A light that shines from one direction with equal strength everywhere, like the sun, so that all shadows run parallel wherever you place it.",
+  "definition": "Light source infinitely far away, with parallel rays and no distance falloff.",
+  "phrases": [
+    "light for the sun where all shadows point the same way",
+    "moving the lamp changes nothing, only turning it does",
+    "shadows outdoors fan out as if the sun were nearby",
+    "daylight over my whole town without hanging a lamp over each house",
+    "lamp that is already in every new unity scene, no matter where it sits",
+    "i drag the sun icon around and nothing happens until i tilt it",
+    "sun lamp same angle everywhere",
+    "the rain falls slanted, every drop the same way, i want that with sunshine"
+  ],
+  "examples": [
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "New 3D scenes usually start with one that acts as the sun."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Serves as the sun or moon in outdoor levels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "3D lights and shadows - Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/lights_and_shadows.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Light casters - LearnOpenGL",
+      "url": "https://learnopengl.com/Lighting/Light-casters",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Sampling of Shadow Techniques",
+      "url": "https://therealmjp.github.io/posts/shadow-maps/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

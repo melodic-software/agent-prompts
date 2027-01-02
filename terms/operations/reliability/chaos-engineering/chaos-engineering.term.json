@@ -1,0 +1,44 @@
+{
+  "term": "Chaos engineering",
+  "aka": [],
+  "meaning": "Breaking things on purpose in a running system, in careful trials, to find out whether it copes before a real breakdown does it for you.",
+  "definition": "Discipline of experimenting on a system to build confidence that it withstands turbulent production conditions.",
+  "phrases": [
+    "switch off servers on purpose to see whether the site survives",
+    "want proof that our system copes with breakdowns before customers find out",
+    "a tool randomly kills machines during working hours at Netflix",
+    "our boss says we can survive a dead server, i want to try that for real",
+    "the monkey from netflix that pulls the plug on random servers",
+    "we pick a wednesday afternoon, shut something off and watch how the site behaves",
+    "deliberate outages as controlled experiments",
+    "a vaccine makes you a little sick so you stay healthy, can you do that to a website"
+  ],
+  "examples": [
+    {
+      "work": "Chaos Monkey",
+      "kind": "software",
+      "year": null,
+      "how": "Netflix tool that randomly shuts down servers in live operation."
+    },
+    {
+      "work": "Gremlin",
+      "kind": "software",
+      "year": null,
+      "how": "Commercial service for running controlled failure experiments."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chaos engineering (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chaos_engineering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Principles of Chaos Engineering",
+      "url": "https://principlesofchaos.org/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

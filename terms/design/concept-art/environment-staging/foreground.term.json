@@ -1,0 +1,44 @@
+{
+  "term": "Foreground",
+  "aka": ["FG"],
+  "meaning": "The part of a picture that seems closest to the viewer, often at the bottom edge, such as grass or a branch right in front.",
+  "definition": "Area of a picture's depth that appears nearest the viewer.",
+  "phrases": [
+    "the things closest to us in a landscape painting",
+    "I want something very near to the viewer to add depth",
+    "Hiroshige print with a big tree trunk right in front",
+    "my mountain photo is dull, should i get some flowers close to the camera",
+    "ori and the blind forest has dark leaves that slide past, closest to the screen",
+    "blurry twigs at the bottom that i could almost touch",
+    "nearest part of the scene",
+    "the front row, where the little ones sit on the floor in class photos"
+  ],
+  "examples": [
+    {
+      "work": "Plum Park in Kameido (Hiroshige)",
+      "kind": "artwork",
+      "year": 1857,
+      "how": "A tree so close that it is cut off fills the front."
+    },
+    {
+      "work": "The Hunters in the Snow (Pieter Bruegel the Elder)",
+      "kind": "artwork",
+      "year": 1565,
+      "how": "Hunters, dogs and bare trees stand nearest to us."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Repoussoir",
+      "url": "https://en.wikipedia.org/wiki/Repoussoir",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Camera Panning Speed",
+      "url": "https://www.red.com/red-101/camera-panning-speed",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

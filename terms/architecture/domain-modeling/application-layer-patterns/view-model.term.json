@@ -1,0 +1,44 @@
+{
+  "term": "View model",
+  "aka": [],
+  "meaning": "Data prepared for exactly one screen: already selected, combined and formatted the way the page shows it, separate from the business data behind it.",
+  "definition": "Object exposing the data and commands a view needs, shaped for presentation.",
+  "phrases": [
+    "my page template does calculations and formats dates itself",
+    "shape data for one screen without touching the business classes",
+    "profile page needs name, order count and a formatted date together",
+    "i pull from five classes just to fill one page, the html is messy",
+    "wpf apps where the window shows whatever is in a special class behind it",
+    "my class only has the texts and numbers that the profile page shows",
+    "class with ready-to-show page data",
+    "kitchen sends out a finished plate, not the whole pantry, for web pages"
+  ],
+  "examples": [
+    {
+      "work": "Android Jetpack",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a class that holds the state of a screen."
+    },
+    {
+      "work": "ASP.NET Core",
+      "kind": "software",
+      "year": null,
+      "how": "Controllers commonly pass such an object to a page template."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Views in ASP.NET Core MVC",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/mvc/views/overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Model-view-viewmodel",
+      "url": "https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

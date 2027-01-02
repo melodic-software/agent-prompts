@@ -1,0 +1,56 @@
+{
+  "term": "Behavior tree",
+  "aka": ["BT"],
+  "meaning": "A branching chart of a game character's conduct, checked from the top down: try fighting, if that fails try hiding, otherwise patrol; each step reports success, failure or still busy.",
+  "definition": "Hierarchy of control-flow and action nodes, each returning success, failure or running, that drives NPC behavior.",
+  "phrases": [
+    "my enemy's if-then rules became a mess, want them in neat branches",
+    "build a guard who tries attack, then cover, then patrol in order",
+    "the chart used in Unreal Engine to decide what an enemy does",
+    "i keep adding special cases to my guard and can't see through it anymore",
+    "halo 2 aliens supposedly run on some kind of branching chart",
+    "boxes joined by lines from top to bottom, some green, some red",
+    "priorities and fallbacks chart for enemies",
+    "doctors have charts, try this first, otherwise that, i need one for a monster"
+  ],
+  "examples": [
+    {
+      "work": "Spore",
+      "kind": "game",
+      "year": 2008,
+      "how": "Creatures choose their actions with behavior trees."
+    },
+    {
+      "work": "Halo 2",
+      "kind": "game",
+      "year": 2004,
+      "how": "Its enemies made this way of structuring game AI widely known."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Its editor lets developers build enemy logic as a tree."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2107.13738v1.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Behavior tree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Behavior_tree_(artificial_intelligence,_robotics_and_control)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Behavior Tree Starter Kit - Game AI Pro",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter06_The_Behavior_Tree_Starter_Kit.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "copy_file_range",
+  "aka": [],
+  "meaning": "A Linux request that duplicates a stretch of one file into another inside the system itself, without carrying the data through the program.",
+  "definition": "Linux system call that copies a byte range between files in the kernel, allowing file system offload.",
+  "phrases": [
+    "duplicate a huge file on Linux without loading it into my program",
+    "let the file server duplicate data itself instead of sending it twice",
+    "which Linux call do file tools use to duplicate data quickly",
+    "my program reads and writes 100 gb just to clone a file, can linux do it alone",
+    "gnu cp got much faster on nfs 4.2 shares, which system function is behind it",
+    "strace of cp shows no reads, just one call with two files and a length",
+    "kernel side file duplication syscall offset length",
+    "ask the archive to photocopy pages 5 to 90 itself instead of carrying them home, on linux"
+  ],
+  "examples": [
+    {
+      "work": "GNU Coreutils",
+      "kind": "software",
+      "year": null,
+      "how": "Its cp command can use the call to copy files"
+    },
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Provides the system call to programs"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Overview of the Linux Virtual File System (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/filesystems/vfs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "copy_file_range(2)",
+      "url": "https://man7.org/linux/man-pages/man2/copy_file_range.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zero-copy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zero-copy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

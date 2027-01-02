@@ -1,0 +1,50 @@
+{
+  "term": "Backport",
+  "aka": ["backporting"],
+  "meaning": "A repair made for the newest version is adapted and added to an older version that people still use, so they get it without upgrading.",
+  "definition": "Application of a change from a newer version to an older, still supported one.",
+  "phrases": [
+    "security fix exists only in the newest version, but we cannot upgrade",
+    "how to bring a fix to last year's version that customers still run",
+    "distribution says the hole is fixed although the version number looks old",
+    "our old version has the same hole, can they patch that one too",
+    "red hat puts new repairs into its years-old linux kernel",
+    "i fixed it in the new code, now i have to rewrite the fix for version 2",
+    "apply new fix to old version",
+    "mechanic here, fitting this year's safety part into the model from five years ago"
+  ],
+  "examples": [
+    {
+      "work": "Debian",
+      "kind": "software",
+      "year": null,
+      "how": "Stable releases receive security fixes adapted from newer upstream versions."
+    },
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Stable and long-term branches receive selected fixes from the main line."
+    }
+  ],
+  "sources": [
+    {
+      "title": "API Versions - GitHub Docs",
+      "url": "https://docs.github.com/en/rest/about-the-rest-api/api-versions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Material Icons guide, Google Fonts",
+      "url": "https://developers.google.com/fonts/docs/material_icons",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Backporting",
+      "url": "https://en.wikipedia.org/wiki/Backporting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

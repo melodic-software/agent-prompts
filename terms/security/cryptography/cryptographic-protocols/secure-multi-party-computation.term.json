@@ -1,0 +1,44 @@
+{
+  "term": "Secure multi-party computation",
+  "aka": ["MPC", "Multi-party computation", "SMPC"],
+  "meaning": "Several people work out a shared result, such as their average salary, and nobody learns anyone else's number beyond what the result shows.",
+  "definition": "Cryptographic protocols letting parties compute a function over private inputs, revealing only the output.",
+  "phrases": [
+    "find our average pay without anyone revealing their own",
+    "hospitals want joint statistics but may not show each other patient data",
+    "how Danish farmers held a sugar beet auction with secret bids",
+    "three banks want to find shared fraudsters but may not show each other their customers",
+    "two millionaires want to know who is richer without saying how much they have",
+    "each of us typed a number, only the sum came up, nobody saw the others",
+    "joint calculation private inputs no middleman",
+    "kids find out who got the most candy without anyone showing their bag"
+  ],
+  "examples": [
+    {
+      "work": "Secure Multiparty Computation Goes Live",
+      "kind": "paper",
+      "year": 2009,
+      "how": "Reports on a Danish sugar beet auction whose bids stayed secret."
+    },
+    {
+      "work": "Protocols for Secure Computations",
+      "kind": "paper",
+      "year": 1982,
+      "how": "Andrew Yao asks how two millionaires can compare their wealth secretly."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2505.02077",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Secure multi-party computation, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Secure_multi-party_computation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

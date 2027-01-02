@@ -1,0 +1,31 @@
+{
+  "term": "Standard ligatures",
+  "aka": ["common ligatures", "liga"],
+  "meaning": "Letter pairs that would bump into each other, such as f and i, automatically appear as one joined shape in ordinary reading text.",
+  "definition": "Default-on ligatures for normal text, typically preventing glyph collisions.",
+  "phrases": [
+    "f and i are joined into one shape in my book",
+    "stop the f from crashing into the dot of the i",
+    "why do two letters merge when I type them in a document",
+    "the hook of my f hits the dot of the next letter in find",
+    "in old metal printing there was one single piece for f and i together",
+    "the dot on the i disappears every time there's an f before it",
+    "merged f and i body text",
+    "f and l are roommates sharing one wall in the word flower"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Registered features: 'liga', Standard Ligatures",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ligature (writing)",
+      "url": "https://en.wikipedia.org/wiki/Ligature_(writing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

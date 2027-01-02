@@ -1,0 +1,44 @@
+{
+  "term": "Mark-compact collection",
+  "aka": [],
+  "meaning": "Automatic memory cleanup first finds everything still in use, then slides those things together at one end, so all the free space becomes one solid stretch.",
+  "definition": "Tracing garbage collection that marks live objects, then compacts them in place and updates references.",
+  "phrases": [
+    "cleanup that also pushes the surviving objects together so no gaps remain",
+    "want free memory in one piece without reserving a second empty half",
+    "long-running program has plenty of free memory but only in tiny holes",
+    "after cleaning, i want all survivors packed at the start and one big empty rest",
+    "java's serial collector tags the living in the old area and then slides them together",
+    "after a full cleanup my objects have new addresses, all right next to each other",
+    "tag live objects then slide together",
+    "throw out the junk first, then push all remaining books to the left of the shelf"
+  ],
+  "examples": [
+    {
+      "work": "The Garbage Collection Handbook",
+      "kind": "book",
+      "year": 2011,
+      "how": "Devotes a chapter to this family of algorithms."
+    },
+    {
+      "work": "OpenJDK HotSpot",
+      "kind": "software",
+      "year": null,
+      "how": "Its serial collector marks and compacts the old generation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Memory Management Reference: glossary",
+      "url": "https://www.memorymanagement.org/glossary/m.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mark-compact algorithm",
+      "url": "https://en.wikipedia.org/wiki/Mark%E2%80%93compact_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

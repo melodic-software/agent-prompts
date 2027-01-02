@@ -1,0 +1,50 @@
+{
+  "term": "Explicit Congestion Notification",
+  "aka": ["ECN"],
+  "meaning": "When a router gets crowded, it stamps a warning on passing data instead of throwing it away, so the sender slows down before anything is lost.",
+  "definition": "IP and TCP extension that lets routers signal congestion by marking packets instead of dropping them.",
+  "phrases": [
+    "can routers warn senders to slow down instead of dropping data",
+    "avoid losing data just to learn that the network is full",
+    "data center paper where switches mark data when queues grow",
+    "want the switch to shout slow down before it has to throw stuff away",
+    "apple's l4s demo where packets get stamped and the call stays smooth",
+    "the letters ce show up on some packets in my capture",
+    "mark packets instead of dropping them",
+    "amber light before the jam, so nobody has to crash first"
+  ],
+  "examples": [
+    {
+      "work": "L4S architecture (RFC 9330)",
+      "kind": "standard",
+      "year": 2023,
+      "how": "Uses frequent congestion marks to keep queues very short."
+    },
+    {
+      "work": "Data Center TCP (DCTCP)",
+      "kind": "paper",
+      "year": 2010,
+      "how": "Senders slow down in proportion to the share of marked packets."
+    },
+    {
+      "work": "RFC 3168",
+      "kind": "standard",
+      "year": 2001,
+      "how": "Adds the marking to IP and TCP."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 3168: The Addition of Explicit Congestion Notification (ECN) to IP",
+      "url": "https://www.rfc-editor.org/rfc/rfc3168.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Explicit Congestion Notification",
+      "url": "https://en.wikipedia.org/wiki/Explicit_Congestion_Notification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

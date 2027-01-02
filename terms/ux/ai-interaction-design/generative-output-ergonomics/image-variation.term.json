@@ -1,0 +1,44 @@
+{
+  "term": "Image variation",
+  "aka": ["Variation"],
+  "meaning": "I like one AI picture and want several siblings of it: the same subject and mood, each a bit different, to choose from.",
+  "definition": "New sample derived from an existing image, keeping subject and style but differing in details or composition.",
+  "phrases": [
+    "show me four more pictures like this one, but slightly different",
+    "button that makes new versions of the picture I picked",
+    "explore alternatives of a logo idea without writing a new description",
+    "this one is nearly right, i want a handful of close cousins to pick from",
+    "the v1 to v4 buttons under the grid in midjourney",
+    "i click on my favorite and four lookalikes show up",
+    "more like this, small differences",
+    "same dress, same fabric, but show me a few other cuts of the sketch, says the tailor"
+  ],
+  "examples": [
+    {
+      "work": "DALL-E 2",
+      "kind": "software",
+      "year": null,
+      "how": "Could create alternative versions of an uploaded picture."
+    },
+    {
+      "work": "Midjourney",
+      "kind": "software",
+      "year": null,
+      "how": "Buttons under a result create subtle or strong alternatives."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Image variation, Diffusers documentation",
+      "url": "https://huggingface.co/docs/diffusers/api/pipelines/stable_diffusion/image_variation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stable Diffusion web UI: Features",
+      "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

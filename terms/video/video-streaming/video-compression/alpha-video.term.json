@@ -1,0 +1,44 @@
+{
+  "term": "Alpha video",
+  "aka": ["Video with alpha", "Transparent video"],
+  "meaning": "A moving clip with a see-through background, so that only the person or object appears on top of whatever page or picture lies behind it.",
+  "definition": "Video with an alpha channel giving per-pixel opacity for compositing over other content.",
+  "phrases": [
+    "my clip shows a black box instead of a see-through background",
+    "put a moving character over my web page without a rectangle",
+    "animated logo clip that lays over other footage in the editor",
+    "need a dancing mascot on our site with no box around it",
+    "twitch alerts where a cartoon hops in and the game still shows around it",
+    "around the person there is only a checkerboard",
+    "webm prores clip no background",
+    "a sticker that moves, cut out around the flower, for my shop's homepage"
+  ],
+  "examples": [
+    {
+      "work": "Adobe After Effects",
+      "kind": "software",
+      "year": null,
+      "how": "Renders motion graphics with an alpha channel for later compositing."
+    },
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Plays WebM clips with transparency over web page content."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alpha transparency in Chrome video",
+      "url": "https://developer.chrome.com/blog/alpha-transparency-in-chrome-video",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HEVC Video with Alpha",
+      "url": "https://developer.apple.com/videos/play/wwdc2019/506/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

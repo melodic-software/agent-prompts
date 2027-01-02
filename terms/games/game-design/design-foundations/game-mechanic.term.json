@@ -1,0 +1,50 @@
+{
+  "term": "Game mechanic",
+  "aka": ["mechanic"],
+  "meaning": "One of the building blocks that a game is made of: something the rules let you do, and what happens when you do it.",
+  "definition": "Rule or system that defines what players can do and how the game state responds.",
+  "phrases": [
+    "what is the general word for things like jumping, trading or rolling dice",
+    "looking for a fresh rule to build my whole game around",
+    "in Portal you connect two holes and walk through walls",
+    "my game is only walking and talking, it needs something to do",
+    "tetris, turning pieces and clearing full lines, what do you call each such thing",
+    "i press a and can pull things with a rope, that is new here",
+    "single rule-based action with effect",
+    "a lego brick, but for the rules a game is put together from"
+  ],
+  "examples": [
+    {
+      "work": "Baba Is You",
+      "kind": "game",
+      "year": 2019,
+      "how": "Pushing word blocks changes the rules of the level."
+    },
+    {
+      "work": "Portal",
+      "kind": "game",
+      "year": 2007,
+      "how": "Two linked openings let you pass through walls."
+    },
+    {
+      "work": "Super Mario Bros.",
+      "kind": "game",
+      "year": 1985,
+      "how": "Jumping crosses gaps, defeats enemies and hits blocks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Game mechanics",
+      "url": "https://en.wikipedia.org/wiki/Game_mechanics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/game-platforms/storytelling-in-games-and-interactive-media-chapter-7",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

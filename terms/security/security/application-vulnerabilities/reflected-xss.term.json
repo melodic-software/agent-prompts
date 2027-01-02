@@ -1,0 +1,38 @@
+{
+  "term": "Reflected XSS",
+  "aka": ["reflected cross-site scripting", "non-persistent XSS", "Type I XSS"],
+  "meaning": "A prepared link contains hidden code. When the victim clicks it, the real website repeats that code in its page, and it runs there, only for that visitor.",
+  "definition": "XSS in which the server immediately echoes script from a request into its response.",
+  "phrases": [
+    "clicking a link made a popup appear on a real website",
+    "our search page shows the typed words back and runs them",
+    "scam link to a real shop with code inside the address",
+    "someone mails customers a link to our search page that steals their login when opened",
+    "google's hacker training game, first level, where my search word runs as script",
+    "the error page repeats what is in the address, even script, and a window pops up",
+    "link carries script, page echoes it",
+    "like shouting into a cave, and the echo orders only me to hand over my keys"
+  ],
+  "examples": [
+    {
+      "work": "Damn Vulnerable Web Application",
+      "kind": "software",
+      "year": null,
+      "how": "A practice page greets you by name and runs script typed there."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cross-site scripting, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cross-site_scripting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reflected XSS (PortSwigger)",
+      "url": "https://portswigger.net/web-security/cross-site-scripting/reflected",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

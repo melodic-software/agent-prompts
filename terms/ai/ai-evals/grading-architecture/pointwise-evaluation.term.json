@@ -1,0 +1,38 @@
+{
+  "term": "Pointwise evaluation",
+  "aka": ["pointwise scoring", "pointwise grading"],
+  "meaning": "Marking each answer on its own, for example with a grade from 1 to 5, without showing the marker any other answer beside it.",
+  "definition": "Evaluation that scores each output on its own, without comparison to alternatives.",
+  "phrases": [
+    "give every chatbot answer its own grade from 1 to 5",
+    "all my AI answers get a 4, the marks hardly differ",
+    "score replies one at a time when there is nothing to compare with",
+    "i only have one answer per question, no rival, and still need a score for it",
+    "like hotel stars: each hotel gets its own, nobody puts two next to each other",
+    "the scorer sees one reply, writes 4, sees the next reply, writes 3",
+    "single answer absolute score",
+    "at the village fair i taste one jam, write a number, rinse my mouth, no second jar"
+  ],
+  "examples": [
+    {
+      "work": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Model judges also grade single answers with a score."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods",
+      "url": "https://arxiv.org/html/2412.05579",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM-as-a-Judge (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/LLM-as-a-Judge",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

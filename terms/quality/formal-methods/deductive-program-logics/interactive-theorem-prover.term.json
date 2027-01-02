@@ -1,0 +1,50 @@
+{
+  "term": "Interactive theorem prover",
+  "aka": ["ITP"],
+  "meaning": "Software in which I build a mathematical proof step by step; it checks every step, shows what is left to show, and accepts no gaps.",
+  "definition": "Software for human-guided construction of formal proofs, mechanically checking every step and automating routine ones.",
+  "phrases": [
+    "program that checks my math proof and lists the remaining goals",
+    "software mathematicians use to make sure a huge proof has no gaps",
+    "write a proof with a computer, guided by me rather than automatic",
+    "reviewers cannot check my two hundred page proof, i want a machine to do it with me",
+    "the natural number game in the browser where you type rw and the goal changes",
+    "the right side shows what is left to prove, and finally it says no goals",
+    "coq lean isabelle kind of software",
+    "strict maths teacher in the computer who checks every single line i write"
+  ],
+  "examples": [
+    {
+      "work": "Isabelle",
+      "kind": "software",
+      "year": null,
+      "how": "Long-established tool of this kind, used for the seL4 kernel proof."
+    },
+    {
+      "work": "Lean",
+      "kind": "software",
+      "year": null,
+      "how": "Mathematicians and engineers use it to write checked proofs."
+    },
+    {
+      "work": "Rocq",
+      "kind": "software",
+      "year": null,
+      "how": "Long-established tool of this kind, formerly named Coq."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lean",
+      "url": "https://lean-lang.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Proof assistant",
+      "url": "https://en.wikipedia.org/wiki/Proof_assistant",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

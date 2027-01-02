@@ -1,0 +1,44 @@
+{
+  "term": "NAT traversal",
+  "aka": [],
+  "meaning": "Two players behind their own home routers want to connect straight to each other, although each router blocks unexpected visitors, so tricks are needed to get through.",
+  "definition": "Techniques for establishing and maintaining connections between hosts behind NATs.",
+  "phrases": [
+    "connect two home computers directly without changing router settings",
+    "friend cannot join my game because of our routers",
+    "video call goes direct between two homes, how is that possible",
+    "i wrote a small game, friends outside my house can't join unless they open ports",
+    "hamachi made old lan games work over the internet, how did it get past the routers",
+    "both of us sit at home, neither can call the other, but whatsapp manages it somehow",
+    "udp hole punching home routers",
+    "two people in locked houses both push the door at the same moment so it opens"
+  ],
+  "examples": [
+    {
+      "work": "Skype",
+      "kind": "software",
+      "year": null,
+      "how": "Early versions connected home users directly through their routers."
+    },
+    {
+      "work": "Tailscale",
+      "kind": "software",
+      "year": null,
+      "how": "Tries to connect devices directly through home routers, with relays as a fallback."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8445: Interactive Connectivity Establishment (ICE)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8445",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NAT traversal",
+      "url": "https://en.wikipedia.org/wiki/NAT_traversal",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

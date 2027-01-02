@@ -1,0 +1,50 @@
+{
+  "term": "Subdivision surface",
+  "aka": ["SubD"],
+  "meaning": "A blocky 3D shape becomes perfectly smooth because the computer keeps splitting its faces and rounding them, while the artist still moves only a few corner points.",
+  "definition": "Smooth surface defined by a coarse control mesh through repeated subdivision and averaging.",
+  "phrases": [
+    "turn my blocky 3D shape into a smooth one but keep few points",
+    "how do animated films get characters that look perfectly round up close",
+    "box turns into a ball when I smooth it in my 3D program",
+    "my character is made of blocks, but it should look like soft skin in the film",
+    "ctrl 2 in blender, every square splits and the monkey gets round",
+    "each square turns into four smaller ones and the shape gets softer",
+    "rounded model with few handles",
+    "knock the corners off a stone block again and again until it is a pebble"
+  ],
+  "examples": [
+    {
+      "work": "Geri's Game",
+      "kind": "film",
+      "year": 1997,
+      "how": "Pixar's short film used it for the old man's head and hands."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "A modifier rounds a coarse mesh while it stays editable."
+    },
+    {
+      "work": "OpenSubdiv",
+      "kind": "software",
+      "year": null,
+      "how": "Pixar's open library that computes these smooth surfaces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Subdivision Surface Modifier - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/subdivision_surface.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subdivision surface",
+      "url": "https://en.wikipedia.org/wiki/Subdivision_surface",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

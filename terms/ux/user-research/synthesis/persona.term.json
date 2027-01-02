@@ -1,0 +1,44 @@
+{
+  "term": "Persona",
+  "aka": [],
+  "meaning": "A made-up but research-based person with a name, photo, goals and habits stands for a group of customers, so the team pictures someone concrete.",
+  "definition": "Fictional, research-based character representing a user segment with shared goals and behaviors.",
+  "phrases": [
+    "poster in the office of an invented customer called Maria with goals",
+    "help my team imagine who they are building the app for",
+    "one-page profile of a typical traveler for an airline website",
+    "everybody on the team imagines a different buyer when we argue about features",
+    "the workshop card with a stock photo, busy mom anna, 38, hates long forms",
+    "i see a sheet with a face, an age, hobbies and frustrations, but this human doesn't exist",
+    "fictional customer profile with photo",
+    "novelists make character sheets, my friend in marketing makes them for shoppers"
+  ],
+  "examples": [
+    {
+      "work": "The Inmates Are Running the Asylum",
+      "kind": "book",
+      "year": 1999,
+      "how": "Alan Cooper introduces designing for invented but precisely described users."
+    }
+  ],
+  "sources": [
+    {
+      "title": "par.nsf.gov",
+      "url": "https://par.nsf.gov//servlets/purl/10539230",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Persona (user experience) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Persona_(user_experience)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Personas vs. Archetypes (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/personas-archetypes/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

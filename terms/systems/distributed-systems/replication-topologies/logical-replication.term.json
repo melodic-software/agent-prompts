@@ -1,0 +1,38 @@
+{
+  "term": "Logical replication",
+  "aka": [],
+  "meaning": "Keeping a second copy current by sending each changed record (\"this row now says that\") not raw disk changes. The copy may run another version or hold selected tables.",
+  "definition": "Replication of row-level data changes, decoupled from the physical storage format.",
+  "phrases": [
+    "copy only three tables to another server and keep them current",
+    "move to a new major version with almost no downtime",
+    "stream every changed row from PostgreSQL to another system",
+    "reporting server should get only the orders table, live, and i want extra indexes there",
+    "aws blue green upgrade that feeds changed rows into the newer postgres",
+    "typed create publication here and create subscription there, and rows started appearing",
+    "publish subscribe row changes, postgres",
+    "telling my colleague anna's number is now 5512 so he corrects his list, no photocopying mine"
+  ],
+  "examples": [
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Built in, with publications on one side and subscriptions on the other."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Logical replication, PostgreSQL documentation",
+      "url": "https://www.postgresql.org/docs/current/logical-replication.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dev.to",
+      "url": "https://dev.to/rafacalderon/from-wal-to-wasm-high-performance-local-first-sync-with-postgres-sqlite-50h0",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

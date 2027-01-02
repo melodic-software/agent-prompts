@@ -1,0 +1,44 @@
+{
+  "term": "Model registry",
+  "aka": [],
+  "meaning": "A company's central catalog of its trained AIs, which shows every version, where it came from, and which one is in use.",
+  "definition": "Central store of versioned models with their lineage, metadata and lifecycle stage.",
+  "phrases": [
+    "one place that lists all our trained AIs and their versions",
+    "which version of our AI is live, and who made it",
+    "trained AI files are scattered over everybody's laptops",
+    "nobody knows whether production uses final_v3 or final_v3_new",
+    "the page in sagemaker or vertex ai that shows everything our team has trained",
+    "a table with every model, who trained it and a tag that says live",
+    "model inventory versions lineage",
+    "is there a land register where i can look up a firm's ai models"
+  ],
+  "examples": [
+    {
+      "work": "Amazon SageMaker",
+      "kind": "software",
+      "year": null,
+      "how": "Offers one that groups and approves model versions."
+    },
+    {
+      "work": "MLflow",
+      "kind": "software",
+      "year": null,
+      "how": "Includes one with versions, aliases and tags."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ML Model Registry - MLflow",
+      "url": "https://mlflow.org/docs/latest/ml/model-registry/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Model Registration Deployment with Model Registry - Amazon SageMaker",
+      "url": "https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

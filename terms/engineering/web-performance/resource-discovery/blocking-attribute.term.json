@@ -1,0 +1,31 @@
+{
+  "term": "Blocking attribute",
+  "aka": [],
+  "meaning": "A marker in the page's code that tells the browser to show nothing until this particular file has arrived.",
+  "definition": "HTML attribute on script, style and link elements whose \"render\" token makes them render-blocking.",
+  "phrases": [
+    "Page flashes the old version before my test code changes it",
+    "Hold back the first picture of the page until one file loads",
+    "Shop shows the wrong headline briefly before swapping it",
+    "nobody should see anything until it's decided which test version they get",
+    "google optimize had a hiding snippet against flicker, is there something built in now",
+    "i add a word to the script line and the page stays white until it's loaded",
+    "hold first paint until file loaded",
+    "curtain stays shut until the lead actor is in place, how in a browser"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blocking attributes - HTML Standard",
+      "url": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "script element - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/script",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

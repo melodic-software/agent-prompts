@@ -1,0 +1,50 @@
+{
+  "term": "Entropy source",
+  "aka": [],
+  "meaning": "The place where a computer gets its real unpredictability from, such as electrical noise or tiny timing differences, because calculation alone cannot produce surprise.",
+  "definition": "Physical noise source, with conditioning and health tests, supplying unpredictable bits to random number generators.",
+  "phrases": [
+    "where does a computer get truly random numbers from",
+    "my small device needs real unpredictability right after it starts",
+    "company films a wall of lava lamps to make secret keys",
+    "all our routers made the same keys at first boot because nothing random had happened yet",
+    "putty's key maker wants me to wiggle the mouse over the empty area, why",
+    "program says please type on the keyboard or move the mouse while it makes a key",
+    "real randomness from hardware noise",
+    "where does a machine get its luck from if it only follows orders"
+  ],
+  "examples": [
+    {
+      "work": "NIST SP 800-90B",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Sets out how to design and test such sources."
+    },
+    {
+      "work": "Cloudflare lava lamp wall",
+      "kind": "device",
+      "year": null,
+      "how": "Camera pictures of moving lava lamps add unpredictability to key generation."
+    },
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Collects unpredictable timing of hardware events for its random number generator."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST SP 800-90B: Recommendation for the Entropy Sources Used for Random Bit Generation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/90/b/final",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Entropy (computing)",
+      "url": "https://en.wikipedia.org/wiki/Entropy_source",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

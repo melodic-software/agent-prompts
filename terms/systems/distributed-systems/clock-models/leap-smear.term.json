@@ -1,0 +1,44 @@
+{
+  "term": "Leap smear",
+  "aka": ["Leap second smearing", "Clock smearing"],
+  "meaning": "When official time inserts one additional second, clocks run very slightly slower for many hours instead, so programs never see a strange or repeated second.",
+  "definition": "Clock adjustment that spreads a leap second over many hours by slightly changing clock rate.",
+  "phrases": [
+    "clock showed 23:59:60 and our servers went crazy",
+    "hide the additional second of official time from our programs",
+    "Google lets its clocks run a bit slower for a whole day",
+    "our service broke at new year when an extra second came, can i spread it out",
+    "amazon's time service stretches the day instead of showing second 60",
+    "our server time was half a second off for hours that day, on purpose",
+    "spread extra second over day",
+    "like spreading one lump of butter over the whole bread, only with a second"
+  ],
+  "examples": [
+    {
+      "work": "Amazon Time Sync Service",
+      "kind": "software",
+      "year": null,
+      "how": "Spreads leap seconds for machines in the cloud."
+    },
+    {
+      "work": "Google Public NTP",
+      "kind": "software",
+      "year": null,
+      "how": "Serves time in which leap seconds are spread out."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Leap Smear",
+      "url": "https://developers.google.com/time/smear",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Leap second",
+      "url": "https://en.wikipedia.org/wiki/Leap_second",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

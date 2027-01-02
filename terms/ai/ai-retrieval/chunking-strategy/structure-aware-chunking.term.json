@@ -1,0 +1,44 @@
+{
+  "term": "Structure-aware chunking",
+  "aka": ["document-structure-based chunking", "structural chunking"],
+  "meaning": "Cutting a document along its own headings, lists, tables and code blocks, so that no table or code example is torn apart.",
+  "definition": "Chunking along a document's own structure: headings, sections, tables and code blocks.",
+  "phrases": [
+    "tables get torn in half when documents are prepared for AI search",
+    "split at headings and keep each code example in one piece",
+    "technical documentation breaks in the middle of code when cut up",
+    "a numbered list got split after step four and the bot leaves out the rest",
+    "github readme files have hashtag titles, please cut them there",
+    "each part now starts with its own title and the price grid is still whole",
+    "respect titles and lists when cutting",
+    "break the chocolate along its grooves and not straight through the pieces"
+  ],
+  "examples": [
+    {
+      "work": "LangChain",
+      "kind": "software",
+      "year": null,
+      "how": "Includes splitters that follow Markdown and HTML headings."
+    },
+    {
+      "work": "Unstructured",
+      "kind": "software",
+      "year": null,
+      "how": "Splits documents by recognized elements such as titles and tables."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chunk and vectorize by document layout (Azure AI Search)",
+      "url": "https://learn.microsoft.com/en-us/azure/search/search-how-to-semantic-chunking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chunking Strategies for LLM Applications (Pinecone)",
+      "url": "https://www.pinecone.io/learn/chunking-strategies/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

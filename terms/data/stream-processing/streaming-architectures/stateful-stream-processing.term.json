@@ -1,0 +1,50 @@
+{
+  "term": "Stateful stream processing",
+  "aka": ["Stateful processing"],
+  "meaning": "To handle each new record, the system must remember earlier ones, for example a running total per customer or what somebody did a minute ago.",
+  "definition": "Stream processing in which operators retain state across records, so results depend on earlier ones.",
+  "phrases": [
+    "compare each payment with the customer's earlier payments as it arrives",
+    "keep a running count per user over endless data",
+    "live fraud check that has to remember past card use",
+    "a single card payment looks fine, it is only strange compared with the five before it",
+    "duolingo streaks, each new lesson only makes sense if you know about the days before",
+    "my program looks at each message alone, but it has to know what came before",
+    "live events with memory of past",
+    "a doctor reads the patient's history before judging today's fever, can my data feed do that"
+  ],
+  "examples": [
+    {
+      "work": "State Management in Apache Flink",
+      "kind": "paper",
+      "year": 2017,
+      "how": "Shows how an engine manages the memory of long-running jobs."
+    },
+    {
+      "work": "MillWheel: Fault-Tolerant Stream Processing at Internet Scale",
+      "kind": "paper",
+      "year": 2013,
+      "how": "Describes Google's framework with persistent state per key."
+    },
+    {
+      "work": "Apache Flink",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps state for its steps and recovers it after failures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stateful Stream Processing (Apache Flink)",
+      "url": "https://nightlies.apache.org/flink/flink-docs-release-1.20/docs/concepts/stateful-stream-processing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Amazon Kinesis Data Streams terminology and concepts",
+      "url": "https://docs.aws.amazon.com/streams/latest/dev/key-concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

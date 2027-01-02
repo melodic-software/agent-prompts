@@ -1,0 +1,44 @@
+{
+  "term": "Integer overflow",
+  "aka": [],
+  "meaning": "A whole number grows past the largest value the computer has room for and suddenly becomes tiny or negative, like a car's mileage counter rolling over.",
+  "definition": "Arithmetic error in which a result exceeds the integer type's range, typically wrapping around.",
+  "phrases": [
+    "my counter jumped from two billion to minus two billion",
+    "size calculation came out tiny and the program wrote past its memory",
+    "old arcade game breaks down after level 255",
+    "our order numbers went negative overnight and nothing can be saved any more",
+    "gangnam style had so many views that youtube needed a bigger counter",
+    "i kept adding one and suddenly my score was minus something huge",
+    "number too big becomes negative",
+    "like a clock that passes twelve and starts at one again, but with my savings"
+  ],
+  "examples": [
+    {
+      "work": "Bitcoin value overflow incident",
+      "kind": "event",
+      "year": 2010,
+      "how": "A faulty sum created billions of bitcoins before it was undone"
+    },
+    {
+      "work": "Pac-Man",
+      "kind": "game",
+      "year": 1980,
+      "how": "The level counter overflows at level 256 and garbles the screen"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CWE-190: Integer Overflow or Wraparound",
+      "url": "https://cwe.mitre.org/data/definitions/190.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Integer overflow, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Integer_overflow",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

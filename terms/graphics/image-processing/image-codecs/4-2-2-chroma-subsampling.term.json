@@ -1,0 +1,44 @@
+{
+  "term": "4:2:2 chroma subsampling",
+  "aka": ["4:2:2"],
+  "meaning": "Professional video keeps full brightness detail but shares one color value between two side-by-side pixels, with no color lost from top to bottom.",
+  "definition": "Chroma subsampling that halves horizontal chroma resolution relative to luma while keeping full vertical resolution.",
+  "phrases": [
+    "green screen edges look jagged, which camera recording setting keeps more color",
+    "video format with more color detail but not enormous files",
+    "what do the numbers on professional camera recording settings mean",
+    "my wedding videos fall apart when i push the colors, want a better camera mode",
+    "sony a7 iv menu has a ten bit mode with twice the usual color",
+    "zoomed into the clip, color is halved left to right but not up and down",
+    "half horizontal color, broadcast video",
+    "two neighbours side by side share a paint pot, the floor below has its own"
+  ],
+  "examples": [
+    {
+      "work": "ITU-R BT.601",
+      "kind": "standard",
+      "year": 1982,
+      "how": "Defines studio digital video with this color layout"
+    },
+    {
+      "work": "Apple ProRes 422",
+      "kind": "software",
+      "year": null,
+      "how": "Editing codec named after this color layout"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Technical Note TN2162: Uncompressed Y'CbCr Video in QuickTime Files",
+      "url": "https://developer.apple.com/library/archive/technotes/tn2162/_index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chroma subsampling",
+      "url": "https://en.wikipedia.org/wiki/4:2:2",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

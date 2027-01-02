@@ -1,0 +1,56 @@
+{
+  "term": "Depth of field",
+  "aka": ["DoF"],
+  "meaning": "How much of a scene, from near to far, looks sharp in a picture: only a thin slice around the subject, or everything from flowers to mountains.",
+  "definition": "Distance range between nearest and farthest objects that appear acceptably sharp in an image.",
+  "phrases": [
+    "why are her eyes sharp but her ears already blurry",
+    "keep both the flowers in front and the mountains sharp",
+    "game option that blurs everything behind my character",
+    "first row of the group is sharp, grandma in the back is mush, want both",
+    "slider in iphone portrait mode that makes more or less of the scene crisp",
+    "close-up of a fly, only its eye is clear and the legs are fog",
+    "how much is in focus",
+    "i see the whole table clearly, why can the camera only do one slice"
+  ],
+  "examples": [
+    {
+      "work": "Barry Lyndon",
+      "kind": "film",
+      "year": 1975,
+      "how": "Candlelit scenes keep only a thin slice of the room sharp."
+    },
+    {
+      "work": "Citizen Kane",
+      "kind": "film",
+      "year": 1941,
+      "how": "Many scenes stay sharp from the foreground to the far wall."
+    },
+    {
+      "work": "iPhone",
+      "kind": "device",
+      "year": null,
+      "how": "Portrait mode imitates a shallow sharp zone by blurring the background."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Depth of field - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Depth_of_field",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developer.nvidia.com",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-iv-image-processing/chapter-23-depth-field-survey-techniques",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

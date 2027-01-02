@@ -1,0 +1,38 @@
+{
+  "term": "Re-identification attack",
+  "aka": ["Re-identification", "Deanonymization attack"],
+  "meaning": "Data was released as nameless, but someone manages to work out which real people the records belong to, by whatever trick succeeds.",
+  "definition": "Attack restoring identities to de-identified or pseudonymized data.",
+  "phrases": [
+    "someone worked out who is behind our nameless research data",
+    "test whether people could be recognized in data we call anonymous",
+    "journalists found a real person from nameless search logs",
+    "hospital published nameless records and a newspaper phoned one of the patients",
+    "new york taxi trips were published and somebody worked out the celebrities' rides",
+    "the file had no names, still i could tell which one was my neighbor",
+    "uncover people behind anonymized data",
+    "pull the mask off the people in a table that was supposed to hide them"
+  ],
+  "examples": [
+    {
+      "work": "AOL search data release",
+      "kind": "event",
+      "year": 2006,
+      "how": "Reporters traced a numbered user to a real woman through her searches."
+    }
+  ],
+  "sources": [
+    {
+      "title": "De-Identification of Personal Information",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data re-identification (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Data_re-identification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

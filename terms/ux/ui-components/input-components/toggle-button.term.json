@@ -1,0 +1,50 @@
+{
+  "term": "Toggle button",
+  "aka": [],
+  "meaning": "A button that stays pressed in after a click and pops back out after the next, like B for bold letters or a mute button.",
+  "definition": "Two-state button that stays pressed or unpressed, shown visually.",
+  "phrases": [
+    "Bold button stays highlighted until I click it again",
+    "one button that mutes and, pressed again, unmutes",
+    "button in the text editor that looks pushed in while active",
+    "i want one icon for quiet that also shows whether it is on, not two separate icons",
+    "zoom microphone icon, click once for silence, click again to talk",
+    "i click the slanted i and it stays dark, click it again and it is light",
+    "press on press off icon",
+    "like the caps lock key with its lamp, only it sits on the screen"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "Bold and Italic stay highlighted while they apply to the text."
+    },
+    {
+      "work": "Zoom",
+      "kind": "software",
+      "year": null,
+      "how": "The microphone button changes between muted and unmuted."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Button Pattern, W3C ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/button/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aria-pressed, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-pressed",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

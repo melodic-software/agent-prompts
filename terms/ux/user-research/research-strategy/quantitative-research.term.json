@@ -1,0 +1,44 @@
+{
+  "term": "Quantitative research",
+  "aka": ["quant"],
+  "meaning": "Studying people by collecting numbers from many of them, such as counts, times and ratings, and using statistics to say how many, how often or how much.",
+  "definition": "Research that collects numerical data and analyzes it statistically to describe, compare or predict.",
+  "phrases": [
+    "I want to know how many customers have this problem, not just stories",
+    "study that turns answers from a thousand people into percentages and charts",
+    "boss wants hard figures about our users, what kind of study is that",
+    "my director won't believe five quotes, she wants percentages from a big group",
+    "family feud asks a hundred people and counts the answers, i want that as a serious study",
+    "i send a form to two thousand people and make bar charts from it",
+    "large sample, numbers, statistics, charts",
+    "the kind of study with math in it, not the kind with long talks"
+  ],
+  "examples": [
+    {
+      "work": "Quantifying the User Experience",
+      "kind": "book",
+      "year": 2012,
+      "how": "Jeff Sauro and James Lewis explain statistics for user research."
+    }
+  ],
+  "sources": [
+    {
+      "title": "projekter.aau.dk",
+      "url": "https://projekter.aau.dk/projekter/files/414942586/Report_FULL_edit_version.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quantitative research - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Quantitative_research",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "oreilly.com",
+      "url": "https://oreilly.com/ideas/how-to-recruit-for-user-research",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

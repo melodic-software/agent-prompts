@@ -1,0 +1,38 @@
+{
+  "term": "Animation staging",
+  "aka": ["Staging"],
+  "meaning": "A pose, camera view and background are arranged so that the viewer sees at once what matters and nothing else draws the eye.",
+  "definition": "Animation principle of presenting an idea unmistakably through pose, placement, camera and timing.",
+  "phrases": [
+    "viewers should understand at a glance what my cartoon figure is doing",
+    "people miss the important action in my scene, too much going on",
+    "figure holds an object out to the side so that its outline shows",
+    "nobody sees my character stealing the key because the background is so busy",
+    "old mickey mouse cartoons where you read every action from the black shape alone",
+    "she stands sideways in the bright spot, everything else is dark and calm",
+    "make the main action clear",
+    "window dresser puts one thing in the light so people look there, how do cartoons do it"
+  ],
+  "examples": [
+    {
+      "work": "The Illusion of Life: Disney Animation",
+      "kind": "book",
+      "year": 1981,
+      "how": "Describes staging as one of the twelve principles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Animated Transitions in Statistical Data Graphics (Heer and Robertson, 2007)",
+      "url": "https://vis.stanford.edu/files/2007-AnimatedTransitions-InfoVis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Twelve basic principles of animation",
+      "url": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

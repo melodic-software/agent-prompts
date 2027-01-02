@@ -1,0 +1,45 @@
+{
+  "term": "Solitaire",
+  "aka": ["Solitaire card game", "patience", "card solitaire"],
+  "meaning": "Alone with a shuffled deck, you move cards between columns by color and number until all four suits are sorted from ace to king.",
+  "definition": "Single-player card game, also called patience, of arranging a shuffled layout into order by rules.",
+  "phrases": [
+    "card game for one person that came with Windows",
+    "I want to sort a shuffled deck by myself to pass time",
+    "red seven goes on black eight, aces go up top",
+    "rainy evening, nobody here, and all i have is one pack of cards",
+    "the one where the cards bounce down the screen when you win on windows 95",
+    "i turn over three cards and none of them fits anywhere",
+    "one player cards columns suits",
+    "my grandmother lays out cards on the table and cheats against herself"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Solitaire",
+      "kind": "game",
+      "year": 1990,
+      "how": "The Klondike game that came with Windows."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ar5iv.labs.arxiv.org",
+      "url": "https://ar5iv.labs.arxiv.org/html/1810.01926",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Patience (game)",
+      "url": "https://en.wikipedia.org/wiki/Patience_(game)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pagat.com",
+      "url": "https://www.pagat.com/patience/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

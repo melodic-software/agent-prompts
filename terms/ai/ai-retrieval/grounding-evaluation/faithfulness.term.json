@@ -1,0 +1,44 @@
+{
+  "term": "Faithfulness",
+  "aka": ["groundedness", "answer faithfulness"],
+  "meaning": "Whether everything in an assistant's reply is backed by the documents it was given, with nothing added or twisted.",
+  "definition": "RAG metric: share of response claims supported by the retrieved context.",
+  "phrases": [
+    "bot adds details that are not in the document I gave it",
+    "check that the reply sticks to the supplied text",
+    "AI summary of my contract mentions a deadline that is not there",
+    "i need to know whether it stayed with my text or mixed in its own ideas",
+    "like the hobbit films, with people and fights that aren't in the book",
+    "i hold the reply next to my file and look for anything that isn't in there",
+    "reply true to my documents",
+    "court interpreter must say exactly what was said, no more and no less"
+  ],
+  "examples": [
+    {
+      "work": "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Defines it as the share of answer statements supported by the context."
+    },
+    {
+      "work": "Vectara Hallucination Leaderboard",
+      "kind": "website",
+      "year": null,
+      "how": "Ranks language models by how often their summaries stray from the source."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ragas: Faithfulness",
+      "url": "https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Demystifying evals for AI agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

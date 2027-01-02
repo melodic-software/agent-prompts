@@ -1,0 +1,44 @@
+{
+  "term": "Textured mesh",
+  "aka": [],
+  "meaning": "A scanned or modeled object stored as a skin of connected flat faces with pictures laid on it, so that ordinary 3D programs can edit, light and move it.",
+  "definition": "Mesh with texture maps applied through UV coordinates to give it color and material.",
+  "phrases": [
+    "turn my photo-based 3D scene into something normal 3D programs can edit",
+    "which 3D file has both the shape and the pictures on it",
+    "scanned a shoe with my phone, want an object I can relight",
+    "my photo capture only plays in its own viewer, blender needs a normal object",
+    "buildings in google earth look like photos glued onto lumpy blocks",
+    "downloaded a model and got a gray shape plus some jpgs that belong on it",
+    "3d shape with photos on it",
+    "papier-mache figure with photos pasted all over it, but as a computer file"
+  ],
+  "examples": [
+    {
+      "work": "Google Earth",
+      "kind": "software",
+      "year": null,
+      "how": "Shows many cities in 3D as surfaces covered with aerial photos"
+    },
+    {
+      "work": "Sketchfab",
+      "kind": "website",
+      "year": null,
+      "how": "Visitors turn 3D models with images on their surfaces in the browser"
+    }
+  ],
+  "sources": [
+    {
+      "title": "One-2-3-45: Any Single Image to 3D Mesh in 45 Seconds without Per-Shape Optimization",
+      "url": "https://arxiv.org/abs/2306.16928",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "blog.polyhaven.com",
+      "url": "https://blog.polyhaven.com/?p=977",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

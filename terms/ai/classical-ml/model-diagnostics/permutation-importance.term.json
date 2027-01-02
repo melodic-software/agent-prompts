@@ -1,0 +1,44 @@
+{
+  "term": "Permutation importance",
+  "aka": ["Permutation feature importance"],
+  "meaning": "To learn how much a trained model relies on one column, I shuffle that column's values and watch how much worse its predictions get.",
+  "definition": "Model-agnostic feature importance: the drop in model score when one feature's values are shuffled.",
+  "phrases": [
+    "scramble one input and see how much the model's score drops",
+    "which columns does my finished model really depend on",
+    "ranking inputs of any model without looking inside it",
+    "want to throw out useless inputs, but training again without each one takes days",
+    "the titanic example in scikit-learn jumbles one column after another and watches the score sink",
+    "i mixed the ages between the rows and the hit rate fell from 90 to 60",
+    "jumble column, watch accuracy fall",
+    "mechanic swaps one part for junk to see how badly the engine runs, same with inputs"
+  ],
+  "examples": [
+    {
+      "work": "Random Forests",
+      "kind": "paper",
+      "year": 2001,
+      "how": "Breiman shuffles one variable at a time to measure its importance."
+    },
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a ready-made inspection function for any fitted model."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Permutation feature importance",
+      "url": "https://scikit-learn.org/stable/modules/permutation_importance.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Random forest",
+      "url": "https://en.wikipedia.org/wiki/Random_forest",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

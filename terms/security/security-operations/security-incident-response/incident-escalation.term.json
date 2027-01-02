@@ -1,0 +1,31 @@
+{
+  "term": "Incident escalation",
+  "aka": ["Escalation"],
+  "meaning": "The problem is too big for me, so I bring in someone with more knowledge or authority right now.",
+  "definition": "Handing a problem to responders with more expertise, authority or capacity.",
+  "phrases": [
+    "I cannot solve this outage alone, when should I get my boss",
+    "pass a serious problem up to people who can decide more",
+    "support agent says my case goes to a higher level",
+    "i'm stuck with this broken server, whom may i wake up for help",
+    "can i speak to your manager, but because the whole system is failing",
+    "i've tried for twenty minutes, now i call in the database expert",
+    "stuck, hand problem up, senior help",
+    "my family doctor sends me to a specialist when it's beyond him, same with computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Incident response overview (Microsoft)",
+      "url": "https://learn.microsoft.com/en-us/security/operations/incident-response-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atlassian: Escalation policies for effective incident management",
+      "url": "https://www.atlassian.com/incident-management/on-call/escalation-policies",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

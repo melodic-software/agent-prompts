@@ -1,0 +1,44 @@
+{
+  "term": "Noise reduction",
+  "aka": ["de-noise", "denoising"],
+  "meaning": "Turning down a steady unwanted background, such as hiss, a fan or traffic, in a recording, while the voice or music stays as untouched as possible.",
+  "definition": "Audio restoration process that lowers unwanted noise in a recording while preserving the wanted signal.",
+  "phrases": [
+    "air conditioner is louder than the person in my interview",
+    "remove tape hiss from an old family recording",
+    "voice sounds underwater after I cleaned the background",
+    "grandma tells her story but the fridge roars along, can the fridge go",
+    "krisp in discord cuts the keyboard and the fan away while i talk",
+    "it goes shhhh all the time behind the singer and i want less of it",
+    "make hiss and fan quieter",
+    "pull the weeds but leave the flowers, for a recording that hisses"
+  ],
+  "examples": [
+    {
+      "work": "Audacity",
+      "kind": "software",
+      "year": null,
+      "how": "Learns a noise sample and then lowers it throughout."
+    },
+    {
+      "work": "iZotope RX",
+      "kind": "software",
+      "year": null,
+      "how": "Offers several modules against background noise."
+    }
+  ],
+  "sources": [
+    {
+      "title": "iZotope RX: Mouth De-click",
+      "url": "https://www.izotope.com/en/products/rx/features/mouth-de-click.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Noise gate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Noise_gate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

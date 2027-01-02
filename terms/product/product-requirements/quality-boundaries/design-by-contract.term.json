@@ -1,0 +1,44 @@
+{
+  "term": "Design by contract",
+  "aka": ["DbC"],
+  "meaning": "Each part of the software states what callers must provide and what it guarantees in return, so when something breaks, it is clear who is to blame.",
+  "definition": "Software design method specifying component obligations as checkable preconditions, postconditions and invariants.",
+  "phrases": [
+    "write obligations and guarantees for every function, like a legal agreement",
+    "who is at fault, the caller or the function",
+    "language with built-in require and ensure clauses",
+    "teams blame each other when a function crashes, we must write down who owes what",
+    "bertrand meyer's thick book where software parts are clients and suppliers with duties",
+    "every function starts with what you must give me and ends with what you get",
+    "client supplier obligations in code",
+    "i am a lawyer, do programmers also have terms that both sides must honor"
+  ],
+  "examples": [
+    {
+      "work": "Object-Oriented Software Construction",
+      "kind": "book",
+      "year": 1988,
+      "how": "Bertrand Meyer explains the method in depth."
+    },
+    {
+      "work": "Eiffel",
+      "kind": "software",
+      "year": null,
+      "how": "Programming language built around this method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Design by Contract and Assertions",
+      "url": "https://www.eiffel.org/doc/solutions/Design_by_Contract_and_Assertions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design by contract",
+      "url": "https://en.wikipedia.org/wiki/Design_by_contract",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

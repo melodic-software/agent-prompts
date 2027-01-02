@@ -1,0 +1,44 @@
+{
+  "term": "Branch misprediction",
+  "aka": ["branch mispredict", "branch miss"],
+  "meaning": "The processor guessed wrongly which way the program would turn, and has to throw away the work it had already begun and continue on the other path.",
+  "definition": "Wrong branch prediction that forces a pipeline flush, discarding speculatively executed instructions.",
+  "phrases": [
+    "same loop runs much faster when the data is sorted, why",
+    "reduce time lost when the chip guesses an if statement wrong",
+    "random yes or no checks in my inner loop make it slow",
+    "which if statement makes the processor throw away its work all the time",
+    "famous stack overflow question about the sorted array, what slowed the unsorted one down",
+    "perf shows 20 percent of my ifs were guessed wrong",
+    "cpu wrong guess if statement penalty",
+    "waiter brings the usual, i wanted soup, all back to the kitchen, but in a chip"
+  ],
+  "examples": [
+    {
+      "work": "Computer Architecture: A Quantitative Approach",
+      "kind": "book",
+      "year": 1990,
+      "how": "Explains what wrong guesses cost a pipelined processor."
+    },
+    {
+      "work": "Stack Overflow",
+      "kind": "website",
+      "year": null,
+      "how": "A famous question asks why processing a sorted array is faster."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Branch misprediction",
+      "url": "https://en.wikipedia.org/wiki/Branch_misprediction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data Locality, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/data-locality.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

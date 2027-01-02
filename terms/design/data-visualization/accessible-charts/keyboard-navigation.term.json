@@ -1,0 +1,50 @@
+{
+  "term": "Keyboard navigation",
+  "aka": [],
+  "meaning": "Moving from one item to the next on a screen by pressing Tab and the arrows instead of pointing with a mouse.",
+  "definition": "Movement of focus by keys, typically Tab between components and arrow keys within them.",
+  "phrases": [
+    "jump between fields and links without touching the mouse",
+    "which keys should move through a menu and which leave it",
+    "move from cell to cell in a spreadsheet with the arrows",
+    "grabbing the mouse for each form box slows me down at data entry",
+    "in the windows start menu i can walk through the apps with the arrows",
+    "i press tab and a little frame hops to the next button",
+    "hop between buttons using arrows",
+    "i'm a pianist, can my fingers stay on the keys while i get around a page"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Excel",
+      "kind": "software",
+      "year": null,
+      "how": "Arrow keys move the selection from cell to cell."
+    },
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Tab and arrow keys move through dialogs and menus."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Developing a Keyboard Interface (W3C ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ribbons, Windows design guidelines",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/uxguide/cmd-ribbons",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "focus-trap",
+      "url": "https://github.com/focus-trap/focus-trap",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

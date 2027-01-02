@@ -1,0 +1,44 @@
+{
+  "term": "Lethal damage",
+  "aka": ["lethal"],
+  "meaning": "You have enough attack power right now to finish off the target in one go, usually winning the game this turn.",
+  "definition": "Damage at least equal to the target's remaining life or toughness, enough to kill it.",
+  "phrases": [
+    "do I have enough to finish my opponent this turn",
+    "I missed that I could have won right away",
+    "Hearthstone puzzle where you must win this very turn",
+    "i always count wrong, can i kill him now or do i need one more turn",
+    "hearthstone streamer adds up minions and fireball, thirty, that's it, game over",
+    "he has seven left, my guys do eight together, so i win now",
+    "enough attack to win now",
+    "checkmate in one, but with monster cards and hit points"
+  ],
+  "examples": [
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "Players count whether their minions and spells can finish the enemy hero."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "The rules define when a creature has taken enough damage to die."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magic: The Gathering Comprehensive Rules, hyperlinked",
+      "url": "https://yawgatog.com/resources/magic-rules/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "List of Magic slang (MTG Wiki)",
+      "url": "https://mtg.wiki/page/List_of_Magic_slang",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

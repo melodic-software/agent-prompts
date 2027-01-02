@@ -1,0 +1,44 @@
+{
+  "term": "KTX2",
+  "aka": ["KTX 2.0", "Khronos Texture 2.0"],
+  "meaning": "The standard container file for surface images of 3D models: it holds them with all their smaller copies, ready for the graphics chip and squeezed for download.",
+  "definition": "Khronos texture container holding mip levels, arrays and cube faces in GPU formats, optionally supercompressed.",
+  "phrases": [
+    "container file for model surface images that graphics chips can read directly",
+    "PNG pictures on my web 3D model use too much graphics memory",
+    "one file for a surface picture plus all its smaller copies",
+    "my pngs fill the whole video memory, i want a container that stays packed there",
+    "three.js has a special loader for khronos picture files that stay small in memory",
+    "my png became a strange file that no image viewer opens but the 3d page loads faster",
+    "gpu ready texture container file",
+    "crate of nested picture sizes, big to tiny, sealed for shipping to the video card"
+  ],
+  "examples": [
+    {
+      "work": "Babylon.js",
+      "kind": "software",
+      "year": null,
+      "how": "Loads textures from these files in the browser."
+    },
+    {
+      "work": "three.js",
+      "kind": "software",
+      "year": null,
+      "how": "Has a loader for textures stored in these files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "KTX File Format Specification 2.0",
+      "url": "https://registry.khronos.org/KTX/specs/2.0/ktxspec.v2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "glTF",
+      "url": "https://en.wikipedia.org/wiki/GlTF",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

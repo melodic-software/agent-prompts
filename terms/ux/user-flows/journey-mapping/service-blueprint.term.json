@@ -1,0 +1,38 @@
+{
+  "term": "Service blueprint",
+  "aka": [],
+  "meaning": "A chart of a whole service in rows: what the customer does, what staff do in front of them, what happens behind the scenes, and what supports it all.",
+  "definition": "Service design diagram mapping customer actions to frontstage actions, backstage actions and support processes.",
+  "phrases": [
+    "chart showing customer steps with the hidden staff work underneath",
+    "find out which internal step makes our customers wait",
+    "map a hotel stay including kitchen, cleaning and booking system",
+    "customers see one smooth evening but inside it is chaos, how do i draw both together",
+    "mcdonald's order on one sheet, the guest, the counter, the grill and the delivery truck",
+    "big sheet with rows, guests on top, employees below, computers at the very bottom",
+    "customer steps plus internal work diagram",
+    "builder: i need the construction drawing of a service instead of a house"
+  ],
+  "examples": [
+    {
+      "work": "Designing Services That Deliver",
+      "kind": "paper",
+      "year": 1984,
+      "how": "G. Lynn Shostack's article presents the method with diagrams of everyday services."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Service blueprint (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Service_blueprint",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Service Blueprints: Definition (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/service-blueprints-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

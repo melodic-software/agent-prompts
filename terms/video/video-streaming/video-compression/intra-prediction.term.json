@@ -1,0 +1,50 @@
+{
+  "term": "Intra prediction",
+  "aka": ["Intra-frame prediction"],
+  "meaning": "A picture gets smaller because each small square is guessed from the edges of squares beside it in the same picture, and only the difference is stored.",
+  "definition": "Prediction of a block from decoded neighboring pixels in the same frame, storing the residual.",
+  "phrases": [
+    "how can one single picture shrink so much without using the others",
+    "continue the edge colors of finished squares into the next one",
+    "flat sky takes almost no space but grass takes a lot",
+    "i need smaller stills without the encoder looking at any other moment of the clip",
+    "how avif photos get so small by guessing from the pixels next door",
+    "little squares get filled in from their left and top borders, with a direction line",
+    "guess block from neighbors, same picture",
+    "like filling a puzzle hole by looking at the pieces right around it"
+  ],
+  "examples": [
+    {
+      "work": "AV1",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Offers many directions for extending neighboring pixels into a block."
+    },
+    {
+      "work": "WebP",
+      "kind": "standard",
+      "year": 2010,
+      "how": "Predicts blocks of a still image from neighboring blocks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "x265 command line options",
+      "url": "https://x265.readthedocs.io/en/master/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg Codecs Documentation",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intra-frame coding - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Intra-frame_prediction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

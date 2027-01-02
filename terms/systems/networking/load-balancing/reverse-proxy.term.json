@@ -1,0 +1,56 @@
+{
+  "term": "Reverse proxy",
+  "aka": [],
+  "meaning": "Visitors reach one front machine that takes all requests for a site and quietly fetches the answers from the real servers behind it.",
+  "definition": "Proxy that accepts client requests on behalf of backend servers and appears to clients as the origin.",
+  "phrases": [
+    "one public address in front of several apps on my server",
+    "hide my real web servers behind a front door",
+    "error 502 bad gateway from nginx when my app is down",
+    "want photos, films and calendar at nice names without typing port numbers at home",
+    "cloudflare orange cloud answers for my site so nobody sees my machine",
+    "i installed one program on 80 and 443, it hands requests to my docker containers",
+    "nginx caddy traefik front of apps",
+    "restaurant guest only ever talks to the waiter and never sees the kitchen, for websites"
+  ],
+  "examples": [
+    {
+      "work": "Cloudflare",
+      "kind": "software",
+      "year": null,
+      "how": "Stands between visitors and the customer's own server."
+    },
+    {
+      "work": "HAProxy",
+      "kind": "software",
+      "year": null,
+      "how": "Takes requests for a site and spreads them over its servers."
+    },
+    {
+      "work": "NGINX",
+      "kind": "software",
+      "year": null,
+      "how": "Often placed in front of web applications for this purpose."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache module mod_proxy",
+      "url": "https://httpd.apache.org/docs/2.4/mod/mod_proxy.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9700: Best Current Practice for OAuth 2.0 Security",
+      "url": "https://www.rfc-editor.org/rfc/rfc9700",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reverse proxy",
+      "url": "https://en.wikipedia.org/wiki/Reverse_proxy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

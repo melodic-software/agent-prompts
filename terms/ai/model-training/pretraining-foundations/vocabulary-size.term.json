@@ -1,0 +1,50 @@
+{
+  "term": "Vocabulary size",
+  "aka": ["vocab size"],
+  "meaning": "How many different text pieces a language model knows: the length of its fixed list of words, word parts and signs.",
+  "definition": "Number of distinct tokens in a tokenizer's vocabulary.",
+  "phrases": [
+    "how many different word pieces should my language model know",
+    "model has too many entries in its word list and grows large",
+    "config file says 32000, what does that count",
+    "if i add greek and emojis, how many entries may my model's list have",
+    "why does gpt-2 have exactly 50257 of them",
+    "the last layer of my model has 128256 outputs, why that number",
+    "number of tokens model knows",
+    "how many different lego bricks does the ai have to build all its sentences"
+  ],
+  "examples": [
+    {
+      "work": "Neural Machine Translation of Rare Words with Subword Units",
+      "kind": "paper",
+      "year": 2015,
+      "how": "Handles rare words with a limited list of word parts."
+    },
+    {
+      "work": "GPT-2",
+      "kind": "software",
+      "year": null,
+      "how": "Uses a fixed list of roughly fifty thousand text pieces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tokenization algorithms, Hugging Face Transformers",
+      "url": "https://huggingface.co/docs/transformers/tokenizer_summary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/html/2403.08540v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introducing nanochat",
+      "url": "https://github.com/karpathy/nanochat/discussions/1",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

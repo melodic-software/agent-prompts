@@ -1,0 +1,44 @@
+{
+  "term": "En dash",
+  "aka": ["en rule"],
+  "meaning": "The medium-length horizontal stroke between two numbers that means \"to\", as in pages 10 to 20, longer than the one joining words.",
+  "definition": "Dash traditionally half an em wide, used mainly for ranges and connections between equals.",
+  "phrases": [
+    "which line goes between years like 1990 to 1995",
+    "stroke between page numbers looks too short",
+    "opening hours sign with a medium line between the times",
+    "editor says the hyphen in 2019-2023 is wrong and needs something slightly longer",
+    "word makes my short stroke a bit longer by itself when i put spaces around it",
+    "timetable has a line between monday and friday, wider than the one in check-in",
+    "line meaning until between numbers",
+    "football result three to one, which little line goes in the middle"
+  ],
+  "examples": [
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Articles use it between the years of a life or reign."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Numbers - Microsoft Writing Style Guide",
+      "url": "https://learn.microsoft.com/en-us/style-guide/numbers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dash - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dash",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hyphens and dashes - Butterick's Practical Typography",
+      "url": "https://practicaltypography.com/hyphens-and-dashes.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

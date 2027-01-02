@@ -1,0 +1,44 @@
+{
+  "term": "Expanded state",
+  "aka": ["Expanded"],
+  "meaning": "A section is folded open, so that the text or entries below its heading are in view and the small arrow points down.",
+  "definition": "State of a disclosure, menu or tree node whose content is shown and can be collapsed.",
+  "phrases": [
+    "clicked the arrow and the rest of the text appeared",
+    "show that a section is open and can be closed again",
+    "folder in the side list is open and shows its files",
+    "people who listen to the page should hear that the answer below the question is now showing",
+    "google's people also ask, one question opened with its answer below",
+    "i tapped the title, the arrow turned down and lots of text came out",
+    "section unfolded contents visible",
+    "like a pulled-out drawer, you can see all the socks"
+  ],
+  "examples": [
+    {
+      "work": "Visual Studio Code",
+      "kind": "software",
+      "year": null,
+      "how": "Open folders in the file explorer list their files below them."
+    },
+    {
+      "work": "Windows File Explorer",
+      "kind": "software",
+      "year": null,
+      "how": "Folders in the navigation pane unfold to show their subfolders."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Disclosure Pattern (W3C ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aria-expanded (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-expanded",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

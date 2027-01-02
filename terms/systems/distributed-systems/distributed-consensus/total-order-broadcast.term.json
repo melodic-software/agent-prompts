@@ -1,0 +1,50 @@
+{
+  "term": "Total order broadcast",
+  "aka": ["Atomic broadcast"],
+  "meaning": "Every machine in the group receives all messages in exactly the same sequence, and a message reaches either all working machines or none.",
+  "definition": "Broadcast that delivers the same messages in the same order to all correct processes.",
+  "phrases": [
+    "chat servers show the same messages in a different sequence",
+    "send updates so that every server handles them in one sequence",
+    "ZooKeeper must deliver every change to all servers in the same sequence",
+    "all our servers must get each message, and nobody may get them shuffled",
+    "kafka topic with just one partition, every reader gets the same sequence",
+    "three people send at once, and every screen lists the messages in the same sequence",
+    "all servers receive same message sequence",
+    "the priest reads the news aloud once, so the whole village hears it in one order"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Explains it and its close relation to consensus."
+    },
+    {
+      "work": "Apache ZooKeeper",
+      "kind": "software",
+      "year": null,
+      "how": "Its own protocol, Zab, delivers all changes in one sequence."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atomic broadcast (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Atomic_broadcast",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "You Cannot Have Exactly-Once Delivery (Brave New Geek)",
+      "url": "https://bravenewgeek.com/you-cannot-have-exactly-once-delivery/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

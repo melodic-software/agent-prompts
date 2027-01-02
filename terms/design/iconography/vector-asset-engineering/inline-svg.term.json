@@ -1,0 +1,38 @@
+{
+  "term": "Inline SVG",
+  "aka": [],
+  "meaning": "Putting the code of a drawing directly into a web page instead of linking to a picture file, so the page can recolor and animate its parts.",
+  "definition": "SVG markup written directly in HTML, making its elements part of the document.",
+  "phrases": [
+    "change the color of one part of a web drawing on hover",
+    "paste a drawing's code straight into my page instead of an image file",
+    "animated checkmark that draws itself on a web page",
+    "my styles can't reach the drawing because it is a separate file",
+    "github, where the page source itself holds the little drawings",
+    "i pasted the drawing's text between my paragraphs and the picture appeared",
+    "drawing code inside html page",
+    "like painting straight on the wall instead of hanging up a framed picture, on a website"
+  ],
+  "examples": [
+    {
+      "work": "Lucide",
+      "kind": "software",
+      "year": null,
+      "how": "Its components for web frameworks render icons as SVG code in the page."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Including vector graphics in HTML, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Including_vector_graphics_in_HTML",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using SVG, CSS-Tricks",
+      "url": "https://css-tricks.com/using-svg/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

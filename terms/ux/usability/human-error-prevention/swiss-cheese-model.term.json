@@ -1,0 +1,38 @@
+{
+  "term": "Swiss cheese model",
+  "aka": ["Swiss cheese model of accident causation"],
+  "meaning": "A disaster happens only when the gaps in several layers of protection happen to line up, so that the danger slips through all of them at once.",
+  "definition": "Reason's accident causation model: harm passes when holes in successive layers of defense align.",
+  "phrases": [
+    "picture of slices with holes that explains how accidents happen",
+    "why did nobody catch it although there were several safety checks",
+    "diagram from the pandemic with layers like masks, distance and vaccines",
+    "four people checked the shipment and it still went wrong, how do i draw that",
+    "james reason's drawing in every hospital safety course, an arrow through the gaps",
+    "i see yellow slices in a row and an arrow that goes right through",
+    "accident happens when holes align",
+    "something with emmental and plane crashes, my pilot friend told me"
+  ],
+  "examples": [
+    {
+      "work": "Human error: models and management",
+      "kind": "paper",
+      "year": 2000,
+      "how": "James Reason uses the cheese slices to explain failures in health care."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Demystifying evals for AI agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Swiss cheese model",
+      "url": "https://en.wikipedia.org/wiki/Swiss_cheese_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

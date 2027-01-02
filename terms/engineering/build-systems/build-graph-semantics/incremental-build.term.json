@@ -1,0 +1,50 @@
+{
+  "term": "Incremental build",
+  "aka": ["incremental rebuild"],
+  "meaning": "After a small change, only the affected parts of the software are produced again, and everything else from last time is reused, so it takes seconds instead of many minutes.",
+  "definition": "Build that reruns only the steps affected by changes and reuses all other outputs.",
+  "phrases": [
+    "changing one line makes the whole project compile again",
+    "only redo the steps whose files have changed",
+    "second run of make says that everything is up to date",
+    "i fix a typo and go for coffee each time because all is made anew",
+    "visual studio has build and rebuild, what is the first one doing differently",
+    "first time it counted 900 files, now it counts only 2",
+    "only redo changed parts of project",
+    "painter touches up the scratched door and leaves the rest of the house, for software"
+  ],
+  "examples": [
+    {
+      "work": "Gradle",
+      "kind": "software",
+      "year": null,
+      "how": "Skips tasks whose inputs and outputs have not changed."
+    },
+    {
+      "work": "Make",
+      "kind": "software",
+      "year": null,
+      "how": "Rebuilds targets that are older than their prerequisites."
+    },
+    {
+      "work": "Ninja",
+      "kind": "software",
+      "year": null,
+      "how": "Is designed to make small rebuilds start very quickly."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Incremental build",
+      "url": "https://docs.gradle.org/current/userguide/incremental_build.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Engineering at Google, chapter 18: Build Systems and Build Philosophy",
+      "url": "https://abseil.io/resources/swe-book/html/ch18.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

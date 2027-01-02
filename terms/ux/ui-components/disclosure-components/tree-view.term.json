@@ -1,0 +1,44 @@
+{
+  "term": "Tree view",
+  "aka": ["tree control"],
+  "meaning": "An indented list of folders inside folders, where a small arrow beside each one opens or closes what lies inside.",
+  "definition": "Hierarchical list whose parent items expand and collapse to show indented children.",
+  "phrases": [
+    "folders inside folders with little arrows to open and close",
+    "show categories with many nested levels in one column",
+    "file list at the left of a code editor with indented folders",
+    "our product groups go five levels deep and people should open only the part they need",
+    "windows explorer, the left part where i fold drives and directories open",
+    "i click the small triangle and more folders appear below it, a bit further to the right",
+    "nested folders open close list",
+    "like a family chart lying on its side, grandparents open up and the children come out"
+  ],
+  "examples": [
+    {
+      "work": "Visual Studio Code",
+      "kind": "software",
+      "year": null,
+      "how": "The Explorer shows a project's files and folders as nested lists."
+    },
+    {
+      "work": "Windows File Explorer",
+      "kind": "software",
+      "year": null,
+      "how": "The pane at the left opens drives and folders level by level."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tree View Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/treeview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tree view",
+      "url": "https://en.wikipedia.org/wiki/Tree_view",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

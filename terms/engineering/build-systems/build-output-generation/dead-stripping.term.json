@@ -1,0 +1,50 @@
+{
+  "term": "Dead stripping",
+  "aka": ["linker garbage collection", "section garbage collection", "--gc-sections"],
+  "meaning": "When the finished program is put together, any chunk of machine code or data that nothing can reach from the starting point is thrown away, so the file gets smaller.",
+  "definition": "Linker removal of code and data sections unreachable from any retained symbol or entry point.",
+  "phrases": [
+    "my program contains library functions that it never calls",
+    "make the executable smaller by leaving out unreachable functions",
+    "firmware no longer fits on the chip because of unused code",
+    "i use one function of a big library and all of it lands in my binary",
+    "xcode setting that drops unused functions from my iphone app",
+    "i wrote a c function, never call it, and the finished file does not have it",
+    "remove unreachable machine code final binary",
+    "moving house: whatever no room needs stays off the truck, for finished programs"
+  ],
+  "examples": [
+    {
+      "work": "GNU ld",
+      "kind": "software",
+      "year": null,
+      "how": "An option discards input sections that nothing references."
+    },
+    {
+      "work": "LLVM LLD",
+      "kind": "software",
+      "year": null,
+      "how": "The linker can drop unreferenced sections from its output."
+    },
+    {
+      "work": "Xcode",
+      "kind": "software",
+      "year": null,
+      "how": "A build setting removes unreachable code and data from Apple programs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Options (LD)",
+      "url": "https://sourceware.org/binutils/docs/ld/Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Linker garbage collection",
+      "url": "https://maskray.me/blog/2021-02-28-linker-garbage-collection",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

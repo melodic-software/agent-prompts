@@ -1,0 +1,31 @@
+{
+  "term": "Bind pose",
+  "aka": ["binding pose", "rest pose", "reference pose"],
+  "meaning": "The neutral stance, often with arms held out, in which a 3D figure's surface was attached to its bones; only there does the surface keep its original modeled form.",
+  "definition": "Skeleton pose in which the mesh was bound, from which skinning measures all deformation.",
+  "phrases": [
+    "why do 3D characters stand with their arms stretched out",
+    "get my 3D figure back to its original undistorted stance",
+    "game glitch shows a character frozen with arms out sideways",
+    "my model is stuck in a twisted stance, how do i get back to how it was built",
+    "cyberpunk 2077 bug, people on motorbikes standing with both arms spread out",
+    "she stands there like a scarecrow before i start moving her",
+    "original arms-out stance of model",
+    "seamstress asks why the figure must stand just so while the skin is pinned on"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UsdSkel Schemas In-Depth",
+      "url": "https://openusd.org/release/api/_usd_skel__schemas.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skinning: Real-time Shape Deformation (SIGGRAPH course)",
+      "url": "https://skinning.org/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

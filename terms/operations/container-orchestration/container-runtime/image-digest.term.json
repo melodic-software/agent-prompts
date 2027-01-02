@@ -1,0 +1,44 @@
+{
+  "term": "Image digest",
+  "aka": ["container image digest"],
+  "meaning": "A long fingerprint calculated from a packaged program's exact contents, so everyone who asks by it gets precisely the same package, never one silently swapped under the same version label.",
+  "definition": "Cryptographic content hash that immutably identifies one exact container image.",
+  "phrases": [
+    "same version label but different program on two servers, how to pin exactly",
+    "make sure production runs the exact package we tested",
+    "long sha256 string after the @ in a Docker download name",
+    "someone pushed over the latest tag and production quietly got other code",
+    "docker pull prints a line with sha256 at the end, can i use that instead of a tag",
+    "i compare two images and only the long hex code tells me if they are equal",
+    "pin image by hash, not tag",
+    "go by someone's dna, because anybody can wear the same name badge"
+  ],
+  "examples": [
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "Pulling an image prints its sha256 value."
+    },
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Workloads can name an image by hash instead of by tag."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Images",
+      "url": "https://kubernetes.io/docs/concepts/containers/images/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image digests",
+      "url": "https://docs.docker.com/dhi/core-concepts/digests/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

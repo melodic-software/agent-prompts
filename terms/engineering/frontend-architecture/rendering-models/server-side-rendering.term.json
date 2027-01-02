@@ -1,0 +1,50 @@
+{
+  "term": "Server-side rendering",
+  "aka": ["SSR", "server rendering"],
+  "meaning": "On each visit, the website's own computers put the whole page together and send it ready to read, instead of making my browser build it.",
+  "definition": "Rendering of a page's HTML on the server for each request.",
+  "phrases": [
+    "page text is already there before any scripts have loaded",
+    "want my web app to send finished pages instead of a blank one",
+    "online shop where product pages show up complete, even with scripts turned off",
+    "google sees my react app as an empty page",
+    "php always sent a finished page on every request, can my react app do that too",
+    "view source has all my text in it, not just an empty div",
+    "build html per request on server",
+    "the meal arrives cooked instead of a box of ingredients i must cook at home"
+  ],
+  "examples": [
+    {
+      "work": "Next.js",
+      "kind": "software",
+      "year": null,
+      "how": "Can build React pages on the server for each request."
+    },
+    {
+      "work": "Nuxt",
+      "kind": "software",
+      "year": null,
+      "how": "Renders Vue pages on the server by default."
+    },
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Servers send articles as complete, readable pages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rendering on the Web - web.dev",
+      "url": "https://web.dev/articles/rendering-on-the-web",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Server-Side Rendering (SSR), Vue.js",
+      "url": "https://vuejs.org/guide/scaling-up/ssr.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

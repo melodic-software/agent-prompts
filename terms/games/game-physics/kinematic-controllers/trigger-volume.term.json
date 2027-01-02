@@ -1,0 +1,44 @@
+{
+  "term": "Trigger volume",
+  "aka": ["trigger", "trigger collider", "trigger zone"],
+  "meaning": "An invisible box in a game world notices when somebody walks into it and then makes something happen, such as a door opening or an ambush starting.",
+  "definition": "Invisible non-blocking volume that detects entry, presence or exit and fires an event.",
+  "phrases": [
+    "start an ambush when the player walks into a room",
+    "invisible box that detects a player but does not block them",
+    "door opens by itself when my character comes near, how is that made",
+    "how does the game know i'm in the room to start the music",
+    "half-life scenes that only begin once you step on a certain spot",
+    "i crossed some line i couldn't see and suddenly wolves came out",
+    "unseen zone starts event on entering",
+    "shop door goes ding when a customer walks through the beam, same for my castle"
+  ],
+  "examples": [
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Colliders can be set to detect overlaps without blocking anything."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Designers place box, sphere or capsule shapes that react to overlaps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Introduction to colliders, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/CollidersOverview.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dev.epicgames.com",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/PlayerCameraManager",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

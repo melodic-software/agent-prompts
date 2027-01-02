@@ -1,0 +1,44 @@
+{
+  "term": "Metadata server",
+  "aka": ["MDS"],
+  "meaning": "In a storage cluster, the machine that knows file names, folders and permissions, and tells others where the contents are, without holding the contents itself.",
+  "definition": "Server that manages a distributed file system's namespace, permissions and file layout, not file contents.",
+  "phrases": [
+    "which machine in the cluster knows where each file is stored",
+    "need one server for names and folders, others for the contents",
+    "opening files hangs on the computing cluster but running reads continue",
+    "the box that hands out file locations died and now nobody can open anything",
+    "the job that the NameNode does in Hadoop",
+    "renaming a folder talks to one machine, copying its files to totally different ones",
+    "cluster machine for names and permissions",
+    "the receptionist of a file cluster who knows every door but keeps nothing herself"
+  ],
+  "examples": [
+    {
+      "work": "CephFS",
+      "kind": "software",
+      "year": null,
+      "how": "Daemons called MDS manage the directory tree of the file system."
+    },
+    {
+      "work": "Lustre",
+      "kind": "software",
+      "year": null,
+      "how": "Separate servers handle file names and file contents."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ceph documentation: Deploying metadata servers",
+      "url": "https://docs.ceph.com/en/latest/cephfs/add-remove-mds/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ceph (software)",
+      "url": "https://en.wikipedia.org/wiki/Ceph_(software)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

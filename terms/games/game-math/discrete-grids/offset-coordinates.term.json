@@ -1,0 +1,38 @@
+{
+  "term": "Offset coordinates",
+  "aka": [],
+  "meaning": "Numbering the tiles of a honeycomb board by ordinary column and row, where every second row or column is shifted by half a tile.",
+  "definition": "Hex coordinates as column and row, with alternate columns or rows shifted half a cell.",
+  "phrases": [
+    "store a honeycomb map in a plain table of rows and columns",
+    "neighbors differ between odd and even rows on my hexagon map",
+    "number hexagon tiles like a spreadsheet for a rectangular map",
+    "i want my hexagon map in a normal array, just nudging each second row",
+    "the odd or even stagger setting for honeycomb maps in tiled",
+    "i count across and down, but every other row sits half a tile to the right",
+    "shifted rows hexagon table",
+    "like cinema seats, row and number, with each second row moved half a chair"
+  ],
+  "examples": [
+    {
+      "work": "The Battle for Wesnoth",
+      "kind": "game",
+      "year": 2003,
+      "how": "Hex maps are numbered by column and row."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hexagonal Tilemaps - Unity Manual",
+      "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/Tilemap-Hexagonal.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hexagonal Grids, Red Blob Games",
+      "url": "https://www.redblobgames.com/grids/hexagons/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

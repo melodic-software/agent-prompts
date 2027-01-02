@@ -1,0 +1,44 @@
+{
+  "term": "Preattentive processing",
+  "aka": [],
+  "meaning": "The eye takes in simple things like color, size or tilt across a whole picture in a split second, before you look at anything on purpose.",
+  "definition": "Rapid, parallel early vision that registers basic features, such as color and orientation, before focused attention.",
+  "phrases": [
+    "how can people spot the red dot before they even start searching",
+    "which visual features in a chart are noticed without any effort",
+    "one tilted line among hundreds is visible at once",
+    "my dashboard takes ages to read, what hits the eye before any thinking",
+    "the red number on my iphone apps reaches me before i have read any of the names",
+    "one glance, not even a second, and i already know where the big circle is",
+    "registered before you consciously look",
+    "teacher: kids catch the green block in the pile at once, but never the number 5"
+  ],
+  "examples": [
+    {
+      "work": "Information Visualization: Perception for Design",
+      "kind": "book",
+      "year": 2000,
+      "how": "Colin Ware applies research on quick visual features to charts."
+    },
+    {
+      "work": "A Feature-Integration Theory of Attention",
+      "kind": "paper",
+      "year": 1980,
+      "how": "Treisman and Gelade separate instant feature detection from focused attention."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Perception in Visualization",
+      "url": "https://www.csc2.ncsu.edu/faculty/healey/PP/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dashboards: Making Charts and Graphs Easier to Understand",
+      "url": "https://www.nngroup.com/articles/dashboards-preattentive/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

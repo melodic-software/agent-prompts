@@ -1,0 +1,44 @@
+{
+  "term": "Resource leak",
+  "aka": [],
+  "meaning": "A program keeps opening files, connections or similar things without ever giving them back, until the system refuses to hand out any more.",
+  "definition": "Fault in which a program never releases a finite resource, such as a file handle or socket.",
+  "phrases": [
+    "too many open files error after the app runs for days",
+    "make sure connections are always closed, even after an error",
+    "website stops reaching its database after many requests until we restart it",
+    "database says too many connections, my code seems to never hang up",
+    "old windows program grabs more and more handles until nothing gets drawn anymore",
+    "i open a file in a loop and after about a thousand the program stops",
+    "forgotten open files sockets handles",
+    "guests keep taking room keys and never return them, now the front desk has none"
+  ],
+  "examples": [
+    {
+      "work": "Android Studio",
+      "kind": "software",
+      "year": null,
+      "how": "Its code checks warn when opened resources may never be closed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Checker Framework Manual",
+      "url": "https://checkerframework.org/manual/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resource leak (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Resource_leak",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Eradicating Non-Determinism in Tests - Martin Fowler",
+      "url": "https://martinfowler.com/articles/nonDeterminism.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Third-party facade",
+  "aka": ["Facade"],
+  "meaning": "Instead of a heavy video player or chat box from another company, the page first shows a lightweight look-alike, and loads the real one only when you click it.",
+  "definition": "Lightweight static stand-in for a third-party embed, replaced by the real one on interaction.",
+  "phrases": [
+    "embedded video player slows my page before anyone presses play",
+    "show a fake chat button until somebody clicks it",
+    "blog with ten embedded videos takes forever to open",
+    "support bubble loads half a megabyte, show only a drawing of it at first",
+    "just a youtube thumbnail with a red button, the real player comes after i press",
+    "i click the still picture of the map and only then the real map loads in",
+    "fake video player until click",
+    "cardboard cutout of the salesman at the door, the real one comes when you ring"
+  ],
+  "examples": [
+    {
+      "work": "Lite YouTube Embed",
+      "kind": "software",
+      "year": null,
+      "how": "Shows a thumbnail with a play button, then loads the player on click."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lazy load third-party resources with facades - Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/lighthouse/performance/third-party-facades",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "W3C: Web Sustainability Guidelines",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

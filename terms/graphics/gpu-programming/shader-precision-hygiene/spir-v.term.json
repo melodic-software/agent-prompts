@@ -1,0 +1,44 @@
+{
+  "term": "SPIR-V",
+  "aka": ["Standard Portable Intermediate Representation V"],
+  "meaning": "The standardized binary format, from an open industry group, in which graphics card programs are handed to drivers after translation from any source language.",
+  "definition": "Khronos binary intermediate representation for shaders and compute kernels, consumed by drivers.",
+  "phrases": [
+    "which file format does Vulkan want for its compiled effects",
+    "what are the .spv files next to my GLSL code",
+    "one compiled effect file that works with drivers from every maker",
+    "my driver won't take the text of my shader, which finished form does it expect",
+    "glslc in the vulkan tutorial turns my vert file into something unreadable",
+    "i open the file and see only gibberish, the first bytes are 03 02 23 07",
+    "khronos compiled shader binary format",
+    "spear v, spirv, spiff? the file my vulkan program loads and not the code itself"
+  ],
+  "examples": [
+    {
+      "work": "OpenGL 4.6",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Accepts shaders in this binary format."
+    },
+    {
+      "work": "Vulkan",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Takes its shaders in this format."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SPIR-V Specification",
+      "url": "https://registry.khronos.org/SPIR-V/specs/unified1/SPIRV.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SPIR-V (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/SPIR-V",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Screen-space reflections",
+  "aka": ["SSR"],
+  "meaning": "A lake in a game mirrors the mountains, but the mirror image breaks off at the picture's edges or disappears when you look down.",
+  "definition": "Reflections found by ray marching the depth buffer and reusing on-screen color.",
+  "phrases": [
+    "mirror image in the water disappears when I tilt the camera down",
+    "cheap mirrored look for wet floors using the picture already drawn",
+    "empty patches around my character in the lake's mirror image",
+    "wet street should mirror signs cheaply, i accept that it stops at the edge of my monitor",
+    "crysis 2 puddles after its directx 11 update",
+    "i look down and the castle in the water melts away from the top",
+    "water mirror disappears screen edge",
+    "the lake forgets the mountain when i look at my feet"
+  ],
+  "examples": [
+    {
+      "work": "Killzone: Shadow Fall",
+      "kind": "game",
+      "year": 2013,
+      "how": "Shiny city floors mirror what is visible on screen."
+    },
+    {
+      "work": "Crysis 2",
+      "kind": "game",
+      "year": 2011,
+      "how": "Received them in its DirectX 11 update."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity HDRP: Screen Space Reflection",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Override-Screen-Space-Reflection.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Screen space reflections",
+      "url": "https://en.wikipedia.org/wiki/Screen_space_reflections",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

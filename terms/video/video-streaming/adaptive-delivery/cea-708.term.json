@@ -1,0 +1,44 @@
+{
+  "term": "CEA-708",
+  "aka": ["CTA-708"],
+  "meaning": "The North American standard for switchable on-screen text in digital television broadcasts, for deaf viewers, where the viewer can change font, color, size and background.",
+  "definition": "CTA closed-captioning standard for North American digital television, carried in the video stream with styled caption windows.",
+  "phrases": [
+    "digital TV standard for dialogue text that deaf viewers switch on",
+    "change font and color of the dialogue text on American television",
+    "which hidden text format does my US broadcast stream need",
+    "our us station must serve deaf viewers and the old white-on-black boxes aren't enough",
+    "cc button on my american flat screen, where i can make the letters yellow",
+    "i pressed cc and picked bigger letters on a blue box",
+    "us digital tv captions standard number",
+    "the newer brother of 608, what was the number again"
+  ],
+  "examples": [
+    {
+      "work": "ATSC digital television",
+      "kind": "standard",
+      "year": 1995,
+      "how": "American digital broadcasts carry their captions in this format."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Timed Text Markup Language 2 - W3C",
+      "url": "https://www.w3.org/TR/ttml2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Live Streaming 2nd Edition (IETF draft)",
+      "url": "https://datatracker.ietf.org/doc/html/draft-pantos-hls-rfc8216bis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/CTA-708",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

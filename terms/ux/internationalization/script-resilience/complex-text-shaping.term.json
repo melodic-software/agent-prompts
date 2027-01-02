@@ -1,0 +1,44 @@
+{
+  "term": "Complex text shaping",
+  "aka": [],
+  "meaning": "Software must pick, join, reorder and stack letter shapes depending on their neighbors, or Arabic, Hindi and Thai come out broken.",
+  "definition": "Conversion of characters into positioned glyphs, applying contextual forms, ligatures, reordering and mark positioning.",
+  "phrases": [
+    "Arabic letters appear separated and backwards in my game engine",
+    "make Hindi and Thai display properly in my app",
+    "Hindi vowel signs show up in the wrong place on exported video titles",
+    "our pdf export turns khmer and tamil into a heap of loose signs",
+    "photoshop breaks my hindi until i switch on its other text engine",
+    "the hindi word looks fine in my browser but falls apart in my own program",
+    "software joins, stacks, reorders foreign letters",
+    "the letters are dancers, each one changes its pose when another stands beside it"
+  ],
+  "examples": [
+    {
+      "work": "Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "Shapes Arabic and Indic web text while laying out pages"
+    },
+    {
+      "work": "HarfBuzz",
+      "kind": "software",
+      "year": null,
+      "how": "Shaping library built into many browsers and systems"
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is HarfBuzz?",
+      "url": "https://harfbuzz.github.io/what-is-harfbuzz.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Text_shaping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

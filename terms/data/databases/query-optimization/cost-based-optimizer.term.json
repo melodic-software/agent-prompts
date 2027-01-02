@@ -1,0 +1,50 @@
+{
+  "term": "Cost-based optimizer",
+  "aka": ["CBO", "cost-based query optimizer"],
+  "meaning": "The system considers several ways to answer my request, estimates how much work each would take, and runs the cheapest.",
+  "definition": "Query optimizer that chooses the execution plan with the lowest estimated I/O and CPU cost.",
+  "phrases": [
+    "who decides whether my query uses the index or reads everything",
+    "same question, same data, but the system suddenly answers another way",
+    "make the engine choose the best join order by itself",
+    "engine insists on reading everything, i want to understand how it weighs the alternatives",
+    "like google maps comparing three routes and taking the quickest, but inside a database",
+    "explain prints cost=0.42..8.44, who calculates that and what is it for",
+    "database chooses least expensive plan itself",
+    "moving company boss who estimates every way of loading the truck before picking one, for queries"
+  ],
+  "examples": [
+    {
+      "work": "Access Path Selection in a Relational Database Management System",
+      "kind": "paper",
+      "year": 1979,
+      "how": "Describes the pioneering optimizer of IBM's System R."
+    },
+    {
+      "work": "Oracle Database",
+      "kind": "software",
+      "year": null,
+      "how": "Replaced its older rule-based optimizer with one."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Its planner picks the plan with the lowest estimated cost."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Oracle: Query Optimizer Concepts",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/tgsql/query-optimizer-concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Query optimization",
+      "url": "https://en.wikipedia.org/wiki/Query_optimization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Ribbon",
+  "aka": ["command ribbon", "ribbon interface"],
+  "meaning": "The wide band across the top of an office program, where commands sit as pictures in named groups, and clicking a heading such as Insert swaps the whole band.",
+  "definition": "Tabbed command bar atop a window, with commands in labeled groups.",
+  "phrases": [
+    "big strip of icon groups on top that changes when I click Insert",
+    "want all commands visible in tabbed groups instead of hidden in menus",
+    "that thick top area in Word with Home, Insert and Layout",
+    "our program has hundreds of functions, i want them grouped as pictures under headings up top",
+    "excel in 2007, the old menus were gone and a big icon area came instead",
+    "i clicked view and all the icons up there were replaced by different ones",
+    "office icons area top groups",
+    "grandma says the fat stripe with all the pictures over her letter has disappeared"
+  ],
+  "examples": [
+    {
+      "work": "AutoCAD",
+      "kind": "software",
+      "year": null,
+      "how": "Drawing and editing commands are grouped in tabs above the drawing."
+    },
+    {
+      "work": "Microsoft Excel",
+      "kind": "software",
+      "year": null,
+      "how": "Tabs above the sheet group commands for formulas, data and layout."
+    },
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "Commands sit in tabs such as Home and Insert above the document."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ribbons, Windows design guidelines",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/uxguide/cmd-ribbons",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ribbon (computing)",
+      "url": "https://en.wikipedia.org/wiki/Ribbon_interface",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Maintain Consistency and Adhere to Standards (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/consistency-and-standards/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

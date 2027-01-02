@@ -1,0 +1,44 @@
+{
+  "term": "Motion parallax",
+  "aka": ["Parallax"],
+  "meaning": "When you move sideways, near things rush past while distant ones hardly shift, and that tells you how far away each is.",
+  "definition": "Depth cue from near objects shifting faster across view than far ones as the viewpoint moves.",
+  "phrases": [
+    "fence posts fly past the train window but the mountains barely move",
+    "make my flat layered drawing feel deep when the view moves",
+    "why the background hills move slower than the ground in old platform games",
+    "my game background looks like wallpaper glued to the figures when you run",
+    "hollow knight, stuff in front slides by quickly and the caves behind hardly move",
+    "i close one eye and move my head, and the near cup jumps more than the tree",
+    "near fast, far slow, sideways view",
+    "mom, why do the trees run away and the mountain comes along with our car"
+  ],
+  "examples": [
+    {
+      "work": "Hollow Knight",
+      "kind": "game",
+      "year": 2017,
+      "how": "Foreground and background layers pass at different speeds as you run."
+    },
+    {
+      "work": "Snow White and the Seven Dwarfs",
+      "kind": "film",
+      "year": 1937,
+      "how": "Painted layers at different distances shift separately under the multiplane camera."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parallax",
+      "url": "https://en.wikipedia.org/wiki/Parallax",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Color spill",
+  "aka": ["Spill"],
+  "meaning": "Someone filmed in front of a bright colored wall has a greenish or bluish tint on hair, shoulders and shiny things, because light from that wall bounced onto them.",
+  "definition": "Backdrop-colored light reflected onto or showing through the subject, tinting its edges and surfaces.",
+  "phrases": [
+    "green tint on hair after removing the background",
+    "person cut out of a studio video has a blue glow at the edges",
+    "glasses and blond hair look greenish in my cut-out video",
+    "cut the singer out fine but her shoulders still look like shrek",
+    "the mandalorian's shiny armor would have gone all green, so they used giant led walls",
+    "my cheeks look seasick on the side that faces the studio cloth",
+    "green reflection on skin studio backdrop",
+    "buttercup under the chin, only it's the painted wall shining on my neck"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Color Spill Node, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/compositing/types/keying/color_spill.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chroma key (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chroma_key",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

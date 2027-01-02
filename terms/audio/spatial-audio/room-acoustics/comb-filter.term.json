@@ -1,0 +1,44 @@
+{
+  "term": "Comb filter",
+  "aka": [],
+  "meaning": "Mixing a sound with a copy of itself a few thousandths of a second later makes it hollow, tube-like or ringing, because evenly spaced pitches drop out.",
+  "definition": "Filter summing a signal with its delayed copy, giving regularly spaced peaks or notches.",
+  "phrases": [
+    "voice sounds hollow, as if spoken through a pipe",
+    "two microphones on one source make it sound thin and hollow",
+    "give noise a metallic ringing pitch using a very short delay",
+    "my talk was recorded close to a bare table and sounds boxy and tubey",
+    "two laptops in one room on the same zoom call, and i sounded like a tin can",
+    "i nudged a copy of my track a hair later, now it sounds nasal and empty",
+    "doubled sound, tiny offset, hollow tone",
+    "why does the fountain's hiss get a strange note when i walk toward the wall"
+  ],
+  "examples": [
+    {
+      "work": "Natural Sounding Artificial Reverberation",
+      "kind": "paper",
+      "year": 1962,
+      "how": "Schroeder combines several in parallel to imitate the reverberation of a room."
+    },
+    {
+      "work": "Freeverb",
+      "kind": "software",
+      "year": null,
+      "how": "Runs a group of them in parallel to create its reverb tail."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Comb Filters - Physical Audio Signal Processing, Julius O. Smith III",
+      "url": "https://ccrma.stanford.edu/~jos/pasp/Comb_Filters.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Comb filter",
+      "url": "https://en.wikipedia.org/wiki/Comb_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

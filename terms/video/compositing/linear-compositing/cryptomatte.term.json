@@ -1,0 +1,50 @@
+{
+  "term": "Cryptomatte",
+  "aka": [],
+  "meaning": "In a finished 3D image, one click on any object gives a clean, soft-edged selection of just that thing, because the software saved names and coverage for everything automatically.",
+  "definition": "Open standard storing per-pixel object IDs and coverage in renders, for extracting precise mattes later.",
+  "phrases": [
+    "click an object in a 3D render and get a clean selection",
+    "recolor one car in a finished render without rendering again",
+    "image in random flat colors, one for each object, beside the render",
+    "hundreds of props, the client picks random ones to recolor and i can't prepare every selection",
+    "blender thing with an eyedropper where you pick the chair and get its exact outline",
+    "got a file of crazy confetti colors, click one and only the vase turns white",
+    "automatic object selection render by name",
+    "coloring book where every part already knows its own name and borders, for 3d pictures"
+  ],
+  "examples": [
+    {
+      "work": "Fully Automatic ID Mattes with Support for Motion Blur and Transparency",
+      "kind": "paper",
+      "year": 2015,
+      "how": "The authors at Psyop introduce the method."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Renders can store it, and a compositor node picks from it."
+    },
+    {
+      "work": "Nuke",
+      "kind": "software",
+      "year": null,
+      "how": "Artists pick objects in a render to create mattes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cryptomatte Node, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/compositing/types/mask/cryptomatte.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cryptomatte, project page",
+      "url": "https://github.com/Psyop/Cryptomatte",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

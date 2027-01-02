@@ -1,0 +1,50 @@
+{
+  "term": "ML structure",
+  "aka": ["Structure"],
+  "meaning": "A named bundle holds the actual code that belongs together, its kinds of data, values and functions, as opposed to the mere description of what the bundle offers.",
+  "definition": "Module implementation in ML-family languages, grouping types, values and functions under one name.",
+  "phrases": [
+    "group a stack type and its functions under one name",
+    "put related definitions together so I can write Stack.push",
+    "the \"struct ... end\" block in OCaml or Standard ML",
+    "my ocaml functions lie around loose and push for queues collides with push for stacks",
+    "list.map and list.length live together in ocaml, how do i make such a home myself",
+    "i write module, a name, struct, then my let lines, then end",
+    "actual contents of an ocaml module",
+    "not the menu but the real kitchen behind it, pots and cooks, in standard ml"
+  ],
+  "examples": [
+    {
+      "work": "Purely Functional Data Structures",
+      "kind": "book",
+      "year": 1998,
+      "how": "Presents its implementations as modules in Standard ML."
+    },
+    {
+      "work": "OCaml",
+      "kind": "software",
+      "year": null,
+      "how": "Modules are written as definitions between \"struct\" and \"end\"."
+    },
+    {
+      "work": "Standard ML",
+      "kind": "software",
+      "year": null,
+      "how": "The keyword \"structure\" names a group of definitions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The module system, OCaml manual",
+      "url": "https://ocaml.org/manual/5.2/moduleexamples.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Standard ML",
+      "url": "https://en.wikipedia.org/wiki/Standard_ML",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

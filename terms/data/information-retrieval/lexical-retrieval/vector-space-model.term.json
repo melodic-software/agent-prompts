@@ -1,0 +1,44 @@
+{
+  "term": "Vector space model",
+  "aka": ["VSM"],
+  "meaning": "Treat every document and every search as an arrow with one direction per word; the documents whose arrows point most nearly the same way come first.",
+  "definition": "Retrieval model representing documents and queries as term-weight vectors and ranking by their similarity.",
+  "phrases": [
+    "compare texts by turning word counts into arrows",
+    "rank documents by the angle between them and the question",
+    "classic textbook idea of documents as points, one axis per word",
+    "want a simple way to rank texts by resemblance, just from counted words, no ai",
+    "salton's smart system from the sixties, how did it compare texts",
+    "a long column of word counts for each text, and i compare the columns",
+    "texts plotted by word counts",
+    "sailor: two texts are alike when their compass needles nearly agree"
+  ],
+  "examples": [
+    {
+      "work": "Introduction to Information Retrieval",
+      "kind": "book",
+      "year": 2008,
+      "how": "Devotes a chapter to scoring documents as weighted vectors."
+    },
+    {
+      "work": "A Vector Space Model for Automatic Indexing",
+      "kind": "paper",
+      "year": 1975,
+      "how": "Salton, Wong and Yang describe documents as points in a space."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vector space model - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vector_space_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

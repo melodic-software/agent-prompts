@@ -1,0 +1,38 @@
+{
+  "term": "Spring-damper",
+  "aka": ["Spring-damper system", "Damped spring", "Damped harmonic oscillator"],
+  "meaning": "Something is pulled back toward its resting place while a brake calms the wobble, so it swings a little, or not at all, and then settles.",
+  "definition": "Spring force pulling toward a target combined with damping force resisting velocity, so motion settles.",
+  "phrases": [
+    "make a camera follow smoothly and settle without endless wobble",
+    "ponytail should swing after the head moves and then calm down",
+    "car bounces over a bump and quickly stops rocking",
+    "my menu icon overshoots again and again, it should bounce once and rest",
+    "the arm on top of shop doors that pulls them shut but without a bang",
+    "i pull it away, it comes back, wiggles a bit and stays",
+    "bouncy follow that settles",
+    "mechanic: coil and shock absorber together, what do programmers call that pair"
+  ],
+  "examples": [
+    {
+      "work": "BeamNG.drive",
+      "kind": "game",
+      "year": 2013,
+      "how": "Cars are built from many points linked by springy, damped beams."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spring-It-On: The Game Developer's Spring-Roll-Call",
+      "url": "https://theorangeduck.com/page/spring-roll-call",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Integration Basics (Gaffer On Games)",
+      "url": "https://gafferongames.com/post/integration_basics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

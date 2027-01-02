@@ -1,0 +1,56 @@
+{
+  "term": "Late data",
+  "aka": ["Late-arriving data", "Late events"],
+  "meaning": "Some records show up only after the system had already decided that their time period was complete and sent out its result.",
+  "definition": "Records arriving after the watermark has passed the end of their window.",
+  "phrases": [
+    "events from 11:58 turn up after the noon total was published",
+    "what to do with records that miss the cutoff for their hour",
+    "phone was in a tunnel and its readings came after the report",
+    "the 3 pm report is already out and more 3 pm events keep trickling in",
+    "spark ignores some of my rows because they are older than the limit i set",
+    "i see events with old times popping up after their hour was already finished",
+    "events too old for finished hour",
+    "votes that come by post after the election result was announced, do they still count"
+  ],
+  "examples": [
+    {
+      "work": "Streaming Systems",
+      "kind": "book",
+      "year": 2018,
+      "how": "Explains how to correct results when they arrive."
+    },
+    {
+      "work": "Apache Beam",
+      "kind": "software",
+      "year": null,
+      "how": "Drops such records unless the pipeline allows extra time."
+    },
+    {
+      "work": "Apache Flink",
+      "kind": "software",
+      "year": null,
+      "how": "Can collect such records in a separate output."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache Beam Programming Guide",
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Dataflow Model (VLDB 2015)",
+      "url": "https://www.vldb.org/pvldb/vol8/p1792-Akidau.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Streaming 102: The world beyond batch",
+      "url": "https://www.oreilly.com/radar/the-world-beyond-batch-streaming-102/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

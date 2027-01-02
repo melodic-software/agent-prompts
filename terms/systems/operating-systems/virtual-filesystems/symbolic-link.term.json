@@ -1,0 +1,44 @@
+{
+  "term": "Symbolic link",
+  "aka": ["Symlink", "Soft link"],
+  "meaning": "A small file that only holds the path of another file or folder. Opening it takes you to the original, and it breaks if the original moves.",
+  "definition": "Special file holding the path of another file or directory, followed when opened.",
+  "phrases": [
+    "file is listed in the folder but opening it says not found",
+    "make one folder appear in two places without copying it",
+    "arrow pointing to another path in a Linux file listing",
+    "programs expect the data on the small disk, but it now lives elsewhere",
+    "node_modules/.bin is full of little files that point somewhere else",
+    "red name in ls after i moved the original folder away",
+    "file that only points to path",
+    "signpost in a folder that says the real thing lives over there"
+  ],
+  "examples": [
+    {
+      "work": "Homebrew",
+      "kind": "software",
+      "year": null,
+      "how": "Links installed programs into one shared folder."
+    },
+    {
+      "work": "pnpm",
+      "kind": "software",
+      "year": null,
+      "how": "Links project dependencies to packages kept in a central store."
+    }
+  ],
+  "sources": [
+    {
+      "title": "symlink(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/symlink.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Symbolic link (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Symbolic_link",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

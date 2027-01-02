@@ -1,0 +1,50 @@
+{
+  "term": "Timeline",
+  "aka": ["editing timeline"],
+  "meaning": "The area of an editing program where pieces of video and sound lie as blocks in rows from left to right, in the order in which they will play.",
+  "definition": "Editing-program view arranging clips along time on video and audio tracks.",
+  "phrases": [
+    "the strip with all the blocks at the bottom of editing programs",
+    "where do I arrange my clips and music in order",
+    "phone video app with rows of pictures and sound I can drag",
+    "i imported my clips but don't know where to put them so they play one after another",
+    "imovie, the lower part where the clips sit next to each other",
+    "long stripe with colored bars and a thin line running across them",
+    "clip rows, left to right, playhead",
+    "like an orchestra score, a line per instrument, but in a film program"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Premiere Pro",
+      "kind": "software",
+      "year": null,
+      "how": "Clips are arranged on stacked tracks from left to right."
+    },
+    {
+      "work": "CapCut",
+      "kind": "software",
+      "year": null,
+      "how": "Clips, text and music are arranged in rows."
+    },
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "Editing pages show the program as clips on tracks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "wikipedia.com",
+      "url": "https://www.Wikipedia.com/wiki/Video_edit",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "raw.githubusercontent.com",
+      "url": "https://raw.githubusercontent.com/Sportinger/MasterSelects/master/docs/Features/Keyboard-Shortcuts.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

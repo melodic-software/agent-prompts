@@ -1,0 +1,44 @@
+{
+  "term": "Extended Arabic-Indic digits",
+  "aka": ["Persian digits", "Eastern Arabic-Indic digits"],
+  "meaning": "The number signs used in Iran, Afghanistan and Pakistan, whose four, five and six look different from those used in Egypt or Saudi Arabia.",
+  "definition": "Digits ۰ to ۹ (U+06F0–U+06F9), used with Persian and Urdu and encoded separately from Arabic-Indic digits.",
+  "phrases": [
+    "4, 5 and 6 look wrong to our readers in Iran",
+    "show prices with the number signs people use in Tehran",
+    "number signs on a Persian newspaper page or Urdu sign",
+    "iranian users say we show the arab numbers and not theirs",
+    "the five on iranian banknotes looks like an upside-down heart",
+    "the four in my pakistani friend's book looks different from the one in the egyptian book",
+    "persian and urdu number signs",
+    "a taxi driver from tehran asks why our app writes his 6 like in cairo"
+  ],
+  "examples": [
+    {
+      "work": "Persian Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Dates and numbers in articles appear in these digits."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unicode Core Specification, chapter 9: Middle East-I",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-9/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Arabic and Persian Layout Requirements",
+      "url": "https://www.w3.org/TR/alreq/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bidirectional text (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bidirectional_text",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

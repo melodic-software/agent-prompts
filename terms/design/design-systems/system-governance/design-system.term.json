@@ -1,0 +1,56 @@
+{
+  "term": "Design system",
+  "aka": [],
+  "meaning": "One shared home for everything a company needs to make its apps and websites look and behave alike: the basic choices, the ready-made parts, and instructions for using them.",
+  "definition": "Managed set of standards, reusable components and documentation for building consistent products at scale.",
+  "phrases": [
+    "all pages of this government website look and work the same way",
+    "we want five teams to build matching apps without redrawing every button",
+    "big companies publish websites with their buttons, colors and rules for everyone",
+    "we keep answering the same questions about which button, which blue, which wording",
+    "google's material, ibm's carbon, shopify's polaris, what are those",
+    "a website where i find our firm's colors and buttons and when to use each",
+    "company ui rules and parts collection",
+    "like the big lego box with a manual that all our app teams build from"
+  ],
+  "examples": [
+    {
+      "work": "Atomic Design",
+      "kind": "book",
+      "year": 2016,
+      "how": "Brad Frost explains how to build and maintain interface design systems."
+    },
+    {
+      "work": "Carbon Design System",
+      "kind": "website",
+      "year": null,
+      "how": "IBM's open-source system for digital products."
+    },
+    {
+      "work": "GOV.UK Design System",
+      "kind": "website",
+      "year": null,
+      "how": "Offers styles, components and patterns for UK government services."
+    },
+    {
+      "work": "Material Design",
+      "kind": "website",
+      "year": null,
+      "how": "Google's published guidance and components for apps and websites."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Design system - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Design_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Systems 101 - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/design-systems-101/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

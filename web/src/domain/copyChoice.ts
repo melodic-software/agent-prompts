@@ -68,6 +68,11 @@ export interface DocumentChoice {
   readonly path: string;
 }
 
+export interface TermChoice {
+  readonly kind: "term";
+  readonly name: string;
+}
+
 export type CopyChoice =
   | PromptChoice
   | ExtrasChoice
@@ -75,7 +80,8 @@ export type CopyChoice =
   | TermsChoice
   | StageChoice
   | AssignmentChoice
-  | DocumentChoice;
+  | DocumentChoice
+  | TermChoice;
 
 type ExtraKind = "task" | "lists" | "cards" | "own-rules";
 

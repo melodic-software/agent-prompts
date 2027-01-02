@@ -1,0 +1,50 @@
+{
+  "term": "Variable refresh rate",
+  "aka": ["VRR", "adaptive sync"],
+  "meaning": "The screen waits for each new picture and updates at that moment, instead of at a fixed beat, so uneven game speed shows neither split pictures nor added judder.",
+  "definition": "Display refresh timed to each new frame within a supported range.",
+  "phrases": [
+    "game wavers between 45 and 60 fps and looks jerky",
+    "make my monitor follow the speed of the game",
+    "Xbox Series X television setting against split pictures and judder",
+    "without sync the picture splits, with sync it stutters, is there nothing better",
+    "the G-Sync or FreeSync sticker on my monitor, what is it for",
+    "the hertz number in the monitor's menu jumps up and down together with my fps",
+    "monitor hertz follows game fps",
+    "the drummer waits for the singer instead of pounding his own beat"
+  ],
+  "examples": [
+    {
+      "work": "HDMI 2.1",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Lets televisions follow the frame rate of consoles and computers."
+    },
+    {
+      "work": "PlayStation 5",
+      "kind": "device",
+      "year": null,
+      "how": "Can let a suitable television follow the game's frame rate."
+    },
+    {
+      "work": "Xbox Series X",
+      "kind": "device",
+      "year": null,
+      "how": "Can let a suitable television follow the game's frame rate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Variable refresh rate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Variable_refresh_rate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nonblurry integer-ratio scaling (Marat Tanalin)",
+      "url": "https://tanalin.com/en/articles/integer-scaling/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

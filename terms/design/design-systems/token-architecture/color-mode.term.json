@@ -1,0 +1,50 @@
+{
+  "term": "Color mode",
+  "aka": ["color scheme", "appearance mode"],
+  "meaning": "The same app can show bright backgrounds with black text or black backgrounds with pale text, and the user or the device picks which.",
+  "definition": "Complete set of interface color values for one viewing condition, leaving layout and function unchanged.",
+  "phrases": [
+    "app turns black with white text when my phone switches over at night",
+    "let people choose between a bright and a night look of our website",
+    "where iPhone settings change every app from white to black",
+    "my site blinds people in bed, they should be able to flip it",
+    "youtube's appearance menu where i choose dark, light or same as my device",
+    "i tap the little moon and the page goes dark, tap the sun and it's back",
+    "light or dark switch website",
+    "like turning the lamp off inside the app at bedtime"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Users can choose light or dark looks or follow their system."
+    },
+    {
+      "work": "iOS",
+      "kind": "software",
+      "year": null,
+      "how": "The whole system and supporting apps switch between light and dark."
+    },
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Readers can choose a light or dark appearance."
+    }
+  ],
+  "sources": [
+    {
+      "title": "prefers-color-scheme, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-scheme",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Light-on-dark color scheme – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Light-on-dark_color_scheme",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

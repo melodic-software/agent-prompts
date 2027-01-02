@@ -1,0 +1,44 @@
+{
+  "term": "Data deduplication",
+  "aka": ["deduplication", "dedupe"],
+  "meaning": "The same content exists many times on the disk, for example in hundreds of nightly backups; keep it once and let all other places point to it.",
+  "definition": "Capacity reduction that stores one copy of identical data and replaces duplicates with references.",
+  "phrases": [
+    "hundred backups contain nearly the same files and fill the disk",
+    "store the same attachment only once for all employees",
+    "disk shows more data stored than it has space for",
+    "everyone in the office keeps his own copy of the same 300 megabyte presentation",
+    "windows server feature that shrank our file share to half without deleting anything",
+    "folder shows 10 terabytes but just 2 are really used up",
+    "keep identical files only once",
+    "why 30 equal books in the cupboard, one book and 30 bookmarks would do"
+  ],
+  "examples": [
+    {
+      "work": "BorgBackup",
+      "kind": "software",
+      "year": null,
+      "how": "Stores equal parts of all backups only once."
+    },
+    {
+      "work": "OpenZFS",
+      "kind": "software",
+      "year": null,
+      "how": "Can keep equal blocks once across a storage pool."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PostgreSQL: B-Tree Indexes",
+      "url": "https://www.postgresql.org/docs/current/btree.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data deduplication (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Data_deduplication",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "IPC namespace",
+  "aka": [],
+  "meaning": "Two groups of programs on one machine each get their own set of shared memory areas and message queues, so neither group can see or disturb the other's.",
+  "definition": "Linux namespace isolating System V IPC objects and POSIX message queues.",
+  "phrases": [
+    "two containers use the same shared memory key and do not clash",
+    "want programs in a container unable to see outside message queues",
+    "container cannot find the shared memory segment that the host created",
+    "two copies of my old database on one host fight over the same semaphores",
+    "pytorch says start docker with --ipc=host, what does that open up",
+    "ipcs lists nothing inside the container but plenty outside",
+    "separate message queues per container",
+    "neighbors on one linux machine, each family with a private pinboard for messages"
+  ],
+  "examples": [
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "Gives containers their own, or lets them share one."
+    },
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Containers in the same pod share one."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ipc_namespaces(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/ipc_namespaces.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Linux namespaces (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Linux_namespaces",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

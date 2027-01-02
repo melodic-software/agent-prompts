@@ -1,0 +1,44 @@
+{
+  "term": "SIMD vectorization",
+  "aka": ["Vectorization"],
+  "meaning": "Changing repeated steps so each pass handles a whole group of numbers together, not one.",
+  "definition": "Transformation of scalar code into SIMD instructions that process several values at once.",
+  "phrases": [
+    "make my loop handle eight numbers per pass instead of one",
+    "compiler did not turn my loop into the faster wide version",
+    "speed up an audio filter by working on groups of samples",
+    "how do i write my loop so that gcc turns it into avx by itself",
+    "ffmpeg people write loops by hand with avx and get huge speedups",
+    "i changed the loop step from one to eight and use the wide registers",
+    "rewrite loop for avx or neon",
+    "rebuild the conveyor so eight bottles get filled per stop, but it's a for loop"
+  ],
+  "examples": [
+    {
+      "work": "LLVM",
+      "kind": "software",
+      "year": null,
+      "how": "The compiler framework can convert suitable loops automatically."
+    },
+    {
+      "work": "simdjson",
+      "kind": "software",
+      "year": null,
+      "how": "Library that reads JSON text in blocks of bytes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Auto-Vectorization in LLVM",
+      "url": "https://llvm.org/docs/Vectorizers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Automatic vectorization",
+      "url": "https://en.wikipedia.org/wiki/Automatic_vectorization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

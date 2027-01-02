@@ -1,0 +1,51 @@
+{
+  "term": "Physics puzzle game",
+  "aka": ["physics puzzler", "physics-based puzzle game"],
+  "meaning": "Tasks that you solve with weight, swing and balance: cut a rope, tilt a plank or launch something so that it rolls, falls or topples just right.",
+  "definition": "Puzzle game solved by exploiting simulated physics such as gravity and momentum.",
+  "phrases": [
+    "cut the rope so the candy falls into the mouth",
+    "I want brain teasers where things fall, roll and topple realistically",
+    "building a wobbly tower of goo balls to reach a pipe",
+    "i want to work out how to get a marble into a cup with planks and ropes",
+    "angry birds, flinging them so that the tower collapses on the pigs",
+    "i draw a line, it becomes solid, drops down and pushes the ball to the goal",
+    "gravity ropes levers solve level",
+    "science homework about gravity but fun, you knock stuff so it lands right"
+  ],
+  "examples": [
+    {
+      "work": "Cut the Rope",
+      "kind": "game",
+      "year": 2010,
+      "how": "Cutting ropes lets candy swing and fall to a small monster."
+    },
+    {
+      "work": "Angry Birds",
+      "kind": "game",
+      "year": 2009,
+      "how": "Birds shot from a slingshot knock down structures."
+    },
+    {
+      "work": "World of Goo",
+      "kind": "game",
+      "year": 2008,
+      "how": "Goo balls form wobbly towers and bridges."
+    }
+  ],
+  "sources": [
+    {
+      "title": "developers.meta.com",
+      "url": "https://developers.meta.com/vr/discover/success-stories/ndreams/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/designing-video-game-puzzles",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

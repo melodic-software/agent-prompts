@@ -1,0 +1,38 @@
+{
+  "term": "Domain glossary",
+  "aka": ["Glossary", "Project glossary"],
+  "meaning": "A shared list of the special words used in a project or subject, each with its agreed meaning, so that everyone uses them the same way.",
+  "definition": "Alphabetical list of a subject's or project's terms, each with its agreed definition.",
+  "phrases": [
+    "list of our project's special words with their meanings",
+    "every team means something different by \"customer\"",
+    "new colleague does not understand the company's jargon",
+    "meetings go in circles because nobody agreed what 'active user' means",
+    "word list at the back of dune explaining all the strange terms",
+    "page with words from a to z, each with a line or two of explanation",
+    "project vocabulary with agreed definitions",
+    "changing hospitals, where's the little booklet with all the words they use here"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes documentation",
+      "kind": "website",
+      "year": null,
+      "how": "Includes a standardized list that defines the project's own terms."
+    }
+  ],
+  "sources": [
+    {
+      "title": "scikit-learn.org",
+      "url": "https://scikit-learn.org/stable/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Glossary",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

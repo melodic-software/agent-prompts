@@ -1,0 +1,44 @@
+{
+  "term": "Cache coherence",
+  "aka": ["cache coherency"],
+  "meaning": "When several processor cores each keep their own copy of the same data, a change by one must reach the others, so that nobody works with an outdated copy.",
+  "definition": "Uniformity of shared data held in multiple local caches.",
+  "phrases": [
+    "how do processor cores notice that another core changed the same value",
+    "keep everyone's local copies of shared data up to date",
+    "two threads writing nearby values slow each other down on a multicore computer",
+    "core one wrote 5, core two still sees 3, who makes sure that gets fixed",
+    "exam with the four letters modified exclusive shared invalid, what was that about",
+    "one core changes the number and the copies in the other cores get crossed out",
+    "multicore private copies stay in agreement",
+    "three secretaries each with their own copy of the calendar, how does a chip handle that"
+  ],
+  "examples": [
+    {
+      "work": "A Primer on Memory Consistency and Cache Coherence",
+      "kind": "book",
+      "year": 2011,
+      "how": "Textbook that explains the protocols behind it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Linux kernel memory barriers",
+      "url": "https://www.kernel.org/doc/Documentation/memory-barriers.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache coherence",
+      "url": "https://en.wikipedia.org/wiki/Cache_coherence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The design and implementation of a lock-free ring-buffer with contiguous reservations - Ferrous Systems",
+      "url": "https://ferrous-systems.com/blog/lock-free-ring-buffer/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

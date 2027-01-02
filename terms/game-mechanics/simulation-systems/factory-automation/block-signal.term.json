@@ -1,0 +1,50 @@
+{
+  "term": "Block signal",
+  "aka": [],
+  "meaning": "The light beside the track that tells a train driver whether the stretch just ahead is free or taken.",
+  "definition": "Railway signal at a block's entrance that shows stop while the block is occupied.",
+  "phrases": [
+    "light next to the track that turns red when a train passes",
+    "put a red and green lamp before each piece of track",
+    "my trains in OpenTTD wait at a red lamp",
+    "my second train keeps running into the first, what do i put beside the rails",
+    "factorio lamp i have to put on the right side of the rails, green yellow red",
+    "the lamp goes red right after the locomotive passes and later green again",
+    "trackside light next section free",
+    "traffic light for choo choos"
+  ],
+  "examples": [
+    {
+      "work": "Satisfactory",
+      "kind": "game",
+      "year": 2019,
+      "how": "Block signals let only one train into a track section."
+    },
+    {
+      "work": "Factorio",
+      "kind": "game",
+      "year": 2013,
+      "how": "Rail signals divide track into blocks and turn red when occupied."
+    },
+    {
+      "work": "OpenTTD",
+      "kind": "game",
+      "year": 2004,
+      "how": "Signals placed on track stop trains before an occupied section."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rail network",
+      "url": "https://en.wikipedia.org/wiki/Rail_network",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rail signal - Factorio Wiki",
+      "url": "https://wiki.factorio.com/Rail_signal",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

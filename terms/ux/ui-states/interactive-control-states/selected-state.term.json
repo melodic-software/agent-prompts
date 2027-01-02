@@ -1,0 +1,44 @@
+{
+  "term": "Selected state",
+  "aka": ["Selected", "aria-selected"],
+  "meaning": "You clicked one or more items in a list or grid, and they stay highlighted to show which ones your next action will affect.",
+  "definition": "State of items chosen within a set, as targets of actions or for display.",
+  "phrases": [
+    "highlighted files that I picked before moving them",
+    "show which rows the delete button will affect",
+    "picked several photos in the gallery to share them",
+    "people move the wrong mails because they can't see which ones they've picked",
+    "starcraft, the green circle under the soldiers i clicked",
+    "i clicked the photo and now it has a blue frame and a hook",
+    "picked items highlighted in list",
+    "like putting a sticky note on the boxes the movers should take"
+  ],
+  "examples": [
+    {
+      "work": "Google Photos",
+      "kind": "software",
+      "year": null,
+      "how": "Marks picked photos with a check mark."
+    },
+    {
+      "work": "Windows File Explorer",
+      "kind": "software",
+      "year": null,
+      "how": "Highlights the files that the next command will affect."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Navigation rail (Android Developers)",
+      "url": "https://developer.android.com/develop/ui/compose/components/navigation-rail",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aria-selected, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-selected",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

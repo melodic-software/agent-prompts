@@ -1,0 +1,44 @@
+{
+  "term": "Multi-vector retrieval",
+  "aka": [],
+  "meaning": "Each document is stored as many lists of numbers, one per word or passage, instead of a single summary, so small details can still match a question by meaning.",
+  "definition": "Retrieval representing each document, and often the query, by several vectors instead of one.",
+  "phrases": [
+    "search by meaning misses small details because each document becomes one single embedding",
+    "store one embedding per word instead of one for the whole document",
+    "our long manuals get averaged into one blurry point and answers go missing",
+    "our contracts cover twenty topics each, and one vector cannot stand for all of them",
+    "colpali keeps about a thousand small vectors for every pdf page, not one",
+    "i save a number list for each paragraph, and all of them point to the same book",
+    "many embeddings per document",
+    "one blurry group photo or a portrait of each person, same question for my documents"
+  ],
+  "examples": [
+    {
+      "work": "MUVERA: Multi-Vector Retrieval via Fixed Dimensional Encodings",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Proposes a faster way to search documents that have many vectors each."
+    },
+    {
+      "work": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+      "kind": "paper",
+      "year": 2020,
+      "how": "Keeps one vector for every token of a passage."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ColPali (Hugging Face)",
+      "url": "https://huggingface.co/blog/manu/colpali",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MUVERA: Multi-Vector Retrieval via Fixed Dimensional Encodings",
+      "url": "https://arxiv.org/abs/2405.19504",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

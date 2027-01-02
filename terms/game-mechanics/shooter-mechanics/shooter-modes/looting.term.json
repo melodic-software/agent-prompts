@@ -1,0 +1,51 @@
+{
+  "term": "Looting",
+  "aka": ["Scavenging"],
+  "meaning": "Searching crates, drawers, buildings and fallen enemies for weapons, supplies and valuables to take along.",
+  "definition": "Searching containers, locations and fallen enemies and taking useful items.",
+  "phrases": [
+    "opening every drawer and crate to find bullets and bandages",
+    "I want players to search houses and bodies for supplies",
+    "grabbing gear from the floor at the start of a PUBG match",
+    "i have no bullets left, where do i get some in these empty houses",
+    "fallout, i empty every desk, fridge and dead raider into my bag",
+    "i press e on a dead guy and take his bandages",
+    "search bodies and crates for stuff",
+    "going through everybody's pockets and cupboards like a burglar on shopping day"
+  ],
+  "examples": [
+    {
+      "work": "PUBG: Battlegrounds",
+      "kind": "game",
+      "year": 2017,
+      "how": "Players search buildings for weapons and armor after landing."
+    },
+    {
+      "work": "The Last of Us",
+      "kind": "game",
+      "year": 2013,
+      "how": "Players search drawers and cabinets for scarce supplies."
+    },
+    {
+      "work": "Project Zomboid",
+      "kind": "game",
+      "year": 2011,
+      "how": "Survivors search houses and shops for food and tools."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Loot (video games), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Loot_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skyrim: Crime (UESP)",
+      "url": "https://en.uesp.net/wiki/Skyrim:Crime",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

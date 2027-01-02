@@ -1,0 +1,50 @@
+{
+  "term": "Asset fingerprinting",
+  "aka": ["content hashing", "filename hashing", "fingerprinting"],
+  "meaning": "Putting a code made from the content into the name of a website file, so browsers can keep it for ages yet load the new one after any change.",
+  "definition": "Cache busting that puts a content hash into a static asset's filename.",
+  "phrases": [
+    "why do website script files have random letters in their names",
+    "visitors still see the old stylesheet after we release a new one",
+    "strange codes in file names after running a Vite production build",
+    "customers must press ctrl+f5 after each release to see the new design",
+    "rails turns application.css into application-908e25f4.css, what for",
+    "i changed one word in my script and the file came out with another name",
+    "js css name changes with content",
+    "milk carton with a batch number so nobody drinks the old one, for website files"
+  ],
+  "examples": [
+    {
+      "work": "Ruby on Rails",
+      "kind": "software",
+      "year": null,
+      "how": "Its asset pipeline adds a digest to the names of assets."
+    },
+    {
+      "work": "Vite",
+      "kind": "software",
+      "year": null,
+      "how": "Production builds write assets with hashed names."
+    },
+    {
+      "work": "webpack",
+      "kind": "software",
+      "year": null,
+      "how": "Can put a content hash into the names of output files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Asset Pipeline - Ruby on Rails Guides",
+      "url": "https://guides.rubyonrails.org/asset_pipeline.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parcel",
+      "url": "https://parceljs.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Fog volume",
+  "aka": ["density volume", "local volumetric fog"],
+  "meaning": "A box or other bounded area in a 3D scene that is filled with mist or smoke, so that only this spot is hazy and things can stand inside it.",
+  "definition": "Bounded region with its own fog density, shape and color, hiding objects by their depth inside it.",
+  "phrases": [
+    "only the swamp should be misty, not the whole level",
+    "fill one room with smoke that characters can stand in",
+    "how do I place a local patch of 3D mist in a game engine",
+    "want haze only over the graveyard while the village around it stays clear",
+    "the box object in unity hdrp that makes one corner of a scene misty",
+    "i step over an invisible edge and suddenly everything is hazy",
+    "mist limited to one area",
+    "put the cloud in a shoebox so it doesn't get on the carpet"
+  ],
+  "examples": [
+    {
+      "work": "Godot",
+      "kind": "software",
+      "year": null,
+      "how": "Has a scene object that adds fog to a chosen region."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Its high-definition pipeline lets creators place fog in bounded boxes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FogVolume, Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_fogvolume.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local Volumetric Fog, Unity High Definition Render Pipeline",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Local-Volumetric-Fog.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

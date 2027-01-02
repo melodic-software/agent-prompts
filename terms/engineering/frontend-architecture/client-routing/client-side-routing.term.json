@@ -1,0 +1,50 @@
+{
+  "term": "Client-side routing",
+  "aka": ["SPA routing"],
+  "meaning": "You click a link, and the address and content change at once without the whole page loading again, because code in the browser swaps the view.",
+  "definition": "Routing in the browser that updates the URL and swaps views without loading new documents.",
+  "phrases": [
+    "link changes the address but the page never reloads",
+    "switch between pages without the white flash",
+    "video keeps playing small while I open another YouTube page",
+    "menu blinks on each click because everything loads again, only the middle should switch",
+    "spotify in the browser keeps the song going while i click from album to album",
+    "the address up top changes but the loading circle in the tab never turns",
+    "change url without full reload",
+    "like changing the tv channel without switching the set off and on, for web pages"
+  ],
+  "examples": [
+    {
+      "work": "React Router",
+      "kind": "software",
+      "year": null,
+      "how": "Matches the address to components and changes views without reloading."
+    },
+    {
+      "work": "Vue Router",
+      "kind": "software",
+      "year": null,
+      "how": "The official router that maps addresses to Vue components."
+    },
+    {
+      "work": "YouTube",
+      "kind": "website",
+      "year": null,
+      "how": "Opening another video changes the address without a full page reload."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vue.js: Routing",
+      "url": "https://vuejs.org/guide/scaling-up/routing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Progressive Enhancement, React Router",
+      "url": "https://reactrouter.com/explanation/progressive-enhancement",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

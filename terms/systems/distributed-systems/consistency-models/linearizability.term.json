@@ -1,0 +1,50 @@
+{
+  "term": "Linearizability",
+  "aka": ["atomic consistency"],
+  "meaning": "Although there are many copies, everything behaves like one single copy: once a change is confirmed, everybody who looks afterwards, anywhere, sees it.",
+  "definition": "Consistency model in which each operation appears to take effect instantly between invocation and response.",
+  "phrases": [
+    "one person sees the final score, another reloads later and sees the old one",
+    "as soon as a save is confirmed nobody may see the old value",
+    "many copies should behave as if there were only one",
+    "password changed and confirmed, and another server still lets the old one in",
+    "the property jepsen checks when it hunts for old values after a confirmed write",
+    "as if each change happened at one exact instant, and from then on all see it",
+    "strongest single copy behavior guarantee",
+    "one notice board in the village square: once it is pinned up, nobody reads the old one"
+  ],
+  "examples": [
+    {
+      "work": "Linearizability: A Correctness Condition for Concurrent Objects",
+      "kind": "paper",
+      "year": 1990,
+      "how": "Herlihy and Wing define the guarantee."
+    },
+    {
+      "work": "etcd",
+      "kind": "software",
+      "year": null,
+      "how": "Reads return the latest confirmed value by default."
+    },
+    {
+      "work": "Jepsen",
+      "kind": "software",
+      "year": null,
+      "how": "Tests whether databases keep this promise under failures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Linearizability",
+      "url": "https://en.wikipedia.org/wiki/Linearizability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Linearizability",
+      "url": "https://jepsen.io/consistency/models/linearizable",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

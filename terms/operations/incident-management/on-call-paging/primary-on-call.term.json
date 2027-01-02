@@ -1,0 +1,38 @@
+{
+  "term": "Primary on-call",
+  "aka": ["primary responder"],
+  "meaning": "The person whose phone rings first when something breaks during this shift; a backup is tried only if they do not answer.",
+  "definition": "On-call responder paged first, expected to acknowledge and start the response.",
+  "phrases": [
+    "who gets called first when the system breaks tonight",
+    "need one person who answers alarms before anyone else",
+    "I am first in line for emergencies this week",
+    "everyone thinks someone else will pick up, one name must be on top",
+    "my name is at level 1 in pagerduty this week, what am i then",
+    "alarm goes off and my phone rings before all the others",
+    "first person called, this shift",
+    "top number on the babysitter list on the fridge, but for server trouble"
+  ],
+  "examples": [
+    {
+      "work": "Site Reliability Engineering",
+      "kind": "book",
+      "year": 2016,
+      "how": "Describes teams that split emergency duty between two roles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Being On-Call (Site Reliability Engineering)",
+      "url": "https://sre.google/sre-book/being-on-call/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Being On-Call, PagerDuty Incident Response Documentation",
+      "url": "https://response.pagerduty.com/oncall/being_oncall/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

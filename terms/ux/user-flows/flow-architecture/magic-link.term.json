@@ -1,0 +1,38 @@
+{
+  "term": "Magic link",
+  "aka": ["email sign-in link"],
+  "meaning": "You type only your email address, get a message with a button, click it, and you are logged in without ever entering a password.",
+  "definition": "Passwordless login by a single-use emailed link that proves control of the mailbox.",
+  "phrases": [
+    "Website emailed me a button that logged me straight in",
+    "Let users sign in by clicking something in their inbox",
+    "Chat app offered to email me a way in, no password needed",
+    "our older customers forget passwords all the time, just mail them something to click",
+    "medium never asks me for a password, it sends an email and i tap it",
+    "it says check your inbox, i press the blue button and i'm in",
+    "email login one click no password",
+    "grandma: the letter with the button that lets me in without my secret word"
+  ],
+  "examples": [
+    {
+      "work": "Slack",
+      "kind": "software",
+      "year": null,
+      "how": "Can email people a way to sign in without a password."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Passwordless authentication with email magic links",
+      "url": "https://auth0.com/docs/authenticate/passwordless/authentication-methods/email-magic-link",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Passwordless email logins",
+      "url": "https://supabase.com/docs/guides/auth/auth-email-passwordless",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

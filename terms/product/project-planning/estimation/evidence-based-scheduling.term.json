@@ -1,0 +1,38 @@
+{
+  "term": "Evidence-based scheduling",
+  "aka": ["EBS"],
+  "meaning": "A computer compares each person's earlier guesses with the hours the work really took, then plays out the remaining work many times to show how likely each finish date is.",
+  "definition": "Software estimation method that runs Monte Carlo simulation over each developer's record of estimates versus actuals.",
+  "phrases": [
+    "Our developers always guess too low, can we correct for that automatically?",
+    "Show the chance of finishing by each date, not one single date",
+    "Bug tracker that predicts the ship date from everyone's past guesses",
+    "i want a ship date that takes into account how badly each of us guesses",
+    "joel spolsky's feature in fogbugz that says when we will ship",
+    "a curve says 50 percent by may and 95 percent by july, made from old timesheets",
+    "estimate history simulation ship date probability",
+    "can software give percentages for being finished, the way the weather report does for rain"
+  ],
+  "examples": [
+    {
+      "work": "FogBugz",
+      "kind": "software",
+      "year": null,
+      "how": "Forecasts ship dates from each developer's history of estimates."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Evidence-based scheduling",
+      "url": "https://en.wikipedia.org/wiki/Evidence-based_scheduling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Evidence Based Scheduling",
+      "url": "https://www.joelonsoftware.com/2007/10/26/evidence-based-scheduling/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

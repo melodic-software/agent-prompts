@@ -1,0 +1,63 @@
+{
+  "term": "Falling block puzzle",
+  "aka": ["falling block puzzle game", "falling-block game"],
+  "meaning": "Shapes drop from the top one after another; I turn and place them so rows or colors disappear before the pile reaches the top.",
+  "definition": "Puzzle game of rotating and placing falling pieces to clear lines or matching groups.",
+  "phrases": [
+    "pieces come down and I rotate them to fill rows",
+    "stack gets too high and you lose",
+    "like Tetris or Dr. Mario",
+    "something where my hands have to decide quickly how to turn the next piece",
+    "columns on the sega, three jewels dropping down the shaft at a time",
+    "the long stick finally comes, i turn it upright and four lines vanish",
+    "rotate dropping pieces, rows, speeds up",
+    "it rains corners and sticks, and i have to stack them neatly below the ceiling"
+  ],
+  "examples": [
+    {
+      "work": "Tetris Effect",
+      "kind": "game",
+      "year": 2018,
+      "how": "Line clearing is tied to music and visual effects."
+    },
+    {
+      "work": "Lumines",
+      "kind": "game",
+      "year": 2004,
+      "how": "Two-colored squares clear in time with the music."
+    },
+    {
+      "work": "Puyo Puyo",
+      "kind": "game",
+      "year": 1991,
+      "how": "Colored blobs pop in groups and set off chains."
+    },
+    {
+      "work": "Dr. Mario",
+      "kind": "game",
+      "year": 1990,
+      "how": "Two-colored pills are stacked to remove viruses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Falling block puzzle",
+      "url": "https://en.wikipedia.org/wiki/Falling_block_puzzle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.wikipedia.com/wiki/Card_game_video_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/the-four-stages-of-puzzle-game-mastery",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Zero trust architecture",
+  "aka": ["ZTA", "zero trust", "zero trust security"],
+  "meaning": "Being inside the company network earns you nothing: every person and device is checked for each access, wherever they are, and gets only what they need.",
+  "definition": "Security architecture that grants no implicit trust from network location and verifies every access request.",
+  "phrases": [
+    "office network should not automatically let anyone into everything",
+    "replace our VPN with checks on every single access",
+    "one hacked laptop let the intruder wander through the whole company",
+    "staff work from home and cafes, being on the office wifi should no longer matter",
+    "google's beyondcorp, where staff work from anywhere without a vpn",
+    "i must confirm who i am for every work app, even sitting at my office desk",
+    "never trust always verify company network",
+    "at the hospital every door wants my badge, even though i am already inside"
+  ],
+  "examples": [
+    {
+      "work": "NIST SP 800-207",
+      "kind": "standard",
+      "year": 2020,
+      "how": "Defines the concept, its components and ways to deploy it."
+    },
+    {
+      "work": "BeyondCorp: A New Approach to Enterprise Security",
+      "kind": "paper",
+      "year": 2014,
+      "how": "Google describes working without a privileged company network."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SP 800-207, Zero Trust Architecture",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zero trust architecture",
+      "url": "https://en.wikipedia.org/wiki/Zero_trust_architecture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

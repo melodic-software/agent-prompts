@@ -1,0 +1,50 @@
+{
+  "term": "Principal type",
+  "aka": ["Most general type"],
+  "meaning": "Among all the descriptions a compiler could work out for a piece of code, the single broadest one, from which all the others follow.",
+  "definition": "Most general type of an expression, of which all its other types are instances.",
+  "phrases": [
+    "the compiler worked out a broader signature than the one I had in mind",
+    "find the one best signature that covers all valid ones",
+    "why does ML never need annotations on simple functions",
+    "two people gave different types for the same function, both fit, which is the real one",
+    "ghci shows a -> a for my function where i only expected int to int",
+    "i took my int note away and the compiler came up with something wider",
+    "widest type that includes all others",
+    "say pet and you have cat, dog and hamster in it, which word is that for functions"
+  ],
+  "examples": [
+    {
+      "work": "Principal Type-Schemes for Functional Programs",
+      "kind": "paper",
+      "year": 1982,
+      "how": "Damas and Milner show that their inference finds the most general type."
+    },
+    {
+      "work": "OCaml",
+      "kind": "software",
+      "year": null,
+      "how": "The interactive prompt shows an inferred general type for each definition."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Gentle Introduction to Haskell: Classes",
+      "url": "https://www.haskell.org/tutorial/classes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Well-typed programs can't be blamed",
+      "url": "https://homepages.inf.ed.ac.uk/wadler/papers/blame/blame.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Principal type",
+      "url": "https://en.wikipedia.org/wiki/Principal_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

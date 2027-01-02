@@ -1,0 +1,56 @@
+{
+  "term": "Sync engine",
+  "aka": ["Synchronization engine"],
+  "meaning": "The part of an app that works behind the scenes to keep information on all devices and the server matching, so programmers need not write each request themselves.",
+  "definition": "Software component that synchronizes local replicas with servers or peers and keeps them consistent.",
+  "phrases": [
+    "something that keeps data the same on all devices for my app",
+    "stop writing loading and saving requests by hand for every screen",
+    "project tracker where everything opens instantly and updates for the whole team",
+    "i spend more time coding loading spinners and retries than the actual app",
+    "what dropbox does quietly in the background, but as a building block for my own app",
+    "i just change a value in my code and it turns up on every phone",
+    "background data syncing library for apps",
+    "is there a motor for my app that carries the data around for me"
+  ],
+  "examples": [
+    {
+      "work": "Dropbox",
+      "kind": "software",
+      "year": null,
+      "how": "Its engine keeps files the same across computers."
+    },
+    {
+      "work": "Linear",
+      "kind": "software",
+      "year": null,
+      "how": "Issue tracker known for its own sync engine."
+    },
+    {
+      "work": "Zero",
+      "kind": "software",
+      "year": null,
+      "how": "General-purpose sync engine for web apps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Electric documentation",
+      "url": "https://electric-sql.com/docs/intro",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "encrypted spaces",
+      "url": "https://asml.cyber.harvard.edu/encrypted-spaces/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "smashingmagazine.com",
+      "url": "https://smashingmagazine.com/2026/05/architecture-local-first-web-development/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

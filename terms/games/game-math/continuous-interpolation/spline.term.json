@@ -1,0 +1,44 @@
+{
+  "term": "Spline",
+  "aka": ["Spline curve", "Spline path"],
+  "meaning": "One smooth curve made of several joined pieces and shaped by a few movable points, such as a road or coaster track that bends when a point is dragged.",
+  "definition": "Piecewise polynomial curve with smooth joins, shaped by control points or knots.",
+  "phrases": [
+    "draw a smooth road by placing just a few points",
+    "curve that reshapes itself when I drag one of its points",
+    "track editor in a coaster game where the rails bend smoothly",
+    "my route has hard corners at every waypoint, it should flow through in one sweep",
+    "long wavy line in illustrator, made by clicking a few dots and dragging them",
+    "i put down five dots and a wavy line runs through them without corners",
+    "smooth line through several points",
+    "boat builders bent a thin wooden strip around weights to draw the hull"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Curve objects are shaped with a few control points."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Designers lay roads, fences and paths along such curves."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Curve Geometry - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/curves/properties/geometry.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spline (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Spline_(mathematics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

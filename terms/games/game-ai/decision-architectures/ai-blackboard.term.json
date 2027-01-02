@@ -1,0 +1,50 @@
+{
+  "term": "AI blackboard",
+  "aka": ["blackboard"],
+  "meaning": "A shared notepad inside a game character's mind: its senses write down facts such as where the enemy is, and its decision rules read them there.",
+  "definition": "Shared store of named facts through which AI components exchange data without direct coupling.",
+  "phrases": [
+    "where should my enemy keep facts like target position and remaining ammo",
+    "want senses and decisions to share data without calling each other directly",
+    "the list of keys beside the tree editor in Unreal Engine",
+    "my enemy's eyes and its brain need a common place for what it knows",
+    "the man in memento reading his own notes, but he's a game monster",
+    "i keep target, ammo and home spot in one list and his whole logic looks there",
+    "one storage for enemy's knowledge",
+    "a cook pins every order on the rail, where does a single goblin pin his"
+  ],
+  "examples": [
+    {
+      "work": "Hearsay-II",
+      "kind": "software",
+      "year": null,
+      "how": "Separate experts of this speech recognizer cooperated through one shared store of guesses."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Its behavior trees read named keys from a blackboard asset."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.unity3d.com",
+      "url": "https://docs.unity3d.com/Packages/com.unity.behavior@1.0/manual/blackboard-variables.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Blackboard system",
+      "url": "https://en.wikipedia.org/wiki/Blackboard_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gameaipro.com",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter34_A_Simple_and_Robust_Knowledge_Representation_System.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

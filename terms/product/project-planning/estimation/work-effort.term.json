@@ -1,0 +1,44 @@
+{
+  "term": "Work effort",
+  "aka": ["effort"],
+  "meaning": "The hours people must actually put into a task, no matter how many days pass on the calendar until it is finished.",
+  "definition": "Labor a task requires, measured in person-hours or person-days, independent of duration.",
+  "phrases": [
+    "it is only four hours of labor but takes two weeks",
+    "how many hours of people's time will this cost",
+    "rendering runs all night, yet I only worked ten minutes",
+    "client thinks three weeks until delivery means i charge three full weeks",
+    "recipes say twenty minutes active, three hours total, want the first number for office tasks",
+    "i type in the hours i sat at it, not the days in between",
+    "actual labor hours not calendar days",
+    "painter brushes one hour and it dries all day, what's the brushing part called"
+  ],
+  "examples": [
+    {
+      "work": "The Mythical Man-Month",
+      "kind": "book",
+      "year": 1975,
+      "how": "Shows that people and months cannot simply be exchanged."
+    },
+    {
+      "work": "Microsoft Project",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps the work on a task separate from its duration."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Software development effort estimation",
+      "url": "https://en.wikipedia.org/wiki/Software_development_effort_estimation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RICE: Simple prioritization for product managers (Intercom)",
+      "url": "https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Predictive scaling",
+  "aka": ["predictive autoscaling", "proactive autoscaling"],
+  "meaning": "Every morning at nine the crowd arrives; I want extra servers started before that, based on past days, not after the site is already slow.",
+  "definition": "Autoscaling that forecasts load from historical patterns and adds capacity ahead of demand.",
+  "phrases": [
+    "start more servers before the morning rush instead of during it",
+    "new servers take ten minutes to start and come too late",
+    "use last weeks' traffic to guess how many servers we need",
+    "ticket sales open at ten every friday and the site is always too small at first",
+    "aws setting that learns our daily pattern and boots machines ahead of time",
+    "the number of machines goes up at half past eight although nobody is on yet",
+    "forecast traffic, boot machines early",
+    "a baker lights the second oven before the sunday crowd, can my website do that"
+  ],
+  "examples": [
+    {
+      "work": "Amazon EC2 Auto Scaling",
+      "kind": "software",
+      "year": null,
+      "how": "Can forecast load from history and launch instances ahead of it."
+    },
+    {
+      "work": "Google Compute Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Its autoscaler can use forecasts to add machines early."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Amazon EC2 Auto Scaling: Predictive scaling",
+      "url": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-predictive-scaling.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Autoscaling",
+      "url": "https://en.wikipedia.org/wiki/Autoscaling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

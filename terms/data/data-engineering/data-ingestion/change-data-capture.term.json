@@ -1,0 +1,56 @@
+{
+  "term": "Change data capture",
+  "aka": ["CDC"],
+  "meaning": "Every insert, edit and delete in one database is noticed and passed on to other systems within moments, without copying everything again.",
+  "definition": "Data integration pattern that identifies row-level inserts, updates and deletes in a source and delivers them downstream.",
+  "phrases": [
+    "when a row changes, other systems should hear about it right away",
+    "keep search index in step with the database without full copies",
+    "how do deleted rows also disappear from our warehouse",
+    "our warehouse lags a day behind the shop and the full exports are killing it",
+    "debezium with kafka, the thing that streams row edits out of postgres",
+    "i edit a customer here and seconds later the other program has it too",
+    "live sync from postgres to elasticsearch",
+    "a secretary who phones all branches the moment someone alters a page in the main ledger"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "The chapter on stream processing explains it and its uses."
+    },
+    {
+      "work": "AWS Database Migration Service",
+      "kind": "software",
+      "year": null,
+      "how": "It can keep copying ongoing changes after the first full load."
+    },
+    {
+      "work": "Debezium",
+      "kind": "software",
+      "year": null,
+      "how": "It reads database logs and publishes row changes as events."
+    }
+  ],
+  "sources": [
+    {
+      "title": "aws.amazon.com",
+      "url": "https://aws.amazon.com/what-is/change-data-capture/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Change data capture",
+      "url": "https://en.wikipedia.org/wiki/Change_data_capture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "redhat.com",
+      "url": "https://www.redhat.com/en/topics/integration/what-is-change-data-capture",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

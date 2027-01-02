@@ -1,0 +1,31 @@
+{
+  "term": "content-visibility",
+  "aka": [],
+  "meaning": "A very long page opens slowly. I want one style setting that makes the browser skip working out and drawing the parts nobody has scrolled to yet.",
+  "definition": "CSS property controlling whether contents are rendered; auto skips them while off screen.",
+  "phrases": [
+    "long page takes ages to appear although I see only the top",
+    "skip drawing sections that are off the screen using only CSS",
+    "speed up a huge documentation page without removing text",
+    "our legal text has 900 paragraphs and phones choke when opening it",
+    "endless wikipedia-style article, can css draw just the screen i am on",
+    "i set one line to auto and the endless page opens in a blink",
+    "css only render what is visible",
+    "why print the whole book when the reader only opened page one, on my website"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "content-visibility - web.dev",
+      "url": "https://web.dev/articles/content-visibility",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "content-visibility",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/content-visibility",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

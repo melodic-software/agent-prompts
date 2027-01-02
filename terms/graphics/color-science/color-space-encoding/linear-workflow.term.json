@@ -1,0 +1,38 @@
+{
+  "term": "Linear workflow",
+  "aka": ["Scene-linear workflow", "Linear color workflow"],
+  "meaning": "A way of working in 3D and film effects: undo the screen curve on every picture, calculate everything with true light amounts, and add the curve only at the end.",
+  "definition": "Pipeline that linearizes inputs, renders and composites in linear light, and applies display encoding last.",
+  "phrases": [
+    "my renders look too dark and contrasty until I fake extra lights",
+    "how to set up textures and output so lighting calculates correctly",
+    "compositing CG over film footage gives dark edges",
+    "at which step should i un-curve my wood photo before using it as a texture",
+    "old 3ds max and v-ray tutorials told us to set 2.2 everywhere, why",
+    "photos i put on my model come out pale, as if lightened twice",
+    "straighten textures, render, curve at end",
+    "like cooking without salt and seasoning only at the end, for 3d pictures"
+  ],
+  "examples": [
+    {
+      "work": "Nuke",
+      "kind": "software",
+      "year": null,
+      "how": "Converts footage to linear values on reading and encodes on writing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.blender.org",
+      "url": "https://docs.blender.org/manual/en/4.5/render/color_management.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CG Cinematography, Chapter 1: Color Management",
+      "url": "https://chrisbrejon.com/cg-cinematography/chapter-1-color-management/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

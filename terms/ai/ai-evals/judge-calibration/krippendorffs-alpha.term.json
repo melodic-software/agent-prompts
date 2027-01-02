@@ -1,0 +1,38 @@
+{
+  "term": "Krippendorff's alpha",
+  "aka": ["Krippendorff's α"],
+  "meaning": "One number for how much several people agree when labeling the same things, beyond luck, even if some skipped items or used ordered or numeric scales.",
+  "definition": "Agreement coefficient comparing observed with chance disagreement, for any number of raters and incomplete data.",
+  "phrases": [
+    "five people tagged our data but not everyone tagged everything, how consistent are they",
+    "agreement score that works with missing ratings and any number of raters",
+    "reliability number reported for hand-coded news articles in a research paper",
+    "some of my coders were sick so the table has holes, can i still measure agreement",
+    "content analysis class: the figure that should reach .80 for newspaper coding, any number of coders",
+    "i enter ratings from 1 to 7 by four people, some cells empty, and get 0.74",
+    "rater agreement missing data ordinal scale",
+    "film critics gave stars but nobody saw every film, how much do they agree anyway"
+  ],
+  "examples": [
+    {
+      "work": "Content Analysis: An Introduction to Its Methodology",
+      "kind": "book",
+      "year": 1980,
+      "how": "Textbook by Klaus Krippendorff on coding texts reliably."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/html/2509.17112v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Krippendorff's alpha (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Krippendorff's_alpha",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

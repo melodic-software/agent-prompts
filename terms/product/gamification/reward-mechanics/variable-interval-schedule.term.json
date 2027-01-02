@@ -1,0 +1,38 @@
+{
+  "term": "Variable-interval schedule",
+  "aka": ["VI schedule", "variable-interval reinforcement"],
+  "meaning": "The next reward becomes available after an unpredictable stretch of time, and trying more often in between does not bring more of them.",
+  "definition": "Reinforcement schedule rewarding the first response after an unpredictable interval varying around an average.",
+  "phrases": [
+    "checking again and again does not help, it comes when it comes",
+    "how to reward steady checking at unpredictable times",
+    "waiting for a fish to bite, never know how long",
+    "staff only works when they expect me, so i drop by at surprise times",
+    "time-lost proto-drake in world of warcraft, back after a random number of hours",
+    "i look into the mailbox ten times a day, the letter comes whenever it wants",
+    "reward after random waiting time",
+    "our teacher gives surprise tests on any day, so we always study a little"
+  ],
+  "examples": [
+    {
+      "work": "Schedules of Reinforcement",
+      "kind": "book",
+      "year": 1957,
+      "how": "Ferster and Skinner record how animals respond under this rule."
+    }
+  ],
+  "sources": [
+    {
+      "title": "6.3 Operant Conditioning - OpenStax Psychology 2e",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Operant conditioning (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Operant_conditioning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

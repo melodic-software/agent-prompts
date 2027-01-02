@@ -1,0 +1,37 @@
+{
+  "term": "Idempotence property",
+  "aka": [],
+  "meaning": "I want to check that doing something a second time changes nothing more than doing it once.",
+  "definition": "Property that repeating an operation has no further effect: f(f(x)) = f(x).",
+  "phrases": [
+    "running it twice must give the same as running it once",
+    "formatter changes my file again on the second run",
+    "customer clicked pay twice and was charged twice",
+    "my setup script breaks things if someone starts it again by accident",
+    "pressing the lift button again calls no second lift, test my code for that",
+    "i click save again and the file must look just like before",
+    "second run must change nothing",
+    "washing a clean plate leaves a clean plate, is my program like that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apache Beam Programming Guide",
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Idempotence",
+      "url": "https://en.wikipedia.org/wiki/Idempotence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exactly-once Semantics in Apache Kafka (Confluent)",
+      "url": "https://www.confluent.io/blog/exactly-once-semantics-are-possible-heres-how-apache-kafka-does-it/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

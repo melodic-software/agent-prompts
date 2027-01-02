@@ -1,0 +1,50 @@
+{
+  "term": "ControlNet",
+  "aka": [],
+  "meaning": "An add-on for a picture-making AI that makes the result follow the outlines, body pose or depth of a guide picture you supply, while your words decide the rest.",
+  "definition": "Adapter network that adds spatial conditioning, such as edges, depth or pose, to a pretrained diffusion model.",
+  "phrases": [
+    "AI picture ignores the exact pose I describe, how do I force it",
+    "turn my line drawing into a finished picture with the same outlines",
+    "make an AI room design that keeps my real room's layout",
+    "i have a rough room sketch and want photos of rooms that obey it",
+    "those spiral village pictures and qr codes that look like landscapes, how made",
+    "i upload a dancer photo and get a robot in the same stance",
+    "stable diffusion add-on for poses and edges",
+    "coloring book: i give the lines, the computer does the painting"
+  ],
+  "examples": [
+    {
+      "work": "Adding Conditional Control to Text-to-Image Diffusion Models",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Introduced the method with edges, poses, depth and scribbles as guides."
+    },
+    {
+      "work": "ComfyUI",
+      "kind": "software",
+      "year": null,
+      "how": "Nodes load such a model and apply it to a guide image."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ControlNet, Diffusers documentation",
+      "url": "https://huggingface.co/docs/diffusers/using-diffusers/controlnet",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adding Conditional Control to Text-to-Image Diffusion Models",
+      "url": "https://arxiv.org/abs/2302.05543",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stable Diffusion",
+      "url": "https://en.wikipedia.org/wiki/Stable_Diffusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

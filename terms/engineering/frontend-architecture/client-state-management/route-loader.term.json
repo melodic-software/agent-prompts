@@ -1,0 +1,44 @@
+{
+  "term": "Route loader",
+  "aka": ["loader"],
+  "meaning": "Each page of the app comes with its own function that gets the page's data as soon as somebody heads there, before the page is drawn.",
+  "definition": "Route function that the router calls to fetch data before rendering.",
+  "phrases": [
+    "fetch a page's data before the page component shows up",
+    "where do I put the data fetching for one URL?",
+    "nested pages load one after another instead of at once",
+    "i want the data ready when the page opens, no spinner inside the component",
+    "remix files have a function on top that gets the data, and the page just reads it",
+    "i click a product, the address changes, and the page shows up already filled",
+    "function per url that fetches data",
+    "stagehand who puts the furniture in place before the curtain opens on each scene"
+  ],
+  "examples": [
+    {
+      "work": "React Router",
+      "kind": "software",
+      "year": null,
+      "how": "Routes can define loaders that provide data before rendering."
+    },
+    {
+      "work": "TanStack Router",
+      "kind": "software",
+      "year": null,
+      "how": "Route definitions accept a loader function."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data Loading, React Router",
+      "url": "https://reactrouter.com/start/framework/data-loading",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data Loading, TanStack Router",
+      "url": "https://tanstack.com/router/latest/docs/framework/react/guide/data-loading",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

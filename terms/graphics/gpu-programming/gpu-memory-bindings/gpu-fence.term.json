@@ -1,0 +1,44 @@
+{
+  "term": "GPU fence",
+  "aka": ["fence"],
+  "meaning": "A signal by which the main processor learns that the graphics chip has finished a batch of work, so it can safely reuse the memory.",
+  "definition": "Synchronization object signaled by the GPU when submitted work completes, which the CPU can poll or wait on.",
+  "phrases": [
+    "how does my program know the graphics chip is done with a job",
+    "wait until drawing has finished before I overwrite the data",
+    "crash when I delete a buffer that the graphics chip still uses",
+    "i may only refill this memory once the card is finished, how do i find out",
+    "the very first wait at the top of the draw loop in the vulkan tutorial",
+    "my code stops at one line until the graphics card waves that it is done",
+    "processor waits for graphics card finished",
+    "like the pager at the burger place that buzzes when my order is done"
+  ],
+  "examples": [
+    {
+      "work": "Vulkan",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Defines fences for waiting on the host until submitted work completes."
+    },
+    {
+      "work": "Direct3D 12",
+      "kind": "software",
+      "year": null,
+      "how": "Uses a fence with a rising number to track GPU progress."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vulkan Specification: Synchronization and Cache Control",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/synchronization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Yet another blog explaining Vulkan synchronization",
+      "url": "https://themaister.net/blog/2019/08/14/yet-another-blog-explaining-vulkan-synchronization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

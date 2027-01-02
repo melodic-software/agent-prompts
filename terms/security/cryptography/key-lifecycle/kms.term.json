@@ -1,0 +1,56 @@
+{
+  "term": "KMS",
+  "aka": ["Key management service", "Key management system"],
+  "meaning": "A central service that creates a company's secret keys, decides which program may use them, logs every use and replaces them on schedule.",
+  "definition": "Central service that creates, stores, rotates and controls cryptographic keys, with access policies and audit logs.",
+  "phrases": [
+    "one place to control which app may use which encryption key",
+    "stop keeping encryption keys in our code and config files",
+    "cloud service that encrypts for me and logs every key use",
+    "nobody here knows how many encryption keys we have or who uses them",
+    "the amazon page where i make a key, see its id and set who may use it",
+    "my app sends data to an address and gets it back scrambled, i never see the key",
+    "central control of company encryption keys",
+    "hotel front desk for keys: makes them, writes down who used which, blocks and renews"
+  ],
+  "examples": [
+    {
+      "work": "AWS Key Management Service",
+      "kind": "software",
+      "year": null,
+      "how": "Applications encrypt and sign with keys that stay inside the service."
+    },
+    {
+      "work": "Azure Key Vault",
+      "kind": "software",
+      "year": null,
+      "how": "Stores keys, secrets and certificates for cloud applications."
+    },
+    {
+      "work": "Google Cloud KMS",
+      "kind": "software",
+      "year": null,
+      "how": "Manages keys for cloud data, including their permissions and versions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Envelope encryption, Google Cloud KMS",
+      "url": "https://cloud.google.com/kms/docs/envelope-encryption",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AWS Key Management Service overview",
+      "url": "https://docs.aws.amazon.com/kms/latest/developerguide/overview.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Key management",
+      "url": "https://en.wikipedia.org/wiki/Key_management",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

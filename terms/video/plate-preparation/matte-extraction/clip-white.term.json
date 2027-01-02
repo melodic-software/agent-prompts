@@ -1,0 +1,38 @@
+{
+  "term": "Clip white",
+  "aka": ["white clip"],
+  "meaning": "After the colored backdrop is removed, the person looks slightly see-through in places. I want a setting that makes the almost solid parts completely solid.",
+  "definition": "Keyer threshold above which matte values become pure white, fully opaque.",
+  "phrases": [
+    "new background shines faintly through the face of my actor",
+    "which slider fills the half see-through spots in the body",
+    "weather presenter with a jacket you can partly see the map through",
+    "my host looks like a ghost, i can read the new logo through his shirt",
+    "keylight in after effects, inside of the man should be pure white but has gray patches",
+    "i push a slider until the man stops being glassy",
+    "make body fully opaque slider",
+    "grandpa is like a soap bubble in the video, fill him in again"
+  ],
+  "examples": [
+    {
+      "work": "Keylight",
+      "kind": "software",
+      "year": null,
+      "how": "A control with this name fills the solid part of the mask."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Keying Node (Blender Manual)",
+      "url": "https://docs.blender.org/manual/en/4.2/compositing/types/keying/keying.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keylight (Foundry Nuke reference)",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/keyer_nodes/keylight.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

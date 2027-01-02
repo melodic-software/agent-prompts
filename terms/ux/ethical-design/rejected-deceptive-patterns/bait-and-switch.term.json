@@ -1,0 +1,44 @@
+{
+  "term": "Bait and switch",
+  "aka": [],
+  "meaning": "I clicked something that clearly promised one result, or came for an advertised offer, and got a different thing that I did not want.",
+  "definition": "Deceptive pattern that advertises or promises one outcome, then delivers a different, undesired one.",
+  "phrases": [
+    "clicked the X to close and it started installing instead",
+    "advertised deal is gone and they push a pricier one",
+    "button does something other than what it promised",
+    "job ad promised office work and at the interview it was door-to-door selling",
+    "mobile game ads with pull-the-pin puzzles, and then the game is something else entirely",
+    "i pressed the big download button and got some toolbar instead of my file",
+    "promised one thing, got another",
+    "they invited grandma for free cake and then it was a vacuum cleaner sale"
+  ],
+  "examples": [
+    {
+      "work": "Get Windows 10",
+      "kind": "software",
+      "year": null,
+      "how": "Closing the upgrade window could count as agreeing to the upgrade."
+    }
+  ],
+  "sources": [
+    {
+      "title": "par.nsf.gov",
+      "url": "https://par.nsf.gov/servlets/purl/10552301",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An Ontology of Dark Patterns Knowledge (Gray et al.)",
+      "url": "https://arxiv.org/pdf/2309.09640",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bait-and-switch",
+      "url": "https://en.wikipedia.org/wiki/Bait-and-switch",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

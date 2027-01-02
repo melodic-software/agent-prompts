@@ -1,0 +1,44 @@
+{
+  "term": "Memory barrier",
+  "aka": ["Memory fence", "Fence"],
+  "meaning": "A line in the code that the processor and compiler may not shuffle reads and writes across, so others never see \"ready\" before the data itself.",
+  "definition": "Instruction that constrains compiler and processor reordering of memory accesses across it.",
+  "phrases": [
+    "other thread sees the ready flag but still reads old data",
+    "stop the processor from rearranging my reads and writes",
+    "GPU shader reads a buffer before the previous pass finished writing it",
+    "the compiler swapped my two lines and now the device sees the start bit too early",
+    "linux kernel code is full of smp_mb calls, what do they do",
+    "i added a print between the two writes and the bug was gone",
+    "stop cpu reordering at this line",
+    "a line on the floor: everything before it must be finished before anyone steps over"
+  ],
+  "examples": [
+    {
+      "work": "Vulkan",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Programs state barriers so that later GPU work sees earlier writes."
+    },
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Provides barrier functions for code shared between processors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Linux kernel memory barriers",
+      "url": "https://www.kernel.org/doc/Documentation/memory-barriers.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory barrier - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Memory_barrier",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

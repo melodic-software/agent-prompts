@@ -1,0 +1,44 @@
+{
+  "term": "Heap quarantine",
+  "aka": ["quarantine"],
+  "meaning": "Released memory is held back a while before reuse, so late use through an old address is caught or harmless.",
+  "definition": "Allocator holding area that delays reuse of freed blocks to catch or blunt use-after-free.",
+  "phrases": [
+    "hold back released memory so that stale pointers do less damage",
+    "catch code that touches an object after it was deleted",
+    "how does a debugging tool still recognize memory that was released earlier",
+    "do not give a just released block to the next request right away, for security",
+    "addresssanitizer keeps blocks locked away for some time after i free them",
+    "i free and request the same size again, but never get the same address back",
+    "delay reuse of freed blocks",
+    "like returned library books that had to lie untouched for three days during covid"
+  ],
+  "examples": [
+    {
+      "work": "AddressSanitizer",
+      "kind": "software",
+      "year": null,
+      "how": "Delays the reuse of released memory in order to report late accesses."
+    },
+    {
+      "work": "Scudo",
+      "kind": "software",
+      "year": null,
+      "how": "This hardened allocator can hold released blocks back for a time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scudo Hardened Allocator (LLVM documentation)",
+      "url": "https://llvm.org/docs/ScudoHardenedAllocator.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "hardened_malloc",
+      "url": "https://github.com/GrapheneOS/hardened_malloc",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

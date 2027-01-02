@@ -1,0 +1,38 @@
+{
+  "term": "Hide delegate",
+  "aka": [],
+  "meaning": "Callers ask one object for a second one just to question that; instead, the first should answer directly, so callers need not know the second.",
+  "definition": "Refactoring that adds a delegating method so clients no longer call through one object to another.",
+  "phrases": [
+    "callers should not need to know the object behind my object",
+    "replace person.department.manager with one direct question",
+    "changing the department object breaks code everywhere that only wanted the manager",
+    "clients should call person.getManager() and never see the department",
+    "fowler's example where person names the manager instead of handing out the department",
+    "i had to go through the department to reach the boss, now i ask the person",
+    "wrapper method avoid chained access",
+    "ask the waiter, you don't need to know the cook"
+  ],
+  "examples": [
+    {
+      "work": "Refactoring",
+      "kind": "book",
+      "year": 1999,
+      "how": "Describes it with a person, a department and a manager."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hide Delegate - Refactoring catalog",
+      "url": "https://refactoring.com/catalog/hideDelegate.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hide Delegate - Refactoring.Guru",
+      "url": "https://refactoring.guru/hide-delegate",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

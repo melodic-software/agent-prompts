@@ -1,0 +1,50 @@
+{
+  "term": "Wireframe",
+  "aka": ["wireframing"],
+  "meaning": "A plain drawing of a screen with boxes and lines that shows where everything goes, without colors, pictures or final text.",
+  "definition": "Low-fidelity schematic of a screen or page showing layout, structure and content hierarchy.",
+  "phrases": [
+    "gray boxes with crosses that show where things go on a page",
+    "plan a website layout before choosing colors and pictures",
+    "simple black and white drawing of an app screen",
+    "client keeps arguing about colors when i only want to agree on the layout",
+    "balsamiq makes those sketchy looking screens, what are they called",
+    "i draw rectangles for the photo, the menu and the button, nothing fancy",
+    "rough screen layout without styling",
+    "i'm an architect, do websites have floor plans too"
+  ],
+  "examples": [
+    {
+      "work": "Balsamiq",
+      "kind": "software",
+      "year": null,
+      "how": "Draws screens that look like quick hand sketches."
+    },
+    {
+      "work": "Figma",
+      "kind": "software",
+      "year": null,
+      "how": "Designers often lay out plain gray screens here first."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Website wireframe",
+      "url": "https://en.wikipedia.org/wiki/Website_wireframe",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wireflows: A UX Deliverable for Workflows and Apps (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/wireflows/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "blog.logrocket.com",
+      "url": "https://blog.logrocket.com/?p=52307",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

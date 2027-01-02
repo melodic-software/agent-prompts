@@ -1,0 +1,38 @@
+{
+  "term": "Iterative design",
+  "aka": [],
+  "meaning": "Instead of planning everything perfectly up front, you make a rough version, try it out, improve it with what you learned, and go round again many times.",
+  "definition": "Design methodology cycling through prototyping, testing, analysis and refinement.",
+  "phrases": [
+    "first version is never right, how do I plan for that",
+    "improve a product through repeated rounds of trying and changing",
+    "game released early and reshaped with every update from feedback",
+    "we planned for a year and the result was wrong, better in small laps next time",
+    "dyson built over five thousand prototypes before the vacuum worked",
+    "i draw it, show it, change it, show it again, and so on",
+    "build, test, improve, repeat",
+    "potter: every bowl a bit better than the last, is there a word for that with apps"
+  ],
+  "examples": [
+    {
+      "work": "Hades",
+      "kind": "game",
+      "year": 2018,
+      "how": "Developed in early access, with player feedback shaping the updates."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Iterative design (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iterative_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Iterative User Interface Design (NN/g)",
+      "url": "https://www.nngroup.com/articles/iterative-design/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

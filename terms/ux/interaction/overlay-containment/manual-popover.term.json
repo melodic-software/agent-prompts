@@ -1,0 +1,38 @@
+{
+  "term": "Manual popover",
+  "aka": [],
+  "meaning": "A small floating box on a web page that stays open when you click elsewhere, press Escape or open another one, until a button or code closes it.",
+  "definition": "Popover state without light dismiss, staying open until explicitly hidden.",
+  "phrases": [
+    "floating box should stay open when I click outside it",
+    "want several notifications on top of the page at the same time",
+    "my browser-built floating panel closes whenever another one opens",
+    "help bubble disappears as soon as people click into the form, it must stay until they press x",
+    "cookie notice that stays put while i click around behind it, until i press ok",
+    "i press escape and my little html box is gone, how do i keep it there",
+    "html popup without click-away closing",
+    "a sticky note that only comes off when i peel it, not when i touch the table"
+  ],
+  "examples": [
+    {
+      "work": "HTML Living Standard",
+      "kind": "website",
+      "year": null,
+      "how": "It defines manual as one of the states of the popover attribute."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The popover attribute (HTML Standard)",
+      "url": "https://html.spec.whatwg.org/multipage/popover.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "popover global attribute, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/popover",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

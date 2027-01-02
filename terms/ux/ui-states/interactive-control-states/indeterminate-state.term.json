@@ -1,0 +1,38 @@
+{
+  "term": "Indeterminate state",
+  "aka": ["Mixed state", "Partially checked state", ":indeterminate"],
+  "meaning": "The box at the top of a list shows a dash instead of a tick, because only some of the entries below it are ticked.",
+  "definition": "Mixed checkbox state, neither checked nor unchecked, usually shown as a dash.",
+  "phrases": [
+    "box shows a dash instead of a tick",
+    "show that only some items in the group are chosen",
+    "installer has a filled square next to a group of features",
+    "three of the five boxes below are ticked, what should the one above show",
+    "gmail's box for picking all mails turns into a minus when i've chosen just a few",
+    "there's a little line in the square, not a hook and not empty",
+    "parent box partly ticked dash",
+    "neither yes nor no, the box says sort of"
+  ],
+  "examples": [
+    {
+      "work": "Gmail",
+      "kind": "website",
+      "year": null,
+      "how": "The box above the list shows a dash when only some messages are chosen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Checkbox Pattern (W3C ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Checkbox, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Checkbox",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

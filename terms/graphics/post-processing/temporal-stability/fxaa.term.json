@@ -1,0 +1,38 @@
+{
+  "term": "FXAA",
+  "aka": ["fast approximate anti-aliasing"],
+  "meaning": "A very quick filter that looks for jagged, stair-like edges in the finished picture and blends them. It costs almost nothing, but makes everything slightly soft.",
+  "definition": "Post-process anti-aliasing filter that detects high-contrast edges in the final image and blends along them.",
+  "phrases": [
+    "cheapest way to hide stair-step edges on a slow computer",
+    "edges are smooth now, but text and textures became a bit blurry",
+    "old option that smooths jagged lines in one pass after drawing",
+    "my laptop is weak but the little stairs on every roof line annoy me",
+    "skyrim launcher has a checkbox that smooths edges but makes it all a bit soft",
+    "i switch it on, the zigzag is gone, but letters look like through greasy glass",
+    "cheap quick smoothing of jagged edges",
+    "like rubbing a finger over a pencil line, the steps vanish but it gets smudgy"
+  ],
+  "examples": [
+    {
+      "work": "The Elder Scrolls V: Skyrim",
+      "kind": "game",
+      "year": 2011,
+      "how": "Its PC version includes this as a cheap way to smooth edges."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.unity3d.com",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@14.0/manual/anti-aliasing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fast approximate anti-aliasing",
+      "url": "https://en.wikipedia.org/wiki/Fast_approximate_anti-aliasing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

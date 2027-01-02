@@ -1,0 +1,38 @@
+{
+  "term": "Communications lead",
+  "aka": ["comms lead", "CL"],
+  "meaning": "During an outage, one person should handle everything we tell customers, bosses and other teams, so the people repairing it are left in peace.",
+  "definition": "Incident response role owning all internal and external communication.",
+  "phrases": [
+    "managers keep interrupting the engineers to ask when it will be fixed",
+    "who should be in charge of telling everyone what is going on",
+    "big website outage, one person writes all the announcements",
+    "i can't fix the server and answer everybody's questions at the same time",
+    "police spokesman at a big search, he alone talks while the others look",
+    "one colleague types the news for everybody, the rest keep their heads down",
+    "outage spokesperson, all announcements",
+    "waiter explains why dinner is late so the cooks can cook, but for outages"
+  ],
+  "examples": [
+    {
+      "work": "The Site Reliability Workbook",
+      "kind": "book",
+      "year": 2018,
+      "how": "Describes this role beside those who direct and repair."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Incident Response, The Site Reliability Workbook",
+      "url": "https://sre.google/workbook/incident-response/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incident communication, Atlassian",
+      "url": "https://www.atlassian.com/incident-management/incident-communication",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

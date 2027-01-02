@@ -1,0 +1,44 @@
+{
+  "term": "Type variance",
+  "aka": ["Variance"],
+  "meaning": "The question whether a container of cats may be used where a container of animals is expected, or the other way round, or neither.",
+  "definition": "Rule for how subtyping of type arguments determines subtyping of the constructed type.",
+  "phrases": [
+    "why is a list of cats not accepted as a list of animals",
+    "what do in and out before a generic parameter mean in C#",
+    "a handler for any animal should also work as one for cats",
+    "i can read circles from this box as shapes, but may i also put shapes in",
+    "java wildcards with extends and super, the producer and consumer rule",
+    "there is a plus or a minus before the letter in scala's square brackets",
+    "generic container assignment direction rules",
+    "a fruit bowl is no apple bowl once somebody may drop bananas in"
+  ],
+  "examples": [
+    {
+      "work": "C++",
+      "kind": "software",
+      "year": null,
+      "how": "The keywords in and out mark the direction on interface type parameters."
+    },
+    {
+      "work": "Kotlin",
+      "kind": "software",
+      "year": null,
+      "how": "The modifiers in and out declare the direction on type parameters."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Generics: in, out, where - Kotlin documentation",
+      "url": "https://kotlinlang.org/docs/generics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Covariance and contravariance (computer science) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Variance_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

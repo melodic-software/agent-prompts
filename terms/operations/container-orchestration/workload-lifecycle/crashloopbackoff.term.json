@@ -1,0 +1,38 @@
+{
+  "term": "CrashLoopBackOff",
+  "aka": ["crash loop backoff", "container restart backoff"],
+  "meaning": "The status list shows a strange word beside an app that keeps failing: the platform is waiting longer and longer before it tries to start it again.",
+  "definition": "Kubernetes waiting reason while the kubelet backs off exponentially before restarting a failing container.",
+  "phrases": [
+    "why does it wait five minutes before trying to start my failing app again",
+    "status message saying the platform pauses between restarts of a broken app",
+    "failed app is not restarted right away anymore, the waiting time keeps doubling",
+    "i fixed the config but kubernetes still sits there and won't try my pod yet",
+    "long word kubectl get pods prints when a pod has crashed many times",
+    "first it retries after 10 seconds, then 20, then 40, up to five minutes",
+    "growing delay between container restarts",
+    "phone locks me out longer after each wrong pin, same thing but for a broken program"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Appears in the pod status list when a container keeps failing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pod Lifecycle (Kubernetes documentation)",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Descheduler for Kubernetes",
+      "url": "https://github.com/kubernetes-sigs/descheduler",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

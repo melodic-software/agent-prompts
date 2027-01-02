@@ -1,0 +1,44 @@
+{
+  "term": "Checkbox",
+  "aka": [],
+  "meaning": "A small square that I click to put a tick in it; I can tick as many in the list as I like, or none.",
+  "definition": "Selection control toggled independently of others, used for zero or more choices.",
+  "phrases": [
+    "little square I tick to agree to the terms",
+    "let people choose several options from a list, not just one",
+    "ticking off finished things in my to-do list",
+    "people should be able to choose cheese, onions and olives all at once",
+    "the \"remember me\" thing under the password on nearly every login page",
+    "i click the empty square and a little hook appears in it",
+    "square to tick, several allowed",
+    "a test where more than one answer may be right and pupils put crosses"
+  ],
+  "examples": [
+    {
+      "work": "Gmail",
+      "kind": "software",
+      "year": null,
+      "how": "Messages in the list can be selected with small squares."
+    },
+    {
+      "work": "Google Forms",
+      "kind": "software",
+      "year": null,
+      "how": "Questions with several possible answers use ticked squares."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Checkbox Pattern (W3C ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Checkbox, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Checkbox",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

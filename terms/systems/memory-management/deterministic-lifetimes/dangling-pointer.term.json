@@ -1,0 +1,38 @@
+{
+  "term": "Dangling pointer",
+  "aka": ["dangling reference"],
+  "meaning": "A program still holds the address of something that no longer exists, so that address now leads to empty or reused memory.",
+  "definition": "Pointer still holding the address of an object that was freed or went out of scope.",
+  "phrases": [
+    "variable still holds the address of an object I already deleted",
+    "C function returns the address of its own local variable",
+    "program crashes at random some time after I freed an object",
+    "my object remembers where its parent was, but the parent is long gone",
+    "like the old address of a friend after the house was torn down, but in c",
+    "i deleted the thing but my variable still shows an address instead of null",
+    "address left over after delete",
+    "hotel clerk: a key to a room that was demolished, what is that in programming"
+  ],
+  "examples": [
+    {
+      "work": "Rust",
+      "kind": "software",
+      "year": null,
+      "how": "Its compiler rejects safe code whose references would outlive their data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dangling pointer",
+      "url": "https://en.wikipedia.org/wiki/Dangling_pointer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: Glossary D",
+      "url": "https://www.memorymanagement.org/glossary/d.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

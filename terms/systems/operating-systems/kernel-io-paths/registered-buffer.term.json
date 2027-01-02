@@ -1,0 +1,38 @@
+{
+  "term": "Registered buffer",
+  "aka": ["Fixed buffer"],
+  "meaning": "A program hands the system its memory areas for reading and writing once, in advance, so the system need not check and pin them again for every single transfer.",
+  "definition": "Buffer registered with io_uring in advance, so later I/O skips per-operation mapping and pinning.",
+  "phrases": [
+    "millions of small disk reads waste time preparing the same memory each time",
+    "set up memory once and reuse it for every read and write",
+    "speed up my io_uring program that always reads into the same memory",
+    "a million reads a second, and checking the same memory each time eats my processor",
+    "fio option fixedbufs makes my nvme test faster, why",
+    "i announce my memory once and then only give its number with each read",
+    "memory pinned once for many transfers",
+    "season ticket for my memory, checked once at the gate and then waved through"
+  ],
+  "examples": [
+    {
+      "work": "fio",
+      "kind": "software",
+      "year": null,
+      "how": "Disk benchmark that can use pre-mapped buffers with io_uring."
+    }
+  ],
+  "sources": [
+    {
+      "title": "io_uring_register(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/io_uring_register.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fixed buffers (Lord of the io_uring)",
+      "url": "https://unixism.net/loti/tutorial/fixed_buffers.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

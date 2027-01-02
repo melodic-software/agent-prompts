@@ -1,0 +1,50 @@
+{
+  "term": "Hue interpolation",
+  "aka": ["hue interpolation method"],
+  "meaning": "When one color blends into another, it can travel around the color circle either way; this is the choice of which route and in-between colors it takes.",
+  "definition": "Calculation of intermediate hue angles between two colors along a chosen arc of the color wheel.",
+  "phrases": [
+    "fade from red to blue goes through purple, but I want green",
+    "choose which rainbow colors appear between two colors in a fade",
+    "fade between two colors suddenly shows the whole rainbow",
+    "my fade from orange to cyan goes over green, i wanted it over pink",
+    "css gradients have words like shorter and longer, what do they decide",
+    "there are two ways round the color circle and the computer picks one",
+    "color fade direction around wheel",
+    "from red to blue, do i drive via green street or via purple street"
+  ],
+  "examples": [
+    {
+      "work": "CSS Color Module Level 4",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Defines four routes around the color wheel for blending colors."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "The Color Ramp node offers several routes around the color wheel."
+    },
+    {
+      "work": "D3",
+      "kind": "software",
+      "year": null,
+      "how": "Has functions that blend colors along the short or the long route."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "color-mix()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/color-mix",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

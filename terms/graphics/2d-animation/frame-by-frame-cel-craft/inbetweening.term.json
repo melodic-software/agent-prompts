@@ -1,0 +1,50 @@
+{
+  "term": "Inbetweening",
+  "aka": ["tweening"],
+  "meaning": "The job of filling the gaps: the main positions of a moving figure exist already, and someone or some software now makes all the steps from one to the next.",
+  "definition": "Production of inbetweens between key drawings, by assistant animators or software.",
+  "phrases": [
+    "only the start and end positions exist, now the steps must be filled",
+    "let software work out the movement from one position to another",
+    "what job did junior artists do in old cartoon studios",
+    "i draw the big moments, somebody else should do the hundreds in the middle",
+    "macromedia flash let the ball roll by itself once i set both ends",
+    "i drew picture 1 and picture 10, now i sit for hours on 2 to 9",
+    "draw the missing steps, job",
+    "knitting pattern gives row 1 and row 20, who knits the rest in a cartoon"
+  ],
+  "examples": [
+    {
+      "work": "Hunger",
+      "kind": "film",
+      "year": 1974,
+      "how": "Peter Foldès's short let a computer calculate steps between drawings."
+    },
+    {
+      "work": "Adobe Animate",
+      "kind": "software",
+      "year": null,
+      "how": "It calculates the steps between two set states."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cs.cornell.edu",
+      "url": "https://cs.cornell.edu/courses/cs5152/2025sp/lectures/lecture7/slides-7.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inbetweening",
+      "url": "https://en.wikipedia.org/wiki/Inbetweening",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://wikipedia.com/wiki/2D_Animation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

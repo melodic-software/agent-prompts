@@ -1,0 +1,38 @@
+{
+  "term": "Constructable stylesheet",
+  "aka": ["Constructed stylesheet"],
+  "meaning": "I want to build a set of style rules as an object in my script, without adding a style tag, and give that same object to many components.",
+  "definition": "Style sheet created with new CSSStyleSheet(), shareable between a document and its shadow roots.",
+  "phrases": [
+    "create CSS rules in JavaScript without adding a style tag",
+    "hundreds of components each carry a copy of the same CSS",
+    "change the theme of all web components from one place",
+    "theme comes from the server as text, make it one thing all widgets use",
+    "lit's css with the backticks becomes one shared object in memory, what is that",
+    "i call replacesync with a string of rules and every widget changes its look",
+    "make css object in javascript",
+    "i sew, one pattern goes to every workshop, can css made in code do that"
+  ],
+  "examples": [
+    {
+      "work": "Lit",
+      "kind": "software",
+      "year": null,
+      "how": "The library shares component styles as such sheets where browsers support them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Constructable Stylesheets - web.dev",
+      "url": "https://web.dev/articles/constructable-stylesheets",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSSStyleSheet: constructor - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/CSSStyleSheet/CSSStyleSheet",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

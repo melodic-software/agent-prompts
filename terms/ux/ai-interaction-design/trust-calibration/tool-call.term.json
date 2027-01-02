@@ -1,0 +1,50 @@
+{
+  "term": "Tool call",
+  "aka": ["Function call", "tool calling", "function calling"],
+  "meaning": "In the middle of a reply, an AI asks a program to do something for it, such as check the weather, and then continues with the result.",
+  "definition": "Structured model request to run a named function with arguments, executed by the surrounding program.",
+  "phrases": [
+    "chatbot pauses, checks the live weather, then goes on answering",
+    "let the AI use my calendar or a calculator by itself",
+    "assistant shows a line \"searching the web\" before its answer",
+    "the bot can't know today's exchange rate, i want it to go and ask a program",
+    "chatgpt stops writing, runs some python for the maths, then carries on",
+    "in the log i see get_weather(city=paris) halfway through the answer",
+    "ai triggers external function mid answer",
+    "the robot quickly phones somebody who knows, then goes on talking to me"
+  ],
+  "examples": [
+    {
+      "work": "Model Context Protocol",
+      "kind": "standard",
+      "year": 2024,
+      "how": "Defines how an AI application asks a server to run a tool."
+    },
+    {
+      "work": "ChatGPT",
+      "kind": "software",
+      "year": null,
+      "how": "Searches the web or runs code while it answers."
+    },
+    {
+      "work": "Claude Code",
+      "kind": "software",
+      "year": null,
+      "how": "Shows its file reads, edits and commands as separate steps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tool use overview (Claude documentation)",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Function calling (OpenAI documentation)",
+      "url": "https://platform.openai.com/docs/guides/function-calling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

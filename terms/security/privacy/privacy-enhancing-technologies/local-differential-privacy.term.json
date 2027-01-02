@@ -1,0 +1,50 @@
+{
+  "term": "Local differential privacy",
+  "aka": ["LDP"],
+  "meaning": "Each phone scrambles its own answer by chance before sending it, so even the company collecting them never sees the truth, yet the totals still come out right.",
+  "definition": "Differential privacy model where each user's data is randomized on-device before collection.",
+  "phrases": [
+    "phone adds random noise before sending usage statistics to the maker",
+    "collect honest totals without us ever seeing anyone's real answer",
+    "survey where you flip a coin before answering an embarrassing question",
+    "we want usage counts from phones but must never hold anyone's true answers",
+    "how apple learns which emoji are popular without knowing which ones i typed",
+    "my device lies a little on purpose before it reports anything",
+    "randomized answers on device, correct totals",
+    "class poll where everybody sometimes fibs, but the teacher still gets the right count"
+  ],
+  "examples": [
+    {
+      "work": "RAPPOR: Randomized Aggregatable Privacy-Preserving Ordinal Response",
+      "kind": "paper",
+      "year": 2014,
+      "how": "Google's method for collecting browser statistics through randomized answers."
+    },
+    {
+      "work": "iOS",
+      "kind": "software",
+      "year": null,
+      "how": "Randomizes some usage data on the device before it reaches Apple."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Federated Analytics: Collaborative Data Science without Data Collection",
+      "url": "https://research.google/blog/federated-analytics-collaborative-data-science-without-data-collection/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local differential privacy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Local_differential_privacy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local vs. central differential privacy",
+      "url": "https://desfontain.es/blog/local-global-differential-privacy.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Stencil shadow",
+  "aka": ["shadow volume"],
+  "meaning": "In some 2000s games, every lamp throws pitch-dark shadows with perfectly sharp edges, which swing across walls as the lamp or a monster moves.",
+  "definition": "Hard-edged real-time shadow made by extruding silhouettes into volumes and marking enclosed pixels in the stencil buffer.",
+  "phrases": [
+    "shadows with razor-sharp edges in old horror shooters",
+    "moving lamp should throw hard, exact shadows without blocky edges",
+    "shadows like the ones in Doom 3",
+    "dark shapes from my swinging lamp have pixel stairs, i want them knife-cut",
+    "in f.e.a.r. the hanging lamp swings and hard black shapes race across the wall",
+    "the monster's shadow has no blur at all, even far away it's totally crisp",
+    "hard black crisp shadows moving lamp",
+    "like my paper puppets pressed right against the cloth, never a fuzzy outline"
+  ],
+  "examples": [
+    {
+      "work": "F.E.A.R.",
+      "kind": "game",
+      "year": 2005,
+      "how": "Hard shadows of soldiers and swinging lamps sweep through offices."
+    },
+    {
+      "work": "Quake 4",
+      "kind": "game",
+      "year": 2005,
+      "how": "Sharp shadows fall through the corridors of alien bases."
+    },
+    {
+      "work": "Doom 3",
+      "kind": "game",
+      "year": 2004,
+      "how": "Swinging lamps throw knife-sharp shadows in dark corridors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shadow volume",
+      "url": "https://en.wikipedia.org/wiki/Shadow_volume",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 2, Chapter 17: Efficient Soft-Edged Shadows Using Pixel Shader Branching",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-ii-shading-lighting-and-shadows/chapter-17-efficient-soft-edged-shadows-using",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Scalable and Production Ready Sky and Atmosphere Rendering Technique",
+      "url": "https://sebh.github.io/publications/egsr2020.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

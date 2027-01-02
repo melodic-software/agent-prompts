@@ -1,0 +1,56 @@
+{
+  "term": "Physically based rendering",
+  "aka": ["PBR"],
+  "meaning": "Making computer images by following how light behaves in real life, so metal, cloth, skin and wet stone look right under any lighting.",
+  "definition": "Rendering approach that models light and materials physically, keeping surfaces plausible under any lighting.",
+  "phrases": [
+    "make game surfaces look real in both daylight and candlelight",
+    "my 3D objects look right in one room but fake in another",
+    "why do newer games have such believable metal and leather",
+    "i have to retune every surface when the level goes from day to night",
+    "since ryse son of rome, armor in games suddenly looks like real armor",
+    "same barrel in snow, desert and cellar, and it looks real in each",
+    "realistic surfaces that follow real light",
+    "i light the scene like my photo studio and steel should act like steel"
+  ],
+  "examples": [
+    {
+      "work": "The Order: 1886",
+      "kind": "game",
+      "year": 2015,
+      "how": "Cloth, leather and metal react believably to light."
+    },
+    {
+      "work": "Physically-Based Shading at Disney",
+      "kind": "paper",
+      "year": 2012,
+      "how": "Explains a material model that many studios and engines adopted."
+    },
+    {
+      "work": "Wreck-It Ralph",
+      "kind": "film",
+      "year": 2012,
+      "how": "Disney used its new physically based material model for the film."
+    },
+    {
+      "work": "Physically Based Rendering: From Theory to Implementation",
+      "kind": "book",
+      "year": 2004,
+      "how": "The textbook explains a complete renderer and its theory."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically based rendering (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Physically_based_rendering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: PBR Theory",
+      "url": "https://learnopengl.com/PBR/Theory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

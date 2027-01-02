@@ -1,0 +1,38 @@
+{
+  "term": "Visual information-seeking mantra",
+  "aka": ["information-seeking mantra", "Shneiderman's mantra"],
+  "meaning": "A rule for data screens: show everything at a glance first, let people move closer and remove what they do not need, and give exact facts only when asked.",
+  "definition": "Shneiderman's design guideline: overview first, zoom and filter, then details on demand.",
+  "phrases": [
+    "design rule: whole picture first, then closer, then the fine print",
+    "users are overwhelmed by all the data on my screen",
+    "like a map app: whole city, then street, then tap one shop",
+    "where do i start when designing a screen with 10,000 houses on it",
+    "Ben Shneiderman's famous sentence for data screens, repeated line after line",
+    "first i see all, then i go closer, leave out stuff, click one thing",
+    "all first, closer, then facts",
+    "whole land from above, then a village, then one door, a pilot's motto for data screens"
+  ],
+  "examples": [
+    {
+      "work": "The Eyes Have It: A Task by Data Type Taxonomy for Information Visualizations",
+      "kind": "paper",
+      "year": 1996,
+      "how": "Ben Shneiderman states the guideline and repeats it several times."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Eyes Have It (Shneiderman, 1996)",
+      "url": "https://www.cs.umd.edu/~ben/papers/Shneiderman1996eyes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rich Screen Reader Experiences for Accessible Data Visualization - MIT Visualization Group",
+      "url": "https://vis.csail.mit.edu/pubs/rich-screen-reader-vis-experiences/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

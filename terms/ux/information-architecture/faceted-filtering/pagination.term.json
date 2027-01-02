@@ -1,0 +1,44 @@
+{
+  "term": "Pagination",
+  "aka": ["Paging"],
+  "meaning": "Long results are cut into numbered portions. Below them you find 1, 2, 3 and arrows for next and previous, and each click swaps the current portion for another.",
+  "definition": "Division of a collection into discrete pages with previous, next and page-number controls.",
+  "phrases": [
+    "numbers at the bottom of search results to jump to the next portion",
+    "split 500 results into chunks with next and previous links",
+    "old web forum thread where I click 1, 2, 3 to continue",
+    "our list of 2,000 articles loads forever, people should get it in numbered parts",
+    "the long goooogle under the search results with a number below each o",
+    "i click the 4 at the bottom and other results replace the ones before",
+    "numbered result portions with next arrow",
+    "i turn the leaf like in a book and the old results are gone"
+  ],
+  "examples": [
+    {
+      "work": "Amazon",
+      "kind": "website",
+      "year": null,
+      "how": "Search results are divided among numbered pages."
+    },
+    {
+      "work": "phpBB",
+      "kind": "software",
+      "year": null,
+      "how": "Long forum threads are divided among numbered pages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pagination, GOV.UK Design System",
+      "url": "https://design-system.service.gov.uk/components/pagination/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pagination",
+      "url": "https://en.wikipedia.org/wiki/Pagination",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

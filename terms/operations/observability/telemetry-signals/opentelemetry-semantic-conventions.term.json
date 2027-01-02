@@ -1,0 +1,44 @@
+{
+  "term": "OpenTelemetry semantic conventions",
+  "aka": ["semantic conventions", "semconv"],
+  "meaning": "Every team names the same measured thing differently, and I want one shared, open list of names and units that all programs and tools understand.",
+  "definition": "OpenTelemetry's standard names, attributes and units for traces, metrics, logs and other telemetry.",
+  "phrases": [
+    "official names for the fields in our traces and metrics",
+    "one team writes status, another writes http_code, and searches miss half",
+    "switched monitoring tools and no ready-made chart recognizes our field names",
+    "can't build one dashboard because java calls it duration and python calls it elapsed_ms",
+    "otel changed http.method to http.request.method and our charts broke",
+    "should i write db.system or database_type, is there a list somewhere",
+    "standard attribute names traces metrics",
+    "like latin plant names, so every gardener means the same flower, for monitoring fields"
+  ],
+  "examples": [
+    {
+      "work": "OpenTelemetry",
+      "kind": "software",
+      "year": null,
+      "how": "Publishes the agreed names for web, database, messaging and other data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Semantic Conventions, OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/concepts/semantic-conventions/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/observability/concepts/trace-agent-concept",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "github.com",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/spanmetricsconnector/README.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Worklet",
+  "aka": [],
+  "meaning": "A tiny, restricted script plugs directly into the browser's sound or drawing machinery, and the browser calls it whenever it needs the next piece.",
+  "definition": "Lightweight, restricted script running inside browser rendering or audio pipelines, off the main JavaScript environment.",
+  "phrases": [
+    "run my own small code inside the browser's audio or drawing steps",
+    "custom sound effect in a web synthesizer crackles when the page is busy",
+    "draw a custom CSS background with a small script",
+    "scriptprocessornode clicks and pops, what replaces it",
+    "css houdini demos paint wavy borders with a little script, what is that",
+    "my sound script lives in its own file and always gets 128 samples",
+    "tiny script in audio rendering thread",
+    "guitar player wants his own pedal plugged into the browser's sound chain"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Worklets",
+      "url": "https://html.spec.whatwg.org/multipage/worklets.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Worklet",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Worklet",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

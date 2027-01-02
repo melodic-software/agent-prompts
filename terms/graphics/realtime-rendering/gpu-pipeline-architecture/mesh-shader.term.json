@@ -1,0 +1,50 @@
+{
+  "term": "Mesh shader",
+  "aka": [],
+  "meaning": "I want to write my own program on the graphics card that outputs small bundles of triangles directly, replacing the fixed steps that read and process single corners.",
+  "definition": "Programmable shader stage that, compute-style, emits meshlet vertices and primitives directly to the rasterizer.",
+  "phrases": [
+    "replace the old corner-by-corner drawing steps with one flexible program",
+    "program that outputs small groups of triangles directly on the graphics card",
+    "why did a 2023 horror game need such a new graphics card",
+    "old drawing pipeline is too rigid, i want my own code to spit out batches of triangles",
+    "alan wake 2 ran badly on my gtx 1080 because the card lacks some newer geometry feature",
+    "tutorial has no vertex buffer at all, the gpu code just hands out small heaps of triangles",
+    "gpu code emits triangle batches directly",
+    "a workshop that cuts its own parts in sets instead of getting them one screw at a time"
+  ],
+  "examples": [
+    {
+      "work": "Alan Wake 2",
+      "kind": "game",
+      "year": 2023,
+      "how": "Its detailed forests and streets are drawn with this kind of shader."
+    },
+    {
+      "work": "DirectX 12 Ultimate",
+      "kind": "standard",
+      "year": 2020,
+      "how": "Lists it among the features a graphics card must support."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mesh Shader, DirectX Specs",
+      "url": "https://microsoft.github.io/DirectX-Specs/d3d/MeshShader.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shader",
+      "url": "https://en.wikipedia.org/wiki/Shader",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to Turing Mesh Shaders, NVIDIA",
+      "url": "https://developer.nvidia.com/blog/introduction-turing-mesh-shaders/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

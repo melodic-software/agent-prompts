@@ -1,0 +1,38 @@
+{
+  "term": "Failed deployment recovery time",
+  "aka": ["FDRT"],
+  "meaning": "How long it takes, on average, until users are fine again after a new version that we put out broke something.",
+  "definition": "DORA metric: time to recover from a deployment failure that requires immediate intervention.",
+  "phrases": [
+    "our update broke the shop, how fast do we usually get it working",
+    "measure how quickly we repair things after a bad update",
+    "yearly DevOps report number about getting back after a bad change",
+    "after a bad update we needed four hours until customers could buy again, is that normal",
+    "the dora number that got a new name, about getting well after a bad release",
+    "i write down when the update broke things and when everyone could work again",
+    "average repair time after bad release",
+    "how fast is the team back on its feet after it trips over its own update"
+  ],
+  "examples": [
+    {
+      "work": "Accelerate State of DevOps Report 2023",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Uses this metric in place of the broader time to restore service."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GitOps",
+      "url": "https://en.wikipedia.org/wiki/GitOps",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DORA's software delivery performance metrics",
+      "url": "https://dora.dev/guides/dora-metrics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

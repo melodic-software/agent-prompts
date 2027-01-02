@@ -1,0 +1,44 @@
+{
+  "term": "Abstraction function",
+  "aka": [],
+  "meaning": "The step that takes a set of real values a program could hold and returns the tightest simplified description, turning 2, 5 and 9 into \"between 2 and 9\".",
+  "definition": "Monotone function mapping a set of concrete values or states to its best element in the abstract domain.",
+  "phrases": [
+    "turn a set of actual numbers into the best simplified summary",
+    "what maps 2, 5 and 9 to between 2 and 9",
+    "Greek letter alpha arrow between two ordered diagrams in a paper",
+    "i know all numbers my variable can be and need the tightest range around them",
+    "cousot paper, the arrow from real states up to the simplified side",
+    "i put in 4, 6 and 10 and get out just even",
+    "set of values to best summary",
+    "kids wear shoe size 30, 33 and 35, so i write 30 to 35 on the box"
+  ],
+  "examples": [
+    {
+      "work": "Principles of Program Analysis",
+      "kind": "book",
+      "year": 1999,
+      "how": "Used to derive simplified analyses from exact ones."
+    },
+    {
+      "work": "Abstract Interpretation: A Unified Lattice Model (Cousot and Cousot)",
+      "kind": "paper",
+      "year": 1977,
+      "how": "One of the two mappings between exact and simplified values."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Abstract interpretation",
+      "url": "https://en.wikipedia.org/wiki/Abstract_interpretation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

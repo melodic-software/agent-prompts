@@ -1,0 +1,44 @@
+{
+  "term": "Continuation-passing style",
+  "aka": ["CPS"],
+  "meaning": "Instead of giving a result back, each step is handed the next step as an extra input and ends by calling it with its result.",
+  "definition": "Programming style where functions pass results to an explicit continuation instead of returning.",
+  "phrases": [
+    "functions never return, they call the function for what comes next",
+    "turn my recursive code into code where the next step is explicit",
+    "old Node code passes a callback to every call",
+    "deep recursion blows my stack, someone said pass along what to do next and never return",
+    "the little schemer chapter where functions get an extra argument called col",
+    "every function here has an extra parameter k and ends with k(result)",
+    "never return, call next step instead",
+    "relay runners who are each told at the start whom to give the stick to, as functions"
+  ],
+  "examples": [
+    {
+      "work": "Compiling with Continuations",
+      "kind": "book",
+      "year": 1992,
+      "how": "Builds an ML compiler on this style."
+    },
+    {
+      "work": "Scheme: An Interpreter for Extended Lambda Calculus",
+      "kind": "paper",
+      "year": 1975,
+      "how": "Shows the style and gives it its name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Continuation-passing style",
+      "url": "https://en.wikipedia.org/wiki/Continuation-passing_style",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

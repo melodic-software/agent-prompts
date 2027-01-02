@@ -1,0 +1,44 @@
+{
+  "term": "Shadow distance",
+  "aka": ["shadow draw distance"],
+  "meaning": "How far from the player things still cast a dark shape on the ground. Beyond that, trees and houses stand without one and look as if they float.",
+  "definition": "Maximum camera distance at which real-time shadows are drawn.",
+  "phrases": [
+    "far trees have no dark patch under them until I get closer",
+    "make distant buildings darken the ground too, not only near ones",
+    "Fallout 4 launcher option for how far away the sun's shade is drawn",
+    "the forest on the other hill looks pasted on, no shade under anything",
+    "Unity: shade fades out about 50 meters from the camera, which number is that",
+    "i walk toward a barn and suddenly its dark patch slides onto the meadow",
+    "how far away shade is drawn",
+    "things over there are like vampires, they have no shade until i come closer"
+  ],
+  "examples": [
+    {
+      "work": "Fallout 4",
+      "kind": "game",
+      "year": 2015,
+      "how": "The PC launcher has an option for how far shadows are drawn."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Lets developers set the distance up to which shadows are drawn."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shadow distance (Unity Manual)",
+      "url": "https://docs.unity3d.com/Manual/shadow-distance.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distance Field Soft Shadows, Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/distance-field-soft-shadows-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "FinOps",
+  "aka": ["cloud financial management"],
+  "meaning": "Engineers, accountants and managers share responsibility for the bill for rented computing, watch it constantly and weigh each expense against what it brings the business.",
+  "definition": "Operating practice in which engineering, finance and business jointly manage variable cloud spend for business value.",
+  "phrases": [
+    "our cloud bill keeps growing and nobody feels responsible",
+    "get developers and finance to manage cloud spending together",
+    "job title for the person who keeps our AWS bill under control",
+    "engineers order machines, finance gets the shock, how do the two work together",
+    "linux foundation has a group and certificates for people who manage cloud money",
+    "every monday we sit with accounting and go through the server spending by team",
+    "cloud budget teamwork practice",
+    "household budget meeting, but for a company that rents computers by the minute"
+  ],
+  "examples": [
+    {
+      "work": "Cloud FinOps",
+      "kind": "book",
+      "year": 2019,
+      "how": "J.R. Storment and Mike Fuller explain the practice and its culture."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cost Optimization Pillar, AWS Well-Architected Framework",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/welcome.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FinOps Foundation: What is FinOps?",
+      "url": "https://www.finops.org/introduction/what-is-finops/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

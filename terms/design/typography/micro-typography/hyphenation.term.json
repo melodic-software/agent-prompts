@@ -1,0 +1,44 @@
+{
+  "term": "Hyphenation",
+  "aka": ["word division"],
+  "meaning": "A long word is split at the end of a line with a small dash, and the rest continues on the next line.",
+  "definition": "Division of a word at a line end, marked with a hyphen.",
+  "phrases": [
+    "split long words at the end of a line",
+    "big gaps between words because long words jump to the next line",
+    "a word in my book is cut in two with a dash",
+    "narrow leaflet has huge holes because it never breaks up words like responsibility",
+    "option in word's layout menu that divides words at the end of a row",
+    "it says ele- at the end of the line and phant on the next",
+    "divide words at line end",
+    "teacher said clap the syllables to know where you may cut the word"
+  ],
+  "examples": [
+    {
+      "work": "Word Hy-phen-a-tion by Com-put-er",
+      "kind": "paper",
+      "year": 1983,
+      "how": "Franklin Liang's thesis describes the pattern method used in TeX."
+    },
+    {
+      "work": "TeX",
+      "kind": "software",
+      "year": null,
+      "how": "Finds break points in words with a set of letter patterns."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Text Module Level 3",
+      "url": "https://www.w3.org/TR/css-text-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "hyphens - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/hyphens",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

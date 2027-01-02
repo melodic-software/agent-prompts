@@ -1,0 +1,44 @@
+{
+  "term": "Colorimeter",
+  "aka": [],
+  "meaning": "A small device that you hang on the screen; it looks at colored patches through filters and reports which color and brightness really come out.",
+  "definition": "Instrument with filtered photodetectors approximating standard observer response, used to measure and calibrate displays.",
+  "phrases": [
+    "little gadget that sits on the monitor and measures its colors",
+    "I want to measure whether my screen shows true colors, with a device",
+    "puck on a cord that photographers lay on their display",
+    "editing photos on a cheap laptop, what gadget tells me how wrong the screen is",
+    "that datacolor spyder you dangle over the laptop, what kind of device is it",
+    "a plastic mouse hangs on the glass while red, green and blue squares flash by",
+    "screen color measuring gadget",
+    "a doctor's stethoscope for monitors, sits on the glass and listens to colors"
+  ],
+  "examples": [
+    {
+      "work": "Datacolor Spyder",
+      "kind": "device",
+      "year": null,
+      "how": "Hangs on a monitor and measures its colors."
+    },
+    {
+      "work": "DisplayCAL",
+      "kind": "software",
+      "year": null,
+      "how": "Uses such a device to adjust and profile screens."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tristimulus colorimeter",
+      "url": "https://en.wikipedia.org/wiki/Tristimulus_colorimeter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://Wikipedia.com/wiki/Color_calibration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

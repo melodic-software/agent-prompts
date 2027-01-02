@@ -1,0 +1,50 @@
+{
+  "term": "Non-modal dialog",
+  "aka": ["Modeless dialog"],
+  "meaning": "A small box for a side task opens above the page, but you can still click, scroll and type in everything behind it.",
+  "definition": "Dialog that leaves the underlying page or application usable while open.",
+  "phrases": [
+    "a box that stays open while I keep editing the text behind it",
+    "ask something in a small window without stopping people from working",
+    "the search and replace box that floats over my document",
+    "i'd like to ask for feedback in a corner box while people go on reading",
+    "gmail's new message box sits in the corner and i can still read other mails",
+    "the little window is open but i can still scroll the page under it",
+    "small box, page still usable",
+    "like a sticky note on my desk, it lies there and i simply keep working"
+  ],
+  "examples": [
+    {
+      "work": "Gmail",
+      "kind": "website",
+      "year": null,
+      "how": "The new-message box floats at the corner while the inbox stays usable."
+    },
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "The find and replace box stays open while the document is edited."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.4.11: Focus Not Obscured (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The HTML Dialog element (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modal & Nonmodal Dialogs (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/modal-nonmodal-dialog/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

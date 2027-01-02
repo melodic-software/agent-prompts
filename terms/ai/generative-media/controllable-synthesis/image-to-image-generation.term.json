@@ -1,0 +1,50 @@
+{
+  "term": "Image-to-image generation",
+  "aka": ["img2img", "Image-to-image"],
+  "meaning": "Giving the AI my own picture or rough sketch as a starting point, plus words, and getting a new version that keeps its composition.",
+  "definition": "Diffusion generation that starts from a noised input image, preserving its composition while following the prompt.",
+  "phrases": [
+    "turn my rough sketch into a finished painting with AI",
+    "make my photo look like a watercolor but keep the layout",
+    "AI setting decides how much of my original picture survives",
+    "i can only doodle, make it pretty but leave everything where i put it",
+    "second tab in stable diffusion where you drop in your own picture first",
+    "i load my holiday snap, type oil painting, and the same scene comes back painted",
+    "upload own drawing, get nicer one",
+    "teacher went over my scribble and now it's a real castle, can a computer do that"
+  ],
+  "examples": [
+    {
+      "work": "SDEdit",
+      "kind": "paper",
+      "year": 2021,
+      "how": "Turns crude colored strokes into realistic pictures by adding and removing noise."
+    },
+    {
+      "work": "Image-to-Image Translation with Conditional Adversarial Networks",
+      "kind": "paper",
+      "year": 2016,
+      "how": "Turns outlines, maps and labels into matching pictures."
+    },
+    {
+      "work": "Stable Diffusion web UI",
+      "kind": "software",
+      "year": null,
+      "how": "Has its own tab for starting from a picture."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Image-to-image, Diffusers documentation",
+      "url": "https://huggingface.co/docs/diffusers/using-diffusers/img2img",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stable Diffusion",
+      "url": "https://en.wikipedia.org/wiki/Stable_Diffusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Hindsight bias",
+  "aka": [],
+  "meaning": "Once we know how it ended, everyone says it was obvious all along, although nobody saw it coming at the time.",
+  "definition": "Cognitive bias of judging past events as more predictable than they were.",
+  "phrases": [
+    "everybody claims they knew it would fail, but only afterwards",
+    "how to judge a past decision fairly when the result is known",
+    "after the match, every fan says the result was clear from the start",
+    "my boss says i should have seen it coming, but nobody did",
+    "after the 2008 bank crash suddenly everyone had always known",
+    "reading the report i think how could they miss that, it's so clear",
+    "obvious afterwards, not before",
+    "grandma always says 'i told you so', but only when it has already gone wrong"
+  ],
+  "examples": [
+    {
+      "work": "Thinking, Fast and Slow",
+      "kind": "book",
+      "year": 2011,
+      "how": "Explains why past events seem more predictable than they were."
+    },
+    {
+      "work": "The Field Guide to Understanding Human Error",
+      "kind": "book",
+      "year": 2006,
+      "how": "Shows how it distorts accident investigations."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PagerDuty Postmortem Guide: The Blameless Postmortem",
+      "url": "https://postmortems.pagerduty.com/culture/blameless/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hindsight bias (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hindsight_bias",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

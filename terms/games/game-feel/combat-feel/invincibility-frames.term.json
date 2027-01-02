@@ -1,0 +1,57 @@
+{
+  "term": "Invincibility frames",
+  "aka": ["I-frames", "invulnerability frames"],
+  "meaning": "A short moment in which nothing can hurt a character, often shown by blinking right after a hit or hidden inside an evasive move.",
+  "definition": "Animation frames during which a character ignores all hits, typically while evading or after damage.",
+  "phrases": [
+    "character blinks after getting hurt and nothing can touch it",
+    "I lose all my hearts at once when I stand in an enemy",
+    "why does Mario flash after he touches an enemy",
+    "touching one spike drains everything in a split second, give the player a breather",
+    "link flashes after a bump in the first zelda and the second monster can't hurt him",
+    "my guy flickers see-through for a bit and bullets do nothing",
+    "temporary no damage after being hit",
+    "playing tag you can't be tagged right back, what's that in video games"
+  ],
+  "examples": [
+    {
+      "work": "Hollow Knight",
+      "kind": "game",
+      "year": 2017,
+      "how": "After a hit, the knight cannot be hurt for a moment."
+    },
+    {
+      "work": "Mega Man 2",
+      "kind": "game",
+      "year": 1988,
+      "how": "The robot hero flickers and is safe briefly after damage."
+    },
+    {
+      "work": "Super Mario Bros.",
+      "kind": "game",
+      "year": 1985,
+      "how": "Mario blinks and passes enemies after shrinking from a hit."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dl.digra.org",
+      "url": "https://dl.digra.org/index.php/dl/article/download/2805/2789/2848",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Jump to content",
+      "url": "https://en.wiktionary.org/wiki/Appendix:Glossary_of_fighting_games",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

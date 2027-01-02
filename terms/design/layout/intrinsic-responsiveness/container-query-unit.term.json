@@ -1,0 +1,31 @@
+{
+  "term": "Container query unit",
+  "aka": ["container query length unit"],
+  "meaning": "Text or spacing grows and shrinks with the width of the box around it, as a percentage of that box and not of the whole window.",
+  "definition": "CSS length relative to a query container's dimensions, such as 1% of its width.",
+  "phrases": [
+    "My headline is too big when the card sits in a sidebar",
+    "I want text size to scale with the box around it",
+    "Same card in two places, but the lettering should fit each",
+    "the number on my dashboard tile should grow when somebody makes the tile bigger",
+    "like vw in css but measured on the surrounding box",
+    "i pull the tile larger and the letters in it get larger too",
+    "font size by parent box width",
+    "i paint signs, letters always a tenth of the board's width, whatever board i get"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Conditional Rules Module Level 5",
+      "url": "https://www.w3.org/TR/css-conditional-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS container queries (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

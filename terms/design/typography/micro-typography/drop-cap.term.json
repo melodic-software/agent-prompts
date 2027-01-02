@@ -1,0 +1,38 @@
+{
+  "term": "Drop cap",
+  "aka": ["dropped capital", "dropped initial", "drop capital"],
+  "meaning": "The first letter of a chapter is huge and sinks several lines deep into the paragraph, with the text running around it.",
+  "definition": "Enlarged paragraph initial sunk several lines deep, with text wrapping beside it.",
+  "phrases": [
+    "huge first letter at the start of a chapter",
+    "make the first letter of my article several lines tall",
+    "fairy tale books that start with one giant letter",
+    "first page of my novel looks boring, the opening letter should take up three rows",
+    "the big letter that opens an article in the new yorker",
+    "the o in once upon a time is so big that three rows fit beside it",
+    "oversized opening letter text wraps around",
+    "monks painted a gigantic letter at the top of the page, can word do that"
+  ],
+  "examples": [
+    {
+      "work": "The Kelmscott Chaucer",
+      "kind": "book",
+      "year": 1896,
+      "how": "Large ornamental first letters are set into the text."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Inline Layout Module Level 3",
+      "url": "https://www.w3.org/TR/css-inline-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Initial - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Drop_cap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

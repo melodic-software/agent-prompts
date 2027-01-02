@@ -1,0 +1,43 @@
+{
+  "term": "Noun-verb command",
+  "aka": [
+    "noun-verb syntax",
+    "noun-first command",
+    "noun-verb command structure",
+    "noun-verb subcommands"
+  ],
+  "meaning": "In a tool with many commands, you first type the thing you mean and then what to do with it, such as \"container start\".",
+  "definition": "Command syntax that names the object before the action, as successive subcommands.",
+  "phrases": [
+    "which comes first in my tool, the thing or the action",
+    "order dozens of commands so everything about one thing sits together",
+    "Docker has \"image ls\" and \"container ls\", what is that pattern called",
+    "users forget our tool's word order, i want the object to come before the verb",
+    "azure's az vm create names the machine first, then the action",
+    "i write the topic, then a space, then what should happen to it",
+    "object first action second terminal syntax",
+    "like yoda talking to a computer: server stop, server restart"
+  ],
+  "examples": [
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "Groups commands by object, such as container, image and volume."
+    },
+    {
+      "work": "GitHub CLI",
+      "kind": "software",
+      "year": null,
+      "how": "Names the object first, such as pull request or issue, then the action."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.rs",
+      "url": "https://docs.rs/clap-noun-verb/latest/src/clap_noun_verb/lib.rs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Data-ink ratio",
+  "aka": [],
+  "meaning": "How much of what is printed in a graph actually shows the numbers, compared with lines, frames and backgrounds that could be erased without loss.",
+  "definition": "Tufte's proportion of a graphic's total ink that presents non-redundant data.",
+  "phrases": [
+    "how much of my graph is real information and how much is clutter",
+    "erase boxes, grid and background until only the numbers remain",
+    "rule that says remove everything from a graph that shows no information",
+    "most of my toner goes into frames and grey background, how little would be enough",
+    "edward tufte's book, the idea of rubbing out everything that isn't a number",
+    "i remove the border, then the shading, and the graph still says the same",
+    "useful marks versus decoration, proportion",
+    "like boiling down a sauce, how much of this drawing is flavour and how much water"
+  ],
+  "examples": [
+    {
+      "work": "The Visual Display of Quantitative Information",
+      "kind": "book",
+      "year": 1983,
+      "how": "Edward Tufte defines the ratio and redraws charts to raise it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "UI Density",
+      "url": "https://matthewstrom.com/writing/ui-density/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Typography: Designing Tables to be Read, Not Looked At",
+      "url": "https://alistapart.com/article/web-typography-tables/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Automated checking",
+  "aka": ["machine checking"],
+  "meaning": "A machine compares facts about a product with fixed rules and says yes or no; it notices nothing that nobody told it to look for.",
+  "definition": "Machine observation of a product with algorithmic pass/fail rules, distinct from human testing.",
+  "phrases": [
+    "all automatic tests pass, yet a person finds an obvious problem in minutes",
+    "word for what scripts do, as opposed to a human exploring the product",
+    "game bot verifies every level can be finished but not whether it is fun",
+    "boss wants to replace our testers with scripts, what do scripts not see",
+    "james bach says scripts don't really test, he has another word for it",
+    "computer compares number with number and says yes or no, nothing else",
+    "script verifies fixed rules only",
+    "a metal detector beeps for metal and ignores the snake in the bag"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Testing and Checking Refined",
+      "url": "https://www.satisfice.com/blog/archives/856",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Testing vs. Checking",
+      "url": "https://developsense.com/blog/2009/08/testing-vs-checking",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

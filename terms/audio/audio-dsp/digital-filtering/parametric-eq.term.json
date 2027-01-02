@@ -1,0 +1,56 @@
+{
+  "term": "Parametric EQ",
+  "aka": ["parametric equalizer", "PEQ"],
+  "meaning": "A tone control where you choose exactly which pitch range to boost or cut, by how much, and how wide the affected range is.",
+  "definition": "Equalizer whose bands have adjustable center frequency, gain and bandwidth (Q).",
+  "phrases": [
+    "tone control where I can pick the exact frequency and width",
+    "fix one boomy spot in my headphones, not the whole bass",
+    "studio plugin with a curve and dots you can drag around",
+    "my room makes one bass note boom, i need to dip exactly that one",
+    "autoeq lists frequency, gain and q for my headphones, where do i type that",
+    "three knobs for each dot: where, how much, how wide",
+    "choose tone spot, amount and width",
+    "a tailor takes in the sleeve at one spot only, do that to a song's tone"
+  ],
+  "examples": [
+    {
+      "work": "Parametric Equalization",
+      "kind": "paper",
+      "year": 1972,
+      "how": "George Massenburg's paper presents the concept to audio engineers."
+    },
+    {
+      "work": "Equalizer APO",
+      "kind": "software",
+      "year": null,
+      "how": "Applies freely set bands to all sound of a Windows computer."
+    },
+    {
+      "work": "FabFilter Pro-Q",
+      "kind": "software",
+      "year": null,
+      "how": "Bands are dots that you drag on a frequency curve."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spectral Selection, Audacity Manual",
+      "url": "https://manual.audacityteam.org/man/spectral_selection.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Equalization (audio) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Equalization_(audio)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

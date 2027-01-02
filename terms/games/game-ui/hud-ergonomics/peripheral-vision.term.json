@@ -1,0 +1,44 @@
+{
+  "term": "Peripheral vision",
+  "aka": [],
+  "meaning": "What you notice out of the corner of your eye while looking straight ahead: good at movement and flicker, poor at fine detail.",
+  "definition": "Vision outside fixation; sensitive to motion, poor in acuity.",
+  "phrases": [
+    "I noticed something move at the side without looking at it",
+    "players should sense low health without looking away from the enemy",
+    "why can I not read text beside the point I look at",
+    "where can i put a hint so drivers catch it while keeping their eyes on the road",
+    "the test at the eye doctor where fingers wiggle beside your head and you say when",
+    "i stare at the tv and still catch the cat sneaking in from the left",
+    "seeing sideways without turning eyes",
+    "mom says she has eyes on the side of her head, how does she do that"
+  ],
+  "examples": [
+    {
+      "work": "Ambilight",
+      "kind": "device",
+      "year": null,
+      "how": "Lights behind a Philips television extend the picture's colors onto the wall."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Peripheral vision",
+      "url": "https://en.wikipedia.org/wiki/Peripheral_vision",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nielsen Norman Group: Change Blindness in UX",
+      "url": "https://www.nngroup.com/articles/change-blindness-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/perceiving-without-looking-designing-huds-for-peripheral-vision",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

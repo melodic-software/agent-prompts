@@ -1,0 +1,44 @@
+{
+  "term": "Winding order",
+  "aka": ["Polygon winding", "Vertex winding order", "Triangle winding", "vertex winding"],
+  "meaning": "Whether a triangle's corners are listed clockwise or the other way round decides which side counts as the front. If it is wrong, the surface vanishes or looks inside out.",
+  "definition": "Clockwise or counterclockwise order of a polygon's vertices, determining which face is front.",
+  "phrases": [
+    "some faces of my model are invisible from outside but visible from inside",
+    "in which direction must I list the corners of a triangle",
+    "model looks inside out after I mirrored or exported it",
+    "half of my generated terrain is see-through from above, indices must be wrong way round",
+    "unity quad i built in code only shows from below until i swap two corner numbers",
+    "1 2 3 shows it, 1 3 2 makes it disappear",
+    "clockwise or counterclockwise triangle corners",
+    "knitting question, left round or right round decides which side is the outside"
+  ],
+  "examples": [
+    {
+      "work": "OpenGL",
+      "kind": "standard",
+      "year": 1992,
+      "how": "Tells front from back by the direction of a polygon's corners."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DirectX Raytracing (DXR) Functional Spec",
+      "url": "https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Box2D documentation: Collision",
+      "url": "https://box2d.org/documentation/md_collision.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Face culling",
+      "url": "https://learnopengl.com/Advanced-OpenGL/Face-culling",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

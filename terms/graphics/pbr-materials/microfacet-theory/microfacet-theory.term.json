@@ -1,0 +1,50 @@
+{
+  "term": "Microfacet theory",
+  "aka": ["microfacet model"],
+  "meaning": "The idea that any surface is made of countless mirrors too small to see, and that how evenly they are tilted decides between sharp and blurry shine.",
+  "definition": "Theory modeling a surface as microfacets whose orientations and occlusion determine its reflection.",
+  "phrases": [
+    "why does sanding a shiny surface make its reflection blurry",
+    "explain shine as lots of tiny mirrors pointing different ways",
+    "the science behind the blurriness slider for 3D surfaces",
+    "scratched and polished steel look so different though they are the same stuff, why",
+    "imagine a disco ball shrunk until no facet is visible, each tilted differently",
+    "under the magnifying glass the dull tile is full of tiny slopes, is that why?",
+    "microscopic slopes cause blurry gleam",
+    "finer sandpaper makes my varnish gleam, which idea in physics explains that"
+  ],
+  "examples": [
+    {
+      "work": "Microfacet Models for Refraction through Rough Surfaces",
+      "kind": "paper",
+      "year": 2007,
+      "how": "Extends the theory to rough glass."
+    },
+    {
+      "work": "A Reflectance Model for Computer Graphics",
+      "kind": "paper",
+      "year": 1982,
+      "how": "Brings the theory to computer images of metals and plastics."
+    },
+    {
+      "work": "pbrt",
+      "kind": "software",
+      "year": null,
+      "how": "Computes rough metal and glass with this theory."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Roughness Using Microfacet Theory",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Roughness_Using_Microfacet_Theory",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: PBR Theory",
+      "url": "https://learnopengl.com/PBR/Theory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

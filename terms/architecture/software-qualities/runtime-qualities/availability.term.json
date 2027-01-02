@@ -1,0 +1,50 @@
+{
+  "term": "Availability",
+  "aka": [],
+  "meaning": "The share of time that a service is up and ready whenever somebody needs it, often promised as a percentage such as 99.9.",
+  "definition": "Degree to which a system is operational and accessible when needed, usually stated as uptime percentage.",
+  "phrases": [
+    "the website is down again, how do we measure how often it is up",
+    "provider promises three nines, what is that number called",
+    "need our online shop to be reachable day and night, all year",
+    "customers complain that our web shop is closed at two in the morning again",
+    "amazon gives you money back when its storage is up less than promised, which number is that",
+    "i try to log in and it says come back later, third time this month",
+    "hours down per year, five nines",
+    "a corner shop that is open whenever i come by, but for a website"
+  ],
+  "examples": [
+    {
+      "work": "Site Reliability Engineering",
+      "kind": "book",
+      "year": 2016,
+      "how": "Explains how Google sets and measures targets for it"
+    },
+    {
+      "work": "ISO/IEC 25010",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Lists it as a subcharacteristic of reliability"
+    },
+    {
+      "work": "Amazon S3",
+      "kind": "software",
+      "year": null,
+      "how": "Its service agreement promises a monthly uptime percentage"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Availability (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Availability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Availability Table, Site Reliability Engineering (Google)",
+      "url": "https://sre.google/sre-book/availability-table/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

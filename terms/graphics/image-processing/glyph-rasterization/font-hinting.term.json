@@ -1,0 +1,56 @@
+{
+  "term": "Font hinting",
+  "aka": ["Hinting", "Font instructing"],
+  "meaning": "Extra instructions inside a typeface nudge the letter outlines onto the dots of the screen, so that small text has even, crisp stems instead of uneven or blurry ones.",
+  "definition": "Instructions that fit glyph outlines to the pixel grid for legibility at small sizes.",
+  "phrases": [
+    "small letters have some thick and some thin stems",
+    "make tiny text crisp on a cheap low-resolution monitor",
+    "same typeface looks sharper on Windows than on a Mac",
+    "letter m has uneven legs at 10 point on my old office monitor",
+    "verdana and tahoma looked so clean on windows xp, what did they build in",
+    "the crossbar of the e jumps by a whole dot when i change the size",
+    "snap letter stems to pixel grid",
+    "sign painter asks: how do tiny screen letters know to keep all strokes equally thick"
+  ],
+  "examples": [
+    {
+      "work": "TrueType",
+      "kind": "standard",
+      "year": 1991,
+      "how": "Fonts can contain programs that move outline points."
+    },
+    {
+      "work": "FreeType",
+      "kind": "software",
+      "year": null,
+      "how": "Runs font instructions or its own automatic hinter."
+    },
+    {
+      "work": "Verdana",
+      "kind": "software",
+      "year": null,
+      "how": "Was carefully hinted for reading at small screen sizes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NV_path_rendering - OpenGL Registry",
+      "url": "https://registry.khronos.org/OpenGL/extensions/NV/NV_path_rendering.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Drawing good paths - Glyphs",
+      "url": "https://glyphsapp.com/learn/drawing-good-paths",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Font hinting - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Font_hinting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

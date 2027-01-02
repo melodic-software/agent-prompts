@@ -1,0 +1,38 @@
+{
+  "term": "Defect detection",
+  "aka": ["Defect finding"],
+  "meaning": "Discovering the mistakes in a piece of software, by reading it, running it or letting tools search it, ideally before users run into them.",
+  "definition": "Identification of faults in software work products through review, testing or analysis.",
+  "phrases": [
+    "how do we find more mistakes before customers run into them",
+    "which method uncovers the most bugs, reading or running the program",
+    "our checks argue about style but miss the real bugs",
+    "customers report everything before we notice it, how do we spot faults ourselves",
+    "like the red squiggle in word that points out mistakes, but for faults in software",
+    "i click through the app and try strange inputs until something goes wrong",
+    "find faults in software early",
+    "airport scanner finds bad things in bags, what finds the bad things in programs"
+  ],
+  "examples": [
+    {
+      "work": "Design and code inspections to reduce errors in program development",
+      "kind": "paper",
+      "year": 1976,
+      "how": "Reports how group inspections find errors before testing starts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2505.03265",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coding conventions",
+      "url": "https://en.wikipedia.org/wiki/Coding_conventions",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

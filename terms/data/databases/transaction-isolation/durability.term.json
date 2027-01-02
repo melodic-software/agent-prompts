@@ -1,0 +1,44 @@
+{
+  "term": "Durability",
+  "aka": [],
+  "meaning": "Once the system has confirmed that your change is saved, it is still there after a crash or a power cut one second later.",
+  "definition": "Transaction guarantee that committed changes survive crashes and power failures.",
+  "phrases": [
+    "power went out right after saving, is my order still there",
+    "a confirmed payment must never vanish after a crash",
+    "the app said saved, but after the restart it was gone",
+    "can i promise clients that a payment is safe the moment they see the green tick",
+    "cash machine died right after i withdrew money, yet the bank still knew about it",
+    "pulled the plug right after commit, started again, and the row was there",
+    "acid letter d, survives crash",
+    "chiseled in stone rather than written in sand, for stored data"
+  ],
+  "examples": [
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Flushes its log to disk before it confirms a commit, by default."
+    },
+    {
+      "work": "Redis",
+      "kind": "software",
+      "year": null,
+      "how": "Lets you choose how often changes are forced to disk."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Transaction locking and row versioning guide",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Durability (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Durability_(database_systems)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

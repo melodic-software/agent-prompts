@@ -1,0 +1,50 @@
+{
+  "term": "Repository pattern",
+  "aka": ["Repository"],
+  "meaning": "Business code asks for and saves its things as if they sat in a simple in-memory collection, while the database queries stay hidden behind it.",
+  "definition": "Collection-like interface that retrieves and stores DDD aggregates while hiding persistence.",
+  "phrases": [
+    "database queries are scattered all over my business code",
+    "hide the database behind something that looks like a list of customers",
+    "test order rules without a real database running",
+    "we may switch databases later and don't want to rewrite all our business code",
+    "those interfaces in spring tutorials with findbyid and save, what are they for",
+    "i write customers.find(7) and never see any sql",
+    "collection-like class hiding the sql",
+    "librarian fetches and shelves the books, i never enter the storeroom, same for data"
+  ],
+  "examples": [
+    {
+      "work": "Domain-Driven Design",
+      "kind": "book",
+      "year": 2003,
+      "how": "Eric Evans gives aggregates this kind of access."
+    },
+    {
+      "work": "Patterns of Enterprise Application Architecture",
+      "kind": "book",
+      "year": 2002,
+      "how": "Catalogs it among the object-relational mapping patterns."
+    },
+    {
+      "work": "Spring Data",
+      "kind": "software",
+      "year": null,
+      "how": "Developers declare collection-like interfaces, and the framework supplies the data access."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Design the infrastructure persistence layer",
+      "url": "https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/infrastructure-persistence-layer-design",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Repository (Catalog of Patterns of Enterprise Application Architecture)",
+      "url": "https://martinfowler.com/eaaCatalog/repository.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

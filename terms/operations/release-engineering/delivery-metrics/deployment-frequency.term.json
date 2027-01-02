@@ -1,0 +1,44 @@
+{
+  "term": "Deployment frequency",
+  "aka": ["deploy frequency"],
+  "meaning": "We want to measure how often our team brings changes to the live system: several times a day, once a week or twice a year.",
+  "definition": "DORA metric: number of production deployments in a given period.",
+  "phrases": [
+    "how often do good teams put changes live",
+    "we publish only four times a year, how do we compare",
+    "count of how many times per week we update the live system",
+    "my manager wants proof that we got quicker at putting things out",
+    "one of the dora numbers, where the best teams say several times a day",
+    "i count the times we went live this month and it is nine",
+    "releases per week, team number",
+    "bakers bake every morning, how regularly do programmers put out fresh stuff"
+  ],
+  "examples": [
+    {
+      "work": "Accelerate",
+      "kind": "book",
+      "year": 2018,
+      "how": "Uses it as one of four measures of software delivery."
+    },
+    {
+      "work": "10+ Deploys Per Day (Velocity conference talk)",
+      "kind": "event",
+      "year": 2009,
+      "how": "Flickr's John Allspaw and Paul Hammond explained their many daily deployments."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GitOps",
+      "url": "https://en.wikipedia.org/wiki/GitOps",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DORA's software delivery performance metrics",
+      "url": "https://dora.dev/guides/dora-metrics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

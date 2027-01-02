@@ -1,0 +1,44 @@
+{
+  "term": "Authoritative name server",
+  "aka": ["authoritative DNS server", "authoritative server"],
+  "meaning": "The server that holds the official records for a website's name and gives the final answer about its address, instead of passing on someone else's.",
+  "definition": "DNS name server that answers queries for a zone from its own data, not from cache.",
+  "phrases": [
+    "which server has the original address records for my domain",
+    "who gives the final answer when a website name is looked up",
+    "changed my domain records but where are they actually stored",
+    "two lookup tools disagree about my site, which server do i ask for the truth",
+    "godaddy lists two machines like ns51.domaincontrol.com for my domain, what do they do",
+    "i want the original entry for my site, not a remembered copy",
+    "server holding domain's original records",
+    "land registry for web names, not what the neighbor says about who owns the house"
+  ],
+  "examples": [
+    {
+      "work": "Amazon Route 53",
+      "kind": "software",
+      "year": null,
+      "how": "Hosts the official records of customers' domains."
+    },
+    {
+      "work": "BIND",
+      "kind": "software",
+      "year": null,
+      "how": "Can serve the original records of a zone."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9499: DNS Terminology",
+      "url": "https://www.rfc-editor.org/rfc/rfc9499",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Name server",
+      "url": "https://en.wikipedia.org/wiki/Name_server",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

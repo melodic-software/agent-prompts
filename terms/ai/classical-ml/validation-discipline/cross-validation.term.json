@@ -1,0 +1,44 @@
+{
+  "term": "Cross-validation",
+  "aka": ["CV"],
+  "meaning": "A lucky split could fool me; I want to cut the data into parts and let each take a turn as the exam for a model trained on the others.",
+  "definition": "Resampling estimate of generalization that repeatedly trains on some folds and evaluates on the held-out fold.",
+  "phrases": [
+    "my test result changes a lot depending on how I split the data",
+    "let every part of a small data set be the exam once",
+    "five training rounds on different fifths of the data, then averaged",
+    "only 80 patients, i can't afford to lock some away just for testing",
+    "kaggle veterans say trust your own folds more than the public leaderboard",
+    "i cut the table into ten pieces, leave out one each time, write down ten scores",
+    "rotate test part, average scores",
+    "like children taking turns being the one who gets quizzed on what the others know"
+  ],
+  "examples": [
+    {
+      "work": "An Introduction to Statistical Learning",
+      "kind": "book",
+      "year": 2013,
+      "how": "Explains it in the chapter on resampling methods."
+    },
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "Offers functions that split data into folds and score a model."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cross-validation, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross-validation (statistics)",
+      "url": "https://en.wikipedia.org/wiki/Cross-validation_(statistics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "term": "Cast time",
+  "aka": ["casting time"],
+  "meaning": "After I choose a spell, my wizard needs a few seconds of preparation, often with a filling bar, before the spell finally goes off.",
+  "definition": "Delay between starting a spell or skill and its effect, often leaving the caster vulnerable.",
+  "phrases": [
+    "wizard stands still while a bar fills before the fireball",
+    "make strong spells slower to start than weak ones",
+    "World of Warcraft bar that fills before the spell goes off",
+    "i keep getting interrupted before my big spell comes out",
+    "final fantasy xiv black mage who has to stand there before each fire",
+    "i press the button, he mumbles and waves his hands, and only then it flies",
+    "delay before spell goes off",
+    "microwave magic: press start and wait until it goes ping"
+  ],
+  "examples": [
+    {
+      "work": "Final Fantasy XIV",
+      "kind": "game",
+      "year": 2010,
+      "how": "Many spells fill a bar before they take effect."
+    },
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Casters stand still while many of their spells prepare."
+    },
+    {
+      "work": "EverQuest",
+      "kind": "game",
+      "year": 1999,
+      "how": "Spells need time to cast and can be interrupted."
+    }
+  ],
+  "sources": [
+    {
+      "title": "System Reference Document 5.1",
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cast time (Warcraft Wiki)",
+      "url": "https://warcraft.wiki.gg/wiki/Cast_time",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Tessellation",
+  "aka": ["hardware tessellation", "tessellation shading"],
+  "meaning": "The graphics card cuts a coarse shape into many small triangles while drawing, so that close up a surface looks round or bumpy instead of flat and angular.",
+  "definition": "GPU pipeline stage that subdivides coarse patches into finer triangles during drawing.",
+  "phrases": [
+    "make a simple model look smoother as the camera gets close",
+    "cobblestones really stick out instead of being painted flat",
+    "game setting that adds real bumps to roofs and roads",
+    "my ball has visible corners up close, but a finer model is too heavy for far away",
+    "the button in the unigine heaven benchmark that made the dragon spiky",
+    "in wireframe the floor fills with more and more little triangles as i walk closer",
+    "gpu splits triangles finer up close",
+    "origami paper that gets extra folds by itself, the nearer you hold it to your eyes"
+  ],
+  "examples": [
+    {
+      "work": "Crysis 2",
+      "kind": "game",
+      "year": 2011,
+      "how": "Its later high-end graphics update adds it to surfaces such as walls."
+    },
+    {
+      "work": "Metro 2033",
+      "kind": "game",
+      "year": 2010,
+      "how": "Rounds off characters and objects on graphics cards that support it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cg.tuwien.ac.at",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2016/JAHRMANN-2016-IGR/JAHRMANN-2016-IGR-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tessellation (computer graphics)",
+      "url": "https://en.wikipedia.org/wiki/Tessellation_(computer_graphics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to Turing Mesh Shaders, NVIDIA",
+      "url": "https://developer.nvidia.com/blog/introduction-turing-mesh-shaders/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

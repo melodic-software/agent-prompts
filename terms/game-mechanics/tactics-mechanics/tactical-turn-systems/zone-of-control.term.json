@@ -1,0 +1,50 @@
+{
+  "term": "Zone of control",
+  "aka": ["ZOC"],
+  "meaning": "Enemies cannot simply walk past my soldier: the squares right around him make them stop or slow down.",
+  "definition": "Adjacent tiles or hexes where a unit hinders enemy movement, typically stopping it.",
+  "phrases": [
+    "my unit has to stop as soon as it gets next to an enemy",
+    "I want a few soldiers to hold a line without filling every square",
+    "why can't I slip between two enemies in Battle for Wesnoth",
+    "enemy riders go around my knights and kill the healer behind them",
+    "civilization 6 won't let my archers go on after stepping beside an enemy",
+    "i wanted to go past him but my steps dropped to zero right beside him",
+    "can't walk past adjacent enemy",
+    "nosy neighbor type of soldier, nobody gets past his fence without being held up"
+  ],
+  "examples": [
+    {
+      "work": "Civilization VI",
+      "kind": "game",
+      "year": 2016,
+      "how": "Many units stop enemies that move next to them."
+    },
+    {
+      "work": "Battle for Wesnoth",
+      "kind": "game",
+      "year": 2003,
+      "how": "Most units halt enemies who step beside them."
+    },
+    {
+      "work": "Panzer General",
+      "kind": "game",
+      "year": 1994,
+      "how": "Units hinder enemies that move past them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Battle for Wesnoth Manual",
+      "url": "https://www.wesnoth.org/manual/stable/manual.en.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zone of control",
+      "url": "https://en.wikipedia.org/wiki/Zone_of_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

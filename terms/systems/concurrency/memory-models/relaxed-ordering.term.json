@@ -1,0 +1,50 @@
+{
+  "term": "Relaxed ordering",
+  "aka": ["Relaxed memory ordering"],
+  "meaning": "Each single update to a shared counter is never lost, but other workers may notice it earlier or later than neighboring changes, because nothing is promised about sequence.",
+  "definition": "Weakest memory ordering: operations are atomic but impose no order on surrounding memory accesses.",
+  "phrases": [
+    "count events from many threads fast, without caring about order",
+    "other core sees the flag set but the data is still old",
+    "cheapest setting for a shared counter that only feeds statistics",
+    "i just count hits, do i have to pay for all that synchronization",
+    "shared_ptr bumps its count with the weakest setting, why is that fine",
+    "totals are right at the end, but in between the other thread sees things jumbled",
+    "weakest atomic setting plain counter",
+    "door clickers counting guests, nobody cares who came in first, only the sum"
+  ],
+  "examples": [
+    {
+      "work": "C++11 (ISO/IEC 14882:2011)",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Introduced atomic operations with a choice of ordering guarantees, including this weakest one."
+    },
+    {
+      "work": "Rust",
+      "kind": "software",
+      "year": null,
+      "how": "Its atomic operations take an ordering, of which this is the weakest."
+    }
+  ],
+  "sources": [
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://www.w3.org/TR/WGSL/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Driver Basics: wait queues and wake events (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/driver-api/basics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "std::memory_order (cppreference)",
+      "url": "https://en.cppreference.com/w/cpp/atomic/memory_order",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

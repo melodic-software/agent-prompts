@@ -1,0 +1,50 @@
+{
+  "term": "Software safety",
+  "aka": ["Safety"],
+  "meaning": "Making sure that a program which controls machines or treatment cannot lead to people being hurt or killed, even when something goes wrong.",
+  "definition": "Discipline and quality of preventing software from contributing to hazards to people, property or environment.",
+  "phrases": [
+    "code controls a robot arm, how do we make sure nobody gets hurt",
+    "how do engineers prevent deadly bugs in medical machines",
+    "radiation machine overdosed patients because of a programming error",
+    "worried that a glitch in our insulin pump code could harm someone",
+    "boeing 737 max kept pushing its nose down, how should that code be built",
+    "my program moves a heavy gate, what if it breaks and crushes a person",
+    "hazard checks for train brake code",
+    "i am a nurse, who makes sure the drip machine never gives a deadly amount"
+  ],
+  "examples": [
+    {
+      "work": "ISO 26262",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Sets requirements for electrical and electronic systems in road vehicles."
+    },
+    {
+      "work": "Safeware",
+      "kind": "book",
+      "year": 1995,
+      "how": "Nancy Leveson's book on accidents and hazards in computer-controlled systems."
+    },
+    {
+      "work": "Therac-25",
+      "kind": "device",
+      "year": null,
+      "how": "Radiation therapy machine whose software faults contributed to fatal overdoses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SWE-052 - Bidirectional Traceability, NASA Software Engineering Handbook",
+      "url": "https://swehb.nasa.gov/display/SWEHBVC/SWE-052+-+Bidirectional+Traceability",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software safety (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Software_safety",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

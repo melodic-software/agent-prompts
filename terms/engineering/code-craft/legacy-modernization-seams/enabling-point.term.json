@@ -1,0 +1,38 @@
+{
+  "term": "Enabling point",
+  "aka": [],
+  "meaning": "In old code, the spot where you choose whether the real part or a stand-in for tests runs, without editing the code that uses it.",
+  "definition": "Place, associated with every seam, where the choice of which behavior to use is made.",
+  "phrases": [
+    "where do I choose between the real database and a fake one",
+    "swap in a test stand-in without touching the old routine",
+    "old payment code: which spot decides what actually runs",
+    "i have a seam in my legacy code, but what is the place called where i flip it",
+    "michael feathers says every seam has one of these, like the makefile or classpath",
+    "somewhere a setting decides if the fake or the true thing gets used",
+    "where seam behavior gets chosen",
+    "the railway switch lever, not the track itself, for test versions"
+  ],
+  "examples": [
+    {
+      "work": "Working Effectively with Legacy Code",
+      "kind": "book",
+      "year": 2004,
+      "how": "Defines it together with the seam model."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Legacy Seam",
+      "url": "https://martinfowler.com/bliki/LegacySeam.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Seam Model: Seam Types (InformIT)",
+      "url": "https://www.informit.com/articles/article.aspx?p=359417&seqNum=3",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

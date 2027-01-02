@@ -1,0 +1,38 @@
+{
+  "term": "Split impulse",
+  "aka": [],
+  "meaning": "Pushing two overlapping objects apart with a separate, temporary speed that is thrown away afterward, so they part without popping or flying off.",
+  "definition": "Contact solving technique that removes penetration with separate pseudo-velocities, adding no momentum to real velocities.",
+  "phrases": [
+    "overlapping boxes shoot apart when the engine separates them",
+    "push objects out of each other without adding bounce or energy",
+    "objects that spawn inside each other jump into the air",
+    "getting sunken crates apart gives them extra energy and they hop",
+    "the bullet solver option that frees sunken boxes without making them jump",
+    "the boxes were stuck in each other, now they ease out and just lie there",
+    "position fix kept out of velocity",
+    "accountant: book the overlap fix separately so it never shows up in the real speed"
+  ],
+  "examples": [
+    {
+      "work": "Bullet Physics",
+      "kind": "software",
+      "year": null,
+      "how": "Provides it as a solver option for contacts that overlap."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PhysX: Rigid Body Dynamics",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/RigidBodyDynamics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Allen Chou: Game Physics: Stability - Warm Starting",
+      "url": "https://allenchou.net/2014/01/game-physics-stability-warm-starting/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

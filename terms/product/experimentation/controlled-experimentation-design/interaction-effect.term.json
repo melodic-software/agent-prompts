@@ -1,0 +1,38 @@
+{
+  "term": "Interaction effect",
+  "aka": ["interaction"],
+  "meaning": "Two changes each help on their own, but together they do much more, or even harm: how much one helps depends on whether the other is there.",
+  "definition": "Dependence of one factor's effect on the level of another, making their combined effect non-additive.",
+  "phrases": [
+    "both changes won separately but together they made things worse",
+    "check whether two changes influence each other when combined",
+    "blue button on a blue background test, each fine alone",
+    "the medicine is fine, the grapefruit juice is fine, both together made people sick",
+    "mentos in cola: neither does much alone, together it shoots to the ceiling",
+    "on the chart the two lines cross instead of running side by side",
+    "combined changes, more than their sum",
+    "salt is good, caramel is good, but salted caramel beats adding them up"
+  ],
+  "examples": [
+    {
+      "work": "The Design of Experiments",
+      "kind": "book",
+      "year": 1935,
+      "how": "Fisher argues for varying several factors together to reveal such dependencies."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Controlled experiments on the web: survey and practical guide",
+      "url": "https://ai.stanford.edu/~ronnyk/2009controlledExperimentsOnTheWebSurvey.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interaction (statistics)",
+      "url": "https://en.wikipedia.org/wiki/Interaction_(statistics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Responsive table",
+  "aka": [],
+  "meaning": "Rows and columns of facts that still work on a phone: when the screen gets narrow, they rearrange, drop less important parts or scroll sideways instead of breaking the page.",
+  "definition": "Table whose layout adapts to viewport width by stacking, hiding columns or scrolling horizontally.",
+  "phrases": [
+    "my rows and columns get cut off on a phone",
+    "make a wide price comparison readable on small and large screens",
+    "timetable looks fine on my laptop but spills off my phone",
+    "customers complain our size chart pushes the whole page sideways on their mobile",
+    "wikipedia's wide lists can be pushed sideways on a phone without breaking the page",
+    "i turn my phone and the rows and columns rearrange themselves to fit",
+    "table that fits every screen",
+    "folding camping table, big at home and small on the road, with prices in it"
+  ],
+  "examples": [
+    {
+      "work": "Bootstrap",
+      "kind": "software",
+      "year": null,
+      "how": "Offers ready-made classes that let wide tables scroll sideways."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tables, Bootstrap",
+      "url": "https://getbootstrap.com/docs/5.3/content/tables/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Responsive Data Tables",
+      "url": "https://css-tricks.com/responsive-data-tables/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

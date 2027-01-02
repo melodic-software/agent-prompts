@@ -1,0 +1,44 @@
+{
+  "term": "Contextual output encoding",
+  "aka": ["context-aware output encoding", "output escaping", "context-sensitive encoding"],
+  "meaning": "Before showing what a visitor typed, the site rewrites its special characters to suit the exact spot on the page, so it appears as text and never runs.",
+  "definition": "Escaping untrusted data for its exact output context, such as HTML, attribute, JavaScript, CSS or URL.",
+  "phrases": [
+    "comment with angle brackets broke the page and ran as code",
+    "show whatever users typed exactly as text, wherever it lands on the page",
+    "name with a quote mark breaks out of the link it is placed in",
+    "user names look fine in the text but break my javascript block, need different treatment per place",
+    "what should myspace have done so that samy's profile text stayed just text",
+    "page source shows ampersand lt semicolon where someone typed a pointy bracket",
+    "escape html attribute javascript url differently",
+    "like wrapping the same gift differently for post, plane or bike, but with visitors' text"
+  ],
+  "examples": [
+    {
+      "work": "Django",
+      "kind": "software",
+      "year": null,
+      "how": "Its templates escape variables for HTML by default."
+    },
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "Escapes text values by default before they reach the page."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cross-site scripting, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cross-site_scripting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OWASP Cross Site Scripting Prevention Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

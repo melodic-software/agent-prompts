@@ -1,0 +1,50 @@
+{
+  "term": "Paged media",
+  "aka": ["CSS paged media"],
+  "meaning": "Output that is divided into separate sheets of fixed size, as on paper or in a PDF, instead of one endless scrolling screen, with margins, page numbers and breaks.",
+  "definition": "Output split into discrete pages, styled with @page rules and page break properties.",
+  "phrases": [
+    "turn a web page into a PDF with page numbers and margins",
+    "stop a table from being cut in half between two sheets",
+    "make a printed book from HTML with chapter titles at the top",
+    "css for a4 sheets with running headers and page x of y",
+    "word shows my text as single sheets, i want the same from html",
+    "my long web page gets chopped in weird places when i save it as pdf",
+    "css page size margins breaks",
+    "typesetter here, how do i set left and right pages and footnotes with web code"
+  ],
+  "examples": [
+    {
+      "work": "CSS 2",
+      "kind": "standard",
+      "year": 1998,
+      "how": "It has a chapter on paged media with page boxes and breaks."
+    },
+    {
+      "work": "Paged.js",
+      "kind": "software",
+      "year": null,
+      "how": "It divides HTML into pages in the browser for print."
+    },
+    {
+      "work": "Prince",
+      "kind": "software",
+      "year": null,
+      "how": "It converts HTML and CSS into PDF pages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Paged Media Module Level 3, W3C",
+      "url": "https://www.w3.org/TR/css-page-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS paged media, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_paged_media",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

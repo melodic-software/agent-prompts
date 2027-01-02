@@ -1,0 +1,50 @@
+{
+  "term": "Buffered I/O",
+  "aka": ["Cached I/O"],
+  "meaning": "Normal file access, where the system keeps a copy in spare memory on the way, so a second read is fast and writes return before the disk has them.",
+  "definition": "File I/O that passes through the page cache, not directly between storage and the program's buffer.",
+  "phrases": [
+    "second time I open the big file it loads much faster",
+    "ordinary file reading that uses spare RAM as a helper",
+    "disk test shows impossibly high speed because memory answers instead",
+    "why does write return in a blink when my hard drive is that slow",
+    "dd shows 2 gb per second until i add oflag=direct, what's the first kind called",
+    "i just use fopen and fread like everybody, what happens in between",
+    "normal file access through page cache",
+    "cook fetches a whole crate from the cellar and serves the next orders from the shelf"
+  ],
+  "examples": [
+    {
+      "work": "fio",
+      "kind": "software",
+      "year": null,
+      "how": "Lets testers compare runs with and without the page cache"
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Traditionally reads and writes its data files through the system's page cache"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Supported file operations",
+      "url": "https://www.kernel.org/doc/html/latest/filesystems/iomap/operations.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "fio documentation",
+      "url": "https://fio.readthedocs.io/en/latest/fio_doc.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Toward less-annoying background writeback",
+      "url": "https://lwn.net/Articles/682582/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

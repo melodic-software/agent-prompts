@@ -1,0 +1,31 @@
+{
+  "term": "Generic mitigation",
+  "aka": [],
+  "meaning": "We do not know yet why it broke, but a ready-made move that helps in many outages, like going back to yesterday's version, could stop the harm.",
+  "definition": "Prepared incident mitigation effective against many failures, applicable before the cause is understood.",
+  "phrases": [
+    "stop the outage now although we have no idea what caused it",
+    "ready-made emergency moves that help with almost any breakdown",
+    "new release broke something, just put the old one back first",
+    "no clue what's wrong, can't we just send the visitors to another data center",
+    "the it crowd, have you tried turning it off and on again",
+    "i press the undo-release button first and look for the reason afterwards",
+    "restart, roll back, add servers, any outage",
+    "ice on every bump before we know if it's broken, but for websites"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "O'Reilly: Generic mitigations",
+      "url": "https://www.oreilly.com/content/generic-mitigations/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incident Response, The Site Reliability Workbook",
+      "url": "https://sre.google/workbook/incident-response/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Major page fault",
+  "aka": ["Hard page fault", "Major fault"],
+  "meaning": "A program touches a part of its memory that is not loaded, and has to stand still until the system has fetched it from the slow disk.",
+  "definition": "Page fault that requires reading the page from storage, such as a file or swap space.",
+  "phrases": [
+    "switching to an old window hangs while the disk works",
+    "want to know why my program waits for the disk without reading files",
+    "monitoring shows a program stalling because its memory was on disk",
+    "first start of a big program is slow, how do i count its waits for the drive",
+    "majflt in ps keeps rising for my java program",
+    "time -v prints a count marked requiring i/o and mine is 5000",
+    "memory access waits for disk read",
+    "program grabs for its memory and must wait until the warehouse, the disk, delivers"
+  ],
+  "examples": [
+    {
+      "work": "GNU Time",
+      "kind": "software",
+      "year": null,
+      "how": "Reports how many a command caused."
+    },
+    {
+      "work": "Windows Resource Monitor",
+      "kind": "software",
+      "year": null,
+      "how": "Shows them per process as hard faults per second."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Page fault - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Page_fault",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "proc_pid_stat(5), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man5/proc_pid_stat.5.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

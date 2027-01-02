@@ -1,0 +1,50 @@
+{
+  "term": "Golden path",
+  "aka": ["Paved road", "Paved path"],
+  "meaning": "The company offers one recommended, well-supported and ready-made way to build and launch software; you may go another way, but then you are on your own.",
+  "definition": "Opinionated, documented and supported route for building and delivering software within an organization.",
+  "phrases": [
+    "one recommended way to build a service at our company",
+    "every team sets up its projects differently, make the good way easiest",
+    "company route from new project to launch with everything prepared",
+    "new hires spend weeks choosing tools, we want one blessed way that just works",
+    "spotify has a blessed route with a tutorial for making a backend, what is that idea",
+    "i follow the firm's guide and all is set up, if i stray nobody helps me",
+    "blessed default way to ship code",
+    "like marked ski slopes, leave them and no rescue comes for you, but for programmers"
+  ],
+  "examples": [
+    {
+      "work": "Platform Engineering",
+      "kind": "book",
+      "year": 2024,
+      "how": "Discusses paved paths as a way to serve common developer needs."
+    },
+    {
+      "work": "CNCF Platforms White Paper",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Names golden path templates and documentation among the capabilities of a platform."
+    },
+    {
+      "work": "Spotify Engineering blog",
+      "kind": "website",
+      "year": null,
+      "how": "Explains how supported routes reduced fragmentation among Spotify's engineering teams."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Red Hat: What is a Golden Path for software development?",
+      "url": "https://www.redhat.com/en/topics/devops/golden-paths",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spotify Engineering: How We Use Golden Paths to Solve Fragmentation in Our Software Ecosystem",
+      "url": "https://engineering.atspotify.com/2020/08/how-we-use-golden-paths-to-solve-fragmentation-in-our-software-ecosystem/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

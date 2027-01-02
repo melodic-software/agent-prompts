@@ -1,0 +1,38 @@
+{
+  "term": "SPACE framework",
+  "aka": ["SPACE"],
+  "meaning": "A published way to judge how well programmers work that looks at five sides together, from happiness to teamwork and uninterrupted work, instead of counting lines.",
+  "definition": "Developer productivity framework covering satisfaction, performance, activity, communication and collaboration, and efficiency and flow.",
+  "phrases": [
+    "measure programmer productivity without counting commits or lines of code",
+    "five dimensions of developer productivity including satisfaction and flow",
+    "management wants one number for how productive our engineers are",
+    "our boss counts lines of code, is there a serious study that looks at more",
+    "researchers from github and microsoft described five sides of programmer output, the name is an acronym",
+    "on the slide each of five letters stood for one side of how well engineers work",
+    "satisfaction performance activity communication efficiency model",
+    "something with rockets or the universe, about measuring how good programmers are"
+  ],
+  "examples": [
+    {
+      "work": "The SPACE of Developer Productivity",
+      "kind": "paper",
+      "year": 2021,
+      "how": "Introduces the five dimensions and gives example measures for each."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Productivity Assessment of Neural Code Completion",
+      "url": "https://ar5iv.labs.arxiv.org/html/2205.06537",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Developer experience (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Developer_experience",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

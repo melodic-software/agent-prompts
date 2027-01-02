@@ -1,0 +1,38 @@
+{
+  "term": "Emergency exit",
+  "aka": ["escape hatch"],
+  "meaning": "I ended up in the wrong place by accident and want a clearly marked way to leave at once, without going through more screens.",
+  "definition": "Clearly marked exit, such as Cancel or Back, from an unwanted state without an extended dialogue.",
+  "phrases": [
+    "opened this by mistake and there is no cancel or close button",
+    "always give people an obvious way out of a screen they didn't want",
+    "trapped in a sign-up window on a website with no X",
+    "tapped an ad without wanting to and now i can't find how to leave",
+    "pressing esc gets me straight out of a full screen youtube video",
+    "i pressed something, a big window came up and i want it gone",
+    "visible leave button wrong screen",
+    "like the glowing green door sign in a cinema, but for a page i never wanted"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "Dialogs have a Cancel button that closes them without applying changes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Usability",
+      "url": "https://en.wikipedia.org/wiki/Usability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "10 Usability Heuristics for User Interface Design - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Server-sent events",
+  "aka": ["SSE"],
+  "meaning": "A web page asks once and the connection stays open, so the server can keep sending it new text bits; the page only listens.",
+  "definition": "Web standard by which a server pushes text events over a long-lived HTTP response, with automatic reconnection.",
+  "phrases": [
+    "chatbot answer appears word by word in the web page",
+    "page should show new messages without asking again and again",
+    "live ticker where only the server talks and the browser listens",
+    "progress bar for a long export should move by itself, browser never needs to talk back",
+    "chatgpt api with stream true sends lines that begin with data:",
+    "network tab shows one request with type text/event-stream that never finishes",
+    "one way push server to browser",
+    "like a radio: switch it on once and just listen, for a website"
+  ],
+  "examples": [
+    {
+      "work": "OpenAI API",
+      "kind": "software",
+      "year": null,
+      "how": "Can stream generated text in this format while it is written."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HTML Standard: Server-sent events",
+      "url": "https://html.spec.whatwg.org/multipage/server-sent-events.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Server-sent events",
+      "url": "https://en.wikipedia.org/wiki/Server-sent_events",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

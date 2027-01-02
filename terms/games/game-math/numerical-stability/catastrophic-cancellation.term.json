@@ -1,0 +1,44 @@
+{
+  "term": "Catastrophic cancellation",
+  "aka": ["Loss of significance"],
+  "meaning": "A computer subtracts two almost equal numbers, the matching digits vanish, and what remains is mostly earlier rounding error, so the result is badly wrong.",
+  "definition": "Severe loss of relative precision from subtracting nearly equal numbers that already carry rounding error.",
+  "phrases": [
+    "subtracting two nearly equal decimals gives a wildly wrong answer",
+    "fix a formula that loses its correct digits when values are close",
+    "quadratic formula in my code returns a wrong small root",
+    "my formula is fine on paper but gives garbage when both values are nearly the same",
+    "like weighing a truck with and without the driver to learn the driver's weight",
+    "i took 1.0000001 minus 1 and most of the digits were junk",
+    "close numbers minus, garbage digits",
+    "surveyor, i take one long distance from another and the tiny rest is nonsense"
+  ],
+  "examples": [
+    {
+      "work": "What Every Computer Scientist Should Know About Floating-Point Arithmetic",
+      "kind": "paper",
+      "year": 1991,
+      "how": "David Goldberg explains the problem and how to rearrange formulas."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Every Computer Scientist Should Know About Floating-Point Arithmetic",
+      "url": "https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Catastrophic cancellation",
+      "url": "https://en.wikipedia.org/wiki/Catastrophic_cancellation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Comparing Floating Point Numbers, 2012 Edition",
+      "url": "https://randomascii.wordpress.com/2012/02/25/comparing-floating-point-numbers-2012-edition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

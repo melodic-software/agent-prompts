@@ -1,0 +1,44 @@
+{
+  "term": "Token introspection",
+  "aka": ["OAuth token introspection"],
+  "meaning": "A service that receives a digital pass asks the issuer whether it is still valid, whose it is and what it allows.",
+  "definition": "OAuth endpoint query asking whether a token is active and what metadata it carries.",
+  "phrases": [
+    "Ask the login server whether this pass is still valid",
+    "The pass is a random string, how do I learn who it belongs to?",
+    "Cancelled passes must stop working immediately in all our services",
+    "can't read anything inside the pass we receive, who do we ask about it",
+    "like the shop ringing the bank to ask if this card is good",
+    "i post the token to the login server and it answers active: true",
+    "ask issuer if token still active",
+    "teacher phones home to ask if this sick note is real and still counts"
+  ],
+  "examples": [
+    {
+      "work": "OAuth 2.0 Token Introspection (RFC 7662)",
+      "kind": "standard",
+      "year": 2015,
+      "how": "Defines the request and its answer"
+    },
+    {
+      "work": "Keycloak",
+      "kind": "software",
+      "year": null,
+      "how": "Offers an address where services can check tokens"
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 7662: OAuth 2.0 Token Introspection",
+      "url": "https://www.rfc-editor.org/rfc/rfc7662",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OAuth 2.0 Token Introspection",
+      "url": "https://oauth.net/2/token-introspection/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

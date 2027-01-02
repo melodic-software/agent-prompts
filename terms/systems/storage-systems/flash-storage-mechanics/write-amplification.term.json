@@ -1,0 +1,50 @@
+{
+  "term": "Write amplification",
+  "aka": ["write amplification factor", "WAF"],
+  "meaning": "Saving a little data makes the storage do far more saving inside, because it must also move or rewrite other data around it.",
+  "definition": "Ratio of bytes physically written to storage to bytes the host or application wrote.",
+  "phrases": [
+    "I saved 10 GB but the drive counted 40 GB",
+    "small database updates cause huge disk traffic",
+    "reduce the extra internal copying that wears out my drive",
+    "app saves a few MB per hour, yet the flash wears as if it were hundreds",
+    "reason people tune RocksDB compaction, the same bytes get saved again and again",
+    "task manager says 1 GB saved, the drive's own counter went up by 5",
+    "extra internal copies per saved byte",
+    "for each letter I post the office recopies five others, same inside my drive"
+  ],
+  "examples": [
+    {
+      "work": "WiscKey: Separating Keys from Values in SSD-Conscious Storage",
+      "kind": "paper",
+      "year": 2016,
+      "how": "Separates keys from values to reduce repeated rewriting."
+    },
+    {
+      "work": "RocksDB",
+      "kind": "software",
+      "year": null,
+      "how": "Its tuning trades extra writes against extra reads and space."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache Cassandra documentation: Storage Engine",
+      "url": "https://cassandra.apache.org/doc/latest/cassandra/architecture/storage-engine.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Write amplification",
+      "url": "https://en.wikipedia.org/wiki/Write_amplification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RocksDB Tuning Guide",
+      "url": "https://github.com/facebook/rocksdb/wiki/RocksDB-Tuning-Guide",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "ANSI escape code",
+  "aka": ["ANSI escape sequence"],
+  "meaning": "Invisible signals mixed into printed text that tell the command window to change color, make letters bold or move the cursor.",
+  "definition": "Sequence beginning with the escape character that a terminal obeys instead of printing.",
+  "phrases": [
+    "my saved log is full of junk like [31m and [0m",
+    "how do I make my program print red text in the command window",
+    "weird bracket codes around words when I open build output in Notepad",
+    "my progress bar prints a new line each time, i want it to redraw in place",
+    "htop has green and red bars in a plain text window, how is that done",
+    "i see a left arrow, a bracket and 32m before every word",
+    "secret codes for colored console text",
+    "typewriter person, is there an invisible key that says now write in red ink"
+  ],
+  "examples": [
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Colors added and removed lines when it shows changes in a terminal."
+    },
+    {
+      "work": "Vim",
+      "kind": "software",
+      "year": null,
+      "how": "Uses such codes to draw its full-screen view in the terminal."
+    }
+  ],
+  "sources": [
+    {
+      "title": "git-config documentation",
+      "url": "https://git-scm.com/docs/git-config",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NO_COLOR",
+      "url": "https://no-color.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ANSI escape code",
+      "url": "https://en.wikipedia.org/wiki/ANSI_escape_code",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

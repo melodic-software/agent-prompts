@@ -1,0 +1,44 @@
+{
+  "term": "CRL",
+  "aka": ["Certificate revocation list"],
+  "meaning": "An issuer regularly publishes a signed file naming all its identity documents that were canceled early, and programs download it to check.",
+  "definition": "Signed, periodically published list of serial numbers of certificates revoked before expiry.",
+  "phrases": [
+    "download a file with the serial numbers of all canceled certificates",
+    "company login breaks because the published file of canceled certificates is out of date",
+    "certificate contains a download address for a file of canceled ones, what is that",
+    "employee lost his smart card, which file tells every computer that its number is blocked",
+    "like the printed booklets of stolen credit card numbers that shops used to look through",
+    "i opened a file from the certificate office and it is just serial numbers with dates",
+    "blocked certificates serial numbers file",
+    "bouncer with a printed sheet of banned passes, and a new sheet comes every week"
+  ],
+  "examples": [
+    {
+      "work": "RFC 5280",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Defines the format of these lists for the internet."
+    },
+    {
+      "work": "Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "Uses CRLite, a compressed form of many such lists."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 5280: Internet X.509 Public Key Infrastructure Certificate and CRL Profile",
+      "url": "https://www.rfc-editor.org/rfc/rfc5280",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Certificate revocation list",
+      "url": "https://en.wikipedia.org/wiki/Certificate_revocation_list",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

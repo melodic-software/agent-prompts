@@ -1,0 +1,44 @@
+{
+  "term": "Free theorem",
+  "aka": ["Theorems for free"],
+  "meaning": "Just from the general shape of a function that works for any kind of value, without seeing its code, I know a law that it must obey.",
+  "definition": "Property every function of a polymorphic type satisfies, derived from that type through parametricity.",
+  "phrases": [
+    "what can I know about a generic function without reading its code",
+    "prove that mapping before or after reversing a list gives the same",
+    "Wadler's paper that gets laws from nothing but a type",
+    "i want a ready-made law for my generic function without writing a proof for it",
+    "the lambdabot in the haskell chat spits out an equation when i give it a type",
+    "i typed in only a type and the web page answered with a rule that must hold",
+    "law you get from type alone",
+    "a shuffler can't print new cards, so painting before or after shuffling gives the same"
+  ],
+  "examples": [
+    {
+      "work": "Theorems for free!",
+      "kind": "paper",
+      "year": 1989,
+      "how": "Wadler derives laws for functions from their polymorphic types."
+    },
+    {
+      "work": "Types, Abstraction and Parametric Polymorphism",
+      "kind": "paper",
+      "year": 1983,
+      "how": "Reynolds proves the abstraction theorem that these laws rest on."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Parametricity, Philip Wadler",
+      "url": "https://homepages.inf.ed.ac.uk/wadler/topics/parametricity.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parametricity",
+      "url": "https://en.wikipedia.org/wiki/Parametricity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

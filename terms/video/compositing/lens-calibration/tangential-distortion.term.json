@@ -1,0 +1,38 @@
+{
+  "term": "Tangential distortion",
+  "aka": ["decentering distortion"],
+  "meaning": "A slight lopsided skew in a camera's picture, stronger on one side, because the glass elements sit a little off center or tilted to the image chip.",
+  "definition": "Lens distortion from decentered or tilted elements, shifting image points tangentially, unevenly across the frame.",
+  "phrases": [
+    "straight lines bend more on one side of the picture than the other",
+    "correct a camera whose glass sits slightly crooked over the chip",
+    "checkerboard camera measurement gives p1 and p2, what are they",
+    "my robot's camera still measures wrong on one side after i fixed the barrel bulge",
+    "opencv spits out k1 and k2 and then two more numbers for a crooked sensor",
+    "the photo of my graph paper looks a little squeezed toward the left, as if tilted",
+    "off-center glass skews photo",
+    "i'm an optician, somebody put this camera's glass into the frame slightly wonky"
+  ],
+  "examples": [
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "Camera calibration estimates it with two coefficients named p1 and p2."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Camera Calibration, OpenCV documentation",
+      "url": "https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distortion (optics), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Distortion_(optics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

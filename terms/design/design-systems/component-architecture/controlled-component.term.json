@@ -1,0 +1,44 @@
+{
+  "term": "Controlled component",
+  "aka": ["controlled"],
+  "meaning": "A text box or switch that does not remember its own value: the surrounding code tells it what to show and must update it after every keystroke.",
+  "definition": "Component whose value is driven by parent props and which reports changes through callbacks.",
+  "phrases": [
+    "I type in my React field but the letters do not appear",
+    "the surrounding code should decide what a text box shows at any moment",
+    "keep a form field and my stored data always the same",
+    "i want to force capitals while someone types in my react field",
+    "react's console warning about a value without an onchange handler",
+    "every letter i type goes to usestate first and then comes back into the box",
+    "react input value from state",
+    "like a puppet: the text box shows only what the hand above tells it"
+  ],
+  "examples": [
+    {
+      "work": "Radix Primitives",
+      "kind": "software",
+      "year": null,
+      "how": "Parts can keep their own state or take it from the parent."
+    },
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "Form fields can take their value from the surrounding code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sharing State Between Components - React",
+      "url": "https://react.dev/learn/sharing-state-between-components",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forms – React (legacy docs)",
+      "url": "https://legacy.reactjs.org/docs/forms.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

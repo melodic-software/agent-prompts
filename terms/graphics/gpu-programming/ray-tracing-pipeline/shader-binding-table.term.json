@@ -1,0 +1,38 @@
+{
+  "term": "Shader binding table",
+  "aka": ["SBT", "shader table"],
+  "meaning": "A whole list in graphics memory that tells traced light which program to run, and with which material data, for whichever object it just hit.",
+  "definition": "Table of shader records that selects which shaders and data each traced ray and hit object use.",
+  "phrases": [
+    "traced objects show the wrong material after I add a second mesh",
+    "connect each object to its own hit program",
+    "how does Vulkan know which hit code belongs to which object",
+    "my rays find object five, but the card runs the code for object two",
+    "will usher's blog compares it for directx, vulkan and optix, with strides and offsets",
+    "i lay out rows of handles and bytes by hand, and one wrong offset breaks it all",
+    "ray hit program list with materials",
+    "telephone switchboard: object rings, the board knows which office picks up and with which file"
+  ],
+  "examples": [
+    {
+      "work": "DirectX Raytracing",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Calls it a shader table and defines how hits index it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vulkan Specification: Ray Tracing",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The RTX Shader Binding Table Three Ways",
+      "url": "https://www.willusher.io/graphics/2019/11/20/the-sbt-three-ways/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

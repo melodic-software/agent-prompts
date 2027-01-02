@@ -1,0 +1,44 @@
+{
+  "term": "Parallel file system",
+  "aka": [],
+  "meaning": "Storage for supercomputers that cuts each file over many servers, so thousands of machines can read and write the same file at the same time at huge speed.",
+  "definition": "Clustered file system that stripes files across many storage servers for concurrent high-throughput access.",
+  "phrases": [
+    "thousands of cluster nodes must write one big file together",
+    "shared storage is too slow for our simulation on many machines",
+    "what storage does a supercomputer use for its scratch folder",
+    "weather model on 2,000 nodes waits forever while everyone saves results to one server",
+    "Lustre and GPFS, what are they both an example of",
+    "my file lies in strips on forty servers and all of them send at once",
+    "supercomputer shared storage, striped files",
+    "new in the lab: why can all computers in the hall write into my one file together"
+  ],
+  "examples": [
+    {
+      "work": "IBM Storage Scale",
+      "kind": "software",
+      "year": null,
+      "how": "Formerly GPFS; many nodes access the same files at once."
+    },
+    {
+      "work": "Lustre",
+      "kind": "software",
+      "year": null,
+      "how": "Widely used on supercomputers, with files striped over many servers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/sk-sk/azure/remote-rendering/overview/features/pbr-materials",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parallel file system (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Parallel_file_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

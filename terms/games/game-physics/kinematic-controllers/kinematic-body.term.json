@@ -1,0 +1,50 @@
+{
+  "term": "Kinematic body",
+  "aka": ["kinematic rigid body"],
+  "meaning": "An object that moves only as the program tells it and shoves others aside, while nothing in the world can push it back, such as an elevator lifting crates.",
+  "definition": "Rigid body moved by code or animation that pushes dynamic bodies but ignores forces and collisions.",
+  "phrases": [
+    "moving elevator that pushes crates but never gets pushed itself",
+    "stop objects from knocking my scripted door off its path",
+    "platform in a platformer carries boxes along a fixed route",
+    "the crowd bumps my sliding door off course, it must ignore them yet still shove them",
+    "platforms in super mario that carry you along and never give way when you land",
+    "it follows my path no matter what hits it, the others have to make room",
+    "scripted mover pushes, never pushed",
+    "like an escalator: it takes people along and nobody can hold it up"
+  ],
+  "examples": [
+    {
+      "work": "Box2D",
+      "kind": "software",
+      "year": null,
+      "how": "One of its three body types."
+    },
+    {
+      "work": "PhysX",
+      "kind": "software",
+      "year": null,
+      "how": "Actors can be flagged this way and moved by targets."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "A rigid body can be switched to this mode."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rapier: Character controller",
+      "url": "https://rapier.rs/docs/user_guides/javascript/character_controller",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

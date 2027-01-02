@@ -1,0 +1,38 @@
+{
+  "term": "Data suppression",
+  "aka": ["Suppression"],
+  "meaning": "Leaving out the rare values or whole rows in a published table that would give a particular person away.",
+  "definition": "Disclosure control technique withholding identifying values, records or table cells.",
+  "phrases": [
+    "blank out small numbers in a table so nobody is recognized",
+    "statistics table shows a symbol instead of a very small count",
+    "remove the one unusual person from a file before publishing",
+    "only one dentist lives in the village, her income must not show",
+    "american business statistics where a letter d stands in place of the number",
+    "some cells of the printed table are simply empty and a footnote says why",
+    "leave out rare cells in statistics",
+    "only one pupil failed, so i drop that line from the printed list"
+  ],
+  "examples": [
+    {
+      "work": "Achieving k-Anonymity Privacy Protection Using Generalization and Suppression",
+      "kind": "paper",
+      "year": 2002,
+      "how": "Latanya Sweeney combines both techniques to protect published records."
+    }
+  ],
+  "sources": [
+    {
+      "title": "De-Identification of Personal Information",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "k-anonymity",
+      "url": "https://en.wikipedia.org/wiki/K-anonymity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

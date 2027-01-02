@@ -1,0 +1,44 @@
+{
+  "term": "Recent review score",
+  "aka": [],
+  "meaning": "On a game's shop page, a separate rating that counts only what buyers wrote in the past few weeks, so it shows whether their mood has just changed.",
+  "definition": "Steam review summary showing the share of positive user reviews from the last 30 days.",
+  "phrases": [
+    "game has a good rating but buyers from this month are angry",
+    "check whether players like the game since the last update",
+    "the 30-day rating line on a Steam game page",
+    "was great two years ago, did the latest patch ruin it, what do buyers say",
+    "helldivers 2 after the psn account trouble, suddenly all new buyers gave thumbs down",
+    "one line says mostly negative, the other very positive, which is about this month",
+    "last 30 days buyer ratings",
+    "do people still like the game this month or are they cross now"
+  ],
+  "examples": [
+    {
+      "work": "Helldivers 2",
+      "kind": "game",
+      "year": 2024,
+      "how": "It fell sharply on Steam when players protested against a required account."
+    },
+    {
+      "work": "Steam",
+      "kind": "software",
+      "year": null,
+      "how": "Store pages can show a label for the last 30 days."
+    }
+  ],
+  "sources": [
+    {
+      "title": "store.steampowered.com",
+      "url": "https://store.steampowered.com/app/2178380",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GeoGuessr - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GeoGuessr",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

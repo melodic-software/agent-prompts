@@ -1,0 +1,56 @@
+{
+  "term": "Control-flow graph",
+  "aka": ["CFG"],
+  "meaning": "A map of all the routes that execution can take through a function: boxes of straight-line code, joined by arrows for every branch and loop.",
+  "definition": "Directed graph whose nodes are basic blocks and whose edges are possible transfers of control.",
+  "phrases": [
+    "draw all possible paths through a function as boxes and arrows",
+    "see where a loop jumps back and where an if splits",
+    "disassembler view with boxes linked by red and green arrows",
+    "i need a map of every way through this messy function with its ifs",
+    "flowcharts from school, but made automatically from my code",
+    "an arrow goes from the bottom box back up to the top, that's my while",
+    "function branches and loops diagram",
+    "subway map of a program, with stations and lines"
+  ],
+  "examples": [
+    {
+      "work": "Control Flow Analysis",
+      "kind": "paper",
+      "year": 1970,
+      "how": "Frances Allen's paper made the graph a basis for optimization."
+    },
+    {
+      "work": "Ghidra",
+      "kind": "software",
+      "year": null,
+      "how": "Draws the graph of a function in a decompiled program."
+    },
+    {
+      "work": "IDA Pro",
+      "kind": "software",
+      "year": null,
+      "how": "Its graph view shows a function as connected blocks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SPIR-V Specification",
+      "url": "https://registry.khronos.org/SPIR-V/specs/unified1/SPIRV.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Control-flow graph",
+      "url": "https://en.wikipedia.org/wiki/Control-flow_graph",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

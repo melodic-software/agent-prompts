@@ -1,0 +1,50 @@
+{
+  "term": "Content cadence",
+  "aka": ["release cadence", "update cadence"],
+  "meaning": "How often a running game gets new things to do, for example something small every two weeks and something big every three months.",
+  "definition": "Regular rhythm at which a live-service game releases new content.",
+  "phrases": [
+    "how often should we add new stuff so players do not leave",
+    "players complain that months pass without anything new to do",
+    "new characters arrive every few weeks like clockwork in Genshin Impact",
+    "players run out of things to do before our next addition comes",
+    "honkai star rail has something new about every six weeks, how do they plan that rhythm",
+    "every second thursday a new quest, and a big one each spring",
+    "rhythm of new levels and quests",
+    "baker wondering how often a game should put a fresh cake in the window"
+  ],
+  "examples": [
+    {
+      "work": "Genshin Impact",
+      "kind": "game",
+      "year": 2020,
+      "how": "New versions with characters, events and quests usually follow about every six weeks."
+    },
+    {
+      "work": "Fortnite",
+      "kind": "game",
+      "year": 2017,
+      "how": "Seasons regularly replace rewards and change the map or the items."
+    },
+    {
+      "work": "Path of Exile",
+      "kind": "game",
+      "year": 2013,
+      "how": "New challenge leagues restart the game's economy several times a year."
+    }
+  ],
+  "sources": [
+    {
+      "title": "create.roblox.com",
+      "url": "https://create.roblox.com/docs/en-us/production/game-design/liveops-essentials.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/blog/hologryph-sand-raiders-of-sophie",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

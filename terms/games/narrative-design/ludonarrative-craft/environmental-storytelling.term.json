@@ -1,0 +1,63 @@
+{
+  "term": "Environmental storytelling",
+  "aka": ["environmental narrative"],
+  "meaning": "Nobody explains anything, but the overturned chairs, the barricaded door and the two skeletons holding hands let you understand what happened in this room.",
+  "definition": "Narrative conveyed through space: layout, props, damage and traces from which players infer events.",
+  "phrases": [
+    "room where objects and traces show what happened, without any words",
+    "how to tell a story with props and places instead of talk",
+    "skeletons posed in a way that hints at their last moments",
+    "players skip all my text, can the rooms do the talking instead",
+    "portal, the scribbles behind the wall panels where somebody had been hiding",
+    "there's a child's bed, scratches on the inside of the door and one shoe",
+    "room shows what happened silently",
+    "i dress shop windows, how do i show with a kitchen that the family fled"
+  ],
+  "examples": [
+    {
+      "work": "Gone Home",
+      "kind": "game",
+      "year": 2013,
+      "how": "Rooms and belongings reveal a family's life"
+    },
+    {
+      "work": "The Last of Us",
+      "kind": "game",
+      "year": 2013,
+      "how": "Abandoned homes show how their residents lived and fled"
+    },
+    {
+      "work": "Portal",
+      "kind": "game",
+      "year": 2007,
+      "how": "Hidden dens with wall scribbles hint at an earlier survivor"
+    },
+    {
+      "work": "Half-Life 2",
+      "kind": "game",
+      "year": 2004,
+      "how": "Ruined towns and checkpoints show life under occupation"
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2004.01768",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Environmental storytelling - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Environmental_storytelling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/navigating-the-maze-using-environmental-narratives",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

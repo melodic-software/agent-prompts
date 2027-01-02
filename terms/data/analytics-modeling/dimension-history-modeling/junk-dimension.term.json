@@ -1,0 +1,38 @@
+{
+  "term": "Junk dimension",
+  "aka": ["Transaction profile dimension"],
+  "meaning": "My sales table has a dozen little yes-or-no and status columns, like gift wrap or payment type. I want them gathered in one small side table.",
+  "definition": "Dimension combining unrelated low-cardinality flags and indicators, one row per occurring combination.",
+  "phrases": [
+    "too many small flag columns clutter the sales table",
+    "put gift, express and payment type together in one small table",
+    "what to do with leftover order codes that fit nowhere",
+    "i don't want ten mini tables just for yes and no columns",
+    "monica's closet in friends for all the odd little things, but in my order table",
+    "i see columns like is_gift, is_express, paid_cash, each with only two values",
+    "combine small yes no columns",
+    "kitchen drawer with batteries, string and candles, because a drawer each would be silly"
+  ],
+  "examples": [
+    {
+      "work": "The Data Warehouse Toolkit",
+      "kind": "book",
+      "year": 1996,
+      "how": "Recommends it for leftover flags and indicators."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dimension (data warehouse) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dimension_(data_warehouse)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Junk Dimensions – Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/junk-dimension/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

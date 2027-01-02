@@ -1,0 +1,38 @@
+{
+  "term": "s-maxage",
+  "aka": ["Cache-Control: s-maxage"],
+  "meaning": "A website wants the in-between servers that serve everybody to keep a page for an hour, while each visitor's own browser follows a different, shorter time limit.",
+  "definition": "Cache-Control response directive setting freshness lifetime for shared caches only, overriding max-age there.",
+  "phrases": [
+    "delivery network should keep pages longer than visitors' browsers do",
+    "set a separate storage time only for servers shared by many users",
+    "after our fix, browsers update soon but the delivery network keeps files longer",
+    "i can clear the cdn myself, so it may store for a week but browsers only a minute",
+    "vercel wants this number next to stale-while-revalidate in my api response",
+    "two numbers in the header, 60 and then 3600 with an extra letter in front",
+    "cdn seconds separate from browser seconds",
+    "the shop may keep the cheese for a week, you at home only for a day"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9111: HTTP Caching",
+      "kind": "standard",
+      "year": 2022,
+      "how": "Defines the directive for shared caches."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9111: HTTP Caching",
+      "url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache-Control header (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Undo/redo",
+  "aka": [],
+  "meaning": "Two paired commands let you step backward through your latest changes and forward again, so you can switch between before and after as often as you like.",
+  "definition": "Paired commands that step backward and forward through action history: undo reverses, redo reapplies.",
+  "phrases": [
+    "the two curved arrows for stepping back and forward through changes",
+    "went back too many steps and want to go forward again",
+    "compare before and after an edit with Ctrl+Z and Ctrl+Y",
+    "i want to show my client old and new by hopping between them",
+    "sims 4 house building has a pair of arrows, one takes back, one brings it again",
+    "i went too far back and the other arrow brought it all again",
+    "take back and put back buttons",
+    "like walking down the stairs and up again through my own work"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Paired commands step backward and forward through edits."
+    },
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "Paired commands reverse edits and apply them again."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ribbons, Windows design guidelines",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/uxguide/cmd-ribbons",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Undo, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Undo",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

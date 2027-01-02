@@ -1,0 +1,38 @@
+{
+  "term": "vDSO",
+  "aka": ["Virtual dynamic shared object"],
+  "meaning": "A little piece of the operating system's core placed inside every program, so that frequent questions such as the current time are answered without a costly switch.",
+  "definition": "Small shared library the kernel maps into every process to serve some calls without kernel entry.",
+  "phrases": [
+    "reading the clock is fast and never shows up in strace",
+    "get the current time millions of times a second without kernel overhead",
+    "library list of my program shows an entry with no file on disk",
+    "why is gettimeofday so cheap on my machine and so slow on the cloud one",
+    "linux-gate.so.1 in the library list on my old 32 bit debian",
+    "every process has a small piece of memory near the stack that i never loaded",
+    "kernel code mapped into every process",
+    "they hung a clock in the waiting room so nobody has to knock and ask"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Maps it into programs, mainly for fast clock reading."
+    }
+  ],
+  "sources": [
+    {
+      "title": "vdso(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/vdso.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "vDSO (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/VDSO",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

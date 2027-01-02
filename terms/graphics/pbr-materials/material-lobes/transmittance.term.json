@@ -1,0 +1,38 @@
+{
+  "term": "Transmittance",
+  "aka": [],
+  "meaning": "The measured share of light that makes it through something, such as a filter, tinted glass or fog, compared with the light that arrived.",
+  "definition": "Fraction of incident light that passes through a medium, from 0 to 1.",
+  "phrases": [
+    "number for how much light gets through tinted glass",
+    "what percentage of light is left after passing through thick fog",
+    "sunglasses that let only a tenth of the light in",
+    "police said my car windows are too dark, what number do they measure",
+    "gray nd8 filter for my camera lets in an eighth, what is that fraction called",
+    "i hold a meter behind the glass and get 60 out of 100",
+    "light left after filter percent",
+    "how much sun still reaches my tomatoes through this greenhouse plastic, as a figure"
+  ],
+  "examples": [
+    {
+      "work": "Physically Based Rendering: From Theory to Implementation",
+      "kind": "book",
+      "year": 2004,
+      "how": "Textbook that uses it to calculate light in fog and smoke"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Transmittance - Physically Based Rendering",
+      "url": "https://pbr-book.org/4ed/Volume_Scattering/Transmittance",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transmittance - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Transmittance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

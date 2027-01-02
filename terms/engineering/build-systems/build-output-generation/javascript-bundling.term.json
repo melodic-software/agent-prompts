@@ -1,0 +1,50 @@
+{
+  "term": "JavaScript bundling",
+  "aka": ["module bundling", "bundling"],
+  "meaning": "A website's code is written in hundreds of small script files. Before publishing, a tool follows which file uses which and packs them into a few for the browser.",
+  "definition": "Combining JavaScript modules and their dependencies into a few files that browsers load efficiently.",
+  "phrases": [
+    "My web page loads hundreds of tiny script files and starts slowly",
+    "Combine all my script files and npm packages into one file for the browser",
+    "What webpack does to my code before the site goes online",
+    "import of lodash fails in the browser, something must pack it in first",
+    "what do esbuild, rollup and parcel have in common",
+    "i have forty script tags in my html, can that be one",
+    "many js files into one",
+    "put a hundred loose spoons in one box before carrying them, for website code"
+  ],
+  "examples": [
+    {
+      "work": "esbuild",
+      "kind": "software",
+      "year": null,
+      "how": "Bundles JavaScript and TypeScript, and is known for its speed."
+    },
+    {
+      "work": "Rollup",
+      "kind": "software",
+      "year": null,
+      "how": "Combines JavaScript modules into compact bundles, often for libraries."
+    },
+    {
+      "work": "webpack",
+      "kind": "software",
+      "year": null,
+      "how": "Follows imports from an entry file and writes bundles for the browser."
+    }
+  ],
+  "sources": [
+    {
+      "title": "esbuild: API",
+      "url": "https://esbuild.github.io/api/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why Vite",
+      "url": "https://vite.dev/guide/why.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

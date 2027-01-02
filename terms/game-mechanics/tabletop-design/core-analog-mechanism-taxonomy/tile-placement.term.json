@@ -1,0 +1,57 @@
+{
+  "term": "Tile placement",
+  "aka": ["Tile laying"],
+  "meaning": "Players take turns adding square or shaped pieces next to those already on the table, so a landscape or pattern grows, and good fits score.",
+  "definition": "Mechanism of laying tiles adjacent to others to build a map or pattern for effects.",
+  "phrases": [
+    "we built the map ourselves, one cardboard square at a time",
+    "I want a game where fitting pieces together scores points",
+    "adding roads, cities and fields in Carcassonne",
+    "bored of fixed boards, want one that we make while playing",
+    "kingdomino, putting wheat next to wheat so my little land scores more",
+    "i draw a square, turn it around and see where its road fits",
+    "lay land squares beside each other",
+    "like doing a jigsaw together, but every piece you fit gets you points"
+  ],
+  "examples": [
+    {
+      "work": "Dorfromantik",
+      "kind": "game",
+      "year": 2021,
+      "how": "Hexagonal landscape pieces are laid to match forests, fields and rivers."
+    },
+    {
+      "work": "Azul",
+      "kind": "game",
+      "year": 2017,
+      "how": "Players arrange colored tiles on a wall pattern for points."
+    },
+    {
+      "work": "Kingdomino",
+      "kind": "game",
+      "year": 2016,
+      "how": "Domino-like landscape pieces form each player's small kingdom."
+    },
+    {
+      "work": "Carcassonne",
+      "kind": "game",
+      "year": 2000,
+      "how": "Square pieces form roads, cities and fields with matching edges."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Game mechanics",
+      "url": "https://en.wikipedia.org/wiki/Game_mechanics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://wikipedia.com/wiki/Gamemode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

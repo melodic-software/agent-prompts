@@ -1,0 +1,56 @@
+{
+  "term": "Rollback netcode",
+  "aka": ["rollback"],
+  "meaning": "In online fighting games, your moves come out at once: the game guesses what the distant opponent does and, if wrong, rewinds a few frames and replays them correctly.",
+  "definition": "Netcode that predicts missing remote inputs, then rolls back and re-simulates frames after a misprediction.",
+  "phrases": [
+    "online fight feels instant but the opponent sometimes jumps a few frames",
+    "hide connection delay in a fighting game without slowing my buttons",
+    "why do fans demand this kind of online play in fighting games",
+    "i want to fight my friend overseas without my combos feeling sluggish",
+    "guilty gear strive, playing someone in japan feels as if he sits next to me",
+    "his kick is suddenly already half out and the hit before it un-happens",
+    "guess opponent then fix past frames",
+    "interpreter guesses the end of the sentence and quickly corrects himself, but in a boxing game"
+  ],
+  "examples": [
+    {
+      "work": "Street Fighter 6",
+      "kind": "game",
+      "year": 2023,
+      "how": "Online fights predict the opponent's inputs and correct wrong guesses."
+    },
+    {
+      "work": "Guilty Gear Strive",
+      "kind": "game",
+      "year": 2021,
+      "how": "Its quick online fights were a much-praised feature at release."
+    },
+    {
+      "work": "Skullgirls",
+      "kind": "game",
+      "year": 2012,
+      "how": "The fighting game used the GGPO library for its online fights."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Netcode - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Netcode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Explaining fighting game netcode (Infil)",
+      "url": "https://words.infil.net/w02-netcode.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GGPO - Rollback Networking SDK",
+      "url": "https://github.com/pond3r/ggpo",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

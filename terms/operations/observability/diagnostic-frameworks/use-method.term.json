@@ -1,0 +1,44 @@
+{
+  "term": "USE method",
+  "aka": [],
+  "meaning": "A checklist for finding why a computer is slow: for every part, such as processor, memory and disk, check how busy it is, what is waiting, and failures.",
+  "definition": "Performance analysis method checking utilization, saturation and errors for every resource.",
+  "phrases": [
+    "server is slow, what should I check first",
+    "checklist to find the bottleneck in a machine",
+    "go through processor, memory, disk and network one by one",
+    "database machine crawls and i keep guessing instead of checking in a fixed order",
+    "brendan gregg's page with a linux table of commands for every part of the machine",
+    "i write down for each component: how loaded, how long the line, any faults",
+    "utilization saturation errors per hardware part",
+    "car mechanic goes part by part: overloaded, jammed or broken? now the same for a server"
+  ],
+  "examples": [
+    {
+      "work": "Systems Performance: Enterprise and the Cloud",
+      "kind": "book",
+      "year": 2013,
+      "how": "Brendan Gregg explains the method among other ways to analyze performance."
+    },
+    {
+      "work": "Thinking Methodically about Performance",
+      "kind": "paper",
+      "year": 2012,
+      "how": "Brendan Gregg presents the method in ACM Queue."
+    }
+  ],
+  "sources": [
+    {
+      "title": "grafana.com",
+      "url": "https://grafana.com/blog/the-red-method-how-to-instrument-your-services/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The USE Method - Brendan Gregg",
+      "url": "https://www.brendangregg.com/usemethod.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

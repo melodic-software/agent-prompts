@@ -1,0 +1,44 @@
+{
+  "term": "UX designer",
+  "aka": ["user experience designer"],
+  "meaning": "The person who studies how easily people understand and use a game or app, and removes confusing steps, wherever they get lost, annoyed or give up.",
+  "definition": "Designer of how users learn, understand and use a product, validated through user research.",
+  "phrases": [
+    "who makes a game easy to understand for new players",
+    "people give up during our first minutes because they feel lost",
+    "I needed six clicks to equip a sword, who should fix that",
+    "testers can't find the save function although it is right there in front of them",
+    "the psychologist who helped make fortnite easier to understand, what is her kind of job",
+    "i watch where people tap wrong and then take away the step that confused them",
+    "makes apps easy, removes annoying steps",
+    "electrician who puts the light switch where your hand looks for it, but for apps"
+  ],
+  "examples": [
+    {
+      "work": "The Gamer's Brain",
+      "kind": "book",
+      "year": 2017,
+      "how": "Celia Hodent explains how psychology helps make games easier to use."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2101.06220",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User experience design",
+      "url": "https://en.wikipedia.org/wiki/User_experience_designer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Maintaining Design Systems - Atomic Design, chapter 5",
+      "url": "https://atomicdesign.bradfrost.com/chapter-5/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

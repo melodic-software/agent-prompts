@@ -1,0 +1,56 @@
+{
+  "term": "Address space layout randomization",
+  "aka": ["ASLR"],
+  "meaning": "Each time a program starts, its parts are placed at unpredictable spots in the computer's memory, so an intruder cannot know in advance where to aim.",
+  "definition": "Operating system exploit mitigation that randomizes where code, libraries, stack and heap load in memory.",
+  "phrases": [
+    "why does my program's memory start at a different location on every run",
+    "stop attackers from guessing where code sits in memory",
+    "debugger shows different numbers for the same function after every restart",
+    "an exploit should not work everywhere just because it knows one memory address",
+    "windows vista brought something that shuffles where system files get loaded",
+    "i print a pointer and get another number each time i start it",
+    "shuffle memory positions against exploits",
+    "like moving the furniture every night so a burglar in the dark bumps into it"
+  ],
+  "examples": [
+    {
+      "work": "On the Effectiveness of Address-Space Randomization",
+      "kind": "paper",
+      "year": 2004,
+      "how": "Shows that too little randomness can be defeated by repeated guessing."
+    },
+    {
+      "work": "Android",
+      "kind": "software",
+      "year": null,
+      "how": "Loads apps and system libraries at randomized addresses."
+    },
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Randomizes where system libraries and supporting programs are loaded."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Static Analysis Results Interchange Format (SARIF) Version 2.1.0, OASIS",
+      "url": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CWE-120: Classic Buffer Overflow",
+      "url": "https://cwe.mitre.org/data/definitions/120.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Address space layout randomization, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Address_space_layout_randomization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

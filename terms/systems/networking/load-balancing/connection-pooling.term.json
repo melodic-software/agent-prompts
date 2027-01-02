@@ -1,0 +1,44 @@
+{
+  "term": "Connection pooling",
+  "aka": ["Connection pool", "Socket pool"],
+  "meaning": "Keeping a set of already open lines to the database or server ready, lending one out for each job and taking it back afterwards.",
+  "definition": "Reuse of a maintained set of open connections, borrowed per request and returned afterward.",
+  "phrases": [
+    "every request opens a new database session and that is slow",
+    "database complains about too many clients",
+    "keep a few lines open and share them between requests",
+    "logging in to the database takes longer than the query itself, every single time",
+    "pgbouncer in front of postgres, what is that trick called",
+    "i open and close the database in every function and it is slow",
+    "reuse open database connections",
+    "bowling alley shoes, borrow a pair, hand it back, next person gets it"
+  ],
+  "examples": [
+    {
+      "work": "HikariCP",
+      "kind": "software",
+      "year": null,
+      "how": "Lends database connections to Java applications."
+    },
+    {
+      "work": "PgBouncer",
+      "kind": "software",
+      "year": null,
+      "how": "Shares a small set of PostgreSQL connections among many clients."
+    }
+  ],
+  "sources": [
+    {
+      "title": "export.arxiv.org",
+      "url": "https://export.arxiv.org/pdf/2502.18240",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Connection pool",
+      "url": "https://en.wikipedia.org/wiki/Connection_pool",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

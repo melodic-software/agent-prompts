@@ -1,0 +1,44 @@
+{
+  "term": "Conditional average treatment effect",
+  "aka": ["CATE"],
+  "meaning": "The overall result of a treatment or offer is not enough; I want to know how much it helps, on average, people with a given age, history or other traits.",
+  "definition": "Expected difference between treated and untreated outcomes among units sharing given covariates.",
+  "phrases": [
+    "how much does the drug help people over sixty specifically",
+    "discount works on average, but for which customers",
+    "average result of our experiment hides differences between kinds of people",
+    "the job course raised wages a bit, but what did it do for single mothers",
+    "obama's 2012 campaign looked for the kind of voter whom a visit would actually sway",
+    "i compare treated and untreated only among women over 50 with diabetes",
+    "benefit size for given traits",
+    "farmer asking: does this fertilizer help on sandy soil as much as on clay"
+  ],
+  "examples": [
+    {
+      "work": "Metalearners for Estimating Heterogeneous Treatment Effects using Machine Learning",
+      "kind": "paper",
+      "year": 2017,
+      "how": "Compares ways to estimate it with ordinary prediction models."
+    },
+    {
+      "work": "EconML",
+      "kind": "software",
+      "year": null,
+      "how": "Estimates how treatment effects vary with the characteristics of people."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Meta-learners for Estimating Heterogeneous Treatment Effects using Machine Learning",
+      "url": "https://arxiv.org/abs/1706.03461",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Average treatment effect",
+      "url": "https://en.wikipedia.org/wiki/Average_treatment_effect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

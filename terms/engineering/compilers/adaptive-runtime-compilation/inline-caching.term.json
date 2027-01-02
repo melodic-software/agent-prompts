@@ -1,0 +1,56 @@
+{
+  "term": "Inline caching",
+  "aka": ["Inline cache", "IC"],
+  "meaning": "The spot in a script that looks up an object's property remembers where it was found last time, so the next similar object skips the slow search.",
+  "definition": "Dynamic-language optimization caching the result of a property or method lookup at its call site.",
+  "phrases": [
+    "same property read gets faster after the first few times",
+    "avoid searching for a method again at every single call",
+    "JavaScript slows down when one function receives many differently built objects",
+    "every obj.name in my interpreter goes through a hash table, how do i skip that",
+    "an old smalltalk trick so that sending a message doesn't search every time",
+    "the code notes at that very spot where it found the field before",
+    "remember last property lookup location",
+    "my keys are always in the bowl, so i check there first, scripts should do that too"
+  ],
+  "examples": [
+    {
+      "work": "Efficient Implementation of the Smalltalk-80 System",
+      "kind": "paper",
+      "year": 1984,
+      "how": "Deutsch and Schiffman introduce the technique for Smalltalk method lookups."
+    },
+    {
+      "work": "CPython",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps small caches beside bytecode instructions for attribute lookups."
+    },
+    {
+      "work": "V8",
+      "kind": "software",
+      "year": null,
+      "how": "Remembers object shapes at each property access in JavaScript code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fast properties in V8",
+      "url": "https://v8.dev/blog/fast-properties",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inline caching (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inline_caching",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What's up with monomorphism?",
+      "url": "https://mrale.ph/blog/2015/01/11/whats-up-with-monomorphism.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

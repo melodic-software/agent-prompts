@@ -1,0 +1,44 @@
+{
+  "term": "Kubernetes informer",
+  "aka": ["informer"],
+  "meaning": "A code helper that keeps an up-to-date local copy of the objects a platform manages and calls your function whenever one is added, changed or deleted.",
+  "definition": "Client library component that lists and watches objects, caches them and notifies event handlers.",
+  "phrases": [
+    "my controller keeps polling the API server, want to be notified instead",
+    "keep a local copy of all pods that updates itself",
+    "client-go code with AddFunc, UpdateFunc and DeleteFunc handlers",
+    "how do good controllers learn about new pods without asking the api server all the time",
+    "client-go has a factory that hands out listers and a cache",
+    "my go function gets called each time someone creates a deployment",
+    "watch plus cache, event callbacks",
+    "friend follows the news for me and rings when something about my street comes up"
+  ],
+  "examples": [
+    {
+      "work": "Programming Kubernetes",
+      "kind": "book",
+      "year": 2019,
+      "how": "Teaches how to build controllers on it."
+    },
+    {
+      "work": "client-go",
+      "kind": "software",
+      "year": null,
+      "how": "Provides the shared version that many Kubernetes controllers are built on."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cache package: client-go",
+      "url": "https://pkg.go.dev/k8s.io/client-go/tools/cache",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kubernetes API Concepts",
+      "url": "https://kubernetes.io/docs/reference/using-api/api-concepts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

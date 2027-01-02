@@ -1,0 +1,38 @@
+{
+  "term": "Timing adjustable",
+  "aka": ["WCAG 2.2.1"],
+  "meaning": "When a page gives people only a limited number of minutes, they can switch the limit off, lengthen it, or ask for more before it runs out.",
+  "definition": "WCAG Level A criterion requiring time limits to be adjustable, extendable or disableable, with exceptions.",
+  "phrases": [
+    "the page logged me out before I finished typing",
+    "let slow readers have more minutes before the form expires",
+    "buying concert tickets and the countdown ran out while I was reading",
+    "my mother reads slowly and the bank throws her out each time",
+    "in kahoot the clock runs out before my dyslexic pupil has read the question",
+    "it says you will be logged off in 60 seconds, where is the button for more",
+    "longer session before logout",
+    "a parking meter takes another coin, can a website do that for slow typers"
+  ],
+  "examples": [
+    {
+      "work": "WCAG 2.0",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Contains this rule at its most basic level."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Timing Adjustable, W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Information and communication technology: Revised 508 Standards",
+      "url": "https://www.access-board.gov/ict/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

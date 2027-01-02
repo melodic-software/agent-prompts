@@ -1,0 +1,50 @@
+{
+  "term": "Global navigation",
+  "aka": ["Site-wide navigation"],
+  "meaning": "The same bar with the main sections of the website appears on every page, so I can jump to any major area no matter where I am.",
+  "definition": "Persistent site-wide menu linking the top-level sections.",
+  "phrases": [
+    "same main menu at the top of every page",
+    "visitors deep in the site need a way to other main sections",
+    "news site header that lists World, Sport and Culture on every page",
+    "once people are inside the help section they can't get over to the shop",
+    "apple.com, the strip with mac, ipad, iphone stays on top wherever i go",
+    "whatever i click, the row with home, products, contact is still there",
+    "identical top bar everywhere, main sections",
+    "every hall in the station has the same signs to exit, platforms, toilets, website too please"
+  ],
+  "examples": [
+    {
+      "work": "Apple",
+      "kind": "website",
+      "year": null,
+      "how": "One bar with the product families sits atop the site's pages."
+    },
+    {
+      "work": "BBC",
+      "kind": "website",
+      "year": null,
+      "how": "A bar with the main sections runs across the top of the pages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "design.visa.com",
+      "url": "https://design.visa.com/components/breadcrumbs/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web navigation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Web_navigation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local Navigation Is a Valuable Orientation and Wayfinding Aid - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/local-navigation/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Opt-in consent",
+  "aka": ["opt-in"],
+  "meaning": "Nothing is collected or sent to you unless you actively say yes first, for example by ticking an empty box yourself.",
+  "definition": "Consent given only by clear affirmative action; silence or pre-ticked boxes do not count.",
+  "phrases": [
+    "the box should be empty until the user ticks it themselves",
+    "only send usage data if people say yes first",
+    "newsletter sign-up where doing nothing means no",
+    "we keep getting complaints that people never asked for our mailing",
+    "iphone apps must ask before following me across other apps, off unless i agree",
+    "i have to put the tick there myself or they send me nothing",
+    "no emails unless you say yes",
+    "like a school trip slip, no signature means you are not going"
+  ],
+  "examples": [
+    {
+      "work": "General Data Protection Regulation",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Requires a clear affirmative act where consent is the legal ground."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GDPR: Consent",
+      "url": "https://gdpr-info.eu/issues/consent/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Default effect - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Default_effect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

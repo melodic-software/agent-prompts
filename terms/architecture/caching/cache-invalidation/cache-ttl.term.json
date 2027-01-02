@@ -1,0 +1,44 @@
+{
+  "term": "Cache TTL",
+  "aka": ["TTL", "time to live"],
+  "meaning": "How long a saved copy may be used before it counts as too old and must be fetched again, for example five minutes.",
+  "definition": "Lifetime of a cache entry, after which it counts as expired.",
+  "phrases": [
+    "how long should a stored copy stay before it is fetched again",
+    "make stored weather data disappear by itself after ten minutes",
+    "moved my website, but some people still reach the old server for hours",
+    "weather widget shows this morning's temperature, when does it get a new one",
+    "godaddy asks for one hour or a number of seconds beside my dns record",
+    "redis counts down a number and at zero my entry is gone",
+    "seconds until stored value expires",
+    "how many days do leftovers stay good in the fridge, except it is data"
+  ],
+  "examples": [
+    {
+      "work": "RFC 1035: Domain Names",
+      "kind": "standard",
+      "year": 1987,
+      "how": "Gives each name record a time for which it may be cached."
+    },
+    {
+      "work": "Redis",
+      "kind": "software",
+      "year": null,
+      "how": "Keys can be given a time span after which they vanish."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prompt caching (Claude documentation)",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Time to live",
+      "url": "https://en.wikipedia.org/wiki/Time_to_live",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

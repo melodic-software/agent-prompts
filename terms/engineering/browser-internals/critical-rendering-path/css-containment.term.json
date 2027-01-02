@@ -1,0 +1,38 @@
+{
+  "term": "CSS containment",
+  "aka": ["Containment"],
+  "meaning": "Promising the browser that nothing inside one box affects the rest of the web page, so a change in there does not make it work out everything again.",
+  "definition": "CSS mechanism, set by the contain property, isolating an element's subtree from the rest of the document.",
+  "phrases": [
+    "changing one small widget makes the browser recalculate the whole page",
+    "tell the browser a box is independent from the rest of the page",
+    "long news feed gets slow whenever one card changes its content",
+    "stock ticker changes one number and the profiler shows work for four thousand elements",
+    "feed like reddit, one vote count changes and the browser works out everything again",
+    "i open one card and the fan goes on, though nothing else moves",
+    "isolate box from page css",
+    "ships have watertight rooms so one leak stays there, can website boxes have that"
+  ],
+  "examples": [
+    {
+      "work": "Visual Studio Code",
+      "kind": "software",
+      "year": null,
+      "how": "Its editor interface isolates parts of the layout to keep updates fast."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Containment Module Level 1",
+      "url": "https://www.w3.org/TR/css-contain-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using CSS containment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Using_CSS_containment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

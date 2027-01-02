@@ -1,0 +1,50 @@
+{
+  "term": "Interceptor",
+  "aka": [],
+  "meaning": "I register a function with the client, and it catches every outgoing call and returning answer, so I can add a login header or log errors in one place.",
+  "definition": "Hook registered with a client or server that inspects, modifies or short-circuits calls.",
+  "phrases": [
+    "add the same header to every axios call in one place",
+    "run my code before each call leaves and after each answer returns",
+    "log every gRPC call without touching the calls themselves",
+    "i keep pasting the same token line before every request my app sends",
+    "angular thing that sticks my login token on every http request",
+    "i added one function and now every call from my app shows up in the console",
+    "change outgoing client requests centrally",
+    "mail room that opens every letter going out and coming in, but for my app"
+  ],
+  "examples": [
+    {
+      "work": "Axios",
+      "kind": "software",
+      "year": null,
+      "how": "Functions can be registered for all requests and all responses"
+    },
+    {
+      "work": "gRPC",
+      "kind": "software",
+      "year": null,
+      "how": "Client and server calls can be wrapped for logging or authentication"
+    },
+    {
+      "work": "OkHttp",
+      "kind": "software",
+      "year": null,
+      "how": "Registered objects can observe, rewrite and repeat calls"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Interceptors, gRPC documentation",
+      "url": "https://grpc.io/docs/guides/interceptors/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interceptors, Axios documentation",
+      "url": "https://axios-http.com/docs/interceptors",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

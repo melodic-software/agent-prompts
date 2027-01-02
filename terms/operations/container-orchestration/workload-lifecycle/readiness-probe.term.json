@@ -1,0 +1,38 @@
+{
+  "term": "Readiness probe",
+  "aka": ["readiness check"],
+  "meaning": "The system regularly asks each copy of a program whether it can take visitors right now, and sends nobody to a copy that says no, without restarting it.",
+  "definition": "Container probe whose failure stops Service traffic to the pod without restarting it.",
+  "phrases": [
+    "Visitors get errors because traffic reaches copies that are still warming up",
+    "Only send people to a copy once it has loaded everything",
+    "Temporarily take an overloaded copy out of rotation without killing it",
+    "after a deploy people get 502 for half a minute until the cache is filled",
+    "kubectl get pods shows 0/1 running, so it is up but gets no traffic",
+    "my /ready page returns 503 and the pod drops out of the service, same pod stays up",
+    "traffic only when app says yes",
+    "taxi with its roof light off, engine is on but please don't wave me down"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Pods receive service traffic only while this check succeeds."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Liveness, Readiness, and Startup Probes",
+      "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sre.google",
+      "url": "https://sre.google/sre-book/testing-reliability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Client-side prediction",
+  "aka": ["client prediction"],
+  "meaning": "Your own character in an online game moves the instant you press a key, although the server has not answered yet.",
+  "definition": "Latency-hiding technique in which the client applies local input immediately, before the authoritative server confirms the result.",
+  "phrases": [
+    "make my character respond instantly in an online game despite ping",
+    "walking feels delayed because it waits for the server to answer",
+    "how do online shooters feel instant with a slow connection",
+    "don't make the player wait for the round trip before he sees his own step",
+    "quakeworld suddenly made running feel fine on a modem",
+    "i pull the network cable and can still walk for a moment before everything stops",
+    "own character moves before server confirms",
+    "waiter brings the bread before the kitchen has said yes, is that how games hide the wait"
+  ],
+  "examples": [
+    {
+      "work": "Overwatch",
+      "kind": "game",
+      "year": 2016,
+      "how": "Your own movement and abilities start before the server confirms them."
+    },
+    {
+      "work": "QuakeWorld",
+      "kind": "game",
+      "year": 1996,
+      "how": "It made your own movement immediate over slow dial-up connections."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Client-side prediction (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Client-side_prediction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Entity Interpolation (Gabriel Gambetta)",
+      "url": "https://www.gabrielgambetta.com/entity-interpolation.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "server authoritative logic to prevent cheating",
+      "url": "https://accelbyte.io/blog/server-authoritative-logic-to-prevent-cheating",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

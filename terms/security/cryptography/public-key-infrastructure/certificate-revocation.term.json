@@ -1,0 +1,44 @@
+{
+  "term": "Certificate revocation",
+  "aka": [],
+  "meaning": "The issuer declares a website's identity document invalid before its end date, for example because the secret key belonging to it was stolen.",
+  "definition": "Issuer's invalidation of a certificate before expiry, published through CRLs or OCSP.",
+  "phrases": [
+    "our server's private key leaked, how do I make its certificate invalid now",
+    "browser says the site's certificate is no longer valid although the date is fine",
+    "cancel a certificate before it expires",
+    "laptop with our server key got stolen and the file is good until december",
+    "after heartbleed thousands of sites had to declare theirs void within days",
+    "browser looks up a list of bad serial numbers before opening the page",
+    "blacklist stolen website key",
+    "bank blocks my lost card right away, who does that for a website's papers"
+  ],
+  "examples": [
+    {
+      "work": "Heartbleed",
+      "kind": "event",
+      "year": 2014,
+      "how": "Many sites had certificates canceled because their keys might have leaked."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 5280: Internet X.509 Public Key Infrastructure Certificate and CRL Profile",
+      "url": "https://www.rfc-editor.org/rfc/rfc5280.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Certificate revocation",
+      "url": "https://en.wikipedia.org/wiki/Certificate_revocation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Secrets Management Cheat Sheet (OWASP)",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

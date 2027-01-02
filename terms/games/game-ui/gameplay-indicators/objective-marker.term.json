@@ -1,0 +1,51 @@
+{
+  "term": "Objective marker",
+  "aka": ["Quest marker"],
+  "meaning": "The game puts a symbol over the place or person that your current task needs, often with the distance, so you know where to go.",
+  "definition": "World, compass or map icon marking the current objective's location.",
+  "phrases": [
+    "floating icon that tells me where the mission wants me to go",
+    "players get lost and do not know where the next goal is",
+    "arrow over the place for my task in Skyrim",
+    "my testers finish talking to the king and then run in circles",
+    "the word follow floating over your captain in call of duty",
+    "a yellow diamond sits on the guy i'm supposed to talk to",
+    "symbol showing mission target",
+    "the x from a treasure map, but hanging in the air above the spot"
+  ],
+  "examples": [
+    {
+      "work": "Genshin Impact",
+      "kind": "game",
+      "year": 2020,
+      "how": "An icon with a distance shows the goal of the tracked quest."
+    },
+    {
+      "work": "Destiny 2",
+      "kind": "game",
+      "year": 2017,
+      "how": "Icons in the world show where the mission continues."
+    },
+    {
+      "work": "The Elder Scrolls V: Skyrim",
+      "kind": "game",
+      "year": 2011,
+      "how": "An arrow points out the goal of the active quest."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mini-map",
+      "url": "https://en.wikipedia.org/wiki/Mini-map",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/navigating-the-maze-using-environmental-narratives",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

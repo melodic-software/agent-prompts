@@ -1,0 +1,44 @@
+{
+  "term": "Delta time",
+  "aka": ["frame delta"],
+  "meaning": "How many seconds passed since the previous picture was drawn; multiply movement by it and things move equally fast on slow and fast computers.",
+  "definition": "Elapsed time since the previous frame, used to make movement frame-rate independent.",
+  "phrases": [
+    "my character runs twice as fast on a faster computer",
+    "want movement in meters per second instead of per frame",
+    "old game runs far too fast on my new PC",
+    "what do i multiply the speed by so that lag does not slow my hero down",
+    "that number godot hands to the process function every time",
+    "my square moves 5 pixels per picture, but the pictures come at uneven intervals",
+    "seconds since last frame variable",
+    "how long ago was the last page of the flip book turned, as a number"
+  ],
+  "examples": [
+    {
+      "work": "Godot Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Passes the elapsed time to each node's process function."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Scripts read the time since the last frame to scale movement."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Delta timing, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Delta_time",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fix Your Timestep! - Gaffer On Games",
+      "url": "https://gafferongames.com/post/fix_your_timestep/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

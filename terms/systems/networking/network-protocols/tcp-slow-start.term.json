@@ -1,0 +1,44 @@
+{
+  "term": "TCP slow start",
+  "aka": ["slow start"],
+  "meaning": "A new connection begins with only a little data and doubles the amount with every round of confirmations, until it finds out how much the line can take.",
+  "definition": "Initial TCP congestion control phase that grows the congestion window exponentially until loss or threshold.",
+  "phrases": [
+    "downloads begin slowly and then speed up within the first second",
+    "why are small files never as fast as my line allows",
+    "new connections feel sluggish over long distances, old ones are fine",
+    "why do people say the first part of a page should fit in 14 kb",
+    "speedtest needle climbs for a while before it reaches full speed",
+    "copying one big file is fast, a thousand small ones each over a new connection crawls",
+    "initial congestion window doubling ramp",
+    "new runner doubles his distance every day until his knees complain, for downloads"
+  ],
+  "examples": [
+    {
+      "work": "RFC 5681",
+      "kind": "standard",
+      "year": 2009,
+      "how": "Specifies the phase as part of TCP congestion control."
+    },
+    {
+      "work": "Congestion Avoidance and Control",
+      "kind": "paper",
+      "year": 1988,
+      "how": "Van Jacobson introduced the method to stop network collapses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 5681: TCP Congestion Control",
+      "url": "https://www.rfc-editor.org/rfc/rfc5681.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TCP congestion control",
+      "url": "https://en.wikipedia.org/wiki/TCP_congestion_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "WebSocket",
+  "aka": ["WebSocket Protocol"],
+  "meaning": "A web page keeps one line to its server open, and both sides can send messages at any moment, so chat lines and live scores appear without asking repeatedly.",
+  "definition": "Protocol providing full-duplex messaging over one TCP connection, opened by an HTTP upgrade.",
+  "phrases": [
+    "chat messages should appear in the browser without reloading",
+    "page and server should both send messages whenever they want",
+    "stop asking the server every second whether something is new",
+    "two people draw on the same web page and should see each other's lines instantly",
+    "discord bots stay connected to an address starting with wss",
+    "network tab says 101 switching protocols and then a list of arrows up and down",
+    "two way live browser connection",
+    "walkie talkie between website and server, instead of sending letters"
+  ],
+  "examples": [
+    {
+      "work": "RFC 6455",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Defines the protocol."
+    },
+    {
+      "work": "Discord",
+      "kind": "software",
+      "year": null,
+      "how": "Its gateway delivers live events to clients this way."
+    },
+    {
+      "work": "Slack",
+      "kind": "software",
+      "year": null,
+      "how": "Receives new messages over such an open connection."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 6455: The WebSocket Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc6455.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebSocket",
+      "url": "https://en.wikipedia.org/wiki/WebSocket",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

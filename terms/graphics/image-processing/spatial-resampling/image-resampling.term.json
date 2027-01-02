@@ -1,0 +1,50 @@
+{
+  "term": "Image resampling",
+  "aka": ["Resampling"],
+  "meaning": "When a picture is enlarged, shrunk or turned, its dots no longer match the new grid, so the color of every new dot must be calculated from old ones nearby.",
+  "definition": "Computation of pixel values on a new sampling grid, as in scaling, rotating or warping.",
+  "phrases": [
+    "small logo turns blurry or blocky when I enlarge it",
+    "rotated picture looks softer than before",
+    "which setting to choose when changing a photo's pixel size",
+    "what really happens to the dots when i go from 4000 wide to 1500 or 6000",
+    "photoshop image size box with that checkbox and the bicubic list",
+    "i turned the picture three degrees and the text got a bit fuzzy",
+    "recalculate pixels for new size",
+    "copying a knitting chart onto paper with other boxes, which color goes in which box"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "The Image Size dialog offers several resample methods."
+    },
+    {
+      "work": "GIMP",
+      "kind": "software",
+      "year": null,
+      "how": "Scaling an image offers a choice of interpolation methods."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Image forgery detection: a survey, Hany Farid",
+      "url": "https://farid.berkeley.edu/downloads/publications/spm09.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image scaling - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Image_resampling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distorting Images, ImageMagick Examples",
+      "url": "https://usage.imagemagick.org/distorts/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

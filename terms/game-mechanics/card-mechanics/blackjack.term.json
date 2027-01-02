@@ -1,0 +1,57 @@
+{
+  "term": "Blackjack",
+  "aka": ["twenty-one"],
+  "meaning": "A casino card game against the dealer: take cards to get closer to a fixed total than the dealer, but go over and you lose.",
+  "definition": "Casino card game played against the dealer, aiming nearer 21 than the dealer without going bust.",
+  "phrases": [
+    "casino game where you say hit or stand",
+    "card game where going over the limit makes you lose at once",
+    "what are they playing in the film 21 with the card counters",
+    "going to vegas, want the table where i can beat the bank with a bit of thinking",
+    "rain man, the brothers win a fortune at the card table because he remembers everything",
+    "i have a king and a six, do i take one more or stop",
+    "ace counts one or eleven",
+    "adding up cards in the casino and if the sum gets too big you burst"
+  ],
+  "examples": [
+    {
+      "work": "Dungeons & Degenerate Gamblers",
+      "kind": "game",
+      "year": 2024,
+      "how": "A deck-building game whose fights are rounds of this card game."
+    },
+    {
+      "work": "21",
+      "kind": "film",
+      "year": 2008,
+      "how": "Students count cards to beat Las Vegas casinos."
+    },
+    {
+      "work": "Rain Man",
+      "kind": "film",
+      "year": 1988,
+      "how": "Raymond's memory for cards wins money in a Las Vegas casino."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blackjack",
+      "url": "https://en.wikipedia.org/wiki/Blackjack",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.wikipedia.com/wiki/Card_game_video_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pagat.com",
+      "url": "https://pagat.com/banking",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,56 @@
+{
+  "term": "FLIP method",
+  "aka": ["FLIP", "fluid-implicit particle"],
+  "meaning": "Splashing water for films: moving dots carry the speed and keep the splashes lively, while a grid of boxes works out the pressure and passes back only the changes.",
+  "definition": "Hybrid particle-grid liquid method where particles receive the grid's velocity change rather than its new velocity.",
+  "phrases": [
+    "lively splashing water from dots plus a grid",
+    "my particle water looks syrupy and loses its energy",
+    "how do film effects artists simulate big crashing waves",
+    "my box water turns to honey, i need it wild with lots of spray",
+    "what blender uses for liquids when you bake a splashing tank",
+    "dots slosh around and keep going instead of calming down too early",
+    "dots keep speed, add only changes",
+    "tell each dancer only the correction, not the whole step, but with water"
+  ],
+  "examples": [
+    {
+      "work": "Animating Sand as a Fluid",
+      "kind": "paper",
+      "year": 2005,
+      "how": "Brought the method to computer animation for water and sand."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it in its built-in liquid simulation."
+    },
+    {
+      "work": "Houdini",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a standard tool for simulating liquids."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fluid domain settings, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/physics/fluid/type/domain/settings.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Material point method",
+      "url": "https://en.wikipedia.org/wiki/Material_point_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Fluids",
+      "url": "https://mmacklin.com/pbf_sig_preprint.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

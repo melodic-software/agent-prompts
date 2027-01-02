@@ -1,0 +1,44 @@
+{
+  "term": "Force feedback",
+  "aka": ["FFB"],
+  "meaning": "The steering wheel or joystick pulls and pushes against your hands, as if real road or air were working on it.",
+  "definition": "Haptic feedback in which a control device's motors push against or resist the player's movement.",
+  "phrases": [
+    "steering wheel fights my hands in corners",
+    "make the joystick push back when the plane stalls",
+    "arcade racing cabinet where the wheel gets heavy and jerks",
+    "my flight stick is limp like a wet noodle, the wind should push it",
+    "the microsoft sidewinder joystick that kicked when the machine gun fired",
+    "i hold the wheel and it tugs by itself when i drive over grass",
+    "steering pushes against my hands",
+    "my joystick is like a dog on the leash, it pulls where it wants, on purpose?"
+  ],
+  "examples": [
+    {
+      "work": "Gran Turismo 7",
+      "kind": "game",
+      "year": 2022,
+      "how": "A suitable steering wheel pulls and shakes with the car."
+    },
+    {
+      "work": "Hard Drivin'",
+      "kind": "game",
+      "year": 1989,
+      "how": "The steering wheel of the arcade cabinet pushes back at the driver."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cs.ubc.ca",
+      "url": "https://www.cs.ubc.ca/labs/spin/sites/default/files/local_pdfs/TaggedHandles%3AMergingDiscreteandContinuousManualControl.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Haptic technology",
+      "url": "https://en.wikipedia.org/wiki/Haptic_technology",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

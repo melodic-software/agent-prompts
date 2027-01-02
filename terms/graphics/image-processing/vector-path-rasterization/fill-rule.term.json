@@ -1,0 +1,50 @@
+{
+  "term": "Fill rule",
+  "aka": ["winding rule"],
+  "meaning": "When an outline crosses itself or has another outline inside it, something must decide which areas count as inside and get painted, and which stay empty holes.",
+  "definition": "Path-filling rule that decides which regions of intersecting or nested outlines count as inside.",
+  "phrases": [
+    "hole in my letter O is filled in solid",
+    "star drawn with crossing lines has an empty middle",
+    "icon loses its holes after converting it to a font",
+    "ring icon turned into a solid disc after i imported it into the app",
+    "svg lets me choose nonzero or evenodd, what is that choice called",
+    "i drew a donut and the program painted over the hole",
+    "self crossing outline inside or outside",
+    "kid colors in a scribbled loop, who says which bits are in and which are out"
+  ],
+  "examples": [
+    {
+      "work": "SVG",
+      "kind": "standard",
+      "year": 2001,
+      "how": "Its fill-rule property offers nonzero and evenodd."
+    },
+    {
+      "work": "Adobe Illustrator",
+      "kind": "software",
+      "year": null,
+      "how": "Compound paths can use the nonzero or even-odd setting."
+    },
+    {
+      "work": "HTML Canvas",
+      "kind": "software",
+      "year": null,
+      "how": "The fill call accepts nonzero or evenodd."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HTML Standard: The canvas element",
+      "url": "https://html.spec.whatwg.org/multipage/canvas.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "fill-rule - SVG | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/fill-rule",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

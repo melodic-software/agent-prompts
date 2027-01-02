@@ -1,0 +1,62 @@
+{
+  "term": "Watercolor",
+  "aka": ["aquarelle"],
+  "meaning": "Painting with thin, wet, see-through color on paper: soft blooms, darker dried edges, and bare paper left for the white parts.",
+  "definition": "Painting medium of pigment in water-soluble binder, applied in transparent washes; also the resulting painting.",
+  "phrases": [
+    "see-through wet paint with soft blooms and dark dried edges",
+    "make my picture look like thin runny color on rough paper",
+    "game about a grieving girl in a world of soft color washes",
+    "my paint is too thick, i want it light so the page shines through",
+    "the pictures in the little prince, so pale and a bit runny",
+    "i dab a wet brush on damp paper and the blue spreads by itself",
+    "wet brush, transparent paint, bleeding edges",
+    "spilled tea dries with a dark ring, i want to paint flowers like that"
+  ],
+  "examples": [
+    {
+      "work": "Dordogne",
+      "kind": "game",
+      "year": 2023,
+      "how": "Its summer landscapes are hand-painted in watercolor."
+    },
+    {
+      "work": "Gris",
+      "kind": "game",
+      "year": 2018,
+      "how": "Color washes flood back into a pale, drawn world."
+    },
+    {
+      "work": "Ernest & Celestine",
+      "kind": "film",
+      "year": 2012,
+      "how": "Loose ink lines and pale washes fill the backgrounds."
+    },
+    {
+      "work": "Young Hare (Albrecht Dürer)",
+      "kind": "artwork",
+      "year": 1502,
+      "how": "Fine strokes over thin washes build up the fur."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Computer-Generated Watercolor, University of Washington",
+      "url": "https://grail.cs.washington.edu/projects/watercolor/paper_small.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Watercolor painting",
+      "url": "https://en.wikipedia.org/wiki/Watercolor",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Material attributes of paints",
+      "url": "https://www.handprint.com/HP/WCL/pigmt3.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

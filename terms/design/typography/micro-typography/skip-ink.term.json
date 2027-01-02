@@ -1,0 +1,38 @@
+{
+  "term": "Skip ink",
+  "aka": ["ink skipping", "underline ink skipping"],
+  "meaning": "The line beneath linked words breaks where tails of letters like g, p and y cross it, so the line never cuts through them.",
+  "definition": "Underline or overline drawing that breaks the line around crossing glyph ink.",
+  "phrases": [
+    "line under a link has gaps around the letters g and y",
+    "stop the line under words from cutting through letter tails",
+    "why is the line below web links broken in places",
+    "i like the underline on my links but it shouldn't strike through the p",
+    "safari on my iphone leaves little holes in the underline",
+    "the line stops before the j and starts again right after it",
+    "underline gaps around letter tails",
+    "fence under a word that leaves holes where the roots come through"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Underlined links usually leave gaps around letter tails."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Text Decoration Module Level 4",
+      "url": "https://www.w3.org/TR/css-text-decor-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "text-decoration-skip-ink",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration-skip-ink",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

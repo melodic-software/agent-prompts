@@ -1,0 +1,44 @@
+{
+  "term": "Active queue management",
+  "aka": ["AQM"],
+  "meaning": "The router discards or marks a few waiting packets early, before its line is completely full, so that senders slow down and delays stay short.",
+  "definition": "Queue discipline in which routers drop or ECN-mark packets before buffers fill, signaling congestion early.",
+  "phrases": [
+    "video calls lag whenever someone uploads a big file",
+    "keep the router's waiting line short instead of letting it fill",
+    "drop some packets early so senders slow down",
+    "how do i stop the router from piling up data whenever a backup runs",
+    "what does the smart queues switch in my ubiquiti router do",
+    "router throws away some data on purpose although it still has room",
+    "router drops early, keeps delay low",
+    "doorman turns a few people away before the club is packed"
+  ],
+  "examples": [
+    {
+      "work": "Random Early Detection Gateways for Congestion Avoidance",
+      "kind": "paper",
+      "year": 1993,
+      "how": "Introduced the classic method of dropping packets early."
+    },
+    {
+      "work": "OpenWrt",
+      "kind": "software",
+      "year": null,
+      "how": "Ships queue management that keeps delay low on home routers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 7567: IETF Recommendations Regarding Active Queue Management",
+      "url": "https://www.rfc-editor.org/rfc/rfc7567",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Active queue management",
+      "url": "https://en.wikipedia.org/wiki/Active_queue_management",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

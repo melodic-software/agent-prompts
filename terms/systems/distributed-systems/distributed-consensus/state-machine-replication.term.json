@@ -1,0 +1,50 @@
+{
+  "term": "State machine replication",
+  "aka": ["SMR"],
+  "meaning": "Several machines start out equal and carry out the same commands in the same order, so they always agree and any one can replace another.",
+  "definition": "Fault-tolerance method in which deterministic replicas apply the same commands in the same order.",
+  "phrases": [
+    "keep several servers identical by feeding them the same commands",
+    "service should go on without a hitch when one machine dies",
+    "how do lock services stay correct while servers crash",
+    "i want spare machines that are always in exactly the same condition as the first",
+    "age of empires only sends the orders, and each pc works out the same battle",
+    "i type the same commands into three computers and they end up alike",
+    "same commands, same order, same result",
+    "three cooks follow one recipe step by step and get the same cake"
+  ],
+  "examples": [
+    {
+      "work": "In Search of an Understandable Consensus Algorithm",
+      "kind": "paper",
+      "year": 2014,
+      "how": "Uses a replicated log to keep the machines in step."
+    },
+    {
+      "work": "Implementing Fault-Tolerant Services Using the State Machine Approach",
+      "kind": "paper",
+      "year": 1990,
+      "how": "Fred Schneider's tutorial on the method."
+    },
+    {
+      "work": "etcd",
+      "kind": "software",
+      "year": null,
+      "how": "Every member applies the same agreed log to its store."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "State machine replication (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/State_machine_replication",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

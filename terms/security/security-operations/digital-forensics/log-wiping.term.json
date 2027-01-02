@@ -1,0 +1,44 @@
+{
+  "term": "Log wiping",
+  "aka": ["Log clearing"],
+  "meaning": "An intruder erases the computer's own record of events to hide what they did, leaving a sudden gap or an empty history.",
+  "definition": "Anti-forensic deletion of logs to hide an attacker's activity.",
+  "phrases": [
+    "server's event history is suddenly empty after a break-in",
+    "stop hackers from deleting the records of what they did",
+    "in hacking games you must erase your traces before you disconnect",
+    "someone was on our server and now last tuesday is missing from the event viewer",
+    "in uplink you get caught if you forget to clean up your connection records",
+    "i open the event viewer and there's one single line saying it was just cleared",
+    "intruder deleted event history",
+    "burglar polishing his fingerprints off the door handle, what's that on a computer"
+  ],
+  "examples": [
+    {
+      "work": "Hacknet",
+      "kind": "game",
+      "year": 2015,
+      "how": "Players delete log files before they leave a hacked computer."
+    },
+    {
+      "work": "Uplink",
+      "kind": "game",
+      "year": 2001,
+      "how": "Players delete connection logs so that they are not traced."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Disable or Modify Tools: Clear Windows Event Logs",
+      "url": "https://attack.mitre.org/techniques/T1685/005",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "def 000 n1f",
+      "url": "https://docs.datadoghq.com/fr/security/default_rules/def-000-n1f/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Read repair",
+  "aka": [],
+  "meaning": "While answering a request, the system notices that one of the copies is out of date and brings it up to date on the spot.",
+  "definition": "Correction of stale replicas detected while serving a read from several of them.",
+  "phrases": [
+    "some copies stay outdated until somebody looks at that record",
+    "fix outdated copies automatically whenever data is fetched",
+    "how does Cassandra correct a server that missed a change",
+    "wrong copies should be mended the moment somebody asks for that record",
+    "amazon's dynamo paper, where the copy that lags gets patched after a customer's lookup",
+    "i look something up, three servers answer, and the odd one out gets corrected",
+    "lookup fixes outdated replica",
+    "librarian notices an old edition while fetching my book and swaps it right away"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Describes it as a repair method for replication without a leader."
+    },
+    {
+      "work": "Dynamo: Amazon's Highly Available Key-value Store",
+      "kind": "paper",
+      "year": 2007,
+      "how": "Updates outdated copies that show up while reading."
+    },
+    {
+      "work": "Apache Cassandra",
+      "kind": "software",
+      "year": null,
+      "how": "Updates differing copies that it notices while answering a request."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Read repair (Apache Cassandra documentation)",
+      "url": "https://cassandra.apache.org/doc/4.1/cassandra/operating/read_repair.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Riak KV documentation: Glossary",
+      "url": "https://docs.riak.com/riak/kv/latest/learn/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Eventual consistency",
+      "url": "https://en.wikipedia.org/wiki/Eventual_consistency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

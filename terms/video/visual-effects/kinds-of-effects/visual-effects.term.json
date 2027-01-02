@@ -1,0 +1,56 @@
+{
+  "term": "Visual effects",
+  "aka": ["VFX"],
+  "meaning": "Pictures in a film are changed or added after filming: creatures, explosions or whole cities appear, and wires or modern signs disappear.",
+  "definition": "Imagery created or manipulated outside live-action shooting and integrated into shots.",
+  "phrases": [
+    "how do films show dinosaurs that were never on set",
+    "remove wires and add an explosion to my filmed scene",
+    "Forrest Gump meets a president who had already died",
+    "i want to fly in my home movie, and the rope should be gone",
+    "gravity, where sandra bullock floats in space though she never left the studio",
+    "there was only a green wall, and in the cinema it was a planet",
+    "computer tricks added to movies later",
+    "the special defects in movies, the stuff they do on the computer after"
+  ],
+  "examples": [
+    {
+      "work": "Avatar",
+      "kind": "film",
+      "year": 2009,
+      "how": "Places performances by real actors into a largely computer-made world."
+    },
+    {
+      "work": "Forrest Gump",
+      "kind": "film",
+      "year": 1994,
+      "how": "Puts the hero into historical footage and removes an actor's legs."
+    },
+    {
+      "work": "Jurassic Park",
+      "kind": "film",
+      "year": 1993,
+      "how": "Combines computer-made dinosaurs with filmed actors and mechanical creatures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Visual effects",
+      "url": "https://en.wikipedia.org/wiki/Visual_effects",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://wikipedia.com/wiki/VFX",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Developer: Building a Million-Particle System",
+      "url": "https://www.gamedeveloper.com/programming/building-a-million-particle-system",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

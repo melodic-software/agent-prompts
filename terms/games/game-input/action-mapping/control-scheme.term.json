@@ -1,0 +1,50 @@
+{
+  "term": "Control scheme",
+  "aka": ["control layout"],
+  "meaning": "The complete plan of how you operate a game: which stick, key or gesture moves, aims, jumps and opens the menu.",
+  "definition": "Complete mapping of a device's inputs to the player's actions in a game.",
+  "phrases": [
+    "picture of the gamepad showing what every button does",
+    "choose between several ready-made button setups in a shooter",
+    "design how all actions fit on a touchscreen",
+    "my game has twelve actions, how do i share them out over the gamepad",
+    "goldeneye let you choose hand setups with names like honey and solitaire",
+    "where do i see which thumb does what before i start playing",
+    "which button does what overview",
+    "digger driver: there's a card showing what every lever does, is there one for games"
+  ],
+  "examples": [
+    {
+      "work": "Halo: Combat Evolved",
+      "kind": "game",
+      "year": 2001,
+      "how": "One stick moves and the other aims, with several layouts."
+    },
+    {
+      "work": "GoldenEye 007",
+      "kind": "game",
+      "year": 1997,
+      "how": "Players choose among several named control styles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Input Bindings, Unity Input System",
+      "url": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.7/manual/ActionBindings.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/en/blog/input-system-event-driven-architecture-for-scalable-controls",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Virtual_reality_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

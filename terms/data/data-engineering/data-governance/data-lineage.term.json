@@ -1,0 +1,50 @@
+{
+  "term": "Data lineage",
+  "aka": ["Lineage"],
+  "meaning": "A map of the path information takes: from which sources a table or report came, through which steps, and what depends on it.",
+  "definition": "Record of data's origins, transformations and movement from sources through processing to downstream consumers.",
+  "phrases": [
+    "where does the number in this report actually come from",
+    "see everything that depends on a table before I delete it",
+    "an auditor asks how this figure came about, step by step",
+    "i want to switch off an old table but have no idea which reports would die",
+    "like parcel tracking with every station, but for figures from the till to the slide",
+    "i see a diagram with arrows from the cash register through five tables to my report",
+    "where data comes from and goes",
+    "following a river back to its springs and down to every village it feeds, for figures"
+  ],
+  "examples": [
+    {
+      "work": "Apache Atlas",
+      "kind": "software",
+      "year": null,
+      "how": "It shows how datasets were derived from one another."
+    },
+    {
+      "work": "dbt",
+      "kind": "software",
+      "year": null,
+      "how": "It draws a graph of how the models depend on each other."
+    },
+    {
+      "work": "OpenLineage",
+      "kind": "software",
+      "year": null,
+      "how": "It defines how jobs report their inputs and outputs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Cloud: About data lineage",
+      "url": "https://cloud.google.com/dataplex/docs/about-data-lineage",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Data lineage",
+      "url": "https://en.wikipedia.org/wiki/Data_lineage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

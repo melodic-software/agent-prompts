@@ -1,0 +1,50 @@
+{
+  "term": "Data scrubbing",
+  "aka": ["scrubbing", "disk scrubbing"],
+  "meaning": "On a schedule, the system quietly rereads everything it has stored, even files nobody opens, to find damaged spots and repair them while a good copy still exists.",
+  "definition": "Background pass that verifies stored data against checksums or redundancy and repairs mismatches.",
+  "phrases": [
+    "my storage box reads all its disks every month by itself",
+    "find damaged files on old disks before I need them",
+    "NAS is busy all night checking every drive, nothing is copied",
+    "raid repair failed because another disk had bad spots that no one had noticed for years",
+    "synology wants me to set a schedule for checking the storage pool",
+    "disks rattle on the first sunday of each month and i did not start anything",
+    "periodic full disk read and repair",
+    "in our museum we open all drawers every month and look for moths"
+  ],
+  "examples": [
+    {
+      "work": "Btrfs",
+      "kind": "software",
+      "year": null,
+      "how": "A scrub reads all data and repairs bad copies from good ones."
+    },
+    {
+      "work": "Ceph",
+      "kind": "software",
+      "year": null,
+      "how": "Storage daemons regularly compare the copies of their objects."
+    },
+    {
+      "work": "ZFS",
+      "kind": "software",
+      "year": null,
+      "how": "A scrub command checks every block in a storage pool."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data scrubbing",
+      "url": "https://en.wikipedia.org/wiki/Data_scrubbing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "md(4) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man4/md.4.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "term": "Rally system",
+  "aka": ["Rally", "rally mechanic", "regain", "health regain"],
+  "meaning": "After you get hurt, you can win back the health you just lost if you hit the enemy quickly enough.",
+  "definition": "Health regain rule: recently lost health can be recovered briefly by hitting enemies.",
+  "phrases": [
+    "hitting back right after damage gives me some of my life back",
+    "I want players to attack after being hurt instead of running away",
+    "the part of the health bar in Bloodborne that refills when you strike",
+    "everyone runs off to drink after a hit, can attacking be the better choice",
+    "lies of p, the pale bit of my life bar comes back if i hit him fast",
+    "part of my bar turns light, i slash him quick and it fills again",
+    "strike fast and win back lost hp",
+    "he took my health, i hit him quick and snatched it back like a stolen purse"
+  ],
+  "examples": [
+    {
+      "work": "Lies of P",
+      "kind": "game",
+      "year": 2023,
+      "how": "Health lost while blocking can be won back by attacking."
+    },
+    {
+      "work": "Bloodborne",
+      "kind": "game",
+      "year": 2015,
+      "how": "Striking soon after a hit restores part of the lost health."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dl.digra.org",
+      "url": "https://dl.digra.org/index.php/dl/article/download/2805/2789/2848",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bloodborne",
+      "url": "https://en.wikipedia.org/wiki/Bloodborne",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

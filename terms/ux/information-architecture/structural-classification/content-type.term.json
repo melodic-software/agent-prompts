@@ -1,0 +1,44 @@
+{
+  "term": "Content type",
+  "aka": [],
+  "meaning": "When adding something to a website, you first choose whether it is an article, an event or a recipe, and each choice brings its own blanks to fill in.",
+  "definition": "Reusable definition of one kind of content and the attributes its items share.",
+  "phrases": [
+    "website editor asks if I want to add an article or event",
+    "give all our recipes the same set of fields",
+    "in Drupal I choose Article or Basic page before writing",
+    "recipes need a cooking time box, news don't, how do i set that up",
+    "wordpress, do i make a post or a page, what's that choice called",
+    "i click add new and get a list: article, event, person",
+    "entry kind with its own fields",
+    "at the town hall you first pick the right form, passport, car or dog, same here"
+  ],
+  "examples": [
+    {
+      "work": "Contentful",
+      "kind": "software",
+      "year": null,
+      "how": "Every entry is based on a type that defines its fields."
+    },
+    {
+      "work": "Drupal",
+      "kind": "software",
+      "year": null,
+      "how": "Each new item belongs to a type with its own fields."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Adding a Content Type, Drupal User Guide",
+      "url": "https://www.drupal.org/docs/user_guide/en/structure-content-type.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Content Modelling: A Master Skill, A List Apart",
+      "url": "https://alistapart.com/article/content-modelling-a-master-skill/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Published interface",
+  "aka": [],
+  "meaning": "Functions that people outside your own team already rely on, in code you cannot change, so altering them would break someone else's work.",
+  "definition": "Interface used by code its owners cannot change, unlike a merely public one (Martin Fowler).",
+  "phrases": [
+    "other companies call this function, so we cannot just rename it",
+    "which parts of our code are we no longer free to change",
+    "we changed a function name and customers' programs stopped working",
+    "want to clean up a clumsy function but strangers have built on it for years",
+    "twitter changed the calls that outside apps used and many of them stopped working",
+    "it says deprecated in the docs for two years before they may remove it",
+    "functions outsiders depend on",
+    "once the phone number is on ten thousand leaflets you cannot change it, for code"
+  ],
+  "examples": [
+    {
+      "work": "Refactoring",
+      "kind": "book",
+      "year": 1999,
+      "how": "Martin Fowler warns that such interfaces are hard to change."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Serverless computing",
+      "url": "https://en.wikipedia.org/wiki/Serverless_computing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PublishedInterface",
+      "url": "https://martinfowler.com/bliki/PublishedInterface.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

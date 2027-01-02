@@ -1,0 +1,50 @@
+{
+  "term": "Online machine learning",
+  "aka": ["online learning"],
+  "meaning": "The program keeps adjusting itself a little after every new example while it is in use, instead of being trained once and then frozen.",
+  "definition": "Training that updates a model incrementally as each new example arrives.",
+  "phrases": [
+    "adapt to each new click right away without retraining from scratch",
+    "data never stops coming and does not fit in memory",
+    "the creature in Black & White changes after I praise or punish it",
+    "tastes change daily and my suggestions are always a week behind, can it learn as it goes",
+    "swiftkey keyboard picks up my slang while i type",
+    "each time a new row comes in, the weights move a tiny bit",
+    "learn continuously from live stream",
+    "a parrot that learns a new word every day, not once at school"
+  ],
+  "examples": [
+    {
+      "work": "Ad Click Prediction: a View from the Trenches",
+      "kind": "paper",
+      "year": 2013,
+      "how": "Describes ad models that update from a stream of clicks."
+    },
+    {
+      "work": "Black & White",
+      "kind": "game",
+      "year": 2001,
+      "how": "The creature learns from rewards and punishment during play."
+    },
+    {
+      "work": "Vowpal Wabbit",
+      "kind": "software",
+      "year": null,
+      "how": "Learns from examples one at a time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "scikit-learn.org",
+      "url": "https://scikit-learn.org/stable/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Online machine learning - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Online_machine_learning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

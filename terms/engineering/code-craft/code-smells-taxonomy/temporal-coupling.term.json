@@ -1,0 +1,44 @@
+{
+  "term": "Temporal coupling",
+  "aka": ["Sequential coupling"],
+  "meaning": "These functions only work if I call them in exactly the right order, and nothing tells me so. Forget to call the setup one first and it crashes.",
+  "definition": "Coupling in which class members must be invoked in a particular order that the API leaves implicit.",
+  "phrases": [
+    "it crashes if I call load before connect",
+    "make it impossible to call functions in the wrong order",
+    "library object fails unless I call init first",
+    "new colleague swapped two lines and everything broke, though nothing said the sequence mattered",
+    "like an ikea manual with the step numbers missing, but for calling functions",
+    "i get an error unless i first call open, then start, then send",
+    "hidden required sequence of calls",
+    "socks have to go on before shoes but the program never tells you"
+  ],
+  "examples": [
+    {
+      "work": "Clean Code",
+      "kind": "book",
+      "year": 2008,
+      "how": "Warns about hidden couplings of this kind in its list of heuristics."
+    },
+    {
+      "work": "The Pragmatic Programmer",
+      "kind": "book",
+      "year": 1999,
+      "how": "First edition discusses coupling in time, mainly regarding concurrency."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sequential coupling",
+      "url": "https://en.wikipedia.org/wiki/Sequential_coupling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Smell: Temporal Coupling",
+      "url": "https://blog.ploeh.dk/2011/05/24/DesignSmellTemporalCoupling/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

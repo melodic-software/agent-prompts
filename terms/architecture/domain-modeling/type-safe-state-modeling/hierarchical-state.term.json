@@ -1,0 +1,50 @@
+{
+  "term": "Hierarchical state",
+  "aka": ["Composite state", "Compound state"],
+  "meaning": "A situation that contains smaller, more detailed situations inside it, such as \"playing\" with \"normal\" and \"fast forward\", where rules of the outer one count for all inner ones.",
+  "definition": "State containing substates, which share its transitions.",
+  "phrases": [
+    "the same cancel arrow is drawn from every box in my diagram",
+    "boxes within boxes in a diagram of how a device behaves",
+    "pause should work the same in all sub-modes of playback",
+    "i copy the same exit into twelve little modes, there must be an outer one",
+    "david harel's digital watch drawing with boxes inside boxes",
+    "the character is on the ground, and within that he is standing, walking or ducking",
+    "mode with sub-modes inside",
+    "i am at school and there in math, and the fire alarm ends both"
+  ],
+  "examples": [
+    {
+      "work": "SCXML",
+      "kind": "standard",
+      "year": 2015,
+      "how": "Allows states to be nested within states"
+    },
+    {
+      "work": "Statecharts: A Visual Formalism for Complex Systems",
+      "kind": "paper",
+      "year": 1987,
+      "how": "Introduces nested states to tame large diagrams"
+    },
+    {
+      "work": "XState",
+      "kind": "software",
+      "year": null,
+      "how": "Lets a state contain child states"
+    }
+  ],
+  "sources": [
+    {
+      "title": "State Chart XML (SCXML)",
+      "url": "https://www.w3.org/TR/scxml/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "UML state machine",
+      "url": "https://en.wikipedia.org/wiki/UML_state_machine",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

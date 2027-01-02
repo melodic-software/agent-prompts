@@ -1,0 +1,44 @@
+{
+  "term": "Diff heatmap",
+  "aka": ["difference heatmap"],
+  "meaning": "A picture that shows exactly where two versions of a page differ, by coloring the changed spots brightly over a faded copy.",
+  "definition": "Comparison output highlighting changed pixels, usually over a faded copy of the original.",
+  "phrases": [
+    "show me in bright color what changed between two screenshots",
+    "the test says something changed but I cannot see where",
+    "picture with red spots after a failed page check, what is it",
+    "the test failed and i just want the changed places to glow",
+    "percy lays red blotches over my page after a commit, what is that view",
+    "my page is pale grey and a few places are bright pink",
+    "colored map of changed spots",
+    "looks like the thermal camera photo of our leaky house, but for a web page"
+  ],
+  "examples": [
+    {
+      "work": "pixelmatch",
+      "kind": "software",
+      "year": null,
+      "how": "Writes an output image with the differing pixels highlighted in color."
+    },
+    {
+      "work": "Playwright",
+      "kind": "software",
+      "year": null,
+      "how": "Failed picture comparisons come with an image that highlights the differences."
+    }
+  ],
+  "sources": [
+    {
+      "title": "vitest.dev",
+      "url": "https://vitest.dev/guide/browser/visual-regression-testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pixelmatch",
+      "url": "https://github.com/mapbox/pixelmatch",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "INT4",
+  "aka": ["4-bit integer"],
+  "meaning": "Each weight of a model is stored as one of only sixteen evenly spaced steps, two weights per byte, so that a large model fits on a home graphics card.",
+  "definition": "Four-bit integer number format, with sixteen levels mapped to real values by a scale factor.",
+  "phrases": [
+    "fit a big model on my home graphics card",
+    "two weights in one byte, only sixteen even steps",
+    "model download is a quarter of its original size",
+    "13b model needs 26 gigabytes and my card has only eight",
+    "ollama pulls a q4 file by default, what does the 4 mean",
+    "the weights may only be whole numbers from minus 8 to 7",
+    "four-bit whole number weights",
+    "half a byte, my nephew says nibble, for every number in the chatbot's brain"
+  ],
+  "examples": [
+    {
+      "work": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Compresses weights to three or four bits"
+    },
+    {
+      "work": "Hugging Face Transformers",
+      "kind": "software",
+      "year": null,
+      "how": "Can load models with weights in four bits"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hugging Face: Quantization concepts",
+      "url": "https://huggingface.co/docs/transformers/quantization/concept_guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "“Give Me BF16 or Give Me Death”?",
+      "url": "https://arxiv.org/html/2411.02355v3",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

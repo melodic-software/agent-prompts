@@ -1,0 +1,50 @@
+{
+  "term": "Fsync",
+  "aka": [],
+  "meaning": "The command by which a program says \"wait until this file, with all its details, is really on the disk\", because a normal save may still sit in memory.",
+  "definition": "System call that flushes a file's data and metadata to durable storage.",
+  "phrases": [
+    "saved file was empty after the power went out",
+    "make sure a save game is really on the disk before continuing",
+    "program said saved, but the computer crashed and it was gone",
+    "my notes app lost the last five minutes although it had called write",
+    "postgres people found out in 2018 that linux reports a failed flush just once",
+    "write returns right away, but the disk light blinks thirty seconds later",
+    "flush whole file wait until stored",
+    "don't tell me it's filed while the letter still lies in your out tray"
+  ],
+  "examples": [
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "A setting controls whether committed data is forced to disk."
+    },
+    {
+      "work": "Redis",
+      "kind": "software",
+      "year": null,
+      "how": "Its append-only file can be forced to disk at chosen intervals."
+    },
+    {
+      "work": "SQLite",
+      "kind": "software",
+      "year": null,
+      "how": "Forces its journal and database file to disk when a transaction commits."
+    }
+  ],
+  "sources": [
+    {
+      "title": "fsync(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/fsync.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "fsync",
+      "url": "https://en.wikipedia.org/wiki/Fsync",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

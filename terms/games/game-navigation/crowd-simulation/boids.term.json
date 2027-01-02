@@ -1,0 +1,44 @@
+{
+  "term": "Boids",
+  "aka": ["Boids model", "Boids algorithm"],
+  "meaning": "A famous early computer demonstration of simple birdlike shapes: each one only watches its neighbors by three small rules, yet together they move like a real swarm.",
+  "definition": "Craig Reynolds' 1986 flocking model using separation, alignment and cohesion.",
+  "phrases": [
+    "that old computer demo with little triangles that fly like birds",
+    "simple simulation where three rules per bird create a whole swarm",
+    "coding exercise with triangles that avoid, follow and stay near each other",
+    "i need that classic program from the eighties that started all the computer swarms",
+    "the bats in batman returns were made with some bird program, which one",
+    "a hundred tiny arrows on a black screen, each looks only at those close by",
+    "three rules swarm program triangles",
+    "computer swarm whose name sounds like a new yorker saying birds"
+  ],
+  "examples": [
+    {
+      "work": "Batman Returns",
+      "kind": "film",
+      "year": 1992,
+      "how": "The bat swarms were animated with software derived from this model."
+    },
+    {
+      "work": "Flocks, Herds, and Schools: A Distributed Behavioral Model",
+      "kind": "paper",
+      "year": 1987,
+      "how": "The paper that presents the model."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boids (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Boids",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boids (Craig Reynolds)",
+      "url": "https://www.red3d.com/cwr/boids/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

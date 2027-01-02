@@ -1,0 +1,44 @@
+{
+  "term": "Value object",
+  "aka": [],
+  "meaning": "A small thing in code, such as an amount of money or a date range, that counts as equal when its contents are equal and is replaced, never changed.",
+  "definition": "Immutable domain object without identity, compared by its attribute values.",
+  "phrases": [
+    "two five-dollar amounts should count as the same thing in code",
+    "bundle amount and currency so that they always stay together",
+    "address copied between two customers changed for both, how to avoid",
+    "my program says two identical addresses are different, only the content should matter",
+    "monopoly money, any fifty is as good as any other fifty",
+    "to change the price i make a new price, the old one stays untouched",
+    "small unchangeable thing compared by contents",
+    "a paint color is the same color no matter which can it came from"
+  ],
+  "examples": [
+    {
+      "work": "Domain-Driven Design",
+      "kind": "book",
+      "year": 2003,
+      "how": "Sets it against entities, which have an identity."
+    },
+    {
+      "work": "Patterns of Enterprise Application Architecture",
+      "kind": "book",
+      "year": 2002,
+      "how": "Describes it with money and date ranges as typical examples."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Value object",
+      "url": "https://en.wikipedia.org/wiki/Value_object",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Value Object (Martin Fowler)",
+      "url": "https://martinfowler.com/bliki/ValueObject.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "SIGTERM",
+  "aka": ["termination signal", "signal 15"],
+  "meaning": "The polite request to a program to end, usually sent by another program or at shutdown; the program may still save and tidy up, or even ignore it.",
+  "definition": "Standard Unix signal requesting termination, which a process may catch to clean up before exiting.",
+  "phrases": [
+    "what does the plain kill command send to a program",
+    "my service should finish open requests before the container is stopped",
+    "computer shuts down, how are programs told to close properly",
+    "every kubernetes deploy cuts off running uploads, how does my app learn to wind down",
+    "docker stop waits ten seconds, what does it send first",
+    "i typed kill and the number, the program said shutting down and left",
+    "kill default, number 15, asks nicely",
+    "landlord's friendly note to move out before the police come, but for a program"
+  ],
+  "examples": [
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "Its stop command sends it by default and then waits a while."
+    },
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Sends it by default to containers first when a pod is to end."
+    },
+    {
+      "work": "systemd",
+      "kind": "software",
+      "year": null,
+      "how": "Stops services with it by default before it uses force."
+    }
+  ],
+  "sources": [
+    {
+      "title": "signal(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/signal.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Signal_(IPC)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

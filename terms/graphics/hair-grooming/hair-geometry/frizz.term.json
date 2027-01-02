@@ -1,0 +1,38 @@
+{
+  "term": "Frizz",
+  "aka": [],
+  "meaning": "Hair looks fuzzy and puffy because its strands have many small, irregular bends and do not lie together, as on a humid day.",
+  "definition": "Irregular small bends and stray strands that leave hair looking fuzzy instead of aligned.",
+  "phrases": [
+    "hair goes puffy and fuzzy on a humid day",
+    "my digital hair is too smooth, I want small random kinks in each strand",
+    "fuzzy halo around curly hair after brushing it dry",
+    "straightened it for an hour, one drop of rain and it is fluffy again",
+    "Monica in Friends on Barbados, when her hair explodes from the damp air",
+    "every strand wiggles its own way, so my curls have no clear outline",
+    "puffy crinkly strands humidity",
+    "my daughter says she looks like a dandelion after the swimming pool"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its hair tools include a ready-made modifier that frizzes hair curves."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blender Manual: Frizz Hair Curves",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/hair/deformation/frizz_hair_curves.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Frizz",
+      "url": "https://en.wikipedia.org/wiki/Frizz",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

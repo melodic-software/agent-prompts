@@ -1,0 +1,38 @@
+{
+  "term": "Depth testing",
+  "aka": ["depth test", "Z-test"],
+  "meaning": "For every dot of the picture, the computer compares how far away a new surface is with what is already there, and keeps only the nearer one.",
+  "definition": "Per-fragment comparison with the depth buffer that decides whether the fragment is kept.",
+  "phrases": [
+    "objects behind a wall show through in front of it",
+    "make near objects cover far ones whatever the drawing order",
+    "how does a 3D game know which thing is in front",
+    "my house shows its back wall through the front, something is not being compared",
+    "playstation 1 games had polygons popping in front of each other, what was missing",
+    "the box i drew last always lands on top even though it is farther away",
+    "compare pixel distance keep closest",
+    "like kids lining up for a photo: whoever stands nearer covers the one behind"
+  ],
+  "examples": [
+    {
+      "work": "Super Mario 64",
+      "kind": "game",
+      "year": 1996,
+      "how": "Characters and scenery cover each other correctly at every pixel."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The OpenXR Specification",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Depth testing",
+      "url": "https://learnopengl.com/Advanced-OpenGL/Depth-testing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

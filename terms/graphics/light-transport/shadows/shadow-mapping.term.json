@@ -1,0 +1,44 @@
+{
+  "term": "Shadow mapping",
+  "aka": [],
+  "meaning": "A way to draw the dark shapes that things cast: first look at the scene from the lamp, remember what it can see, and darken everything else.",
+  "definition": "Shadow technique comparing surface depth against a depth map rendered from the light.",
+  "phrases": [
+    "how do games work out which spots the sun cannot reach",
+    "add real-time shadows from a lamp to my 3D scene",
+    "shadows of moving characters on uneven ground in a video game",
+    "my lamp shines right through the wall onto the floor, how do engines block it",
+    "how pixar's hopping desk lamps threw shade on each other in 1986",
+    "one camera sits at the lamp and shoots a gray depth picture before the real one",
+    "depth picture from lamp's view",
+    "stand where the lamp is, whatever you cannot see from there is in the dark"
+  ],
+  "examples": [
+    {
+      "work": "Luxo Jr.",
+      "kind": "film",
+      "year": 1986,
+      "how": "The two desk lamps light and shadow each other as they move."
+    },
+    {
+      "work": "Casting Curved Shadows on Curved Surfaces",
+      "kind": "paper",
+      "year": 1978,
+      "how": "Lance Williams introduces the technique."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shadow mapping",
+      "url": "https://en.wikipedia.org/wiki/Shadow_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Shadow Mapping",
+      "url": "https://learnopengl.com/Advanced-Lighting/Shadows/Shadow-Mapping",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

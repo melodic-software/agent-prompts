@@ -1,0 +1,44 @@
+{
+  "term": "Host migration",
+  "aka": [],
+  "meaning": "The player whose machine was running the online match leaves, the game pauses briefly, and another player's machine takes over so everyone can continue.",
+  "definition": "Transfer of hosting from a departing player's machine to another player's, so the match continues.",
+  "phrases": [
+    "match pauses because someone left, then continues on another player's machine",
+    "keep the match alive when the player running it quits",
+    "waiting for a new player to run the match in a console shooter",
+    "when the one who opened the game goes to bed, the rest should just carry on",
+    "modern warfare 2, round freezes, waits and then goes on without the guy who quit",
+    "picture stops, a text says please wait, ten seconds later we're shooting again, only he's missing",
+    "another player takes over running match",
+    "bus driver gets out, a passenger takes the wheel and we drive on, is that possible online"
+  ],
+  "examples": [
+    {
+      "work": "Call of Duty: Modern Warfare 2",
+      "kind": "game",
+      "year": 2009,
+      "how": "The match pauses and another player takes over when the host leaves."
+    },
+    {
+      "work": "Halo 2",
+      "kind": "game",
+      "year": 2004,
+      "how": "Another console takes over when the one running the match drops out."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Host migration (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Host_migration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pcgamer.com",
+      "url": "https://www.pcgamer.com/netcode-explained/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Prefix-aware routing",
+  "aka": ["prefix cache-aware routing", "cache-aware routing"],
+  "meaning": "Sending a request to the server that has already processed the same beginning, instead of to just any free server.",
+  "definition": "Load balancing that sends each request to the replica already caching its longest prompt prefix.",
+  "phrases": [
+    "follow-up messages land on a server that has to start over",
+    "send each chat back to the server that already knows it",
+    "more AI servers added, but saved work is hardly reused",
+    "with eight replicas our reuse rate collapsed, because round robin scatters the chats",
+    "like calling a hotline and getting the same clerk again who knows my case",
+    "my second message is instant on server a but slow whenever i land on b",
+    "load balancer that knows saved prompts",
+    "barber shop: go to the one who already did half of your hair, not to whoever is free"
+  ],
+  "examples": [
+    {
+      "work": "Ray Serve",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a request router that looks at matching prompt beginnings."
+    },
+    {
+      "work": "SGLang",
+      "kind": "software",
+      "year": null,
+      "how": "Its router prefers workers that hold a matching cache."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prefix-aware routing (Ray Serve LLM documentation)",
+      "url": "https://docs.ray.io/en/latest/serve/llm/user-guides/prefix-aware-routing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SGLang v0.4 with cache-aware load balancer (LMSYS)",
+      "url": "https://lmsys.org/blog/2024-12-04-sglang-v0-4/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

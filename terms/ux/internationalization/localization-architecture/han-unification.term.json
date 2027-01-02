@@ -1,0 +1,38 @@
+{
+  "term": "Han unification",
+  "aka": [],
+  "meaning": "Chinese, Japanese and Korean characters with a shared origin got one common computer code, so the same text can show the wrong country's shape.",
+  "definition": "Unicode's encoding of shared Chinese, Japanese and Korean characters as single code points, leaving regional glyphs to fonts.",
+  "phrases": [
+    "Japanese text on my phone shows Chinese-looking characters",
+    "same character looks different in a Chinese and a Japanese font",
+    "make the browser pick the Japanese shape of a character",
+    "japanese readers say our page looks as if it was printed in china",
+    "the sign 直 has another bottom on my chinese phone than in my japanese textbook",
+    "i only change the page's language label and some signs get different strokes",
+    "one code several national letter shapes",
+    "three cousins from three countries had to share one passport photo"
+  ],
+  "examples": [
+    {
+      "work": "The Unicode Standard",
+      "kind": "standard",
+      "year": 1991,
+      "how": "Chinese, Japanese and Korean share one set of ideographs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chinese and Japanese FAQ",
+      "url": "https://www.unicode.org/faq/han_cjk.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Han unification",
+      "url": "https://en.wikipedia.org/wiki/Han_unification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

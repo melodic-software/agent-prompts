@@ -1,0 +1,37 @@
+{
+  "term": "Architecture decision log",
+  "aka": ["decision log", "ADL"],
+  "meaning": "The complete, dated collection of a project's important design choices, in order, so newcomers can follow how the system came to be as it is.",
+  "definition": "Collected set of a project's or organization's architecture decision records.",
+  "phrases": [
+    "one place that lists every big technical choice we ever made",
+    "new developer wants to read the history of our design choices",
+    "numbered files in a docs folder about past technical choices",
+    "the people who built this are gone and i need the whole story of their choices",
+    "the folder in the backstage repository listing all their big choices by number",
+    "i scroll down, 2019 chose postgres, 2021 dropped it, 2023 back again",
+    "history of all technical choices",
+    "a ship has a logbook, where is the one for how this program got built"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Design Decision Log",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/design/design-reviews/decision-log/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architectural decision",
+      "url": "https://en.wikipedia.org/wiki/Architectural_decision",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architectural Decision Records",
+      "url": "https://adr.github.io/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

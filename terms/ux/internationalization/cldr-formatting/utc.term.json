@@ -1,0 +1,50 @@
+{
+  "term": "UTC",
+  "aka": ["Coordinated Universal Time"],
+  "meaning": "The one world time from which all local clocks are counted; servers and pilots use it so that a moment means the same everywhere.",
+  "definition": "International reference time standard, based on atomic clocks, from which local time offsets are stated.",
+  "phrases": [
+    "server log is several hours off from my own clock",
+    "save the exact moment of an event so every country agrees",
+    "what does the Z at the end of a date stand for",
+    "three offices abroad argue about when the outage began, we need one common clock",
+    "the crew on the space station lives by it, whatever country is below",
+    "time in the log is two hours behind my watch in summer and one in winter",
+    "neutral world clock for servers",
+    "is there a clock that belongs to nobody's country"
+  ],
+  "examples": [
+    {
+      "work": "ISO 8601",
+      "kind": "standard",
+      "year": 1988,
+      "how": "Marks times in this reference with the letter Z."
+    },
+    {
+      "work": "International Space Station",
+      "kind": "device",
+      "year": null,
+      "how": "The crew lives by this time instead of any country's."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Timed Text Markup Language 2 - W3C",
+      "url": "https://www.w3.org/TR/ttml2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coordinated Universal Time (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Coordinated_Universal_Time",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

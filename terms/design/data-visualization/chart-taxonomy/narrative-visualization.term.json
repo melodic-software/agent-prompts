@@ -1,0 +1,50 @@
+{
+  "term": "Narrative visualization",
+  "aka": [],
+  "meaning": "Charts do the telling: pictures of numbers, with captions and an order, lead me through a story as a news article or film would.",
+  "definition": "Visualization conveying a story through charts combined with sequence, text and emphasis.",
+  "phrases": [
+    "article where the charts themselves tell the story as I scroll",
+    "I want my graphs to tell a story, not just sit there",
+    "short film that explains war losses with growing rows of figures",
+    "my audience falls asleep over the numbers, i want a beginning, a turn and an end",
+    "Al Gore rides a lift up the CO2 curve while he talks us through it",
+    "i scroll down and the graph changes while the text says what happened next",
+    "story told with graphs",
+    "i write screenplays, can a row of diagrams have a hero and an ending"
+  ],
+  "examples": [
+    {
+      "work": "The Fallen of World War II",
+      "kind": "film",
+      "year": 2015,
+      "how": "Animated charts tell the human cost of the war."
+    },
+    {
+      "work": "Narrative Visualization: Telling Stories with Data",
+      "kind": "paper",
+      "year": 2010,
+      "how": "Maps out the genres and structures of such stories."
+    },
+    {
+      "work": "An Inconvenient Truth",
+      "kind": "film",
+      "year": 2006,
+      "how": "Al Gore builds his climate argument around projected charts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Narrative Visualization: Telling Stories with Data (PDF)",
+      "url": "https://idl.cs.washington.edu/files/2010-Narrative-InfoVis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data storytelling - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Data_storytelling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

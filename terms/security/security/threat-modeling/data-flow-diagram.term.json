@@ -1,0 +1,38 @@
+{
+  "term": "Data flow diagram",
+  "aka": ["DFD"],
+  "meaning": "A drawing of circles, boxes and arrows that shows where information enters a system, which parts handle it, where it is stored and where it leaves.",
+  "definition": "Diagram of external entities, processes, data stores and flows; in threat modeling, marked with trust boundaries.",
+  "phrases": [
+    "draw how customer information travels through our app",
+    "picture to start from when we look for ways to be attacked",
+    "chart with arrows between users, programs and stored files",
+    "new colleague asks where the customer address goes after the order form, i need a sketch",
+    "microsoft's free threat tool where i have to place bubbles and connect them first",
+    "i draw a round bubble for each program and two lines for the storage",
+    "bubbles arrows storage information path drawing",
+    "like a plumbing plan, but for information instead of water"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Threat Modeling Tool",
+      "kind": "software",
+      "year": null,
+      "how": "You draw the system this way, and it suggests threats"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data-flow diagram, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Data-flow_diagram",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Threat Modeling Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

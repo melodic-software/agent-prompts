@@ -1,0 +1,57 @@
+{
+  "term": "Exponential growth",
+  "aka": ["Exponential scaling"],
+  "meaning": "An amount that is multiplied by the same factor again and again, so it seems slow at first and then explodes to enormous sizes.",
+  "definition": "Growth by a constant factor per equal step, at a rate proportional to the current amount.",
+  "phrases": [
+    "numbers start small and then suddenly become absurdly huge",
+    "make each upgrade cost a fixed percentage more than the last",
+    "clicker game where I earn millions, then billions, then trillions",
+    "my game economy is fine for an hour, then prices have fifty digits",
+    "like the rice grains that double on every chess square",
+    "i get twice as much each time and soon it does not fit the screen",
+    "doubling again and again",
+    "two rabbits, then more and more, soon rabbits everywhere, what is that"
+  ],
+  "examples": [
+    {
+      "work": "Universal Paperclips",
+      "kind": "game",
+      "year": 2017,
+      "how": "Production climbs from single paperclips to astronomical numbers."
+    },
+    {
+      "work": "Antimatter Dimensions",
+      "kind": "game",
+      "year": 2016,
+      "how": "Numbers soon need shortened notation to be shown."
+    },
+    {
+      "work": "AdVenture Capitalist",
+      "kind": "game",
+      "year": 2014,
+      "how": "Income and prices keep multiplying to enormous amounts."
+    },
+    {
+      "work": "Cookie Clicker",
+      "kind": "game",
+      "year": 2013,
+      "how": "Each further building costs a fixed percentage more."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Exponential growth",
+      "url": "https://en.wikipedia.org/wiki/Exponential_growth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/the-rational-design-handbook-four-primary-metrics",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

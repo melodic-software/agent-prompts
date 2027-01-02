@@ -1,0 +1,38 @@
+{
+  "term": "Homogeneous coordinates",
+  "aka": ["Projective coordinates"],
+  "meaning": "Adding one extra number to a position so that shifting, turning, resizing and the shrinking of far things can all be done with the same multiplication.",
+  "definition": "Coordinates with one extra component, divided out to recover position, letting matrices express translation and perspective.",
+  "phrases": [
+    "why does a 3D position need a fourth number w",
+    "I can rotate by multiplying, but moving needs a separate addition",
+    "what is the extra 1 behind x, y, z in graphics code",
+    "turning and scaling fit in my 3x3 table but shifting does not",
+    "why does opengl's gl_position want four numbers for a spot on the screen",
+    "i write a 1 behind every point and a 0 behind every direction",
+    "fourth number for 3d points",
+    "painter, train rails meet on the horizon, how can numbers say that faraway spot"
+  ],
+  "examples": [
+    {
+      "work": "OpenGL",
+      "kind": "software",
+      "year": null,
+      "how": "Vertex positions leave the vertex shader with four numbers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "On a Microscopic Representation of Space-Time III",
+      "url": "https://arxiv.org/pdf/1508.06872",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Homogeneous coordinates",
+      "url": "https://en.wikipedia.org/wiki/Homogeneous_coordinates",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

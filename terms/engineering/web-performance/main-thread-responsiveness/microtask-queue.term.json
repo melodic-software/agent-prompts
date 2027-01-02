@@ -1,0 +1,31 @@
+{
+  "term": "Microtask queue",
+  "aka": [],
+  "meaning": "The waiting line for small follow-up jobs of a script. The browser empties it completely, including newcomers, before it turns to the next click, timer or redraw.",
+  "definition": "First-in, first-out queue of an event loop's pending microtasks.",
+  "phrases": [
+    "where do promise callbacks wait before they run",
+    "see the order in which pending promise callbacks will run",
+    "drawing the event loop for class, which line do promises join",
+    "hundreds of then calls are open, where do they stand until their turn",
+    "that javascript visualizer site with one box for timers and another for promises",
+    "i add a promise while others run and it still gets in before the timer",
+    "promise line before timer line",
+    "airport fast lane, even those who just came go first, does javascript have one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Import maps",
+      "url": "https://html.spec.whatwg.org/multipage/webappapis.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using microtasks in JavaScript with queueMicrotask() - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

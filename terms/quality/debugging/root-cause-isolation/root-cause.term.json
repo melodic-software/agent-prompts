@@ -1,0 +1,38 @@
+{
+  "term": "Root cause",
+  "aka": ["underlying cause"],
+  "meaning": "The thing at the very start of the chain that made everything else go wrong; remove it and the trouble does not return.",
+  "definition": "Originating cause in a failure's causal chain whose removal prevents recurrence.",
+  "phrases": [
+    "we keep fixing the same trouble and it always returns",
+    "how do I find what really started it, not just what broke",
+    "report after an outage should name what actually set it off",
+    "we replaced the fuse three times, but why does it keep blowing",
+    "air crash investigation episode where it all goes back to wrong windscreen bolts",
+    "i fix one error and the next one comes, what is behind all of them",
+    "deepest reason behind a failure",
+    "gardener: don't cut the leaves, get what's underground, but for computer trouble"
+  ],
+  "examples": [
+    {
+      "work": "Mayday",
+      "kind": "series",
+      "year": 2003,
+      "how": "Investigators trace air accidents back to what started them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Event correlation",
+      "url": "https://en.wikipedia.org/wiki/Event_correlation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Site Reliability Engineering: Effective Troubleshooting",
+      "url": "https://sre.google/sre-book/effective-troubleshooting/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

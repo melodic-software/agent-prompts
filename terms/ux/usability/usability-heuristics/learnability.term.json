@@ -1,0 +1,44 @@
+{
+  "term": "Learnability",
+  "aka": [],
+  "meaning": "How quickly first-time users get the hang of something: whether they manage basic tasks at once and how fast they become good at it.",
+  "definition": "Usability quality component: ease and speed with which new users reach proficiency.",
+  "phrases": [
+    "new staff need weeks before they can work with our program",
+    "make an app that newcomers understand within minutes",
+    "first level of an old platform game teaches you without words",
+    "volunteers help for one afternoon only, they must get our till at once",
+    "toddlers get the ipad after a minute, our program should be like that",
+    "first try was a mess, third time it went smoothly",
+    "easy to pick up for newcomers",
+    "card game test: can i explain it before the tea gets cold, now for software"
+  ],
+  "examples": [
+    {
+      "work": "Portal",
+      "kind": "game",
+      "year": 2007,
+      "how": "Early test chambers introduce one idea at a time."
+    },
+    {
+      "work": "Super Mario Bros.",
+      "kind": "game",
+      "year": 1985,
+      "how": "The first level teaches the basics through play, without instructions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Learnability (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Learnability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Measure Learnability of a User Interface (NN/g)",
+      "url": "https://www.nngroup.com/articles/measure-learnability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

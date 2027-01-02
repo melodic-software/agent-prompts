@@ -1,0 +1,50 @@
+{
+  "term": "Prototype",
+  "aka": [],
+  "meaning": "An early, rough model of a product that people can try, made to learn whether the idea works before the real one is built.",
+  "definition": "Preliminary model of a product, built to answer design questions before final production.",
+  "phrases": [
+    "I want to try my app idea before paying to build it",
+    "early test version that people can click through or hold",
+    "what do designers build first to see if an idea works",
+    "i have an invention in my head and want to hold a first try in my hands",
+    "dyson made thousands of test vacuum cleaners before the real one",
+    "it's held together with tape, but you can push the button and it moves",
+    "first rough working model",
+    "my first robot out of boxes, before i make the proper one"
+  ],
+  "examples": [
+    {
+      "work": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "year": 2017,
+      "how": "The developers tried ideas in a simple flat version before building the world."
+    },
+    {
+      "work": "Sprint",
+      "kind": "book",
+      "year": 2016,
+      "how": "Teams build a realistic facade in a day and test it with customers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prototype",
+      "url": "https://en.wikipedia.org/wiki/Prototype",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Paper Prototyping: Getting User Data Before You Code (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/paper-prototyping/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/game-platforms/storytelling-in-games-and-interactive-media-chapter-7",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

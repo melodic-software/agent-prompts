@@ -1,0 +1,63 @@
+{
+  "term": "Pitch detection",
+  "aka": ["pitch tracking"],
+  "meaning": "The computer listens to one singing voice or one instrument and tells you which note is sounding at each moment, and whether it is sharp or flat.",
+  "definition": "Estimation of a signal's fundamental frequency, and thus its perceived note, over time.",
+  "phrases": [
+    "app that tells me which note I am singing",
+    "check in my game whether the player sings the right note",
+    "karaoke game shows my voice as a line over the melody",
+    "i practice violin alone and need to see when i am flat",
+    "how does singstar know whether i hit the note",
+    "i hum into the phone and it writes a letter like a or f sharp",
+    "which single note is sung",
+    "my parrot whistles all day, can the computer say which tone it is"
+  ],
+  "examples": [
+    {
+      "work": "Just Sing",
+      "kind": "game",
+      "year": 2016,
+      "how": "Scores how well singers follow a song."
+    },
+    {
+      "work": "Rock Band",
+      "kind": "game",
+      "year": 2007,
+      "how": "Judges the singer's notes through a microphone."
+    },
+    {
+      "work": "SingStar",
+      "kind": "game",
+      "year": 2004,
+      "how": "Compares the sung notes with the melody on screen."
+    },
+    {
+      "work": "Auto-Tune",
+      "kind": "software",
+      "year": null,
+      "how": "Measures the sung pitch before moving it to the right note."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Julius O. Smith III: Spectral Audio Signal Processing",
+      "url": "https://ccrma.stanford.edu/~jos/sasp/Short_Time_Fourier_Transform.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pitch detection algorithm - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pitch_detection_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

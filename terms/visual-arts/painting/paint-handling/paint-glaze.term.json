@@ -1,0 +1,44 @@
+{
+  "term": "Paint glaze",
+  "aka": ["Glaze", "Glazing"],
+  "meaning": "A thin, see-through layer of color brushed over dry paint, which changes the color beneath like stained glass and makes it look deeper.",
+  "definition": "Thin, transparent paint layer over dry paint that optically modifies the color beneath.",
+  "phrases": [
+    "how did old painters make red cloth glow from within",
+    "I want to tint a dried area without covering it",
+    "thin transparent color over a gray painting turns it into skin",
+    "my painted ruby looks like brick, it should shine from deep inside",
+    "van eyck's green dress that looks like colored glass",
+    "i brush a bit of red with lots of oil over dry yellow and it turns orange",
+    "see-through oil color over dry layer",
+    "colored sunglasses laid on top of a finished picture"
+  ],
+  "examples": [
+    {
+      "work": "Arnolfini Portrait",
+      "kind": "artwork",
+      "year": 1434,
+      "how": "Van Eyck layered thin, translucent oil colors for depth."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Computer-Generated Watercolor, University of Washington",
+      "url": "https://grail.cs.washington.edu/projects/watercolor/paper_small.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cseweb.ucsd.edu",
+      "url": "https://cseweb.ucsd.edu/%7Eravir/tvcg.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glaze (painting technique)",
+      "url": "https://en.wikipedia.org/wiki/Glaze_(painting_technique)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

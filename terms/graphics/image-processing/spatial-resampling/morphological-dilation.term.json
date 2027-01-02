@@ -1,0 +1,38 @@
+{
+  "term": "Morphological dilation",
+  "aka": ["Dilation", "Dilate"],
+  "meaning": "A white shape grows outward by a few dots on all sides, so thin lines get thicker and small holes shrink.",
+  "definition": "Morphological operation that expands bright regions by taking the maximum under the structuring element.",
+  "phrases": [
+    "make my cut-out mask a few pixels bigger all around",
+    "thin lines in the scan should become thicker",
+    "grow the white area so it covers the whole object edge",
+    "mask for removing the lamp is too tight, a rim of it stays",
+    "like expand selection in photoshop, but on a black and white picture",
+    "letters in my scan got bolder and the hole in the e is almost shut",
+    "grow white pixels outward",
+    "snowman gets another coat of snow all around"
+  ],
+  "examples": [
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "Provides it as a function named dilate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenCV: Morphological Transformations",
+      "url": "https://docs.opencv.org/4.x/d9/d61/tutorial_py_morphological_ops.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dilation (morphology) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dilation_(morphology)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

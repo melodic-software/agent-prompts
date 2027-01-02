@@ -1,0 +1,50 @@
+{
+  "term": "Aggregate awareness",
+  "aka": ["Aggregate navigation"],
+  "meaning": "I ask the big detailed data a question, and the system quietly answers from a smaller, already totaled copy whenever that copy is enough.",
+  "definition": "Automatic query rewriting to the smallest aggregate table that can answer correctly.",
+  "phrases": [
+    "reporting tool picks the small summarized copy by itself",
+    "make dashboards fast without telling users which summary to query",
+    "yearly sales chart loads instantly although the raw data is huge",
+    "analysts keep hitting the giant table although the monthly totals are right there",
+    "looker does something where it picks the smaller table on its own",
+    "per year it's instant, but down at single receipts it takes a minute",
+    "query automatically uses smaller table",
+    "smart waiter brings the jug that's already poured and rarely goes to the cellar"
+  ],
+  "examples": [
+    {
+      "work": "The Data Warehouse Toolkit",
+      "kind": "book",
+      "year": 1996,
+      "how": "Discusses redirecting queries to summaries without the user noticing."
+    },
+    {
+      "work": "Looker",
+      "kind": "software",
+      "year": null,
+      "how": "Sends queries to the smallest suitable summary table."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aggregate awareness – Looker documentation",
+      "url": "https://cloud.google.com/looker/docs/aggregate_awareness",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Aggregate (data warehouse) – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aggregate_(data_warehouse)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Aggregate Fact Tables or OLAP Cubes – Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/aggregate-fact-table-cube/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

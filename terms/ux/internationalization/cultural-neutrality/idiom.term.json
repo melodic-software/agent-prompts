@@ -1,0 +1,38 @@
+{
+  "term": "Idiom",
+  "aka": ["idiomatic expression"],
+  "meaning": "A fixed saying like \"kick the bucket\" whose meaning cannot be guessed from its words, and which makes no sense when translated word for word.",
+  "definition": "Fixed expression whose meaning cannot be deduced from its individual words.",
+  "phrases": [
+    "\"it's raining cats and dogs\" became nonsense in the translation",
+    "avoid sayings that foreign readers cannot understand",
+    "Amelia Bedelia takes every saying literally",
+    "my german colleague says he only understands train station and everyone is lost",
+    "drax in guardians of the galaxy thinks nothing goes over his head because he would catch it",
+    "she told me to break a leg and i thought she was being mean",
+    "saying not meant as written",
+    "dad says the car cost an arm and a leg, but he still has both"
+  ],
+  "examples": [
+    {
+      "work": "Amelia Bedelia",
+      "kind": "book",
+      "year": 1963,
+      "how": "A housekeeper takes instructions such as \"dress the chicken\" literally."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Idiom",
+      "url": "https://en.wikipedia.org/wiki/Idiom",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

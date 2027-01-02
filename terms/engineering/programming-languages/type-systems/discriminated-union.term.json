@@ -1,0 +1,50 @@
+{
+  "term": "Discriminated union",
+  "aka": ["Sum type", "Tagged union", "Disjoint union", "Variant type"],
+  "meaning": "A value is exactly one of several listed cases, and a label inside tells which, so loading, failed and done cannot be true together.",
+  "definition": "Type whose value is exactly one of several tagged alternatives, each able to carry data.",
+  "phrases": [
+    "replace loading, error and success flags that contradict each other",
+    "a value that is either a result or an error, never both",
+    "TypeScript narrows my object after I check its kind field",
+    "my page shows the spinner and the error text together, that must be impossible",
+    "redux actions with a type string, and the switch then knows which payload it has",
+    "i write if shape.kind is circle and then the editor only offers me radius",
+    "one of several cases plus label",
+    "a parcel with a sticker, book or shoes, and only ever one of them inside"
+  ],
+  "examples": [
+    {
+      "work": "F#",
+      "kind": "software",
+      "year": null,
+      "how": "Has them as a built-in kind of type, under this name."
+    },
+    {
+      "work": "Rust",
+      "kind": "software",
+      "year": null,
+      "how": "Enums carry different data for each case."
+    },
+    {
+      "work": "TypeScript",
+      "kind": "software",
+      "year": null,
+      "how": "Checking a shared literal property narrows the type."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Narrowing - TypeScript documentation",
+      "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tagged union",
+      "url": "https://en.wikipedia.org/wiki/Tagged_union",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Schema validation",
+  "aka": [],
+  "meaning": "Incoming data is compared with a written description of its expected shape, and anything with missing parts or the wrong kind of value is rejected.",
+  "definition": "Automated check that data conforms to a schema's structure, types and constraints.",
+  "phrases": [
+    "someone sent text where a number belongs and the program crashed",
+    "check that incoming data has all required parts before using it",
+    "the AI returned badly structured data, how do I catch it",
+    "supplier sent a file without prices and we noticed only when the invoices went out",
+    "pydantic complains that my input should be a valid integer",
+    "i leave out the birthday and the program refuses my file right away",
+    "check incoming json against rules",
+    "baby toy where the square block will not go in the round hole, for data"
+  ],
+  "examples": [
+    {
+      "work": "Ajv",
+      "kind": "software",
+      "year": null,
+      "how": "Checks data against JSON Schema in JavaScript programs."
+    },
+    {
+      "work": "Visual Studio Code",
+      "kind": "software",
+      "year": null,
+      "how": "Underlines entries in known JSON files that break their schema."
+    }
+  ],
+  "sources": [
+    {
+      "title": "JSON Schema Validation",
+      "url": "https://json-schema.org/draft/2020-12/json-schema-validation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MongoDB Manual: TTL Indexes",
+      "url": "https://www.mongodb.com/docs/manual/core/index-ttl/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

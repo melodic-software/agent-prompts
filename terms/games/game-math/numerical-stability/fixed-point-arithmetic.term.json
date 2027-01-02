@@ -1,0 +1,50 @@
+{
+  "term": "Fixed-point arithmetic",
+  "aka": ["Fixed-point math", "Fixed point"],
+  "meaning": "Storing fractions as whole numbers with an agreed, unchanging place for the decimal mark, like counting money in cents.",
+  "definition": "Arithmetic on fractions stored as integers with a fixed, implicit scale factor.",
+  "phrases": [
+    "store prices or positions as whole numbers, like cents instead of dollars",
+    "need fractions on a chip that only handles whole numbers",
+    "old console games shake slightly because positions snap to small steps",
+    "my little microcontroller has no decimals, how do i still store 2.75",
+    "how the first doom did fractions on computers without decimal hardware",
+    "i store 1.5 as 150 and remember to put the dot back",
+    "whole numbers pretending to be decimals",
+    "shopkeeper, i count everything in pennies so i never need a comma"
+  ],
+  "examples": [
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "Its engine calculates positions with whole numbers on a shared scale."
+    },
+    {
+      "work": "PlayStation",
+      "kind": "device",
+      "year": null,
+      "how": "Its 3D hardware calculates without a moving decimal mark."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LLVM Language Reference Manual",
+      "url": "https://llvm.org/docs/LangRef.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fixed-point arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Fixed-point_arithmetic",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lou's Pseudo 3d Page",
+      "url": "https://www.extentofthejam.com/pseudo/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

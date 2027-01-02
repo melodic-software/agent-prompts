@@ -1,0 +1,56 @@
+{
+  "term": "Customization",
+  "aka": [],
+  "meaning": "You rearrange the toolbar, choose the colors and hide what you never use, so the program suits you because you changed it yourself.",
+  "definition": "User-initiated changes to a product's appearance, layout, content or behavior.",
+  "phrases": [
+    "I want to move the buttons to where I need them",
+    "let people choose which panels show up on their start page",
+    "every player can arrange the screen elements the way they like",
+    "half of these buttons i never touch, i want them gone from my view",
+    "firefox, where i can throw icons out of the bar and give it other colors",
+    "i made everything purple and put the calculator at the top",
+    "change layout and colors myself",
+    "seat and mirrors set just for me, like in my truck, but in the accounting program"
+  ],
+  "examples": [
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Players rearrange the interface and install add-ons that change it."
+    },
+    {
+      "work": "Android",
+      "kind": "software",
+      "year": null,
+      "how": "People place apps and widgets on the home screen themselves."
+    },
+    {
+      "work": "Visual Studio Code",
+      "kind": "software",
+      "year": null,
+      "how": "Users choose themes, key bindings and the position of panels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ribbons, Windows design guidelines",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/uxguide/cmd-ribbons",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Customization vs. Personalization in the User Experience",
+      "url": "https://www.nngroup.com/articles/customization-personalization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Malleable software (Ink & Switch)",
+      "url": "https://www.inkandswitch.com/essay/malleable-software/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

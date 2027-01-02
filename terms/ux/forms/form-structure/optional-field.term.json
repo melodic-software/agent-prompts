@@ -1,0 +1,38 @@
+{
+  "term": "Optional field",
+  "aka": ["Optional form field"],
+  "meaning": "A box on the page that I am allowed to leave empty and can still send everything.",
+  "definition": "Form field that may be left empty, ideally marked as such in its label.",
+  "phrases": [
+    "can I skip this box and still send the page",
+    "show people which questions they may leave blank",
+    "do I have to give my phone number at the checkout",
+    "i don't have a middle name, will it let me go on without",
+    "amazon lets me leave the apartment line blank because i live in a house",
+    "i left the fax number blank and it still went through",
+    "box that may stay blank",
+    "my daughter asks if she must write something in every box or just the important ones"
+  ],
+  "examples": [
+    {
+      "work": "Web Form Design: Filling in the Blanks",
+      "kind": "book",
+      "year": 2008,
+      "how": "Luke Wroblewski discusses when and how to mark such fields."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Marking Required Fields in Forms (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/required-fields/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Required and optional form fields (Baymard Institute)",
+      "url": "https://baymard.com/blog/required-optional-form-fields",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

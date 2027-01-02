@@ -1,0 +1,38 @@
+{
+  "term": "OpenTimelineIO",
+  "aka": ["OTIO"],
+  "meaning": "A free, open file format and code library moves the order and lengths of clips from one editing program to another, without the footage.",
+  "definition": "Open-source API and interchange format for editorial timelines, referencing media rather than containing it.",
+  "phrases": [
+    "move my edit between different video programs with an open format",
+    "read and change a list of cuts with a Python script",
+    "animation studio's open source project for exchanging edits between tools",
+    "our studio's programmer needs to read cuts from five editing programs",
+    "that thing pixar gave away so edits can travel between programs",
+    "i install it with pip and it lists all clips from my edit",
+    "open source edit interchange library",
+    "something like pdf for the order of clips, so everyone can open it"
+  ],
+  "examples": [
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "Timelines can be exported and imported in this format."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenTimelineIO documentation",
+      "url": "https://opentimelineio.readthedocs.io/en/latest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Edit decision list",
+      "url": "https://en.wikipedia.org/wiki/Edit_decision_list",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

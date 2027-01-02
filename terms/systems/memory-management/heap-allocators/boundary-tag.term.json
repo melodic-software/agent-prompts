@@ -1,0 +1,44 @@
+{
+  "term": "Boundary tag",
+  "aka": [],
+  "meaning": "Each piece of memory has its size and used-or-free mark written at both its front and its end, so a neighbor can be checked instantly.",
+  "definition": "Size and status metadata at both ends of a block, enabling constant-time coalescing with neighbors.",
+  "phrases": [
+    "find out at once whether the piece of memory before mine is free",
+    "why store the size a second time at the end of each piece",
+    "joining free neighbors is slow because my malloc searches the whole list",
+    "can't tell whether the chunk to the left is free without walking from the start",
+    "knuth's programming book, size written on both ends so you can merge backwards",
+    "the last bytes of the piece before mine tell me how long it is",
+    "chunk size in header and footer",
+    "like train wagons with a sign on the front and the back, readable from either side"
+  ],
+  "examples": [
+    {
+      "work": "The Art of Computer Programming, Volume 1",
+      "kind": "book",
+      "year": 1968,
+      "how": "Donald Knuth describes the method for managing memory blocks."
+    },
+    {
+      "work": "dlmalloc",
+      "kind": "software",
+      "year": null,
+      "how": "Doug Lea's allocator marks blocks this way to merge them quickly."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Memory Allocator",
+      "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Magazines and Vmem: Extending the Slab Allocator to Many CPUs and Arbitrary Resources",
+      "url": "https://www.usenix.org/legacy/publications/library/proceedings/usenix01/full_papers/bonwick/bonwick_html/index.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

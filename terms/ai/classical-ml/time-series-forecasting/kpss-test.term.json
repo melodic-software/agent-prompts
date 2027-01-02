@@ -1,0 +1,50 @@
+{
+  "term": "KPSS test",
+  "aka": ["Kwiatkowski-Phillips-Schmidt-Shin test"],
+  "meaning": "Before forecasting, I want a check that starts by assuming my series is steady around a level or trend, and raises an alarm if it wanders off.",
+  "definition": "Hypothesis test whose null hypothesis is stationarity of a time series around a level or trend.",
+  "phrases": [
+    "check that assumes my sales series is steady until proven otherwise",
+    "does this series keep returning to its level or drift away for good",
+    "second opinion on steadiness when the usual wandering check is unclear",
+    "i want a check that presumes calm and must be convinced of wandering",
+    "what r's automatic forecasting uses to decide how often to subtract",
+    "here a small p-value is bad news: my series is not steady",
+    "presume steady series, small p bad",
+    "innocent until proven guilty, but for a wobbly sales line"
+  ],
+  "examples": [
+    {
+      "work": "Forecasting: Principles and Practice",
+      "kind": "book",
+      "year": 2013,
+      "how": "The textbook uses the test to decide on differencing."
+    },
+    {
+      "work": "Testing the null hypothesis of stationarity against the alternative of a unit root",
+      "kind": "paper",
+      "year": 1992,
+      "how": "Four authors introduce the test that carries their initials."
+    },
+    {
+      "work": "statsmodels",
+      "kind": "software",
+      "year": null,
+      "how": "The Python library includes the test among its time-series tools."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stationarity and differencing, Forecasting: Principles and Practice",
+      "url": "https://otexts.com/fpp3/stationarity.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "KPSS test",
+      "url": "https://en.wikipedia.org/wiki/KPSS_test",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

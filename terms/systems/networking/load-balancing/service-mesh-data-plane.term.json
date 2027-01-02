@@ -1,0 +1,50 @@
+{
+  "term": "Service mesh data plane",
+  "aka": [],
+  "meaning": "All the small helpers beside our services that actually pass on every call between them, and encrypt, count and retry it on the way.",
+  "definition": "Service mesh component of proxies that intercept and carry all service-to-service traffic.",
+  "phrases": [
+    "proxies next to each service that handle every call between them",
+    "which part of Istio really touches the requests",
+    "encrypt and measure calls between services without changing their code",
+    "every team wrote its own retry and encryption code, can something beside the app do it",
+    "linkerd puts a tiny rust proxy next to each pod",
+    "kubectl suddenly says 2/2 containers although i only deployed one",
+    "envoy sidecars carrying the actual traffic",
+    "bodyguards who walk along with every employee and carry all their messages"
+  ],
+  "examples": [
+    {
+      "work": "Envoy",
+      "kind": "software",
+      "year": null,
+      "how": "The proxy that several service meshes use to carry requests."
+    },
+    {
+      "work": "Istio",
+      "kind": "software",
+      "year": null,
+      "how": "Sends the traffic between services through its proxies."
+    },
+    {
+      "work": "Linkerd",
+      "kind": "software",
+      "year": null,
+      "how": "Places a small proxy of its own beside each service."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Istio: Architecture",
+      "url": "https://istio.io/latest/docs/ops/deployment/architecture/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Service mesh",
+      "url": "https://en.wikipedia.org/wiki/Service_mesh",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "CIE XYZ",
+  "aka": ["CIE 1931 XYZ", "CIEXYZ", "CIE 1931 color space"],
+  "meaning": "The neutral measuring system from 1931 that describes every visible color with three numbers, independent of any screen or printer, and serves as the bridge between all others.",
+  "definition": "CIE 1931 device-independent linear color space of three tristimulus values, with Y equal to luminance.",
+  "phrases": [
+    "device-independent color numbers that all other color systems refer to",
+    "I want to convert colors from one screen's system to another",
+    "three color numbers that my light meter shows, with Y as brightness",
+    "i have a printer color and a screen color, which neutral system lies in between",
+    "easyrgb formulas always go through these three in-between numbers first",
+    "three numbers, the middle one is simply how bright it is, none belongs to a screen",
+    "neutral three number color system 1931",
+    "all currencies were once priced in gold, what is the gold for color systems"
+  ],
+  "examples": [
+    {
+      "work": "sRGB (IEC 61966-2-1)",
+      "kind": "standard",
+      "year": 1999,
+      "how": "Defines its colors by a conversion to these three numbers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CIE 1931 color space",
+      "url": "https://en.wikipedia.org/wiki/CIE_1931_color_space",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

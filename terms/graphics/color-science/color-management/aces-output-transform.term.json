@@ -1,0 +1,44 @@
+{
+  "term": "ACES Output Transform",
+  "aka": ["Output Transform"],
+  "meaning": "The last step of the film academy's color system: it turns stored scene light into a picture for one kind of screen, such as cinema, television or a brighter display.",
+  "definition": "ACES view transform that renders scene-referred ACES values for a particular display, with tone and gamut mapping.",
+  "phrases": [
+    "last film color step that makes the picture fit my screen",
+    "I want one movie master for cinema, TV and bright HDR screens",
+    "my film academy color files look flat and wrong without the final conversion",
+    "one academy project, five deliveries, which setting do i change for each",
+    "oscars academy setup in davinci resolve, last dropdown says rec 709 or 1000 nits",
+    "i flip the last menu from cinema to tv and the film still looks alike",
+    "academy film system final screen step",
+    "the plug adapter at the end of the cable, one per screen, for academy film colors"
+  ],
+  "examples": [
+    {
+      "work": "Academy Color Encoding System 1.0",
+      "kind": "standard",
+      "year": 2014,
+      "how": "Supplies ready conversions for cinema, television and HDR displays."
+    },
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "ACES projects ask for a conversion that matches the monitor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Academy Color Encoding System",
+      "url": "https://en.wikipedia.org/wiki/Academy_Color_Encoding_System",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OCIO, Display Transforms and Misconceptions",
+      "url": "https://chrisbrejon.com/articles/ocio-display-transforms-and-misconceptions/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

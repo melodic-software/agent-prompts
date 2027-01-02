@@ -1,0 +1,50 @@
+{
+  "term": "Standard streams",
+  "aka": ["stdio", "standard I/O streams"],
+  "meaning": "Every command-line program starts with three ready-made channels: one for what comes in, one for results, and one for warnings and failures.",
+  "definition": "Preconnected channels of a process: standard input, standard output and standard error.",
+  "phrases": [
+    "which three channels does every program get at start",
+    "keep input, results and warnings of a command apart",
+    "what do the numbers 0, 1 and 2 mean in shells",
+    "i start another program from mine and must connect its input and both outputs",
+    "c has stdin and two more like it, ready before main even runs",
+    "my textbook draws a box with one arrow in and two arrows out",
+    "fd 0 1 2 explained",
+    "one mouth and two exits, every program is born that way"
+  ],
+  "examples": [
+    {
+      "work": "Bash",
+      "kind": "software",
+      "year": null,
+      "how": "Redirects each of the three channels by number."
+    },
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "Collects what containers write to their two output channels as logs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Standard streams",
+      "url": "https://en.wikipedia.org/wiki/Standard_streams",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "stdin(3)",
+      "url": "https://man7.org/linux/man-pages/man3/stdout.3.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "llama.cpp HTTP server documentation",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

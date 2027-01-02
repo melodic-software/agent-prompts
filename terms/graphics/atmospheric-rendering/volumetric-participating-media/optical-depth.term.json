@@ -1,0 +1,44 @@
+{
+  "term": "Optical depth",
+  "aka": ["optical thickness"],
+  "meaning": "One number for how much haze lies between you and something, adding up thickness along the whole line of sight, which tells how strongly it is dimmed.",
+  "definition": "Dimensionless integral of light extinction along a path; higher values mean less transmittance.",
+  "phrases": [
+    "number for how much fog is between the camera and an object",
+    "want haze to dim things by thickness and distance added together",
+    "why does the sun look dimmer and redder near the horizon",
+    "need to know how see-through my cloud is along one line, short or long",
+    "the figure on nasa maps for how thick the saharan dust is overhead",
+    "straight up i see stars, toward the horizon the same haze hides them",
+    "haze amount along line of sight",
+    "count how many veils hang between me and the bride"
+  ],
+  "examples": [
+    {
+      "work": "Physically Based Rendering, 4th edition",
+      "kind": "book",
+      "year": 2023,
+      "how": "The chapter on transmittance uses it to compute how light fades."
+    },
+    {
+      "work": "Precomputed Atmospheric Scattering",
+      "kind": "paper",
+      "year": 2008,
+      "how": "Sky colors depend on how much air the light has crossed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Transmittance - Physically Based Rendering",
+      "url": "https://pbr-book.org/4ed/Volume_Scattering/Transmittance",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Optical depth, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Optical_depth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

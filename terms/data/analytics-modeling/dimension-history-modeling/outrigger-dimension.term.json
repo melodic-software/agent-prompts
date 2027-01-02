@@ -1,0 +1,38 @@
+{
+  "term": "Outrigger dimension",
+  "aka": ["Outrigger"],
+  "meaning": "A descriptive list, such as customers, points to a second descriptive list, such as details of their first purchase date, instead of repeating those details.",
+  "definition": "Dimension referenced by another dimension rather than directly by the fact table.",
+  "phrases": [
+    "may my customer list refer to the calendar list",
+    "store the opening day details of each shop without copying them",
+    "list of products links to another list, not to the sales",
+    "my staff list repeats weekday and quarter of the hiring date, can it point elsewhere instead",
+    "a wikipedia person box links to the birthplace article, can my description lists link like that",
+    "i click from the sale to the customer and from there on to another info list",
+    "customer list pointing to date list",
+    "each house file refers to a neighborhood file, so not every house describes the neighborhood again"
+  ],
+  "examples": [
+    {
+      "work": "The Data Warehouse Toolkit",
+      "kind": "book",
+      "year": 1996,
+      "how": "Permits them in moderation, for example for dates."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dimension (data warehouse) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dimension_(data_warehouse)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Outrigger Dimensions - Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/outrigger-dimension/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

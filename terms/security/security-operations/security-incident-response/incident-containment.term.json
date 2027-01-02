@@ -1,0 +1,44 @@
+{
+  "term": "Incident containment",
+  "aka": ["Containment"],
+  "meaning": "The moment in a break-in when you stop it from getting worse: block the intruder's access and keep the trouble from spreading, before cleaning up.",
+  "definition": "Incident response phase that limits an attack's spread and damage before eradication and recovery.",
+  "phrases": [
+    "Hackers are in our network right now, how do we limit the damage",
+    "I want to keep the virus from reaching more computers first",
+    "Company shut down its pipeline to keep an attack from spreading",
+    "files are getting locked right now, how do we save the departments not hit yet",
+    "like shutting the watertight doors on the titanic, only the leak is a hacker",
+    "they turned off accounts and unplugged half the network before even looking for the cause",
+    "stop ongoing hack getting worse",
+    "firefighter here, we first dig a line around the fire, what's that with hackers"
+  ],
+  "examples": [
+    {
+      "work": "Colonial Pipeline ransomware attack",
+      "kind": "event",
+      "year": 2021,
+      "how": "The company halted pipeline operations to limit the attack."
+    },
+    {
+      "work": "NIST SP 800-61",
+      "kind": "standard",
+      "year": 2004,
+      "how": "Describes it as a step in handling security incidents."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Computer Security Incident Handling Guide (NIST SP 800-61 Rev. 2)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r2.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Computer security",
+      "url": "https://en.wikipedia.org/wiki/Computer_security",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Tool schema",
+  "aka": ["Tool definition", "Function schema"],
+  "meaning": "A machine-readable form tells an AI exactly what a function is called, which inputs it needs and of what kind, such as \"date, required\".",
+  "definition": "Specification of a tool given to a model: name, description and input schema.",
+  "phrases": [
+    "AI leaves out a required input or sends text instead of a number",
+    "define exactly which inputs the AI may pass to my function",
+    "JSON that lists the parameters and types the AI can use",
+    "how do i tell the model my function wants a city and a number, both mandatory",
+    "like an online checkout with red stars at the boxes you must fill in, but for an ai",
+    "i have to write a block with properties, type: string and a list called required",
+    "function parameters types required json",
+    "electrician here: which plug goes in which socket, written down so the robot can't get it wrong"
+  ],
+  "examples": [
+    {
+      "work": "Model Context Protocol",
+      "kind": "standard",
+      "year": 2024,
+      "how": "Every tool states its inputs as a JSON Schema."
+    },
+    {
+      "work": "OpenAI API",
+      "kind": "software",
+      "year": null,
+      "how": "Developers describe functions to the model with JSON Schema."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tool use overview (Claude documentation)",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tools (Model Context Protocol specification)",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/tools",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

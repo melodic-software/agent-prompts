@@ -1,0 +1,44 @@
+{
+  "term": "Bell curve",
+  "aka": ["bell-curve distribution"],
+  "meaning": "Most results land near the middle and very high or low ones are rare, so the graph has one round hump that fades evenly on both sides.",
+  "definition": "Symmetric, single-peaked graph of the normal distribution, or a similarly shaped distribution, clustering around the mean.",
+  "phrases": [
+    "rolling several dice gives mostly middle numbers, rarely extremes",
+    "want loot damage mostly average, with very rare high and low values",
+    "hump-shaped graph of people's heights from school",
+    "my random enemy heights look wrong, giants are as common as average ones",
+    "that iq chart where most people sit around 100 and few are far off",
+    "i dropped balls through rows of nails and they piled up in the middle",
+    "most average, few extremes graph",
+    "shoe seller, i sell loads of middle sizes and hardly any tiny or huge ones"
+  ],
+  "examples": [
+    {
+      "work": "Dungeons & Dragons",
+      "kind": "game",
+      "year": 1974,
+      "how": "Ability scores from three summed dice cluster around the middle."
+    },
+    {
+      "work": "Galton board",
+      "kind": "device",
+      "year": null,
+      "how": "Falling balls pile up into a hump in the middle slots."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Normal distribution",
+      "url": "https://en.wikipedia.org/wiki/Normal_distribution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://wikipedia.com/wiki/Gamemode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

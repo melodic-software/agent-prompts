@@ -1,0 +1,51 @@
+{
+  "term": "Customer satisfaction",
+  "aka": ["guest satisfaction", "customer happiness"],
+  "meaning": "How pleased people are with what they bought or how they were treated; fast service and fair prices raise it, long lines and dirt lower it.",
+  "definition": "Measure of how well a product or service meets customer expectations.",
+  "phrases": [
+    "my park visitors are getting grumpy and spending less",
+    "measure how pleased people are with my shop",
+    "visitors frown and go home early in RollerCoaster Tycoon",
+    "how do i stop people leaving one star reviews for my cafe",
+    "smiley buttons at the airport toilet asking how it was",
+    "little faces over the queue turn from green to red while they wait",
+    "happy shoppers come back percentage",
+    "granny says the hotel was lovely and she will book again, can you count that"
+  ],
+  "examples": [
+    {
+      "work": "Two Point Hospital",
+      "kind": "game",
+      "year": 2018,
+      "how": "Patients' happiness depends on waiting, comfort and care."
+    },
+    {
+      "work": "RollerCoaster Tycoon",
+      "kind": "game",
+      "year": 1999,
+      "how": "Every guest has a happiness that rides, prices and litter change."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Word list - Google developer documentation style guide",
+      "url": "https://developers.google.com/style/word-list",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Customer satisfaction (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Customer_satisfaction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unpacking the Progress Making Forces Diagram",
+      "url": "https://jobstobedone.org/radio/unpacking-the-progress-making-forces-diagram/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

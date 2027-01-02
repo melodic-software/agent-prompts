@@ -1,0 +1,31 @@
+{
+  "term": "BroadcastChannel",
+  "aka": ["Broadcast Channel API"],
+  "meaning": "I log out in one tab, and all other open tabs of the same site should notice at once and log out too, without asking the server.",
+  "definition": "API for publish-subscribe messaging among same-origin tabs, frames and workers over a named channel.",
+  "phrases": [
+    "send a message to all open tabs of my site",
+    "log out everywhere when the user logs out in one tab",
+    "dark mode changed in one window but not in the other",
+    "shop is open in three windows and the basket number differs in each",
+    "like whatsapp web noticing that it is already open in another window",
+    "i change the language in one window and the others should switch by themselves",
+    "talk between tabs same website",
+    "is there an intercom for browser windows, i say it once and all hear it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Web messaging",
+      "url": "https://html.spec.whatwg.org/multipage/web-messaging.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Broadcast Channel API - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Broadcast_Channel_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

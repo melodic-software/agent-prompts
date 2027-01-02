@@ -1,0 +1,44 @@
+{
+  "term": "Code splitting",
+  "aka": ["bundle splitting", "chunk splitting"],
+  "meaning": "Instead of sending a site's whole program at once, it is cut into pieces, and each piece is fetched only when a screen needs it.",
+  "definition": "Dividing a JavaScript bundle into chunks that load on demand or in parallel.",
+  "phrases": [
+    "First visit downloads code for screens nobody has opened yet",
+    "Only fetch the chart editor's code when someone opens it",
+    "My web app's single program file has grown to five megabytes",
+    "only admins use the report section, yet every visitor downloads it",
+    "webpack complains about one giant file, how do i cut it up",
+    "i click on settings and only then a small new js file arrives",
+    "break javascript bundle into pieces",
+    "novel in installments, you get the chapter when you reach it, for app code"
+  ],
+  "examples": [
+    {
+      "work": "Next.js",
+      "kind": "software",
+      "year": null,
+      "how": "Splits an application's code by route automatically."
+    },
+    {
+      "work": "webpack",
+      "kind": "software",
+      "year": null,
+      "how": "Writes separate chunks at entry points and dynamic imports."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Code Splitting - webpack",
+      "url": "https://webpack.js.org/guides/code-splitting/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Code splitting - MDN Glossary",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Code_splitting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

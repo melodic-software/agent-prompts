@@ -1,0 +1,50 @@
+{
+  "term": "MERL BRDF database",
+  "aka": ["MERL 100", "MERL dataset"],
+  "meaning": "A well-known free collection of laboratory recordings showing how one hundred real paints, metals, plastics and fabrics reflect light from all angles.",
+  "definition": "Public set of measured BRDFs of 100 isotropic materials from Mitsubishi Electric Research Laboratories.",
+  "phrases": [
+    "free download of real reflection recordings for a hundred materials",
+    "famous set of 100 measured paints, metals and fabrics",
+    "which real data do researchers test their shiny surface formulas on",
+    "need real reference data to check my shine formula and cannot afford a lab",
+    "the hundred sample balls a mitsubishi research lab measured and gave to universities",
+    "files called alum-bronze, blue-fabric and chrome-steel, all ending in binary",
+    "free lab gloss data paints cloth",
+    "free archive for a librarian where each drawer holds how one real paint shines"
+  ],
+  "examples": [
+    {
+      "work": "Physically-Based Shading at Disney",
+      "kind": "paper",
+      "year": 2012,
+      "how": "Examines the whole collection to design a new reflection formula."
+    },
+    {
+      "work": "A Data-Driven Reflectance Model",
+      "kind": "paper",
+      "year": 2003,
+      "how": "Introduces the recordings and builds a model from them."
+    },
+    {
+      "work": "BRDF Explorer",
+      "kind": "software",
+      "year": null,
+      "how": "Opens the recordings and plots them beside formulas."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Reflection Models, Further Reading",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Further_Reading",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MERL BRDF Database",
+      "url": "https://www.merl.com/research/downloads/BRDF",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

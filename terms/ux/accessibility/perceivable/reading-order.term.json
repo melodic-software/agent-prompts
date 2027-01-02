@@ -1,0 +1,44 @@
+{
+  "term": "Reading order",
+  "aka": [],
+  "meaning": "The sequence in which a page's or document's pieces are read aloud to a blind person, which may jump around although it looks tidy.",
+  "definition": "Sequence in which assistive technology presents page or document content, set by markup or tags.",
+  "phrases": [
+    "The PDF is read aloud column by column in the wrong sequence",
+    "Make the spoken sequence of my slides match how they look",
+    "Text-reading software reads the sidebar in the middle of the article",
+    "my blind pupil hears the footnote before the paragraph in the worksheet",
+    "powerpoint has a panel where i drag the boxes into the turn they get spoken",
+    "the voice starts with the caption, then the bottom, then the title",
+    "which text block comes first aloud",
+    "as if somebody shuffled my cards before reading them to grandpa"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Acrobat",
+      "kind": "software",
+      "year": null,
+      "how": "Has a tool to check and correct it in PDF files."
+    },
+    {
+      "work": "Microsoft PowerPoint",
+      "kind": "software",
+      "year": null,
+      "how": "Has a pane to arrange it for the objects on a slide."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PDF3: Ensuring correct tab and reading order in PDF documents",
+      "url": "https://www.w3.org/WAI/WCAG22/Techniques/pdf/PDF3",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ARIA states and properties (attributes)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

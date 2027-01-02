@@ -1,0 +1,44 @@
+{
+  "term": "Maximum segment size",
+  "aka": ["MSS", "TCP MSS"],
+  "meaning": "When two computers start a reliable connection, each tells the other the largest piece of actual content it accepts at a time, not counting the labels around it.",
+  "definition": "Largest TCP payload an endpoint accepts in one segment, excluding TCP and IP headers.",
+  "phrases": [
+    "connection opens through the VPN but big pages never load",
+    "limit the content size of each piece, without headers",
+    "number 1460 that appears when a connection starts",
+    "our office tunnel stalls on big replies until both sides agree to send smaller bites",
+    "router checkbox that clamps 1460 down to 1452 on a dsl line",
+    "first line of my capture says win 64240 and next to it 1460, what is that",
+    "largest tcp payload announced in syn",
+    "tell the cook beforehand how big a bite you can chew, plate not included"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9293",
+      "kind": "standard",
+      "year": 2022,
+      "how": "The current TCP specification defines this option."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 5681: TCP Congestion Control",
+      "url": "https://www.rfc-editor.org/rfc/rfc5681",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Maximum segment size",
+      "url": "https://en.wikipedia.org/wiki/Maximum_segment_size",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "tcp(7): Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/tcp.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

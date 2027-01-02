@@ -1,0 +1,44 @@
+{
+  "term": "TCP FIN",
+  "aka": ["FIN", "FIN segment"],
+  "meaning": "The small marker one computer puts in a message to say: I have nothing more to send you, but I can still listen until you are done too.",
+  "definition": "TCP control flag announcing that the sender has no more data to send.",
+  "phrases": [
+    "which message tells the other computer that I am done sending",
+    "connection stays half open because one side never said goodbye",
+    "saw a goodbye flag in a network capture at the end of a download",
+    "other side must learn that my upload is complete while i still wait for its reply",
+    "nmap scan -sf sends only the goodbye flag",
+    "read returns zero bytes, apparently the other end has finished talking",
+    "end of data flag tcp header",
+    "the word at the end of french films, but my network tool shows it"
+  ],
+  "examples": [
+    {
+      "work": "RFC 793",
+      "kind": "standard",
+      "year": 1981,
+      "how": "Defines the flag among the control bits of TCP."
+    },
+    {
+      "work": "Wireshark",
+      "kind": "software",
+      "year": null,
+      "how": "Labels segments that carry this flag in a capture."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9293: Transmission Control Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

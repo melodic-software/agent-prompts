@@ -1,0 +1,57 @@
+{
+  "term": "Vote kick",
+  "aka": ["kick vote"],
+  "meaning": "The players in a match decide together, by pressing yes or no, whether one disruptive person is thrown out at once.",
+  "definition": "In-game vote by which players remove a participant from a match or server.",
+  "phrases": [
+    "press yes to throw this guy out of our match",
+    "how can a group get rid of a troll without an admin",
+    "someone in Left 4 Dead started a poll to remove me",
+    "one guy stands in the corner and does nothing, can we remove him together",
+    "pressing f1 in counter-strike to get the idle guy out",
+    "a box pops up, remove dave, two say yes, and dave is gone",
+    "team decides to remove player",
+    "on survivor they all write a name and that one leaves, my lobby needs this"
+  ],
+  "examples": [
+    {
+      "work": "Payday 2",
+      "kind": "game",
+      "year": 2013,
+      "how": "A crew can decide by majority to remove a member"
+    },
+    {
+      "work": "Counter-Strike: Global Offensive",
+      "kind": "game",
+      "year": 2012,
+      "how": "A team can remove a teammate by majority"
+    },
+    {
+      "work": "Left 4 Dead 2",
+      "kind": "game",
+      "year": 2009,
+      "how": "Survivors can remove a teammate by majority"
+    },
+    {
+      "work": "Team Fortress 2",
+      "kind": "game",
+      "year": 2007,
+      "how": "A team can remove one of its players by majority"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Team Fortress 2",
+      "url": "https://en.wikipedia.org/wiki/Team_Fortress_2",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Voting - Official Team Fortress Wiki",
+      "url": "https://wiki.teamfortress.com/wiki/Voting",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

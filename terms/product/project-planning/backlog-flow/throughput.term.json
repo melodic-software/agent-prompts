@@ -1,0 +1,44 @@
+{
+  "term": "Throughput",
+  "aka": ["Work item throughput"],
+  "meaning": "How many pieces of work a team completely finishes in a given period, such as eleven tasks a week.",
+  "definition": "Flow metric: number of work items finished per unit of time.",
+  "phrases": [
+    "how many tasks do we actually finish per week",
+    "predict the end date from how many items we complete",
+    "everyone is busy but few tasks get finished each month",
+    "want to know if we really deliver more since we hired two people",
+    "like burgers served per hour at mcdonald's, but for our office team",
+    "i count the cards that landed in the done column since monday",
+    "finished tasks per week count",
+    "baker asks how many loaves leave the shop daily, not how many are baking"
+  ],
+  "examples": [
+    {
+      "work": "Kanban Guide",
+      "kind": "standard",
+      "year": 2020,
+      "how": "Names it as one of four required measures of flow."
+    },
+    {
+      "work": "Actionable Agile Metrics for Predictability",
+      "kind": "book",
+      "year": 2015,
+      "how": "Shows how counts of finished items support forecasts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Kanban Guide",
+      "url": "https://kanbanguides.org/english/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Official Guide to the Kanban Method",
+      "url": "https://kanban.university/kanban-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Cryptographic agility",
+  "aka": ["Crypto agility", "Algorithm agility"],
+  "meaning": "A system is built so that a broken or outdated scrambling method can be swapped for a better one without rebuilding everything.",
+  "definition": "System ability to replace cryptographic algorithms and parameters quickly, without redesign or major disruption.",
+  "phrases": [
+    "how do we prepare our software for replacing today's encryption when quantum computers arrive",
+    "replace an outdated hash algorithm without rewriting the whole product",
+    "stored data should say which encryption method was used for it",
+    "md5 is hardcoded in two hundred places and now we have to get rid of it",
+    "the web's long painful move from sha-1 to sha-256, how do i avoid that next time",
+    "i want to pick the encryption method in a setting, not deep in the code",
+    "swap encryption algorithm easily later",
+    "build the door so that you can change the lock without buying a new door"
+  ],
+  "examples": [
+    {
+      "work": "RFC 7696",
+      "kind": "standard",
+      "year": 2015,
+      "how": "Gives guidelines for making internet protocols able to change algorithms."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 7696: Guidelines for Cryptographic Algorithm Agility and Selecting Mandatory-to-Implement Algorithms",
+      "url": "https://www.rfc-editor.org/rfc/rfc7696",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cryptographic agility",
+      "url": "https://en.wikipedia.org/wiki/Cryptographic_agility",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

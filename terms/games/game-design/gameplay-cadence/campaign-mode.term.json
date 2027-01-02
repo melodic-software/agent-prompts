@@ -1,0 +1,50 @@
+{
+  "term": "Campaign mode",
+  "aka": ["campaign"],
+  "meaning": "The part of a game where I play through a connected series of missions with a story, instead of single matches against others.",
+  "definition": "Single-player or cooperative game mode of linked missions in set order, usually story-driven with rising difficulty.",
+  "phrases": [
+    "I want to play the story missions, not online matches",
+    "our strategy game needs linked missions that teach the units",
+    "where are the Halo levels with the story",
+    "i hate playing strangers, is there something with missions for me alone",
+    "call of duty, the part with captain price before you go online",
+    "i click play alone and there are chapters with little films between them",
+    "story missions in order, single player",
+    "the part that is a book with chapters, not a football league"
+  ],
+  "examples": [
+    {
+      "work": "StarCraft II: Wings of Liberty",
+      "kind": "game",
+      "year": 2010,
+      "how": "Linked missions follow Jim Raynor between battles."
+    },
+    {
+      "work": "Halo: Combat Evolved",
+      "kind": "game",
+      "year": 2001,
+      "how": "A series of story levels is separate from multiplayer matches."
+    },
+    {
+      "work": "Age of Empires II: The Age of Kings",
+      "kind": "game",
+      "year": 1999,
+      "how": "Linked scenarios follow historical figures such as Joan of Arc."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Battle for Wesnoth Manual",
+      "url": "https://www.wesnoth.org/manual/stable/manual.en.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

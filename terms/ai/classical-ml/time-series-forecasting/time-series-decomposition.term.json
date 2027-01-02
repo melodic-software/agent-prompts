@@ -1,0 +1,44 @@
+{
+  "term": "Time series decomposition",
+  "aka": [],
+  "meaning": "Taking a wiggly line of numbers over time apart into its long-run direction, its repeating yearly or weekly pattern and the random rest.",
+  "definition": "Separation of a time series into components, typically trend, seasonality and remainder.",
+  "phrases": [
+    "separate real growth from the yearly ups and downs in my sales",
+    "one chart split into several stacked panels, the last one just noise",
+    "what remains after removing the repeating pattern from monthly numbers",
+    "i want to subtract summer from my ice cream sales and see what is left",
+    "the hawaii co2 curve split into a climb, a yearly wave and some fuzz",
+    "i see four strips under each other, the original, a smooth one, waves and crumbs",
+    "pull climb and waves apart",
+    "sound man splits a song into bass, beat and hiss, can i do so with sales figures"
+  ],
+  "examples": [
+    {
+      "work": "STL: A Seasonal-Trend Decomposition Procedure Based on Loess",
+      "kind": "paper",
+      "year": 1990,
+      "how": "Introduces a widely used method and applies it to carbon dioxide data."
+    },
+    {
+      "work": "statsmodels",
+      "kind": "software",
+      "year": null,
+      "how": "Plots a series with its trend, seasonal and residual parts below each other."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Time series decomposition, Forecasting: Principles and Practice",
+      "url": "https://otexts.com/fpp3/decomposition.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Decomposition of time series",
+      "url": "https://en.wikipedia.org/wiki/Decomposition_of_time_series",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

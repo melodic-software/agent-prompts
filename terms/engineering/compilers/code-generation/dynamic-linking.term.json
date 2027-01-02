@@ -1,0 +1,50 @@
+{
+  "term": "Dynamic linking",
+  "aka": [],
+  "meaning": "A program does not contain the library code it uses. It is connected to separate library files on the computer when it starts or while it runs.",
+  "definition": "Linking against shared libraries at load time or run time instead of copying their code.",
+  "phrases": [
+    "program will not start because a DLL is missing",
+    "let many programs share one copy of a library on disk",
+    "replace a library without building the program again",
+    "works here, but the other linux pc says cannot open shared object file",
+    "windows game says msvcp140.dll was not found",
+    "my exe is only 20 kb, where is all the code it calls",
+    "dll so library loaded at startup",
+    "restaurant gets its bread from the bakery every morning and bakes none itself, for programs"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Most distributions ship programs that use shared .so libraries."
+    },
+    {
+      "work": "macOS",
+      "kind": "software",
+      "year": null,
+      "how": "Programs use shared system libraries and frameworks."
+    },
+    {
+      "work": "Microsoft Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Programs use DLL files that the system loads for them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dynamic linker",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_linking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ELF interposition and -Bsymbolic",
+      "url": "https://maskray.me/blog/2021-05-16-elf-interposition-and-bsymbolic",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

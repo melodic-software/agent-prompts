@@ -1,0 +1,44 @@
+{
+  "term": "Miller's law",
+  "aka": ["Magical number seven"],
+  "meaning": "The claim that people can hold only about five to nine separate items in their head at once, such as digits of a phone number.",
+  "definition": "Heuristic that immediate memory span is seven, plus or minus two, items; later estimates say four.",
+  "phrases": [
+    "how many items can a person remember at once",
+    "is there a rule that menus should have at most seven entries",
+    "I forget the code when it has more than seven digits",
+    "boss says no list longer than nine things, where does that come from",
+    "simon, the toy with the colored lights, i always fail after about seven beeps",
+    "someone reads digits to me and after the seventh i lose them",
+    "seven plus or minus two things",
+    "are there seven dwarfs because nobody can keep more names in their head"
+  ],
+  "examples": [
+    {
+      "work": "The Magical Number Seven, Plus or Minus Two",
+      "kind": "paper",
+      "year": 1956,
+      "how": "George Miller describes the limit that was later named after him."
+    },
+    {
+      "work": "Simon",
+      "kind": "device",
+      "year": null,
+      "how": "Players repeat a growing sequence of lights until they lose track."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Miller's law",
+      "url": "https://en.wikipedia.org/wiki/Miller's_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Miller's Law | Laws of UX",
+      "url": "https://lawsofux.com/millers-law/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

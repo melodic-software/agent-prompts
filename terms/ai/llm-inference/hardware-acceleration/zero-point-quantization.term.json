@@ -1,0 +1,44 @@
+{
+  "term": "Zero-point quantization",
+  "aka": ["asymmetric quantization"],
+  "meaning": "Squeezing an AI's numbers into small integers with a shifted scale, so that a lopsided range, such as -1 to 5, uses all the available steps.",
+  "definition": "Quantization mapping real values to integers with a scale factor and a zero point.",
+  "phrases": [
+    "values are mostly positive, so half of my integer range goes unused",
+    "map an uneven range of decimals onto 0 to 255 without waste",
+    "the rounding formula has a scale and also an added offset",
+    "my range runs from -0.3 to 6 and a scale centered in the middle fits badly",
+    "tensorflow lite's formula is scale times q minus something, what is the something",
+    "in the model viewer each layer has a scale and next to it a number like 128",
+    "lopsided range integer scale offset",
+    "slide the strip on the thermometer until every mark is used, even if nought sits off center"
+  ],
+  "examples": [
+    {
+      "work": "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Compares it with a scheme that has no offset."
+    },
+    {
+      "work": "ONNX Runtime",
+      "kind": "software",
+      "year": null,
+      "how": "Stores a scale and an offset with compressed values."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Quantization, Hugging Face Optimum",
+      "url": "https://huggingface.co/docs/optimum/concept_guides/quantization",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Comprehensive Study on Quantization Techniques for Large Language Models",
+      "url": "https://arxiv.org/pdf/2411.02530",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

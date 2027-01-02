@@ -1,0 +1,44 @@
+{
+  "term": "Requirements traceability",
+  "aka": [],
+  "meaning": "Being able to follow each documented wish through the project: who asked for it, where it was designed and built, and which test proves that it works.",
+  "definition": "Ability to trace each requirement's life through recorded links from origin to design, code and tests.",
+  "phrases": [
+    "who asked for this feature and where was it tested",
+    "keep track of every customer wish from request to finished test",
+    "spreadsheet that links each spec line to its test",
+    "customer asks what happened to his wish from march and nobody can find it",
+    "i can follow my dhl parcel the whole way, why not a customer's wish",
+    "each wish gets a number and i find that number again in the tests",
+    "follow each wish through project",
+    "butcher knows which farm the steak came from, can programmers say that about features"
+  ],
+  "examples": [
+    {
+      "work": "ISO 26262",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Road vehicle safety standard that requires safety requirements to be traceable."
+    },
+    {
+      "work": "IBM DOORS",
+      "kind": "software",
+      "year": null,
+      "how": "Requirements tool known for linking requirements across documents."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SWE-052 - Bidirectional Traceability, NASA Software Engineering Handbook",
+      "url": "https://swehb.nasa.gov/display/SWEHBVC/SWE-052+-+Bidirectional+Traceability",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Requirements traceability (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Requirements_traceability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

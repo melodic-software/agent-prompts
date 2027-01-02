@@ -1,0 +1,44 @@
+{
+  "term": "Visual question answering",
+  "aka": ["VQA"],
+  "meaning": "The task: a computer gets a picture and a written question such as \"How many dogs are there?\" and must give the right short answer.",
+  "definition": "Task of answering a natural-language question about an image.",
+  "phrases": [
+    "test whether an AI can say how many dogs a photo shows",
+    "compare models on questions about photos",
+    "app where blind people ask something about a photo they took",
+    "i need a fair exam on how well models reply about pictures",
+    "the clevr puzzles with colored cubes and balls, what is that kind of exercise called",
+    "street picture, question is which color is the bus, machine says red",
+    "image plus question short answer benchmark",
+    "kindergarten game, show a page and ask where the ball is, but for computers"
+  ],
+  "examples": [
+    {
+      "work": "VizWiz Grand Challenge: Answering Visual Questions from Blind People",
+      "kind": "paper",
+      "year": 2018,
+      "how": "Collects photos and spoken questions from blind people."
+    },
+    {
+      "work": "VQA: Visual Question Answering",
+      "kind": "paper",
+      "year": 2015,
+      "how": "Defines the task and provides pictures, questions and answers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "VQA: Visual Question Answering",
+      "url": "https://arxiv.org/abs/1505.00468",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "par.nsf.gov",
+      "url": "https://par.nsf.gov/servlets/purl/10396871",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Instability metric",
+  "aka": ["instability"],
+  "meaning": "A number from zero to one for a part of a program: does it mostly rely on others, or do others mostly rely on it?",
+  "definition": "Package metric: efferent coupling divided by total coupling; 0 is maximally stable, 1 unstable.",
+  "phrases": [
+    "which packages are risky to change because so many others need them",
+    "put a number on how easily a package can be changed",
+    "is there a score from zero to one for package dependencies",
+    "want to know before i touch it whether this package is a leaf or a pillar",
+    "ndepend gives every assembly a value from 0 to 1, near 1 means easy to change",
+    "i count the arrows going out, divide by all its arrows and get 0.8",
+    "arrows out divided by all arrows",
+    "does this part lean on others or do others lean on it, as a grade"
+  ],
+  "examples": [
+    {
+      "work": "Fundamentals of Software Architecture",
+      "kind": "book",
+      "year": 2020,
+      "how": "Explains it together with abstractness and the main sequence."
+    },
+    {
+      "work": "NDepend",
+      "kind": "software",
+      "year": null,
+      "how": "Plots packages by instability and abstractness."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ArchUnit User Guide",
+      "url": "https://www.archunit.org/userguide/html/000_Index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software package metrics - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Software_package_metrics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

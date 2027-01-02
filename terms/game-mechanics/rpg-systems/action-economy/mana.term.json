@@ -1,0 +1,51 @@
+{
+  "term": "Mana",
+  "aka": ["MP", "magic points", "mana pool"],
+  "meaning": "Each spell uses up some of a blue bar, and when it is empty, I cannot cast until it refills or I drink a potion.",
+  "definition": "Magical resource spent to cast spells, usually shown as a number or bar.",
+  "phrases": [
+    "blue bar runs out and I can't cast anything",
+    "limit how often a wizard can use spells",
+    "blue potion that lets my sorceress cast again",
+    "my mage is useless after five fireballs, what has she run out of",
+    "diablo blue globe at the bottom right is empty",
+    "it says not enough and the spell won't go off until i wait",
+    "magic energy spent on spells",
+    "petrol for wizards, what is the stuff in the tank called"
+  ],
+  "examples": [
+    {
+      "work": "League of Legends",
+      "kind": "game",
+      "year": 2009,
+      "how": "Most champions spend it on abilities, and it refills slowly."
+    },
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Mages and priests spend a blue bar to cast."
+    },
+    {
+      "work": "Diablo II",
+      "kind": "game",
+      "year": 2000,
+      "how": "A blue globe drains with each spell, and blue potions refill it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magic (game terminology)",
+      "url": "https://en.wikipedia.org/wiki/Magic_(game_terminology)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dungeon Crawl Stone Soup manual",
+      "url": "https://raw.githubusercontent.com/crawl/crawl/master/crawl-ref/docs/crawl_manual.rst",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

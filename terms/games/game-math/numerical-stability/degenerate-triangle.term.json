@@ -1,0 +1,44 @@
+{
+  "term": "Degenerate triangle",
+  "aka": ["Zero-area triangle"],
+  "meaning": "A three-cornered piece of a 3D model that is squashed so flat that all its corners lie on one line, so it covers nothing and has no facing direction.",
+  "definition": "Triangle with zero area because its vertices are collinear or coincide; it has no surface normal.",
+  "phrases": [
+    "my 3D model has pieces squashed into a line with no surface",
+    "clean up invisible sliver pieces in a model before export",
+    "why does one piece of my model have no direction for lighting",
+    "import fails because some faces have no size at all",
+    "3d print check in blender complains about zero faces, what are those",
+    "i pulled two corners together and now a piece is there that nobody can see",
+    "flat collapsed face, no area",
+    "i folded my paper triangle to a line, is it still a triangle"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a cleanup command that removes faces without area."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CGAL: Polygon Mesh Processing",
+      "url": "https://doc.cgal.org/latest/Polygon_mesh_processing/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulkan specification: Acceleration Structures",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/accelstructures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Degeneracy (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Degenerate_triangle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Dynamic dispatch",
+  "aka": [],
+  "meaning": "The same call, such as \"draw yourself\", reaches different code depending on which actual object receives it, and that is decided only while the program runs.",
+  "definition": "Run-time selection of which implementation of a polymorphic operation to call.",
+  "phrases": [
+    "the right version of a method is picked while the program runs",
+    "call draw on a list of mixed shapes without checking each one",
+    "why does my base class pointer call the wrong method in C++",
+    "i have a long if chain asking is it a dog, is it a cat, before it speaks",
+    "unreal calls tick on every actor and my own version of it runs",
+    "i call speak on three animals in a list and it goes woof, meow, moo",
+    "runtime picks which override runs",
+    "shout do your job in a hospital and the nurse and the cook each do something else"
+  ],
+  "examples": [
+    {
+      "work": "C++",
+      "kind": "software",
+      "year": null,
+      "how": "Virtual functions are chosen by the object's actual type."
+    },
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "Overridden instance methods are chosen by the object's actual class."
+    },
+    {
+      "work": "Smalltalk",
+      "kind": "software",
+      "year": null,
+      "how": "Every message send looks up its method at run time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dynamic dispatch",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_dispatch",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data Locality, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/data-locality.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "k-CFA: Determining types and/or control-flow in languages like Python, Java and Scheme (Matt Might)",
+      "url": "https://matt.might.net/articles/implementation-of-kcfa-and-0cfa/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

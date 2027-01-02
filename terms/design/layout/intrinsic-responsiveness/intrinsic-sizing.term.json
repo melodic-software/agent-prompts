@@ -1,0 +1,31 @@
+{
+  "term": "Intrinsic sizing",
+  "aka": ["content-based sizing"],
+  "meaning": "A box gets its width or height from what is inside it, so a button grows with its label instead of cutting it off.",
+  "definition": "CSS sizing determined by a box's content, such as min-content or max-content.",
+  "phrases": [
+    "button should be as wide as its text",
+    "box that grows with its content instead of a set width",
+    "German translation no longer fits the button",
+    "my button chops off the last word when somebody writes a longer one",
+    "whatsapp bubbles are tiny for ok and wide for a long message",
+    "i type more words and the box gets bigger by itself",
+    "box hugs its words",
+    "like shrink wrap for a web page, it fits tightly around whatever you put in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Box Sizing Module Level 3, W3C",
+      "url": "https://www.w3.org/TR/css-sizing-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intrinsic size, MDN Glossary",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Intrinsic_Size",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Sim-to-real transfer",
+  "aka": ["sim2real"],
+  "meaning": "A robot or camera system practices only in a computer-made world, and then has to work with real objects, light and friction.",
+  "definition": "Deployment of a model or policy trained in simulation to the real world, bridging the reality gap.",
+  "phrases": [
+    "my robot works perfectly in the virtual world but fails on the table",
+    "train a robot in software first, then use it for real",
+    "robot hand learned a Rubik's Cube on a computer, then did it",
+    "my drone flies perfectly in gazebo and hits the wall in the garage",
+    "the robot dog anymal learned hiking in a virtual landscape first",
+    "on screen the arm grabs every cup, on my desk it misses by two centimeters",
+    "robot virtual training reality gap",
+    "pilots start in the flight simulator, what if the pupil is a robot"
+  ],
+  "examples": [
+    {
+      "work": "Solving Rubik's Cube with a Robot Hand",
+      "kind": "paper",
+      "year": 2019,
+      "how": "A robot hand trained only in simulation handles a real cube."
+    },
+    {
+      "work": "Sim-to-Real Transfer of Robotic Control with Dynamics Randomization",
+      "kind": "paper",
+      "year": 2017,
+      "how": "A robot arm learns to push objects in simulation first."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sim-to-Real Transfer of Robotic Control with Dynamics Randomization",
+      "url": "https://arxiv.org/abs/1710.06537",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Federated learning",
+      "url": "https://en.wikipedia.org/wiki/Federated_learning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

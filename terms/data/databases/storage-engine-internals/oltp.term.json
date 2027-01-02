@@ -1,0 +1,44 @@
+{
+  "term": "OLTP",
+  "aka": ["online transaction processing"],
+  "meaning": "The everyday work behind tills, bookings and bank transfers: a great many people at once, each reading or changing just a few records, and each expecting an instant, reliable result.",
+  "definition": "Transaction processing workload of many concurrent, short transactions, each reading or writing few rows.",
+  "phrases": [
+    "thousands of customers ordering at once, each order saved immediately and correctly",
+    "what kind of database fits a shop checkout or ticket booking",
+    "system has to handle many tiny updates rather than big reports",
+    "hundreds of cashiers booking sales together, none may wait longer than a blink",
+    "what kind of system handles visa card payments, masses of tiny changes per second",
+    "every click on buy writes two or three rows and must be done right away",
+    "short transactions, many users, checkout",
+    "bank teller work rather than head office analysis, what's the computer term"
+  ],
+  "examples": [
+    {
+      "work": "TPC-C",
+      "kind": "standard",
+      "year": 1992,
+      "how": "Benchmark that imitates a wholesaler's order entry."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Often runs the daily business of web applications."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Amazon Redshift: Columnar storage",
+      "url": "https://docs.aws.amazon.com/redshift/latest/dg/c_columnar_storage_disk_mem_mgmnt.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Online transaction processing",
+      "url": "https://en.wikipedia.org/wiki/Online_transaction_processing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

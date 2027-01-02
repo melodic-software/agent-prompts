@@ -1,0 +1,44 @@
+{
+  "term": "Use-after-free",
+  "aka": ["UAF"],
+  "meaning": "A program gives a piece of memory back but later reads or writes it anyway, although something else may live there by now.",
+  "definition": "Memory safety error: accessing memory through a pointer after that memory was freed.",
+  "phrases": [
+    "program crashes randomly because it touches something already deleted",
+    "values suddenly change after I deleted an object in C++",
+    "browser security update mentions access to memory that was already released",
+    "callback fires after its object was destroyed and reads nonsense",
+    "internet explorer hole from 2014 where attackers used an object that was already deleted",
+    "i freed my struct, then printed a field, and sometimes it even still works",
+    "reading released memory c bug",
+    "moved out but still walked in with the old key, and strangers live there now"
+  ],
+  "examples": [
+    {
+      "work": "Operation Aurora",
+      "kind": "event",
+      "year": 2010,
+      "how": "Attackers used such a flaw in Internet Explorer against several companies."
+    },
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Its security release notes often list fixed flaws of this kind."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CWE-416: Use After Free",
+      "url": "https://cwe.mitre.org/data/definitions/416.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dangling pointer",
+      "url": "https://en.wikipedia.org/wiki/Dangling_pointer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

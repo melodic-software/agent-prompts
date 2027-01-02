@@ -1,0 +1,38 @@
+{
+  "term": "Position bias",
+  "aka": ["positional bias"],
+  "meaning": "When an AI that picks the better of two answers prefers one because it was shown first or last, and changes its mind when they are swapped.",
+  "definition": "LLM judge bias favoring an answer for its position in the prompt.",
+  "phrases": [
+    "AI picks a different winner when I swap the two answers",
+    "stop the automatic judge from always preferring the first answer",
+    "the AI kept choosing option A in my comparison of two texts",
+    "whichever reply i put on top wins, that can't be right",
+    "like voters ticking the top name on the ballot, only here it's an ai",
+    "i showed the same two texts both ways round and it said 'the first' each time",
+    "ai scorer prefers whatever comes first",
+    "my daughter always takes the cookie on the left, does the robot do that too"
+  ],
+  "examples": [
+    {
+      "work": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Shows that swapping two answers can change the verdict."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+      "url": "https://ar5iv.labs.arxiv.org/html/2306.05685",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM-as-a-Judge (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/LLM-as-a-Judge",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Adhesion",
+  "aka": [],
+  "meaning": "Two different things that touch hold on to each other, so mud, wet cloth or slime peels off slowly instead of simply coming away.",
+  "definition": "Attraction between surfaces of different materials in contact, which resists their separation.",
+  "phrases": [
+    "wet shirt clings to skin and peels off slowly",
+    "make slime stick to the wall when it touches",
+    "mud stays on the boot instead of falling straight off",
+    "honey in my simulation rolls off the spoon in beads, it should hang on",
+    "post-it note holds on the fridge and comes off again without tearing",
+    "i pull the tape and it resists, then comes off bit by bit",
+    "surfaces stick together pull apart slowly",
+    "why does snow hold on to my wool gloves, asks my daughter"
+  ],
+  "examples": [
+    {
+      "work": "World of Goo",
+      "kind": "game",
+      "year": 2008,
+      "how": "Some goo balls stick to surfaces and hold a structure there."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MuJoCo documentation: Computation",
+      "url": "https://mujoco.readthedocs.io/en/stable/computation/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adhesion (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Adhesion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

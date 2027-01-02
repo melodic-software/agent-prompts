@@ -1,0 +1,44 @@
+{
+  "term": "Mesh deformer",
+  "aka": [],
+  "meaning": "I want to bend, twist or squash a finished 3D model with a few sliders that I can animate or switch off, without moving its points by hand.",
+  "definition": "Tool that reshapes a mesh by moving its existing vertices according to an adjustable rule.",
+  "phrases": [
+    "twist a finished 3D tower with one slider",
+    "my model bends in jagged steps instead of a smooth curve",
+    "make a cartoon character squash when it lands",
+    "i need a road sign bent as if a truck hit it, adjustable afterwards",
+    "bend, twist and taper from 3ds max, what are such things called",
+    "i turn a knob and my straight tube curls up like a banana",
+    "adjustable squash and bend for models",
+    "funhouse mirror, but it really changes the shape of my 3d dog"
+  ],
+  "examples": [
+    {
+      "work": "Autodesk Maya",
+      "kind": "software",
+      "year": null,
+      "how": "Has bend, twist, squash and many other tools of this type."
+    },
+    {
+      "work": "Cinema 4D",
+      "kind": "software",
+      "year": null,
+      "how": "Bends and twists objects with tools placed beneath them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Attribute Transfer geometry node",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/attribtransfer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Direct Skinning Methods and Deformation Primitives",
+      "url": "https://skinning.org/direct-methods.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

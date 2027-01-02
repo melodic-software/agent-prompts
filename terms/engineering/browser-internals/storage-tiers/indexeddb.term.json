@@ -1,0 +1,38 @@
+{
+  "term": "IndexedDB",
+  "aka": ["IDB", "Indexed Database API"],
+  "meaning": "The browser's built-in database, where a website can keep large amounts of searchable data on your own device and use it without a connection.",
+  "definition": "Transactional, indexed object database built into browsers for structured data and files.",
+  "phrases": [
+    "store thousands of records in the browser for offline use",
+    "save files and objects when the simple key-value storage is too small",
+    "web app still shows my messages without internet",
+    "our repair app must search ten thousand parts in a basement with no signal",
+    "google docs lets me edit offline, where in chrome does it keep all that",
+    "i see object stores with keys in the developer tools, full of the site's records",
+    "offline database in browser javascript",
+    "librarian asks, can a website keep its own card catalogue on my computer"
+  ],
+  "examples": [
+    {
+      "work": "WhatsApp Web",
+      "kind": "website",
+      "year": null,
+      "how": "It keeps chat data in the browser's own database."
+    }
+  ],
+  "sources": [
+    {
+      "title": "IndexedDB API (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/IndexedDB",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Visual language",
+  "aka": ["Design language"],
+  "meaning": "Shared colors, shapes, type, icons and movement make all of a company's products or a game's screens look as if they belong together.",
+  "definition": "Shared system of color, type, shape, imagery and motion giving products a recognizable character.",
+  "phrases": [
+    "our apps look as if different companies made them",
+    "make all screens share the same shapes, colors and icon style",
+    "how Apple or Braun products are recognizable without the logo",
+    "customers don't realize our three apps belong to the same company",
+    "persona 5 menus, shops and battles all share that jagged red and black look",
+    "all the icons are thin and round, all the corners match, it feels like one family",
+    "consistent colors shapes icons across products",
+    "you can tell siblings by the nose, how do products get a family face"
+  ],
+  "examples": [
+    {
+      "work": "Persona 5",
+      "kind": "game",
+      "year": 2016,
+      "how": "Menus share jagged shapes, tilted lettering and strong red and black."
+    },
+    {
+      "work": "Material Design",
+      "kind": "standard",
+      "year": 2014,
+      "how": "Google's shared look uses surfaces, bold color and meaningful motion."
+    },
+    {
+      "work": "IBM Design Language",
+      "kind": "website",
+      "year": null,
+      "how": "Describes the shared look of IBM's products and communication."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Design tokens - Adobe Spectrum",
+      "url": "https://spectrum.adobe.com/page/design-tokens/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design language - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Design_language",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

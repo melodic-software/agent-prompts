@@ -1,0 +1,31 @@
+{
+  "term": "Input delay",
+  "aka": ["INP input delay"],
+  "meaning": "The first part of a slow reaction: I have tapped, but the page is still busy with something else and has not even started on it.",
+  "definition": "First part of interaction latency: from user input until its event handlers start running.",
+  "phrases": [
+    "why does my click wait before its code even starts",
+    "page is busy with other scripts when somebody taps a button",
+    "typing in a search box right after opening: letters wait",
+    "tap on the menu during loading and my function only begins 300 ms later",
+    "chrome's performance panel splits my click into three parts, what is the first one",
+    "i click and for a moment not even the button's own code wakes up",
+    "wait before click code starts",
+    "the phone rings, but the clerk is still finishing another call"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Optimize input delay - web.dev",
+      "url": "https://web.dev/articles/optimize-input-delay",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PerformanceEventTiming - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/PerformanceEventTiming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

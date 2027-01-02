@@ -1,0 +1,38 @@
+{
+  "term": "Clearcoat",
+  "aka": ["coat layer"],
+  "meaning": "A thin, clear, glossy layer over another material, as on car paint or varnished wood. It shows its own sharp reflection above the duller shine below.",
+  "definition": "Thin transparent dielectric layer over a base material, adding its own specular lobe.",
+  "phrases": [
+    "car paint shows two shines, one sharp and one blurry",
+    "add a layer of varnish over my wood material",
+    "shiny see-through skin on top of carbon fiber",
+    "my piano should look lacquered, with the black still soft under a sharp reflection",
+    "the cars in gran turismo have a crisp reflection lying over the paint color",
+    "the wood is dull but something like a glass skin reflects my window",
+    "gleaming lacquer over paint",
+    "last see-through polish i put over the nail color so it gleams"
+  ],
+  "examples": [
+    {
+      "work": "Physically-Based Shading at Disney",
+      "kind": "paper",
+      "year": 2012,
+      "how": "Includes it as a parameter of the studio's material model."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "KHR_materials_clearcoat (Khronos glTF extension)",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/main/extensions/2.0/Khronos/KHR_materials_clearcoat/README.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

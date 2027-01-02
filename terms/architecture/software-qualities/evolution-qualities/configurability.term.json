@@ -1,0 +1,44 @@
+{
+  "term": "Configurability",
+  "aka": [],
+  "meaning": "Whoever runs the software can change how it behaves through the settings it provides, without touching or rebuilding its code.",
+  "definition": "Degree to which behavior can be set through settings, parameters or configuration files, without code changes.",
+  "phrases": [
+    "need to change a time limit without asking a programmer to rebuild it",
+    "want each site to switch options on or off in a file",
+    "server program where nearly everything can be set by the person running it",
+    "every shop has other opening hours and i don't want a separate build for each",
+    "firefox has that about:config page with hundreds of switches",
+    "there is a text file with lines like timeout = 30 and i may edit the numbers",
+    "admin changes behavior through settings",
+    "a dial on the program so the caretaker can turn it himself, without calling the maker"
+  ],
+  "examples": [
+    {
+      "work": "Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "An advanced page exposes a long list of internal preferences"
+    },
+    {
+      "work": "NGINX",
+      "kind": "software",
+      "year": null,
+      "how": "Administrators control its behavior through text configuration files"
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 1122: Requirements for Internet Hosts",
+      "url": "https://www.rfc-editor.org/rfc/rfc1122",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Configurability (arc42 Quality Model)",
+      "url": "https://quality.arc42.org/qualities/configurability",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

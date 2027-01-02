@@ -1,0 +1,38 @@
+{
+  "term": "Numeral",
+  "aka": ["figure"],
+  "meaning": "Writing an amount as 7 instead of \"seven\", so that the eye catches it quickly in a line of text.",
+  "definition": "Symbol or symbol group representing a number, as opposed to a spelled-out number word.",
+  "phrases": [
+    "should I write 3 or three on a button",
+    "make amounts stand out when people skim the page",
+    "dashboard spells out every count as a word",
+    "readers overlook that the offer runs for three days, would a plain 3 help",
+    "ocean's eleven is spelled out in letters, but ocean's 8 is not",
+    "i see '24' at once, but 'twenty-four' i have to read",
+    "write 7, not the word",
+    "baker: my recipe says two hundred fifty grams and i keep losing the line"
+  ],
+  "examples": [
+    {
+      "work": "The Chicago Manual of Style",
+      "kind": "book",
+      "year": 1906,
+      "how": "Gives rules for when to use numerals and when to spell numbers out."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Numbers - Microsoft Writing Style Guide",
+      "url": "https://learn.microsoft.com/en-us/style-guide/numbers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Numbers - Google developer documentation style guide",
+      "url": "https://developers.google.com/style/numbers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

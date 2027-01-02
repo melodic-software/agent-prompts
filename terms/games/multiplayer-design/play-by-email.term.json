@@ -1,0 +1,45 @@
+{
+  "term": "Play by email",
+  "aka": ["PBEM"],
+  "meaning": "Friends far apart play one long game by sending their moves back and forth as messages, each answering whenever they have time.",
+  "definition": "Asynchronous multiplayer in which players email turns or saved games to the next player.",
+  "phrases": [
+    "play a strategy game with a far friend by sending moves as messages",
+    "we each do our turn, send the file and wait for the reply",
+    "a chess match where every move arrives in my inbox",
+    "my friend moved to Australia, we're never awake together, how do we finish our war game",
+    "a Civilization save file going between colleagues' inboxes for months",
+    "I do my turn, it saves a file, I attach it and wait for days",
+    "turns as attachments, slow strategy game",
+    "grandpa played chess with postcards, is there something like that with computers"
+  ],
+  "examples": [
+    {
+      "work": "Combat Mission: Beyond Overlord",
+      "kind": "game",
+      "year": 2000,
+      "how": "Two players can fight a battle by exchanging turn files by email."
+    },
+    {
+      "work": "VGA Planets",
+      "kind": "game",
+      "year": 1992,
+      "how": "Players exchange turn files with a host, often by email."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Play by email (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Play_by_email",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/game-platforms/analysis-asynchronicity-in-game-design",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,44 @@
+{
+  "term": "One idea per sentence",
+  "aka": ["One topic per sentence"],
+  "meaning": "Every statement up to the full stop makes just a single point; a second thought gets its own, instead of being chained on with commas.",
+  "definition": "Writing rule that limits each sentence to a single fact, step or thought.",
+  "phrases": [
+    "my instructions ramble and cram three thoughts between two full stops",
+    "split long-winded lines so that each says just one thing",
+    "safety manual where every line tells me exactly one thing",
+    "readers get lost halfway through my endless lines",
+    "hemingway app turns my line red until i break it into two",
+    "i write and write with commas and never get to the dot",
+    "short sentences, single point each",
+    "i read the news on radio, listeners can take in one thing per breath"
+  ],
+  "examples": [
+    {
+      "work": "ASD-STE100 Simplified Technical English",
+      "kind": "standard",
+      "year": 2005,
+      "how": "Asks for short sentences that keep to one topic"
+    }
+  ],
+  "sources": [
+    {
+      "title": "technical writing",
+      "url": "https://developer.mozilla.org/en-US/blog/technical-writing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "github.com",
+      "url": "https://gist.github.com/charlie-ac/52846a8a801ca7253d1e7cf6b4128c7b",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "writing style fundamentals",
+      "url": "https://raw.githubusercontent.com/ivanwalsh/techdocs/main/docs/tutorial-basics/writing-style-fundamentals.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

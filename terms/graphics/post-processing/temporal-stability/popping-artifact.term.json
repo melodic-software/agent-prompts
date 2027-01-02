@@ -1,0 +1,50 @@
+{
+  "term": "Popping artifact",
+  "aka": ["popping", "pop"],
+  "meaning": "A sudden visible jump between two frames of a 3D scene, when a shape, shadow or detail changes in one step instead of gradually.",
+  "definition": "Abrupt visible change between frames, typically at a level-of-detail switch.",
+  "phrases": [
+    "trees suddenly change shape as I walk closer",
+    "hide the sudden jump when a simpler model swaps in",
+    "buildings appear out of nowhere while driving in an open world",
+    "shadows hop to a sharper version while the player walks, and testers complain",
+    "pokemon scarlet, where people and trees jump into view a few steps away",
+    "i walk closer and click, the rock has a different outline",
+    "object detail switches abruptly while approaching",
+    "as if a stagehand swapped the cardboard tree while everybody is watching"
+  ],
+  "examples": [
+    {
+      "work": "Pokémon Scarlet and Violet",
+      "kind": "game",
+      "year": 2022,
+      "how": "People and creatures appear suddenly at short distances."
+    },
+    {
+      "work": "Grand Theft Auto: San Andreas",
+      "kind": "game",
+      "year": 2004,
+      "how": "Scenery appears abruptly in the distance while driving or flying."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cs.princeton.edu",
+      "url": "https://www.cs.princeton.edu/courses/archive/fall00/cs597b/papers/kaplan00.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "users.cs.northwestern.edu",
+      "url": "https://users.cs.northwestern.edu/~bgooch/PDFs/artisticNPR2.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Popping (computer graphics), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Popping_(computer_graphics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

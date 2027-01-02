@@ -1,0 +1,38 @@
+{
+  "term": "Input Device Transform",
+  "aka": ["IDT", "Input Transform"],
+  "meaning": "The first conversion that translates what one particular camera recorded into a shared color system, so pictures from different cameras start from common ground.",
+  "definition": "ACES transform converting a specific camera's or source's image data into scene-referred ACES color.",
+  "phrases": [
+    "two camera brands record colors differently, how do I bring them together first",
+    "convert my camera's files into the shared color system before editing",
+    "visual effects team wants all camera files in the same color system",
+    "sony and arri clips sit in one project, i must tell the program which is which",
+    "davinci resolve wants to know which camera made each clip before academy colors work",
+    "i choose my camera model from a menu and the gray clip suddenly fits the others",
+    "camera colors into common system first",
+    "an interpreter at the door who turns every camera's dialect into one language"
+  ],
+  "examples": [
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "Lets users choose one per camera in its ACES mode."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Academy Color Encoding System",
+      "url": "https://en.wikipedia.org/wiki/Academy_Color_Encoding_System",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

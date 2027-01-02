@@ -1,0 +1,44 @@
+{
+  "term": "Lift/gamma/gain",
+  "aka": ["LGG"],
+  "meaning": "Three controls for the color and brightness of a video: one mainly for the dark parts, one for the middle, one for the bright parts.",
+  "definition": "Three overlapping tonal controls weighted mainly to shadows, midtones and highlights respectively.",
+  "phrases": [
+    "adjust dark, middle and bright parts of my video separately",
+    "what do the three round color controls in my editor do",
+    "make shadows bluer and bright parts warmer in an evening interview",
+    "want a warm face and cool dark corners, with the three adjustments blending gently",
+    "first three wheels in davinci resolve, the left one does dark, the right one bright",
+    "left wheel moves the blacks, middle one the faces, right one the whites",
+    "blacks mids whites overlapping wheels",
+    "bass, middle and treble on grandpa's stereo, but for the picture"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its color balance node offers these three controls."
+    },
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "Its primary wheels carry these three names."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color Balance Node, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/compositing/types/color/adjust/color_balance.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

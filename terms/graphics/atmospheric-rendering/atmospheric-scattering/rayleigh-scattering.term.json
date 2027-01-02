@@ -1,0 +1,50 @@
+{
+  "term": "Rayleigh scattering",
+  "aka": [],
+  "meaning": "Air itself spreads blue light far more than red, which is why the daytime sky is blue and the setting sun looks orange.",
+  "definition": "Scattering by particles far smaller than the wavelength, such as air molecules, favoring short blue wavelengths.",
+  "phrases": [
+    "why is the sky blue during the day and red at sunset",
+    "want far mountains to turn bluish through clean air",
+    "my planet needs a blue rim of air seen from space",
+    "my sky shader comes out gray, i need the part that makes it blue",
+    "the moon is copper red in a lunar eclipse because the air took the blue out",
+    "straight up it's deep blue, toward the horizon paler, orange at dusk",
+    "air molecules blue light sky",
+    "mom, who paints the sky blue and why not green"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Flight Simulator",
+      "kind": "game",
+      "year": 2020,
+      "how": "Blue skies and reddish sunsets seen from different altitudes."
+    },
+    {
+      "work": "Precomputed Atmospheric Scattering",
+      "kind": "paper",
+      "year": 2008,
+      "how": "Computes the color of the sky from ground to space."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rayleigh scattering, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rayleigh_scattering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 2, Chapter 16: Accurate Atmospheric Scattering",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-ii-shading-lighting-and-shadows/chapter-16-accurate-atmospheric-scattering",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Precomputed Atmospheric Scattering, Eric Bruneton",
+      "url": "https://ebruneton.github.io/precomputed_atmospheric_scattering/atmosphere/functions.glsl.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

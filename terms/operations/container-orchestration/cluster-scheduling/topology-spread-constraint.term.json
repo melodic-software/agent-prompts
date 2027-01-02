@@ -1,0 +1,38 @@
+{
+  "term": "Topology spread constraint",
+  "aka": ["pod topology spread constraint", "topologySpreadConstraints"],
+  "meaning": "A rule that distributes the copies of a program evenly over data centers or machines and limits how uneven the numbers may become.",
+  "definition": "Scheduling rule bounding pod skew across zones, nodes or other topology domains.",
+  "phrases": [
+    "All copies sat in one data center, and it lost power",
+    "Distribute six copies evenly, two in each of three buildings",
+    "One machine runs five copies while the others have none",
+    "zone a has five of my pods and zone c has none, make the scheduler balance it",
+    "kubernetes maxskew: 1, something about zones",
+    "i typed in how lopsided my zones may be and now a pod stays pending",
+    "balanced pods per zone, max skew",
+    "pour the juice so no glass gets more than a finger above the others"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Pods can declare how evenly they are spread across zones and nodes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pod Topology Spread Constraints",
+      "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/topology-spread-constraints/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cost Optimization: Networking, Amazon EKS Best Practices",
+      "url": "https://docs.aws.amazon.com/eks/latest/best-practices/cost-opt-networking.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

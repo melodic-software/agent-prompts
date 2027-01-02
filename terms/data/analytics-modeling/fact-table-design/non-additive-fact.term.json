@@ -1,0 +1,38 @@
+{
+  "term": "Non-additive fact",
+  "aka": ["Non-additive measure"],
+  "meaning": "Numbers such as percentages, unit prices or averages that give nonsense when you add them up, no matter whether by day, store or product.",
+  "definition": "Fact, such as a ratio or unit price, that cannot be summed across any dimension.",
+  "phrases": [
+    "my report adds up percentages and shows 240 percent",
+    "how to total profit margins of several stores correctly",
+    "average price per product is summed at the bottom of the sheet",
+    "boss summed the discount column and now we supposedly gave 900 percent off",
+    "two four-star products on amazon don't make eight stars, yet my report adds them",
+    "the bottom line of my table says 612 percent and that can't be right",
+    "percentages you must not sum",
+    "nurse asking, can i just add the temperatures of all patients together"
+  ],
+  "examples": [
+    {
+      "work": "The Data Warehouse Toolkit",
+      "kind": "book",
+      "year": 1996,
+      "how": "Advises storing the parts of a ratio, not only the ratio."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fact table - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fact_table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Additive, Semi-Additive, and Non-Additive Facts - Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/additive-semi-additive-non-additive-fact/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

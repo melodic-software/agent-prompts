@@ -1,0 +1,50 @@
+{
+  "term": "Hash function",
+  "aka": [],
+  "meaning": "A recipe that turns any input, long or short, into a scrambled-looking number of fixed size; the same input always gives the same number.",
+  "definition": "Function mapping data of arbitrary size to a fixed-size value, deterministically.",
+  "phrases": [
+    "turn any text into a number that is always the same",
+    "get repeatable random-looking values from coordinates without storing them",
+    "spread customers evenly over ten machines by their name",
+    "need a short fingerprint of a long file to see whether two are identical",
+    "typing words as a minecraft world seed turns them into a number",
+    "change one letter and a totally different code comes out, but same text, same code",
+    "text in, fixed length number out",
+    "meat grinder for words, the same word always gives the same sausage"
+  ],
+  "examples": [
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Names every stored object by the hash of its content."
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "Uses hashes to find entries in its dictionaries."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg formats documentation",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Feature extraction",
+      "url": "https://scikit-learn.org/stable/modules/feature_extraction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hash function (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hash_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

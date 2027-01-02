@@ -1,0 +1,44 @@
+{
+  "term": "Crossfade",
+  "aka": ["Cross-dissolve", "Dissolve"],
+  "meaning": "One picture fades out while the next fades in at the same time, so for a moment both are visible on top of each other.",
+  "definition": "Transition in which the outgoing image fades out while the incoming one fades in over it.",
+  "phrases": [
+    "two photos blend into each other in a slideshow",
+    "replace a sliding change with something gentle for people who get dizzy",
+    "old film scene melts into the next scene",
+    "changing from the day photo to the night photo is too harsh",
+    "spotify lets one song run into the next, i want that with pictures",
+    "for a second i see both faces at once, then just the new one",
+    "overlap two images opacity swap",
+    "like wet paint where blue runs into red, but with my holiday slides"
+  ],
+  "examples": [
+    {
+      "work": "Citizen Kane",
+      "kind": "film",
+      "year": 1941,
+      "how": "The opening approaches the castle through a series of overlapping shots"
+    },
+    {
+      "work": "PowerPoint",
+      "kind": "software",
+      "year": null,
+      "how": "The Fade transition blends one slide into the next"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Android Developers: Reveal or hide a view using animation",
+      "url": "https://developer.android.com/develop/ui/views/animations/reveal-or-hide-view",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dissolve (filmmaking)",
+      "url": "https://en.wikipedia.org/wiki/Dissolve_(filmmaking)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

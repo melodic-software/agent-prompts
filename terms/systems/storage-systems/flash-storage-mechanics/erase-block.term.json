@@ -1,0 +1,44 @@
+{
+  "term": "Erase block",
+  "aka": ["NAND block", "flash block"],
+  "meaning": "The smallest area a flash chip can wipe in one go; it is far bigger than the smallest amount it can write.",
+  "definition": "Smallest unit of flash memory that can be erased, comprising many pages.",
+  "phrases": [
+    "smallest piece of a flash chip that can be wiped",
+    "why does wiping one page also clear hundreds of neighbors",
+    "which size should partitions on an SD card line up with",
+    "how large should my writes be so the ssd doesn't have to shuffle neighbors around",
+    "winbond chip data sheet, writes 256 bytes but clears at least 4 kilobytes",
+    "i cleared one address and 128 kilobytes around it turned into ff",
+    "minimum flash wipe size",
+    "i can put eggs into the carton one by one but only throw away the entire carton"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Its subsystem for raw flash handles devices in units of erase blocks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "fio documentation",
+      "url": "https://fio.readthedocs.io/en/latest/fio_doc.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Erase block",
+      "url": "https://en.wikipedia.org/wiki/Erase_block",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NVMe Zoned Namespaces (ZNS) Devices",
+      "url": "https://zonedstorage.io/docs/introduction/zns",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Separation of duties",
+  "aka": ["SoD", "Segregation of duties"],
+  "meaning": "No single person may do every step of a risky task: whoever enters a payment cannot also approve it, so fraud needs at least two people.",
+  "definition": "Internal control splitting a sensitive task among people so none can commit or conceal fraud alone.",
+  "phrases": [
+    "The person who requests a payment must not be able to approve it",
+    "Stop one employee from committing fraud alone",
+    "Auditor says our developers should not release their own code unchecked",
+    "our bookkeeper both creates suppliers and pays them, and now money is missing",
+    "cinema has one person sell the ticket and another tear it, so nobody pockets cash",
+    "i filled in the expense claim and the approve button is greyed out for me",
+    "same person can't request and approve",
+    "one kid cuts the cake and the other picks first, but for office money"
+  ],
+  "examples": [
+    {
+      "work": "NIST SP 800-53",
+      "kind": "standard",
+      "year": 2005,
+      "how": "Lists it among its access controls"
+    },
+    {
+      "work": "SAP Access Control",
+      "kind": "software",
+      "year": null,
+      "how": "Finds users who hold conflicting business permissions"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PCI SSC Glossary",
+      "url": "https://www.pcisecuritystandards.org/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Separation of duties",
+      "url": "https://en.wikipedia.org/wiki/Separation_of_duties",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Short-Lived Feature Branches (Trunk Based Development)",
+      "url": "https://trunkbaseddevelopment.com/short-lived-feature-branches/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

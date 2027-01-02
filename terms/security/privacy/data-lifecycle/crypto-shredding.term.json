@@ -1,0 +1,44 @@
+{
+  "term": "Crypto-shredding",
+  "aka": ["Cryptographic erasure", "Cryptographic erase"],
+  "meaning": "Making stored files permanently unreadable at once by destroying only the secret key that unlocks them, instead of wiping every copy.",
+  "definition": "Rendering encrypted data unrecoverable by destroying its encryption keys.",
+  "phrases": [
+    "wipe a customer's records from all backups without touching the backups",
+    "throw away the key so scrambled files can never be opened",
+    "phone erases everything in seconds instead of hours",
+    "client wants to be forgotten, but his files sit on a hundred old tapes",
+    "disk tool that wipes a whole self-locking drive in one second",
+    "the files are still there, only gibberish now, because nobody has the password anymore",
+    "destroy key, files become unreadable",
+    "locksmith melts the only key instead of emptying the unbreakable safe"
+  ],
+  "examples": [
+    {
+      "work": "NIST SP 800-88 Rev. 1",
+      "kind": "standard",
+      "year": 2014,
+      "how": "Describes cryptographic erase as a way to sanitize storage media."
+    },
+    {
+      "work": "iPhone",
+      "kind": "device",
+      "year": null,
+      "how": "Erasing it discards the keys that protect its stored data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Event Sourcing pattern",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crypto-shredding",
+      "url": "https://en.wikipedia.org/wiki/Crypto-shredding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

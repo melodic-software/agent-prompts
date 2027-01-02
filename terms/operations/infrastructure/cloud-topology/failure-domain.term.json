@@ -1,0 +1,44 @@
+{
+  "term": "Failure domain",
+  "aka": ["fault domain"],
+  "meaning": "Everything that goes down together when one shared thing breaks, such as all machines on the same power line. Copies should not sit in the same one.",
+  "definition": "Set of components that can fail together because they share a dependency, such as power or network.",
+  "phrases": [
+    "both copies of our data were in the same rack and died together",
+    "which machines will go down together if this one switch breaks",
+    "where to put backup servers so one power cut cannot hit all",
+    "bought three servers for safety and all of them hang on the same power strip",
+    "in vmware vsan i group hosts by rack so both copies never die together",
+    "one fuse blew and half the room went dark, the other half didn't",
+    "what breaks together group",
+    "like the king and the heir never flying in the same plane"
+  ],
+  "examples": [
+    {
+      "work": "Apache Hadoop",
+      "kind": "software",
+      "year": null,
+      "how": "Its file system can place copies of data on different racks."
+    },
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Can spread copies of a program across zones and machines."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CRUSH Maps",
+      "url": "https://docs.ceph.com/en/latest/rados/operations/crush-map/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Failure domain",
+      "url": "https://en.wikipedia.org/wiki/Failure_domain",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

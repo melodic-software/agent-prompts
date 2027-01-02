@@ -1,0 +1,38 @@
+{
+  "term": "Sans-serif typeface",
+  "aka": ["sans serif", "sans", "sans-serif font"],
+  "meaning": "Plain letters whose strokes simply end, with no little feet or finishing lines at the tips, like those on many road signs and phone screens.",
+  "definition": "Typeface without serifs on its stroke terminals.",
+  "phrases": [
+    "letters without the little feet at the ends",
+    "I want clean, simple lettering for my app",
+    "what kind of lettering do most road signs use",
+    "slides look old-fashioned, i want letters without those hooks at the tips",
+    "google changed its logo in 2015 from letters with feet to these plain ones",
+    "the t is just two bars, nothing sticking out anywhere",
+    "plain modern font no hooks",
+    "barefoot letters, please, the others all wear shoes"
+  ],
+  "examples": [
+    {
+      "work": "Helvetica",
+      "kind": "film",
+      "year": 2007,
+      "how": "A documentary about one famous typeface without finishing strokes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Fonts Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sans-serif",
+      "url": "https://en.wikipedia.org/wiki/Sans-serif",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

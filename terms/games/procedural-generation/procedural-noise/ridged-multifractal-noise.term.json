@@ -1,0 +1,38 @@
+{
+  "term": "Ridged multifractal noise",
+  "aka": ["Ridged multifractal", "Ridged noise"],
+  "meaning": "Random computer-made mountains with sharp, connected crests instead of soft, round hills, made by folding a smooth random pattern and layering it at several sizes.",
+  "definition": "Fractal noise that folds each octave into sharp ridges and weights them to form mountain ranges.",
+  "phrases": [
+    "my generated mountains look like soft dunes, but I want sharp crests",
+    "turn smooth random hills into jagged, alpine mountain chains",
+    "thin bright lines like veins or lightning in a random gray pattern",
+    "i need knife-edge peaks like the alps, but my random heights only give rolling hills",
+    "the blender musgrave setting that gave razor-sharp mountain lines",
+    "the gray picture looks like crumpled paper with bright creases everywhere",
+    "sharp mountain crests from random heights",
+    "like pinching a bedsheet so the folds stand up as pointy peaks"
+  ],
+  "examples": [
+    {
+      "work": "Texturing and Modeling: A Procedural Approach",
+      "kind": "book",
+      "year": 1994,
+      "how": "Later editions include Musgrave's chapters on mountain-like terrain patterns."
+    }
+  ],
+  "sources": [
+    {
+      "title": "libnoise: noise::module::RidgedMulti class reference",
+      "url": "https://libnoise.sourceforge.net/docs/classnoise_1_1module_1_1RidgedMulti.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Making maps with noise functions",
+      "url": "https://www.redblobgames.com/maps/terrain-from-noise/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

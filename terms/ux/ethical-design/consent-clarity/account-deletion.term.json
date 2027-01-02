@@ -1,0 +1,44 @@
+{
+  "term": "Account deletion",
+  "aka": [],
+  "meaning": "I want to close my profile on a service for good and have everything it stores about me erased, not just log out or stop paying.",
+  "definition": "Self-service function for permanently closing a user account and erasing its associated personal data.",
+  "phrases": [
+    "how do I remove my profile and all my data for good",
+    "let users erase themselves from our app without emailing support",
+    "old shopping site still has my login and I want it gone",
+    "i cancelled but they still have my name and photos, make them wipe everything",
+    "getting off facebook completely, not just taking a break",
+    "i clicked through all the settings and can't find where to leave for good",
+    "leave website forever, erase my data",
+    "i want to quit this internet club, they should tear up my membership card"
+  ],
+  "examples": [
+    {
+      "work": "General Data Protection Regulation",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Gives people in the EU a right to have personal data erased."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Offering account deletion in your app (Apple Developer)",
+      "url": "https://developer.apple.com/support/offering-account-deletion-in-your-app/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "EDPB Guidelines 03/2022 on deceptive design patterns in social media platform interfaces",
+      "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_03-2022_guidelines_on_deceptive_design_patterns_in_social_media_platform_interfaces_v2_en_0.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An Ontology of Dark Patterns Knowledge (Gray et al.)",
+      "url": "https://arxiv.org/pdf/2309.09640",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "All-pass filter",
+  "aka": [],
+  "meaning": "A sound-processing step that lets all pitches through equally loud but delays some more than others; alone it is barely audible, yet it smears clicks and builds echoes and swooshes.",
+  "definition": "Filter with flat magnitude response and frequency-dependent phase shift.",
+  "phrases": [
+    "changes the timing of pitches but not their loudness",
+    "smear a click into a soft burst without changing the tone",
+    "which building block makes the moving notches in a phaser pedal",
+    "my homemade reverb sounds like separate taps, how do i smear them into a wash",
+    "what sits inside an mxr phase 90 and shifts the sound without making it louder",
+    "i put it on and hear no change, but mixed with the original there are dips",
+    "delays pitches differently same loudness",
+    "a doorman who lets everybody in but makes some wait longer"
+  ],
+  "examples": [
+    {
+      "work": "Natural Sounding Artificial Reverberation",
+      "kind": "paper",
+      "year": 1962,
+      "how": "Manfred Schroeder builds artificial reverberation from such filters and comb filters."
+    },
+    {
+      "work": "Freeverb",
+      "kind": "software",
+      "year": null,
+      "how": "Passes its reverb through several of these filters in series."
+    },
+    {
+      "work": "MXR Phase 90",
+      "kind": "device",
+      "year": null,
+      "how": "Guitar phaser pedal that chains several analog stages of this type."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Allpass Filters - Physical Audio Signal Processing, Julius O. Smith III",
+      "url": "https://ccrma.stanford.edu/~jos/pasp/Allpass_Filters.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "All-pass filter - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/All-pass_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

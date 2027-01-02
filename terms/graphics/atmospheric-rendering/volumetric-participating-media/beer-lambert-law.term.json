@@ -1,0 +1,31 @@
+{
+  "term": "Beer-Lambert law",
+  "aka": ["Beer's law"],
+  "meaning": "The rule by which light fades steeply, by an equal share per step, the farther it travels through tinted glass, water or fog, so thick parts look darker.",
+  "definition": "Law by which light transmitted through a uniform medium falls exponentially with distance and attenuation coefficient.",
+  "phrases": [
+    "thick part of colored glass should look darker than the thin part",
+    "formula for how light fades with depth in water",
+    "why tea looks pale in a spoon and dark in the pot",
+    "my lake has one color everywhere, the deep middle must swallow more light",
+    "chemistry class, colored liquid in a little glass box and a light meter",
+    "a second pair of sunglasses takes away half of what the first left over",
+    "light gets weaker through thick liquid",
+    "why is syrup nearly black in the bottle but pink in a thin glass"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Transmittance - Physically Based Rendering",
+      "url": "https://pbr-book.org/4ed/Volume_Scattering/Transmittance",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beer-Lambert law, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beer-Lambert_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

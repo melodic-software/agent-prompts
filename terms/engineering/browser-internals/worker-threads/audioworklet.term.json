@@ -1,0 +1,38 @@
+{
+  "term": "AudioWorklet",
+  "aka": [],
+  "meaning": "I want to compute sound myself, sample by sample, in a web page, without crackles when the rest of the page is busy.",
+  "definition": "Web Audio API worklet running custom audio processing on the audio rendering thread.",
+  "phrases": [
+    "my browser synthesizer crackles whenever the page is busy",
+    "run my own sound effect code live in a web page",
+    "build a guitar distortion effect for a website",
+    "my online drum machine makes popping noises as soon as i scroll",
+    "make my voice sound like daft punk live in the browser with own code",
+    "i fill a list with numbers and want to hear it as a tone",
+    "custom sound processing in browser",
+    "sound engineer here, where do i plug my own filter code into a website"
+  ],
+  "examples": [
+    {
+      "work": "Web Audio API",
+      "kind": "standard",
+      "year": 2021,
+      "how": "The W3C recommendation defines it as the way to run custom audio code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AudioWorklet - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/AudioWorklet",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

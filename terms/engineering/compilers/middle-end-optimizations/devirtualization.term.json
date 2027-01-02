@@ -1,0 +1,56 @@
+{
+  "term": "Devirtualization",
+  "aka": [],
+  "meaning": "When the compiler can prove which version of an overridable method will run, it calls that one directly instead of looking it up while the program runs.",
+  "definition": "Optimization replacing a virtual method call with a direct call when the target is known.",
+  "phrases": [
+    "avoid the lookup cost when calling an overridden method",
+    "does marking a class final make its method calls faster",
+    "compiler figured out which subclass method runs and called it directly",
+    "virtual calls in my c++ inner loop are expensive, can the compiler get rid of them",
+    "java's hotspot calls my method straight away while only one subclass is loaded",
+    "the assembly has a normal call where i expected a jump through the vtable",
+    "skip vtable search direct call",
+    "why go through the switchboard when only one person can pick up anyway"
+  ],
+  "examples": [
+    {
+      "work": "GCC",
+      "kind": "software",
+      "year": null,
+      "how": "Turns virtual C++ calls into direct ones when it knows the type."
+    },
+    {
+      "work": "HotSpot",
+      "kind": "software",
+      "year": null,
+      "how": "Calls Java methods directly while no loaded class overrides them."
+    },
+    {
+      "work": ".NET",
+      "kind": "software",
+      "year": null,
+      "how": "Its JIT compiler can guess the usual type and check it first."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LLVM Language Reference Manual",
+      "url": "https://llvm.org/docs/LangRef.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A new way to bring garbage collected programming languages efficiently to WebAssembly",
+      "url": "https://v8.dev/blog/wasm-gc-porting",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Devirtualization",
+      "url": "https://en.wikipedia.org/wiki/Devirtualization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

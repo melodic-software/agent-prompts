@@ -1,0 +1,50 @@
+{
+  "term": "Guard clause",
+  "aka": [],
+  "meaning": "At the very top, a routine checks for cases it cannot or need not deal with and leaves at once, so the main work is not buried in nested conditions.",
+  "definition": "Conditional at the start of a function that returns or throws early on edge cases.",
+  "phrases": [
+    "check for bad input at the top and leave immediately",
+    "get rid of deeply nested ifs around the main work",
+    "payment routine should stop first thing when the cart is empty",
+    "i want to throw out null and empty input before the real stuff starts",
+    "swift has a keyword just for this at the start of functions",
+    "first lines are all if not this, return, if not that, return",
+    "check preconditions first then return",
+    "the bouncer at the door sends people away before they reach the bar"
+  ],
+  "examples": [
+    {
+      "work": "Tidy First?",
+      "kind": "book",
+      "year": 2023,
+      "how": "Presents it as one of its small tidyings."
+    },
+    {
+      "work": "Refactoring",
+      "kind": "book",
+      "year": 1999,
+      "how": "Recommends it as a replacement for nested conditionals."
+    },
+    {
+      "work": "Swift",
+      "kind": "software",
+      "year": null,
+      "how": "Has a guard statement in the language for this purpose."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Guard clause - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Guard_clause",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Replace Nested Conditional with Guard Clauses - Refactoring catalog",
+      "url": "https://refactoring.com/catalog/replaceNestedConditionalWithGuardClauses.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

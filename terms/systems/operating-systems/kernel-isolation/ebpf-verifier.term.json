@@ -1,0 +1,38 @@
+{
+  "term": "eBPF verifier",
+  "aka": ["BPF verifier"],
+  "meaning": "Before a small add-on program may run inside the system's core, a strict checker follows every path and rejects it if it could crash, hang or read forbidden memory.",
+  "definition": "Linux kernel static analyzer that rejects any eBPF program it cannot prove safe to load.",
+  "phrases": [
+    "my small Linux tracing program is rejected as unsafe before it runs",
+    "prove that code loaded into the system core cannot crash it",
+    "error about invalid memory access when loading a packet filter",
+    "linux refuses my tiny hook because it can't prove the loop ever ends",
+    "libbpf prints pages of r0, r1, r10=fp0 and then permission denied",
+    "i forgot the null check and the load fails before anything even runs",
+    "static safety check kernel program loading",
+    "customs officer who opens every box of a gadget before it may enter the engine room"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Checks every submitted eBPF program before it may be loaded."
+    }
+  ],
+  "sources": [
+    {
+      "title": "eBPF verifier, Linux kernel documentation",
+      "url": "https://docs.kernel.org/bpf/verifier.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "eBPF, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/EBPF",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

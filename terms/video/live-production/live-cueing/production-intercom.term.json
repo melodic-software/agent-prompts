@@ -1,0 +1,38 @@
+{
+  "term": "Production intercom",
+  "aka": ["talkback", "intercom", "comms"],
+  "meaning": "The headset voice line on which the director and the whole crew talk to each other during a show, without the audience hearing it.",
+  "definition": "Closed voice communication system linking the control room with camera, floor, sound and lighting crew.",
+  "phrases": [
+    "how does the director talk to camera people during a live show",
+    "need headsets so my crew can hear instructions while we are live",
+    "everyone backstage at the concert wears a headset and whispers, what system is it",
+    "i wave my arms wildly but my camera people don't look at me",
+    "broadway backstage, the stage manager says lights go over the headset",
+    "one-ear headset with a box on my belt, i hear everyone on the crew",
+    "crew headsets talk during show quietly",
+    "walkie-talkies where everybody can talk at once and nothing beeps, for theater people"
+  ],
+  "examples": [
+    {
+      "work": "September 5",
+      "kind": "film",
+      "year": 2024,
+      "how": "A control room directs its camera crews by headset."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Viz Mosart User Guide",
+      "url": "https://docs.vizrt.com/viz-mosart-users-guide/5.7/Timing_Display.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cue (theatrical)",
+      "url": "https://en.wikipedia.org/wiki/Cue_(theatrical)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

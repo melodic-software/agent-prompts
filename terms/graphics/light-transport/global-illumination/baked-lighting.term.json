@@ -1,0 +1,50 @@
+{
+  "term": "Baked lighting",
+  "aka": ["Light baking", "Precomputed lighting"],
+  "meaning": "Light and shadows are worked out once before the game runs and stored with the level, so they look rich and run fast but do not change when things move.",
+  "definition": "Lighting precomputed and stored, typically in lightmaps or light probes, then reused at runtime.",
+  "phrases": [
+    "shadow stays on the floor after the crate was moved",
+    "calculate the light once and save it so the game runs faster",
+    "old game rooms have soft light but doors never change it",
+    "my phone game stutters with lamps, can't the shade be painted on beforehand",
+    "mirror's edge looks so natural because the sunshine was prepared in advance",
+    "i shoot out the lamp but the bright patch stays on the wall",
+    "light precomputed saved in textures",
+    "sunshine painted on our stage backdrop won't move when the lamp does"
+  ],
+  "examples": [
+    {
+      "work": "Mirror's Edge",
+      "kind": "game",
+      "year": 2008,
+      "how": "City rooms and rooftops show soft, colored bounced light computed in advance."
+    },
+    {
+      "work": "Half-Life 2",
+      "kind": "game",
+      "year": 2004,
+      "how": "Level surfaces carry light and shadows computed before the game runs."
+    },
+    {
+      "work": "Quake",
+      "kind": "game",
+      "year": 1996,
+      "how": "Level surfaces use stored light textures computed by the map tools."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Baked Light Mode, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/LightMode-Baked.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lightmap - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lightmap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

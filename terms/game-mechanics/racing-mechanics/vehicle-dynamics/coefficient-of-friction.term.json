@@ -1,0 +1,50 @@
+{
+  "term": "Coefficient of friction",
+  "aka": ["friction coefficient"],
+  "meaning": "A number that says how grippy or slippery two surfaces are against each other: near zero for ice, high for rubber on dry road.",
+  "definition": "Ratio of the friction force between two surfaces to the normal force pressing them together.",
+  "phrases": [
+    "make ice slippery and asphalt grippy in my racing game",
+    "number that sets how easily a box slides down a ramp",
+    "car should lose grip when it drives onto wet grass",
+    "my curling stone and my sneaker stop equally fast, which figure do i change for each pair",
+    "physics class with the wooden block on the tilting board and the greek letter mu",
+    "at zero it glides forever, at one it hardly moves",
+    "mu value rubber on concrete",
+    "tiler asking about the decimal slip rating for wet bathroom floors"
+  ],
+  "examples": [
+    {
+      "work": "Dirt Rally",
+      "kind": "game",
+      "year": 2015,
+      "how": "Gravel, snow and asphalt give the car very different grip."
+    },
+    {
+      "work": "Super Mario Bros. 3",
+      "kind": "game",
+      "year": 1988,
+      "how": "Mario slides on after stopping in the ice levels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rigid Body Dynamics (NVIDIA PhysX documentation)",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.1.0/docs/RigidBodyDynamics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modern Robotics: 12.2.1 Friction",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/12-2-1-friction/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Friction",
+      "url": "https://en.wikipedia.org/wiki/Coefficient_of_friction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

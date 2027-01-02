@@ -1,0 +1,38 @@
+{
+  "term": "Pipeline barrier",
+  "aka": ["resource barrier", "barrier"],
+  "meaning": "A command between two jobs on the graphics card: the later job waits until the earlier one has finished writing and its results can be read.",
+  "definition": "Synchronization command setting execution order and memory visibility between earlier and later GPU work.",
+  "phrases": [
+    "shadows flicker because the image is read before it is completely drawn",
+    "make a later drawing step wait for the result of an earlier one",
+    "modern graphics interface warns that I read an image while it is written",
+    "my blur sometimes reads a half-written image, i need to say finish this and then go on",
+    "the vulkan command where you fill in a source stage and a destination stage",
+    "i put one line between two passes and the flickering squares are gone",
+    "vulkan wait finish writing then read",
+    "plasterer first, painter second, and the painter has to see that the wall is really dry"
+  ],
+  "examples": [
+    {
+      "work": "Vulkan",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Requires programs to order GPU work with such commands."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vulkan Specification: Synchronization and Cache Control",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/synchronization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Resource Barriers to Synchronize Resource States in Direct3D 12",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d12/using-resource-barriers-to-synchronize-resource-states-in-direct3d-12",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

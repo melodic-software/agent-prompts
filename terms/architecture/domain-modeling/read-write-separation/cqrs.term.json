@@ -1,0 +1,44 @@
+{
+  "term": "CQRS",
+  "aka": ["Command query responsibility segregation"],
+  "meaning": "The program uses one design for changing data and a different one for looking at it, so each can be simple and fast for its own job.",
+  "definition": "Architectural pattern that separates the model handling commands from the model answering queries.",
+  "phrases": [
+    "Our screens need data in a completely different shape than our business rules",
+    "How can I make reading fast without bending the code that changes data?",
+    "Event-sourced shop has separate models for placing and displaying orders",
+    "one class has to serve forms, reports and rules, and it is bursting",
+    "greg young's idea of splitting saving and looking into two halves",
+    "i send changes to one side and ask questions on the other side",
+    "separate models for reads and writes",
+    "one counter to hand things in, another to ask for information, like at city hall"
+  ],
+  "examples": [
+    {
+      "work": "Implementing Domain-Driven Design",
+      "kind": "book",
+      "year": 2013,
+      "how": "Presents it as one architecture for domain models."
+    },
+    {
+      "work": "Axon Framework",
+      "kind": "software",
+      "year": null,
+      "how": "Separates command handling from query handling."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CQRS pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CQRS (Martin Fowler)",
+      "url": "https://martinfowler.com/bliki/CQRS.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

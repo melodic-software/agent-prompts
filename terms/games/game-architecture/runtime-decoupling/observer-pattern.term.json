@@ -1,0 +1,62 @@
+{
+  "term": "Observer pattern",
+  "aka": [],
+  "meaning": "When one thing changes, all others that signed up for news about it are told automatically, without the first one knowing who they are.",
+  "definition": "Behavioral design pattern in which a subject automatically notifies its registered observers of state changes.",
+  "phrases": [
+    "update the score, health bar and sound when one value changes",
+    "how can parts sign up to hear when something happens",
+    "like subscribing to a newsletter, but between parts of a program",
+    "i don't want my player class to know about sound, achievements and ui",
+    "addEventListener in the browser, or signals in godot",
+    "i hang a function on the button and it gets called when something's clicked",
+    "subscribe notify listeners on change",
+    "everybody who raised a hand gets told when the cake is ready"
+  ],
+  "examples": [
+    {
+      "work": "Game Programming Patterns",
+      "kind": "book",
+      "year": 2014,
+      "how": "Explains it with an achievement system that listens to other game code."
+    },
+    {
+      "work": "Design Patterns",
+      "kind": "book",
+      "year": 1994,
+      "how": "Describes it as one of its behavioral patterns."
+    },
+    {
+      "work": "Godot",
+      "kind": "software",
+      "year": null,
+      "how": "Its signals let game objects announce events to any listener."
+    },
+    {
+      "work": "RxJS",
+      "kind": "software",
+      "year": null,
+      "how": "Builds whole programs from streams that parts subscribe to."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Implementing event-based communication between microservices (integration events)",
+      "url": "https://learn.microsoft.com/en-us/dotnet/architecture/microservices/multi-container-microservice-net-applications/integration-event-based-microservice-communications",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Observer pattern (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Observer_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Programming Patterns: Observer",
+      "url": "https://gameprogrammingpatterns.com/observer.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

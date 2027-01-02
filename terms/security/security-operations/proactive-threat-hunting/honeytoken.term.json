@@ -1,0 +1,44 @@
+{
+  "term": "Honeytoken",
+  "aka": ["Canary token"],
+  "meaning": "A fake password, file or link that nobody should ever use, planted so that you get a message the moment someone does.",
+  "definition": "Planted fake data, such as a credential or document, that raises an alert when used or accessed.",
+  "phrases": [
+    "I want a message the moment someone opens a planted fake password file",
+    "Put a false login key in our code to catch thieves",
+    "An invented customer in our database to prove who stole the list",
+    "somebody is snooping through our shared folder, i want to leave something tempting there",
+    "map makers drew streets that don't exist to catch copycats, same trick with passwords",
+    "i got an alarm mail because someone clicked the document nobody was supposed to touch",
+    "bait document alerts when opened",
+    "like the dye pack a bank teller slips in with the money, but as data"
+  ],
+  "examples": [
+    {
+      "work": "The Cuckoo's Egg",
+      "kind": "book",
+      "year": 1989,
+      "how": "Invented files keep a hacker reading and draw a revealing letter."
+    },
+    {
+      "work": "Canarytokens",
+      "kind": "website",
+      "year": null,
+      "how": "Creates free files, links and keys that send a message when used."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Canarytokens documentation",
+      "url": "https://docs.canarytokens.org/guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Honeytoken",
+      "url": "https://en.wikipedia.org/wiki/Honeytoken",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

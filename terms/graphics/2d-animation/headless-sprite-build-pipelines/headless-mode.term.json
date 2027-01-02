@@ -1,0 +1,50 @@
+{
+  "term": "Headless mode",
+  "aka": ["headless execution"],
+  "meaning": "A program that normally has windows runs without showing anything on a screen, so a server can use it automatically.",
+  "definition": "Running a program without its graphical user interface, driven by commands or scripts.",
+  "phrases": [
+    "use a browser on a server that has no screen",
+    "export all my drawings without opening the program window",
+    "render a Blender scene from the command line without seeing the program",
+    "my test opens a browser window fifty times and steals my mouse, can it stay hidden",
+    "minecraft server with nogui needs no window at all, can other programs do that",
+    "nothing appears on the monitor, yet the screenshots land in my folder",
+    "run app without visible window",
+    "chrome running like a chicken with its head off, no window to see"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Can render scenes from the command line without its interface."
+    },
+    {
+      "work": "Godot",
+      "kind": "software",
+      "year": null,
+      "how": "Can run without a display, for example for exports and servers."
+    },
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Can load and capture web pages without opening a window."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chrome Headless mode",
+      "url": "https://developer.chrome.com/docs/chromium/headless",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hexagonal architecture - Alistair Cockburn",
+      "url": "https://alistair.cockburn.us/hexagonal-architecture",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

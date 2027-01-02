@@ -1,0 +1,50 @@
+{
+  "term": "Theming",
+  "aka": ["UI theming"],
+  "meaning": "Giving the same app or website different looks, such as another brand's colors, fonts and corner shapes, while its layout and functions stay the same.",
+  "definition": "Restyling a whole interface by swapping design token values while structure and behavior stay unchanged.",
+  "phrases": [
+    "same app, but in each client's brand colors and fonts",
+    "make our interface look different without rebuilding every screen",
+    "WordPress site gets a new look but keeps its content",
+    "we sell one shop software and each customer wants it to look like their own",
+    "my old winamp could look like anything but still played the same music",
+    "i pick another look from the list, fonts and colors change, the buttons stay put",
+    "change app look, keep functions",
+    "new clothes for the program but the same person inside, what's the word"
+  ],
+  "examples": [
+    {
+      "work": "CSS Zen Garden",
+      "kind": "website",
+      "year": null,
+      "how": "Shows one HTML page in many completely different designs."
+    },
+    {
+      "work": "Material UI",
+      "kind": "software",
+      "year": null,
+      "how": "One theme object sets colors, type and spacing for all components."
+    },
+    {
+      "work": "WordPress",
+      "kind": "software",
+      "year": null,
+      "how": "Site owners switch themes to change the look of their content."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Theming - Material UI",
+      "url": "https://mui.com/material-ui/customization/theming/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Material Design 3 in Compose",
+      "url": "https://developer.android.com/develop/ui/compose/designsystems/material3",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

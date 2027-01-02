@@ -1,0 +1,38 @@
+{
+  "term": "Motion smoothness",
+  "aka": [],
+  "meaning": "How evenly things move in an AI video: whether a walk or camera move glides naturally from frame to frame or jerks, jumps and stutters.",
+  "definition": "Video generation metric for how fluid and physically plausible motion is across frames.",
+  "phrases": [
+    "movement in my AI video stutters and jumps",
+    "measure whether a generated clip moves fluidly",
+    "score in video model rankings for how natural the movement flows",
+    "the drive through my generated house is choppy, i want it to flow",
+    "one of the bars on the vbench chart, listed beside flicker and dynamic degree",
+    "she takes two steps, then hops ahead as if some frames were lost",
+    "clip movement fluid or choppy score",
+    "as a dance teacher i see little jolts in the computer ballerina, how is that rated"
+  ],
+  "examples": [
+    {
+      "work": "VBench",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Lists it as one dimension for rating video generators."
+    }
+  ],
+  "sources": [
+    {
+      "title": "VBench: Comprehensive Benchmark Suite for Video Generative Models",
+      "url": "https://arxiv.org/abs/2311.17982",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Text-to-video model - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Text-to-video",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

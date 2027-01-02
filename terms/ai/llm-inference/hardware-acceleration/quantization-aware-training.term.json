@@ -1,0 +1,44 @@
+{
+  "term": "Quantization-aware training",
+  "aka": ["QAT"],
+  "meaning": "Teaching an AI to cope with coarse, rounded-off numbers while it is still learning, so that it stays accurate after being shrunk.",
+  "definition": "Training that simulates quantization rounding so the weights adapt to low precision.",
+  "phrases": [
+    "my model got noticeably dumber after I squeezed it to four bits",
+    "train a network so it stays accurate once its numbers are rounded",
+    "a small phone model practiced with rounding errors before its release",
+    "our voice trigger loses ten points after conversion, and we still have the data to teach it again",
+    "google's gemma 3 had special four-bit versions that were hardly worse than the originals",
+    "the training script inserts fake rounding into each layer",
+    "simulate low precision during training",
+    "runner trains in the same heavy shoes he must wear in the race, but for a shrunken network"
+  ],
+  "examples": [
+    {
+      "work": "Gemma 3",
+      "kind": "software",
+      "year": null,
+      "how": "Google released versions trained this way, for running on consumer graphics cards."
+    },
+    {
+      "work": "TensorFlow Model Optimization Toolkit",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a ready-made way to prepare models for small devices."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Quantization aware training, TensorFlow Model Optimization",
+      "url": "https://www.tensorflow.org/model_optimization/guide/quantization/training",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quantization, Hugging Face Optimum",
+      "url": "https://huggingface.co/docs/optimum/concept_guides/quantization",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

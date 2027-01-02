@@ -1,0 +1,38 @@
+{
+  "term": "Cruft",
+  "aka": [],
+  "meaning": "Useless leftovers that have gathered in a program over the years: outdated bits, clumsy workarounds and things nobody needs, all getting in the way.",
+  "definition": "Jargon for leftover, redundant or poorly built material in software that gets in the way.",
+  "phrases": [
+    "years of leftovers in our project slow down every edit",
+    "clear out old junk that has built up in a program",
+    "old project full of workarounds for systems that no longer exist",
+    "our ten year old codebase is full of junk and i need a word for it",
+    "old hacker slang for the gunk that collects in software",
+    "there is stuff in here for windows xp and a printer we threw away",
+    "accumulated junk legacy clutter slang",
+    "the fluff and crumbs under the sofa, but in a program"
+  ],
+  "examples": [
+    {
+      "work": "The New Hacker's Dictionary",
+      "kind": "book",
+      "year": 1991,
+      "how": "Defines the word as hacker slang"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cruft",
+      "url": "https://en.wikipedia.org/wiki/Cruft",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Technical Debt",
+      "url": "https://martinfowler.com/bliki/TechnicalDebt.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

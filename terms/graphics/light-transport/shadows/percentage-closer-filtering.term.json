@@ -1,0 +1,50 @@
+{
+  "term": "Percentage-closer filtering",
+  "aka": ["PCF"],
+  "meaning": "Smoothing the jagged, blocky edges of game shadows by testing several neighboring spots for shade and averaging the yes-or-no answers, which gives the same blur width everywhere.",
+  "definition": "Shadow map filtering that averages several depth comparisons to soften edges.",
+  "phrases": [
+    "shadow edges in my game look like stair steps",
+    "blur shadow borders cheaply by averaging several nearby tests",
+    "why are game shadows equally soft at the foot and at the top",
+    "my shadow borders look like lego bricks, cheapest way to smear them a bit",
+    "the default shadow type in three.js that blends a few checks",
+    "edges turned from saw teeth into a thin gray line, same thickness everywhere",
+    "average neighbor shadow tests soft edge",
+    "ask nine neighbours if they stand in the shade and color the spot by how many say yes"
+  ],
+  "examples": [
+    {
+      "work": "Rendering Antialiased Shadows with Depth Maps",
+      "kind": "paper",
+      "year": 1987,
+      "how": "Pixar researchers introduced the technique here."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Its soft shadows average several tests per point."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Texture filtering",
+      "url": "https://en.wikipedia.org/wiki/Texture_filtering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shadow Map Antialiasing - GPU Gems, chapter 11",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-ii-lighting-and-shadows/chapter-11-shadow-map-antialiasing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Shadow Mapping",
+      "url": "https://learnopengl.com/Advanced-Lighting/Shadows/Shadow-Mapping",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

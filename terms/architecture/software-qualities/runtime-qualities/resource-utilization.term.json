@@ -1,0 +1,44 @@
+{
+  "term": "Resource utilization",
+  "aka": ["Resource efficiency"],
+  "meaning": "How much of the machine's processor, memory, storage and network a program uses up to do its work, compared with what it should need.",
+  "definition": "Performance efficiency subcharacteristic: amounts and types of resources, such as CPU and memory, used.",
+  "phrases": [
+    "this chat program eats all my memory while doing nothing",
+    "how to see how much processor and disk our service really uses",
+    "laptop fan roars whenever this browser tab is open",
+    "they tell us to buy more memory, but maybe the program is simply greedy",
+    "windows task manager with those percent columns for cpu, memory, disk",
+    "little graph in the corner jumps to 100 percent when i start it",
+    "cpu, memory, disk, network consumption",
+    "how much flour and oven time does this bread take, same question for a program"
+  ],
+  "examples": [
+    {
+      "work": "ISO/IEC 25010",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Lists it as a part of performance efficiency."
+    },
+    {
+      "work": "Windows Task Manager",
+      "kind": "software",
+      "year": null,
+      "how": "Shows the processor, memory, disk and network use of each program."
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C: Web Sustainability Guidelines",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ISO/IEC 25010 (ISO 25000 portal)",
+      "url": "https://iso25000.com/index.php/en/iso-25000-standards/iso-25010",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Dual quaternion skinning",
+  "aka": ["DQS", "Dual quaternion blending"],
+  "meaning": "A way to bend a digital body around its bones so that a twisted wrist or shoulder keeps its thickness instead of collapsing.",
+  "definition": "Skinning method blending joint transforms as dual quaternions, which preserves volume at twisted joints.",
+  "phrases": [
+    "the forearm of my 3D character gets thin when the hand turns",
+    "I want twisted arms to keep their volume without extra bones",
+    "my model now bulges at the elbow after I chose preserve volume",
+    "my character's wrist pinches like a sweet wrapper, is there a better bending mode",
+    "the other choice in maya's bind skin options besides classic linear",
+    "i turned the hand half round and the arm stays thick, but elbows puff up",
+    "twist without shrinking the arm",
+    "when i wring a towel it gets thin, a computer arm should not do that"
+  ],
+  "examples": [
+    {
+      "work": "Geometric Skinning with Approximate Dual Quaternion Blending",
+      "kind": "paper",
+      "year": 2008,
+      "how": "Describes the method and compares it with the usual skinning."
+    },
+    {
+      "work": "Autodesk Maya",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a skinning method beside the classic linear one."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "The armature modifier offers it under the name Preserve Volume."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Geometric Skinning with Approximate Dual Quaternion Blending",
+      "url": "https://users.cs.utah.edu/~ladislav/kavan08geometric/kavan08geometric.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Direct Skinning Methods and Deformation Primitives",
+      "url": "https://skinning.org/direct-methods.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

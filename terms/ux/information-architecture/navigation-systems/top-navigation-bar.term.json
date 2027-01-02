@@ -1,0 +1,44 @@
+{
+  "term": "Top navigation bar",
+  "aka": ["Navigation bar", "Navbar", "Top bar"],
+  "meaning": "The horizontal strip at the upper edge of a website with the logo and links to its main areas, such as Products, Pricing and About.",
+  "definition": "Horizontal bar across the top holding primary navigation, often with logo, search and account.",
+  "phrases": [
+    "row of links beside the logo on a website",
+    "where should links to the five main pages of my site go",
+    "company website with Products, Pricing and Contact along the upper edge",
+    "i need a clear spot above everything for the links to prices and contact",
+    "apple.com, the line with mac, ipad, iphone and watch over every page",
+    "above the big picture there are words like shop and about, i click them to go there",
+    "website main links horizontal logo",
+    "the row of signposts over the shop door, only on a homepage"
+  ],
+  "examples": [
+    {
+      "work": "Apple",
+      "kind": "website",
+      "year": null,
+      "how": "A row of product areas runs along the top of its pages."
+    },
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "A repository page shows links to its areas along the top."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Navbar, Bootstrap documentation",
+      "url": "https://getbootstrap.com/docs/5.3/components/navbar/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Navigation bar",
+      "url": "https://en.wikipedia.org/wiki/Navigation_bar",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

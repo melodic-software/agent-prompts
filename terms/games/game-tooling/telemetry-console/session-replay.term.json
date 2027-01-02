@@ -1,0 +1,50 @@
+{
+  "term": "Session replay",
+  "aka": ["session recording"],
+  "meaning": "Watching afterwards, like a video, what one visitor did on a website or app: mouse movements, clicks, scrolling and where they got stuck.",
+  "definition": "Video-like reconstruction of a user's website or app session from recorded interactions.",
+  "phrases": [
+    "watch what a visitor clicked before they gave up",
+    "see the user's screen from when the bug happened",
+    "website tool that plays back mouse movements like a video",
+    "people leave the checkout halfway and i want to look over their shoulder",
+    "hotjar lets me watch the cursor of strangers wander over my shop",
+    "i press play and see somebody else's pointer moving and clicking on our page",
+    "visitor clicks scrolling recording playback",
+    "shopkeeper: can i see the security camera footage for my online store"
+  ],
+  "examples": [
+    {
+      "work": "Hotjar",
+      "kind": "software",
+      "year": null,
+      "how": "Plays back recordings of website visitors."
+    },
+    {
+      "work": "Microsoft Clarity",
+      "kind": "software",
+      "year": null,
+      "how": "Offers recordings of visits together with heatmaps."
+    },
+    {
+      "work": "Sentry",
+      "kind": "software",
+      "year": null,
+      "how": "Shows a replay of the visit next to an error."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Frustration Signals (Datadog documentation)",
+      "url": "https://docs.datadoghq.com/real_user_monitoring/browser/frustration_signals/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Session replay | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Session_replay",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

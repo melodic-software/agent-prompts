@@ -1,0 +1,50 @@
+{
+  "term": "CGI",
+  "aka": ["computer-generated imagery", "CG"],
+  "meaning": "Pictures in films, games or ads that were made with software instead of being filmed, such as dinosaurs, spaceships or whole worlds.",
+  "definition": "Imagery created with computer graphics, from single elements in live-action shots to fully animated films.",
+  "phrases": [
+    "that dragon was obviously made on a computer",
+    "how do movies show creatures that were never in front of a camera",
+    "the dinosaurs in Jurassic Park that were not puppets",
+    "i want a spaceship in my film but have no money for a model",
+    "toy story was the first whole movie made like this",
+    "the monster looks fake, like from a video game, not like a costume",
+    "computer-made pictures in movies",
+    "grandpa says they trained that dragon, i say somebody drew it with software"
+  ],
+  "examples": [
+    {
+      "work": "Avatar",
+      "kind": "film",
+      "year": 2009,
+      "how": "The moon Pandora and its inhabitants are largely computer-made."
+    },
+    {
+      "work": "Toy Story",
+      "kind": "film",
+      "year": 1995,
+      "how": "The first feature film made entirely with computer animation."
+    },
+    {
+      "work": "Jurassic Park",
+      "kind": "film",
+      "year": 1993,
+      "how": "Digital dinosaurs share the film with full-size mechanical ones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Computer-generated imagery",
+      "url": "https://en.wikipedia.org/wiki/Computer-generated_imagery",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://wikipedia.com/wiki/VFX",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

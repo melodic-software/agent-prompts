@@ -1,0 +1,57 @@
+{
+  "term": "Improvisation",
+  "aka": ["improv"],
+  "meaning": "Musicians invent the music while they play it, without a written part, often over an agreed pattern of chords.",
+  "definition": "Creation of music during performance, freely or within a chord progression, scale or style.",
+  "phrases": [
+    "making up a solo on the spot",
+    "how do jazz players know what to play without sheet music",
+    "part of a music game where I can play whatever I like",
+    "the band looks at me for eight bars and i have nothing prepared",
+    "keith jarrett in cologne, a whole concert thought up at the piano that night",
+    "he closes his eyes and just plays whatever comes",
+    "playing without notes, spontaneous",
+    "cooking without a recipe, but on a saxophone"
+  ],
+  "examples": [
+    {
+      "work": "PaRappa the Rapper",
+      "kind": "game",
+      "year": 1996,
+      "how": "Skilled players may leave the given pattern and rap in their own way."
+    },
+    {
+      "work": "The Köln Concert by Keith Jarrett",
+      "kind": "music",
+      "year": 1975,
+      "how": "A solo piano concert invented on stage."
+    },
+    {
+      "work": "Kind of Blue by Miles Davis",
+      "kind": "music",
+      "year": 1959,
+      "how": "Soloists invent melodies over simple scales."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Musical improvisation",
+      "url": "https://en.wikipedia.org/wiki/Improvisation_(music)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "So you want to build a generator",
+      "url": "https://galaxykate0.tumblr.com/post/139774965871/so-you-want-to-build-a-generator",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+      "url": "https://dev.to/feed/nickkeepkind",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

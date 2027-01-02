@@ -1,0 +1,56 @@
+{
+  "term": "Color quantization",
+  "aka": ["palette quantization", "palette reduction", "Color reduction"],
+  "meaning": "Redrawing a picture with only a small, limited set of colors, chosen so that it still looks as close to the original as possible.",
+  "definition": "Reduction of an image's colors to a limited palette, mapping each pixel to a palette color.",
+  "phrases": [
+    "my photo became blotchy when I saved it as a GIF",
+    "make a picture use only 16 colors but still look right",
+    "turn a photo into the few paint shades of a paint-by-numbers kit",
+    "my sprite tool allows only 32 colors, how do i convert a painting",
+    "photoshop save for web lets me pick 256, 128 or 64 colors",
+    "picture went from thousands of shades to a handful and is still recognizable",
+    "limit image to few colors",
+    "i knit and need my cat photo boiled down to eight yarn shades"
+  ],
+  "examples": [
+    {
+      "work": "GIF",
+      "kind": "standard",
+      "year": 1987,
+      "how": "Each color table holds at most 256 colors, so photos must be reduced."
+    },
+    {
+      "work": "Color Image Quantization for Frame Buffer Display",
+      "kind": "paper",
+      "year": 1982,
+      "how": "Paul Heckbert's paper describes choosing palettes, including the median cut method."
+    },
+    {
+      "work": "pngquant",
+      "kind": "software",
+      "year": null,
+      "how": "Converts full-color PNG images to small palettes to shrink the files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C: Portable Network Graphics (PNG) Specification",
+      "url": "https://www.w3.org/TR/png-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color quantization",
+      "url": "https://en.wikipedia.org/wiki/Color_quantization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

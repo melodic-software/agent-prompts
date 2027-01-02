@@ -1,0 +1,51 @@
+{
+  "term": "Location-based game",
+  "aka": ["geolocation game", "GPS game", "location-based gaming"],
+  "meaning": "You have to go outside: where you really stand decides where your figure is on the phone's map, and you reach things by walking through your city.",
+  "definition": "Game whose play depends on the player's real-world location, usually via GPS.",
+  "phrases": [
+    "phone game where you must walk around outside to catch things",
+    "I want players to visit real places in town",
+    "why are crowds staring at phones in the park",
+    "i need a reason to walk the dog longer, something that rewards me for new streets",
+    "ingress, blue and green teams fighting over the statues in my town",
+    "my dot moves on the map when i walk, and at the fountain i can collect something",
+    "gps, walk outside, real places, map",
+    "the tourist office wants visitors to hunt stations across the old town with their phones"
+  ],
+  "examples": [
+    {
+      "work": "Monster Hunter Now",
+      "kind": "game",
+      "year": 2023,
+      "how": "You meet and hunt monsters while walking in the real world."
+    },
+    {
+      "work": "Pokémon GO",
+      "kind": "game",
+      "year": 2016,
+      "how": "You walk through real streets to find and catch Pokémon."
+    },
+    {
+      "work": "Ingress",
+      "kind": "game",
+      "year": 2012,
+      "how": "Two factions capture portals located at real landmarks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Location-based game",
+      "url": "https://en.wikipedia.org/wiki/Location-based_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://www.wikipedia.com/wiki/Location-based_video_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

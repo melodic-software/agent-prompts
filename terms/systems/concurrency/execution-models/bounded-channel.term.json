@@ -1,0 +1,44 @@
+{
+  "term": "Bounded channel",
+  "aka": ["Buffered channel"],
+  "meaning": "I want a pipe between two running parts of a program that holds only a fixed number of items and makes the sender wait when it is full.",
+  "definition": "Channel with a fixed-capacity buffer: when it is full, senders block, fail or drop items.",
+  "phrases": [
+    "sender should pause when the receiver cannot keep up",
+    "pipe between goroutines with room for only ten items",
+    "memory keeps growing because tasks send faster than others receive",
+    "my producer should take a break once ten things are lying in the pipe",
+    "go's make with a number after chan, the send stops when that many are inside",
+    "the first three sends go through, the fourth one hangs until something is taken out",
+    "go pipe capacity full send hangs",
+    "a sushi counter with six spots, the cook stops when all are taken"
+  ],
+  "examples": [
+    {
+      "work": "Go",
+      "kind": "software",
+      "year": null,
+      "how": "Channels can be created with a fixed buffer size."
+    },
+    {
+      "work": "Tokio",
+      "kind": "software",
+      "year": null,
+      "how": "Its standard multi-producer channel takes a capacity and makes senders wait."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Channels - .NET",
+      "url": "https://learn.microsoft.com/en-us/dotnet/core/extensions/channels",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Effective Go",
+      "url": "https://go.dev/doc/effective_go",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

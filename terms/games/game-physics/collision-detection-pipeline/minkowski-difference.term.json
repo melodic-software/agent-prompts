@@ -1,0 +1,38 @@
+{
+  "term": "Minkowski difference",
+  "aka": ["configuration space obstacle"],
+  "meaning": "Combine two shapes into one by subtracting every point of one from every point of the other; if the new shape covers the zero point, the two touch.",
+  "definition": "Set of all differences between points of two shapes; contains the origin exactly when they intersect.",
+  "phrases": [
+    "turn two shapes into one to see whether they touch",
+    "shape made by subtracting all points of one from another",
+    "why does my hit check look for the origin inside a shape",
+    "i want to replace 'do these overlap' by 'is zero inside this new one'",
+    "the picture in every gjk tutorial where two polygons become one blob around the origin",
+    "i take each corner of one away from each corner of the other and get a new blob",
+    "corner differences blob covers zero",
+    "shrink one thing to a dot and fatten the other to match, does the dot hit"
+  ],
+  "examples": [
+    {
+      "work": "Real-Time Collision Detection",
+      "kind": "book",
+      "year": 2004,
+      "how": "Derives the shape and uses it for distance tests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dyn4j: GJK (Gilbert-Johnson-Keerthi)",
+      "url": "https://dyn4j.org/2010/04/gjk-gilbert-johnson-keerthi/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Minkowski addition (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Minkowski_difference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "First Contentful Paint",
+  "aka": ["FCP"],
+  "meaning": "The time from opening a page until the very first bit of text or picture shows up on the blank screen.",
+  "definition": "Loading metric: time from navigation start until the first text, image or other content is painted.",
+  "phrases": [
+    "how long does my page stay white before anything shows",
+    "shorten the wait until the first words or logo appear",
+    "on my phone the site is blank for three seconds",
+    "people leave because nothing at all shows for ages, which number measures that",
+    "the first of lighthouse's five numbers, when anything at all shows up",
+    "i count one, two, three, there's a word, that's the moment i mean",
+    "time until anything is visible",
+    "when does the curtain go up, even if only a lamp is on stage"
+  ],
+  "examples": [
+    {
+      "work": "Lighthouse",
+      "kind": "software",
+      "year": null,
+      "how": "Reports it as one of the metrics in its performance score."
+    },
+    {
+      "work": "PageSpeed Insights",
+      "kind": "website",
+      "year": null,
+      "how": "Shows it for real users and for a test run."
+    }
+  ],
+  "sources": [
+    {
+      "title": "First Contentful Paint (FCP) - web.dev",
+      "url": "https://web.dev/articles/fcp",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Measuring soft navigations - Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/web-platform/soft-navigations-experiment",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Performance budgets - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Performance_budgets",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

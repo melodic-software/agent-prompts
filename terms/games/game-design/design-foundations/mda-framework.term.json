@@ -1,0 +1,38 @@
+{
+  "term": "MDA framework",
+  "aka": ["MDA", "Mechanics, Dynamics, Aesthetics"],
+  "meaning": "A way to take a game apart in three layers: the rules, what happens when people play with them, and what those people feel.",
+  "definition": "Game analysis model relating mechanics, dynamics and aesthetics, from designer rules to player experience.",
+  "phrases": [
+    "how do I analyze a game from its rules to the feelings",
+    "method linking game rules, player behavior and emotions",
+    "our rules look good on paper but the game feels wrong, how to reason",
+    "i can change rules but i cannot change fun directly, how do designers think about that",
+    "the hunicke, leblanc and zubek paper with the eight kinds of fun",
+    "our teacher drew three boxes, rules, behavior, feelings, with designer left and player right",
+    "three layer game analysis model",
+    "i teach theater: script, acting, tears in the audience, is there such a scheme for games"
+  ],
+  "examples": [
+    {
+      "work": "MDA: A Formal Approach to Game Design and Game Research",
+      "kind": "paper",
+      "year": 2004,
+      "how": "Hunicke, LeBlanc and Zubek present the framework."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MDA: A Formal Approach to Game Design and Game Research",
+      "url": "https://users.cs.northwestern.edu/~hunicke/MDA.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDA framework",
+      "url": "https://en.wikipedia.org/wiki/MDA_framework",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

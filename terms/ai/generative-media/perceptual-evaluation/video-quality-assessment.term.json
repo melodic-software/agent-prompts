@@ -1,0 +1,44 @@
+{
+  "term": "Video quality assessment",
+  "aka": ["VQA", "Video quality evaluation"],
+  "meaning": "Judging how good moving pictures look to people, by asking viewers for scores or by having software predict them, including stutter, flicker and compression damage.",
+  "definition": "Evaluation of perceived video quality by viewer tests or by objective models.",
+  "phrases": [
+    "measure how good my stream looks to viewers",
+    "compare two compressed clips and find out which one looks better",
+    "test people rating clips from bad to excellent",
+    "customers complain about our video calls, need a number for how bad they look",
+    "how does netflix decide that a smaller film file still looks fine to people",
+    "sat in a lab and gave ten short films one to five stars",
+    "moving picture quality score",
+    "i fix televisions and want a chart to grade stutter, blocks and shimmer"
+  ],
+  "examples": [
+    {
+      "work": "ITU-R BT.500",
+      "kind": "standard",
+      "year": 1974,
+      "how": "Describes how to let test viewers rate television pictures."
+    },
+    {
+      "work": "VMAF",
+      "kind": "software",
+      "year": null,
+      "how": "Netflix's open tool predicts how viewers would rate a compressed video."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Video quality - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Video_quality",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "VMAF on GitHub",
+      "url": "https://github.com/Netflix/vmaf",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

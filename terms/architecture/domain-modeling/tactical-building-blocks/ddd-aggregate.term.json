@@ -1,0 +1,50 @@
+{
+  "term": "DDD aggregate",
+  "aka": ["Aggregate", "Aggregate pattern"],
+  "meaning": "A cluster of business objects that belong together, such as an order with its lines, is always loaded, checked and saved as one unit.",
+  "definition": "Cluster of domain objects treated as one unit for changes, accessed through its aggregate root.",
+  "phrases": [
+    "Order lines get saved without their order, and the totals no longer match",
+    "How do I group objects so that their shared rules always hold?",
+    "Which objects should one document in MongoDB contain?",
+    "someone removed a line while another changed the total, and now the order is nonsense",
+    "the car with its tires in eric evans's book, always treated as one",
+    "i always load the order with all its lines, never one line alone",
+    "objects loaded and saved together",
+    "a box of chocolates is sold as a whole, nobody gets a single piece"
+  ],
+  "examples": [
+    {
+      "work": "Implementing Domain-Driven Design",
+      "kind": "book",
+      "year": 2013,
+      "how": "Gives rules for keeping them small."
+    },
+    {
+      "work": "Effective Aggregate Design",
+      "kind": "paper",
+      "year": 2011,
+      "how": "Argues for small ones in three essays."
+    },
+    {
+      "work": "Domain-Driven Design",
+      "kind": "book",
+      "year": 2003,
+      "how": "Introduces the pattern."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Use tactical DDD to design microservices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/model/tactical-ddd",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DDD Aggregate (Martin Fowler)",
+      "url": "https://martinfowler.com/bliki/DDD_Aggregate.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

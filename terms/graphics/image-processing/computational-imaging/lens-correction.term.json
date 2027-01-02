@@ -1,0 +1,50 @@
+{
+  "term": "Lens correction",
+  "aka": ["Optical correction"],
+  "meaning": "Software repairs what the camera glass did to a photo: bent straight lines, dark corners and colored fringes at the edges of the picture.",
+  "definition": "Removal of lens aberrations from a photo, such as distortion, vignetting and chromatic aberration.",
+  "phrases": [
+    "straight walls bulge outward in my wide-angle photos",
+    "corners of my photos are darker than the middle",
+    "remove purple and green edges near the border of the photo",
+    "action camera makes the horizon look like a banana",
+    "lightroom has an enable profile checkbox and the fisheye look is gone",
+    "door frames bow near the rim of the picture",
+    "fix barrel distortion dark corners",
+    "glasses for my camera after the fact, the picture is bent at the sides"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Lightroom",
+      "kind": "software",
+      "year": null,
+      "how": "Applies stored lens profiles to photos."
+    },
+    {
+      "work": "darktable",
+      "kind": "software",
+      "year": null,
+      "how": "Has a lens correction module based on measured lenses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lens correction - darktable user manual",
+      "url": "https://docs.darktable.org/usermanual/4.6/en/module-reference/processing-modules/lens-correction/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Raw image format",
+      "url": "https://en.wikipedia.org/wiki/Raw_image",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Create High Quality HDR Environments",
+      "url": "https://blog.polyhaven.com/how-to-create-high-quality-hdri/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

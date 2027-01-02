@@ -1,0 +1,38 @@
+{
+  "term": "Submission queue polling",
+  "aka": ["SQPOLL", "SQ polling"],
+  "meaning": "A helper inside the Linux system constantly checks a program's list of read and write orders, so the program need not call the system for each new order.",
+  "definition": "io_uring mode in which a kernel thread polls the submission queue, avoiding system calls.",
+  "phrases": [
+    "do disk reads on Linux without any call into the system",
+    "a system helper thread uses a whole core just to look for work",
+    "get rid of the call that announces new io_uring requests",
+    "even the one call that says new work is there costs my storage server too much",
+    "a thread named iou-sqp runs at 100 percent next to my database",
+    "i only write my order into the ring, never call anything, and it gets done",
+    "kernel thread watches order ring",
+    "cook on linux stares at the order rail, i never have to ring the bell"
+  ],
+  "examples": [
+    {
+      "work": "fio",
+      "kind": "software",
+      "year": null,
+      "how": "Disk benchmark that can let a kernel thread pick up its requests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "io_uring_setup(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/io_uring_setup.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Submission Queue Polling (Lord of the io_uring)",
+      "url": "https://unixism.net/loti/tutorial/sq_poll.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

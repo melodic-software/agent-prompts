@@ -1,0 +1,50 @@
+{
+  "term": "Weathering",
+  "aka": ["material weathering", "aging", "distressing"],
+  "meaning": "Making a new-looking object look old and used: rust, faded and chipped paint, rain streaks, and dirt in the corners, where time and use would leave them.",
+  "definition": "Effects of age, use and climate on a surface, or authoring them on assets.",
+  "phrases": [
+    "make my spaceship look old, rusty and used",
+    "add chipped paint and dirt where hands and rain would leave them",
+    "the worn, lived-in look of the ships in Star Wars",
+    "my robot model looks fresh from the factory but it stood in the rain for years",
+    "wall-e's chipped yellow paint and brown spots, how is that done",
+    "brown streaks under the screws and paint coming off at the corners",
+    "chipped rusty grimy aged model look",
+    "model railway wagon is too shiny, should look like it hauled coal for thirty years"
+  ],
+  "examples": [
+    {
+      "work": "Fallout 4",
+      "kind": "game",
+      "year": 2015,
+      "how": "Rusted cars and peeling houses tell of a long-lost past"
+    },
+    {
+      "work": "WALL-E",
+      "kind": "film",
+      "year": 2008,
+      "how": "The little robot is dented, rusty and dirty from long work"
+    },
+    {
+      "work": "Star Wars",
+      "kind": "film",
+      "year": 1977,
+      "how": "Ships and droids look dirty, dented and long in use"
+    }
+  ],
+  "sources": [
+    {
+      "title": "cseweb.ucsd.edu",
+      "url": "https://cseweb.ucsd.edu/%7Eravir/tvcg.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Airbrush - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Airbrush",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

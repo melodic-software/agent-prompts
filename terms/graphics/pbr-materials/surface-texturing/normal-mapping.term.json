@@ -1,0 +1,50 @@
+{
+  "term": "Normal mapping",
+  "aka": [],
+  "meaning": "A flat wall or simple character seems to have bumps, folds and pores that catch the light, yet its outline stays perfectly smooth.",
+  "definition": "Texture mapping that replaces shading normals with stored ones, leaving geometry unchanged.",
+  "phrases": [
+    "make a simple 3D wall look bumpy without adding more shapes",
+    "purple-blue image that makes flat bricks catch the light",
+    "skin wrinkles in a game react to light but the outline is smooth",
+    "sculpt has ten million faces, the game version with 5000 must look the same",
+    "the trick in doom 3 that made blocky monsters look sculpted",
+    "plugged in the purple picture and the flat door had carvings in the light",
+    "purple image fakes carved relief",
+    "theater backdrop with painted carvings that even react when the spotlight moves"
+  ],
+  "examples": [
+    {
+      "work": "Doom 3",
+      "kind": "game",
+      "year": 2004,
+      "how": "Simple monster models look finely sculpted under moving lights."
+    },
+    {
+      "work": "Halo 2",
+      "kind": "game",
+      "year": 2004,
+      "how": "Armor and walls show fine relief on simple models."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Creates such images from detailed models and displays them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Normal mapping - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Normal_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Normal Mapping - LearnOpenGL",
+      "url": "https://learnopengl.com/Advanced-Lighting/Normal-Mapping",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

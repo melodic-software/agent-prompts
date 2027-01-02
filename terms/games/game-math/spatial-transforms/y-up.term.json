@@ -1,0 +1,56 @@
+{
+  "term": "Y-up",
+  "aka": ["Y-up coordinate system"],
+  "meaning": "A 3D program in which the second coordinate means height, as on a sheet of graph paper held upright, while the first and third lie along the ground.",
+  "definition": "Coordinate convention with the Y axis as up axis and X and Z spanning the ground.",
+  "phrases": [
+    "in this engine the second number is height, not the third",
+    "program where x and z are the ground and the middle number is height",
+    "model from a program with the third number as height arrives lying down",
+    "my character sank into the floor, height is the second number here, not the last",
+    "minecraft coordinates, the middle number tells how deep i have dug",
+    "i raise the second number and the cube floats to the ceiling",
+    "middle coordinate is height 3d",
+    "like the graph at school, sideways and upward, the new letter comes out of the paper"
+  ],
+  "examples": [
+    {
+      "work": "glTF 2.0",
+      "kind": "standard",
+      "year": 2017,
+      "how": "The format defines the positive Y axis as up."
+    },
+    {
+      "work": "Godot",
+      "kind": "software",
+      "year": null,
+      "how": "Height in a 3D scene is the Y value."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Height in a scene is the Y value."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenUSD: stage up axis",
+      "url": "https://openusd.org/release/api/group___usd_geom_up_axis__group.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D Tiles Specification, Open Geospatial Consortium",
+      "url": "https://docs.ogc.org/cs/22-025r4/22-025r4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GamepadMotionHelpers",
+      "url": "https://github.com/JibbSmart/GamepadMotionHelpers",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

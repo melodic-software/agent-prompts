@@ -1,0 +1,44 @@
+{
+  "term": "Right to erasure",
+  "aka": ["Right to be forgotten", "right to deletion"],
+  "meaning": "You tell a company to remove everything it holds about you, and in many cases the law says it must.",
+  "definition": "Data subject's right to have personal data deleted under certain legal conditions.",
+  "phrases": [
+    "make a company delete everything it has about me",
+    "user wants their account and all data gone, must we do it",
+    "old news about me still appears when people search my name",
+    "i closed my account but they still have everything, how do i force them to wipe it",
+    "spanish man who fought google over an old newspaper notice about his debts",
+    "i wrote to them to remove me completely and they must answer within a month",
+    "demand company wipes my data",
+    "can i make the internet forget that i ever existed"
+  ],
+  "examples": [
+    {
+      "work": "General Data Protection Regulation",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Article 17 grants the right and lists its exceptions."
+    },
+    {
+      "work": "Google Spain v AEPD and Mario Costeja González",
+      "kind": "event",
+      "year": 2014,
+      "how": "Court ruling that people may ask search engines to remove certain results."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GDPR Article 17: Right to erasure",
+      "url": "https://gdpr-info.eu/art-17-gdpr/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Right to be forgotten (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Right_to_be_forgotten",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

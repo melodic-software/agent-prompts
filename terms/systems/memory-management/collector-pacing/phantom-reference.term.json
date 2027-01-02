@@ -1,0 +1,38 @@
+{
+  "term": "Phantom reference",
+  "aka": [],
+  "meaning": "A link that never lets you reach the object it follows, and only reports, after automatic cleanup has given it up for good, that its leftovers can now be released.",
+  "definition": "Java reference that never returns its referent, enqueued once the object is otherwise reclaimable.",
+  "phrases": [
+    "get told when an object is truly gone without being able to touch it",
+    "want to free a native buffer only after its owner object is gone",
+    "Java link whose get method always returns nothing",
+    "must delete a temp file once its java object is completely gone, finalize is not reliable",
+    "what java's cleaner class uses inside to find out that an object is gone",
+    "after my object died, a note about it turns up in a queue, but never the object",
+    "java notice after object is gone",
+    "like a ghost, you only hear that someone has died but never get to meet him"
+  ],
+  "examples": [
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "Its standard library offers PhantomReference, and Cleaner builds on it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PhantomReference (Java SE 17)",
+      "url": "https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/ref/PhantomReference.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Phantom reference",
+      "url": "https://en.wikipedia.org/wiki/Phantom_reference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "RBAC",
+  "aka": ["Role-based access control"],
+  "meaning": "Rights are given to job titles such as editor or accountant, not to individual people; whoever gets the title gets all its rights.",
+  "definition": "Access control model assigning permissions to roles and roles to users.",
+  "phrases": [
+    "Setting each employee's rights one by one takes forever",
+    "Give all editors the same rights and change them in one place",
+    "Workspace settings offer owner, admin, member and guest",
+    "new accountant starts monday, she should just get whatever all accountants get",
+    "like discord, make a moderator tag and everyone wearing it can kick people",
+    "there's a dropdown next to each person: viewer, editor, admin",
+    "permissions by job title",
+    "cook may enter the galley because he's the cook, not because he's joe"
+  ],
+  "examples": [
+    {
+      "work": "ANSI INCITS 359",
+      "kind": "standard",
+      "year": 2004,
+      "how": "Standardizes the model of users, roles and permissions."
+    },
+    {
+      "work": "Discord",
+      "kind": "software",
+      "year": null,
+      "how": "Server members get permissions through the roles assigned to them."
+    },
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Roles and role bindings decide who may change what in a cluster."
+    },
+    {
+      "work": "WordPress",
+      "kind": "software",
+      "year": null,
+      "how": "Users are administrators, editors, authors, contributors or subscribers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Role Based Access Control",
+      "url": "https://csrc.nist.gov/projects/role-based-access-control",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Role-based access control",
+      "url": "https://en.wikipedia.org/wiki/Role-based_access_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

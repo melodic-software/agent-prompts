@@ -1,0 +1,38 @@
+{
+  "term": "Denotational semantics",
+  "aka": [],
+  "meaning": "The meaning of every program piece is a mathematical object, such as a function from inputs to outputs, built from the meanings of its parts.",
+  "definition": "Formal semantics mapping programs compositionally to mathematical objects, called denotations.",
+  "phrases": [
+    "treat a program as a mathematical function, not as steps",
+    "give my small language a meaning independent of any machine",
+    "book puts code in double square brackets and maps it to math",
+    "i need a definition of my language that says what things are, not how they run",
+    "dana scott and christopher strachey's mathematics for programming languages",
+    "in the lecture a while loop turned into the least fixed point of a function",
+    "programs mapped to mathematical functions",
+    "i am a translator: word by word and then the sentence, but from code into math"
+  ],
+  "examples": [
+    {
+      "work": "Denotational Semantics: The Scott-Strachey Approach to Programming Language Theory",
+      "kind": "book",
+      "year": 1977,
+      "how": "Joseph Stoy's textbook on the approach."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Denotational semantics",
+      "url": "https://en.wikipedia.org/wiki/Denotational_semantics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

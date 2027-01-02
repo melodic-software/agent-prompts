@@ -1,0 +1,31 @@
+{
+  "term": "Task queue",
+  "aka": ["Macrotask queue"],
+  "meaning": "Clicks, timers and network answers wait in line until the page is free to handle them, then the browser picks one job at a time.",
+  "definition": "Set of an event loop's pending tasks, such as timer callbacks and input events.",
+  "phrases": [
+    "where does my timer callback wait until the browser can run it",
+    "zero delay timer still runs later than the rest of my code",
+    "clicks pile up while a long script is running",
+    "settimeout of 100 fires after 600 because my loop is still busy",
+    "philip roberts' talk with callbacks waiting until the stack is empty",
+    "i wrote three console logs and the one with the timer prints last",
+    "waiting line for callbacks javascript",
+    "post office with one counter: pull a number and wait, in a browser"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Import maps",
+      "url": "https://html.spec.whatwg.org/multipage/webappapis.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "In depth: Microtasks and the JavaScript runtime environment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide/In_depth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

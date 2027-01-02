@@ -1,0 +1,50 @@
+{
+  "term": "Sparse autoencoder",
+  "aka": ["SAE"],
+  "meaning": "A helper network that untangles the jumbled activity inside an AI into many separate switches, few on at once, each ideally standing for one recognizable idea.",
+  "definition": "Dictionary-learning network that decomposes model activations into sparsely active, often interpretable features.",
+  "phrases": [
+    "see which ideas light up inside a chatbot while it answers",
+    "break a model's tangled inner activity into single understandable concepts",
+    "researchers found the spot for a famous bridge inside a chatbot",
+    "every neuron means ten things at once, i need something that sorts them",
+    "neuronpedia is that site where i type a sentence and see which ideas fire",
+    "out of thousands of little lamps only five go on, each has a label",
+    "sort ai's mixed thoughts into labels",
+    "prism for the computer's brain, muddy light goes in and clean colours come out"
+  ],
+  "examples": [
+    {
+      "work": "Scaling Monosemanticity",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Extracts millions of features from a commercial language model"
+    },
+    {
+      "work": "Towards Monosemanticity",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Splits a small model's activity into mostly understandable features"
+    },
+    {
+      "work": "Neuronpedia",
+      "kind": "website",
+      "year": null,
+      "how": "Lets visitors browse features and the texts that activate them"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mechanistic interpretability",
+      "url": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning",
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

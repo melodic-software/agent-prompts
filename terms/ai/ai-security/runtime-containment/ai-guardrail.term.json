@@ -1,0 +1,44 @@
+{
+  "term": "AI guardrail",
+  "aka": ["Guardrail"],
+  "meaning": "I want checks around a chatbot that catch forbidden requests, harmful replies or risky actions and block them, instead of trusting it to behave by itself.",
+  "definition": "Runtime control that validates an AI system's inputs, outputs or actions against policy, then blocks, modifies or escalates violations.",
+  "phrases": [
+    "company chatbot gave medical advice, how to block that automatically",
+    "add a safety check between the user and the language model",
+    "stop our shop's support bot from discussing politics or leaking data",
+    "boss is afraid the website bot will swear, promise refunds or order something stupid",
+    "netflix has parental controls, what do i put around a chatbot",
+    "i ask the shop bot something naughty and a standard message says not allowed",
+    "automatic limits around company chatbot",
+    "bumpers on the bowling lane so the talking robot never lands in the gutter"
+  ],
+  "examples": [
+    {
+      "work": "Llama Guard",
+      "kind": "software",
+      "year": null,
+      "how": "A model that labels prompts and replies as safe or unsafe."
+    },
+    {
+      "work": "NeMo Guardrails",
+      "kind": "software",
+      "year": null,
+      "how": "Lets developers add programmable rules around chatbots built on language models."
+    }
+  ],
+  "sources": [
+    {
+      "title": "AI guardrail",
+      "url": "https://en.wikipedia.org/wiki/AI_guardrail",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM Evals: Everything You Need to Know (Hamel Husain and Shreya Shankar)",
+      "url": "https://hamel.dev/blog/posts/evals-faq/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

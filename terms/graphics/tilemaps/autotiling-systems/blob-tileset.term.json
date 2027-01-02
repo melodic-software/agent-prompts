@@ -1,0 +1,31 @@
+{
+  "term": "Blob tileset",
+  "aka": ["47-tile blob", "47-tile autotile"],
+  "meaning": "A sheet of forty-seven drawings of one kind of ground holds every edge, outer corner and inner corner that an area of any shape needs.",
+  "definition": "Tileset of 47 tiles covering every distinct edge-and-corner neighbor combination for one terrain.",
+  "phrases": [
+    "how many pictures do I need for every possible shore and corner",
+    "complete sheet of grass edges including all the inside corners",
+    "why do ground picture packs so often have 47 pieces",
+    "i'm ordering ground art from an artist, what is the full list so nothing is missing",
+    "the program tilesetter makes one big sheet from a grass picture, every rim and notch",
+    "one image file with lots of green squares, each missing a different bit",
+    "47 grass border pictures",
+    "like a jigsaw box with each possible border shape once, for a lawn of any outline"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using Terrains, Tiled documentation",
+      "url": "https://doc.mapeditor.org/en/stable/manual/terrain/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Blob Tileset",
+      "url": "https://www.boristhebrave.com/permanent/24/06/cr31/stagecast/wang/blob.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

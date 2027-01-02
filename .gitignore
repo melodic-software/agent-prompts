@@ -2,6 +2,7 @@ node_modules/
 __pycache__/
 web/dist/
 web/public/catalog.json
+web/public/terms.json
 web/src/generated/manifest.json
 *.tsbuildinfo
 .claude/worktrees/

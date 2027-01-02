@@ -1,0 +1,44 @@
+{
+  "term": "Index of refraction",
+  "aka": ["IOR", "refractive index"],
+  "meaning": "A number for how strongly a clear material bends the view behind it: water a little, glass more, diamond a lot.",
+  "definition": "Ratio of light speed in vacuum to that in a material, setting refraction.",
+  "phrases": [
+    "straw in a glass of water looks broken, how strong is that",
+    "which number makes my render look like water, glass or diamond",
+    "my glass object looks like thin air, nothing behind it bends",
+    "my crystal ball should flip the room upside down, which value do i change",
+    "the hunter in predator is see-through but the jungle behind him is warped",
+    "i typed 1.33 because someone said that is water, what are the others",
+    "view distortion number, gems water",
+    "when i spear fish they are never where i see them, how big is that shift"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Glass and other clear materials have a value for it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Refractive index (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Refractive_index",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ray Tracing in One Weekend",
+      "url": "https://raytracing.github.io/books/RayTracingInOneWeekend.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marmoset: Physically Based Rendering, and You Can Too",
+      "url": "https://marmoset.co/posts/physically-based-rendering-and-you-can-too/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

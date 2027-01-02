@@ -1,0 +1,50 @@
+{
+  "term": "FFT",
+  "aka": ["Fast Fourier transform"],
+  "meaning": "A quick way for a computer to work out which pitches, low to high, are in a piece of sound, as needed for dancing bars in a music player.",
+  "definition": "Efficient algorithm for computing the discrete Fourier transform.",
+  "phrases": [
+    "How does a music player get the dancing bars from a song?",
+    "Find out which pitches are in my recording, fast enough for live use",
+    "My tuner app shows a peak for each string, what calculates that?",
+    "my recording hums and i need a quick list of how strong each frequency is",
+    "shazam first turns a snippet into frequencies, with which fast math",
+    "i feed in 1024 numbers and get back how much bass and treble there is",
+    "quickly split sound into frequencies",
+    "a prism splits light into colors, what does that quickly for a song"
+  ],
+  "examples": [
+    {
+      "work": "An Algorithm for the Machine Calculation of Complex Fourier Series",
+      "kind": "paper",
+      "year": 1965,
+      "how": "Cooley and Tukey's article made the fast method widely known."
+    },
+    {
+      "work": "Audacity",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it to plot the spectrum of a selected sound."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Simulating Ocean Water (Tessendorf)",
+      "url": "https://people.computing.clemson.edu/~jtessen/reports/papers_files/coursenotes2004.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fast Fourier transform",
+      "url": "https://en.wikipedia.org/wiki/Fast_Fourier_transform",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spring-It-On: The Game Developer's Spring-Roll-Call",
+      "url": "https://theorangeduck.com/page/spring-roll-call",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

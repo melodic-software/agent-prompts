@@ -1,0 +1,44 @@
+{
+  "term": "FinalizationRegistry",
+  "aka": [],
+  "meaning": "Asking JavaScript to run a small cleanup function some time after an object has been thrown out of memory, with no promise when or whether that happens.",
+  "definition": "Object that may run a cleanup callback after a registered object is garbage-collected.",
+  "phrases": [
+    "run code after javascript removes an object from memory",
+    "free the compiled module's memory when its wrapper object disappears",
+    "clean up a cache entry once nobody uses the object anymore",
+    "colleagues forget to close file handles, i want a last safety net",
+    "python has __del__, what is there in javascript",
+    "my cleanup message sometimes prints minutes later and sometimes never",
+    "callback after object garbage collected",
+    "i want a note when the tenant has moved out, tenant being a javascript object"
+  ],
+  "examples": [
+    {
+      "work": "ECMAScript 2021",
+      "kind": "standard",
+      "year": 2021,
+      "how": "This edition of the JavaScript standard introduced it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HTML Standard: Import maps",
+      "url": "https://html.spec.whatwg.org/multipage/webappapis.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Weak references and finalizers",
+      "url": "https://v8.dev/features/weak-references",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FinalizationRegistry (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/FinalizationRegistry",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

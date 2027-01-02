@@ -1,0 +1,50 @@
+{
+  "term": "Thin provisioning",
+  "aka": [],
+  "meaning": "A virtual disk claims its full size from the start, but real space is used up only as data is actually saved to it.",
+  "definition": "Allocation of physical capacity only on first write, behind a larger advertised volume size.",
+  "phrases": [
+    "new 100 GB virtual disk takes only a few MB on my computer",
+    "want big virtual disks without reserving all that space upfront",
+    "servers each have huge disks that stay mostly empty",
+    "customers want 500 GB each but use 10, I don't want to buy it all today",
+    "VirtualBox 'dynamically allocated' disk file that grows while I install things",
+    "guest sees a 200 GB drive, the file on my computer is just 3 GB",
+    "virtual disk grows on demand",
+    "a disk that says it is big but only gets fat when you feed it"
+  ],
+  "examples": [
+    {
+      "work": "VirtualBox",
+      "kind": "software",
+      "year": null,
+      "how": "Dynamically allocated disk images grow as the guest saves data."
+    },
+    {
+      "work": "VMware vSphere",
+      "kind": "software",
+      "year": null,
+      "how": "Virtual disks can be created in a thin format that grows."
+    },
+    {
+      "work": "Windows Server Storage Spaces",
+      "kind": "software",
+      "year": null,
+      "how": "Virtual disks can be created with thin or fixed provisioning."
+    }
+  ],
+  "sources": [
+    {
+      "title": "lvmthin(7) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/lvmthin.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Thin provisioning",
+      "url": "https://en.wikipedia.org/wiki/Thin_provisioning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "term": "Word embedding",
+  "aka": ["word vector"],
+  "meaning": "Each word gets a spot on a map of meaning, as a list of numbers, so that \"cat\" lies near \"dog\" and far from \"invoice\".",
+  "definition": "Dense vector representing a word, learned so that similar usage yields nearby vectors.",
+  "phrases": [
+    "how does a computer know that cat and dog are related",
+    "turn single terms into numbers that reflect their meaning",
+    "guessing game that tells how close in meaning my guess is",
+    "my search finds sofa but not couch, the computer should see they are close",
+    "the google thing where king minus man plus woman gives queen",
+    "each word becomes a row of 300 decimals, what are they",
+    "words as points similar meaning close",
+    "a shelf where happy stands beside glad, but made of numbers"
+  ],
+  "examples": [
+    {
+      "work": "Contexto",
+      "kind": "game",
+      "year": 2022,
+      "how": "Ranks each guess by how close it is to the secret word."
+    },
+    {
+      "work": "Semantle",
+      "kind": "game",
+      "year": 2022,
+      "how": "Scores each guess by its similarity in meaning."
+    },
+    {
+      "work": "Efficient Estimation of Word Representations in Vector Space",
+      "kind": "paper",
+      "year": 2013,
+      "how": "Introduces word2vec."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Hugging Face Transformers",
+      "url": "https://huggingface.co/docs/transformers/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Word embedding, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Word_embedding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mechanistic Interpretability, Variables, and the Importance of Interpretable Bases",
+      "url": "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Incident recovery",
+  "aka": ["Recovery"],
+  "meaning": "After a break-in on company computers has been stopped and cleaned out, bringing systems and data back into normal use, step by step, while checking they are really clean.",
+  "definition": "Incident response phase that restores and verifies systems, returning them to normal operation under heightened monitoring.",
+  "phrases": [
+    "hackers are gone, how do we safely get our servers running again",
+    "restore everything from clean backups after an attack without letting them back in",
+    "our hospital was hit by ransomware, what is the last phase called",
+    "attack is over and everything is scrubbed, which machines do we switch on first",
+    "how maersk got thousands of computers working again after the 2017 attack",
+    "today email came back, tomorrow the shop system, and someone watches each for anything odd",
+    "back to normal operation after hack",
+    "after surgery there's rehab, what do computer people call that part after a hacking"
+  ],
+  "examples": [
+    {
+      "work": "Sandworm",
+      "kind": "book",
+      "year": 2019,
+      "how": "Describes how Maersk rebuilt its network after the NotPetya attack."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST SP 800-184: Guide for Cybersecurity Event Recovery",
+      "url": "https://csrc.nist.gov/pubs/sp/800/184/final",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Computer security",
+      "url": "https://en.wikipedia.org/wiki/Computer_security",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

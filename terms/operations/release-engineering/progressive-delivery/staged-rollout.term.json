@@ -1,0 +1,50 @@
+{
+  "term": "Staged rollout",
+  "aka": ["phased rollout", "gradual rollout", "incremental rollout"],
+  "meaning": "An update first reaches a small percentage of users. The share grows step by step while the makers watch for trouble.",
+  "definition": "Release to progressively larger percentages of users, halted if problems appear.",
+  "phrases": [
+    "my friend already has the app update but I don't",
+    "give the update to 5 percent of users first",
+    "a bad update hit everyone at once, how to avoid that",
+    "i'm afraid to give my android app to everybody on the same day",
+    "google play lets me type in the percent of people who get the new version",
+    "today 5, tomorrow 20, next week all of them, if nothing goes wrong",
+    "increase update percentage step by step",
+    "why does my sister get the new whatsapp look weeks before me"
+  ],
+  "examples": [
+    {
+      "work": "CrowdStrike outage",
+      "kind": "event",
+      "year": 2024,
+      "how": "A faulty update reached computers worldwide at once, without such steps"
+    },
+    {
+      "work": "App Store",
+      "kind": "software",
+      "year": null,
+      "how": "Developers can spread an automatic app update over seven days"
+    },
+    {
+      "work": "Google Play",
+      "kind": "software",
+      "year": null,
+      "how": "Developers can release an app update to a percentage of users"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Release app updates with staged rollouts",
+      "url": "https://support.google.com/googleplay/android-developer/answer/6346149",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Feature toggle",
+      "url": "https://en.wikipedia.org/wiki/Feature_toggle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

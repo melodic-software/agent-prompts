@@ -1,0 +1,44 @@
+{
+  "term": "WORM storage",
+  "aka": ["Write once read many"],
+  "meaning": "Once a record has been saved here, nobody, not even an administrator, can change or delete it until its set time is over.",
+  "definition": "Storage where written data cannot be altered or deleted, at least during a retention period.",
+  "phrases": [
+    "keep logs so that an intruder cannot delete them",
+    "regulator wants records that nobody can alter afterwards",
+    "protect backups so ransomware cannot encrypt or erase them",
+    "auditor wants proof that nobody, me included, could have altered the emails",
+    "Amazon bucket mode where even the root account cannot delete before the date",
+    "I try to remove the file as admin and it says locked until 2031",
+    "save once, never alter records",
+    "notary: like ink in a bound and sealed book, but on a computer"
+  ],
+  "examples": [
+    {
+      "work": "Amazon S3 Object Lock",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps object versions from being deleted or overwritten for a set time."
+    },
+    {
+      "work": "CD-R",
+      "kind": "device",
+      "year": null,
+      "how": "A recorded area of the disc cannot be rewritten."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Write once read many",
+      "url": "https://en.wikipedia.org/wiki/Write_once_read_many",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multi-Tenant Security Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

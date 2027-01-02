@@ -1,0 +1,38 @@
+{
+  "term": "Immortal account",
+  "aka": [],
+  "meaning": "You want to leave a service for good and have your profile and data erased, but there is no way to do it.",
+  "definition": "Deceptive pattern making deletion of an account and its data impossible or needlessly difficult.",
+  "phrases": [
+    "I can log out but find no way to erase my profile",
+    "give users a real way to remove themselves completely",
+    "old forum says my profile can never be removed",
+    "i left the dating app years ago and my face is still on there",
+    "wikipedia, where you can stop editing but your user name stays forever",
+    "i search all the settings and find only a pause button, nothing that wipes me",
+    "delete me completely, no such option",
+    "like a vampire, my old login won't die no matter what i do"
+  ],
+  "examples": [
+    {
+      "work": "Tales from the Dark Side",
+      "kind": "paper",
+      "year": 2016,
+      "how": "Describes it among dark patterns that harm privacy."
+    }
+  ],
+  "sources": [
+    {
+      "title": "An Ontology of Dark Patterns Knowledge (Gray et al.)",
+      "url": "https://arxiv.org/pdf/2309.09640",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tales from the Dark Side: Privacy Dark Strategies and Privacy Dark Patterns",
+      "url": "https://petsymposium.org/popets/2016/popets-2016-0038.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

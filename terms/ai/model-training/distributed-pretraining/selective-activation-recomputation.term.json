@@ -1,0 +1,44 @@
+{
+  "term": "Selective activation recomputation",
+  "aka": ["selective activation checkpointing", "selective recomputation"],
+  "meaning": "To save memory while teaching an AI, only intermediate results that are large but quick to work out again are thrown away; the expensive ones are kept.",
+  "definition": "Activation checkpointing that recomputes only chosen operations, typically memory-heavy but cheap to compute.",
+  "phrases": [
+    "saving memory by recalculating everything makes my training far too slow",
+    "throw away only the results that are cheap to calculate again",
+    "middle way between keeping every intermediate result and keeping none",
+    "gradient checkpointing saves memory but costs me 30 percent speed, i need a compromise",
+    "the megatron-lm option that redoes just the attention part in the backward pass",
+    "memory fell a lot after i switched from full to partial, yet steps stayed fast",
+    "partial gradient checkpointing attention only",
+    "onions i can chop again in a minute, but the sauce that took hours stays"
+  ],
+  "examples": [
+    {
+      "work": "Reducing Activation Recomputation in Large Transformer Models",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Introduces it for training large transformers."
+    },
+    {
+      "work": "PyTorch",
+      "kind": "software",
+      "year": null,
+      "how": "Lets developers choose which operations are saved and which are recalculated."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Current and New Activation Checkpointing Techniques in PyTorch",
+      "url": "https://pytorch.org/blog/activation-checkpointing-techniques/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reducing Activation Recomputation in Large Transformer Models",
+      "url": "https://arxiv.org/abs/2205.05198",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

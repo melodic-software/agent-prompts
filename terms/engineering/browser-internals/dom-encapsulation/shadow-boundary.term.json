@@ -1,0 +1,31 @@
+{
+  "term": "Shadow boundary",
+  "aka": [],
+  "meaning": "There is an invisible line around the private inside of a self-contained page component, where outside styles stop and clicks inside appear to come from the component itself.",
+  "definition": "Line between a shadow tree and the light DOM, limiting style scope and retargeting events.",
+  "phrases": [
+    "my page's CSS stops working at the edge of a component",
+    "get a click from inside a component to reach the page outside",
+    "click handler reports the whole video player instead of its button",
+    "custom event never leaves my component unless i set composed to true",
+    "my css cannot get at the inner parts of chrome's date field",
+    "the font color gets into my component but all my other rules bounce off",
+    "where outside css and events stop",
+    "customs officer: which styles and clicks may cross into a web component"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Event Timing API - W3C",
+      "url": "https://www.w3.org/TR/event-timing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using shadow DOM, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_shadow_DOM",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

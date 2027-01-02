@@ -1,0 +1,38 @@
+{
+  "term": "Compensating control",
+  "aka": ["compensating security control"],
+  "meaning": "The required protection cannot be put in place, for example on an old machine, so you document and use another safeguard that lowers the danger about as much.",
+  "definition": "Alternative security control, documented and comparably effective, used when a required control is infeasible.",
+  "phrases": [
+    "old machine cannot be updated, what can we do instead to protect it",
+    "auditor accepts a different safeguard because we cannot meet the rule",
+    "hospital scanner with outdated software that must stay in use",
+    "we cannot encrypt that old database, auditor wants to know what we do in its place",
+    "pci worksheet for card shops that cannot meet a requirement exactly",
+    "the machine still runs windows xp, so we unplugged it from the network and wrote that down",
+    "alternative safeguard when rule impossible",
+    "lock is broken, so the dog sleeps behind the door for now, is there an audit word"
+  ],
+  "examples": [
+    {
+      "work": "PCI DSS",
+      "kind": "standard",
+      "year": 2004,
+      "how": "Lets organizations meet many requirements through a documented alternative."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Compensating controls, NIST glossary",
+      "url": "https://csrc.nist.gov/glossary/term/compensating_controls",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Separation of duties",
+      "url": "https://en.wikipedia.org/wiki/Separation_of_duties",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

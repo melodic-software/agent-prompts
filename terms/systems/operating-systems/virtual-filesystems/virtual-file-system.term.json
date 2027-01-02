@@ -1,0 +1,50 @@
+{
+  "term": "Virtual file system",
+  "aka": ["VFS", "Virtual filesystem switch"],
+  "meaning": "A common layer that lets programs open, read and save files the same way, whether they are on a hard disk, a USB stick or a network server.",
+  "definition": "Kernel abstraction layer offering one file interface and dispatching operations to concrete file systems.",
+  "phrases": [
+    "how can the same program read a USB stick and a network drive",
+    "make my archive look like normal folders to the rest of the code",
+    "one file interface over different disk formats",
+    "i want to add my own storage to linux so that cp and ls simply work",
+    "quake 3 mods, where pk3 archives and loose folders look like one tree to the game",
+    "i type cat on something in /proc and text comes out although no disk holds it",
+    "same open read write, any disk",
+    "one travel plug for all countries, but for storage devices"
+  ],
+  "examples": [
+    {
+      "work": "Quake",
+      "kind": "game",
+      "year": 1996,
+      "how": "Presents packed archives and loose files as one tree."
+    },
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Serves disk, network and special file systems through one interface."
+    },
+    {
+      "work": "SQLite",
+      "kind": "software",
+      "year": null,
+      "how": "Uses a replaceable layer of this name for its file access."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Overview of the Linux Virtual File System (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/filesystems/vfs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Virtual file system (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Virtual_file_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

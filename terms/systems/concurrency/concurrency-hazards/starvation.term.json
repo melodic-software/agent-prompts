@@ -1,0 +1,44 @@
+{
+  "term": "Starvation",
+  "aka": ["Thread starvation"],
+  "meaning": "One task never gets its turn because others keep being served first; the system as a whole is busy and working, but this one waits practically forever.",
+  "definition": "Liveness failure in which a ready task is indefinitely denied resources it needs while others proceed.",
+  "phrases": [
+    "my low-priority job never runs because others always go first",
+    "make sure every waiting task is served eventually",
+    "the writer waits forever because new readers keep arriving",
+    "the same few threads grab the lock again and again and one never gets hold of it",
+    "dining philosophers puzzle where one of them never gets both forks",
+    "i read the log and thread seven has done nothing for hours while the rest run fine",
+    "unfair lock, one thread always loses",
+    "polite man at the bakery lets everybody go ahead and never gets any bread"
+  ],
+  "examples": [
+    {
+      "work": "Java Concurrency in Practice",
+      "kind": "book",
+      "year": 2006,
+      "how": "Discusses it among the hazards that keep threads from making progress."
+    }
+  ],
+  "sources": [
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Resource_starvation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Addressing Cascading Failures (Google SRE Book)",
+      "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PostgreSQL wiki: UPSERT",
+      "url": "https://wiki.postgresql.org/wiki/UPSERT",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

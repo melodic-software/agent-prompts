@@ -1,0 +1,44 @@
+{
+  "term": "Static batching",
+  "aka": ["request-level batching"],
+  "meaning": "An AI server handles requests in fixed groups: nobody new gets in, and finished short answers leave empty seats, until the longest answer is done.",
+  "definition": "Batching whose membership stays fixed until the longest request finishes.",
+  "phrases": [
+    "short answers have to wait until the longest one in their group finishes",
+    "graphics card sits half idle because finished requests still hold their places",
+    "simple offline script processes prompts in fixed groups of eight",
+    "i process eight prompts together and seven sit finished while one writes a novel",
+    "hugging face generate() with a padded list returns everything only when the last one is done",
+    "nothing comes back for a minute, then all sixteen answers at the same moment",
+    "fixed group, wait for slowest",
+    "tour bus: nobody boards on the way, and it drives home only when the last tourist is back"
+  ],
+  "examples": [
+    {
+      "work": "Orca: A Distributed Serving System for Transformer-Based Generative Models",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Shows its waste and replaces it with scheduling at every iteration."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Continuous batching for LLM inference, Anyscale",
+      "url": "https://www.anyscale.com/blog/continuous-batching-llm-inference",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM inference performance engineering: best practices, Databricks",
+      "url": "https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mastering LLM Techniques: Inference Optimization (NVIDIA)",
+      "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Release train",
+  "aka": [],
+  "meaning": "New versions go out on fixed dates, like a timetable. Whatever is ready goes along, and whatever is late waits for the next date.",
+  "definition": "Fixed release schedule that ships whatever is ready; late features wait for the next one.",
+  "phrases": [
+    "new browser version comes out every few weeks on schedule",
+    "stop delaying the launch because one feature is late",
+    "Ubuntu always appears in April and October, how is that planned",
+    "every release waits for the last straggler, we never get anything out on time",
+    "java comes out every march and september with whatever is done",
+    "i missed tuesday's deadline, so my feature comes with the next one in two weeks",
+    "fixed dates, late features wait",
+    "the bus leaves at eight with or without you, our app versions should do that"
+  ],
+  "examples": [
+    {
+      "work": "Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "New main versions follow a published calendar of fixed dates"
+    },
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Main versions arrive every few weeks on a published schedule"
+    },
+    {
+      "work": "Ubuntu",
+      "kind": "software",
+      "year": null,
+      "how": "A new version appears every April and October"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Software release train",
+      "url": "https://en.wikipedia.org/wiki/Release_train",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Patterns for Managing Source Code Branches",
+      "url": "https://martinfowler.com/articles/branching-patterns.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

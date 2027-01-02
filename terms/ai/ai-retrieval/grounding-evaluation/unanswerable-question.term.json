@@ -1,0 +1,38 @@
+{
+  "term": "Unanswerable question",
+  "aka": ["unanswerable query"],
+  "meaning": "Something asked whose answer is not in the material at hand, used to test whether an AI admits this instead of making something up.",
+  "definition": "Test question the given context cannot answer, where the correct response is abstention.",
+  "phrases": [
+    "chatbot invents an answer when our documents do not cover the topic",
+    "test if the AI says I do not know when it should",
+    "ask about a person who is never mentioned in the text",
+    "i want to slip in something our manual doesn't cover and see if the bot admits it",
+    "the second stanford reading test, where the paragraph sometimes simply doesn't say",
+    "i ask for the price, the leaflet has no price, it still says 49 euros",
+    "answer missing from text trick",
+    "maths teacher's joke: there are sheep and goats on board, how old is the captain"
+  ],
+  "examples": [
+    {
+      "work": "Know What You Don't Know: Unanswerable Questions for SQuAD",
+      "kind": "paper",
+      "year": 2018,
+      "how": "Adds questions that the given paragraph cannot answer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Know What You Don't Know: Unanswerable Questions for SQuAD",
+      "url": "https://arxiv.org/abs/1806.03822",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM Evals: Everything You Need to Know (Hamel Husain and Shreya Shankar)",
+      "url": "https://hamel.dev/blog/posts/evals-faq/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

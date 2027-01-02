@@ -1,0 +1,50 @@
+{
+  "term": "Alembic",
+  "aka": ["ABC file"],
+  "meaning": "The open file type that film studios use to hand finished moving 3D shapes, such as cloth or creatures, to another program, without the controls that moved them.",
+  "definition": "Open interchange format for baked animated geometry, transforms and cameras.",
+  "phrases": [
+    "file type for sending simulated cloth from one 3D program to another",
+    "animated creature arrives in lighting software without its skeleton controls",
+    "which open file do effects studios use for baked moving shapes",
+    "ocean and hair shots must go from houdini to the render team as plain moving points",
+    "open file by sony imageworks and ilm for movie animation",
+    "i got a file ending in .abc that plays a flapping flag, no bones inside",
+    "baked vfx animation handoff file",
+    "like a music recording without the sheet notes, but for 3d monsters"
+  ],
+  "examples": [
+    {
+      "work": "Autodesk Maya",
+      "kind": "software",
+      "year": null,
+      "how": "Saves animated characters for other departments in this format."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Imports and exports animated scenes in this format."
+    },
+    {
+      "work": "Houdini",
+      "kind": "software",
+      "year": null,
+      "how": "Passes simulation results to other programs in this format."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alembic",
+      "url": "https://www.alembic.io/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Alembic (computer graphics)",
+      "url": "https://en.wikipedia.org/wiki/Alembic_(computer_graphics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

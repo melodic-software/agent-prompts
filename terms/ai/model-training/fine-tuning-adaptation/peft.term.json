@@ -1,0 +1,56 @@
+{
+  "term": "PEFT",
+  "aka": ["parameter-efficient fine-tuning"],
+  "meaning": "Teaching a finished large AI a new specialty by changing or adding only a tiny share of its internal values, while nearly everything else stays untouched.",
+  "definition": "Fine-tuning family that trains only a small set of added or selected parameters, freezing the rest.",
+  "phrases": [
+    "specialize a big AI without having to retrain all of it",
+    "teach a chatbot our company style without renting a data center",
+    "the customized version is a file of only a few megabytes",
+    "i can't afford to update all 70 billion numbers just for our support tone",
+    "the hugging face library that has lora and prompt tuning in it",
+    "printout says trainable 0.1 percent, all the rest frozen",
+    "fine-tune few weights rest frozen",
+    "change just the buttons and collar of a finished suit, not the whole suit"
+  ],
+  "examples": [
+    {
+      "work": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "kind": "paper",
+      "year": 2021,
+      "how": "Adapts large models through small low-rank weight updates."
+    },
+    {
+      "work": "Parameter-Efficient Transfer Learning for NLP",
+      "kind": "paper",
+      "year": 2019,
+      "how": "Inserts small trainable modules into a frozen language model."
+    },
+    {
+      "work": "Hugging Face PEFT",
+      "kind": "software",
+      "year": null,
+      "how": "Library that collects many methods of this family."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PEFT documentation",
+      "url": "https://huggingface.co/docs/peft/index",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM03:2025 Supply Chain",
+      "url": "https://genai.owasp.org/llmrisk/llm032025-supply-chain/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2408.07057",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

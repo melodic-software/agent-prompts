@@ -1,0 +1,44 @@
+{
+  "term": "Priority inheritance",
+  "aka": ["Priority inheritance protocol"],
+  "meaning": "When an urgent task has to wait for something that a minor task holds, the minor task temporarily borrows the urgent one's rank so that it finishes quickly.",
+  "definition": "Protocol in which a lock holder temporarily inherits the priority of its highest-priority waiter.",
+  "phrases": [
+    "low task should speed up while an important one waits for it",
+    "temporarily raise the rank of whoever holds the lock",
+    "how did engineers fix the resets on the Mars Pathfinder",
+    "the slow helper must not be pushed aside while the boss waits on it",
+    "freertos mutexes do this but its binary semaphores do not",
+    "i see my background task suddenly run at high level, then drop back after unlock",
+    "temporary boost for lock holder",
+    "the junior gets the director's fast lane pass until he hands over the file she needs"
+  ],
+  "examples": [
+    {
+      "work": "Mars Pathfinder landing",
+      "kind": "event",
+      "year": 1997,
+      "how": "Engineers stopped the lander's repeated resets by switching this method on."
+    },
+    {
+      "work": "Priority Inheritance Protocols: An Approach to Real-Time Synchronization",
+      "kind": "paper",
+      "year": 1990,
+      "how": "Analyzes the method and its limits."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Priority inheritance - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Priority_inheritance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "futex(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/futex.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

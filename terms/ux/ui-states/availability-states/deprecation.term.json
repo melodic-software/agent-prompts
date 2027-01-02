@@ -1,0 +1,56 @@
+{
+  "term": "Deprecation",
+  "aka": ["software deprecation"],
+  "meaning": "A feature still works, but its makers officially advise against using it, because something better exists and it will probably be removed someday.",
+  "definition": "Marking a still-working feature as discouraged, usually because a replacement exists and removal is planned.",
+  "phrases": [
+    "function is crossed out in my editor but still works",
+    "tell users to stop using an old feature without removing it yet",
+    "documentation says not to use this anymore and points to a replacement",
+    "we built something better, but people still use the old button, how do we discourage it",
+    "the font tag in html still works, but the manual tells me not to touch it",
+    "there is a note next to the command: please use the other one instead",
+    "old feature discouraged, still working",
+    "the old road is still open, but the sign tells you to take the new one, for software"
+  ],
+  "examples": [
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "Has an annotation that marks discouraged classes and methods."
+    },
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Publishes rules for how long discouraged API versions stay available."
+    },
+    {
+      "work": "MDN Web Docs",
+      "kind": "website",
+      "year": null,
+      "how": "Marks web features that should no longer be used."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kubernetes Deprecation Policy",
+      "url": "https://kubernetes.io/docs/reference/using-api/deprecation-policy/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The OpenXR Specification",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.2",
+      "url": "https://www.w3.org/TR/wai-aria-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

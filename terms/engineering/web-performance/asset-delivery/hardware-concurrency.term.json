@@ -1,0 +1,31 @@
+{
+  "term": "Hardware concurrency",
+  "aka": ["navigator.hardwareConcurrency"],
+  "meaning": "The number a web page can ask the browser for to learn how many things the visitor's processor can work on at once.",
+  "definition": "Number of logical processors the browser reports as available to run threads.",
+  "phrases": [
+    "find out from a web page how many processor cores someone has",
+    "decide how many background workers to start on each computer",
+    "photo editor in the browser should use all processor cores",
+    "my browser video converter runs on one core while the other seven sleep",
+    "the browser says 16 on my eight-core ryzen, what is it counting",
+    "task manager says 8 logical processors, and the web page knows that too",
+    "javascript number of cpu threads",
+    "how many cooks are in the visitor's kitchen, so i hand out enough pots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Web workers",
+      "url": "https://html.spec.whatwg.org/multipage/workers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Navigator: hardwareConcurrency property - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Navigator/hardwareConcurrency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

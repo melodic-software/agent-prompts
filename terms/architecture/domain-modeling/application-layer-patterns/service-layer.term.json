@@ -1,0 +1,44 @@
+{
+  "term": "Service layer",
+  "aka": [],
+  "meaning": "A thin boundary around a program that lists everything the program can do for its callers, and coordinates each request, so website, app and scripts all use the same actions.",
+  "definition": "Layer defining an application's boundary as a set of available operations and coordinating each response.",
+  "phrases": [
+    "website and mobile app repeat the same steps in their code",
+    "one place that defines every operation our application offers",
+    "where should starting the transaction and sending the confirmation mail go",
+    "run my app's actions from the command line too, not only from web pages",
+    "laravel people say move the logic out of the controller, but where to",
+    "my buttons all call one class with methods like placeorder and cancelorder",
+    "one entry point, all app actions",
+    "the waiter passes my order to kitchen and bar, what's the waiter in a program"
+  ],
+  "examples": [
+    {
+      "work": "Patterns of Enterprise Application Architecture",
+      "kind": "book",
+      "year": 2002,
+      "how": "Randy Stafford contributes it as one of the domain logic patterns."
+    },
+    {
+      "work": "Spring Framework",
+      "kind": "software",
+      "year": null,
+      "how": "Applications often mark the classes of this layer with their own annotation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Multitier architecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Multitier_architecture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Service Layer (Catalog of Patterns of Enterprise Application Architecture)",
+      "url": "https://martinfowler.com/eaaCatalog/serviceLayer.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

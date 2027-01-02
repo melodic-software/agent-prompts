@@ -1,0 +1,50 @@
+{
+  "term": "Deferred reference counting",
+  "aka": [],
+  "meaning": "The program tallies who uses each item, but skips brief temporary uses and checks those occasionally before freeing anything.",
+  "definition": "Reference counting that ignores local-variable references, freeing zero-count objects only after scanning the stack.",
+  "phrases": [
+    "counting every temporary use of an object makes my program slow",
+    "keep usage tallies per object without updating them for local variables",
+    "language runtime that only checks the call stack for users occasionally",
+    "want to count owners of objects without paying for every little function call",
+    "python without the global lock leaves out some owner counts and sorts them out at cleanup",
+    "the number of users of my object looks too low while a function is still running",
+    "postpone counter updates for stack variables",
+    "librarian: i only record long loans and look around the reading room once in a while"
+  ],
+  "examples": [
+    {
+      "work": "The Garbage Collection Handbook",
+      "kind": "book",
+      "year": 2011,
+      "how": "Explains the method in its chapter on reference counting."
+    },
+    {
+      "work": "An Efficient, Incremental, Automatic Garbage Collector",
+      "kind": "paper",
+      "year": 1976,
+      "how": "Deutsch and Bobrow introduce the idea of leaving out stack references."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PEP 703 - Making the Global Interpreter Lock Optional in CPython",
+      "url": "https://peps.python.org/pep-0703/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Unified Theory of Garbage Collection",
+      "url": "https://web.eecs.umich.edu/~weimerw/2008-415/reading/bacon-garbage.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: Glossary D",
+      "url": "https://www.memorymanagement.org/glossary/d.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

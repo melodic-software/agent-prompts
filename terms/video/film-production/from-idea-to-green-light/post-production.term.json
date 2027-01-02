@@ -1,0 +1,38 @@
+{
+  "term": "Post-production",
+  "aka": ["post"],
+  "meaning": "All the work on a movie after the cameras stop: cutting, sound, music, effects and color, until it is ready to show.",
+  "definition": "Filmmaking stage after shooting: editing, sound, music, visual effects and color grading through the finished film.",
+  "phrases": [
+    "what still happens to a movie once filming is over",
+    "I have filmed everything, what do I need to do next",
+    "why do movies come out a year after the actors finish filming",
+    "hard drive full of footage and no movie yet, which steps come now",
+    "sonic was delayed after filming so they could redo his face and teeth",
+    "people in dark rooms add music, explosions and colors to what was filmed",
+    "everything after the last filming day",
+    "the shopping is done and now the cooking starts, but for movies"
+  ],
+  "examples": [
+    {
+      "work": "The Other Side of the Wind",
+      "kind": "film",
+      "year": 2018,
+      "how": "Orson Welles filmed it in the 1970s; others completed it decades later."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Post-production",
+      "url": "https://en.wikipedia.org/wiki/Post-production",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

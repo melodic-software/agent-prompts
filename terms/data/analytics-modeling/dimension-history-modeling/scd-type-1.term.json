@@ -1,0 +1,38 @@
+{
+  "term": "SCD Type 1",
+  "aka": ["Type 1 overwrite", "Type 1 SCD"],
+  "meaning": "When a customer moves, the new address simply replaces the old one, so old sales now look as if they came from the new town.",
+  "definition": "Slowly changing dimension method that overwrites the old attribute value, keeping no history.",
+  "phrases": [
+    "correct a misspelled customer name without keeping the wrong one",
+    "old sales suddenly appear under the customer's new city",
+    "only the current product category matters, forget the earlier one",
+    "we corrected the town and now nobody can tell where she lived before",
+    "in my phone contacts i type the new number and the previous one is gone",
+    "i typed over the cell and the earlier value is lost for good",
+    "type over, keep no history",
+    "rub the word off the blackboard and write the new one there, only for customer data"
+  ],
+  "examples": [
+    {
+      "work": "The Data Warehouse Toolkit",
+      "kind": "book",
+      "year": 1996,
+      "how": "Describes overwriting as the simplest response to a change."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slowly changing dimension - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Slowly_changing_dimension",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Type 1: Overwrite - Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/type-1/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

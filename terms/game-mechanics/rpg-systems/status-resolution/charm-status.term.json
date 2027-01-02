@@ -1,0 +1,50 @@
+{
+  "term": "Charm status",
+  "aka": ["charm"],
+  "meaning": "A spell makes an enemy fall for the caster, so for a short time it stops attacking them, walks toward them or even fights on their side.",
+  "definition": "Status effect turning the target friendly to its source: refusing attacks, approaching or switching sides.",
+  "phrases": [
+    "spell that makes an enemy love you and stop attacking",
+    "my teammate got bewitched and started hitting us, how to stop it",
+    "League of Legends fox woman's kiss that makes you walk to her",
+    "my own healer got hypnotized and is now healing the boss",
+    "vampire in dungeons & dragons looks me in the eyes and i treat him as a friend",
+    "little hearts float over my hero and he wanders off to the enemy",
+    "hearts above head enemy turns friendly",
+    "the witch made the ogre have a crush on her so he won't hit her"
+  ],
+  "examples": [
+    {
+      "work": "Baldur's Gate 3",
+      "kind": "game",
+      "year": 2020,
+      "how": "Charmed creatures cannot attack the one who charmed them."
+    },
+    {
+      "work": "Divinity: Original Sin 2",
+      "kind": "game",
+      "year": 2016,
+      "how": "Charmed characters fight for the other side for a few turns."
+    },
+    {
+      "work": "League of Legends",
+      "kind": "game",
+      "year": 2009,
+      "how": "Ahri's charm makes the enemy walk harmlessly toward her."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Crowd control",
+      "url": "https://wiki.leagueoflegends.com/en-us/Crowd_control",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Binding of Isaac: Rebirth Wiki: Items",
+      "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Items",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

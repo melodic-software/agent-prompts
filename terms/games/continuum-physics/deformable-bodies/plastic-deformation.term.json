@@ -1,0 +1,44 @@
+{
+  "term": "Plastic deformation",
+  "aka": ["plasticity"],
+  "meaning": "Something bent or dented too far stays that way after you let go, like a crumpled car door or a bent paper clip.",
+  "definition": "Permanent deformation that remains after loading beyond the yield point.",
+  "phrases": [
+    "metal stays dented after a hit instead of popping back",
+    "I want cars in my game to keep their dents after a crash",
+    "bent a spoon too far and it will not return to its old form",
+    "the hammer hits the tin can and it looks like new again, wrong",
+    "wreckfest cars that carry each ding to the finish line",
+    "i step on a coke can and it stays flat",
+    "keeps new shape after letting go",
+    "blacksmith says iron remembers each blow, rubber does not"
+  ],
+  "examples": [
+    {
+      "work": "Wreckfest",
+      "kind": "game",
+      "year": 2014,
+      "how": "Car bodies crumple in collisions and stay crumpled."
+    },
+    {
+      "work": "BeamNG.drive",
+      "kind": "game",
+      "year": 2013,
+      "how": "Vehicle frames and panels bend permanently in crashes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vellum Constraints - Houdini documentation",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/vellumconstraints.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Plasticity (physics) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Plasticity_(physics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

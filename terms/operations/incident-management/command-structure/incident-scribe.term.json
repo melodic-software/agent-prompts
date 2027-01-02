@@ -1,0 +1,38 @@
+{
+  "term": "Incident scribe",
+  "aka": ["scribe"],
+  "meaning": "While others fight the outage, one person only writes down who decided what and at what time, so that nothing is forgotten.",
+  "definition": "Incident role logging key events, decisions and actions with timestamps.",
+  "phrases": [
+    "afterwards nobody remembers who did what and when during the outage",
+    "who should take notes while we are all busy fixing things",
+    "person on the emergency call who only types times and decisions",
+    "writing the report later is hell because nobody noted the times",
+    "captain's log from star trek, but written live while the servers burn",
+    "i just type 14:05 restarted database, 14:09 no change, and fix nothing myself",
+    "outage note taker, live timeline",
+    "in court somebody types everything and never speaks, we need one for emergencies"
+  ],
+  "examples": [
+    {
+      "work": "PagerDuty Incident Response",
+      "kind": "website",
+      "year": null,
+      "how": "Public guide that describes the role and its duties."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PagerDuty Incident Response: Different Roles",
+      "url": "https://response.pagerduty.com/before/different_roles/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incident Response, The Site Reliability Workbook",
+      "url": "https://sre.google/workbook/incident-response/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

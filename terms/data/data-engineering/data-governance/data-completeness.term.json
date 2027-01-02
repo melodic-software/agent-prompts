@@ -1,0 +1,44 @@
+{
+  "term": "Data completeness",
+  "aka": ["Completeness"],
+  "meaning": "Whether everything that should be in the data is really there: no missing records, no blank fields that ought to be filled.",
+  "definition": "Data quality dimension measuring whether all required records and values are present and populated.",
+  "phrases": [
+    "half of our customer records have no phone number",
+    "measure how many required fields are still blank",
+    "one store's sales are absent from the monthly report",
+    "we wanted to mail everyone but thousands have no postcode",
+    "linkedin tells me what my profile still lacks, i want that for our customer list",
+    "i see lots of empty cells and two whole days without any rows",
+    "count blanks and absent records",
+    "half the patient forms come back with questions unanswered, how do i score that as a doctor"
+  ],
+  "examples": [
+    {
+      "work": "DAMA-DMBOK: Data Management Body of Knowledge, second edition",
+      "kind": "book",
+      "year": 2017,
+      "how": "It is listed among the dimensions of data quality."
+    },
+    {
+      "work": "ISO/IEC 25012",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Its data quality model names it as a characteristic."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data quality - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Data_quality",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data quality dimensions - IBM",
+      "url": "https://www.ibm.com/think/topics/data-quality-dimensions",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

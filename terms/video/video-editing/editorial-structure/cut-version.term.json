@@ -1,0 +1,44 @@
+{
+  "term": "Cut version",
+  "aka": ["cut"],
+  "meaning": "The same film exists in several edited forms, for example a longer one with more scenes, and I want to say which one I mean.",
+  "definition": "Particular edited form of a film or video, with its own selection, order and shot lengths.",
+  "phrases": [
+    "same movie but longer and with a different ending",
+    "how do I name each edited form of my video",
+    "science fiction film released again years later with changed scenes",
+    "my friend saw the short one without my favorite scene, i meant the other",
+    "kingdom of heaven, the long one is supposed to be far better",
+    "the disc menu lets me choose between the cinema one and the three-hour one",
+    "theatrical or longer one, which",
+    "books have a second edition, what do film people say"
+  ],
+  "examples": [
+    {
+      "work": "Zack Snyder's Justice League",
+      "kind": "film",
+      "year": 2021,
+      "how": "The director's much longer form of a film released earlier."
+    },
+    {
+      "work": "Blade Runner: The Final Cut",
+      "kind": "film",
+      "year": 2007,
+      "how": "One of several released forms of the same film."
+    },
+    {
+      "work": "Apocalypse Now Redux",
+      "kind": "film",
+      "year": 2001,
+      "how": "A longer form with scenes missing from the first release."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Quick Cut overview",
+      "url": "https://helpx.adobe.com/au/firefly/web/firefly-video-editor/create-quick-cut/quick-cut-overview.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

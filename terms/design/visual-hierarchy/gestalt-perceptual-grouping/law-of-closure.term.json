@@ -1,0 +1,44 @@
+{
+  "term": "Law of closure",
+  "aka": ["Closure", "Principle of closure", "Gestalt closure"],
+  "meaning": "We see a whole shape although parts of its outline are missing, because the mind fills in the gaps.",
+  "definition": "Gestalt grouping principle that incomplete figures are perceived as whole, the mind filling the gaps.",
+  "phrases": [
+    "circle drawn with gaps still looks like a full circle",
+    "simplify a logo by leaving parts out but keep it recognizable",
+    "panda logo with no outline at the back",
+    "can i leave out half the lines of my drawing and will people still get it",
+    "the ibm logo is only stripes and i still read the letters",
+    "three black pies with a slice cut out, and i see a white triangle that isn't drawn",
+    "brain completes broken outline",
+    "my kid's dot-to-dot already looks like a duck before he joins anything"
+  ],
+  "examples": [
+    {
+      "work": "IBM logo (Paul Rand)",
+      "kind": "artwork",
+      "year": 1972,
+      "how": "Separate horizontal stripes are read as three solid letters."
+    },
+    {
+      "work": "WWF panda logo (Peter Scott)",
+      "kind": "artwork",
+      "year": 1961,
+      "how": "Black patches suggest a whole panda, although parts of its outline are missing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Principles of grouping, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Principles_of_grouping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Principle of Closure in Visual Design, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/principle-closure/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

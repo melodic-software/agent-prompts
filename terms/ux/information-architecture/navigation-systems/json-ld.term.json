@@ -1,0 +1,44 @@
+{
+  "term": "JSON-LD",
+  "aka": ["JavaScript Object Notation for Linked Data"],
+  "meaning": "A small block of code, hidden in the page as names and values, tells search engines what the page describes, such as a recipe with its cooking time.",
+  "definition": "W3C JSON-based serialization format for linked data.",
+  "phrases": [
+    "hidden script in the page that tells search engines this is a recipe",
+    "get star ratings and prices to appear in search results",
+    "which format describes products for machines without touching the visible page",
+    "google does not understand our event dates, and i do not want to touch the visible html",
+    "the yoast plugin puts a script with curly brackets in my wordpress page, what is that",
+    "i opened the page source and saw a script tag with @context and @type",
+    "script tag curly brackets schema.org product",
+    "baker here, somebody said my cake page needs a code note only google can read"
+  ],
+  "examples": [
+    {
+      "work": "JSON-LD 1.1",
+      "kind": "standard",
+      "year": 2020,
+      "how": "The W3C Recommendation that defines the current format."
+    },
+    {
+      "work": "Google Search",
+      "kind": "website",
+      "year": null,
+      "how": "Reads such blocks in pages to build rich results."
+    }
+  ],
+  "sources": [
+    {
+      "title": "JSON-LD 1.1 - W3C",
+      "url": "https://www.w3.org/TR/json-ld11/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JSON-LD - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/JSON-LD",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

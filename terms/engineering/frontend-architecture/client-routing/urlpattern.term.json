@@ -1,0 +1,38 @@
+{
+  "term": "URLPattern",
+  "aka": ["URL Pattern API"],
+  "meaning": "A built-in way to check whether a web address fits a template such as /books/:id, and to pull out the changing parts.",
+  "definition": "API matching URLs against patterns with wildcards and named groups.",
+  "phrases": [
+    "match a web address against a template and get the id",
+    "replace my routing library's path matching with something built in",
+    "write one rule for all product page addresses without regular expressions",
+    "my offline script should treat all /products/123 links alike without messy regex",
+    "express style routes such as /users/:id, but without installing anything",
+    "i have /blog/2024/hello and want the year and the title out of it",
+    "javascript route matching placeholder no library",
+    "postman sorts by the shape of the address, not the exact house, for page links"
+  ],
+  "examples": [
+    {
+      "work": "Deno",
+      "kind": "software",
+      "year": null,
+      "how": "This JavaScript runtime offers the object as a built-in global."
+    }
+  ],
+  "sources": [
+    {
+      "title": "URL Pattern Standard",
+      "url": "https://urlpattern.spec.whatwg.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "URL Pattern API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/URL_Pattern_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Move semantics",
+  "aka": [],
+  "meaning": "Instead of copying a big chunk of data to its new place in the program, hand over its contents, so the old variable is left empty or unusable.",
+  "definition": "Semantics in which assignment or passing transfers ownership of resources instead of copying them.",
+  "phrases": [
+    "passing a huge list around is slow because everything gets duplicated",
+    "hand over a value's contents without making a second copy",
+    "why does Rust say I can't use this variable after assigning it",
+    "returning a vector with a million numbers from my function should not duplicate it",
+    "c++11 double ampersand and std::move, what are they good for",
+    "i gave my string to another variable and now the first one is empty",
+    "transfer contents, no copy made",
+    "hand the buyer the key, don't build him a second house, but for big data"
+  ],
+  "examples": [
+    {
+      "work": "C++11 (ISO/IEC 14882:2011)",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Added rvalue references, move constructors and move assignment to the language."
+    },
+    {
+      "work": "Rust",
+      "kind": "software",
+      "year": null,
+      "how": "Assigning a non-copyable value moves it, and later use is a compile error."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Move constructors and move assignment operators (C++)",
+      "url": "https://learn.microsoft.com/en-us/cpp/cpp/move-constructors-and-move-assignment-operators-cpp",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Move semantics",
+      "url": "https://en.wikipedia.org/wiki/Move_semantics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

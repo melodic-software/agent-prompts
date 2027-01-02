@@ -1,0 +1,31 @@
+{
+  "term": "PaintWorklet",
+  "aka": ["Paint worklet"],
+  "meaning": "A small script that the browser calls while drawing an element, to generate its background or border pattern from code, fresh at any size, instead of an image file.",
+  "definition": "Worklet generating images, such as backgrounds, for CSS on demand.",
+  "phrases": [
+    "generate a CSS background pattern with code instead of an image",
+    "draw my own border style that adapts to any box size",
+    "Houdini demo with a custom checkerboard behind a text box",
+    "designer wants wavy borders for every button size, i do not want forty pictures",
+    "like drawing on a canvas, but it becomes the css background of my box",
+    "i register a little drawing function and use its name in my css",
+    "css background drawn by code",
+    "robot that makes fresh wallpaper whenever the wall gets bigger, on my site"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Painting API Level 1",
+      "url": "https://drafts.css-houdini.org/css-paint-api-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Painting API - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/CSS_Painting_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

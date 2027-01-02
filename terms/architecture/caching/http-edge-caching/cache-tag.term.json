@@ -1,0 +1,44 @@
+{
+  "term": "Cache tag",
+  "aka": ["Surrogate key"],
+  "meaning": "Saved pages carry shared labels, such as a product's number, so that all pages showing that product can be thrown out with one command.",
+  "definition": "Label attached to cached responses, grouping them for invalidation together regardless of URL.",
+  "phrases": [
+    "remove every stored page that shows this product with one command",
+    "one article appears on many pages and all must be refreshed",
+    "mark stored pages by what they contain so I can clear them together",
+    "want to write product 42 on each stored page so i can find them all later",
+    "drupal adds words like node:5 to its pages for varnish",
+    "response header lists product-12, category-3 and so on",
+    "labels on stored pages for grouping",
+    "colored stickers on my jam jars, so i can pull out all that contain nuts"
+  ],
+  "examples": [
+    {
+      "work": "Drupal",
+      "kind": "software",
+      "year": null,
+      "how": "Attaches tags to cached content and clears it when content changes."
+    },
+    {
+      "work": "Fastly",
+      "kind": "software",
+      "year": null,
+      "how": "Delivery network that purges by labels it calls surrogate keys."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Purge cache by cache-tags (Cloudflare Docs)",
+      "url": "https://developers.cloudflare.com/cache/how-to/purge-cache/purge-by-tags/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache tags - Drupal.org",
+      "url": "https://www.drupal.org/docs/drupal-apis/cache-api/cache-tags",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

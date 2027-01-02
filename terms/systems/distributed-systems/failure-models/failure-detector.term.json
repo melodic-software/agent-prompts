@@ -1,0 +1,56 @@
+{
+  "term": "Failure detector",
+  "aka": [],
+  "meaning": "The part that decides, from silence alone, which computers in a group are probably dead; it can be wrong when a computer is merely slow.",
+  "definition": "Component that reports which processes are suspected to have crashed, usually from missing heartbeat messages.",
+  "phrases": [
+    "how do servers decide that another server is dead and not just slow",
+    "healthy machine was declared dead because its answers came late",
+    "cluster page marks a server as down although it is still running",
+    "my cluster throws machines out too quickly whenever they are busy",
+    "cassandra uses one that gives a suspicion score instead of yes or no",
+    "node 4 has a question mark: suspected, then alive again",
+    "guess dead nodes from silence",
+    "grandma has not picked up since noon, is she out or worse, but with servers"
+  ],
+  "examples": [
+    {
+      "work": "Unreliable Failure Detectors for Reliable Distributed Systems",
+      "kind": "paper",
+      "year": 1996,
+      "how": "Chandra and Toueg define and classify them."
+    },
+    {
+      "work": "Akka",
+      "kind": "software",
+      "year": null,
+      "how": "Cluster members watch each other for missing signs of life."
+    },
+    {
+      "work": "Apache Cassandra",
+      "kind": "software",
+      "year": null,
+      "how": "Nodes judge from gossip messages whether other nodes are down."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phi Accrual Failure Detector (Akka documentation)",
+      "url": "https://doc.akka.io/libraries/akka-core/current/typed/failure-detector.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Failure detector",
+      "url": "https://en.wikipedia.org/wiki/Failure_detector",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

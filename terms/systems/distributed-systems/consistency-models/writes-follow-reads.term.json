@@ -1,0 +1,38 @@
+{
+  "term": "Writes follow reads",
+  "aka": ["Writes-follow-reads consistency"],
+  "meaning": "If you reply to something you have seen, nobody gets to see your reply on a copy that does not yet have the original.",
+  "definition": "Session guarantee that a client's write is ordered after writes it previously read, on every replica.",
+  "phrases": [
+    "I see answers in a forum, but the question is missing",
+    "make sure a reply never shows up before the post it answers",
+    "comment appears on another server without the message it refers to",
+    "people get the answer before they get what was asked, and that confuses them",
+    "in the group chat somebody laughs, and the joke only turns up later",
+    "i reply to a post, and on my friend's phone my reply hangs in the air",
+    "reply only after original is there",
+    "no echo before the shout, please, for our message servers"
+  ],
+  "examples": [
+    {
+      "work": "Session Guarantees for Weakly Consistent Replicated Data",
+      "kind": "paper",
+      "year": 1994,
+      "how": "Defines it as one of four promises to a client."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Session Guarantees for Weakly Consistent Replicated Data",
+      "url": "https://www.cs.cornell.edu/courses/cs734/2000FA/cached%20papers/SessionGuaranteesPDIS_1.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Jepsen: Writes Follow Reads",
+      "url": "https://jepsen.io/consistency/models/writes-follow-reads",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

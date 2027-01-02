@@ -1,0 +1,44 @@
+{
+  "term": "WebP",
+  "aka": [],
+  "meaning": "A newer picture file for websites, smaller than the older photo and graphics files. It can be see-through or animated, and older programs may refuse it.",
+  "definition": "Google's web image format with lossy and lossless compression, alpha and animation.",
+  "phrases": [
+    "saved a picture from a website and my old program cannot open it",
+    "Google's smaller picture file to make my pages load faster",
+    "one web picture format for photos, see-through graphics and animation",
+    "cannot upload the downloaded picture, the form only takes jpg and png",
+    "whatsapp stickers are saved as some strange picture type",
+    "clicked save image in chrome and got an ending i have never seen",
+    "google image type small animated transparent",
+    "cake photo ends in web-something and the photo shop cannot print it"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Pictures saved from web pages often arrive in this format."
+    },
+    {
+      "work": "Telegram",
+      "kind": "software",
+      "year": null,
+      "how": "Its still stickers are see-through pictures in this format."
+    }
+  ],
+  "sources": [
+    {
+      "title": "An image format for the Web",
+      "url": "https://developers.google.com/speed/webp",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebP",
+      "url": "https://en.wikipedia.org/wiki/WebP",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

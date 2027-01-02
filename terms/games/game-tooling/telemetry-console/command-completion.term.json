@@ -1,0 +1,50 @@
+{
+  "term": "Command completion",
+  "aka": ["tab completion", "command-line completion"],
+  "meaning": "You type the first few letters, press a key, and the computer fills in the rest or lists what could follow.",
+  "definition": "Shell feature that finishes partly typed commands, options and filenames, or lists the candidates.",
+  "phrases": [
+    "typing long file names in the command window takes forever",
+    "make the console finish words for me when I press a key",
+    "in the Minecraft chat box, commands finish themselves after a slash",
+    "i always mistype long folder names, can the computer guess the rest",
+    "counter-strike console lists everything that starts with my letters, can my own tool do that",
+    "i press tab and the word is finished, press twice and i get a list",
+    "tab key finishes typed words",
+    "grandpa starts a sentence and grandma ends it, i need that for typing orders to linux"
+  ],
+  "examples": [
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "Suggests and fills in commands typed into the chat."
+    },
+    {
+      "work": "Bash",
+      "kind": "software",
+      "year": null,
+      "how": "Completes commands and file names with the Tab key."
+    },
+    {
+      "work": "PowerShell",
+      "kind": "software",
+      "year": null,
+      "how": "Completes command names and parameters with the Tab key."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shell Completion, Click documentation",
+      "url": "https://click.palletsprojects.com/en/stable/shell-completion/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command-line completion",
+      "url": "https://en.wikipedia.org/wiki/Command-line_completion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Saving throw",
+  "aka": ["save"],
+  "meaning": "Something terrible is already happening to your hero, such as poison or a fireball, and one last die roll decides if they escape the worst.",
+  "definition": "Defensive die roll by a threatened character to avoid or weaken a harmful effect.",
+  "phrases": [
+    "roll a die to see if I resist the poison",
+    "give heroes a last chance against a trap or an evil spell",
+    "dragon breathes fire in Dungeons & Dragons and everybody has to roll",
+    "the trap already went off, do i still get a chance to jump aside",
+    "baldur's gate 3, a die decided whether my bard got frozen by the spell",
+    "master says throw the die or you turn to stone",
+    "die roll to avoid worst harm",
+    "goalkeeper moment: the shot is coming, one reflex decides, but with a die"
+  ],
+  "examples": [
+    {
+      "work": "Baldur's Gate 3",
+      "kind": "game",
+      "year": 2020,
+      "how": "Characters roll to resist spells and other dangers."
+    },
+    {
+      "work": "Dungeons & Dragons",
+      "kind": "game",
+      "year": 1974,
+      "how": "Characters roll to withstand poison, spells and dragon breath."
+    },
+    {
+      "work": "Neverwinter Nights",
+      "kind": "game",
+      "year": 2002,
+      "how": "The rules roll to resist spells, traps and poison."
+    }
+  ],
+  "sources": [
+    {
+      "title": "System Reference Document 5.1",
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Saving throw",
+      "url": "https://en.wikipedia.org/wiki/Saving_throw",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

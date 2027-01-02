@@ -1,0 +1,44 @@
+{
+  "term": "Signed commit",
+  "aka": ["commit signing"],
+  "meaning": "Anybody can type my name as the author of a code change; I want each saved change to carry proof that it really came from me.",
+  "definition": "Git commit carrying a cryptographic signature that verifies the signer's identity and the commit's integrity.",
+  "phrases": [
+    "somebody made code changes under my name and email",
+    "prove that I am the real author of each change I save",
+    "how do I get the green Verified badge next to my changes on GitHub",
+    "coworker saved nonsense as a prank and it shows me as the author",
+    "changes on github can pretend to be by linus torvalds, how do i prove mine",
+    "git asks for my passphrase with each saved change, then a green label appears",
+    "proof of author for each change",
+    "painter: my thumbprint is on every canvas against fakes, what do coders use"
+  ],
+  "examples": [
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Can sign each saved change with the author's key and check it."
+    },
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Shows a Verified badge next to changes whose signature it could check."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pro Git: Signing Your Work",
+      "url": "https://git-scm.com/book/en/v2/Git-Tools-Signing-Your-Work",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GitHub Docs: About commit signature verification",
+      "url": "https://docs.github.com/en/authentication/managing-commit-signature-verification/about-commit-signature-verification",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

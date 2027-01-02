@@ -1,0 +1,50 @@
+{
+  "term": "Khronos PBR Neutral",
+  "aka": ["PBR Neutral", "Khronos PBR Neutral tone mapper"],
+  "meaning": "A ready-made brightness curve for showing 3D products on a screen so that their base colors stay true to the brand and only the brightest reflections are squeezed.",
+  "definition": "Khronos tone mapper that preserves base colors under neutral lighting and compresses only highlights.",
+  "phrases": [
+    "3D product in my web shop looks washed out compared to its real color",
+    "keep exact brand colors in a 3D viewer but soften harsh highlights",
+    "tone mapping choice in three.js for a product configurator",
+    "customer returned the sneakers because the turning 3d view showed another red",
+    "setting once called commerce in google's model-viewer",
+    "aces makes my sofa look contrasty and orange, i just want its real fabric color",
+    "true product colors, web 3d viewer",
+    "furniture seller, the computer chair must be the same blue as the one in my store"
+  ],
+  "examples": [
+    {
+      "work": "model-viewer",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it to show products in web pages."
+    },
+    {
+      "work": "three.js",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as the neutral tone mapping option."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.blender.org",
+      "url": "https://docs.blender.org/manual/en/4.5/render/color_management.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "glTF",
+      "url": "https://en.wikipedia.org/wiki/GlTF",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Khronos PBR Neutral Tone Mapper",
+      "url": "https://github.com/KhronosGroup/ToneMapping/blob/main/PBR_Neutral/README.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

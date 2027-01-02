@@ -1,0 +1,38 @@
+{
+  "term": "Anti-dependency cycle",
+  "aka": ["G2"],
+  "meaning": "Several simultaneous jobs each read something that another then changed, in a closed loop, so no one-after-the-other order could explain the combined result.",
+  "definition": "Isolation anomaly: cycle of transaction dependencies containing at least one read-write anti-dependency.",
+  "phrases": [
+    "each job was correct alone, but together the result is impossible in any order",
+    "guarantee that parallel jobs never form a loop of outdated reads",
+    "two bookings each checked first, saw nothing, and both went through",
+    "three jobs each looked at old numbers the next one was just changing, in a circle",
+    "example with two doctors on call who both leave because each saw the other there",
+    "i read yours while you read mine, we both write, and now nothing fits",
+    "outdated reads going in circle",
+    "like rock paper scissors, each job came before another, so nobody can be first"
+  ],
+  "examples": [
+    {
+      "work": "Generalized Isolation Level Definitions",
+      "kind": "paper",
+      "year": 2000,
+      "how": "Defines it as phenomenon G2."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jepsen: G2 (Anti-Dependency Cycle)",
+      "url": "https://jepsen.io/consistency/phenomena/g2",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Elle, transactional consistency checker",
+      "url": "https://github.com/jepsen-io/elle",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

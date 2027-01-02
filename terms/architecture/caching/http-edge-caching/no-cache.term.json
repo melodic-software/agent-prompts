@@ -1,0 +1,44 @@
+{
+  "term": "no-cache",
+  "aka": ["Cache-Control: no-cache"],
+  "meaning": "The browser may save a copy of the page, but has to ask the server whether it is still current each time before showing it.",
+  "definition": "Cache-Control directive allowing storage but requiring successful cache revalidation before every reuse.",
+  "phrases": [
+    "browser may keep a copy but must check it before every use",
+    "always show the newest start page without downloading it in full",
+    "header sounds like nothing is saved, yet a copy is on disk",
+    "customers may hold on to the price list, but must ask first if it still counts",
+    "ctrl shift r in chrome sends this word together with pragma",
+    "each visit there is a short question to the server, then my stored page appears",
+    "always ask server before reuse",
+    "you may keep the key, but knock and ask every time before you use it"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9111: HTTP Caching",
+      "kind": "standard",
+      "year": 2022,
+      "how": "Defines the directive for both requests and responses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9111: HTTP Caching",
+      "url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache-Control header (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Security Response Headers Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

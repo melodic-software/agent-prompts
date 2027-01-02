@@ -1,0 +1,31 @@
+{
+  "term": "Shared axis transition",
+  "aka": ["Shared axis"],
+  "meaning": "Going to the next step, the old screen slides a short way and fades out while the new one slides in and fades in, both the same way.",
+  "definition": "Transition in which outgoing and incoming content move together along x, y or z while fading.",
+  "phrases": [
+    "next step slides in a little while the old one fades away",
+    "show that two screens are neighbors or steps in a row",
+    "setup wizard where pages move left together as I continue",
+    "in my sign-up form people should feel whether they go forward or back",
+    "new android phone asks language, then wifi, each page nudging the last one aside",
+    "i press next, the questions drift left and dissolve, fresh ones drift in",
+    "forward back pages drift and blend",
+    "museum guide: visitors walk one room further, they don't teleport, pages should too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Same-document view transitions for single-page applications, Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/web-platform/view-transitions/same-document",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Motion, Material Components for Android",
+      "url": "https://github.com/material-components/material-components-android/blob/master/docs/theming/Motion.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

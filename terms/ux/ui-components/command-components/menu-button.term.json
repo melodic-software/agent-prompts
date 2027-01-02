@@ -1,0 +1,50 @@
+{
+  "term": "Menu button",
+  "aka": ["dropdown button"],
+  "meaning": "Press it and, instead of acting at once, it opens a short list of things to do, often marked by a small down arrow.",
+  "definition": "Button that opens a menu instead of performing an action itself.",
+  "phrases": [
+    "button with a small arrow that opens a list of actions",
+    "put several related actions behind one button to save space",
+    "\"New\" in Google Drive opens a list: folder, document, spreadsheet",
+    "export as pdf, excel or csv, i don't want three separate things to click",
+    "the plus at the top of github gives me a list, new repository, import and so on",
+    "i pressed it and nothing happened except that a few choices showed up below",
+    "one click opens several actions",
+    "like opening the ice cream freezer, the lid shows what there is, nothing is bought yet"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "The plus at the top opens a list of things to create."
+    },
+    {
+      "work": "Google Drive",
+      "kind": "website",
+      "year": null,
+      "how": "\"New\" opens a list of things to create or add."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Menu Button Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/menu-button/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dropdowns, Bootstrap documentation",
+      "url": "https://getbootstrap.com/docs/5.3/components/dropdowns/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Menus - Windows design guidelines, Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/uxguide/cmd-menus",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

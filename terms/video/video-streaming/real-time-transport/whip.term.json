@@ -1,0 +1,44 @@
+{
+  "term": "WHIP",
+  "aka": ["WebRTC-HTTP Ingestion Protocol"],
+  "meaning": "A standard way for a camera or streaming program to send live video into a streaming service with one simple web request and almost no delay.",
+  "definition": "HTTP-based signaling protocol by which an encoder or browser sends a WebRTC stream to a server.",
+  "phrases": [
+    "my stream reaches the service seconds late, I want it faster",
+    "send live video from OBS to a server with almost no delay",
+    "one address and a key to go live in real time",
+    "every live service has its own way to push from my camera, i want one common one",
+    "the new choice in obs 30 beside rtmp, with a bearer token",
+    "i press start on the camera box and the server has my picture immediately",
+    "publish webrtc stream, one http post",
+    "the door where the delivery van unloads live video, not the customer door"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9725",
+      "kind": "standard",
+      "year": 2025,
+      "how": "The IETF document that defines this protocol."
+    },
+    {
+      "work": "OBS Studio",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a service type for sending live streams."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9725: WebRTC-HTTP Ingestion Protocol (WHIP)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9725",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg formats documentation",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Checkpoint barrier",
+  "aka": ["Stream barrier"],
+  "meaning": "A special marker slipped in between the data records, dividing those covered by the current saved copy of the job from those for the next.",
+  "definition": "Control record injected into a stream that separates the records of one checkpoint from those of the next.",
+  "phrases": [
+    "marker in the data flow that tells each step to save itself now",
+    "what separates records before and after a snapshot in a running job",
+    "snapshot is stuck because the marker sits behind queued records",
+    "how does a running pipeline know which records go into this save and which into the next",
+    "the thin lines drawn between the records in the flink documentation picture about saving",
+    "something that is not data travels through my pipeline and every step saves when it passes",
+    "divider between records triggers a save",
+    "that plastic bar on the supermarket belt between my shopping and the next person's, but for data"
+  ],
+  "examples": [
+    {
+      "work": "Lightweight Asynchronous Snapshots for Distributed Dataflows",
+      "kind": "paper",
+      "year": 2015,
+      "how": "Describes markers that divide the stream into stages."
+    },
+    {
+      "work": "Apache Flink",
+      "kind": "software",
+      "year": null,
+      "how": "Sends these markers through the job for every snapshot."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache Flink: Stateful Stream Processing",
+      "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/stateful-stream-processing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/html/2503.11320v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

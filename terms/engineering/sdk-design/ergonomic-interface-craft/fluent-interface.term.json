@@ -1,0 +1,44 @@
+{
+  "term": "Fluent interface",
+  "aka": ["Fluent API"],
+  "meaning": "Code where each call hangs directly on the one before with a dot, so a whole line reads almost like an English sentence.",
+  "definition": "Object-oriented API design using method chaining so that calls read like prose.",
+  "phrases": [
+    "code like select dot from dot where, all in one line",
+    "make my library calls read like a sentence",
+    "the jQuery style with one dot call after another",
+    "i hate repeating the variable name on every line when i set up an object",
+    "assertj checks where isnotnull and startswith are all hooked onto one assertthat",
+    "every line begins with a dot and belongs to the line above",
+    "dot after dot code style",
+    "is that code or poetry, order pizza dot with cheese dot extra large"
+  ],
+  "examples": [
+    {
+      "work": "jQuery",
+      "kind": "software",
+      "year": null,
+      "how": "Calls on selected page elements are linked in one chain"
+    },
+    {
+      "work": "LINQ",
+      "kind": "software",
+      "year": null,
+      "how": "Filters, sorting and selection are linked as chained calls"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fluent interface, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fluent_interface",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FluentInterface, Martin Fowler",
+      "url": "https://martinfowler.com/bliki/FluentInterface.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

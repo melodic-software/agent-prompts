@@ -1,0 +1,56 @@
+{
+  "term": "Photogrammetry",
+  "aka": ["photoscanning"],
+  "meaning": "Walking around a real object, taking many overlapping pictures, and letting software turn them into a lifelike, colored 3D model of it.",
+  "definition": "Measurement from overlapping photographs; in 3D art, reconstruction of textured models from them.",
+  "phrases": [
+    "turn phone pictures of a statue into a 3D model",
+    "how do games get rocks that look exactly like real ones",
+    "my 3D model made from pictures has holes where the vase is shiny",
+    "want my grandfather's carved chair in the computer and only have a phone",
+    "star wars battlefront forests and rocks were copied from real places with cameras",
+    "i walked around my shoe, snapped eighty shots and it became a turnable model",
+    "real object pictures into model",
+    "how do archaeologists record a dig in 3d with just an ordinary camera"
+  ],
+  "examples": [
+    {
+      "work": "Star Wars Battlefront",
+      "kind": "game",
+      "year": 2015,
+      "how": "Film props and natural locations were captured from photos for the game."
+    },
+    {
+      "work": "The Vanishing of Ethan Carter",
+      "kind": "game",
+      "year": 2014,
+      "how": "Rocks, buildings and other scenery were made from photos of real places."
+    },
+    {
+      "work": "Google Earth",
+      "kind": "software",
+      "year": null,
+      "how": "3D cities are computed from overlapping aerial pictures."
+    },
+    {
+      "work": "RealityScan",
+      "kind": "software",
+      "year": null,
+      "how": "Turns a set of photos into a textured 3D model."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Photogrammetry",
+      "url": "https://en.wikipedia.org/wiki/Photogrammetry",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "blog.polyhaven.com",
+      "url": "https://blog.polyhaven.com/?p=977",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

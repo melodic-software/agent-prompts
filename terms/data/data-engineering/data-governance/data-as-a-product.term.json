@@ -1,0 +1,38 @@
+{
+  "term": "Data as a product",
+  "aka": [],
+  "meaning": "A team treats the tables it shares like goods for customers: easy to find, described, reliable, with somebody responsible for keeping the users satisfied.",
+  "definition": "Data mesh principle that domains manage shared data as a product: discoverable, documented, trustworthy and consumer-focused.",
+  "phrases": [
+    "teams dump tables on us with no description or support",
+    "make our shared tables as dependable as something people would buy",
+    "who looks after the users of this dataset and their needs",
+    "other departments curse our tables, how do we start treating them like paying customers",
+    "zhamak dehghani says a dataset should have users, a roadmap and a service promise",
+    "the sales table has its own page with a guide, a contact person and opening promises",
+    "shared dataset with guide, manager, support",
+    "shopkeeper thinking for spreadsheets: nice label, fresh goods, someone at the counter"
+  ],
+  "examples": [
+    {
+      "work": "Data Mesh, by Zhamak Dehghani",
+      "kind": "book",
+      "year": 2022,
+      "how": "It is one of the four principles of the approach."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data mesh",
+      "url": "https://en.wikipedia.org/wiki/Data_mesh",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data Mesh Principles and Logical Architecture - Martin Fowler",
+      "url": "https://martinfowler.com/articles/data-mesh-principles.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

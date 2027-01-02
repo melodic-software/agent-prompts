@@ -1,0 +1,38 @@
+{
+  "term": "Sentence case",
+  "aka": ["sentence-style capitalization"],
+  "meaning": "In a heading or button, only the first word and proper names start with a capital, as in \"Save your changes\".",
+  "definition": "Capitalization style: only the first word and proper nouns capitalized.",
+  "phrases": [
+    "only the first word of the heading has a capital",
+    "stop capitalizing every word on our buttons",
+    "modern app menus look calmer with fewer big letters",
+    "our headlines look stiff because every single word starts big",
+    "chrome on windows writes new tab with a small t, safari with a big one",
+    "the title looks just like a normal line in a letter, not like a book cover",
+    "first letter big, others small",
+    "german pupil: do nouns on an english button get a big letter or just the start"
+  ],
+  "examples": [
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Article titles and section headings capitalize only first words and names."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Capitalization - Microsoft Writing Style Guide",
+      "url": "https://learn.microsoft.com/en-us/style-guide/capitalization",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Letter case - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sentence_case",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

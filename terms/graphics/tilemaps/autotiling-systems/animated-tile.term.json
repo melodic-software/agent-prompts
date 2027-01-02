@@ -1,0 +1,44 @@
+{
+  "term": "Animated tile",
+  "aka": ["tile animation"],
+  "meaning": "A single square of the map keeps moving in place, such as rippling water or a flickering torch, by cycling through a few pictures.",
+  "definition": "Tile that loops through a sequence of frames, usually synchronized across all its instances.",
+  "phrases": [
+    "water squares on my map should ripple instead of standing still",
+    "make the same torch square flicker everywhere on the map",
+    "lava and waterfalls in old role-playing games move in a short loop",
+    "my pond looks like blue plastic, it has to move a little",
+    "the flowers on the ground in pokemon red and blue wiggle all the time",
+    "the fire on the wall is three drawings that take turns, over and over",
+    "looping water picture on map",
+    "like a flip book with four pages, glued into the floor"
+  ],
+  "examples": [
+    {
+      "work": "Stardew Valley",
+      "kind": "game",
+      "year": 2016,
+      "how": "Water across the farm and town moves in a gentle loop."
+    },
+    {
+      "work": "Pokémon Red and Blue",
+      "kind": "game",
+      "year": 1996,
+      "how": "Water and flowers move on an otherwise still map."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Animated Tile - 2D Tilemap Extras",
+      "url": "https://docs.unity3d.com/Packages/com.unity.2d.tilemap.extras@3.1/manual/AnimatedTile.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Editing Tilesets, Tiled documentation",
+      "url": "https://doc.mapeditor.org/en/stable/manual/editing-tilesets/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

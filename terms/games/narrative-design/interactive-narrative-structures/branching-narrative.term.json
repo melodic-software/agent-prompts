@@ -1,0 +1,62 @@
+{
+  "term": "Branching narrative",
+  "aka": ["branching story", "branching storyline"],
+  "meaning": "A story that splits at your decisions, so that different people see different events and may reach different outcomes.",
+  "definition": "Narrative with multiple paths, selected by the audience's choices or actions.",
+  "phrases": [
+    "story where my decisions lead to different scenes",
+    "write a story with several paths the reader can take",
+    "film where you choose what happens next, like Bandersnatch",
+    "i don't want to tell one plot, my readers should end up in different places",
+    "detroit become human, with that chart after each chapter showing all the scenes you missed",
+    "i went left and met the witch, my sister went right and never did",
+    "book where reader picks the path",
+    "i draw family trees, could i draw one of everything that might happen"
+  ],
+  "examples": [
+    {
+      "work": "Black Mirror: Bandersnatch",
+      "kind": "film",
+      "year": 2018,
+      "how": "Viewers choose what the main character does."
+    },
+    {
+      "work": "Detroit: Become Human",
+      "kind": "game",
+      "year": 2018,
+      "how": "Scenes split into many paths, shown as flowcharts."
+    },
+    {
+      "work": "The Witcher 2: Assassins of Kings",
+      "kind": "game",
+      "year": 2011,
+      "how": "A major decision leads to a different second act."
+    },
+    {
+      "work": "The Cave of Time",
+      "kind": "book",
+      "year": 1979,
+      "how": "Readers choose which page to turn to next."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1610.03138.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nonlinear gameplay",
+      "url": "https://en.wikipedia.org/wiki/Nonlinear_gameplay",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beyond Branching: Quality-Based, Salience-Based, and Waypoint Narrative Structures",
+      "url": "https://emshort.blog/2016/04/12/beyond-branching-quality-based-and-salience-based-narrative-structures/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

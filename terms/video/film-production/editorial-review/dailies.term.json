@@ -1,0 +1,50 @@
+{
+  "term": "Dailies",
+  "aka": ["rushes", "daily rushes"],
+  "meaning": "The unedited pictures filmed on one day, which the director, producers and editor watch the same evening or next morning to see whether anything must be filmed again.",
+  "definition": "Raw, unedited footage from a shooting day, processed quickly for review by director, editor and producers.",
+  "phrases": [
+    "raw footage the director watches the evening after filming",
+    "I want to check what we filmed today before we leave this place",
+    "in movies about Hollywood, the boss watches unedited scenes in a private cinema",
+    "how do i find out tonight whether this morning's scene is usable",
+    "howard hughes in the aviator sits in the dark watching his new flying scenes",
+    "after work we sit down and look at everything the camera caught",
+    "watching unedited footage every evening",
+    "like tasting the soup every evening before cooking on, but with film"
+  ],
+  "examples": [
+    {
+      "work": "The Last Tycoon",
+      "kind": "film",
+      "year": 1976,
+      "how": "A studio head judges new footage in his private screening room."
+    },
+    {
+      "work": "Day for Night",
+      "kind": "film",
+      "year": 1973,
+      "how": "Cast and crew watch the footage they have just filmed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dailies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dailies",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Choose the Right Codec for Every Project",
+      "url": "https://blog.frame.io/2017/02/15/choose-the-right-codec/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

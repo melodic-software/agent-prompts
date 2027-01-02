@@ -1,0 +1,50 @@
+{
+  "term": "Combat arena",
+  "aka": ["arena"],
+  "meaning": "A space in a game level that is built for a fight, with cover, ways around and height differences, where you can tell that a battle is coming.",
+  "definition": "Level space built for combat, with cover, routes, verticality and sightlines planned around encounters.",
+  "phrases": [
+    "big open room with cover and ammo, clearly a fight is coming",
+    "how to lay out a room so that the fight in it is fun",
+    "what do level designers call the spaces made for battles in Doom",
+    "fights in my hallways feel cramped, what kind of room do i need",
+    "doom eternal rooms with jump pads and monkey bars where the demons show up",
+    "i see crates and a balcony and think, uh-oh, here it comes",
+    "level area designed for fighting",
+    "how would an interior decorator place walls, stairs and low tables for a shootout"
+  ],
+  "examples": [
+    {
+      "work": "Doom Eternal",
+      "kind": "game",
+      "year": 2020,
+      "how": "Open spaces with platforms and jump pads host its large fights."
+    },
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "Large rooms with several heights are built for fights on the move."
+    },
+    {
+      "work": "Halo: Combat Evolved",
+      "kind": "game",
+      "year": 2001,
+      "how": "Wide spaces with cover let players choose how to approach a fight."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Level Design Book: Encounter design",
+      "url": "https://book.leveldesignbook.com/process/combat/encounter",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/incorporating-level-design-in-melee-combat-systems-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

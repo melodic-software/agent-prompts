@@ -1,0 +1,57 @@
+{
+  "term": "Room-scale VR",
+  "aka": ["room-scale"],
+  "meaning": "Wearing a headset, you really walk around your living room, crouch and reach, and your body does the same inside the virtual world.",
+  "definition": "Virtual reality in which physical walking within a cleared play area maps one to one.",
+  "phrases": [
+    "VR where I can actually walk around my living room",
+    "how much floor space do I need to move around in VR",
+    "the kind of VR where you physically duck behind cover",
+    "i want to clear out the bedroom so i can step around in games",
+    "htc vive with boxes in two corners, i could pace about the carpet",
+    "three steps to the virtual shelf are three steps on my carpet",
+    "pace around own room in goggles",
+    "dance teacher wants to move across the parlor and have the goggles follow"
+  ],
+  "examples": [
+    {
+      "work": "Half-Life: Alyx",
+      "kind": "game",
+      "year": 2020,
+      "how": "Players can step, crouch and lean around cover with their own body."
+    },
+    {
+      "work": "Job Simulator",
+      "kind": "game",
+      "year": 2016,
+      "how": "Players walk between counters in a small virtual workplace."
+    },
+    {
+      "work": "HTC Vive",
+      "kind": "device",
+      "year": null,
+      "how": "Tracks the wearer walking around a cleared area."
+    },
+    {
+      "work": "Tilt Brush",
+      "kind": "software",
+      "year": null,
+      "how": "Artists walk around and through the strokes that they paint."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Coordinate systems",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/coordinate-systems",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Room scale",
+      "url": "https://en.wikipedia.org/wiki/Room_scale",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

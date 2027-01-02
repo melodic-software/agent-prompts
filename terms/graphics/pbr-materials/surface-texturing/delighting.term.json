@@ -1,0 +1,44 @@
+{
+  "term": "Delighting",
+  "aka": ["texture delighting"],
+  "meaning": "Cleaning the shadows and bright spots out of a photo or scan of a surface, so only its real colors remain and new lamps can light it properly.",
+  "definition": "Texture processing that removes captured illumination and shadows to recover albedo.",
+  "phrases": [
+    "remove the sun's shadows from a scanned statue",
+    "turn a photo of a wall into clean colors without shade",
+    "AI-made 3D model has shadows painted on its skin",
+    "photographed a tree trunk at noon and need to strip the sun out",
+    "free agisoft tool where you scribble on sunny and shady parts of a scan",
+    "scanned my shoe and now want the bright spots gone from its picture",
+    "erase sunlight from photographed rock",
+    "wash the sunshine out of a photo of a wall, leave only the paint"
+  ],
+  "examples": [
+    {
+      "work": "Unity De-Lighting Tool",
+      "kind": "software",
+      "year": null,
+      "how": "Removes light from the textures of scanned objects."
+    }
+  ],
+  "sources": [
+    {
+      "title": "jair.org",
+      "url": "https://jair.org/index.php/jair/article/download/17875/27327/57245",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "blog.polyhaven.com",
+      "url": "https://blog.polyhaven.com/?p=977",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DeLightingTool (Unity Technologies)",
+      "url": "https://github.com/Unity-Technologies/DeLightingTool",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

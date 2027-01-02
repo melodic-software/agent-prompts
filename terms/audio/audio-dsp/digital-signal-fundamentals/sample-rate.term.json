@@ -1,0 +1,50 @@
+{
+  "term": "Sample rate",
+  "aka": ["sampling rate", "sampling frequency"],
+  "meaning": "How many times per second a recorder measures the sound wave, for example 44,100 times, which sets how high the highest captured pitch can be.",
+  "definition": "Number of samples per second of a digital signal, in hertz.",
+  "phrases": [
+    "my recording plays back too fast and sounds like chipmunks",
+    "should I record at 44.1 or 48 kHz",
+    "what does the kHz number in my audio export window mean",
+    "my voice-over comes out slow and deep in another program, did i pick a wrong number",
+    "cds have 44.1 and dvds have 48, thousand of what",
+    "the box for my microphone lets me choose 44100, 48000 or 96000",
+    "sound snapshots per second",
+    "we film 24 pictures a second, how many does the sound guy take"
+  ],
+  "examples": [
+    {
+      "work": "Audacity",
+      "kind": "software",
+      "year": null,
+      "how": "Lets the user choose the rate of a project."
+    },
+    {
+      "work": "Audio CD",
+      "kind": "device",
+      "year": null,
+      "how": "Stores 44,100 measurements per second for each channel."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Hugging Face Transformers",
+      "url": "https://huggingface.co/docs/transformers/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Sampling (signal processing)",
+      "url": "https://en.wikipedia.org/wiki/Sample_rate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

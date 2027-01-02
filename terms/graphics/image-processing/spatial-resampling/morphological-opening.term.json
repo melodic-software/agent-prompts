@@ -1,0 +1,44 @@
+{
+  "term": "Morphological opening",
+  "aka": ["Opening"],
+  "meaning": "Remove tiny white specks and thin whiskers from a black-and-white shape picture by shrinking all white areas, then growing them back, so the big shapes keep their size.",
+  "definition": "Morphological erosion followed by morphological dilation, removing features smaller than the structuring element.",
+  "phrases": [
+    "little white dots all around my cut-out shape, how to remove them",
+    "clean specks from a black and white mask without shrinking the main shape",
+    "scanned page has stray dots, want them gone but letters kept",
+    "rain puts single white dots in my motion mask, the car must stay as big as it is",
+    "opencv tutorial where the white letter j has dust around it and then it is clean",
+    "white shape gets thin, then fat again, and the crumbs beside it never return",
+    "shrink then grow removes specks",
+    "raking the lawn so that twigs vanish but the big stones lie as before"
+  ],
+  "examples": [
+    {
+      "work": "ImageJ",
+      "kind": "software",
+      "year": null,
+      "how": "Cleans black-and-white microscope images with its Open command."
+    },
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a ready-made operation for cleaning masks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenCV: Morphological Transformations",
+      "url": "https://docs.opencv.org/4.x/d9/d61/tutorial_py_morphological_ops.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Opening (morphology)",
+      "url": "https://en.wikipedia.org/wiki/Opening_(morphology)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

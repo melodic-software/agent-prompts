@@ -1,0 +1,56 @@
+{
+  "term": "Detective vision",
+  "aka": ["Detective mode"],
+  "meaning": "At the press of a button, the world turns dull while enemies, footprints and clues glow, sometimes even through walls.",
+  "definition": "Toggled view mode highlighting enemies, clues and interactables, often through walls.",
+  "phrases": [
+    "everything goes gray but the clues and guards light up",
+    "help players spot important objects in a cluttered crime scene",
+    "the blue see-through-walls view in Batman games",
+    "players walk straight past the evidence in my mystery level",
+    "witcher 3, holding a button so that footprints turn red",
+    "i hold a button, colors fade, and people shine through the walls",
+    "highlight clues and guards button",
+    "superhero glasses that make all the secret stuff light up"
+  ],
+  "examples": [
+    {
+      "work": "Hitman",
+      "kind": "game",
+      "year": 2016,
+      "how": "Instinct highlights targets and useful objects."
+    },
+    {
+      "work": "The Witcher 3: Wild Hunt",
+      "kind": "game",
+      "year": 2015,
+      "how": "Geralt's senses make tracks and clues glow red."
+    },
+    {
+      "work": "The Last of Us",
+      "kind": "game",
+      "year": 2013,
+      "how": "Listening shows the outlines of nearby enemies through walls."
+    },
+    {
+      "work": "Batman: Arkham Asylum",
+      "kind": "game",
+      "year": 2009,
+      "how": "Batman's cowl shows enemies as skeletons through walls."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Batman: Arkham Asylum (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Batman:_Arkham_Asylum",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wayfinding, The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/blockout/wayfinding",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

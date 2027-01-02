@@ -1,0 +1,44 @@
+{
+  "term": "Content-addressed cache",
+  "aka": ["content-addressable cache", "content-addressed caching"],
+  "meaning": "Stored results are filed under a fingerprint calculated from the data itself, so identical data is kept only once and changed data automatically gets a new place.",
+  "definition": "Cache keyed by a cryptographic hash of content, so identical content shares one entry.",
+  "phrases": [
+    "store identical files only once by using their checksum as the name",
+    "build tool skips work when the input files are exactly the same",
+    "never serve an old version, because changed data gets a different address",
+    "ten branches save the same 200 mb result ten times on the build server",
+    "like in git, where the name of each object is the hash of what is in it",
+    "folder full of names like 3fa9c0, sorted into subfolders with two letters",
+    "store results by hash of data",
+    "shelf without titles, where a book's own text decides which spot it gets"
+  ],
+  "examples": [
+    {
+      "work": "Bazel",
+      "kind": "software",
+      "year": null,
+      "how": "Its remote cache stores build outputs under the hash of their content."
+    },
+    {
+      "work": "npm",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps downloaded packages in a local store addressed by their hashes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Build Systems à la Carte",
+      "url": "https://www.microsoft.com/en-us/research/uploads/prod/2018/03/build-systems.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bazel Glossary",
+      "url": "https://bazel.build/reference/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

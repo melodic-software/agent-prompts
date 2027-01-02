@@ -1,0 +1,31 @@
+{
+  "term": "Scroll padding",
+  "aka": [],
+  "meaning": "One setting for the whole scrolling region that keeps a strip at its edge free, so anything I jump to stops below the fixed bar.",
+  "definition": "CSS inset of a scroll container's scrollport, keeping an edge strip clear of scrolled-to content.",
+  "phrases": [
+    "every link jump on my page ends under the fixed menu",
+    "one rule so all jump targets stop below the top bar",
+    "tabbing through a long form hides the fields behind the header",
+    "fifty sections, and i don't want to correct the jump position on each of them",
+    "long faq page with a fixed menu, every question i jump to is half covered",
+    "wherever i jump on the page, the first lines are always behind the top bar",
+    "jump offset whole page fixed header",
+    "keep a strip at the top free everywhere, like a no parking zone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Scroll Snap Module Level 1",
+      "url": "https://www.w3.org/TR/css-scroll-snap-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "scroll-padding",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-padding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

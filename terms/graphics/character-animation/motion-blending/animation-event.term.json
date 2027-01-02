@@ -1,0 +1,44 @@
+{
+  "term": "Animation event",
+  "aka": ["frame event", "animation notify", "Anim notify"],
+  "meaning": "A marker at one exact moment of a movement tells the game to do something, such as play a step sound when the foot lands.",
+  "definition": "Marker on an animation clip timeline that triggers game logic when playback reaches it.",
+  "phrases": [
+    "play a footstep sound exactly when the foot touches the ground",
+    "the sword hits before the arm has swung, how to time it",
+    "dust puffs under the character at each step in a game",
+    "my footstep sounds run out of time with the feet",
+    "unity, tiny marker above the clip that calls my code when the sword swings",
+    "at the exact picture where the hammer hits i want sparks",
+    "trigger sound at exact frame",
+    "stage manager gives the thunder cue on the dancer's third step, how does a game do that"
+  ],
+  "examples": [
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Events on a clip's timeline call functions in scripts."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Markers called notifies trigger sounds, effects and game logic."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Use Animation Events, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/script-AnimationWindowEvent.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Animation Notifies in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/animation-notifies-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

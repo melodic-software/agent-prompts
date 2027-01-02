@@ -1,0 +1,50 @@
+{
+  "term": "Drop shadow",
+  "aka": [],
+  "meaning": "A soft dark copy of a card, window or letter, placed slightly offset behind it, so that it seems to float above the page.",
+  "definition": "Effect that places an offset, usually blurred, dark copy behind an object to suggest elevation.",
+  "phrases": [
+    "make a button look raised above the page",
+    "white text is hard to read on a photo, add something dark behind it",
+    "the soft gray edge around windows on a Mac desktop",
+    "my card and the page are both white, nobody sees where the card ends",
+    "in powerpoint i can make a picture look like it hovers over the slide",
+    "there is a blurry gray smudge below and to the right of the box",
+    "css box floating gray blur",
+    "paper lifted a bit off the desk under a lamp, i want that on a website"
+  ],
+  "examples": [
+    {
+      "work": "macOS",
+      "kind": "software",
+      "year": null,
+      "how": "Soft shadows separate overlapping windows on the desktop."
+    },
+    {
+      "work": "Material Design",
+      "kind": "website",
+      "year": null,
+      "how": "Uses shadows to show how high a surface lies."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Figma Help: Apply shadow or blur effects",
+      "url": "https://help.figma.com/hc/en-us/articles/360041488473-Apply-shadow-or-blur-effects",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Borders and Box Decorations Module Level 4",
+      "url": "https://drafts.csswg.org/css-borders-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Drop shadow",
+      "url": "https://en.wikipedia.org/wiki/Drop_shadow",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

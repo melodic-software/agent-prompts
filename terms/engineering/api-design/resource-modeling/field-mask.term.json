@@ -1,0 +1,44 @@
+{
+  "term": "Field mask",
+  "aka": [],
+  "meaning": "A request carries a list naming exactly which parts of a record it concerns, so only those parts are sent back or changed and everything else stays untouched.",
+  "definition": "List of field paths in a request, selecting which resource fields to return or update.",
+  "phrases": [
+    "changing one setting wiped all the others because I sent the whole record",
+    "how to tell the server exactly which parts of a record I mean",
+    "Google service wants a list of paths when I change a calendar entry",
+    "one list of paths that i can use both for fetching and for saving parts",
+    "google sheets script demands a \"fields\" entry before it will format my cells",
+    "i type names with dots and commas to say which bits of the thing count",
+    "comma separated paths request parts",
+    "house painter here: you tape off what must stay clean, can i tape off data too"
+  ],
+  "examples": [
+    {
+      "work": "Google Cloud APIs",
+      "kind": "software",
+      "year": null,
+      "how": "Many update calls take a list of the fields to change."
+    },
+    {
+      "work": "Protocol Buffers",
+      "kind": "software",
+      "year": null,
+      "how": "Ships a ready-made FieldMask message type."
+    }
+  ],
+  "sources": [
+    {
+      "title": "AIP-161: Field masks",
+      "url": "https://google.aip.dev/161",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Protocol Buffers well-known types: FieldMask",
+      "url": "https://protobuf.dev/reference/protobuf/google.protobuf/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

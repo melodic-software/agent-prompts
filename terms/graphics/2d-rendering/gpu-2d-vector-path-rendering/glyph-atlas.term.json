@@ -1,0 +1,38 @@
+{
+  "term": "Glyph atlas",
+  "aka": ["font atlas"],
+  "meaning": "All the letters a program needs are drawn once into one big image, and text is then put together by copying little boxes out of it.",
+  "definition": "Texture atlas of rasterized glyphs, with each glyph's location recorded.",
+  "phrases": [
+    "draw each letter once and reuse it for all text",
+    "one image full of letters that my game cuts its text from",
+    "debug view shows a texture crowded with letters and digits",
+    "writing text is slow in my game, can i keep every letter ready-made",
+    "minecraft has a png file with all letters in a grid",
+    "file with abc and numbers crammed in, and the sentences are snipped from it",
+    "one picture with whole alphabet",
+    "typesetters had a case full of lead letters, what is that on a graphics card"
+  ],
+  "examples": [
+    {
+      "work": "Dear ImGui",
+      "kind": "software",
+      "year": null,
+      "how": "Packs its font's characters into a texture for drawing text."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Adventures in Text Rendering: Kerning and Glyph Atlases",
+      "url": "https://www.warp.dev/blog/adventures-text-rendering-kerning-glyph-atlases",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dear ImGui: Using Fonts",
+      "url": "https://github.com/ocornut/imgui/blob/master/docs/FONTS.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

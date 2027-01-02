@@ -1,0 +1,50 @@
+{
+  "term": "Real user monitoring",
+  "aka": ["RUM", "Real-user measurement"],
+  "meaning": "Measuring how fast a website is on the actual phones and connections of its visitors during normal visits, instead of in a test on your own computer.",
+  "definition": "Passive monitoring that collects performance and error data from actual visitors' browsers.",
+  "phrases": [
+    "site is fast on my computer but customers say it is slow",
+    "collect loading times from our actual visitors",
+    "compare how fast our shop is in different countries for customers",
+    "our lab test is green but the support inbox is full of complaints about waiting",
+    "google search console shows speed numbers taken from people using chrome",
+    "a small script on my shop sends back how long each customer waited",
+    "field speed data from live visitors",
+    "ask every driver how long the trip took instead of testing the road once myself"
+  ],
+  "examples": [
+    {
+      "work": "Chrome User Experience Report",
+      "kind": "website",
+      "year": null,
+      "how": "Publishes combined speed data from visits by Chrome users."
+    },
+    {
+      "work": "Datadog",
+      "kind": "software",
+      "year": null,
+      "how": "Offers monitoring of real visits beside server monitoring."
+    },
+    {
+      "work": "SpeedCurve",
+      "kind": "software",
+      "year": null,
+      "how": "Collects speed data from a site's visitors and shows it in charts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Real user monitoring",
+      "url": "https://en.wikipedia.org/wiki/Real_user_monitoring",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RUM vs. synthetic monitoring - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Rum-vs-Synthetic",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Known unknowns",
+  "aka": [],
+  "meaning": "We know exactly which questions we cannot answer yet, so we can list them and plan time to find out.",
+  "definition": "Identified knowledge gaps: the question is clear, but the answer is still missing.",
+  "phrases": [
+    "List everything nobody on the team knows how to do yet",
+    "How do I plan for questions I am aware of but cannot answer?",
+    "Politician's famous press conference about things we know we don't know",
+    "we are aware that we lack the noise figures, how do we schedule that",
+    "rumsfeld's three categories, the one where you at least have the question",
+    "my plan has question marks in three places and i could name each one",
+    "identified open questions uncertainty",
+    "old map with white spots, i can see exactly where nothing is drawn"
+  ],
+  "examples": [
+    {
+      "work": "The Unknown Known",
+      "kind": "film",
+      "year": 2013,
+      "how": "Documentary in which Donald Rumsfeld discusses his famous phrase."
+    },
+    {
+      "work": "Known and Unknown",
+      "kind": "book",
+      "year": 2011,
+      "how": "Rumsfeld's memoir takes its title from his famous remark."
+    }
+  ],
+  "sources": [
+    {
+      "title": "There are unknown unknowns",
+      "url": "https://en.wikipedia.org/wiki/There_are_unknown_unknowns",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The USE Method - Brendan Gregg",
+      "url": "https://www.brendangregg.com/usemethod.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Data mapper pattern",
+  "aka": ["Data mapper"],
+  "meaning": "A separate piece of the program moves information between objects and database tables, so the objects know nothing about how they are stored.",
+  "definition": "Layer of mappers that moves data between objects and a database, keeping them independent.",
+  "phrases": [
+    "My business classes are full of database code, and I cannot test them",
+    "I want to change the tables without touching my business objects",
+    "In SQLAlchemy, classes and tables are defined apart and then connected",
+    "my customer class should not know that tables or sql exist",
+    "doctrine for php, where an entity manager does the saving and my class has no save",
+    "one class holds the person, a different class writes the person into the table",
+    "translator between objects and tables",
+    "a secretary files my papers, so i never need to know which drawer"
+  ],
+  "examples": [
+    {
+      "work": "Patterns of Enterprise Application Architecture",
+      "kind": "book",
+      "year": 2002,
+      "how": "Describes and names the pattern."
+    },
+    {
+      "work": "Doctrine ORM",
+      "kind": "software",
+      "year": null,
+      "how": "Stores plain PHP objects through a separate manager."
+    },
+    {
+      "work": "SQLAlchemy",
+      "kind": "software",
+      "year": null,
+      "how": "Its object-relational mapper follows the pattern."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data mapper pattern (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Data_mapper_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data Mapper (Martin Fowler)",
+      "url": "https://www.martinfowler.com/eaaCatalog/dataMapper.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

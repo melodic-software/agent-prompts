@@ -1,0 +1,50 @@
+{
+  "term": "Unpremultiply",
+  "aka": ["unpremult"],
+  "meaning": "Undoing the darkening of a cutout's half see-through edge pixels before changing its colors, so that no dark or bright rim appears around it.",
+  "definition": "Division of color by alpha, restoring straight color before operations such as color correction.",
+  "phrases": [
+    "a thin rim appears around my cutout when I change its brightness",
+    "get true edge colors back from a cutout with soft transparency",
+    "3D hair gets a glowing outline after I correct its color",
+    "brightening my logo with see-through edges gives it an ugly dark halo",
+    "nuke's grade has a box to divide by transparency first, when do i tick it",
+    "the smoke's edge goes gray and dirty as soon as i touch the color slider",
+    "remove black from soft edges first",
+    "wash the black out of the frayed hem before you dye the cloth"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "The compositor can convert between premultiplied and straight alpha."
+    },
+    {
+      "work": "Nuke",
+      "kind": "software",
+      "year": null,
+      "how": "The Unpremult node divides the color channels by the alpha."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unpremult, Nuke Reference Guide",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/merge_nodes/unpremult.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Color Module Level 5",
+      "url": "https://www.w3.org/TR/css-color-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

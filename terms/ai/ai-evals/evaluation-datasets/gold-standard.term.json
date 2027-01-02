@@ -1,0 +1,38 @@
+{
+  "term": "Gold standard",
+  "aka": ["reference standard"],
+  "meaning": "The most trusted available way of getting the right answer, such as expert judgment, which others are measured against although it can be wrong itself.",
+  "definition": "Best available benchmark, accepted as the reference for judging others, though possibly imperfect.",
+  "phrases": [
+    "what do I compare my results with if nobody knows the real truth",
+    "best available test that new quick tests are checked against",
+    "expert labels treated as correct although experts can be wrong",
+    "our quick test needs something reliable to be held against, what do people take",
+    "pcr in the covid days, what the fast nose swabs were compared with",
+    "the doctor said the scan is only a hint and the tissue sample decides",
+    "most trusted method for comparison",
+    "which clock do all the station clocks go by, i mean that for medical tests"
+  ],
+  "examples": [
+    {
+      "work": "Building a Large Annotated Corpus of English: The Penn Treebank",
+      "kind": "paper",
+      "year": 1993,
+      "how": "Sentences with grammar checked by people, long used to score language software."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods",
+      "url": "https://arxiv.org/html/2412.05579",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gold standard (test)",
+      "url": "https://en.wikipedia.org/wiki/Gold_standard_(test)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

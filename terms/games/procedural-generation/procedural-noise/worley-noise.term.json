@@ -1,0 +1,38 @@
+{
+  "term": "Worley noise",
+  "aka": ["Cellular noise", "Voronoi noise"],
+  "meaning": "A random pattern that looks like cells, cracked mud, scales or pebbles, made by measuring how far each point is from the nearest of many scattered dots.",
+  "definition": "Cellular noise function valuing each point by its distance to the nearest scattered feature points.",
+  "phrases": [
+    "random pattern that looks like skin cells or cracked mud",
+    "make stone, scales or water ripples from scattered dots",
+    "the cell-like texture setting in 3D programs",
+    "i need giraffe spots and dragon scales without painting them",
+    "the wobbling net of light on the bottom of a swimming pool, made with code",
+    "black dots with soft gray halos that meet in thin bright lines",
+    "random cell pattern from dots",
+    "potter looking for a computer pattern like crackled glaze or soap foam"
+  ],
+  "examples": [
+    {
+      "work": "A Cellular Texture Basis Function",
+      "kind": "paper",
+      "year": 1996,
+      "how": "Steven Worley introduces the method with stone and skin examples."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Worley noise",
+      "url": "https://en.wikipedia.org/wiki/Worley_noise",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Book of Shaders: Cellular Noise",
+      "url": "https://thebookofshaders.com/12/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

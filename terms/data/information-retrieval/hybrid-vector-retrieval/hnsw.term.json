@@ -1,0 +1,50 @@
+{
+  "term": "HNSW",
+  "aka": ["hierarchical navigable small world"],
+  "meaning": "Finding the most similar item among millions by hopping from neighbor to neighbor, first with big leaps on a sparse top level, then with smaller steps on fuller levels below.",
+  "definition": "Graph index for approximate nearest neighbor search with layered proximity graphs, sparse at top, complete at bottom.",
+  "phrases": [
+    "comparing my picture with every stored one takes far too long",
+    "find the closest match quickly by jumping through layers of linked points",
+    "which method do databases for AI search use with layers of linked points",
+    "i need quick lookalikes among five million pictures, someone said use a graph with floors",
+    "pgvector offers two index types, ivfflat and the one with the layered graph",
+    "i set m and ef_construction and wait while it links every point to its neighbors",
+    "layered graph nearest vectors index",
+    "like plane, then train, then walking to the right house, but for finding similar things"
+  ],
+  "examples": [
+    {
+      "work": "Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs",
+      "kind": "paper",
+      "year": 2016,
+      "how": "Introduced the method."
+    },
+    {
+      "work": "Faiss",
+      "kind": "software",
+      "year": null,
+      "how": "Includes it among its indexes for similarity search."
+    },
+    {
+      "work": "pgvector",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as an index type for vectors in PostgreSQL."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs",
+      "url": "https://arxiv.org/abs/1603.09320",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hierarchical navigable small world",
+      "url": "https://en.wikipedia.org/wiki/Hierarchical_navigable_small_world",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

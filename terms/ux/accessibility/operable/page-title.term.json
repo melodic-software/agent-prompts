@@ -1,0 +1,44 @@
+{
+  "term": "Page title",
+  "aka": ["page titled", "document title"],
+  "meaning": "The words on a browser tab that say what you have open, and the first thing a blind visitor hears when it loads.",
+  "definition": "Document title shown in the browser tab and bookmarks, and announced by screen readers on load.",
+  "phrases": [
+    "all my browser tabs say the same thing and I cannot tell them apart",
+    "change the words shown on the browser tab",
+    "what should the tab say for each step of a checkout",
+    "twenty tabs all called untitled, my staff are going crazy",
+    "in google the blue line for our site just says home, where do i change that",
+    "when i rest the mouse on the tab a little name shows up",
+    "name of page in html head",
+    "like the writing on the spine of a book, but for a website"
+  ],
+  "examples": [
+    {
+      "work": "WCAG 2.0",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Requires titles that describe the topic or purpose."
+    },
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Each tab shows the article's name followed by the site's name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.4.2: Page Titled - W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/page-titled",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "title: The Document Title element - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

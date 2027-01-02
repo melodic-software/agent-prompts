@@ -1,0 +1,38 @@
+{
+  "term": "Up event",
+  "aka": [],
+  "meaning": "The moment when a finger lifts off the screen or the mouse button is let go, which is when a button should react, not at first touch.",
+  "definition": "Pointer event fired on release, as when a finger lifts or a mouse button comes up.",
+  "phrases": [
+    "button should only react when I let go, not when I touch",
+    "slide my finger away to avoid pressing the wrong thing",
+    "phone keyboard types the letter only once my finger lifts",
+    "my list opens an item at first contact when i only wanted to scroll",
+    "angry birds only shoots when i let go of the slingshot, how is that coded",
+    "i hold it down and nothing happens, then i take the finger away and it works",
+    "trigger on release, not on press",
+    "like a bow and arrow, it flies only when you open your fingers"
+  ],
+  "examples": [
+    {
+      "work": "WCAG 2.1",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Uses the term in its rule about aborting a press."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.5.2: Pointer Cancellation",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/pointer-cancellation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Xbox Accessibility Guideline 107: Input",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/107",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

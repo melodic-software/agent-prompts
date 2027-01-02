@@ -1,0 +1,31 @@
+{
+  "term": "Component team",
+  "aka": [],
+  "meaning": "A group of developers that looks after one shared technical part, such as the drawing system or the menus, for everybody else who builds on it.",
+  "definition": "Long-lived team that owns one software component, such as rendering or networking, rather than end-to-end features.",
+  "phrases": [
+    "one group owns the graphics code and everyone else waits for them",
+    "how to organize programmers by part of the system",
+    "who should look after the shared animation system in our studio",
+    "five crews each wrote their own menu code, should one crew own it",
+    "ea has one group for the frostbite engine while other studios build games on it",
+    "i only work on sound playback code and other groups send me their wishes",
+    "programmers grouped by technical part",
+    "our x-ray department serves every ward, does a game studio have something like that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Feature Teams (Large-Scale Scrum)",
+      "url": "https://less.works/less/structure/feature-teams",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User Story Splitting: Vertical Slice vs Horizontal Slice (Visual Paradigm)",
+      "url": "https://www.visual-paradigm.com/scrum/user-story-splitting-vertical-slice-vs-horizontal-slice/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

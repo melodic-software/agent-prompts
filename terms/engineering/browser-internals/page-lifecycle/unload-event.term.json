@@ -1,0 +1,31 @@
+{
+  "term": "Unload event",
+  "aka": ["unload"],
+  "meaning": "The old signal telling a page that it is being closed or left, used for last-second saving, though it often never comes on phones.",
+  "definition": "Deprecated, unreliable event fired while a document is being unloaded.",
+  "phrases": [
+    "code that should save when the page closes never runs on phones",
+    "replace the old event that fires when someone leaves the page",
+    "back button became slow after adding a script for leaving visitors",
+    "last analytics ping gets lost when visitors close the page on their iphone",
+    "lighthouse says going back is slow because my page has an outdated leave listener",
+    "i wanted to say goodbye in an alert when someone closes the page, nothing happens",
+    "javascript run on closing page deprecated",
+    "shopkeeper wants a bell when people leave the website, the old bell often stays silent"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Deprecating the unload event",
+      "url": "https://developer.chrome.com/docs/web-platform/deprecating-unload",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Window: unload event",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/unload_event",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

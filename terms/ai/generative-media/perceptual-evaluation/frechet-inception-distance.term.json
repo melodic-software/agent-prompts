@@ -1,0 +1,44 @@
+{
+  "term": "Fréchet inception distance",
+  "aka": ["FID"],
+  "meaning": "The common single score for how closely thousands of computer-made pictures, taken together, resemble real photos; lower is better.",
+  "definition": "Distributional metric comparing Inception feature statistics of generated and real images; lower is better.",
+  "phrases": [
+    "compare two picture generators with a single number",
+    "measure how real a whole set of AI images looks",
+    "which score in image generator papers should be low",
+    "changed my image model and need proof that its photos got more lifelike overall",
+    "stylegan results list something like 2.84 for faces, what is that number",
+    "real photos in one folder, mine in the other, one small number comes out",
+    "how lifelike are generated photo sets",
+    "like comparing two crowds by their overall looks, not person by person"
+  ],
+  "examples": [
+    {
+      "work": "Denoising Diffusion Probabilistic Models",
+      "kind": "paper",
+      "year": 2020,
+      "how": "Reports it to compare image quality with other models."
+    },
+    {
+      "work": "GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium",
+      "kind": "paper",
+      "year": 2017,
+      "how": "Introduced the score."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium",
+      "url": "https://arxiv.org/abs/1706.08500",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fréchet inception distance",
+      "url": "https://en.wikipedia.org/wiki/Fr%C3%A9chet_inception_distance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

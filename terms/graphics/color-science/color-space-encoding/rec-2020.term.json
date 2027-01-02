@@ -1,0 +1,44 @@
+{
+  "term": "Rec. 2020",
+  "aka": ["BT.2020", "ITU-R BT.2020"],
+  "meaning": "The international rules for 4K and 8K television, whose red, green and blue are as pure as laser light, so most screens cannot yet show all of them.",
+  "definition": "ITU-R recommendation for UHDTV, specifying resolution, frame rates, bit depth and wide color gamut primaries.",
+  "phrases": [
+    "4K video looks pale and grayish on my old screen",
+    "which color range should an ultra HD video be tagged with",
+    "TV box claims a percentage of the ultra HD color range",
+    "which color tag for my 8k camera clips so that new tvs do not show them pale",
+    "vlc info for my 4k movie names color primaries that look like a year",
+    "laser projector advert says 107 percent of some huge color range",
+    "uhd tv color standard laser primaries",
+    "twenty twenty, like the eyesight, but about television colors"
+  ],
+  "examples": [
+    {
+      "work": "Ultra HD Blu-ray",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Its 4K discs can carry video in this color range."
+    },
+    {
+      "work": "ITU-R Recommendation BT.2020",
+      "kind": "standard",
+      "year": 2012,
+      "how": "The document that defines it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color HDR Module Level 1",
+      "url": "https://www.w3.org/TR/css-color-hdr-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rec. 2020 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rec._2020",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

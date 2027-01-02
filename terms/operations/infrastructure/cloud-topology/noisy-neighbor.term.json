@@ -1,0 +1,44 @@
+{
+  "term": "Noisy neighbor",
+  "aka": ["noisy neighbor problem", "noisy neighbor effect"],
+  "meaning": "Our app on shared machines gets slow at random although we changed nothing, because another customer on the same hardware is hogging the processor, disk or network.",
+  "definition": "Multitenancy problem in which one tenant's heavy resource use degrades performance for others.",
+  "phrases": [
+    "cloud server randomly slow but our own traffic is normal",
+    "one big customer makes the app slow for all the others",
+    "stop one team's job from starving everyone else on the shared cluster",
+    "our database is slow every day at three because of someone else on the box",
+    "linux top shows high steal time on our rented machine",
+    "everything crawls for ten minutes, then it is fine, and i didn't touch a thing",
+    "other tenant slows our server",
+    "when the upstairs flat showers my water goes cold, only with computers"
+  ],
+  "examples": [
+    {
+      "work": "Building Multi-Tenant SaaS Architectures",
+      "kind": "book",
+      "year": 2024,
+      "how": "Discusses how one tenant's load can harm others that share the same resources."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Azure Architecture Center: Noisy Neighbor antipattern",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/antipatterns/noisy-neighbor/noisy-neighbor",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pods - Kubernetes documentation",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Multitenancy",
+      "url": "https://en.wikipedia.org/wiki/Multitenancy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

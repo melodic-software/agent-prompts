@@ -1,0 +1,44 @@
+{
+  "term": "Environment variable",
+  "aka": ["env var"],
+  "meaning": "A named setting, such as where to look for commands, that a program receives from whoever started it and passes on to the programs it starts itself.",
+  "definition": "Named text value in a process's environment, normally inherited by its child processes.",
+  "phrases": [
+    "command not found although the tool is installed",
+    "give a program its password or address without changing its code",
+    "works in my terminal, but not when a scheduled job starts it",
+    "i paste the same api key into every script, can i set it once",
+    "the path thing you edit in windows settings after installing python or java",
+    "i type echo $home and it prints my folder, where does that come from",
+    "named value inherited by started programs",
+    "theater person: note with settings handed to each program before it goes on stage"
+  ],
+  "examples": [
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "Containers are commonly configured with values passed at start."
+    },
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Has a system dialog for editing these values, such as the search path."
+    }
+  ],
+  "sources": [
+    {
+      "title": "environ(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/environ.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Environment variable, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Environment_variable",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

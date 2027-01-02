@@ -1,0 +1,44 @@
+{
+  "term": "Categorical palette",
+  "aka": ["qualitative palette", "categorical color scheme", "qualitative color scheme"],
+  "meaning": "A set of clearly different colors for things without any order, such as bus lines or parties, so that none looks like more or less than another.",
+  "definition": "Color set of distinct hues for categories with no inherent order.",
+  "phrases": [
+    "pick colors for five groups so none seems more important",
+    "colors in my graph are too similar to tell groups apart",
+    "each party in the election graphic has its own distinct color",
+    "light blue, blue and dark blue make my departments look ranked, what should i use instead",
+    "london tube map, where each line's colour only says which line it is",
+    "i pick red, green, violet and orange for four kinds of fruit",
+    "distinct colours for unordered groups",
+    "team jerseys: nobody should think yellow beats green just because of the shirt"
+  ],
+  "examples": [
+    {
+      "work": "ColorBrewer",
+      "kind": "website",
+      "year": null,
+      "how": "Offers such color sets for maps as its qualitative type."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Color palettes",
+      "url": "https://carbondesignsystem.com/data-visualization/color-palettes/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Choosing color palettes - seaborn",
+      "url": "https://seaborn.pydata.org/tutorial/color_palettes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color scheme",
+      "url": "https://en.wikipedia.org/wiki/Color_scheme",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

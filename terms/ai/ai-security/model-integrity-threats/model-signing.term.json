@@ -1,0 +1,38 @@
+{
+  "term": "Model signing",
+  "aka": [],
+  "meaning": "Attaching a cryptographic seal to an AI model's files so that whoever downloads them can check who published them and that nobody changed them.",
+  "definition": "Cryptographic signing of model artifacts so consumers can verify publisher identity and integrity.",
+  "phrases": [
+    "check that a downloaded AI model was not tampered with",
+    "prove that our published AI files really come from us",
+    "how do I know who really uploaded these neural network weights",
+    "how can clients be sure the weights on the server are the ones we made",
+    "windows warns about an unknown publisher, why doesn't it do that for ai downloads",
+    "i run a command and it says verified, made by this company, not altered",
+    "proof of origin for ai weights",
+    "wax on the king's letter, unbroken means nobody touched it, for robot brains"
+  ],
+  "examples": [
+    {
+      "work": "Sigstore model-transparency",
+      "kind": "software",
+      "year": null,
+      "how": "Provides a library and command-line tool for signing and verifying models."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Taming the Wild West of ML: Practical Model Signing with Sigstore",
+      "url": "https://security.googleblog.com/2025/04/taming-wild-west-of-ml-practical-model.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sigstore/model-transparency",
+      "url": "https://github.com/sigstore/model-transparency",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

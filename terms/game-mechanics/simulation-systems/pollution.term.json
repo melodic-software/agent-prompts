@@ -1,0 +1,51 @@
+{
+  "term": "Pollution",
+  "aka": [],
+  "meaning": "Smoke, waste or chemicals from factories and traffic that spread into air, water and soil and make people, animals and plants sick.",
+  "definition": "Introduction of harmful substances or energy into the environment.",
+  "phrases": [
+    "factories near homes make my citizens sick",
+    "dirty smoke from my machines spreads over the map",
+    "smoke from my factory makes the aliens attack in Factorio",
+    "the river behind the plant smells and the fish are floating belly up",
+    "the lorax, when the factories turn the sky black and all the animals leave",
+    "gray cloud over the chimneys and the trees next to it turn brown",
+    "factory smoke dirty water sick people",
+    "the cars make the air yucky and then my sister coughs"
+  ],
+  "examples": [
+    {
+      "work": "Factorio",
+      "kind": "game",
+      "year": 2013,
+      "how": "Machines emit a cloud that spreads and provokes attacks."
+    },
+    {
+      "work": "Cities: Skylines",
+      "kind": "game",
+      "year": 2015,
+      "how": "Industry pollutes the ground and makes nearby residents sick."
+    },
+    {
+      "work": "SimCity",
+      "kind": "game",
+      "year": 1989,
+      "how": "Industry and traffic make areas less attractive to residents."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pollution - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pollution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Policies - Cities: Skylines Wiki",
+      "url": "https://skylines.paradoxwikis.com/Policies",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

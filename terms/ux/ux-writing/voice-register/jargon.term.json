@@ -1,0 +1,38 @@
+{
+  "term": "Jargon",
+  "aka": [],
+  "meaning": "Insider words that a company or profession uses every day, but that outsiders do not understand when they meet them on a screen.",
+  "definition": "Specialized vocabulary of a trade or group, efficient for insiders and opaque to outsiders.",
+  "phrases": [
+    "this page is full of insider words only the staff would understand",
+    "replace company speak with words that customers know",
+    "a hospital letter used specialist words I had to look up",
+    "customers don't know what 'onboarding kpi' on our start page is supposed to be",
+    "the tps reports in office space, nobody from outside knows what that is",
+    "the mechanic said something about a lambda sensor and i just nodded",
+    "talk that only experts get",
+    "my dad is a doctor and talks secret code with his friends"
+  ],
+  "examples": [
+    {
+      "work": "The New Hacker's Dictionary",
+      "kind": "book",
+      "year": 1991,
+      "how": "Collects and explains the insider words of computer programmers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jargon - Google developer documentation style guide",
+      "url": "https://developers.google.com/style/jargon",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Jargon - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jargon",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

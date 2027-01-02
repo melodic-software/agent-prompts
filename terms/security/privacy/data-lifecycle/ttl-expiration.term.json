@@ -1,0 +1,50 @@
+{
+  "term": "TTL expiration",
+  "aka": ["TTL", "Time-to-live expiration"],
+  "meaning": "Every record carries a use-by date, and the database removes it by itself once that date has passed.",
+  "definition": "Automatic deletion of records some time after their time to live elapses.",
+  "phrases": [
+    "login sessions pile up in the table and nobody cleans them",
+    "make database rows disappear by themselves after 30 days",
+    "my Redis key vanished after an hour",
+    "password reset codes should stop existing after fifteen minutes without a cleanup job",
+    "like snapchat stories that are gone after a day, but for rows in dynamodb",
+    "i saved a value with a number of seconds and later it was simply gone",
+    "auto remove old records after time",
+    "milk with a date on it, and the fridge throws it out all alone"
+  ],
+  "examples": [
+    {
+      "work": "Amazon DynamoDB",
+      "kind": "software",
+      "year": null,
+      "how": "Deletes items after the time in a chosen attribute."
+    },
+    {
+      "work": "MongoDB",
+      "kind": "software",
+      "year": null,
+      "how": "A TTL index removes documents after a set period."
+    },
+    {
+      "work": "Redis",
+      "kind": "software",
+      "year": null,
+      "how": "The EXPIRE command gives a key a limited lifetime."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Amazon DynamoDB: Using time to live (TTL)",
+      "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/TTL.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MongoDB Manual: TTL Indexes",
+      "url": "https://www.mongodb.com/docs/manual/core/index-ttl/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

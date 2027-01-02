@@ -1,0 +1,44 @@
+{
+  "term": "Windowed join",
+  "aka": ["Window join"],
+  "meaning": "Records of two live feeds are paired only if they share the same id and fall into the same time slot, such as the same five minutes.",
+  "definition": "Join of two streams on a shared key among records falling in the same window.",
+  "phrases": [
+    "pair two live feeds, but only within the same five minutes",
+    "match readings from two sensors taken in the same minute",
+    "combine orders and shipments per hour without storing everything",
+    "an order and a payment only belong together if both happen within the same ten minutes",
+    "flink code with join, where, equalto and then a time slot at the end",
+    "same machine number, same minute, then both readings land on one line",
+    "match two feeds per time block",
+    "kids with the same shirt number only become partners if they came to the same lesson"
+  ],
+  "examples": [
+    {
+      "work": "Apache Flink",
+      "kind": "software",
+      "year": null,
+      "how": "Joins two streams on a key within common windows."
+    },
+    {
+      "work": "Kafka Streams",
+      "kind": "software",
+      "year": null,
+      "how": "Joins two streams if their timestamps are close enough."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Joining (Apache Flink)",
+      "url": "https://nightlies.apache.org/flink/flink-docs-release-1.20/docs/dev/datastream/operators/joining/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Join Event Streams with ksqlDB",
+      "url": "https://docs.ksqldb.io/en/latest/developer-guide/joins/join-streams-and-tables/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

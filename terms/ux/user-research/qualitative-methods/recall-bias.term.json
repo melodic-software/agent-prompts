@@ -1,0 +1,38 @@
+{
+  "term": "Recall bias",
+  "aka": [],
+  "meaning": "Answers about the past come out wrong because people forget, mix up or reshape what happened, and some groups remember it better than others.",
+  "definition": "Systematic error from differences in how accurately or completely participants remember past events.",
+  "phrases": [
+    "people tell me they used it daily last month, but the logs disagree",
+    "get accurate answers about what someone did weeks ago",
+    "patients remember past habits better than healthy people in a health study",
+    "customers swear the checkout took ten minutes last spring, but it can't have been that long",
+    "in the serial podcast nobody can say what they did on a normal day six weeks ago",
+    "i'm asked how often i ate fish last year and i'm just guessing a number",
+    "faulty memory skews survey answers",
+    "midwife here, parents of sick kids recall every little thing from the pregnancy, the others don't"
+  ],
+  "examples": [
+    {
+      "work": "A Survey Method for Characterizing Daily Life Experience: The Day Reconstruction Method",
+      "kind": "paper",
+      "year": 2004,
+      "how": "People rebuild the previous day in episodes, which is meant to reduce memory errors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Recall bias - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Recall_bias",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Measuring Engineering Productivity, Software Engineering at Google",
+      "url": "https://abseil.io/resources/swe-book/html/ch07.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

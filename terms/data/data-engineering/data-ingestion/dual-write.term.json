@@ -1,0 +1,38 @@
+{
+  "term": "Dual write",
+  "aka": ["Dual writing"],
+  "meaning": "The program saves every change in two separate places itself, one after the other, so if one save fails, the two quietly stop matching.",
+  "definition": "Writes of one change to two systems without an atomic transaction spanning both.",
+  "phrases": [
+    "app saves to two systems and they drift apart",
+    "save every change to the old and new storage during a move",
+    "shop search shows a price that differs from the product page",
+    "order is stored but the message never went out, the server died between the two",
+    "microservices talk where saving to postgres and then sending to kafka goes wrong halfway",
+    "my code saves here, then saves there, and sometimes only the first one works",
+    "saving to two places without guarantee",
+    "i put the appointment in the wall calendar and in my phone, and forget one of them"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Explains how the two systems drift apart through races and failures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Online migrations at scale",
+      "url": "https://stripe.com/blog/online-migrations",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Dual Write Problem (Confluent Developer)",
+      "url": "https://developer.confluent.io/courses/microservices/the-dual-write-problem/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

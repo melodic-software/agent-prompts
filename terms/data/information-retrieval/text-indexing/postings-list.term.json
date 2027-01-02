@@ -1,0 +1,38 @@
+{
+  "term": "Postings list",
+  "aka": ["inverted list"],
+  "meaning": "For a single word, the stored row of numbers of all documents that contain it, like the page numbers behind one entry at the back of a book.",
+  "definition": "Inverted index entry listing the documents that contain one term, often with frequencies and positions.",
+  "phrases": [
+    "the row of document numbers that a search engine keeps for one word",
+    "how does search know instantly which pages contain a word",
+    "what are the page numbers behind one word in a search index called",
+    "writing my own search engine, what do i keep next to each word",
+    "lucene keeps under every word which files have it, in rising order",
+    "i look up 'whale' and get 3, 17, 42, 108 and so on",
+    "sorted document ids per word",
+    "like a class register for a word: in which books was it present"
+  ],
+  "examples": [
+    {
+      "work": "Apache Lucene",
+      "kind": "software",
+      "year": null,
+      "how": "Stores for every term the documents that contain it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Postings_list",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

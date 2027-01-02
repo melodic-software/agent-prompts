@@ -1,0 +1,56 @@
+{
+  "term": "Noise schedule",
+  "aka": [],
+  "meaning": "The plan for how much random speckle is mixed into a picture at each step, from almost clean to pure static, when a picture maker learns and when it draws.",
+  "definition": "Function setting the noise level at each timestep of a diffusion model's forward and reverse processes.",
+  "phrases": [
+    "AI pictures never get really dark or really bright, always medium gray",
+    "setting that decides how fast the static disappears at each step",
+    "drop-down with names like Karras and exponential in an image generator",
+    "can i choose myself how much speckle should be left after step five, ten, fifteen",
+    "comfyui list below the sampler with normal, karras, simple, beta",
+    "i switch the second drop-down and everything clears up sooner",
+    "speckle amount per step, curve",
+    "brewer's view: a timetable for how cloudy it may still be each minute"
+  ],
+  "examples": [
+    {
+      "work": "Common Diffusion Noise Schedules and Sample Steps Are Flawed",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Shows why some models cannot make very bright or dark images."
+    },
+    {
+      "work": "Improved Denoising Diffusion Probabilistic Models",
+      "kind": "paper",
+      "year": 2021,
+      "how": "Introduced the cosine version."
+    },
+    {
+      "work": "ComfyUI",
+      "kind": "software",
+      "year": null,
+      "how": "Sampler nodes offer a choice of named schedules."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DPMSolverMultistepScheduler",
+      "url": "https://huggingface.co/docs/diffusers/api/schedulers/multistep_dpm_solver",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Common Diffusion Noise Schedules and Sample Steps are Flawed",
+      "url": "https://arxiv.org/abs/2305.08891",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Latent diffusion model, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Latent_diffusion_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

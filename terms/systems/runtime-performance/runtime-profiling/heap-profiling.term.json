@@ -1,0 +1,50 @@
+{
+  "term": "Heap profiling",
+  "aka": [],
+  "meaning": "Recording which parts of a program hold on to memory, and how much, to find out why it keeps swelling the longer it runs.",
+  "definition": "Memory profiling that attributes heap allocations to the call stacks that made them.",
+  "phrases": [
+    "my program uses more and more memory the longer it stays open",
+    "show which code is holding on to all that memory",
+    "browser tab grows to gigabytes after an hour and I want the cause",
+    "server dies every night because memory runs full, which objects are piling up",
+    "chrome devtools snapshot that lists every object still alive and who keeps it",
+    "i see a table of object types and how many megabytes each one is keeping",
+    "list live objects by size, leak",
+    "who in my code is the hoarder that never throws anything away"
+  ],
+  "examples": [
+    {
+      "work": "Chrome DevTools",
+      "kind": "software",
+      "year": null,
+      "how": "The Memory panel shows what a web page keeps in memory."
+    },
+    {
+      "work": "pprof",
+      "kind": "software",
+      "year": null,
+      "how": "Shows which functions of a Go program hold memory."
+    },
+    {
+      "work": "Valgrind",
+      "kind": "software",
+      "year": null,
+      "how": "Its Massif tool records how a program's memory grows and who requested it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gperftools Heap Profiler",
+      "url": "https://gperftools.github.io/gperftools/heapprofile.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Native heap profiler, Perfetto",
+      "url": "https://perfetto.dev/docs/data-sources/native-heap-profiler",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

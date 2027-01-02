@@ -1,0 +1,50 @@
+{
+  "term": "Audio description",
+  "aka": ["AD", "Described video", "Video description", "descriptive video"],
+  "meaning": "An extra voice in a film or show tells you, between the spoken lines, what is happening on screen, so you can follow it without seeing.",
+  "definition": "Narration of important visual content in video or performance, usually fitted into pauses in dialogue.",
+  "phrases": [
+    "a narrator explains what the actors are doing during the movie",
+    "make our video understandable for blind viewers",
+    "Netflix voice that says what happens on screen in Daredevil",
+    "my blind husband keeps asking me what is going on in the silent scenes",
+    "disney plus has an extra english track where someone tells you what you see",
+    "wrong sound track, a man keeps saying \"she opens the door\"",
+    "spoken scene explanations for blind viewers",
+    "like football on the radio, but for movies"
+  ],
+  "examples": [
+    {
+      "work": "Mortal Kombat 1",
+      "kind": "game",
+      "year": 2023,
+      "how": "A narrator can describe the finishing moves and cinematic scenes."
+    },
+    {
+      "work": "The Last of Us Part I",
+      "kind": "game",
+      "year": 2022,
+      "how": "Cutscenes can be played with a narrator describing the action."
+    },
+    {
+      "work": "Daredevil",
+      "kind": "series",
+      "year": 2015,
+      "how": "Netflix offers a narrated track for this series about a blind hero."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Description of Visual Information - W3C WAI",
+      "url": "https://www.w3.org/WAI/media/av/description/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Audio description, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Audio_description",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

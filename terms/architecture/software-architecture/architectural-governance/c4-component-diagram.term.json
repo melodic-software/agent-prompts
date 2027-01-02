@@ -1,0 +1,38 @@
+{
+  "term": "C4 component diagram",
+  "aka": [],
+  "meaning": "The third of four zoom steps in drawing a software system: one running application opened up to show its main building blocks and their jobs.",
+  "definition": "Level three of the C4 model: components inside one container, with their responsibilities and relationships.",
+  "phrases": [
+    "draw the main building blocks inside our server application",
+    "show new developers how one application is divided inside",
+    "zoom level between separate applications and single classes",
+    "new colleague asks what lives inside our api program and who does what in there",
+    "those cross-section picture books of a castle with all rooms labelled, but for one application",
+    "i draw sign-in, email sender and report maker as boxes inside one app box",
+    "parts inside one app, zoom three",
+    "i am the accountant, which departments sit inside this one program and what does each do"
+  ],
+  "examples": [
+    {
+      "work": "Structurizr",
+      "kind": "software",
+      "year": null,
+      "how": "Draws this level from a text description of the system."
+    }
+  ],
+  "sources": [
+    {
+      "title": "C4 model",
+      "url": "https://en.wikipedia.org/wiki/C4_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Component diagram",
+      "url": "https://c4model.com/diagrams/component",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

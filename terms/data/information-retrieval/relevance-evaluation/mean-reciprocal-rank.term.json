@@ -1,0 +1,38 @@
+{
+  "term": "Mean reciprocal rank",
+  "aka": ["MRR"],
+  "meaning": "One number for how far down people must look on average until the first right answer appears: 1 for first place, one half for second, one third for third.",
+  "definition": "Ranking metric averaging, over queries, the reciprocal of the first relevant result's rank.",
+  "phrases": [
+    "only the first correct answer matters, so how do I score that",
+    "measure how near the top the first right result usually stands",
+    "rate a help-desk search where each question has a single correct article",
+    "our users take the first good answer and leave, so only its place matters",
+    "google's i'm feeling lucky button, one good hit is enough, how do i grade that",
+    "right answer in place four gives a quarter point, then i average over all questions",
+    "one divided by position, averaged",
+    "quiz show host asking, how do i score how early the right guess came"
+  ],
+  "examples": [
+    {
+      "work": "MS MARCO",
+      "kind": "website",
+      "year": null,
+      "how": "Its passage ranking leaderboard compares systems by this measure."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distractor Generation in Multiple-Choice Tasks: A Survey of Methods, Datasets, and Evaluation",
+      "url": "https://arxiv.org/html/2402.01512v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mean reciprocal rank",
+      "url": "https://en.wikipedia.org/wiki/Mean_reciprocal_rank",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

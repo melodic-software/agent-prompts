@@ -1,0 +1,50 @@
+{
+  "term": "OIDC",
+  "aka": ["OpenID Connect"],
+  "meaning": "The standard behind many 'sign in with your other account' buttons: a big provider tells the site who you are, in a signed note with your name and email.",
+  "definition": "Identity layer on OAuth 2.0 that authenticates users and conveys claims in an ID token.",
+  "phrases": [
+    "Which standard do 'sign in with' buttons for big accounts use?",
+    "Let users log in with an account that they have elsewhere",
+    "Build job gets cloud access by proving who it is, without stored keys",
+    "after the google login i only get an access thing, who is the person",
+    "duolingo's continue with google button, how does it find out my name and email",
+    "after logging in i get an id_token with my name and picture inside",
+    "social login standard with id token",
+    "one kid vouches at the gate: yes that's tom, here's a note signed by me"
+  ],
+  "examples": [
+    {
+      "work": "OpenID Connect Core 1.0",
+      "kind": "standard",
+      "year": 2014,
+      "how": "Defines the login and the signed ID token."
+    },
+    {
+      "work": "GitHub Actions",
+      "kind": "software",
+      "year": null,
+      "how": "Build jobs can obtain signed identity tokens for cloud logins."
+    },
+    {
+      "work": "Google Sign-In",
+      "kind": "software",
+      "year": null,
+      "how": "Tells websites who the user is through this standard."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenID Connect Core 1.0",
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenID Connect",
+      "url": "https://en.wikipedia.org/wiki/OpenID_Connect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "CRUD",
+  "aka": ["Create, read, update, delete"],
+  "meaning": "The four basic things that nearly every program lets you do with stored records: make a new one, look at it, alter it and remove it.",
+  "definition": "Four basic operations on persistent data: create, read, update and delete.",
+  "phrases": [
+    "word for the basic add, view, edit and remove functions of an app",
+    "want a simple admin screen to manage records in a table",
+    "most of our app is just forms for adding and editing entries",
+    "i only need a simple program to enter, look up, correct and throw out club members",
+    "contacts app on my phone, new, open, change, delete, nothing else",
+    "first tutorial, i make a to-do list where i can add, show, change and delete things",
+    "add show change delete records",
+    "funny word like mud for putting in, showing, fixing and deleting stuff in a program"
+  ],
+  "examples": [
+    {
+      "work": "Django",
+      "kind": "software",
+      "year": null,
+      "how": "Its admin site offers all four operations for stored records."
+    },
+    {
+      "work": "Ruby on Rails",
+      "kind": "software",
+      "year": null,
+      "how": "Generates ready-made screens for these four operations on a record."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CRUD - MDN Glossary",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/CRUD",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Create, read, update and delete - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CRUD_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

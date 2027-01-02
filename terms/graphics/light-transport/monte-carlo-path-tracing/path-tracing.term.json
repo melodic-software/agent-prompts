@@ -1,0 +1,62 @@
+{
+  "term": "Path tracing",
+  "aka": ["Monte Carlo path tracing"],
+  "meaning": "Making a lifelike computer picture by following huge numbers of light rays from the camera as they bounce randomly around, so shadows, reflections and bounced glow all come together.",
+  "definition": "Monte Carlo rendering that traces random multi-bounce light paths from the camera and averages them.",
+  "phrases": [
+    "one method that gives soft shadows, reflections and bounced light all at once",
+    "make my 3D scene look like a photo, even if it takes hours",
+    "how animated films calculate light that bounces around a room",
+    "i am tired of faking each shadow and glow, i want one method that just simulates light",
+    "the minecraft version for rtx cards where glow, glass and shade all look real",
+    "grainy at first, then slowly it looks like a real photo of my room",
+    "random bouncing rays from camera realistic",
+    "follow the squash ball backwards from the eye off every wall until it reaches the lamp"
+  ],
+  "examples": [
+    {
+      "work": "Alan Wake 2",
+      "kind": "game",
+      "year": 2023,
+      "how": "An optional mode lights its forest and town with it."
+    },
+    {
+      "work": "Cyberpunk 2077",
+      "kind": "game",
+      "year": 2020,
+      "how": "An optional mode lights the whole city with it."
+    },
+    {
+      "work": "Quake II RTX",
+      "kind": "game",
+      "year": 2019,
+      "how": "Relights the 1997 shooter entirely with followed light paths."
+    },
+    {
+      "work": "Big Hero 6",
+      "kind": "film",
+      "year": 2014,
+      "how": "The first Disney feature rendered with the studio's Hyperion path tracer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2609.11430",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Path tracing - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Path_tracing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Probability Theory for Physically Based Rendering: Part 2",
+      "url": "https://jacco.ompf2.com/2019/12/13/probability-theory-for-physically-based-rendering-part-2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Noise octave",
+  "aka": ["Octave"],
+  "meaning": "One single layer in a stack of smooth random patterns; each further layer usually has details half as big and is weaker than the one before.",
+  "definition": "Single noise layer in fractal noise, usually double the frequency of the previous layer.",
+  "phrases": [
+    "setting that adds finer and finer detail to my random terrain",
+    "how many layers of random pattern should I add for mountains",
+    "terrain gets slow when I raise the number of detail layers",
+    "which of the stacked layers makes the tiny bumps, i want to drop just that one",
+    "the detail slider on blender's cloudy texture, what does one step of it add",
+    "i raise the number from 1 to 6 and the hills get rougher each time",
+    "one detail layer twice as fine",
+    "a pianist asks, is the next one up also twice as high with terrain"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its noise texture has a detail setting that adds further layers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Making maps with noise functions",
+      "url": "https://www.redblobgames.com/maps/terrain-from-noise/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Book of Shaders: Fractal Brownian Motion",
+      "url": "https://thebookofshaders.com/13/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

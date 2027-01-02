@@ -1,0 +1,50 @@
+{
+  "term": "RPATH",
+  "aka": ["run-time search path"],
+  "meaning": "A list of folders is written into the finished Linux program itself. When it starts, it looks there for the shared code files it needs, without any outside setting.",
+  "definition": "Library search path embedded in a binary and read by the dynamic loader.",
+  "phrases": [
+    "Error while loading shared libraries, although the .so file is right beside my program",
+    "Ship a Linux program that finds its own libraries in its folder",
+    "CMake changes something in my binary when I run install",
+    "customers must set LD_LIBRARY_PATH before my tool runs, i want to get rid of that",
+    "nixos uses patchelf to write library folders into programs",
+    "readelf -d shows a line with $ORIGIN/lib in it",
+    "embed library search folder in executable",
+    "app with a note in its own pocket saying which drawers hold its tools"
+  ],
+  "examples": [
+    {
+      "work": "CMake",
+      "kind": "software",
+      "year": null,
+      "how": "Sets it for the build folder and adjusts it at installation."
+    },
+    {
+      "work": "PatchELF",
+      "kind": "software",
+      "year": null,
+      "how": "Can change the stored folder list in existing Linux programs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Options (LD)",
+      "url": "https://sourceware.org/binutils/docs/ld/Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ld.so(8)",
+      "url": "https://man7.org/linux/man-pages/man8/ld.so.8.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "rpath",
+      "url": "https://en.wikipedia.org/wiki/Rpath",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Human grading",
+  "aka": ["human evaluation"],
+  "meaning": "Having people, often experts, read and score what the AI produced, instead of leaving the judgment to a program or another AI.",
+  "definition": "Grading of AI outputs by human experts, annotators or users.",
+  "phrases": [
+    "let real people rate the chatbot answers",
+    "automatic scores look good but readers dislike the texts",
+    "have doctors check the medical answers the AI gives",
+    "i don't trust computers to say if a poem is good, i'd rather ask readers",
+    "like the taste panel at a food company, only they read chatbot replies",
+    "i get paid to read bot replies and click how good they are",
+    "experts score ai output by hand",
+    "editor asks: can't some actual folks look over what the machine wrote and mark it"
+  ],
+  "examples": [
+    {
+      "work": "Training Language Models to Follow Instructions with Human Feedback",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Hired labelers compare and rate the answers of the InstructGPT models."
+    },
+    {
+      "work": "Chatbot Arena",
+      "kind": "website",
+      "year": null,
+      "how": "Visitors vote on which of two chatbot answers is better."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Demystifying evals for AI agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+      "url": "https://ar5iv.labs.arxiv.org/html/2306.05685",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM-as-a-Judge (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/LLM-as-a-Judge",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

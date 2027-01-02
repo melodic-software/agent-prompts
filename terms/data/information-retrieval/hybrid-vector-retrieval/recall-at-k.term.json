@@ -1,0 +1,38 @@
+{
+  "term": "Recall at k",
+  "aka": ["recall@k", "R@k"],
+  "meaning": "The share of all useful documents that made it into the first results: if 20 exist and 15 are in the top 100, the score is 75 percent.",
+  "definition": "Fraction of all relevant documents that appear in the top k results.",
+  "phrases": [
+    "of everything relevant we have, how much shows up in the top 100",
+    "measure how many good documents the first search step misses",
+    "my fast similarity search returns only 8 of the 10 true nearest items",
+    "lawyers must find nearly every important mail, how many slipped past the first 200",
+    "on ann-benchmarks 0.9 means nine of the ten real neighbors were found",
+    "i know there are 12 good recipes and only 9 came up on the first page",
+    "portion of good ones not missed",
+    "mushroom picker: there were twenty in the wood, how many are in my first basket"
+  ],
+  "examples": [
+    {
+      "work": "ANN-Benchmarks",
+      "kind": "website",
+      "year": null,
+      "how": "Plots the share of true nearest neighbors found against speed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ir-measures: Measures",
+      "url": "https://ir-measur.es/en/latest/measures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distractor Generation in Multiple-Choice Tasks: A Survey of Methods, Datasets, and Evaluation",
+      "url": "https://arxiv.org/html/2402.01512v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

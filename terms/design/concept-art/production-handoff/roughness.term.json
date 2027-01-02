@@ -1,0 +1,50 @@
+{
+  "term": "Roughness",
+  "aka": [],
+  "meaning": "One setting of a computer-made material, from 0 to 1, that decides whether it shines like a mirror or looks dull, by spreading its reflections.",
+  "definition": "Microfacet parameter for slope spread: low gives sharp reflections, high gives blurred ones.",
+  "phrases": [
+    "which slider makes my metal ball go from mirror to dull",
+    "my floor is too shiny, what number do I raise",
+    "same color, but one ball is polished and the other is matte",
+    "my kitchen tiles look wet but should look dry, which value do i change",
+    "the blender slider that starts at one half and makes everything look satin",
+    "i move it up and the window's reflection gets more and more washed out",
+    "glossy or chalky, one number",
+    "from freshly waxed to faded, same car paint, what do i dial"
+  ],
+  "examples": [
+    {
+      "work": "Physically-Based Shading at Disney",
+      "kind": "paper",
+      "year": 2012,
+      "how": "Lists it among the few simple controls of a material"
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "A slider in its main material changes it from mirror to matte"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Godot Docs: Standard Material 3D",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/standard_material_3d.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Based Rendering: Roughness Using Microfacet Theory",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Roughness_Using_Microfacet_Theory",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: PBR Theory",
+      "url": "https://learnopengl.com/PBR/Theory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Slow in and slow out",
+  "aka": ["Ease-in and ease-out"],
+  "meaning": "A movement starts gently, is fastest in the middle and settles gently at the end, instead of running at one constant speed.",
+  "definition": "Animation principle of closer spacing near a move's start and end, for gradual acceleration.",
+  "phrases": [
+    "movement starts and stops too abruptly, looks robotic",
+    "make the arm speed up gently and settle softly",
+    "why does a desk lamp in a cartoon move so smoothly",
+    "my logo slides across the screen at one steady speed and feels dead",
+    "an elevator sets off softly, rushes, then brakes softly, i want that for my drawn ball",
+    "i put many drawings near the beginning and the end and only a few in between",
+    "soft start fast middle soft stop",
+    "i drive a tram, and the cartoon tram brakes as if it had hit a wall"
+  ],
+  "examples": [
+    {
+      "work": "Principles of Traditional Animation Applied to 3D Computer Animation",
+      "kind": "paper",
+      "year": 1987,
+      "how": "John Lasseter explains the principle for computer animation."
+    },
+    {
+      "work": "The Illusion of Life: Disney Animation",
+      "kind": "book",
+      "year": 1981,
+      "how": "Describes it as one of the twelve basic principles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "help.figma.com",
+      "url": "https://help.figma.com/hc/en-us/articles/41238219562007",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Twelve basic principles of animation",
+      "url": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

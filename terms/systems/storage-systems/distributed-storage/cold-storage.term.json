@@ -1,0 +1,44 @@
+{
+  "term": "Cold storage",
+  "aka": ["cold tier"],
+  "meaning": "Cheaper, slower space for data that you seldom need, such as last year's videos; you can still open it, but each access costs more.",
+  "definition": "Low-cost storage class for infrequently accessed data, with higher access cost or latency.",
+  "phrases": [
+    "where to put files I open maybe twice a year",
+    "pay less for old project data in the cloud",
+    "cloud bill charged me for reading files that I rarely use",
+    "last season's footage blocks our pricey disks, but sometimes the editor still needs a clip at once",
+    "google cloud nearline, for things you look at about once a month",
+    "keeping it costs almost nothing but each time i open something i pay",
+    "cheap slower space seldom used data",
+    "winter clothes in the attic, i can get them any time but i have to climb up"
+  ],
+  "examples": [
+    {
+      "work": "Azure Blob Storage",
+      "kind": "website",
+      "year": null,
+      "how": "Offers a cheaper online tier for data that is rarely read."
+    },
+    {
+      "work": "Google Cloud Storage",
+      "kind": "website",
+      "year": null,
+      "how": "Its Coldline class is meant for data read a few times yearly."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Access tiers for blob data",
+      "url": "https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data tiers, Elastic documentation",
+      "url": "https://www.elastic.co/docs/manage-data/lifecycle/data-tiers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Confounding",
+  "aka": ["Confounding bias"],
+  "meaning": "Two things rise together, like ice cream sales and drownings, but only because a third thing, such as hot weather, drives both of them.",
+  "definition": "Bias from a common cause of treatment and outcome that distorts their apparent causal relationship.",
+  "phrases": [
+    "ice cream sales and drownings rise together, what explains that",
+    "a hidden third factor makes my treatment look effective",
+    "coffee drinkers seem sicker, but they also smoke more",
+    "kids with bigger feet read better, surely shoes don't teach reading, what is going on",
+    "hormone pills looked healthy in the nurses study because healthier women took them",
+    "both lines in my chart climb together, and then i notice that summer explains both",
+    "hidden common cause, misleading link",
+    "my nephew says storks bring babies because villages with more storks have more births"
+  ],
+  "examples": [
+    {
+      "work": "The Book of Why",
+      "kind": "book",
+      "year": 2018,
+      "how": "Devotes a chapter to confounding and how to deal with it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2606.26505",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Confounding",
+      "url": "https://en.wikipedia.org/wiki/Confounding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

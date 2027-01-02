@@ -1,0 +1,38 @@
+{
+  "term": "Brownfield development",
+  "aka": ["brownfield"],
+  "meaning": "Building something new in or around software that already exists and is in use, so old code, data and habits limit what you can do.",
+  "definition": "Software development constrained by existing legacy systems, code and data.",
+  "phrases": [
+    "build new features on an old system that must keep running",
+    "starting a project where old code and data are already there",
+    "opposite of starting a software project from scratch",
+    "they hired me to add features to a ten year old program that customers use daily",
+    "renovating a house while the family still lives in it, but for software",
+    "i cannot start fresh, i have to fit my new part into what is there",
+    "new work inside existing old software",
+    "builder says the land had a factory on it before, what do programmers call that"
+  ],
+  "examples": [
+    {
+      "work": "Brownfield Application Development in .NET",
+      "kind": "book",
+      "year": 2010,
+      "how": "A whole book about taking over existing projects."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brownfield (software development)",
+      "url": "https://en.wikipedia.org/wiki/Brownfield_(software_development)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dora.dev",
+      "url": "https://dora.dev/capabilities/test-automation/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

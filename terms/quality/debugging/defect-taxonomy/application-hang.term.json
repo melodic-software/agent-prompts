@@ -1,0 +1,44 @@
+{
+  "term": "Application hang",
+  "aka": ["hang", "freeze"],
+  "meaning": "The program is still open, but it no longer reacts to clicks or keys, and the picture stands still until someone forces it to close.",
+  "definition": "Unresponsiveness of a still-running process to input, typically from deadlock, blocking calls or infinite loops.",
+  "phrases": [
+    "window went pale and nothing I click does anything",
+    "app stops reacting but does not close, how to find why",
+    "Windows says the program is not responding",
+    "how do i rescue my text when word stops answering and won't close",
+    "mac rainbow beach ball keeps spinning and i can't click anything",
+    "i click and click but the window is like a photo",
+    "window stuck, no reaction, force quit",
+    "the computer fell asleep with its eyes open, says grandma"
+  ],
+  "examples": [
+    {
+      "work": "Android",
+      "kind": "software",
+      "year": null,
+      "how": "Offers to close an app that has not answered for some seconds."
+    },
+    {
+      "work": "Microsoft Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Marks windows that stop answering as \"Not Responding\"."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2311.16645.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hang (computing), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hang_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

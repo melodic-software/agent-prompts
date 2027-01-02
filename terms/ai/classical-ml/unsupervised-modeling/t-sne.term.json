@@ -1,0 +1,44 @@
+{
+  "term": "t-SNE",
+  "aka": ["t-distributed stochastic neighbor embedding"],
+  "meaning": "A flat map of complicated data where similar items form tight islands; who is next to whom counts, but island sizes and the distances between islands mean little.",
+  "definition": "Nonlinear dimensionality reduction that maps data to two or three dimensions, preserving local neighborhoods.",
+  "phrases": [
+    "scatter map where handwritten digits form separate colored islands",
+    "show data with hundreds of columns as a flat picture of groups",
+    "gaps between blobs on my data map mean nothing, which method",
+    "i want to see clumps among customers with 300 numbers each, the distances may lie",
+    "tensorflow's embedding projector wiggles the dots around until clumps form",
+    "every time i run it the islands land somewhere else and change size",
+    "clumpy dot map, distances meaningless",
+    "somebody said tea snee, the thing that makes dots clump on a map"
+  ],
+  "examples": [
+    {
+      "work": "Visualizing Data using t-SNE",
+      "kind": "paper",
+      "year": 2008,
+      "how": "Van der Maaten and Hinton introduce the method."
+    },
+    {
+      "work": "Embedding Projector",
+      "kind": "website",
+      "year": null,
+      "how": "Arranges word or image embeddings into a map in the browser."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Manifold learning, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/manifold.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "t-distributed stochastic neighbor embedding",
+      "url": "https://en.wikipedia.org/wiki/T-distributed_stochastic_neighbor_embedding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

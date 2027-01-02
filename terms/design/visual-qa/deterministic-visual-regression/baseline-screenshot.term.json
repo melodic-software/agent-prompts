@@ -1,0 +1,50 @@
+{
+  "term": "Baseline screenshot",
+  "aka": ["baseline image", "reference image", "golden image", "reference screenshot"],
+  "meaning": "The stored picture of how a page is supposed to look, which every new picture is compared with to see whether anything changed.",
+  "definition": "Approved screenshot against which visual regression testing compares new captures.",
+  "phrases": [
+    "saved picture of the correct page to compare later versions with",
+    "keep a known good picture so I notice when the layout changes",
+    "the test says no stored picture exists yet on its first run",
+    "which picture does the test hold my page against, and where is it kept",
+    "playwright put a png into a folder on the first run, what for",
+    "there is a folder with photos of my page from back when everything was fine",
+    "original page picture for later comparisons",
+    "i keep one perfect bread roll to hold the others against, web people too?"
+  ],
+  "examples": [
+    {
+      "work": "Chromatic",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps the last accepted picture of each component for comparison."
+    },
+    {
+      "work": "Playwright",
+      "kind": "software",
+      "year": null,
+      "how": "Creates reference pictures on the first run and compares later runs with them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Visual comparisons (Playwright docs)",
+      "url": "https://playwright.dev/docs/test-snapshots",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "vitest.dev",
+      "url": "https://vitest.dev/guide/browser/visual-regression-testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Writing a golden file test for package:flutter",
+      "url": "https://github.com/flutter/flutter/blob/master/docs/contributing/testing/Writing-a-golden-file-test-for-package-flutter.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

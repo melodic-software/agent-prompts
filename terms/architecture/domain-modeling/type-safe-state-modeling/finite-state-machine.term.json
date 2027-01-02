@@ -1,0 +1,50 @@
+{
+  "term": "Finite-state machine",
+  "aka": ["FSM", "State machine", "Finite-state automaton", "Finite automaton"],
+  "meaning": "Something is always in exactly one of a few named conditions, and fixed rules say which event moves it from one to another.",
+  "definition": "Computation model with finite states, one active at a time, and input-triggered transitions.",
+  "phrases": [
+    "guard either patrols, chases or flees, never two at the same time",
+    "my character can jump while dead because of all those true-false switches",
+    "how does a turnstile or traffic light know what comes next",
+    "my door opens, closes and locks all at once, i need clear rules for what follows what",
+    "pac-man ghosts chase, scatter or run scared, and something decides when they switch",
+    "circles with names and arrows between them, the arrow says coin inserted",
+    "fixed modes with rules for switching",
+    "washing machine goes fill, wash, spin, and never spins with the door open, for programmers"
+  ],
+  "examples": [
+    {
+      "work": "Pac-Man",
+      "kind": "game",
+      "year": 1980,
+      "how": "Ghosts switch between chasing, scattering and being frightened."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Its Animator switches between animation clips using states and transitions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "State Chart XML (SCXML)",
+      "url": "https://www.w3.org/TR/scxml/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "State Machines in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/state-machines-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Finite-state machine - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Finite-state_machine",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

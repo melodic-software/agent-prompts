@@ -1,0 +1,38 @@
+{
+  "term": "Relative color syntax",
+  "aka": ["relative color"],
+  "meaning": "In web styling code, take an existing color and write a new one from it by changing only one part, such as making it lighter or see-through.",
+  "definition": "CSS syntax deriving a new color from an origin color by reusing or calculating its channels.",
+  "phrases": [
+    "make the button slightly darker on hover without typing another color code",
+    "get a see-through version of a color variable in a stylesheet",
+    "CSS color written with the word from and then single letters",
+    "ten hand-made versions of one brand variable in my css, can it derive them",
+    "sass had darken and lighten, does css itself have something like that",
+    "i see calc inside a color code, it adds a bit of brightness to another one",
+    "css derive new color from variable",
+    "like a spreadsheet formula that points at another cell, but for website colors"
+  ],
+  "examples": [
+    {
+      "work": "CSS Color Module Level 5",
+      "kind": "standard",
+      "year": 2020,
+      "how": "Defines the syntax for deriving one color from another."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 5",
+      "url": "https://www.w3.org/TR/css-color-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using relative colors - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_colors/Relative_colors",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

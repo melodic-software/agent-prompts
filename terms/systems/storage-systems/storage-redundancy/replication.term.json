@@ -1,0 +1,50 @@
+{
+  "term": "Replication",
+  "aka": [],
+  "meaning": "The same information is kept and continuously updated on several machines, so that it survives when one breaks and many people can read it at once.",
+  "definition": "Maintenance of copies of the same data on multiple nodes, with changes propagated to all.",
+  "phrases": [
+    "one server died but all our data was still there",
+    "keep live copies of our database on several machines",
+    "a website that answers quickly from a nearby copy of its data",
+    "i do not want the whole business to stop because a single disk burns out",
+    "wikipedia runs the same database on many machines so that millions can read",
+    "i add a row here and a moment later it is there too",
+    "same data on several servers",
+    "everyone in the band has the same song sheet, and a change goes to all of them"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "A whole chapter explains the ways to keep copies in step."
+    },
+    {
+      "work": "The Google File System",
+      "kind": "paper",
+      "year": 2003,
+      "how": "Describes storing each chunk of a file on several servers."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Standby servers follow the changes of a main server."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Replication (computing) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Replication_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

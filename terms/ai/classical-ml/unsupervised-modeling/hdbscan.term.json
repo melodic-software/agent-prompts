@@ -1,0 +1,50 @@
+{
+  "term": "HDBSCAN",
+  "aka": ["Hierarchical density-based spatial clustering of applications with noise"],
+  "meaning": "Find crowds of points automatically, even when some are tight and others loose, without my giving their number or one fixed distance, and leave strays out.",
+  "definition": "Hierarchical density-based clustering that extracts the most stable clusters and labels the rest noise.",
+  "phrases": [
+    "find groups when some are packed tightly and others are spread out",
+    "grouping method that leaves odd points out and needs no number of groups",
+    "group thousands of customer messages by topic without knowing how many topics",
+    "my distance setting suits the city but not the villages, it should choose by itself",
+    "bertopic uses it to sort documents into topics and puts the leftovers under minus one",
+    "i only say that a group needs at least 15 members, nothing else",
+    "groups of varying tightness, no distance",
+    "astronomer: tight star heaps beside loose ones, and single stars that belong nowhere"
+  ],
+  "examples": [
+    {
+      "work": "Density-Based Clustering Based on Hierarchical Density Estimates",
+      "kind": "paper",
+      "year": 2013,
+      "how": "Campello, Moulavi and Sander introduce the method."
+    },
+    {
+      "work": "BERTopic",
+      "kind": "software",
+      "year": null,
+      "how": "The library uses it by default to group similar documents into topics."
+    },
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "The library includes it among its clustering methods."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clustering performance evaluation, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/clustering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How HDBSCAN Works",
+      "url": "https://hdbscan.readthedocs.io/en/latest/how_hdbscan_works.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

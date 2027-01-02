@@ -1,0 +1,38 @@
+{
+  "term": "Fixed-price contract",
+  "aka": ["fixed price"],
+  "meaning": "Client and maker agree on one sum for the whole job beforehand; if it takes longer than expected, the maker bears the loss.",
+  "definition": "Contract paying a set price for a defined scope, whatever the supplier's actual costs.",
+  "phrases": [
+    "The builder needed twice as long, do I have to pay more?",
+    "I want to know the total cost before the work starts",
+    "Web designer quoted one sum, now I keep asking for extras",
+    "i am afraid of an open-ended bill from the agency",
+    "boeing had to swallow the starliner overruns itself because of its nasa deal",
+    "the paper says 8000 euros all in, no matter how many hours",
+    "one agreed amount, not hourly",
+    "all you can eat costs the same for everyone, can i hire a painter like that"
+  ],
+  "examples": [
+    {
+      "work": "Federal Acquisition Regulation",
+      "kind": "standard",
+      "year": 1984,
+      "how": "Describes this and other contract types for United States government purchases."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Subpart 16.2 - Fixed-Price Contracts",
+      "url": "https://www.acquisition.gov/far/subpart-16.2",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fixed-price contract",
+      "url": "https://en.wikipedia.org/wiki/Fixed-price_contract",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

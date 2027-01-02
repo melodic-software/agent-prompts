@@ -1,0 +1,56 @@
+{
+  "term": "Null pointer dereference",
+  "aka": ["Null dereference"],
+  "meaning": "The program follows a reference that points to nothing, as if something were there, and usually crashes on the spot.",
+  "definition": "Runtime error from accessing memory through a null pointer or reference.",
+  "phrases": [
+    "my program crashes because the thing it wanted to use was never there",
+    "how do I prevent crashes when a lookup finds nothing",
+    "Java error when I call something on a missing object",
+    "our server keeps dying with a segfault at address 0",
+    "what you get from tony hoare's billion dollar mistake",
+    "it says cannot read properties of undefined and i don't know why",
+    "segfault null npe crash",
+    "ringing the bell of a house that was never built"
+  ],
+  "examples": [
+    {
+      "work": "Google Cloud outage of June 2025",
+      "kind": "event",
+      "year": 2025,
+      "how": "Blank policy fields crashed a central service and disrupted many products."
+    },
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "Reports the error as a NullPointerException."
+    },
+    {
+      "work": "Kotlin",
+      "kind": "software",
+      "year": null,
+      "how": "Its type system makes programmers handle missing values up front."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CWE-476: NULL Pointer Dereference",
+      "url": "https://cwe.mitre.org/data/definitions/476.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Null pointer dereference (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Null_pointer_dereference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

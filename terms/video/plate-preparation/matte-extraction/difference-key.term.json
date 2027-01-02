@@ -1,0 +1,44 @@
+{
+  "term": "Difference key",
+  "aka": ["difference matte", "difference keying"],
+  "meaning": "Cut someone out without any colored backdrop, by comparing the shot with the same view recorded empty and keeping only what changed.",
+  "definition": "Key that derives a matte from pixel differences between a shot and a clean plate.",
+  "phrases": [
+    "remove the background of my video using a picture of the empty room",
+    "keep only what is new compared with the empty scene",
+    "video call app asked me to step out of view first",
+    "no lime cloth at home, only a tripod and my sofa, but i want to be on mars",
+    "mac photo booth wants me to leave the frame for a moment before the beach appears",
+    "i record the bare wall first, then walk in, and the computer finds me",
+    "subtract bare room, leave me",
+    "like those spot the change puzzles, whatever is new in the second picture is me"
+  ],
+  "examples": [
+    {
+      "work": "After Effects",
+      "kind": "software",
+      "year": null,
+      "how": "An effect compares a clip with a picture of the empty scene."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "One compositing node keeps pixels that differ between two pictures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Keying effects (Adobe After Effects)",
+      "url": "https://helpx.adobe.com/after-effects/using/keying-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Difference Key Node (Blender Manual)",
+      "url": "https://docs.blender.org/manual/en/4.2/compositing/types/keying/difference_key.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

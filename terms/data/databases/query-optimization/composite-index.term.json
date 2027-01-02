@@ -1,0 +1,44 @@
+{
+  "term": "Composite index",
+  "aka": ["multicolumn index", "concatenated index"],
+  "meaning": "One sorted lookup list over several fields in a fixed order, like a phone book sorted by last name, then first name.",
+  "definition": "Index on two or more columns, sorted by them in declared order.",
+  "phrases": [
+    "searches by customer and date together are slow although each has its own",
+    "speed up filtering on two fields at the same time",
+    "lookup works for last name but not for first name alone",
+    "filter by shop plus status plus month is slow, want one index that handles all three",
+    "record shop shelves go by genre, then artist, then album, how do databases do that",
+    "i put two column names in the brackets of create index, does their order matter",
+    "one index, multiple columns, order",
+    "postman's list sorted by street, then house number, in a single book"
+  ],
+  "examples": [
+    {
+      "work": "MySQL",
+      "kind": "software",
+      "year": null,
+      "how": "Uses them for filters that start with the leftmost columns."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Supports them under the name multicolumn indexes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PostgreSQL: Multicolumn Indexes",
+      "url": "https://www.postgresql.org/docs/current/indexes-multicolumn.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Composite index (database)",
+      "url": "https://en.wikipedia.org/wiki/Composite_index_(database)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

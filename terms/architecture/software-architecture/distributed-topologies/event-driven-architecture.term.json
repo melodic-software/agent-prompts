@@ -1,0 +1,44 @@
+{
+  "term": "Event-driven architecture",
+  "aka": ["EDA"],
+  "meaning": "Parts of a system do not ask each other to do things; each announces what just happened, and whoever cares reacts in its own time.",
+  "definition": "Architecture style in which loosely coupled producers publish events and consumers react to them asynchronously.",
+  "phrases": [
+    "order is placed, then stock, email and billing each react by themselves",
+    "add a new reaction without touching the program that started it",
+    "systems that announce what happened instead of calling each other",
+    "checkout waits for the mail program to answer, i would rather just announce the purchase",
+    "like the school bell, it rings and every class does its own thing, for servers",
+    "i send out user signed up and do not know who is listening",
+    "announce happenings, others react later",
+    "newspaper does not phone each reader, it prints the news and people react, for programs"
+  ],
+  "examples": [
+    {
+      "work": "Fundamentals of Software Architecture",
+      "kind": "book",
+      "year": 2020,
+      "how": "Describes the style with its broker and mediator forms."
+    },
+    {
+      "work": "Apache Kafka",
+      "kind": "software",
+      "year": null,
+      "how": "Often carries the events between the parts of such systems."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Event-driven architecture style - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event-driven architecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Event-driven_architecture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

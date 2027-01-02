@@ -1,0 +1,50 @@
+{
+  "term": "Precise garbage collection",
+  "aka": ["exact garbage collection", "accurate garbage collection", "precise GC"],
+  "meaning": "Automatic memory cleanup that knows for certain which stored values are links to objects and which are plain numbers, so it never keeps something by mistake.",
+  "definition": "Garbage collection that identifies every reference exactly, using compiler or runtime type information.",
+  "phrases": [
+    "cleanup should never mistake a plain number for a link to an object",
+    "want unused objects freed for sure, not kept because of a lookalike number",
+    "building a language whose cleanup must know where every link is stored",
+    "a plain integer happened to look like an address and kept 100 mb alive",
+    "go 1.3 stopped guessing whether a value on the stack is an address",
+    "my compiler tells the cleanup exactly where each link sits, so nothing is guessed",
+    "collector knows real pointers, no guessing",
+    "cleaner who never mistakes a price for a phone number and keeps the wrong paper"
+  ],
+  "examples": [
+    {
+      "work": "The Garbage Collection Handbook",
+      "kind": "book",
+      "year": 2011,
+      "how": "Contrasts exact and conservative ways of finding references."
+    },
+    {
+      "work": "Go",
+      "kind": "software",
+      "year": null,
+      "how": "Its collector uses type and stack information to know which words are pointers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LLVM Language Reference Manual",
+      "url": "https://llvm.org/docs/LangRef.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: glossary",
+      "url": "https://www.memorymanagement.org/glossary/e.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JVM Anatomy Quark #22: Safepoint Polls",
+      "url": "https://shipilev.net/jvm/anatomy-quarks/22-safepoint-polls/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Subtitle reading speed",
+  "aka": ["reading speed"],
+  "meaning": "How much on-screen text viewers must take in per second while someone talks; too much, and the line vanishes before they finish it.",
+  "definition": "Rate at which viewers must read a subtitle, in characters per second or words per minute.",
+  "phrases": [
+    "captions disappear before I can finish them",
+    "how many characters per second can viewers comfortably follow",
+    "foreign film where the text at the bottom changes too fast",
+    "my grandmother has to pause the danish series to get through the text",
+    "gilmore girls talk so fast that the captions flash by",
+    "words at the bottom are gone before i'm at the end of the line",
+    "how long should captions stay up",
+    "i'm seven and the letters under the film run away too quickly"
+  ],
+  "examples": [
+    {
+      "work": "Netflix Timed Text Style Guide",
+      "kind": "website",
+      "year": null,
+      "how": "Sets limits in characters per second for subtitles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "English (USA) Timed Text Style Guide - Netflix",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977-English-USA-Timed-Text-Style-Guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hardsub",
+      "url": "https://en.wikipedia.org/wiki/Hardsub",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

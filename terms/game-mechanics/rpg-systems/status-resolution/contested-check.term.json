@@ -1,0 +1,50 @@
+{
+  "term": "Contested check",
+  "aka": ["opposed check", "opposed roll", "contest"],
+  "meaning": "Two characters work directly against each other, as in arm wrestling or sneaking past a guard: both roll, and the higher result wins.",
+  "definition": "Opposed rolls between two characters with conflicting aims, where the higher total wins.",
+  "phrases": [
+    "both players roll dice and the higher one wins",
+    "rule for arm wrestling between two heroes at the table",
+    "sneaking past a guard in Dungeons & Dragons, who rolls what",
+    "two players at my table grab for the same crown, how do i decide who gets it",
+    "grabbing an orc in 2014 d&d, my athletics against his",
+    "the game master rolled too and said his number beat mine",
+    "hiding versus spotting who wins dice",
+    "like tug of war, but you throw dice instead of pulling"
+  ],
+  "examples": [
+    {
+      "work": "Call of Cthulhu",
+      "kind": "game",
+      "year": 1981,
+      "how": "Opposed rolls compare how well each side succeeded."
+    },
+    {
+      "work": "Dungeons & Dragons",
+      "kind": "game",
+      "year": 1974,
+      "how": "Grappling sets one creature's ability check against another's."
+    },
+    {
+      "work": "Dungeons & Dragons",
+      "kind": "game",
+      "year": 1974,
+      "how": "Hiding is rolled against the watcher's ability to spot."
+    }
+  ],
+  "sources": [
+    {
+      "title": "System Reference Document 5.1",
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "enworld.org",
+      "url": "https://www.enworld.org/posts/9624846/",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

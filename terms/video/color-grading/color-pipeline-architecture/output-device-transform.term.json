@@ -1,0 +1,38 @@
+{
+  "term": "Output Device Transform",
+  "aka": ["ODT"],
+  "meaning": "The last conversion that fits a finished picture from a shared color system to one kind of screen, such as a cinema projector or television.",
+  "definition": "ACES transform converting the RRT's rendered image for one type of display.",
+  "phrases": [
+    "same movie needs the right colors for cinema and for television",
+    "last step that prepares my colors for one type of screen",
+    "picture in the shared color system looks wrong on my office monitor",
+    "academy colors are fine, only the bit that depends on tv or projector is missing",
+    "cinema copy and blu-ray copy from one project, just the very last screen step differs",
+    "i change the screen type in the last box and the picture suddenly looks right",
+    "final fit to projector or tv",
+    "a tailor's last fitting, same suit altered for each body, but film on screens"
+  ],
+  "examples": [
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "Lets users choose one in its ACES mode."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Academy Color Encoding System",
+      "url": "https://en.wikipedia.org/wiki/Academy_Color_Encoding_System",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

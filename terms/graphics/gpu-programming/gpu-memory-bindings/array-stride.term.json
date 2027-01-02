@@ -1,0 +1,31 @@
+{
+  "term": "Array stride",
+  "aka": [],
+  "meaning": "The number of bytes from the start of one list item to the start of the next, filler included, which the main program and the graphics card must agree on.",
+  "definition": "Byte distance between the starts of consecutive array elements, including any padding.",
+  "phrases": [
+    "only the first item in my list is right, the rest are garbage",
+    "how many bytes apart must list items be for the graphics card",
+    "my list of small numbers takes four times the expected memory on the GPU",
+    "particles jump to wrong places since i added one float to the struct",
+    "opengl uniform blocks blow my floats up to sixteen bytes each, which number is that",
+    "i send 1 2 3 4 and the shader sees 1 0 0 0",
+    "bytes between elements padding buffer",
+    "like the distance from one front door to the next, garden included, but in memory"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ARB_uniform_buffer_object extension specification",
+      "url": "https://registry.khronos.org/OpenGL/extensions/ARB/ARB_uniform_buffer_object.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://www.w3.org/TR/WGSL/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

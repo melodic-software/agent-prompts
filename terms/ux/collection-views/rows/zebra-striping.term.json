@@ -1,0 +1,44 @@
+{
+  "term": "Zebra striping",
+  "aka": ["row striping", "striped rows", "banded rows"],
+  "meaning": "Every second line of a table has a light tint, so the background alternates and your eye does not slip into the line above or below.",
+  "definition": "Alternating row background colors that guide the eye along each table row.",
+  "phrases": [
+    "table where every other line is slightly gray",
+    "my eye slips to the wrong line in a wide table",
+    "old computer printout paper with alternating green and white bands",
+    "people keep reading the price from the wrong row in my long list",
+    "mac finder list where lines go white, pale, white, pale",
+    "one row is white, the next a bit darker, then white again",
+    "shade every other row spreadsheet",
+    "striped list like a referee shirt or a crosswalk"
+  ],
+  "examples": [
+    {
+      "work": "Bootstrap",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a ready-made class for tables with alternating row colors."
+    },
+    {
+      "work": "Microsoft Excel",
+      "kind": "software",
+      "year": null,
+      "how": "Ready-made table styles can color every second row."
+    }
+  ],
+  "sources": [
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Zebra_striping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zebra Striping: Does it Really Help?",
+      "url": "https://alistapart.com/article/zebrastripingdoesithelp/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

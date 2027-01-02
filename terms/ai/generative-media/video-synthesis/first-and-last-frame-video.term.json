@@ -1,0 +1,44 @@
+{
+  "term": "First-and-last-frame video",
+  "aka": ["First-last-frame-to-video", "FLF2V"],
+  "meaning": "You give an AI the opening picture and the closing picture of a shot, and it makes the whole clip that moves from one to the other.",
+  "definition": "Video generation conditioned on the opening and closing frames, synthesizing the motion between them.",
+  "phrases": [
+    "turn a before and an after photo into one smooth clip",
+    "I want my AI clip to end exactly on this picture",
+    "make a looping clip that starts and ends on the same picture",
+    "i have a picture of the empty plot and one of the finished house, film what happens between",
+    "kling lets me upload a beginning and an ending image",
+    "i drop two photos in and it invents everything in the middle",
+    "clip between two given pictures",
+    "like a flip book: i draw page one and the last page, somebody draws the rest"
+  ],
+  "examples": [
+    {
+      "work": "Kling AI",
+      "kind": "software",
+      "year": null,
+      "how": "Accepts an opening and a closing image for a clip."
+    },
+    {
+      "work": "Wan 2.1",
+      "kind": "software",
+      "year": null,
+      "how": "One of its models makes a clip from two given images."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wan2.1-FLF2V-14B-720P",
+      "url": "https://huggingface.co/Wan-AI/Wan2.1-FLF2V-14B-720P",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wan2.1",
+      "url": "https://github.com/Wan-Video/Wan2.1",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Ray-plane intersection",
+  "aka": [],
+  "meaning": "You want the exact spot where a straight line of sight or a beam strikes an endless flat surface, such as the ground under the mouse pointer.",
+  "definition": "Computation of the point where a ray meets an infinite plane.",
+  "phrases": [
+    "find the ground position under my mouse pointer in a 3D view",
+    "where does a beam strike an endless flat floor",
+    "place a building on flat ground where the player clicks",
+    "my mouse gives two numbers but i need a place on level ground",
+    "the sims, a chair slides over the floor under my cursor while i drag it",
+    "i look down through a straw at the floor, which spot do i see",
+    "line meets infinite flat ground formula",
+    "sun through a nail hole in the barn roof, where does the bright dot land"
+  ],
+  "examples": [
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Scripts can ask where a ray meets a mathematical plane."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Texture Sampling and Antialiasing, Physically Based Rendering",
+      "url": "https://www.pbr-book.org/4ed/Textures_and_Materials/Texture_Sampling_and_Antialiasing",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ray-Plane and Ray-Disk Intersection - Scratchapixel",
+      "url": "https://www.scratchapixel.com/lessons/3d-basic-rendering/minimal-ray-tracer-rendering-simple-shapes/ray-plane-and-ray-disk-intersection.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

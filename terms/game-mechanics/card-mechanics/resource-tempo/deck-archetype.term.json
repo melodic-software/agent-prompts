@@ -1,0 +1,45 @@
+{
+  "term": "Deck archetype",
+  "aka": ["archetype"],
+  "meaning": "A recognizable style of card collection that many players share, defined by its plan for winning, such as attacking fast, defending long, or assembling key pieces.",
+  "definition": "Category of decks sharing a game plan and core cards, such as aggro, control or combo.",
+  "phrases": [
+    "names for the main play styles of decks",
+    "I want to know which type of deck my opponent is playing",
+    "fast, slow and middle strategies in Hearthstone decks",
+    "people keep asking what kind of deck i play and i don't know the categories",
+    "magic players say burn, tron or storm, are those kinds of decks",
+    "half of my opponents have nearly the same cards and the same plan",
+    "common deck types and strategies",
+    "like music genres, but for decks of cards"
+  ],
+  "examples": [
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "Statistics sites and players group decks by shared game plan."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Tournament coverage groups decks by plan and core cards."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magic: The Gathering deck types",
+      "url": "https://en.wikipedia.org/wiki/Magic:_The_Gathering_deck_types",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "List of Magic slang (MTG Wiki)",
+      "url": "https://mtg.wiki/page/List_of_Magic_slang",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

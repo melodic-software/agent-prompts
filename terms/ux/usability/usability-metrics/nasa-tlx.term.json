@@ -1,0 +1,44 @@
+{
+  "term": "NASA-TLX",
+  "aka": ["NASA Task Load Index", "Task Load Index"],
+  "meaning": "A short form on which people rate, on six scales, how demanding a job felt, including mental strain, physical strain, time pressure, effort and frustration.",
+  "definition": "NASA's subjective workload assessment, rating six dimensions of a task.",
+  "phrases": [
+    "pilots were worn out after the task, how do I score that",
+    "questionnaire to compare how mentally tiring two tools are",
+    "form with six scales about effort and frustration after a simulator run",
+    "our crane operators are exhausted by the new controls, i need a score for the load",
+    "questionnaire from the space agency that asks how rushed and how annoyed you felt",
+    "i put a cross on six lines from low to high after flying the simulator",
+    "rate mental physical time pressure effort",
+    "surgeon wants to know which operation drains the team more, with a quick paper form"
+  ],
+  "examples": [
+    {
+      "work": "Development of NASA-TLX (Task Load Index)",
+      "kind": "paper",
+      "year": 1988,
+      "how": "Hart and Staveland present the scales and the research behind them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/html/2504.01906v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NASA-TLX",
+      "url": "https://en.wikipedia.org/wiki/NASA-TLX",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Measuring Perceived Usability (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/measuring-perceived-usability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

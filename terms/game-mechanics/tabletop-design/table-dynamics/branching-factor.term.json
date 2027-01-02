@@ -1,0 +1,44 @@
+{
+  "term": "Branching factor",
+  "aka": [],
+  "meaning": "How many different moves a player can choose from in a typical position; the higher the number, the faster the possible futures explode, as in Go compared with chess.",
+  "definition": "Number of child nodes per node in a game tree, usually averaged.",
+  "phrases": [
+    "how many choices does a player have on an average turn",
+    "why is Go so much harder for computers than chess",
+    "my board game has too many options each turn, how to measure that",
+    "my program looks far ahead in checkers but drowns in my own game, why",
+    "about 35 options per turn in chess and 250 in go, that number",
+    "i counted everything i could do this turn and it was forty",
+    "average number of legal moves",
+    "hiker asking how many paths leave each junction on average, but for games"
+  ],
+  "examples": [
+    {
+      "work": "Mastering the game of Go with deep neural networks and tree search",
+      "kind": "paper",
+      "year": 2016,
+      "how": "The AlphaGo paper compares the breadth of Go and chess."
+    },
+    {
+      "work": "Programming a Computer for Playing Chess",
+      "kind": "paper",
+      "year": 1950,
+      "how": "Claude Shannon estimates the legal moves per position to show the search's size."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dl.digra.org",
+      "url": "https://dl.digra.org/index.php/dl/article/download/2805/2789/2848",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Branching factor",
+      "url": "https://en.wikipedia.org/wiki/Branching_factor",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

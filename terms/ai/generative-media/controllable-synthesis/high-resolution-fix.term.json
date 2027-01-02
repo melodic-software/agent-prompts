@@ -1,0 +1,44 @@
+{
+  "term": "High-resolution fix",
+  "aka": ["Hires fix"],
+  "meaning": "Making an AI picture small first, then enlarging it and letting the AI redraw it lightly, so that big pictures get detail without doubled heads or bodies.",
+  "definition": "Two-pass text-to-image workflow: generate near training resolution, upscale, then refine with image-to-image.",
+  "phrases": [
+    "large AI pictures come out with two heads or stretched bodies",
+    "get a sharp big picture while keeping the small version's composition",
+    "checkbox in Stable Diffusion that generates small and then enlarges",
+    "at 512 my portrait is fine, at 1024 a second person grows out of her hair",
+    "tick box in automatic1111 with upscaler and denoising underneath",
+    "first a little one shows up, then the same one again, bigger and crisper",
+    "tiny draft, enlarge, paint over again",
+    "painters do a thumbnail sketch before the large canvas, does the ai have that too"
+  ],
+  "examples": [
+    {
+      "work": "ComfyUI",
+      "kind": "software",
+      "year": null,
+      "how": "Official examples build it as a two-pass workflow."
+    },
+    {
+      "work": "Stable Diffusion web UI",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as an option for text-to-image generation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hires fix, ComfyUI examples",
+      "url": "https://comfyanonymous.github.io/ComfyUI_examples/2_pass_txt2img/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stable Diffusion web UI: Features",
+      "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

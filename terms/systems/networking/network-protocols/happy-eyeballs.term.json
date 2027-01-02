@@ -1,0 +1,44 @@
+{
+  "term": "Happy Eyeballs",
+  "aka": ["Happy Eyeballs algorithm"],
+  "meaning": "The browser tries a site's new-style and old-style internet addresses almost at the same time and keeps whichever connects first, so a broken route causes no long wait.",
+  "definition": "Algorithm that staggers concurrent IPv6 and IPv4 connection attempts and uses whichever succeeds first.",
+  "phrases": [
+    "websites hang for many seconds when the newer internet addressing is broken",
+    "try both kinds of address and use whichever connects first",
+    "why does my browser start two connections and drop one",
+    "our ipv6 is flaky and i don't want users to sit through the wait",
+    "curl tries the long address and 200 ms later the short one too",
+    "two first packets go out, one to each kind of address, a blink apart",
+    "race ipv6 and ipv4 fastest wins",
+    "ring at the front door and the back door and go in wherever someone opens"
+  ],
+  "examples": [
+    {
+      "work": "RFC 8305",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Defines version 2 of the algorithm."
+    },
+    {
+      "work": "curl",
+      "kind": "software",
+      "year": null,
+      "how": "Races IPv6 and IPv4 when a host has both."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8305: Happy Eyeballs Version 2",
+      "url": "https://www.rfc-editor.org/rfc/rfc8305.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Happy Eyeballs",
+      "url": "https://en.wikipedia.org/wiki/Happy_Eyeballs",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

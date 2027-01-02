@@ -1,0 +1,38 @@
+{
+  "term": "Region landmark",
+  "aka": [],
+  "meaning": "A general-purpose, named section of a page that blind users can jump straight to, for important content that fits none of the standard page areas.",
+  "definition": "Generic landmark region for important, labeled content that no more specific landmark fits.",
+  "phrases": [
+    "Let blind visitors jump straight to our live scores section",
+    "Important page section is not menu, header, footer or main content",
+    "How do I give a custom page section a name for jumping?",
+    "our weather box matters but it's neither menu nor article, how can listeners hop to it",
+    "yahoo finance has a strip of market prices, blind readers should be able to hop to ours",
+    "the voice calls out the name i gave that box and lets me hop in",
+    "labelled hop target for odd box",
+    "like a market stall with neither bread nor fish, it needs its own sign"
+  ],
+  "examples": [
+    {
+      "work": "WAI-ARIA 1.1",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Lists the region role among the landmark roles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Landmark regions",
+      "url": "https://www.w3.org/WAI/ARIA/apg/practices/landmark-regions/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ARIA: region role",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles/region_role",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

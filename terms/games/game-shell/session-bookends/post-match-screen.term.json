@@ -1,0 +1,50 @@
+{
+  "term": "Post-match screen",
+  "aka": ["post-game screen"],
+  "meaning": "Once a round is over, a page shows who won, everyone's points and kills, and buttons to go again or leave.",
+  "definition": "End-of-match or end-of-level screen showing outcome and player statistics, with options to continue or leave.",
+  "phrases": [
+    "page with everyone's kills and deaths after a round ends",
+    "show players how they did once the game is over",
+    "where League of Legends shows damage charts after the game",
+    "after the round my players just land in the lobby and never learn who won",
+    "table of places and points after each race in mario kart",
+    "big word defeat, a table with all names, and a play again button",
+    "winner table kills rematch button",
+    "like the results page in the sports paper, but right after our game"
+  ],
+  "examples": [
+    {
+      "work": "Overwatch",
+      "kind": "game",
+      "year": 2016,
+      "how": "After a match, players see the result and their performance."
+    },
+    {
+      "work": "Rocket League",
+      "kind": "game",
+      "year": 2015,
+      "how": "A final table lists goals, assists, saves and points."
+    },
+    {
+      "work": "League of Legends",
+      "kind": "game",
+      "year": 2009,
+      "how": "Tables and charts compare all players after each game."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dance Dance Revolution",
+      "url": "https://en.wikipedia.org/wiki/Dance_Dance_Revolution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "osu! client interface",
+      "url": "https://osu.ppy.sh/wiki/en/Client/Interface",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

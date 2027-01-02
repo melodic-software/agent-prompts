@@ -1,0 +1,38 @@
+{
+  "term": "Send rate",
+  "aka": ["network send rate", "net update rate"],
+  "meaning": "How many times a second a game puts news on the wire to the other machines, which can be less often than it calculates the world.",
+  "definition": "Number of network update packets that a client or server transmits per second.",
+  "phrases": [
+    "how often should my game transmit positions each second",
+    "cut data use by sending fewer packets a second",
+    "other players move in steps because updates go out too rarely",
+    "mobile players burn their data plan, can i go from sixty messages a second to ten",
+    "apex legends, people measured that only twenty messages a second come from the server",
+    "network tool shows 30 packets out each second though the game runs at 60",
+    "outgoing updates each second",
+    "reporter sees everything but only files a line every ten minutes, how often should my game"
+  ],
+  "examples": [
+    {
+      "work": "Overwatch",
+      "kind": "game",
+      "year": 2016,
+      "how": "Its makers made updates between server and players more frequent after release."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Snapshot Interpolation - Gaffer On Games",
+      "url": "https://gafferongames.com/post/snapshot_interpolation/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "forums.unrealengine.com",
+      "url": "https://forums.unrealengine.com/t/should-i-drop-gamenetworkmanager-clientnetsendmovedeltatime-to-match-my-servers-framerate/2675045",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

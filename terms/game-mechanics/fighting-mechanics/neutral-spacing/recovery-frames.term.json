@@ -1,0 +1,50 @@
+{
+  "term": "Recovery frames",
+  "aka": ["recovery", "Endlag"],
+  "meaning": "The short helpless moment at the end of a swing, while the arm or weapon is drawn back and you cannot guard yet.",
+  "definition": "Final phase of a move, after the active frames, before the character can act again.",
+  "phrases": [
+    "I miss a big swing and stand there unable to guard",
+    "make heavy attacks risky when they miss",
+    "my Smash character is stuck after a strong attack",
+    "after my heavy swing i cannot do anything for a moment and get smacked",
+    "dark souls hammer guy needs forever to lift the thing after a swing",
+    "i pressed guard, but my guy was still pulling his leg back",
+    "helpless pause after an attack",
+    "carpenter here, a heavy hammer takes time to lift again after each blow"
+  ],
+  "examples": [
+    {
+      "work": "Tekken 8",
+      "kind": "game",
+      "year": 2024,
+      "how": "Missed heavy attacks leave the fighter open to a punish."
+    },
+    {
+      "work": "Street Fighter 6",
+      "kind": "game",
+      "year": 2023,
+      "how": "Training mode can show the phases of each move."
+    },
+    {
+      "work": "Super Smash Bros. Ultimate",
+      "kind": "game",
+      "year": 2018,
+      "how": "Strong smash attacks leave the attacker open when they miss."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - SuperCombo Wiki",
+      "url": "https://wiki.supercombo.gg/w/Glossary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ending lag - SmashWiki",
+      "url": "https://www.ssbwiki.com/Ending_lag",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

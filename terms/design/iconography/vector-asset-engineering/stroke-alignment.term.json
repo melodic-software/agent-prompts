@@ -1,0 +1,44 @@
+{
+  "term": "Stroke alignment",
+  "aka": ["stroke position"],
+  "meaning": "A setting that decides whether the thickness of a contour line lies inside the shape's edge, outside it or half on each side.",
+  "definition": "Placement of a stroke relative to its path: center, inside or outside.",
+  "phrases": [
+    "border makes my shape bigger than I drew it",
+    "put the line fully inside the edge of the shape",
+    "my contour shifted after exporting from Figma to SVG",
+    "my button grows by two pixels when i add a border, i want it to stay the same",
+    "figma's little menu with inside, center and outside for the border",
+    "half of my thick line covers the picture and the other half hangs over the edge",
+    "border inside or outside the edge",
+    "like a fence, on my side, your side or right on the line, for borders"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Illustrator",
+      "kind": "software",
+      "year": null,
+      "how": "The Stroke panel offers three placements for closed paths."
+    },
+    {
+      "work": "Figma",
+      "kind": "software",
+      "year": null,
+      "how": "Strokes can be set to inside, outside or center."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stroke an object in Illustrator",
+      "url": "https://helpx.adobe.com/illustrator/using/stroke-object.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SVG Strokes",
+      "url": "https://www.w3.org/TR/svg-strokes/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

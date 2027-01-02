@@ -1,0 +1,50 @@
+{
+  "term": "Skill rating",
+  "aka": ["SR"],
+  "meaning": "A number that estimates how good a player is, which rises after wins and falls after losses, and is used to find equal opponents.",
+  "definition": "Numeric estimate of player skill from match results, used to predict outcomes and matchmake.",
+  "phrases": [
+    "number next to my name drops every time I lose",
+    "find opponents who are about as good as me",
+    "points that show how strong a chess player is",
+    "tired of getting crushed by pros, how does the game know how good i am",
+    "facebook movie where they write a chess formula on the window to rank people",
+    "won five in a row and my number went from 1200 to 1290",
+    "number showing how good i am",
+    "like a school grade that changes after every match"
+  ],
+  "examples": [
+    {
+      "work": "Overwatch",
+      "kind": "game",
+      "year": 2016,
+      "how": "Ranked play estimates each player's ability from match results."
+    },
+    {
+      "work": "Chess.com",
+      "kind": "website",
+      "year": null,
+      "how": "Each player's number goes up and down with results."
+    }
+  ],
+  "sources": [
+    {
+      "title": "TrueSkill Ranking System (Microsoft Research)",
+      "url": "https://www.microsoft.com/en-us/research/project/trueskill-ranking-system/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Matchmaking (video games)",
+      "url": "https://en.wikipedia.org/wiki/Matchmaking_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wiki.leagueoflegends.com",
+      "url": "https://wiki.leagueoflegends.com/en-us/Matchmaking",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

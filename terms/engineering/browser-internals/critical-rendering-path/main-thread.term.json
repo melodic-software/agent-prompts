@@ -1,0 +1,44 @@
+{
+  "term": "Main thread",
+  "aka": ["Renderer main thread"],
+  "meaning": "In the browser, one single track does nearly everything for a page: runs its code, arranges it and answers clicks. While busy, the page freezes.",
+  "definition": "Renderer thread running most JavaScript, event handling, style recalculation and reflow.",
+  "phrases": [
+    "buttons do nothing while my page is busy calculating",
+    "keep the page responsive while heavy code is running",
+    "clicks pile up while a big online spreadsheet recalculates",
+    "everything on my page hangs when one function takes long, where does it all run",
+    "lighthouse lists script evaluation, style and rendering times and wants less of it",
+    "i click three times, nothing, then all three clicks happen at once",
+    "single lane for all page work",
+    "is my page a tiny restaurant where one man cooks, serves and takes the money"
+  ],
+  "examples": [
+    {
+      "work": "Chrome DevTools",
+      "kind": "software",
+      "year": null,
+      "how": "Its Performance panel shows this thread's work as a track over time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Optimize long tasks - web.dev",
+      "url": "https://web.dev/articles/optimize-long-tasks",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inside look at modern web browser, part 3",
+      "url": "https://developer.chrome.com/blog/inside-browser-part3",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Main thread - MDN Glossary",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Main_thread",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Mode collapse",
+  "aka": [],
+  "meaning": "An AI that should create varied results keeps producing nearly the same few, such as the same face again and again, whatever the chance input.",
+  "definition": "Generative model failure in which outputs cover only a few modes of the data distribution.",
+  "phrases": [
+    "my image generator keeps making almost the same face",
+    "get more variety, every result looks nearly identical",
+    "ask the chatbot for a joke and it always tells the same one",
+    "my digit generator learned ten digits but only ever draws ones and sevens",
+    "chatgpt calls the hero of every story elara, why always her",
+    "i change the seed and still get the same woman with the same smile",
+    "generator stuck on few outputs",
+    "the robot only draws one dog, i want other dogs too"
+  ],
+  "examples": [
+    {
+      "work": "Wasserstein GAN",
+      "kind": "paper",
+      "year": 2017,
+      "how": "Proposes a training method that is meant to reduce this failure."
+    },
+    {
+      "work": "Improved Techniques for Training GANs",
+      "kind": "paper",
+      "year": 2016,
+      "how": "Suggests ways to keep a generator from repeating itself."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2603.18361",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mode collapse - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mode_collapse",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

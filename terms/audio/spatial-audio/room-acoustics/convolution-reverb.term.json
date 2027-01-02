@@ -1,0 +1,38 @@
+{
+  "term": "Convolution reverb",
+  "aka": ["sampling reverb"],
+  "meaning": "Putting a dry voice or instrument into a real cathedral, cave or tin can afterward, with a short recording of how that actual place echoes.",
+  "definition": "Reverb that convolves a signal with an impulse response of a real space or device.",
+  "phrases": [
+    "make my guitar sound like it was recorded in a real cathedral",
+    "use a recorded balloon pop from a tunnel to add its echo",
+    "film dialogue recorded in a studio must match the real stairwell",
+    "re-recorded line has to fit a church scene and i have a clap from that church",
+    "altiverb, you click a photo of a real church and your voice is in it",
+    "i load a short clap file and my flute suddenly plays in a cave",
+    "put recorded room echo on voice",
+    "can i put my singing inside a teapot afterwards, a real teapot"
+  ],
+  "examples": [
+    {
+      "work": "Altiverb",
+      "kind": "software",
+      "year": null,
+      "how": "Plug-in with a library of sampled real spaces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Convolution reverb (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Convolution_reverb",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

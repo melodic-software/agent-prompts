@@ -1,0 +1,62 @@
+{
+  "term": "Random seed",
+  "aka": ["seed", "PRNG seed", "RNG seed"],
+  "meaning": "A number or word that you type in to get exactly the same random world again, or share so that a friend gets the same one.",
+  "definition": "Initial value of a pseudorandom number generator that determines its entire output sequence.",
+  "phrases": [
+    "my friend sent me a code that creates the same world",
+    "I want the same random result again the next time I run it",
+    "where can I find the number that rebuilds my blocky world",
+    "i lost my perfect island and want to start over on the very same one",
+    "the letters in the binding of isaac pause menu that let friends play my run",
+    "when i create a new map there is an empty box for any word or digits",
+    "code that brings back same map",
+    "my kid wants the secret password that makes yesterday's world again"
+  ],
+  "examples": [
+    {
+      "work": "Balatro",
+      "kind": "game",
+      "year": 2024,
+      "how": "Players can enter a code to play a particular run."
+    },
+    {
+      "work": "Spelunky 2",
+      "kind": "game",
+      "year": 2020,
+      "how": "Players can enter a code to play a shared run."
+    },
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "A number entered at world creation decides the landscape."
+    },
+    {
+      "work": "Stable Diffusion",
+      "kind": "software",
+      "year": null,
+      "how": "The same number and settings repeat a picture closely."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Random seed",
+      "url": "https://en.wikipedia.org/wiki/Random_seed",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Loot table - Minecraft Wiki",
+      "url": "https://minecraft.wiki/w/Loot_table",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

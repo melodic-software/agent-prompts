@@ -1,0 +1,38 @@
+{
+  "term": "Line weight",
+  "aka": ["line thickness", "line width"],
+  "meaning": "How thick or thin the strokes of a drawing are, for example bold around a figure and fine for the small details within it.",
+  "definition": "Visual heaviness of a drawn line, chiefly its thickness, constant or varying.",
+  "phrases": [
+    "my drawing looks flat because all strokes are equally thick",
+    "how do I make outlines bold and the details delicate",
+    "comic ink strokes swell and taper around the figures",
+    "which pen size for the outside of the figure and which for the wrinkles",
+    "tintin is inked with the same thickness everywhere, other comics are not",
+    "i press harder and the stroke gets fat, lighter and it gets thin",
+    "thick and thin strokes in drawing",
+    "architects draw walls fat and furniture thin, what is that called in comics"
+  ],
+  "examples": [
+    {
+      "work": "Okami",
+      "kind": "game",
+      "year": 2006,
+      "how": "Brush-like outlines swell and thin around characters and scenery."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cs.princeton.edu",
+      "url": "https://www.cs.princeton.edu/courses/archive/fall00/cs597b/papers/kaplan00.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image tracing - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Image_tracing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

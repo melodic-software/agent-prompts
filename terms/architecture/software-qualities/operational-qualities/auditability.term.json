@@ -1,0 +1,38 @@
+{
+  "term": "Auditability",
+  "aka": [],
+  "meaning": "An independent inspector can check afterwards who did what and when in a system, because it keeps complete records that can be trusted as proof.",
+  "definition": "Degree to which reviewers can independently examine a system's actions and data through complete, protected records.",
+  "phrases": [
+    "someone changed a payment and we cannot prove who did it",
+    "need our system to keep evidence that inspectors can check later",
+    "the bank examiner asked for a record of every access to customer files",
+    "money is gone and somebody edited the log, how do we build it so that can't happen",
+    "wikipedia's history tab shows every edit with name and time, i want that for our system",
+    "i open the record and see the name and time of everybody who touched it",
+    "tamper-proof trail for outside inspectors",
+    "like a bound logbook at the guard's desk, nobody can tear out a page unnoticed"
+  ],
+  "examples": [
+    {
+      "work": "PCI DSS",
+      "kind": "standard",
+      "year": 2004,
+      "how": "Requires logging and monitoring of access to payment card data"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Certificate revocation",
+      "url": "https://en.wikipedia.org/wiki/Certificate_revocation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Auditability (arc42 Quality Model)",
+      "url": "https://quality.arc42.org/qualities/auditability",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

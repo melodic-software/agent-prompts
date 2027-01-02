@@ -1,0 +1,44 @@
+{
+  "term": "Correlation ID",
+  "aka": ["correlation identifier", "X-Correlation-ID"],
+  "meaning": "A unique number that goes along with a request through every system and comes back with the answer, so I can tell which entries or replies belong together.",
+  "definition": "Unique identifier propagated through related requests, replies and logs so they can be matched.",
+  "phrases": [
+    "which reply belongs to which of my requests",
+    "find all log lines of one customer's click across many services",
+    "support asks for a code from the error page to trace it",
+    "an order failed somewhere in eight services and i cannot find its trail",
+    "cloudflare error page shows a ray id that support asks me for",
+    "every log line from my click has the same long random code at the front",
+    "same number through all systems",
+    "the parcel number that every depot scans, but for requests"
+  ],
+  "examples": [
+    {
+      "work": "Enterprise Integration Patterns",
+      "kind": "book",
+      "year": 2003,
+      "how": "Describes matching a reply to the request that caused it"
+    },
+    {
+      "work": "RabbitMQ",
+      "kind": "software",
+      "year": null,
+      "how": "Messages have a property for matching replies to requests"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Correlation IDs - Microsoft Engineering Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/observability/correlation-id/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Correlation Identifier - Enterprise Integration Patterns",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/CorrelationIdentifier.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

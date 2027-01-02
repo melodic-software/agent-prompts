@@ -1,0 +1,38 @@
+{
+  "term": "Sound cone",
+  "aka": ["attenuation cone"],
+  "meaning": "A game loudspeaker is loud when it points at you and quieter once you step aside, set by an inner and an outer angle.",
+  "definition": "Source directivity model with full gain inside an inner angle and reduced gain beyond an outer angle.",
+  "phrases": [
+    "megaphone in my game should be loud only in front of it",
+    "set angles where a sound source is full volume and where it fades",
+    "voice gets quieter when the character turns away from me",
+    "guard talks to the wall but is as loud as if he faced me",
+    "browser panner settings with inner angle, outer angle and outer gain, what do they do",
+    "i walk round the radio in the game and behind it it's nearly silent",
+    "loud only inside front angle",
+    "a torch beam where noise comes out instead of light"
+  ],
+  "examples": [
+    {
+      "work": "Web Audio API",
+      "kind": "standard",
+      "year": 2021,
+      "how": "Its panner has inner angle, outer angle and outer volume."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sound Cones (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/xaudio2/sound-cones",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

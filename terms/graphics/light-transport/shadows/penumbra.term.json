@@ -1,0 +1,44 @@
+{
+  "term": "Penumbra",
+  "aka": [],
+  "meaning": "The soft, half-dark rim around a shadow, where only part of the lamp is hidden; it gets wider the farther the object is from the ground.",
+  "definition": "Partially shadowed region where the light source is only partly occluded.",
+  "phrases": [
+    "blurry edge of a shadow, sharp at the feet but soft at the head",
+    "what is the half-dark border around the full shadow called",
+    "the zone in an eclipse where only part of the sun is covered",
+    "i want the fuzzy rim of my drawn shadow to look right, how wide should it be",
+    "hand puppets on the wall get fuzzy rims when i move my hand toward the lamp",
+    "the shadow of my pencil has a dark core and a gray fringe",
+    "gray fringe around dark shadow",
+    "why does my shadow have a second, lighter shadow around it"
+  ],
+  "examples": [
+    {
+      "work": "Solar eclipse of August 21, 2017",
+      "kind": "event",
+      "year": 2017,
+      "how": "People beside the narrow total path stood in it and saw a partial eclipse."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Umbra, penumbra and antumbra - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Umbra,_penumbra_and_antumbra",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Super Fast Soft Shadows",
+      "url": "https://www.slembcke.net/blog/SuperFastSoftShadows/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Soft shadows in raymarched SDFs, Inigo Quilez",
+      "url": "https://iquilezles.org/articles/rmshadows/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

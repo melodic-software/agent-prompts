@@ -1,0 +1,38 @@
+{
+  "term": "Monocular depth cue",
+  "aka": ["monocular cue"],
+  "meaning": "Even with one eye closed, or in a flat painting, I can tell what is nearer, because near things look bigger, cover others and look less hazy.",
+  "definition": "Depth cue available to one eye, such as occlusion, familiar size, perspective or motion parallax.",
+  "phrases": [
+    "how can I tell distance with one eye closed",
+    "make a flat picture look deep without 3D glasses",
+    "why do distant mountains in a painting look pale and far away",
+    "my landscape drawing looks flat, how do i show what is far",
+    "father ted explaining which cows are small and which are far away",
+    "railway lines get closer together the farther away they are",
+    "distance hints in flat pictures",
+    "one-eyed cat still jumps right onto the shelf, how does it know"
+  ],
+  "examples": [
+    {
+      "work": "Paris Street; Rainy Day (Caillebotte)",
+      "kind": "artwork",
+      "year": 1877,
+      "how": "Large near figures, overlap and converging buildings create depth on flat canvas."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Comfort - Mixed Reality",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/comfort",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Depth perception: monocular cues",
+      "url": "https://en.wikipedia.org/wiki/Monocular_cues",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

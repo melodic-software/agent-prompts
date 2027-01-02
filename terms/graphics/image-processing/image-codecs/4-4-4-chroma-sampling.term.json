@@ -1,0 +1,38 @@
+{
+  "term": "4:4:4 chroma sampling",
+  "aka": ["4:4:4"],
+  "meaning": "Every single pixel keeps its own brightness and its own full color, so thin colored text and edges on a screen stay perfectly crisp.",
+  "definition": "Sampling format that keeps both chroma channels at full luma resolution, without chroma subsampling.",
+  "phrases": [
+    "colored text on my TV used as a monitor looks smeared, want it crisp",
+    "store video so every pixel keeps its own color",
+    "best setting for recording a screen with tiny colored letters",
+    "small red code on dark background is unreadable over remote desktop, colors need to be complete",
+    "lg oled as a pc screen, labelled the input as pc and letters got sharp",
+    "one setting made the pink text on my tv go from fuzzy to razor sharp",
+    "no color reduction, full color video",
+    "every dot gets its own crayon, no sharing with the neighbours"
+  ],
+  "examples": [
+    {
+      "work": "Apple ProRes 4444",
+      "kind": "software",
+      "year": null,
+      "how": "Editing codec that keeps full color detail plus transparency"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chroma subsampling",
+      "url": "https://en.wikipedia.org/wiki/4:4:4",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web video codec guide - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

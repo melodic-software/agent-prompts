@@ -1,0 +1,44 @@
+{
+  "term": "Outlier removal",
+  "aka": [],
+  "meaning": "My 3D scan consists of many dots, and some float alone in the air where nothing was. I want those stray dots deleted before making a surface.",
+  "definition": "Point cloud cleanup deleting points unusually far from their neighbors, probably measurement errors.",
+  "phrases": [
+    "stray dots floating around my 3D scan",
+    "clean up a laser scan before turning it into a surface",
+    "delete scan points that are far from all the others",
+    "birds and dust got measured too and now specks hover above my scanned roof",
+    "cloudcompare tool that throws out the lonely dots",
+    "little dots fly far from the statue and i want them gone",
+    "delete lonely scan points",
+    "throw out measurements far from the rest, as in statistics, but in space"
+  ],
+  "examples": [
+    {
+      "work": "CloudCompare",
+      "kind": "software",
+      "year": null,
+      "how": "Has filters that delete isolated points from scans."
+    },
+    {
+      "work": "Open3D",
+      "kind": "software",
+      "year": null,
+      "how": "Programming library with functions that find isolated scan points."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Open3D: Point cloud outlier removal",
+      "url": "https://www.open3d.org/docs/release/tutorial/geometry/pointcloud_outlier_removal.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PCL: Removing outliers using a StatisticalOutlierRemoval filter",
+      "url": "https://pcl.readthedocs.io/projects/tutorials/en/latest/statistical_outlier.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

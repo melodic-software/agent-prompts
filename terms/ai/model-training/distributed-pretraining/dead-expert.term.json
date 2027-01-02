@@ -1,0 +1,25 @@
+{
+  "term": "Dead expert",
+  "aka": [],
+  "meaning": "Inside an AI made of many specialist parts, one part never gets any work sent to it, so it learns nothing and just takes up space.",
+  "definition": "Mixture-of-experts expert that the router rarely or never selects, so it goes untrained.",
+  "phrases": [
+    "some specialists inside my AI never get picked and stay useless",
+    "get work spread evenly so that no part of the network sits idle",
+    "chart of our AI run shows one part with zero inputs for days",
+    "router in my mixture of experts only uses seven of the eight, one gets nothing",
+    "mixtral has eight experts, what if one of them is never chosen while training",
+    "usage bar for number five stays flat at zero the whole run",
+    "moe router ignores one branch",
+    "employee in the office whose phone never rings but who still gets a desk"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "huggingface.co",
+      "url": "https://huggingface.co/papers/2605.19378.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Eventfd",
+  "aka": ["Event file descriptor"],
+  "meaning": "On Linux, one part of a program wakes another by adding to a tiny counter that can be waited on just like an open file or connection.",
+  "definition": "Linux file descriptor holding a kernel counter, used for event notification between threads or processes.",
+  "phrases": [
+    "wake a sleeping Linux event loop from another thread",
+    "send just a wake-up, without opening a whole pipe for it",
+    "virtual machine and its helper program need to nudge each other",
+    "worker thread is done, how do i poke my sleeping main loop in linux",
+    "how node.js on linux makes its sleeping main loop notice finished background work",
+    "i write the number 1 into it and the waiting other thread gets up",
+    "linux wake up counter, readable",
+    "doorbell between linux threads that counts how often it was pressed"
+  ],
+  "examples": [
+    {
+      "work": "QEMU",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it to exchange notifications between virtual machines and device helpers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "kqueue(2), FreeBSD manual page",
+      "url": "https://man.freebsd.org/cgi/man.cgi?query=kqueue&sektion=2",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "eventfd(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/eventfd.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

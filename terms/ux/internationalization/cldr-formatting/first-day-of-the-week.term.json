@@ -1,0 +1,44 @@
+{
+  "term": "First day of the week",
+  "aka": ["week start day"],
+  "meaning": "Whether the leftmost column of a calendar page is Sunday, Monday or Saturday, which depends on the country.",
+  "definition": "Locale-dependent day that begins the calendar week, such as Monday, Sunday or Saturday.",
+  "phrases": [
+    "calendar begins with Sunday but I want Monday",
+    "date picker columns are shifted for users in Germany",
+    "booked the wrong day because the American calendar has different columns",
+    "i keep planning things on the wrong day because my new planner's rows begin elsewhere",
+    "the google calendar option to begin each row with monday or sunday",
+    "sunday is far left in one calendar and far right in the other",
+    "calendar leftmost column monday or sunday",
+    "the priest says sunday opens it, my boss says sunday closes it, who is right"
+  ],
+  "examples": [
+    {
+      "work": "ISO 8601",
+      "kind": "standard",
+      "year": 1988,
+      "how": "The international date standard begins the week on Monday."
+    },
+    {
+      "work": "Google Calendar",
+      "kind": "software",
+      "year": null,
+      "how": "A setting lets people choose the day that begins the week."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unicode LDML Part 4: Dates",
+      "url": "https://www.unicode.org/reports/tr35/tr35-dates.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "First day of the week",
+      "url": "https://en.wikipedia.org/wiki/First_day_of_the_week",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

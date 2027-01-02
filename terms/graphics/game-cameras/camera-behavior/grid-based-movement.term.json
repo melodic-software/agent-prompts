@@ -1,0 +1,51 @@
+{
+  "term": "Grid-based movement",
+  "aka": ["tile-based movement", "step-based movement", "Step movement", "grid movement"],
+  "meaning": "Characters can only go from one square to the next and never stop in between, like pieces on a chessboard.",
+  "definition": "Movement constrained to a grid, with units always traveling in whole tiles.",
+  "phrases": [
+    "my hero always jumps a whole square and can't stop halfway",
+    "I want characters to walk in fixed squares like chess pieces",
+    "old dungeon game where you turn in quarter turns, like Legend of Grimrock",
+    "my character stops between two spots and the puzzle breaks, want clean steps",
+    "old pokemon on the game boy, always a whole step, never half",
+    "i press right and he goes exactly one box to the right",
+    "walk one square at a time",
+    "like hopscotch, you are always in a box and never on the line"
+  ],
+  "examples": [
+    {
+      "work": "Fire Emblem: Three Houses",
+      "kind": "game",
+      "year": 2019,
+      "how": "Units move from square to square on the battle map."
+    },
+    {
+      "work": "Legend of Grimrock",
+      "kind": "game",
+      "year": 2012,
+      "how": "The party steps through the dungeon one square at a time."
+    },
+    {
+      "work": "Dungeon Master",
+      "kind": "game",
+      "year": 1987,
+      "how": "You walk square by square and turn in quarter turns."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fire Emblem Awakening",
+      "url": "https://en.wikipedia.org/wiki/Fire_Emblem_Awakening",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.wikipedia.com/wiki/Roguelike",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

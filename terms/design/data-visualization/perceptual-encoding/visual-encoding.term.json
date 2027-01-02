@@ -1,0 +1,44 @@
+{
+  "term": "Visual encoding",
+  "aka": ["encoding"],
+  "meaning": "Deciding which piece of data is shown by what in a chart, for example income by position, population by size and continent by color.",
+  "definition": "Mapping of data variables to graphical marks and their visual channels.",
+  "phrases": [
+    "which column of my table should become color and which size",
+    "rules for turning numbers into shapes and colors",
+    "chart tool where I drag fields onto color, size and position",
+    "i have price, country and age, who gets the height, who gets the color",
+    "cartoon faces where the smile stands for one number and the eyes for another",
+    "i say age goes along the bottom and boys are blue, then the computer draws it",
+    "which number becomes which look",
+    "i translate languages, here a table becomes a picture, what stands for what"
+  ],
+  "examples": [
+    {
+      "work": "Tableau",
+      "kind": "software",
+      "year": null,
+      "how": "Users drag data fields onto color, size, label and position."
+    },
+    {
+      "work": "Vega-Lite",
+      "kind": "software",
+      "year": null,
+      "how": "Each chart description states which field sets which property."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Encoding - Vega-Lite documentation",
+      "url": "https://vega.github.io/vega-lite/docs/encoding.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Animated Transitions in Statistical Data Graphics (Heer and Robertson, 2007)",
+      "url": "https://vis.stanford.edu/files/2007-AnimatedTransitions-InfoVis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

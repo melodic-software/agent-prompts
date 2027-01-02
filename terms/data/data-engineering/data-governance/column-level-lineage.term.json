@@ -1,0 +1,50 @@
+{
+  "term": "Column-level lineage",
+  "aka": ["Field-level lineage"],
+  "meaning": "For one single number field in a report, seeing exactly which fields in which earlier tables it was calculated from, and where it goes next.",
+  "definition": "Data lineage at column granularity, tracing each column's upstream sources and downstream dependents.",
+  "phrases": [
+    "which source fields feed this one revenue figure",
+    "what breaks downstream if I rename this one field",
+    "trace where a customer's email address ends up across all tables",
+    "boss asks which original columns the profit margin is computed from",
+    "in dbt explorer i clicked a single column and its path through all the models lit up",
+    "i see lines from one little box inside a table to one little box inside another",
+    "trace one field through all tables",
+    "where does this one ingredient come from, not the whole dish, in our chain of spreadsheets"
+  ],
+  "examples": [
+    {
+      "work": "Databricks Unity Catalog",
+      "kind": "software",
+      "year": null,
+      "how": "It records which columns feed which other columns."
+    },
+    {
+      "work": "dbt",
+      "kind": "software",
+      "year": null,
+      "how": "Its catalog can show how single columns flow through models."
+    },
+    {
+      "work": "OpenLineage",
+      "kind": "software",
+      "year": null,
+      "how": "A part of the specification describes the input fields of each output field."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Column-level lineage, dbt documentation",
+      "url": "https://docs.getdbt.com/docs/explore/column-level-lineage",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Column Level Lineage Dataset Facet, OpenLineage",
+      "url": "https://openlineage.io/docs/spec/facets/dataset-facets/column_lineage_facet/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

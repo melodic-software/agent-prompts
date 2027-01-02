@@ -1,0 +1,44 @@
+{
+  "term": "Empty state",
+  "aka": ["zero state", "Blank slate", "Zero-data state"],
+  "meaning": "A screen that has nothing to list yet, and uses the space to say why and what to do next instead of staying blank.",
+  "definition": "Screen or region with no content to display, usually explaining why and what's next.",
+  "phrases": [
+    "what to show when there is nothing in the list",
+    "blank page should tell people what to do next",
+    "friendly picture and message when the inbox has no mail",
+    "my app shows just a white screen when someone has no orders",
+    "spotify playlist without songs that says let's find something for your playlist",
+    "there's nothing here yet, just a little drawing and a sentence",
+    "blank list helpful message",
+    "a shop window with no goods in it, what sign do you hang up"
+  ],
+  "examples": [
+    {
+      "work": "Dropbox",
+      "kind": "website",
+      "year": null,
+      "how": "Folders without files invite people to add some."
+    },
+    {
+      "work": "Gmail",
+      "kind": "website",
+      "year": null,
+      "how": "Inbox tabs without mail show a short message instead of a blank area."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Empty states (Carbon Design System)",
+      "url": "https://carbondesignsystem.com/patterns/empty-states-pattern/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designing Empty States in Complex Applications (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/empty-state-interface-design/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

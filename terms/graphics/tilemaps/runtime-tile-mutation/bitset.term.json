@@ -1,0 +1,50 @@
+{
+  "term": "Bitset",
+  "aka": ["bit array", "bit vector"],
+  "meaning": "A long row of yes-or-no marks packed as tightly as possible, so that the computer can store and compare dozens of them in a single step.",
+  "definition": "Data structure packing Boolean values at one bit each into machine words.",
+  "phrases": [
+    "store millions of true or false values in very little memory",
+    "quickly check which map squares are solid without a big table",
+    "chess program keeps all pawns on the board in one 64-digit binary number",
+    "a hundred million yes no answers don't fit in my ram as normal booleans",
+    "c++ vector of bool squeezes eight flags into one byte, how does that work",
+    "long line of zeros and ones, position 17 tells me if user 17 is online",
+    "compact true false flags storage",
+    "a row of light switches, one per pupil, on means here, squashed into a computer"
+  ],
+  "examples": [
+    {
+      "work": "Redis",
+      "kind": "software",
+      "year": null,
+      "how": "Offers commands that set and count single bits in a string."
+    },
+    {
+      "work": "Stockfish",
+      "kind": "software",
+      "year": null,
+      "how": "Represents sets of chess squares as 64-bit numbers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Decoding billions of integers per second through vectorization",
+      "url": "https://arxiv.org/pdf/1209.2137",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bit array",
+      "url": "https://en.wikipedia.org/wiki/Bit_array",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

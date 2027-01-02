@@ -1,0 +1,44 @@
+{
+  "term": "Fractional delay",
+  "aka": ["fractional delay interpolation", "fractional delay filter"],
+  "meaning": "Holding sound back by an amount that falls between two stored values, so that sweeps glide smoothly and simulated strings play in tune.",
+  "definition": "Delay of a non-integer number of samples, realized by interpolating between samples.",
+  "phrases": [
+    "My simulated string is slightly out of tune on high notes",
+    "Read stored sound at a position between two samples without crackles",
+    "Echo time jumps in audible steps when I slowly turn the knob",
+    "my wobble effect sounds grainy because the reading spot snaps to whole samples",
+    "a roland space echo bends smoothly when i turn the knob, my code jumps in steps",
+    "i need the value at position 100.37 but my array only has 100 and 101",
+    "read between two stored samples",
+    "the sound should wait three and a half ticks, not three and not four"
+  ],
+  "examples": [
+    {
+      "work": "Splitting the Unit Delay",
+      "kind": "paper",
+      "year": 1996,
+      "how": "Overview article of filter designs for delays between samples."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interpolated delay lines and fractional delay filter design",
+      "url": "https://ccrma.stanford.edu/~jos/Interpolation/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Karplus-Strong string synthesis",
+      "url": "https://en.wikipedia.org/wiki/Karplus-Strong_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

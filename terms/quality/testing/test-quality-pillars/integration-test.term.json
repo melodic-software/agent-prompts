@@ -1,0 +1,44 @@
+{
+  "term": "Integration test",
+  "aka": ["integration testing"],
+  "meaning": "Each piece works alone, so now check that a few of them, such as the code and its real database, also work when connected.",
+  "definition": "Test of the interactions between components or with external dependencies such as a database.",
+  "phrases": [
+    "every part passes alone but together they break",
+    "check that my code really saves to and reads from the database",
+    "the shop and the payment service each work, but the order never arrives",
+    "my functions are fine but the sql goes wrong once it hits real tables",
+    "that gif where each drawer opens fine but together they jam",
+    "i start the code with its database and look if they talk properly",
+    "several modules connected together test",
+    "everyone in the band plays well alone, does the code sound right together"
+  ],
+  "examples": [
+    {
+      "work": "Unit Testing Principles, Practices, and Patterns",
+      "kind": "book",
+      "year": 2020,
+      "how": "Devotes a part to testing code together with its database and other systems."
+    },
+    {
+      "work": "Testcontainers",
+      "kind": "software",
+      "year": null,
+      "how": "Starts real databases and message brokers in containers for such tests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Integration testing (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Integration_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Practical Test Pyramid",
+      "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

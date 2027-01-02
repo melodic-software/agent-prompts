@@ -1,0 +1,63 @@
+{
+  "term": "Voxel terrain",
+  "aka": ["Volumetric terrain"],
+  "meaning": "Ground stored as a 3D grid of small cells rather than one height per spot, so it can have caves and overhangs and be dug into anywhere.",
+  "definition": "Terrain stored as a 3D voxel grid of solid and empty space, permitting caves and overhangs.",
+  "phrases": [
+    "I can dig a tunnel anywhere and the hole stays",
+    "landscape with caves and overhangs that players can dig up",
+    "ground that deforms with a tool as in Astroneer",
+    "my landscape can only go up and down, i can't make a real cave in it",
+    "deep rock galactic, where the dwarves can drill through everything",
+    "i point the shovel at the hill and a round hole stays exactly there",
+    "diggable ground with caves",
+    "like a mountain built from sugar cubes, you can take out any cube"
+  ],
+  "examples": [
+    {
+      "work": "Astroneer",
+      "kind": "game",
+      "year": 2016,
+      "how": "Players dig up and reshape the ground with a tool."
+    },
+    {
+      "work": "No Man's Sky",
+      "kind": "game",
+      "year": 2016,
+      "how": "Planets have caves, and players can dig into the ground."
+    },
+    {
+      "work": "7 Days to Die",
+      "kind": "game",
+      "year": 2013,
+      "how": "Players can dig into the ground almost anywhere."
+    },
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "The land is a grid of blocks that can be removed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/en/blog/video-game-terrain-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2311.10129v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Voxel",
+      "url": "https://en.wikipedia.org/wiki/Voxel",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

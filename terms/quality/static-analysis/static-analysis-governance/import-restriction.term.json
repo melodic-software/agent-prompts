@@ -1,0 +1,44 @@
+{
+  "term": "Import restriction",
+  "aka": ["Import boundary rule", "Module boundary rule"],
+  "meaning": "An automatic check that forbids certain parts of a codebase from using certain other parts, for example the screen code from reaching straight into the database code.",
+  "definition": "Lint rule that forbids chosen imports between modules.",
+  "phrases": [
+    "stop the screen code from using the database code directly",
+    "fail the build when one team's folder uses another's private files",
+    "error saying I may not use this package from this folder",
+    "juniors keep pulling sql stuff into button components and i want that blocked automatically",
+    "eslint rule that tells us to stop pulling in moment and take another library",
+    "red line under the top of my file saying this module is off limits here",
+    "forbid dependencies between code folders",
+    "house plan where the kitchen must never open straight into the bathroom, but for code"
+  ],
+  "examples": [
+    {
+      "work": "ArchUnit",
+      "kind": "software",
+      "year": null,
+      "how": "Tests check which Java packages may use each other."
+    },
+    {
+      "work": "ESLint",
+      "kind": "software",
+      "year": null,
+      "how": "A built-in rule forbids chosen imports."
+    },
+    {
+      "work": "Nx",
+      "kind": "software",
+      "year": null,
+      "how": "A lint rule controls which projects may use each other."
+    }
+  ],
+  "sources": [
+    {
+      "title": "pkg.go.dev",
+      "url": "https://pkg.go.dev/github.com/DataDog/rshell/analysis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

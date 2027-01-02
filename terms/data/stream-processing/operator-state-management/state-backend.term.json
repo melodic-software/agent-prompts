@@ -1,0 +1,50 @@
+{
+  "term": "State backend",
+  "aka": [],
+  "meaning": "A setting decides where a nonstop data job keeps what it remembers while running: in fast main memory, or on local disk when it grows too large.",
+  "definition": "Pluggable component that determines how and where a stream processor stores operator state.",
+  "phrases": [
+    "my live data job runs out of memory from all its counters",
+    "choose between memory and disk for a job's running totals",
+    "RocksDB option in a Flink job configuration",
+    "where does flink actually put all the counters, and can i change that",
+    "hashmap or rocksdb in the flink config, what is this choice about",
+    "i changed one line in the settings and the job's memory moved from ram to disk",
+    "choose storage for streaming job memory",
+    "should the cook keep the orders in his head or on paper slips, who sets that"
+  ],
+  "examples": [
+    {
+      "work": "State Management in Apache Flink",
+      "kind": "paper",
+      "year": 2017,
+      "how": "Describes exchangeable storage for state, in memory or on disk."
+    },
+    {
+      "work": "Apache Flink",
+      "kind": "software",
+      "year": null,
+      "how": "Users choose between a memory-based and a RocksDB-based one."
+    }
+  ],
+  "sources": [
+    {
+      "title": "State Backends (Apache Flink)",
+      "url": "https://nightlies.apache.org/flink/flink-docs-release-1.20/docs/ops/state/state_backends/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "State Management in Apache Flink (VLDB 2017)",
+      "url": "https://www.vldb.org/pvldb/vol10/p1718-carbone.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

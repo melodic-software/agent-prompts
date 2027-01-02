@@ -1,0 +1,57 @@
+{
+  "term": "Emergent narrative",
+  "aka": ["emergent storytelling", "emergent story"],
+  "meaning": "Nobody wrote it: the characters and rules of the game collided by chance, and out came a tale you want to tell your friends.",
+  "definition": "Narrative that arises during play from systems, characters and player actions rather than authored script.",
+  "phrases": [
+    "my colonist went mad and burned the base, and nobody scripted it",
+    "game that creates its own stories from simulated people, like RimWorld",
+    "want surprising events to arise from the rules instead of written scenes",
+    "i can't write enough scenes, could the simulation itself come up with drama",
+    "the sims, when my cook burned down the kitchen and the maid married the widower",
+    "my horse kicked the guard, he hit a farmer, now the whole town is fighting",
+    "unplanned stories from game rules",
+    "the best dramas on my playground have no author, i want a game like that"
+  ],
+  "examples": [
+    {
+      "work": "RimWorld",
+      "kind": "game",
+      "year": 2013,
+      "how": "Colonists' moods, needs and disasters collide into unplanned dramas"
+    },
+    {
+      "work": "Crusader Kings II",
+      "kind": "game",
+      "year": 2012,
+      "how": "Ambitious relatives and vassals create dynastic dramas"
+    },
+    {
+      "work": "Dwarf Fortress",
+      "kind": "game",
+      "year": 2006,
+      "how": "A detailed simulation produces disasters that players retell as stories"
+    },
+    {
+      "work": "The Sims",
+      "kind": "game",
+      "year": 2000,
+      "how": "Simulated people's needs and relationships produce household dramas"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Emergent gameplay",
+      "url": "https://en.wikipedia.org/wiki/Emergent_gameplay",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/game-platforms/storytelling-in-games-and-interactive-media-chapter-2-setting-and-tools",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

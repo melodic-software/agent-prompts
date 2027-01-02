@@ -1,0 +1,50 @@
+{
+  "term": "Reward model",
+  "aka": ["RM", "preference model"],
+  "meaning": "An automatic judge that has learned from people's choices which answer they would like better, and gives every new answer of an AI a score.",
+  "definition": "Model trained, usually on human preference comparisons, to score outputs and supply a training reward.",
+  "phrases": [
+    "people cannot rate millions of chatbot answers by hand",
+    "automatic judge that predicts which reply people would like more",
+    "give each generated picture a score for how much people like it",
+    "i need a stand-in for human raters that works all night",
+    "the part of instructgpt that was trained on rankings from labelers",
+    "i put in a question and a reply and only get back 3.7",
+    "scorer trained on human comparisons",
+    "robot juror in a talent show who knows what the audience claps for"
+  ],
+  "examples": [
+    {
+      "work": "Learning to summarize from human feedback",
+      "kind": "paper",
+      "year": 2020,
+      "how": "Learns from human comparisons which summaries are better."
+    },
+    {
+      "work": "Deep reinforcement learning from human preferences",
+      "kind": "paper",
+      "year": 2017,
+      "how": "Learns a reward from people's choices between short clips."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scaling Laws for Reward Model Overoptimization",
+      "url": "https://arxiv.org/abs/2210.10760",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reinforcement learning from human feedback",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reward Models - RLHF Book",
+      "url": "https://rlhfbook.com/c/05-reward-models",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

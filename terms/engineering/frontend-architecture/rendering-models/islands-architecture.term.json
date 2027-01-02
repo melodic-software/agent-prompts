@@ -1,0 +1,50 @@
+{
+  "term": "Islands architecture",
+  "aka": ["component islands"],
+  "meaning": "A mostly fixed web page contains a few separate live areas, such as a carousel or cart, and only those areas load and run code.",
+  "definition": "Rendering architecture of static HTML with independently hydrated interactive components, called islands.",
+  "phrases": [
+    "my blog loads tons of script just for one image slider",
+    "mostly static page with only a few interactive widgets",
+    "how does Astro send so little script to the browser",
+    "recipe site is all text, only the rating stars and the basket need scripts",
+    "deno's fresh framework keeps its few live widgets in a folder of their own",
+    "page is plain html, but the little calculator in the middle moves and has its own script",
+    "static html with separate live widgets",
+    "like a printed newspaper with a few tiny tv screens glued in"
+  ],
+  "examples": [
+    {
+      "work": "Astro",
+      "kind": "software",
+      "year": null,
+      "how": "Sends static HTML and adds script only for marked components."
+    },
+    {
+      "work": "Fresh",
+      "kind": "software",
+      "year": null,
+      "how": "Sends script to the browser only for marked components."
+    },
+    {
+      "work": "The Guardian",
+      "kind": "website",
+      "year": null,
+      "how": "Renders articles on the server with separate interactive regions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Astro: Islands architecture",
+      "url": "https://docs.astro.build/en/concepts/islands/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Partial Hydration, Gatsby",
+      "url": "https://www.gatsbyjs.com/docs/conceptual/partial-hydration/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

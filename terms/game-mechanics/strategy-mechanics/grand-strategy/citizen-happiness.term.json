@@ -1,0 +1,51 @@
+{
+  "term": "Citizen happiness",
+  "aka": ["Happiness system", "Population happiness", "happiness"],
+  "meaning": "A mood score for the people in your town or empire: meet their needs and they work well; neglect them and they strike, leave or revolt.",
+  "definition": "Rating of population contentment that affects productivity, growth and rebellion risk.",
+  "phrases": [
+    "my people are angry and stopped working, how do I fix it",
+    "score that shows whether residents like living in my town",
+    "Tropico residents upset about housing and food",
+    "people are moving out of my city and i don't know what they're missing",
+    "anno 1800, where the farmers cheer when i give them schnapps",
+    "the yellow smiley over the town turned into a red frown after i closed the pub",
+    "residents mood needs strike game",
+    "tired, unpaid workers walk out on a boss, do city games have that as well"
+  ],
+  "examples": [
+    {
+      "work": "Anno 1800",
+      "kind": "game",
+      "year": 2019,
+      "how": "Residents' mood depends on goods, services and working conditions."
+    },
+    {
+      "work": "Tropico 6",
+      "kind": "game",
+      "year": 2019,
+      "how": "Residents judge food, housing, work and other needs."
+    },
+    {
+      "work": "Civilization V",
+      "kind": "game",
+      "year": 2010,
+      "how": "An empire-wide score falls as cities and population grow."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Civilization (series)",
+      "url": "https://en.wikipedia.org/wiki/Civilization_(series)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Old World Reference",
+      "url": "https://alcaras.github.io/owreference/concepts",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

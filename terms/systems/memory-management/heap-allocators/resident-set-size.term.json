@@ -1,0 +1,50 @@
+{
+  "term": "Resident set size",
+  "aka": ["RSS"],
+  "meaning": "How much of a program's memory actually sits in the computer's physical memory chips right now, leaving out parts that are only promised or moved to disk.",
+  "definition": "Portion of a process's memory currently in physical RAM, shared pages included.",
+  "phrases": [
+    "task list shows two memory numbers, which one is really in use",
+    "find out how much real memory my program takes up now",
+    "the RES column in top keeps growing for my server",
+    "virtual number says 20 gb for my app, how much ram does it truly occupy",
+    "sixth column in ps aux for chrome, what part of its memory is that",
+    "my program asked for 10 gb but only 200 mb shows up in the chips",
+    "ram actually occupied by program now",
+    "farmer: not the land i leased but the field i stand on, for ram"
+  ],
+  "examples": [
+    {
+      "work": "htop",
+      "kind": "software",
+      "year": null,
+      "how": "Lists it beside the much larger virtual size."
+    },
+    {
+      "work": "top",
+      "kind": "software",
+      "year": null,
+      "how": "Shows it for each process in the column RES."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The /proc Filesystem - The Linux Kernel documentation",
+      "url": "https://docs.kernel.org/filesystems/proc.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resident set size (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Resident_set_size",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "madvise(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/madvise.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Clock drift",
+  "aka": [],
+  "meaning": "A computer's time slowly runs away from the true time, because its timekeeper ticks slightly too fast or too slow, so the error grows every day.",
+  "definition": "Gradual divergence of a clock from a reference because its oscillator runs at an inaccurate rate.",
+  "phrases": [
+    "server time is a few seconds more wrong every week",
+    "audio and video slowly slide apart during a long recording",
+    "why two identical devices disagree about the time after a month",
+    "my raspberry pi without internet is minutes off after a few weeks",
+    "in 2018 the oven clocks across europe slowly fell six minutes behind",
+    "i set it exactly on monday and by friday it was off again",
+    "computer time slowly gets wrong",
+    "grandfather's pocket watch loses a minute a day, do servers do that too"
+  ],
+  "examples": [
+    {
+      "work": "Spanner: Google's Globally-Distributed Database",
+      "kind": "paper",
+      "year": 2012,
+      "how": "Counts assumed drift between synchronizations in its time uncertainty."
+    },
+    {
+      "work": "Network Time Protocol Version 4",
+      "kind": "standard",
+      "year": 2010,
+      "how": "Estimates and corrects the frequency error of the local clock."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distributed Locks with Redis",
+      "url": "https://redis.io/docs/latest/develop/clients/patterns/distributed-locks/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Clock drift (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Clock_drift",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

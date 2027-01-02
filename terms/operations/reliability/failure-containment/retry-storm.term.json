@@ -1,0 +1,50 @@
+{
+  "term": "Retry storm",
+  "aka": [],
+  "meaning": "A server stumbles, all its callers ask again at once and again, and this flood of repeated requests keeps it from recovering.",
+  "definition": "Surge of client retries that amplifies load on a struggling service and worsens its failure.",
+  "phrases": [
+    "server cannot recover because every client keeps trying again",
+    "traffic tripled right after the first errors appeared",
+    "game servers stay down because all the apps keep reconnecting",
+    "after a five second glitch our own apps knocked the service over once more",
+    "pokemon go launch, all the phones asked the struggling server over and over",
+    "graph shows a few errors, then a wall of calls from the same clients",
+    "flood of second attempts after error",
+    "everyone redials when the radio hotline is busy, so nobody ever gets through"
+  ],
+  "examples": [
+    {
+      "work": "Pokémon GO",
+      "kind": "game",
+      "year": 2016,
+      "how": "At launch, client retries added traffic spikes to already overloaded servers."
+    },
+    {
+      "work": "Site Reliability Engineering",
+      "kind": "book",
+      "year": 2016,
+      "how": "Explains how retries can turn a small overload into an outage."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Retry Storm antipattern (Microsoft Azure Architecture Center)",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/antipatterns/retry-storm/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Principles of Chaos Engineering",
+      "url": "https://principlesofchaos.org/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "concurrency-limits (Netflix)",
+      "url": "https://github.com/Netflix/concurrency-limits",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

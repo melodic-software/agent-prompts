@@ -1,0 +1,44 @@
+{
+  "term": "Verbosity bias",
+  "aka": ["length bias"],
+  "meaning": "When whoever marks the answers, often an AI, prefers the longer one even though the extra words add nothing.",
+  "definition": "LLM judge or rater bias favoring longer outputs regardless of quality.",
+  "phrases": [
+    "longer answers always win even when they say nothing more",
+    "stop the AI scorer from rewarding padding",
+    "my short correct answer lost to a rambling one",
+    "the bot with the most blah blah gets the best marks, how do i stop that",
+    "like school essays where whoever filled more pages got the better grade",
+    "i added three empty sentences and the score went up",
+    "scorer rewards long answers unfairly",
+    "the cake contest judge always picks the biggest cake, not the tastiest"
+  ],
+  "examples": [
+    {
+      "work": "Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Corrects model rankings for the advantage of longer answers."
+    },
+    {
+      "work": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Tests whether padded answers fool model judges."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+      "url": "https://ar5iv.labs.arxiv.org/html/2306.05685",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM-as-a-Judge (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/LLM-as-a-Judge",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

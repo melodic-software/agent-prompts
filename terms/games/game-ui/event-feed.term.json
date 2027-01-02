@@ -1,0 +1,33 @@
+{
+  "term": "Event feed",
+  "aka": ["Event log"],
+  "meaning": "Short lines of text keep appearing at the edge of the screen and tell me everything that just happened: who joined, what was found, what was finished.",
+  "definition": "Scrolling HUD list of short messages reporting recent in-game events.",
+  "phrases": [
+    "scrolling messages in the corner saying what just happened in the match",
+    "tell all players about pickups, joins and captures without stopping play",
+    "running list of happenings like the messages in Dwarf Fortress",
+    "i missed that my friend finished the bridge and somebody left, show it somewhere",
+    "those lines in minecraft that say a friend joined or earned an advancement",
+    "little sentences pop up one under another at the side and then fade",
+    "match activity messages side of screen",
+    "a news ticker, but for what goes on in our multiplayer round"
+  ],
+  "examples": [
+    {
+      "work": "Dwarf Fortress",
+      "kind": "game",
+      "year": 2006,
+      "how": "Announcements report what happens in the fortress, and can be read again later."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Supported on",
+      "url": "https://developers.snap.com/games/connected-framework/event-feed",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

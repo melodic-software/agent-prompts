@@ -1,0 +1,44 @@
+{
+  "term": "OPFS",
+  "aka": ["Origin private file system"],
+  "meaning": "A website gets its own hidden folder on your device, where it can quickly read and change large files that you never see in your file manager.",
+  "definition": "Per-origin file system, invisible to the user and optimized for fast in-place access.",
+  "phrases": [
+    "web app stores gigabytes but I find no files on my disk",
+    "give my web app fast private files without asking the user",
+    "run a real database file inside the browser",
+    "saving after each key press takes too long, my browser editor needs quick file writes",
+    "photoshop in the browser works with huge files, where does it put them",
+    "i ask navigator.storage for a folder and make files there without any permission question",
+    "hidden folder for web app files",
+    "secret compartment in my computer where only that one website can put its papers"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop on the web",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it as fast working storage for large image files."
+    },
+    {
+      "work": "SQLite Wasm",
+      "kind": "software",
+      "year": null,
+      "how": "Can keep its database files in this private storage."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The origin private file system",
+      "url": "https://web.dev/articles/origin-private-file-system",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Origin private file system - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/File_System_API/Origin_private_file_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

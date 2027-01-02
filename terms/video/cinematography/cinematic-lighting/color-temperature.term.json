@@ -1,0 +1,50 @@
+{
+  "term": "Color temperature",
+  "aka": [],
+  "meaning": "How warm or cool white light looks, given as a number: candles and old bulbs glow orange at a low number, an overcast sky looks bluish at a high one.",
+  "definition": "Temperature in kelvin of the blackbody radiator whose light matches a source's hue.",
+  "phrases": [
+    "number on a light bulb box that says if it is cozy or bluish",
+    "indoor photos turn out orange and I want white to look white",
+    "setting that makes my phone screen more yellow in the evening",
+    "bought two bulbs, one makes the kitchen feel like a hospital, what number to check",
+    "ikea bulb says 2700k and the other 4000k, which one is cosy",
+    "snow in my photos is blue, dinner photos are orange",
+    "warm or cold light number kelvin",
+    "blacksmith, iron glows red, then yellow, then white, is that the same scale as lamps"
+  ],
+  "examples": [
+    {
+      "work": "f.lux",
+      "kind": "software",
+      "year": null,
+      "how": "Makes the screen warmer in the evening."
+    },
+    {
+      "work": "Philips Hue",
+      "kind": "device",
+      "year": null,
+      "how": "Lamps that can change from warm to cool white."
+    }
+  ],
+  "sources": [
+    {
+      "title": "google.github.io",
+      "url": "https://google.github.io/filament/main/filament.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color temperature",
+      "url": "https://en.wikipedia.org/wiki/Color_temperature",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

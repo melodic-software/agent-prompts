@@ -1,0 +1,50 @@
+{
+  "term": "Deployment pipeline",
+  "aka": ["delivery pipeline", "CD pipeline"],
+  "meaning": "Each code change should travel by itself through a fixed series of stations, from compiling through ever tougher tests to the live system, and we can see where it stopped.",
+  "definition": "Automated sequence of stages taking every change from version control to production.",
+  "phrases": [
+    "automatic path from saved code to the live system with tests between",
+    "we copy files to the server by hand and always forget a step",
+    "red cross at the third stage, so my change did not go live",
+    "want one road from my computer to the website, with checks along the way",
+    "row of green circles with lines between them in gitlab",
+    "i push code and see boxes turn green one after another: build, test, live",
+    "build test publish stages automatic",
+    "assembly line in a car factory, what do people who make programs have"
+  ],
+  "examples": [
+    {
+      "work": "Continuous Delivery",
+      "kind": "book",
+      "year": 2010,
+      "how": "Makes this automated path the central pattern of the book."
+    },
+    {
+      "work": "GitLab CI/CD",
+      "kind": "software",
+      "year": null,
+      "how": "Shows each change as a row of stages with pass or fail."
+    },
+    {
+      "work": "Jenkins",
+      "kind": "software",
+      "year": null,
+      "how": "Runs build, test and deploy stages defined in a file."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Continuous delivery",
+      "url": "https://en.wikipedia.org/wiki/Continuous_delivery",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Martin Fowler: Deployment Pipeline",
+      "url": "https://martinfowler.com/bliki/DeploymentPipeline.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

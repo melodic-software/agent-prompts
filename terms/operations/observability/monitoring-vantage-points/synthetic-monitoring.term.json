@@ -1,0 +1,55 @@
+{
+  "term": "Synthetic monitoring",
+  "aka": [
+    "Synthetic testing",
+    "synthetics",
+    "active monitoring",
+    "synthetic transaction monitoring"
+  ],
+  "meaning": "A robot visitor tries the website every few minutes, for example logs in and buys something, so that a failure is noticed even when no real person is there.",
+  "definition": "Monitoring that runs scripted, simulated user transactions on a schedule, often from several locations.",
+  "phrases": [
+    "script that logs into our site every five minutes",
+    "find out the shop is broken before customers do",
+    "uptime checks from several cities around the world",
+    "nobody shops at 4 am, so a broken checkout goes unseen until breakfast",
+    "pingdom clicks through my login and basket with a fake user every few minutes",
+    "a browser without a person opens my page, types a test name and buys socks",
+    "scripted fake user checks website regularly",
+    "mystery shopper robot that visits our web store around the clock"
+  ],
+  "examples": [
+    {
+      "work": "Datadog",
+      "kind": "software",
+      "year": null,
+      "how": "Runs scripted browser and API tests on a schedule."
+    },
+    {
+      "work": "Grafana",
+      "kind": "software",
+      "year": null,
+      "how": "Grafana Cloud offers checks that run from several places."
+    },
+    {
+      "work": "Pingdom",
+      "kind": "software",
+      "year": null,
+      "how": "Checks at intervals whether websites can be reached."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Synthetic monitoring | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Synthetic_monitoring",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RUM vs. synthetic monitoring - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Rum-vs-Synthetic",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

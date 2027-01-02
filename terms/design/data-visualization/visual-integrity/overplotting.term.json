@@ -1,0 +1,38 @@
+{
+  "term": "Overplotting",
+  "aka": [],
+  "meaning": "So many dots lie on top of each other that the chart turns into one solid blob, and I cannot tell whether ten or ten thousand are there.",
+  "definition": "Occlusion of graphical marks by one another, hiding the data's quantity and distribution.",
+  "phrases": [
+    "my chart with thousands of dots is just one dark blob",
+    "how to see how many dots are hidden under each other",
+    "dots with rounded values all land on the same few spots",
+    "i can't tell if there are few or many customers in that black patch",
+    "Flightradar24 zoomed out, where europe is one yellow heap of planes",
+    "i added more points and now it's only a black stain",
+    "too many points covering each other",
+    "spilled pepper, so much on one spot that nobody can count the grains"
+  ],
+  "examples": [
+    {
+      "work": "Fundamentals of Data Visualization",
+      "kind": "book",
+      "year": 2019,
+      "how": "Claus Wilke gives overlapping points a chapter of their own."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Handling overlapping points, Fundamentals of Data Visualization",
+      "url": "https://clauswilke.com/dataviz/overlapping-points.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Overplotting, From Data to Viz",
+      "url": "https://www.data-to-viz.com/caveat/overplotting.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

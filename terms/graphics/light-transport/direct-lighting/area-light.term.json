@@ -1,0 +1,38 @@
+{
+  "term": "Area light",
+  "aka": [],
+  "meaning": "A lamp with real size, like a glowing panel or window, that gives shadows with soft edges and wide, shaped highlights, where a tiny dot-like lamp gives hard ones.",
+  "definition": "Light source emitting from a surface of finite size, producing soft shadows and shaped highlights.",
+  "phrases": [
+    "make shadows soft like light from a big window",
+    "3D light shaped like a rectangle or softbox",
+    "shadows from my lamp are razor sharp and look fake",
+    "my portrait looks harsh, i need a wide glowing surface instead of one dot",
+    "ring lamp youtubers use, you see it in their eyes and faces look soft",
+    "the bigger i make the glowing plate, the blurrier the shade gets",
+    "wide flat lamp gentle shade",
+    "big flat dentist lamp that hardly throws a shade, i want it in 3d"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Offers lamps in the form of squares, rectangles, disks and ellipses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Light Objects, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/render/lights/light_object.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Area Lights, Physically Based Rendering",
+      "url": "https://pbr-book.org/4ed/Light_Sources/Area_Lights",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

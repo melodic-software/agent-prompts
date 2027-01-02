@@ -1,0 +1,38 @@
+{
+  "term": "Resource version",
+  "aka": ["resourceVersion"],
+  "meaning": "A marker on every stored item that changes with each edit, so that if two people edit the same item, the second save based on an old copy is refused.",
+  "definition": "Per-object version string for optimistic concurrency control and resuming watches.",
+  "phrases": [
+    "Saving fails with a message that the object has been modified meanwhile",
+    "Keep two programs from silently overwriting each other's changes",
+    "Continue following changes from exactly the point where I stopped listening",
+    "two controllers edit the same deployment and one of them gets a 409 conflict",
+    "number in the metadata of a kubernetes object that is different after each save",
+    "i fetched the yaml, a colleague changed it, and now my update is turned down",
+    "optimistic locking number in metadata",
+    "if the stamp on your form is older than the one on ours, fetch a fresh form"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Every API object carries this value in its metadata."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kubernetes API Concepts",
+      "url": "https://kubernetes.io/docs/reference/using-api/api-concepts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "github.com",
+      "url": "https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

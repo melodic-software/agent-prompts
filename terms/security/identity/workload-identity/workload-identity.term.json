@@ -1,0 +1,44 @@
+{
+  "term": "Workload identity",
+  "aka": [],
+  "meaning": "A running program, such as a service or automated job, has its own ID, so other systems know which program is calling, without a person's login.",
+  "definition": "Identity assigned to a software workload for authenticating to other systems.",
+  "phrases": [
+    "Each of our services should have its own ID instead of sharing one",
+    "How does a database know which program is calling it?",
+    "An automated job uses an employee's login, what should it have instead?",
+    "six services share one database password, which of them broke the table",
+    "azure gives my running app its own directory entry, not tied to a person",
+    "the log says caller checkout-service, not somebody's name",
+    "running service has its own id",
+    "name tag for the nightly backup program so other systems know it's him calling"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Gives running programs an identity through service accounts"
+    },
+    {
+      "work": "Microsoft Entra Workload ID",
+      "kind": "software",
+      "year": null,
+      "how": "Manages identities for applications and services"
+    }
+  ],
+  "sources": [
+    {
+      "title": "What are workload identities?, Microsoft Entra",
+      "url": "https://learn.microsoft.com/en-us/entra/workload-id/workload-identities-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Workload Identity Federation, Google Cloud",
+      "url": "https://cloud.google.com/iam/docs/workload-identity-federation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

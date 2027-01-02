@@ -1,0 +1,44 @@
+{
+  "term": "Plan downgrade",
+  "aka": ["subscription downgrade", "downgrade"],
+  "meaning": "A paying customer switches to a cheaper version of the same subscription, with fewer features or lower limits, instead of canceling it.",
+  "definition": "Move from a subscription plan to a cheaper, more limited one.",
+  "phrases": [
+    "I want the cheaper version of my subscription without canceling everything",
+    "let customers move to a smaller package when money is tight",
+    "switch my streaming account from premium to the basic one",
+    "do not need all those extras anymore, but want to stay a member",
+    "netflix from four screens back to the one with ads",
+    "i click change plan, pick the smaller box, and it starts next month",
+    "switch to cheaper package, stay subscribed",
+    "from the large pizza to the small one, but still pizza every month"
+  ],
+  "examples": [
+    {
+      "work": "Netflix",
+      "kind": "website",
+      "year": null,
+      "how": "Members can switch to a cheaper plan and remain subscribed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Change subscriptions",
+      "url": "https://docs.stripe.com/billing/subscriptions/change-price",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subscriptions, Google Play Billing",
+      "url": "https://developer.android.com/google/play/billing/subscriptions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GitHub Terms of Service",
+      "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

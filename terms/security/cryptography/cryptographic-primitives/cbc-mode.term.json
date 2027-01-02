@@ -1,0 +1,44 @@
+{
+  "term": "CBC mode",
+  "aka": ["Cipher block chaining", "CBC"],
+  "meaning": "A way to scramble long data block by block, where each block is first mixed with the scrambled one before it, so identical pieces no longer look identical.",
+  "definition": "Block cipher mode of operation that XORs each plaintext block with the previous ciphertext block before encryption.",
+  "phrases": [
+    "each encrypted block depends on the previous one, what is that method called",
+    "hide repeating patterns when encrypting a long file in fixed-size blocks",
+    "old TLS versions were attacked through padding because of how blocks were linked",
+    "identical rows in my file give identical gibberish, how do i link the blocks",
+    "the tux penguin stays visible with one method, which linked one hides it",
+    "one flipped byte garbles this block and changes a bit in the next one",
+    "xor with previous block, needs iv",
+    "like dominoes where each tile tips the next, but for scrambling text"
+  ],
+  "examples": [
+    {
+      "work": "This POODLE Bites: Exploiting the SSL 3.0 Fallback",
+      "kind": "paper",
+      "year": 2014,
+      "how": "Shows an attack on the padding of this mode in SSL 3.0."
+    },
+    {
+      "work": "TLS 1.0 (RFC 2246)",
+      "kind": "standard",
+      "year": 1999,
+      "how": "Uses it for its block cipher suites."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST SP 800-38A: Recommendation for Block Cipher Modes of Operation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/38/a/final",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Block cipher mode of operation",
+      "url": "https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

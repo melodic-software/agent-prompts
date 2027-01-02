@@ -1,0 +1,44 @@
+{
+  "term": "Medusa",
+  "aka": ["Medusa decoding"],
+  "meaning": "A language model with small extra parts that guess the words two, three or four places ahead, then checks these guesses together in one go.",
+  "definition": "Speculative decoding with extra heads on the model that each predict a token further ahead.",
+  "phrases": [
+    "speed up AI writing without a second, smaller AI",
+    "add parts to an AI that guess several words ahead",
+    "AI method with many heads, named after a Greek myth",
+    "i can train a bit, but i don't want a separate helper network for faster text",
+    "she turned people to stone in percy jackson, but here she makes vicuna write faster",
+    "picture shows one model with several little boxes on top, each for a later position",
+    "extra prediction heads speed up generation",
+    "named like the jellyfish in spanish, gives a chatbot extra eyes for later words"
+  ],
+  "examples": [
+    {
+      "work": "Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Introduces the extra heads and the tree check."
+    },
+    {
+      "work": "NVIDIA TensorRT-LLM",
+      "kind": "software",
+      "year": null,
+      "how": "Supports models with Medusa heads."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads",
+      "url": "https://arxiv.org/abs/2401.10774",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Medusa (project page)",
+      "url": "https://github.com/FasterDecoding/Medusa",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

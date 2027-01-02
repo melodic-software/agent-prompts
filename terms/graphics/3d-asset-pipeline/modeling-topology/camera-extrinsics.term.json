@@ -1,0 +1,44 @@
+{
+  "term": "Camera extrinsics",
+  "aka": ["extrinsic parameters", "extrinsics"],
+  "meaning": "Where a camera stood and which way it pointed when it took a picture, written as numbers, without anything about its lens.",
+  "definition": "Camera parameters giving its position and orientation in world space.",
+  "phrases": [
+    "find out where each photo was taken from and its direction",
+    "my virtual object floats because the camera position is wrong",
+    "place several fixed cameras in one shared space",
+    "my drone pictures need the spot and angle the drone had for each shot",
+    "phone must know where i hold it so the pokemon go creature stays on the pavement",
+    "i moved the tripod and now all the saved setup numbers are wrong",
+    "camera location and tilt numbers",
+    "surveyor's notebook entry, where i stood and which way i was facing, for photos"
+  ],
+  "examples": [
+    {
+      "work": "COLMAP",
+      "kind": "software",
+      "year": null,
+      "how": "Works out the position and rotation of every photo in a set."
+    },
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "Its calibration returns a rotation and a translation for each view."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Camera Calibration, OpenCV documentation",
+      "url": "https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Camera resectioning",
+      "url": "https://en.wikipedia.org/wiki/Camera_resectioning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

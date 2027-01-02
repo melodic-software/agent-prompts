@@ -1,0 +1,50 @@
+{
+  "term": "Premultiplied alpha",
+  "aka": ["associated alpha"],
+  "meaning": "Save each see-through dot with its color already dimmed by how solid it is, so that soft edges mix cleanly without dark or white outlines.",
+  "definition": "Alpha representation in which color channels are already multiplied by alpha.",
+  "phrases": [
+    "dark outline around my cut-out character in the game",
+    "white fringe around soft edges after placing a see-through picture",
+    "one drawing mode for both glowing fire and solid smoke",
+    "glow sprites get gray edges when the engine shrinks them, how to store their colors",
+    "spine asks at export whether see-through pixels should be darkened first",
+    "soft parts of the texture are almost black, yet in the game it looks right",
+    "colors stored already times opacity",
+    "juice sold already mixed with water instead of syrup, but for picture colors"
+  ],
+  "examples": [
+    {
+      "work": "Compositing Digital Images",
+      "kind": "paper",
+      "year": 1984,
+      "how": "Porter and Duff propose storing colors already multiplied by opacity."
+    },
+    {
+      "work": "OpenEXR",
+      "kind": "software",
+      "year": null,
+      "how": "Its images store colors already multiplied by opacity by convention."
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C: Portable Network Graphics (PNG) Specification",
+      "url": "https://www.w3.org/TR/png-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTML Standard: The canvas element",
+      "url": "https://html.spec.whatwg.org/multipage/canvas.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Alpha compositing (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Alpha_compositing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Preimage resistance",
+  "aka": ["One-wayness", "First-preimage resistance"],
+  "meaning": "You only have the short fingerprint of some data, and there is no practical way to find any input that produces it.",
+  "definition": "Hash function property: finding an input that produces a given digest is computationally infeasible.",
+  "phrases": [
+    "can someone work backward from a hash to the original",
+    "need a fingerprint function that cannot practically be undone",
+    "given only a file checksum, could anyone construct a file matching it",
+    "i post a hash of my prediction today, can someone work out the text before i reveal it",
+    "bitcoin address hides my key until i spend, which quality of the hash does that",
+    "i have only the 64 characters and no button anywhere turns them back",
+    "hash cannot be reversed to input",
+    "here is a footprint, now build me a foot that fits it exactly"
+  ],
+  "examples": [
+    {
+      "work": "SHA-3 Standard (FIPS 202)",
+      "kind": "standard",
+      "year": 2015,
+      "how": "Lists the expected strength of each function against this attack."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Preimage resistance, NIST CSRC Glossary",
+      "url": "https://csrc.nist.gov/glossary/term/preimage_resistance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Preimage attack, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Preimage_attack",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

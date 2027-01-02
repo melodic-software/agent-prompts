@@ -1,0 +1,50 @@
+{
+  "term": "Maximal marginal relevance",
+  "aka": ["MMR"],
+  "meaning": "Choosing results one after another so that each fits my question but does not repeat what the already chosen ones say.",
+  "definition": "Reranking criterion that picks results one by one, balancing query relevance against similarity to those already picked.",
+  "phrases": [
+    "the top five results all say the same thing",
+    "pick passages that fit the question but are not near copies of each other",
+    "news summary repeats one fact because every chosen sentence says it",
+    "my chatbot gets five copies of the same paragraph and misses the rest of the answer",
+    "langchain has a retriever option that avoids near duplicates among the passages",
+    "i take the best one, then the next best that says something new, and so on",
+    "relevant but different, no repeats",
+    "like packing a suitcase, not five identical trousers although all of them fit"
+  ],
+  "examples": [
+    {
+      "work": "The Use of MMR, Diversity-Based Reranking for Reordering Documents and Producing Summaries",
+      "kind": "paper",
+      "year": 1998,
+      "how": "Introduced the method."
+    },
+    {
+      "work": "LangChain",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a way to pick retrieved passages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Use of MMR, Diversity-Based Reranking for Reordering Documents and Producing Summaries",
+      "url": "https://www.cs.cmu.edu/~jgc/publication/The_Use_MMR_Diversity_Based_LTMIR_1998.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Relevance (information retrieval) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Relevance_(information_retrieval)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context Rot (Chroma Research)",
+      "url": "https://research.trychroma.com/context-rot",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

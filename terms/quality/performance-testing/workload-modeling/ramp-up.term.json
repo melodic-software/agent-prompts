@@ -1,0 +1,44 @@
+{
+  "term": "Ramp-up",
+  "aka": ["ramp-up period"],
+  "meaning": "At the start of a test, pretend users join little by little instead of all in the same second, until the planned crowd is there.",
+  "definition": "Initial load test phase in which load gradually increases to the target level.",
+  "phrases": [
+    "add the fake users bit by bit, not all in one second",
+    "my test crashes the server because everybody logs in at once",
+    "see at which number of users the site starts getting slow",
+    "500 logins in the first second is unfair, how do i stagger them",
+    "jmeter box below number of threads, in seconds, for how quickly they start",
+    "chart climbs like stairs until all users are on",
+    "stagger fake users at beginning",
+    "theater lets the audience in a few at a time, my server test should too"
+  ],
+  "examples": [
+    {
+      "work": "Apache JMeter",
+      "kind": "software",
+      "year": null,
+      "how": "A setting spreads the start of its simulated users over time."
+    },
+    {
+      "work": "k6",
+      "kind": "software",
+      "year": null,
+      "how": "Test stages raise the number of simulated users gradually."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Elements of a test plan, Apache JMeter",
+      "url": "https://jmeter.apache.org/usermanual/test_plan.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Load testing, Grafana k6",
+      "url": "https://grafana.com/docs/k6/latest/testing-guides/test-types/load-testing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

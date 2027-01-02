@@ -1,0 +1,44 @@
+{
+  "term": "Specular anti-aliasing",
+  "aka": ["specular AA"],
+  "meaning": "Glints on bumpy, shiny surfaces no longer flash in the distance, because the surface is treated as duller wherever its bumps are too fine for the pixels.",
+  "definition": "Anti-aliasing that stabilizes specular highlights, usually by raising roughness where detail is subpixel.",
+  "phrases": [
+    "stop the flickering white dots on distant shiny surfaces",
+    "make bumpy metal look calm from far away",
+    "raise the roughness automatically where bumps get too small to see",
+    "edge smoothing is on, yet chrome still blinks, i need a remedy for the highlights only",
+    "the order 1886 has wet streets and metal that hardly blink, what did they do",
+    "ticked a box and the glittering car paint got calmer and a bit duller far away",
+    "calm blinking highlights by adding roughness",
+    "jeweler's display twinkles too much on video, i want the sparkle steady"
+  ],
+  "examples": [
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "The High Definition Render Pipeline offers it as a material option."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Geometric Specular Anti-aliasing (Unity HDRP)",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Geometric-Specular-Anti-Aliasing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improved Geometric Specular Antialiasing",
+      "url": "https://www.jp.square-enix.com/tech/library/pdf/ImprovedGeometricSpecularAA.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crafting a Next-Gen Material Pipeline for The Order: 1886",
+      "url": "https://blog.selfshadow.com/publications/s2013-shading-course/rad/s2013_pbs_rad_notes.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

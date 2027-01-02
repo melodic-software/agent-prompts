@@ -1,0 +1,38 @@
+{
+  "term": "Semantic caching",
+  "aka": ["semantic cache"],
+  "meaning": "Saving the AI's answers and giving the saved one again when somebody asks the same thing in different words.",
+  "definition": "Response caching that reuses answers for semantically similar requests.",
+  "phrases": [
+    "reuse an AI answer when someone asks the same thing differently",
+    "stop paying for the same question worded a hundred ways",
+    "support bot gets \"reset password\" and \"forgot my login\" all day",
+    "where is my parcel, where's my package, why do we pay twice for that",
+    "gptcache keeps old replies and hands them out for similar questions",
+    "i asked in my own words and instantly got the very reply my colleague got",
+    "reuse saved reply for similar question",
+    "receptionist with a card box of ready replies who knows what people mean"
+  ],
+  "examples": [
+    {
+      "work": "GPTCache",
+      "kind": "software",
+      "year": null,
+      "how": "Stores model answers and returns them for similar questions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Enable semantic caching for LLM APIs in Azure API Management",
+      "url": "https://learn.microsoft.com/en-us/azure/api-management/azure-openai-enable-semantic-caching",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPTCache",
+      "url": "https://github.com/zilliztech/GPTCache",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

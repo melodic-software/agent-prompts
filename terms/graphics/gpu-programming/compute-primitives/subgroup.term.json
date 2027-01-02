@@ -1,0 +1,44 @@
+{
+  "term": "Subgroup",
+  "aka": ["wave", "wavefront", "warp"],
+  "meaning": "The small bunch of threads, often 32 or 64, that a graphics chip runs in lockstep, all doing the same instruction together and able to swap values directly.",
+  "definition": "Set of threads executing in lockstep on one SIMD unit, typically 4 to 128 wide.",
+  "phrases": [
+    "how many threads does my graphics card really run in lockstep",
+    "let neighboring threads share values without going through memory",
+    "why does code behave differently with 32 and 64 lanes on another card",
+    "i want to add up values among a few neighboring threads without touching shared memory",
+    "why cuda tutorials keep saying threads go in bundles of 32",
+    "my workgroup is 64, but the card actually runs it in two halves",
+    "threads in lockstep bundle size",
+    "rowing boat: 32 rowers, one shout, and all pull the same stroke"
+  ],
+  "examples": [
+    {
+      "work": "Vulkan",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Defines these groups and the operations that shaders can use inside them."
+    },
+    {
+      "work": "CUDA",
+      "kind": "software",
+      "year": null,
+      "how": "Calls the same bunch of 32 lockstep threads a warp."
+    }
+  ],
+  "sources": [
+    {
+      "title": "gpuopen.com",
+      "url": "https://gpuopen.com/manuals/fidelityfx_sdk/techniques/super-resolution-temporal/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FidelityFX Super Resolution 2 documentation",
+      "url": "https://github.com/GPUOpen-Effects/FidelityFX-FSR2",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

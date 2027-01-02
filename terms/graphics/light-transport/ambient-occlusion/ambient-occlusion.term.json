@@ -1,0 +1,50 @@
+{
+  "term": "Ambient occlusion",
+  "aka": ["AO"],
+  "meaning": "Soft darkening in corners, creases and gaps, where nearby surfaces keep out the general light from all around, even though no lamp casts a shadow there.",
+  "definition": "Shading factor estimating how much ambient light reaches a surface point, given occlusion by nearby geometry.",
+  "phrases": [
+    "soft dark smudges in the corners of rooms in a game",
+    "make creases and gaps between objects darker so the scene has depth",
+    "graphics option that adds soft shading where walls meet the floor",
+    "my wall niches and folds look as bright as the open wall, it's unreal",
+    "smooth lighting in minecraft that dims the edges where blocks meet",
+    "where two walls meet there's a soft gray haze though no lamp makes it",
+    "dim folds creases soft shading",
+    "i put thin brown wash in the cracks of my miniatures, computers do that too"
+  ],
+  "examples": [
+    {
+      "work": "Crysis",
+      "kind": "game",
+      "year": 2007,
+      "how": "Corners and foliage darken through a screen-space version of the effect."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Artists can use it as a shading node or bake it to a texture."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ambient occlusion, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ambient_occlusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

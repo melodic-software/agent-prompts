@@ -1,0 +1,56 @@
+{
+  "term": "seccomp-bpf",
+  "aka": ["seccomp filter", "seccomp mode 2"],
+  "meaning": "A Linux program installs a small rule script that inspects each request it makes to the system's core, by number and simple values, and permits, refuses or kills.",
+  "definition": "Linux seccomp mode in which a BPF program filters each of a process's system calls.",
+  "phrases": [
+    "container program fails with operation not permitted although it runs as administrator",
+    "let my Linux program give up all system requests it never needs",
+    "how does Chrome on Linux keep a hijacked page from asking for more",
+    "my parser reads files from strangers, it may read, write and exit and nothing else",
+    "docker's default json profile that blocks about 44 calls",
+    "my program calls mkdir, linux says bad system call and it is dead",
+    "filter which kernel requests are allowed",
+    "doorman with a number list for linux programs: 0 may pass, 59 is thrown out"
+  ],
+  "examples": [
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "Applies a default filter that blocks risky system calls in containers."
+    },
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it on Linux to restrict the processes that handle web pages."
+    },
+    {
+      "work": "OpenSSH",
+      "kind": "software",
+      "year": null,
+      "how": "On Linux, its server can restrict the login phase with such a filter."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Seccomp BPF (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/userspace-api/seccomp_filter.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "seccomp(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/seccomp.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "hardened_malloc",
+      "url": "https://github.com/GrapheneOS/hardened_malloc",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

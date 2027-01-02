@@ -1,0 +1,31 @@
+{
+  "term": "Ambient light",
+  "aka": ["ambient lighting"],
+  "meaning": "One flat, even brightness added to everything from all sides, so that parts no lamp reaches are not pitch black; it has no direction and casts no shadows.",
+  "definition": "Constant, directionless light added equally to all surfaces to approximate indirect lighting.",
+  "phrases": [
+    "side facing away from the lamp is completely black in my scene",
+    "brighten the whole 3D scene evenly without adding shadows",
+    "everything looks flat and equally bright after I added a global light",
+    "back of my statue is a black hole, i'd like a bit of gray everywhere",
+    "unity setting that keeps things visible after i delete every lamp",
+    "i turned off all lamps and everything still shows, like a paper cutout",
+    "same base brightness everywhere",
+    "one pinch of salt for the whole soup, but with light for my room"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shading, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shading",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Basic Lighting, LearnOpenGL",
+      "url": "https://learnopengl.com/Lighting/Basic-Lighting",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

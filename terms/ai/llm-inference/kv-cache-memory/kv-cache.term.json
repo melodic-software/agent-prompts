@@ -1,0 +1,44 @@
+{
+  "term": "KV cache",
+  "aka": ["Key-value cache"],
+  "meaning": "The notes an AI keeps in memory about every word so far, so it need not work through the whole text again for each new word.",
+  "definition": "Stored attention keys and values of previous tokens, reused at every autoregressive decoding step.",
+  "phrases": [
+    "why does a longer chat use more and more graphics memory",
+    "stop the AI from rereading everything for every new word",
+    "local chatbot runs out of memory in long conversations",
+    "model is 8 gb, my card has 12, yet it crashes after a few thousand words",
+    "in ollama a higher num_ctx suddenly takes gigabytes more, what is stored there",
+    "the first word is slow, the others are quick because something has been saved",
+    "saved keys values of earlier words",
+    "interpreter jots down remarks on every sentence so he needn't start at page one each time"
+  ],
+  "examples": [
+    {
+      "work": "Hugging Face Transformers",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps past keys and values while it generates text."
+    },
+    {
+      "work": "llama.cpp",
+      "kind": "software",
+      "year": null,
+      "how": "Reserves memory for it according to the chosen context size."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cache strategies (Hugging Face Transformers)",
+      "url": "https://huggingface.co/docs/transformers/kv_cache",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mastering LLM Techniques: Inference Optimization (NVIDIA)",
+      "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

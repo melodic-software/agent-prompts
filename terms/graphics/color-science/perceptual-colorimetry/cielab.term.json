@@ -1,0 +1,44 @@
+{
+  "term": "CIELAB",
+  "aka": ["CIE L*a*b*", "Lab color space"],
+  "meaning": "A way to write any visible color as three numbers: how light it is, how green or red, and how blue or yellow, spaced roughly as the eye sees differences.",
+  "definition": "CIE 1976 perceptually uniform color space with lightness L* and opponent axes a* and b*.",
+  "phrases": [
+    "color numbers for lightness, green to red, and blue to yellow",
+    "I want to sharpen only the lightness of a photo without touching its colors",
+    "photo editor color mode with channels called L, a and b",
+    "remove the yellow cast without changing how light anything is, separate numbers for that",
+    "photoshop mode where one channel looks like a clean black and white photo",
+    "second number goes negative when it gets greener, third when it gets bluer",
+    "lightness green-red blue-yellow numbers",
+    "i dye wool, the meter prints one light number and two plus-minus numbers per cloth"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as the Lab Color mode for images."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "techpolicylab.uw.edu",
+      "url": "https://techpolicylab.uw.edu/wp-content/uploads/2026/02/2508.17465v1.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CIELAB color space",
+      "url": "https://en.wikipedia.org/wiki/CIELAB",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Wait-freedom",
+  "aka": ["Wait-free"],
+  "meaning": "Every single worker is guaranteed to finish its operation within a limited number of its own steps, no matter how slow, stuck or busy all the others are.",
+  "definition": "Progress guarantee that every thread completes its operation in a bounded number of its own steps.",
+  "phrases": [
+    "every thread must finish in a fixed number of steps, whatever others do",
+    "audio thread must never be delayed by a paused thread",
+    "strongest guarantee that no thread gets stuck or retries forever",
+    "i need a hard upper bound on each call, even if another thread is frozen halfway",
+    "x86 fetch and add always gets done in one go, unlike a compare and swap retry",
+    "my retry loop sometimes goes round forty times, i want a version that never loops",
+    "bounded steps per thread, no retries",
+    "everybody gets through the door in ten paces, even if someone faints in the doorway"
+  ],
+  "examples": [
+    {
+      "work": "The Art of Multiprocessor Programming",
+      "kind": "book",
+      "year": 2008,
+      "how": "This textbook explains it beside the weaker progress guarantees."
+    },
+    {
+      "work": "Wait-Free Synchronization",
+      "kind": "paper",
+      "year": 1991,
+      "how": "Maurice Herlihy's paper shows which basic operations make it possible."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boost.Lockfree documentation",
+      "url": "https://www.boost.org/doc/libs/1_84_0/doc/html/lockfree.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Practical lock-freedom (Technical Report UCAM-CL-TR-579)",
+      "url": "https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-579.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Non-blocking algorithm (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Non-blocking_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

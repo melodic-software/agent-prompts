@@ -1,0 +1,44 @@
+{
+  "term": "CAM16",
+  "aka": [],
+  "meaning": "A 2017 formula set that predicts how a color looks to people under given light and surroundings, a simpler and more stable successor to the one from 2002.",
+  "definition": "Color appearance model from 2017 that succeeds CIECAM02, predicting lightness, chroma, hue and related correlates from viewing conditions.",
+  "phrases": [
+    "newest formula for how a color looks in dim or bright surroundings",
+    "I want hue, lightness and colorfulness numbers that match what people see",
+    "color math behind the automatic wallpaper colors on Android phones",
+    "building color themes, need the newest numbers for hue and strength that behave for blue",
+    "google's material you makes its phone themes from this model of the eye",
+    "i feed in room light and background and get how strong the color feels, latest version",
+    "2017 color look prediction formulas",
+    "paint shop owner, which newer recipe replaced the 2002 one for colors in lamplight"
+  ],
+  "examples": [
+    {
+      "work": "Comprehensive color solutions: CAM16, CAT16, and CAM16-UCS",
+      "kind": "paper",
+      "year": 2017,
+      "how": "The paper that introduced the model."
+    },
+    {
+      "work": "Android",
+      "kind": "software",
+      "year": null,
+      "how": "Material color themes use its hue and chroma."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Color appearance model",
+      "url": "https://en.wikipedia.org/wiki/Color_appearance_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A perceptual color space for image processing",
+      "url": "https://bottosson.github.io/posts/oklab/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

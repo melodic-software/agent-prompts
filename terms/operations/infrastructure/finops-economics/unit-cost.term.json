@@ -1,0 +1,38 @@
+{
+  "term": "Unit cost",
+  "aka": ["cost per unit", "cloud unit cost"],
+  "meaning": "The total cloud bill says little; I want to know what a single order, customer or request costs us, and whether that figure falls as we grow.",
+  "definition": "Total cost divided by units delivered, such as requests, customers or transactions.",
+  "phrases": [
+    "how much does one customer cost us in the cloud",
+    "cloud bill doubled but so did our users, is that bad",
+    "work out what a single request to our service costs",
+    "investor asks if we lose money on every additional user",
+    "shark tank judges always ask what one piece costs to make, same question for our app",
+    "i divide the monthly server bill by the number of orders, is that a thing",
+    "cloud spending divided by orders",
+    "a baker knows what one bread roll costs him, what does one login cost us"
+  ],
+  "examples": [
+    {
+      "work": "Cloud FinOps",
+      "kind": "book",
+      "year": 2019,
+      "how": "Advises measuring cloud spending against a unit of business value."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Unit cost",
+      "url": "https://en.wikipedia.org/wiki/Unit_cost",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FinOps Foundation: Unit Economics",
+      "url": "https://www.finops.org/framework/capabilities/unit-economics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Log scale",
+  "aka": ["logarithmic scale", "log axis"],
+  "meaning": "An axis where each equal step multiplies the number, such as 1, 10, 100, 1,000, so tiny and huge values fit on the same graph.",
+  "definition": "Scale where equal distances represent equal ratios, so each step multiplies the value.",
+  "phrases": [
+    "axis that goes 1, 10, 100, 1000 instead of even steps",
+    "small values vanish because one value is gigantic",
+    "virus case graph where fast growth looks like a straight line",
+    "one customer orders a million, the others ten, and my chart shows only him",
+    "Gapminder's income axis, where 500, 5,000 and 50,000 are equally far apart",
+    "the numbers at the side get ten times larger with every line",
+    "axis going up times ten",
+    "each octave doubles the tone but the keys are evenly spaced, is there that for charts"
+  ],
+  "examples": [
+    {
+      "work": "Powers of Ten",
+      "kind": "film",
+      "year": 1977,
+      "how": "The view widens tenfold at each equal step of time."
+    },
+    {
+      "work": "Gapminder",
+      "kind": "website",
+      "year": null,
+      "how": "Its bubble chart of countries spaces income by doublings."
+    },
+    {
+      "work": "Our World in Data",
+      "kind": "website",
+      "year": null,
+      "how": "Many charts can switch between even and multiplying steps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scale - Vega-Lite documentation",
+      "url": "https://vega.github.io/vega-lite/docs/scale.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Logarithmic scale",
+      "url": "https://en.wikipedia.org/wiki/Logarithmic_scale",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The principle of proportional ink, Fundamentals of Data Visualization",
+      "url": "https://clauswilke.com/dataviz/proportional-ink.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

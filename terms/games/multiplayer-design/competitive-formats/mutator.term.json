@@ -1,0 +1,51 @@
+{
+  "term": "Mutator",
+  "aka": ["game modifier", "Match modifier"],
+  "meaning": "A switch the host can turn on to twist the rules for a match, such as low gravity, giant heads or one-hit kills.",
+  "definition": "Optional rule modification switched on for a match, often combined with others.",
+  "phrases": [
+    "play a match with low gravity and giant heads",
+    "let hosts change one rule to make the same mode feel new",
+    "weekly co-op mission where strange extra rules apply",
+    "same maps for weeks, how can I spice up tonight's server a bit",
+    "instagib and big heads in Unreal Tournament, you picked them from a list",
+    "everybody jumped super high and had balloon heads in that one round",
+    "optional silly rule changes per match",
+    "at home we play Uno with odd house rules, can I tick something like that here"
+  ],
+  "examples": [
+    {
+      "work": "Rocket League",
+      "kind": "game",
+      "year": 2015,
+      "how": "Private matches can change the ball, boost, gravity and more."
+    },
+    {
+      "work": "StarCraft II",
+      "kind": "game",
+      "year": 2010,
+      "how": "Special co-op missions add odd rules that make them harder."
+    },
+    {
+      "work": "Unreal Tournament",
+      "kind": "game",
+      "year": 1999,
+      "how": "Hosts pick rule changes from a list before a match."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unreal Tournament",
+      "url": "https://en.wikipedia.org/wiki/Unreal_Tournament",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pcgamer.com",
+      "url": "https://www.pcgamer.com/local-multiplayer-games",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

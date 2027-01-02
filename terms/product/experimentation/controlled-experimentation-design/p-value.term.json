@@ -1,0 +1,50 @@
+{
+  "term": "P-value",
+  "aka": [],
+  "meaning": "A number between 0 and 1 that says how surprising your result would be if there were really no difference at all; small means luck alone would rarely produce it.",
+  "definition": "Probability, under the null hypothesis, of a result at least as extreme as that observed.",
+  "phrases": [
+    "how likely is such a difference if nothing really changed",
+    "what does 0.05 mean in a study result",
+    "coin landed heads 9 of 10 times, could that be luck",
+    "my stats program prints 0.03 at the end, what do i do with it",
+    "the lady who could taste whether milk went in first, how likely was guessing",
+    "there's a tiny star and below the table it says less than 0.05",
+    "chance of seeing this by luck",
+    "as a lawyer: assume he's innocent, how odd would this evidence be"
+  ],
+  "examples": [
+    {
+      "work": "xkcd: P-Values",
+      "kind": "comic",
+      "year": 2015,
+      "how": "Jokes about how researchers interpret each range of values."
+    },
+    {
+      "work": "Statistical Methods for Research Workers",
+      "kind": "book",
+      "year": 1925,
+      "how": "Fisher's handbook made the 0.05 convention popular."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards effective assessment of steady state performance in Java software",
+      "url": "https://link.springer.com/article/10.1007/s10664-022-10247-x",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "p-value",
+      "url": "https://en.wikipedia.org/wiki/P-value",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

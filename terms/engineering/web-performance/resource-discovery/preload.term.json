@@ -1,0 +1,38 @@
+{
+  "term": "Preload",
+  "aka": ["Link preload", "rel=preload"],
+  "meaning": "A line at the top of the page orders the browser to fetch one important file right away, because it would otherwise discover that this page needs it too late.",
+  "definition": "Link element or header directing the browser to fetch early a resource the current page needs.",
+  "phrases": [
+    "browser notices my font file far too late",
+    "make the browser download the main background picture first",
+    "warning that a file was fetched early but not used within seconds",
+    "hero image is named only in the css, so its download begins after the stylesheet",
+    "wp rocket had a box to list font files that should be fetched first",
+    "i put a line in the head so the one big picture comes before everything else",
+    "link tag fetch critical file first",
+    "tell the baker about the cake when the party starts, not at dessert time"
+  ],
+  "examples": [
+    {
+      "work": "Next.js",
+      "kind": "software",
+      "year": null,
+      "how": "Can add such links for a page's fonts and most important image."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Preload critical assets to improve loading speed",
+      "url": "https://web.dev/articles/preload-critical-assets",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 8297: An HTTP Status Code for Indicating Hints",
+      "url": "https://www.rfc-editor.org/rfc/rfc8297",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

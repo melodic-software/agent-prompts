@@ -1,0 +1,38 @@
+{
+  "term": "Decreasing hue interpolation",
+  "aka": ["decreasing hue"],
+  "meaning": "A color blend always travels backward around the color circle, against rainbow order: from red through pink and purple to blue, even if that is the long way.",
+  "definition": "Hue interpolation in which the hue angle only decreases from start to end color.",
+  "phrases": [
+    "blend from red to blue passes through pink and purple, never green",
+    "force a web color fade to go backward around the color wheel",
+    "loading ring should run through the rainbow in reverse, blue back to red",
+    "my fade must get from yellow to blue by way of orange, red and purple",
+    "tailwind option that sends the fade the wrong way round the rainbow",
+    "from green it goes yellow, orange, red, and only then purple and blue",
+    "reverse rainbow order fade css",
+    "turn the color dial counterclockwise only, even when that takes longer"
+  ],
+  "examples": [
+    {
+      "work": "CSS Color Module Level 4",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Defines it as one of four ways around the color wheel."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "hue-interpolation-method - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/hue-interpolation-method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

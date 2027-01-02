@@ -1,0 +1,44 @@
+{
+  "term": "Error boundary",
+  "aka": [],
+  "meaning": "When one part of an app's screen crashes, only that part is replaced by a friendly message, while everything around it keeps working.",
+  "definition": "Component that catches rendering errors in its descendants and displays fallback UI instead.",
+  "phrases": [
+    "one broken widget turns my whole app into a blank white page",
+    "show a fallback message when just one panel crashes",
+    "the chat box failed but the rest of the page should survive",
+    "one bad comment from the database takes down the entire react page",
+    "facebook messenger keeps sidebar, chat and message box apart so one can crash alone",
+    "where the weather box was it now says something went wrong, the rest is fine",
+    "catch crash in one react part",
+    "fuse box, only the kitchen goes dark and not the entire house, in my app"
+  ],
+  "examples": [
+    {
+      "work": "Next.js",
+      "kind": "software",
+      "year": null,
+      "how": "Wraps a route segment when an error file is present."
+    },
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "Lets a class component catch rendering errors from its children."
+    }
+  ],
+  "sources": [
+    {
+      "title": "React: Error Boundaries",
+      "url": "https://legacy.reactjs.org/docs/error-boundaries.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "React: Component",
+      "url": "https://react.dev/reference/react/Component",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

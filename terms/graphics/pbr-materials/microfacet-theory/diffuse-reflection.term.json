@@ -1,0 +1,31 @@
+{
+  "term": "Diffuse reflection",
+  "aka": ["diffuse"],
+  "meaning": "Light that a dull surface such as chalk or paper sends back in all directions, so it shows its own color and looks alike from every side, without shine.",
+  "definition": "Reflection scattering light into many directions, carrying the albedo and giving a matte look.",
+  "phrases": [
+    "light from paper looks the same wherever I stand",
+    "make a surface fully matte with no shiny spot",
+    "why does a white wall brighten the whole room softly",
+    "my wall should look like fresh whitewash, no gloss wherever the camera goes",
+    "cinema screen, everybody sees the picture equally bright from every seat",
+    "torch on a sheet of paper, the light goes everywhere, unlike a mirror",
+    "soft even bounce without gloss",
+    "i paint houses, what does the light do differently on matt than on gloss"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Diffuse Reflection, Physically Based Rendering, 4th edition",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Diffuse_Reflection",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Diffuse reflection (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Diffuse_reflection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

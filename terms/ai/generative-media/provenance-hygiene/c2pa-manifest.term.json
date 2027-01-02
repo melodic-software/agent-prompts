@@ -1,0 +1,44 @@
+{
+  "term": "C2PA manifest",
+  "aka": ["Manifest"],
+  "meaning": "The signed data package inside a photo or video file that lists its maker, tools and edits, and points to the packages of the pictures it came from.",
+  "definition": "Signed set of assertions and a claim recording an asset's content provenance, embedded in it or stored externally.",
+  "phrases": [
+    "where inside the image file is the signed edit history stored",
+    "read the block of signed origin data in a photo with code",
+    "the checker says the signed record no longer matches the picture",
+    "i want to read out with code who signed this jpg and which edits are listed",
+    "adobe's verify page shows a tree of earlier versions, where is that data kept",
+    "i opened the file and found a block with tool name, date and signature",
+    "signed edit record inside image file",
+    "freight driver: the signed cargo papers that travel inside the picture"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Can write such a signed record when it exports a picture."
+    },
+    {
+      "work": "Leica M11-P",
+      "kind": "device",
+      "year": null,
+      "how": "Camera that can store a signed record with each photo."
+    }
+  ],
+  "sources": [
+    {
+      "title": "C2PA Technical Specification",
+      "url": "https://spec.c2pa.org/specifications/specifications/2.1/specs/C2PA_Specification.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Content Credentials",
+      "url": "https://en.wikipedia.org/wiki/Content_Credentials",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

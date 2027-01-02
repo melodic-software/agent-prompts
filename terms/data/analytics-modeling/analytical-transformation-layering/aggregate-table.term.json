@@ -1,0 +1,44 @@
+{
+  "term": "Aggregate table",
+  "aka": ["Aggregate fact table", "Rollup table", "Summary table"],
+  "meaning": "Instead of adding up millions of sales rows for each report, I want a small stored copy that already holds the totals per month and product.",
+  "definition": "Table of facts presummarized to a coarser grain to speed queries.",
+  "phrases": [
+    "store monthly totals once so reports stop adding millions of rows",
+    "report is slow because it sums every single sale again",
+    "small precalculated copy of web visits per day and country",
+    "every morning the dashboard counts the same old receipts again, such a waste",
+    "premier league standings show points already added up, our shops need such a list",
+    "i have one line per month and shop instead of each single sale",
+    "ready made totals per month",
+    "grandma writes the week's sum in her book so she needn't recount the slips"
+  ],
+  "examples": [
+    {
+      "work": "The Data Warehouse Toolkit",
+      "kind": "book",
+      "year": 1996,
+      "how": "Describes summaries of detailed fact tables for speed."
+    },
+    {
+      "work": "Power BI",
+      "kind": "software",
+      "year": null,
+      "how": "Can use summary tables alongside detailed data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aggregate (data warehouse) – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aggregate_(data_warehouse)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Aggregate Fact Tables or OLAP Cubes – Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/aggregate-fact-table-cube/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

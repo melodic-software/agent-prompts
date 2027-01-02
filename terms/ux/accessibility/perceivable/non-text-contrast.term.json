@@ -1,0 +1,44 @@
+{
+  "term": "Non-text contrast",
+  "aka": ["WCAG 1.4.11"],
+  "meaning": "Icons, box outlines and chart shapes, as opposed to words, are so pale against the background that people with weak eyesight cannot make them out.",
+  "definition": "WCAG criterion requiring 3:1 contrast for essential parts of interface components and graphics.",
+  "phrases": [
+    "cannot see where the input box starts, its outline is so pale",
+    "how dark must an icon or a box outline be",
+    "pie chart slices in the report blend into each other",
+    "testers can't find the toggle switch, it is light gray on white",
+    "google's search box has a very faint frame, is there a minimum for that",
+    "i can read the words but the little symbols next to them are almost white",
+    "3 to 1 icons and borders",
+    "electrician here, the thin symbols in my wiring app are like snow on snow"
+  ],
+  "examples": [
+    {
+      "work": "WCAG 2.1",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Introduced it as a success criterion at level AA."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 1.4.11: Non-text Contrast - W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Status indicators, Carbon Design System",
+      "url": "https://carbondesignsystem.com/patterns/status-indicator-pattern/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color contrast",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Perceivable/Color_contrast",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

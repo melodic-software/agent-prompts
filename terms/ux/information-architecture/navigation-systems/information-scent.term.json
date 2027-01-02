@@ -1,0 +1,44 @@
+{
+  "term": "Information scent",
+  "aka": ["Scent of information"],
+  "meaning": "Before I click, the words and pictures of a link give me a feeling of whether I am getting closer to what I want; weak hints make me give up.",
+  "definition": "Strength of proximal cues, such as link text, predicting whether a path leads to the goal.",
+  "phrases": [
+    "can't tell from the links which one leads to my answer",
+    "make visitors feel they are on the right track at every click",
+    "company menu with names like Solutions that say nothing about the content",
+    "people leave our homepage because none of the buttons hint at what is behind them",
+    "wikipedia's little preview over a blue link tells me if it is worth going there",
+    "i look at the link and already feel this is the wrong way",
+    "link wording promises what comes next",
+    "like a dog following a smell, visitors sniff out which link has the answer"
+  ],
+  "examples": [
+    {
+      "work": "Information Foraging Theory",
+      "kind": "book",
+      "year": 2007,
+      "how": "Peter Pirolli's book explains how people follow cues toward information."
+    },
+    {
+      "work": "Information Foraging",
+      "kind": "paper",
+      "year": 1999,
+      "how": "Pirolli and Card model how people follow cues to sources."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Information scent - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Information_scent",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Information Scent - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/information-scent/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

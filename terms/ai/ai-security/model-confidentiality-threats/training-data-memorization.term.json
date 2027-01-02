@@ -1,0 +1,50 @@
+{
+  "term": "Training data memorization",
+  "aka": ["Memorization", "Data replication"],
+  "meaning": "An AI has stored some of the texts or pictures it learned from so exactly that it can reproduce them almost unchanged instead of making something new.",
+  "definition": "Model's retention of training examples so closely that it can reproduce them, rather than only generalizing.",
+  "phrases": [
+    "the image generator returned almost exactly an existing photo",
+    "keep my model from repeating its learning material word for word",
+    "chatbot recites whole paragraphs of a newspaper article",
+    "our model gives back a customer's old text letter by letter instead of a fresh one",
+    "github copilot typed out the famous quake code, swear words in the comments included",
+    "asked for a new poem and got one that is already in my book",
+    "ai copies instead of creating",
+    "robot pupil knows the textbook by heart but can't say it in his own words"
+  ],
+  "examples": [
+    {
+      "work": "Extracting Training Data from Diffusion Models",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Shows image generators reproducing individual training pictures"
+    },
+    {
+      "work": "Quantifying Memorization Across Neural Language Models",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Measures how model size, repetition and prompt length increase it"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Quantifying Memorization Across Neural Language Models",
+      "url": "https://arxiv.org/abs/2202.07646",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mode collapse - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mode_collapse",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning",
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

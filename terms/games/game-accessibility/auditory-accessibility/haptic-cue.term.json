@@ -1,0 +1,51 @@
+{
+  "term": "Haptic cue",
+  "aka": ["Vibration cue"],
+  "meaning": "The controller or phone buzzes in a certain way to tell me something, for example that a secret is near or that danger comes from behind.",
+  "definition": "Distinct controller or device vibration conveying information, alongside or instead of visual and audio cues.",
+  "phrases": [
+    "controller shakes when a hidden treasure is close",
+    "let deaf players feel an important warning sound",
+    "phone buzzes when a creature appears in Pokémon GO",
+    "i want people to sense the secret room without any sound or picture",
+    "ocarina of time, the stone that makes the controller rumble near hidden holes",
+    "my gamepad gives two short buzzes and then there's a ghost behind me",
+    "rumble pattern as hint",
+    "my friend is blind, can the gamepad tell him by feel where to go"
+  ],
+  "examples": [
+    {
+      "work": "1-2-Switch",
+      "kind": "game",
+      "year": 2017,
+      "how": "Players tilt the controller and count virtual balls by feel."
+    },
+    {
+      "work": "Pokémon GO",
+      "kind": "game",
+      "year": 2016,
+      "how": "The phone can vibrate when a Pokémon appears nearby."
+    },
+    {
+      "work": "The Legend of Zelda: Ocarina of Time",
+      "kind": "game",
+      "year": 1998,
+      "how": "With the right item, the controller shakes near hidden places."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Xbox Accessibility Guideline 110: Haptic feedback",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/110",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Last of Us Part II accessibility options",
+      "url": "https://www.playstation.com/en-us/games/the-last-of-us-part-ii/accessibility/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

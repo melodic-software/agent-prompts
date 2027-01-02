@@ -1,0 +1,51 @@
+{
+  "term": "Match backfill",
+  "aka": ["Backfill", "Matchmaking backfill", "backfilling"],
+  "meaning": "Someone quits halfway, and the game automatically sends a new person into the running match to fill the empty place.",
+  "definition": "Matchmaking that fills empty slots in a match already in progress.",
+  "phrases": [
+    "I got put into a game that was already half over",
+    "fill the empty spot when a teammate quits mid-game",
+    "shooter drops me into a round that is almost lost",
+    "our fourth guy rage quit, can the game send us somebody new right away",
+    "Overwatch quick play keeps throwing me into losing games to replace quitters",
+    "one name went gray and a minute later a new person stood there",
+    "replace missing player during running match",
+    "who finds a substitute when a shooter team loses a man in the middle"
+  ],
+  "examples": [
+    {
+      "work": "Halo Infinite",
+      "kind": "game",
+      "year": 2021,
+      "how": "Social matches can receive new players after someone leaves."
+    },
+    {
+      "work": "Overwatch",
+      "kind": "game",
+      "year": 2016,
+      "how": "Quick play replaces players who leave a running match."
+    },
+    {
+      "work": "Team Fortress 2",
+      "kind": "game",
+      "year": 2007,
+      "how": "Casual matches take in new players while running."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Amazon GameLift FlexMatch: backfill existing games",
+      "url": "https://docs.aws.amazon.com/gamelift/latest/flexmatchguide/match-backfill.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Gib (video gaming)",
+      "url": "https://en.wikipedia.org/wiki/Gib_(video_gaming)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

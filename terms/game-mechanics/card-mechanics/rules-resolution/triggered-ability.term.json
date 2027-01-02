@@ -1,0 +1,50 @@
+{
+  "term": "Triggered ability",
+  "aka": ["trigger", "triggered effect"],
+  "meaning": "A card does something by itself each time a certain event happens, such as when a creature dies or a turn begins.",
+  "definition": "Ability that happens automatically whenever its stated event or condition occurs.",
+  "phrases": [
+    "card that does something every time a creature dies",
+    "want an effect that happens automatically when a card is played",
+    "Magic text that starts with when, whenever or at",
+    "i forget my card's bonus each time something dies, it should go off without me",
+    "magic soul warden gives me a life whenever another creature shows up",
+    "each time i draw, that card over there pings him for one",
+    "when this happens, card does that",
+    "alarm installer thinks motion sensor, somebody walks by and the card goes off"
+  ],
+  "examples": [
+    {
+      "work": "Balatro",
+      "kind": "game",
+      "year": 2024,
+      "how": "Many jokers act when a certain card is played or scored."
+    },
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "Some minions have an effect that happens when they die."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Abilities with when, whenever or at happen by themselves."
+    }
+  ],
+  "sources": [
+    {
+      "title": "List of Magic: The Gathering keywords",
+      "url": "https://en.wikipedia.org/wiki/List_of_Magic:_The_Gathering_keywords",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Triggered ability",
+      "url": "https://mtg.wiki/page/Triggered_ability",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

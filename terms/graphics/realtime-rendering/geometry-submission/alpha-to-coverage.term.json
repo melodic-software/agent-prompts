@@ -1,0 +1,31 @@
+{
+  "term": "Alpha-to-coverage",
+  "aka": ["A2C"],
+  "meaning": "Cut-out leaves and fences get softer edges without sorting, because how solid each dot is decides how many of its few smaller sample points get filled.",
+  "definition": "Multisampling feature that converts fragment alpha into a coverage mask over the pixel's samples.",
+  "phrases": [
+    "soften jagged grass edges using the multisampling I already have",
+    "leaf edges look hard although multisampling is switched on",
+    "how do racing games get smooth trackside fences without sorting",
+    "i want soft leaf borders, but putting all the bushes in order is too expensive",
+    "unity shader switch that makes cutout leaves smoother once msaa is on",
+    "my fern edges now have three or four in-between shades instead of just on and off",
+    "msaa cutout foliage smooth edges unsorted",
+    "as a printer i fake soft tones with dots, can leaf edges do that inside one pixel"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AlphaToMask command (Unity Manual)",
+      "url": "https://docs.unity3d.com/Manual/SL-AlphaToMask.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Alpha to coverage (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Alpha_to_coverage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

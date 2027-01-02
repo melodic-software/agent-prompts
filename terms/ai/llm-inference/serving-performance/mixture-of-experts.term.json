@@ -1,0 +1,50 @@
+{
+  "term": "Mixture of experts",
+  "aka": ["MoE"],
+  "meaning": "A huge AI is split into many specialist parts, and a selector wakes only a few of them for each word, so it stays fast despite its size.",
+  "definition": "Sparse architecture in which a router sends each token to a few expert subnetworks.",
+  "phrases": [
+    "AI with many specialist parts that wakes only a few at a time",
+    "how can such a huge AI answer so quickly",
+    "why does DeepSeek use only a small part of itself per word",
+    "i want a giant model with the running costs of a small one",
+    "what does 8x7b mean in the name mixtral",
+    "model page says 235b total but 22b active, what are the others doing",
+    "router picks few subnetworks per token",
+    "hospital desk sends each patient to two of a hundred doctors, in a chatbot"
+  ],
+  "examples": [
+    {
+      "work": "Switch Transformers",
+      "kind": "paper",
+      "year": 2021,
+      "how": "Sends each token to a single expert."
+    },
+    {
+      "work": "DeepSeek-V3",
+      "kind": "software",
+      "year": null,
+      "how": "Uses only a small share of its parameters for each token."
+    },
+    {
+      "work": "Mixtral 8x7B",
+      "kind": "software",
+      "year": null,
+      "how": "Each layer has eight experts and uses two per token."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mixture of Experts Explained - Hugging Face",
+      "url": "https://huggingface.co/blog/moe",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mixture of experts - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mixture_of_experts",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

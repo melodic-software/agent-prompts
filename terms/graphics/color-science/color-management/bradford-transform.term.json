@@ -1,0 +1,38 @@
+{
+  "term": "Bradford transform",
+  "aka": ["Bradford chromatic adaptation transform"],
+  "meaning": "A widely used matrix, named after an English city, that recalculates colors from one white light to another, for example from daylight white to the warmer white used in printing.",
+  "definition": "Chromatic adaptation transform scaling sharpened cone-like responses between white points, standard in ICC color management.",
+  "phrases": [
+    "matrix that recalculates colors from D65 to D50",
+    "I want white to stay white when converting screen colors for print",
+    "which calculation do color profiles use to change the white",
+    "writing a converter from web colors to print white, which 3x3 table does everyone use",
+    "icc color profiles use this table, named like the town in yorkshire",
+    "i multiply three numbers by a small grid and daylight white becomes warm white",
+    "usual matrix daylight to print white",
+    "the bedford or brentford thing that turns bluish white into paper white"
+  ],
+  "examples": [
+    {
+      "work": "Digital Negative (DNG)",
+      "kind": "standard",
+      "year": 2004,
+      "how": "Recommends this method in linear form for adapting camera colors to another white."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "White point (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/White_point",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

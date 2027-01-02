@@ -1,0 +1,38 @@
+{
+  "term": "Tool search",
+  "aka": [],
+  "meaning": "An AI with hundreds of available functions does not get all of them at once, but looks up the few that fit the current job.",
+  "definition": "On-demand retrieval of tool definitions from a large catalog, loading only those needed.",
+  "phrases": [
+    "too many connected functions fill up the AI before it starts",
+    "let the AI look up fitting functions only when it needs them",
+    "assistant linked to dozens of services gets slow and picks badly",
+    "sixty connected services eat half the memory before i ask anything, load them when necessary",
+    "like a hardware store clerk fetching one wrench instead of dumping the whole shop on you",
+    "the assistant first types a few words to find a suitable function, then uses it",
+    "load functions on demand not upfront",
+    "a lending library for robots: ask at the desk and get just the two gadgets you need"
+  ],
+  "examples": [
+    {
+      "work": "Claude API",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a tool with which the model searches other tools."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tool search tool (Claude documentation)",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introducing advanced tool use (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/advanced-tool-use",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

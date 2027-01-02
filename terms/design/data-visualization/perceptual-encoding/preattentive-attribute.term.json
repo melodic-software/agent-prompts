@@ -1,0 +1,44 @@
+{
+  "term": "Preattentive attribute",
+  "aka": ["preattentive feature", "preattentive variable"],
+  "meaning": "Some differences jump out at once: one red dot among gray ones is seen before I even start to search.",
+  "definition": "Visual property, such as hue, size, orientation or motion, detected rapidly without focused attention.",
+  "phrases": [
+    "one thing pops out of the crowd before I even look for it",
+    "how do I make one number catch the eye immediately",
+    "why do I spot the single tilted line among straight ones instantly",
+    "visitors search too long for the broken machine on the screen, it must be seen instantly",
+    "why is Waldo so hard to find but a red dot among blue ones so easy",
+    "i didn't look for it, my eyes were already there",
+    "noticed instantly without searching",
+    "the one black sheep i see right away, why is that, asks a shepherd"
+  ],
+  "examples": [
+    {
+      "work": "Show Me the Numbers",
+      "kind": "book",
+      "year": 2004,
+      "how": "Stephen Few applies the idea to tables and graphs."
+    },
+    {
+      "work": "A Feature-Integration Theory of Attention",
+      "kind": "paper",
+      "year": 1980,
+      "how": "Treisman and Gelade explain why single features stand out in search."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Perception in Visualization",
+      "url": "https://www.csc2.ncsu.edu/faculty/healey/PP/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dashboards: Making Charts and Graphs Easier to Understand",
+      "url": "https://www.nngroup.com/articles/dashboards-preattentive/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

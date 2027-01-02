@@ -1,0 +1,38 @@
+{
+  "term": "Uniform distribution",
+  "aka": ["flat distribution"],
+  "meaning": "Every possible result is equally likely, as with one fair die: a 1 comes up as often as a 6, and no middle value is favored.",
+  "definition": "Probability distribution in which every value in a range is equally likely.",
+  "phrases": [
+    "every number should have exactly the same chance of coming up",
+    "why does one die feel more swingy than two dice added together",
+    "chart of my random results is flat, with no hump in the middle",
+    "my random spawn points favor some numbers, each should get its fair share",
+    "roulette wheel where no pocket comes up more often than another",
+    "i rolled a thousand times and all the bars are about the same height",
+    "all outcomes equal odds flat chart",
+    "raffle where each kid has exactly one ticket and nobody is preferred"
+  ],
+  "examples": [
+    {
+      "work": "Baldur's Gate 3",
+      "kind": "game",
+      "year": 2020,
+      "how": "Checks roll a 20-sided die, on which every face is equally likely."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://www.arxiv.org/pdf/2405.21074v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Uniform distribution (discrete)",
+      "url": "https://en.wikipedia.org/wiki/Uniform_distribution_(discrete)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

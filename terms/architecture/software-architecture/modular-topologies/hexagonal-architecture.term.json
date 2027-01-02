@@ -1,0 +1,31 @@
+{
+  "term": "Hexagonal architecture",
+  "aka": ["Ports and adapters"],
+  "meaning": "The rules of a program know nothing about screen, database or network; each of those plugs in through a replaceable connector around the outside.",
+  "definition": "Alistair Cockburn's architecture: application core exposes ports, and interchangeable adapters connect external actors and infrastructure.",
+  "phrases": [
+    "run all the rules of my app without a screen or database",
+    "we cannot switch databases because the business rules call it directly",
+    "let tests and the real website drive the same inner program",
+    "my program should work the same from the command line, a website or a test",
+    "like a laptop with usb sockets, it does not care what hangs on them, for apps",
+    "i have an interface for storing and two versions behind it, memory and real database",
+    "app core with swappable outside plugs",
+    "the honeycomb shaped drawing with connectors on every side, what is that design"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hexagonal architecture (software) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hexagonal_architecture_(software)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hexagonal architecture - Alistair Cockburn",
+      "url": "https://alistair.cockburn.us/hexagonal-architecture",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

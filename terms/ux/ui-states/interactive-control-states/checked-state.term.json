@@ -1,0 +1,31 @@
+{
+  "term": "Checked state",
+  "aka": ["Checked", "aria-checked"],
+  "meaning": "A small square or circle in a form now has its tick or dot, showing that this option is on.",
+  "definition": "On state of a checkbox, radio button or similar control.",
+  "phrases": [
+    "little box has a tick in it after I click",
+    "show which options in the form are turned on",
+    "terms and conditions box is already ticked on a sign-up form",
+    "people can't tell which extras they have already chosen in my order form",
+    "setup program where create desktop shortcut already has its little mark",
+    "i clicked the empty square and now there is a hook in it",
+    "box ticked option on",
+    "like the cross on my ballot paper, only in a web form"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Checkbox Pattern (W3C ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aria-checked (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-checked",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

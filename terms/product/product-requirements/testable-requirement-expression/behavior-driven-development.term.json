@@ -1,0 +1,44 @@
+{
+  "term": "Behavior-driven development",
+  "aka": ["BDD"],
+  "meaning": "Before building, business people, developers and testers agree on concrete example situations in plain sentences, and those sentences then run as automatic checks.",
+  "definition": "Agile practice of specifying behavior through collaboratively written concrete examples that become automated tests.",
+  "phrases": [
+    "developers build something other than what the business asked for",
+    "write requirements as readable examples that the computer can also run",
+    "team writes Given, When, Then sentences before any code",
+    "customer and programmers keep talking past each other until delivery",
+    "cucumber, the tool that runs sentences like 'given i have 5 apples'",
+    "we sit with the shop owner, write down examples, and later they turn green",
+    "plain sentence examples become tests",
+    "i plan weddings and go through 'what if it rains' with everyone first, do coders do that"
+  ],
+  "examples": [
+    {
+      "work": "BDD in Action",
+      "kind": "book",
+      "year": 2014,
+      "how": "Teaches the practice from requirements to automated scenarios."
+    },
+    {
+      "work": "Cucumber",
+      "kind": "software",
+      "year": null,
+      "how": "Runs scenarios written in plain language as automated tests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Behaviour-Driven Development (Cucumber)",
+      "url": "https://cucumber.io/docs/bdd/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Behavior-driven development",
+      "url": "https://en.wikipedia.org/wiki/Behavior-driven_development",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

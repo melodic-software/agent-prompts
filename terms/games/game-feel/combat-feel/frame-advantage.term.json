@@ -1,0 +1,44 @@
+{
+  "term": "Frame advantage",
+  "aka": [],
+  "meaning": "After a strike is blocked or lands, you want to know which of the two fighters can move first, and by how many split seconds.",
+  "definition": "Difference in frames between when attacker and defender can act again after a hit or block.",
+  "phrases": [
+    "after my punch is blocked, who gets to move first",
+    "why do I always lose when I attack right after guarding",
+    "what do plus 2 and minus 5 mean in Tekken",
+    "how do i know when it's my turn again after he hits my guard",
+    "street fighter 6 training mode shows a number like +3 after i land a hit",
+    "we both stop, then he can punch again and i'm still stuck",
+    "who recovers sooner after contact",
+    "like a race where one runner gets a tiny head start after each bell"
+  ],
+  "examples": [
+    {
+      "work": "Tekken 8",
+      "kind": "game",
+      "year": 2024,
+      "how": "Players judge each blocked move by who recovers first."
+    },
+    {
+      "work": "Street Fighter 6",
+      "kind": "game",
+      "year": 2023,
+      "how": "Training tools show who can act first after an exchange."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jump to content",
+      "url": "https://en.wiktionary.org/wiki/Appendix:Glossary_of_fighting_games",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - Dustloop Wiki",
+      "url": "https://www.dustloop.com/w/Glossary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

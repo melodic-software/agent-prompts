@@ -1,0 +1,44 @@
+{
+  "term": "Binary compatibility",
+  "aka": ["ABI compatibility"],
+  "meaning": "I swap in a newer version of a shared library file, and programs that were already built against the old one keep running without being rebuilt.",
+  "definition": "Compatibility letting already compiled programs run with a new library version without recompilation.",
+  "phrases": [
+    "updated a DLL and the old program crashes until I rebuild it",
+    "replace a shared library without recompiling every program that uses it",
+    "old Windows program still runs on a much newer Windows",
+    "customers should drop in our new .so file without us shipping their programs again",
+    "glibc lets me run a linux program that was compiled ten years ago",
+    "i replaced one file in the folder and the old exe still starts",
+    "new dll works with old exe",
+    "new bulb fits the old socket, no electrician, what is that for finished programs"
+  ],
+  "examples": [
+    {
+      "work": "GNU C Library",
+      "kind": "software",
+      "year": null,
+      "how": "Versioned symbols keep programs built against older releases running"
+    },
+    {
+      "work": "Microsoft Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Many programs compiled for older versions still run on newer ones"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Binary Compatibility Issues With C++, KDE Community Wiki",
+      "url": "https://community.kde.org/Policies/Binary_Compatibility_Issues_With_C%2B%2B",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Binary-code compatibility, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Binary_compatibility",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

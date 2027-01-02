@@ -1,0 +1,50 @@
+{
+  "term": "Exception chaining",
+  "aka": ["chained exceptions"],
+  "meaning": "When a low-level failure is turned into a clearer one, the original failure stays attached, so the report shows both and which one caused the other.",
+  "definition": "Attaching the original exception as the cause of a newly raised one.",
+  "phrases": [
+    "error report says \"caused by\" and then lists another error below it",
+    "throw my own error without losing the original one",
+    "Python prints \"the above exception was the direct cause of the following exception\"",
+    "users see settings could not load, but i lost the file not found behind it",
+    "c#'s innerexception holds the first failure inside the second one",
+    "i catch one failure, throw a nicer one, and the log shows both below each other",
+    "keep original cause inside new error",
+    "doctor's letter says fainted, due to low sugar, due to no breakfast, i want crashes like that"
+  ],
+  "examples": [
+    {
+      "work": "PEP 3134",
+      "kind": "standard",
+      "year": 2005,
+      "how": "Proposes linked exceptions and embedded tracebacks for Python."
+    },
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "Stack traces show linked exceptions after the words \"Caused by\"."
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "The statement \"raise from\" links a new exception to its cause."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PEP 3134: Exception Chaining and Embedded Tracebacks",
+      "url": "https://peps.python.org/pep-3134/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exception chaining",
+      "url": "https://en.wikipedia.org/wiki/Exception_chaining",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

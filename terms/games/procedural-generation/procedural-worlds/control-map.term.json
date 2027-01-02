@@ -1,0 +1,38 @@
+{
+  "term": "Control map",
+  "aka": [],
+  "meaning": "A picture laid over a game landscape whose stored values tell each spot which ground material to show there, such as grass, rock or mud.",
+  "definition": "Texture over terrain whose pixel values steer per-location attributes, chiefly the blend of ground textures.",
+  "phrases": [
+    "image that says where grass, rock and mud appear on my landscape",
+    "ground material changes in the wrong places, where is that stored",
+    "file behind the ground painting brush in a landscape editor",
+    "i painted a path in the editor, where does the engine remember that",
+    "unity landscape keeps a red, green and blue image for its ground layers",
+    "a strange red and green picture appeared in the folder next to my landscape",
+    "image channels choose ground materials",
+    "color by numbers sheet for the floor, red is grass and blue is rock"
+  ],
+  "examples": [
+    {
+      "work": "Terrain3D",
+      "kind": "software",
+      "year": null,
+      "how": "Stores which ground textures each spot of the landscape uses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Terrain3D: Control map format",
+      "url": "https://terrain3d.readthedocs.io/en/stable/docs/controlmap_format.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unity HDRP: Terrain Lit shader",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Terrain-Lit-Shader.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

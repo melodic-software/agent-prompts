@@ -1,0 +1,44 @@
+{
+  "term": "Lock contention",
+  "aka": [],
+  "meaning": "Many parts of a program want the same key at the same time, so they spend their time queuing for it, and adding processor cores hardly helps.",
+  "definition": "Condition in which threads often try to acquire a held lock and must wait.",
+  "phrases": [
+    "program does not get faster with more processor cores",
+    "threads spend most of their time waiting for the same lock",
+    "database slows down when many users update the same row",
+    "i bought a server with 64 cores and my program is still just as slow",
+    "python threads fight over the gil and get no faster",
+    "the profiler shows my threads mostly blocked, with short bursts of work",
+    "too many threads one mutex slow",
+    "one bathroom for ten flatmates in the morning, as a computer problem"
+  ],
+  "examples": [
+    {
+      "work": "CPython",
+      "kind": "software",
+      "year": null,
+      "how": "Threads traditionally compete for one global interpreter lock."
+    }
+  ],
+  "sources": [
+    {
+      "title": "jemalloc manual page",
+      "url": "https://jemalloc.net/jemalloc.3.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lock (computer science) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lock_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introducing Glommio, a thread-per-core crate for Rust and Linux (Datadog)",
+      "url": "https://www.datadoghq.com/blog/engineering/introducing-glommio/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

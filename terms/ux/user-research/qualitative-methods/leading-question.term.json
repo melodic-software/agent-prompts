@@ -1,0 +1,44 @@
+{
+  "term": "Leading question",
+  "aka": [],
+  "meaning": "The way someone asks already hints at the answer they want, so people simply agree instead of saying what they really think.",
+  "definition": "Question whose wording or assumptions suggest a particular answer.",
+  "phrases": [
+    "interviewer asked wasn't that confusing and I just said yes",
+    "how to ask for feedback without putting words in someone's mouth",
+    "lawyer objects because the wording tells the witness what to say",
+    "everyone agreed with me in the interviews, maybe it was how i asked",
+    "that experiment where saying smashed made people remember the car crash as faster",
+    "she said you liked that, didn't you, so i nodded",
+    "wording that pushes towards an answer",
+    "dad asks you don't want ice cream, do you, that's not fair asking"
+  ],
+  "examples": [
+    {
+      "work": "Yes, Prime Minister",
+      "kind": "series",
+      "year": 1986,
+      "how": "Sir Humphrey shows how a chain of questions steers a survey answer."
+    },
+    {
+      "work": "Reconstruction of Automobile Destruction",
+      "kind": "paper",
+      "year": 1974,
+      "how": "Loftus and Palmer show that question wording changes remembered car speeds."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Leading question - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Leading_question",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User Interviews 101 - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/user-interviews/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

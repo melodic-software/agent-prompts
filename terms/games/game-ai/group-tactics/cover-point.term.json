@@ -1,0 +1,44 @@
+{
+  "term": "Cover point",
+  "aka": ["cover node", "cover spot"],
+  "meaning": "An invisible marker in a game level, beside a wall or crate, that tells computer-controlled fighters: here you can crouch and be safe from shots from that side.",
+  "definition": "Marked position beside an obstacle offering protection from fire, annotated with direction and height.",
+  "phrases": [
+    "how do enemies know which crate they can hide behind",
+    "mark places in my level where soldiers can duck from bullets",
+    "enemies in Gears of War run to low walls and shoot from there",
+    "my soldiers stand in the open, i want to show them the safe places",
+    "counter-strike bots know the good corners because the map file lists them",
+    "i place little flags behind boxes and the enemies kneel there",
+    "duck here marker behind wall",
+    "paintball field owner, dots on my plan for the safe side of each barrel"
+  ],
+  "examples": [
+    {
+      "work": "Gears of War",
+      "kind": "game",
+      "year": 2006,
+      "how": "Enemies run between low walls and shoot from behind them."
+    },
+    {
+      "work": "F.E.A.R.",
+      "kind": "game",
+      "year": 2005,
+      "how": "Soldiers move to protected positions and fire from there."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tactical Position Selection: An Architecture and Query Language (Game AI Pro)",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter26_Tactical_Position_Selection.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cover (The Level Design Book)",
+      "url": "https://book.leveldesignbook.com/process/combat/cover",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

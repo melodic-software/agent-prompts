@@ -1,0 +1,38 @@
+{
+  "term": "Fade-in",
+  "aka": ["fade up"],
+  "meaning": "The screen starts completely black, and the picture slowly appears until it is fully visible, often at the very beginning.",
+  "definition": "Transition in which the picture gradually appears from a solid color, usually black.",
+  "phrases": [
+    "picture slowly appears out of black at the start of a film",
+    "start my video gently instead of with a sudden picture",
+    "first face in The Godfather slowly comes out of the darkness",
+    "my video starts with a slap of brightness, i want it to come up gradually",
+    "imovie has a switch in the settings that makes the project begin in darkness",
+    "nothing to see at first, then shapes, then a room",
+    "gradual opening from black",
+    "in the theater we turn the dimmer up slowly, how do i start a video so"
+  ],
+  "examples": [
+    {
+      "work": "The Godfather",
+      "kind": "film",
+      "year": 1972,
+      "how": "A man speaks in darkness before his face slowly appears."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dissolve (filmmaking)",
+      "url": "https://en.wikipedia.org/wiki/Dissolve_(filmmaking)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Ablation study",
+  "aka": ["Ablation", "Ablation testing"],
+  "meaning": "Taking one piece out of a finished system and testing again, to learn how much that piece really contributes to the result.",
+  "definition": "Experiment that removes or disables components one at a time to measure each one's contribution.",
+  "phrases": [
+    "how do I find out which part of my system actually helps",
+    "remove one instruction at a time and see if results get worse",
+    "table in a research paper showing results without each component",
+    "my prompt has ten parts and i suspect half of them do nothing",
+    "like leaving one ingredient out of grandma's soup to see if anyone notices",
+    "they switch off one bit of the model at a time and look how far the score drops",
+    "leave one part out, retest",
+    "mechanic unplugs one cable after another to see which one matters, but for ai papers"
+  ],
+  "examples": [
+    {
+      "work": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "kind": "paper",
+      "year": 2018,
+      "how": "A section removes parts of the training method and reports the effect."
+    },
+    {
+      "work": "Rich Feature Hierarchies for Accurate Object Detection and Semantic Segmentation",
+      "kind": "paper",
+      "year": 2013,
+      "how": "Tests the detector layer by layer to see what matters."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apodex Discovery: Reality Benchmarks and Environments for Evaluating and Building Discoverative Artificial Intelligence",
+      "url": "https://arxiv.org/pdf/2608.11341",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ncbi.nlm.nih.gov",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12028196/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ablation (artificial intelligence)",
+      "url": "https://en.wikipedia.org/wiki/Ablation_(artificial_intelligence)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

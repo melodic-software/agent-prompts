@@ -1,0 +1,50 @@
+{
+  "term": "Grammar-constrained decoding",
+  "aka": ["grammar-based decoding"],
+  "meaning": "The AI writes code or nested data that must never contain a syntax error, so a formal set of nesting rules decides at every step which symbols may come next.",
+  "definition": "Constrained decoding whose constraint is a formal grammar, usually context-free.",
+  "phrases": [
+    "make the AI write SQL that always follows the syntax rules",
+    "brackets inside brackets must always be closed correctly by the AI",
+    "give the model a rule file of the language it must write",
+    "the generated sql is nearly right, but every tenth query won't parse",
+    "llama.cpp takes a .gbnf file so that it can only write proper chess notation",
+    "i write root ::= and some rules, and the chatbot follows them to the letter",
+    "bnf rules restrict generated code",
+    "as a language teacher i'd like a bot that cannot form a sentence against my rule book"
+  ],
+  "examples": [
+    {
+      "work": "Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Uses formal grammars to control output for language tasks"
+    },
+    {
+      "work": "llama.cpp",
+      "kind": "software",
+      "year": null,
+      "how": "Accepts grammar files that restrict the output"
+    },
+    {
+      "work": "XGrammar",
+      "kind": "software",
+      "year": null,
+      "how": "Enforces grammars on the output of language models"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning",
+      "url": "https://arxiv.org/abs/2305.13971",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Language Model Evaluation Harness",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

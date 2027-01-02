@@ -1,0 +1,50 @@
+{
+  "term": "Alpha-beta pruning",
+  "aka": ["alpha-beta search"],
+  "meaning": "A chess program looks many moves ahead but skips a whole line of play as soon as one reply proves it worse than a move already found.",
+  "definition": "Optimization of minimax search that skips branches unable to change the result.",
+  "phrases": [
+    "chess program takes forever because it looks at every possible reply",
+    "skip moves that cannot change the result when searching a board game",
+    "how do engines like Stockfish look so many moves ahead",
+    "my connect four program crawls beyond six moves, what can it leave out",
+    "how did deep blue avoid wasting time on hopeless lines against kasparov",
+    "it finds one bad answer and doesn't even look at the rest",
+    "cut useless branches chess search",
+    "i leave a shop at the first price that's worse, can a checkers program do that"
+  ],
+  "examples": [
+    {
+      "work": "An Analysis of Alpha-Beta Pruning",
+      "kind": "paper",
+      "year": 1975,
+      "how": "Donald Knuth and Ronald Moore analyze the method and its efficiency."
+    },
+    {
+      "work": "Deep Blue",
+      "kind": "device",
+      "year": null,
+      "how": "The chess computer that beat Garry Kasparov used a parallel alpha-beta search."
+    },
+    {
+      "work": "Stockfish",
+      "kind": "software",
+      "year": null,
+      "how": "This chess engine builds on alpha-beta search."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alpha-beta pruning",
+      "url": "https://en.wikipedia.org/wiki/Alpha-beta_pruning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "chessprogramming.org",
+      "url": "https://www.chessprogramming.org/Alpha-Beta",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

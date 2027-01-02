@@ -1,0 +1,38 @@
+{
+  "term": "Sort key",
+  "aka": [],
+  "meaning": "Besides what is shown, each entry has a hidden value that decides its place in the list, so The Beatles stand under B.",
+  "definition": "Value derived from or stored with an item, compared in place of its visible text when sorting.",
+  "phrases": [
+    "band names starting with The should be listed under the next word",
+    "Japanese contacts are in a random order although the names look fine",
+    "show one version of a name but order the list by another",
+    "vincent van gogh must be shown like that but be listed under g",
+    "itunes has a second box where you type how an artist should be filed",
+    "i enter another spelling that nobody sees, it only changes the place in the list",
+    "hidden value for list order",
+    "library shelf ignores the a at the start of a title, how do i tell the computer"
+  ],
+  "examples": [
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Categories list people by surname although titles start with the first name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "UTS #10: Unicode Collation Algorithm",
+      "url": "https://www.unicode.org/reports/tr10/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Collation",
+      "url": "https://en.wikipedia.org/wiki/Collation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

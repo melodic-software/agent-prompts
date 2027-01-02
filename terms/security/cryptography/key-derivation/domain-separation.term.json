@@ -1,0 +1,44 @@
+{
+  "term": "Domain separation",
+  "aka": [],
+  "meaning": "A distinct label is mixed into each calculation according to its purpose, so a result made for one job can never be passed off in another.",
+  "definition": "Separation of cryptographic inputs by purpose, usually through unique labels, so outputs are never interchangeable.",
+  "phrases": [
+    "same key and hash serve two purposes, how do I keep them apart",
+    "login token was accepted as a password reset token",
+    "why put a fixed text with the purpose before the data when hashing",
+    "customer took a code from one of our features, used it in another, and it worked",
+    "bitcoin wallets put the words 'bitcoin signed message' in front before signing, what for",
+    "they write a little label like email-confirm-v1 in front before making the code",
+    "purpose label mixed into hash",
+    "cloakroom ticket must not get me into the cinema, so print its use on every ticket"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9380: Hashing to Elliptic Curves",
+      "kind": "standard",
+      "year": 2023,
+      "how": "Requires a tag that separates different uses of the hash."
+    },
+    {
+      "work": "FIPS 202: SHA-3 Standard",
+      "kind": "standard",
+      "year": 2015,
+      "how": "Appends different suffix bits for its hash and extendable-output functions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9380: Hashing to Elliptic Curves",
+      "url": "https://www.rfc-editor.org/rfc/rfc9380",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain separation",
+      "url": "https://en.wikipedia.org/wiki/Domain_separation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

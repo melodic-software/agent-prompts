@@ -1,0 +1,44 @@
+{
+  "term": "TIES-Merging",
+  "aka": ["TIES", "TrIm, Elect Sign, and Merge"],
+  "meaning": "You combine several specially trained models; tiny changes are dropped, and where the models pull a number up or down, the stronger side wins.",
+  "definition": "Model merging method that trims small delta weights, elects signs and averages the agreeing values.",
+  "phrases": [
+    "my combined model is worse than each of the originals",
+    "combine several fine-tuned models that pull weights in opposite directions",
+    "which blending method lets models vote on plus or minus",
+    "when i fuse three fine-tunes, plus and minus changes wipe each other out",
+    "mergekit method with a density setting, for three or more models",
+    "small edits are set to zero, then each number goes the way most models want",
+    "majority sign fuse several models",
+    "family decides on dinner, shrugs don't count and the bigger camp wins"
+  ],
+  "examples": [
+    {
+      "work": "TIES-Merging: Resolving Interference When Merging Models",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Introduces the method and its three steps."
+    },
+    {
+      "work": "mergekit",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a merge method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Merge Large Language Models with mergekit - Hugging Face",
+      "url": "https://huggingface.co/blog/mlabonne/merge-models",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TIES-Merging: Resolving Interference When Merging Models",
+      "url": "https://arxiv.org/abs/2306.01708",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

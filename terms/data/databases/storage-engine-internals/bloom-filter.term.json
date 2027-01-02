@@ -1,0 +1,56 @@
+{
+  "term": "Bloom filter",
+  "aka": [],
+  "meaning": "A tiny memory-saving check that says either definitely not in the collection or probably in it, so most pointless searches can be skipped.",
+  "definition": "Space-efficient probabilistic set-membership structure that can return false positives but never false negatives.",
+  "phrases": [
+    "quickly rule out names that are not in a huge list",
+    "avoid disk lookups for keys that do not exist, using little memory",
+    "membership test that sometimes says yes wrongly but never says no wrongly",
+    "check whether a username is taken without asking the server at every keystroke, rare mistakes allowed",
+    "how chrome used to compare web addresses offline with a giant list of dangerous sites",
+    "row of bits, several get switched on per word, and it answers no or maybe",
+    "bit array, false alarms, never misses",
+    "doorman with a bad memory who is only sure about people he has never seen"
+  ],
+  "examples": [
+    {
+      "work": "Bigtable: A Distributed Storage System for Structured Data",
+      "kind": "paper",
+      "year": 2006,
+      "how": "Uses them to avoid disk reads for absent data."
+    },
+    {
+      "work": "Space/Time Trade-offs in Hash Coding with Allowable Errors",
+      "kind": "paper",
+      "year": 1970,
+      "how": "Burton Bloom's paper that introduced the idea."
+    },
+    {
+      "work": "Apache Cassandra",
+      "kind": "software",
+      "year": null,
+      "how": "Checks them before reading data files from disk."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Efficient Data Structures for Tamper-Evident Logging (USENIX)",
+      "url": "https://static.usenix.org/event/sec09/tech/full_papers/crosby.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bloom filter",
+      "url": "https://en.wikipedia.org/wiki/Bloom_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FIFO compaction style (RocksDB wiki)",
+      "url": "https://github.com/facebook/rocksdb/wiki/FIFO-compaction-style",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

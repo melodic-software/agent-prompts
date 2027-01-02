@@ -1,0 +1,50 @@
+{
+  "term": "TLB miss",
+  "aka": [],
+  "meaning": "The delay when a processor cannot find a memory page's real location in its small quick lookup list and must search the big tables in memory instead.",
+  "definition": "Lookup failure in the translation lookaside buffer, forcing a page table walk.",
+  "phrases": [
+    "random access over gigabytes is slow even beyond ordinary cache trouble",
+    "use bigger memory pages to cut address lookup delays",
+    "processor keeps searching for where a memory page really is",
+    "lookups in my 50 gigabyte hash table are dreadfully slow, huge pages helped, why",
+    "turning on huge pages for postgres made it faster, what did that fix",
+    "i touch one byte in every 4 kb page and it gets super slow",
+    "virtual address lookup slow, page tables",
+    "not on my sticky note, so i search the whole phone book, for memory addresses"
+  ],
+  "examples": [
+    {
+      "work": "What Every Programmer Should Know About Memory",
+      "kind": "paper",
+      "year": 2007,
+      "how": "Explains address translation and its costs."
+    },
+    {
+      "work": "perf",
+      "kind": "software",
+      "year": null,
+      "how": "The Linux tool can count these events for a program."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The java Command",
+      "url": "https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transparent Hugepage Support (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/admin-guide/mm/transhuge.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Translation lookaside buffer",
+      "url": "https://en.wikipedia.org/wiki/Translation_lookaside_buffer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

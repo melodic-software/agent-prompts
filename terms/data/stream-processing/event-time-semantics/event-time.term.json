@@ -1,0 +1,62 @@
+{
+  "term": "Event time",
+  "aka": [],
+  "meaning": "I want to count things by the moment they really happened, as stamped on the record, not by when our system got around to handling them.",
+  "definition": "Time at which an event actually occurred, usually timestamped by the producing device.",
+  "phrases": [
+    "group clicks by when the user clicked, not when the server handled them",
+    "yesterday's offline phone data lands in today's numbers",
+    "replaying old data gives different hourly totals than the first run",
+    "game scores sent hours later from the subway should still count for the hour they were played",
+    "star wars films sorted by when the story takes place, not by the year they came out",
+    "i use the clock written inside the record, not the one on my server",
+    "count by original timestamp in record",
+    "file the letters by the date written on them, not by the day the postman brought them"
+  ],
+  "examples": [
+    {
+      "work": "Streaming Systems",
+      "kind": "book",
+      "year": 2018,
+      "how": "Builds its whole approach on this distinction."
+    },
+    {
+      "work": "The Dataflow Model",
+      "kind": "paper",
+      "year": 2015,
+      "how": "Separates when events happened from when they are handled."
+    },
+    {
+      "work": "Apache Beam",
+      "kind": "software",
+      "year": null,
+      "how": "Assigns records to windows by their own timestamps."
+    },
+    {
+      "work": "Apache Flink",
+      "kind": "software",
+      "year": null,
+      "how": "Lets jobs compute results by when events happened."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache Flink: Timely Stream Processing",
+      "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Dataflow Model (VLDB 2015)",
+      "url": "https://www.vldb.org/pvldb/vol8/p1792-Akidau.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Streaming 102: The world beyond batch",
+      "url": "https://www.oreilly.com/radar/the-world-beyond-batch-streaming-102/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

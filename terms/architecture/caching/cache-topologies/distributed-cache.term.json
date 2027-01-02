@@ -1,0 +1,50 @@
+{
+  "term": "Distributed cache",
+  "aka": ["distributed caching"],
+  "meaning": "Several machines together hold quick copies of data in memory, and all our app servers use this one common pool instead of each keeping its own.",
+  "definition": "Cache partitioned or replicated across multiple networked nodes, shared by many application instances.",
+  "phrases": [
+    "all our web servers should share the same quickly available data",
+    "one machine has too little memory for all our ready answers",
+    "users lose their shopping cart when another server answers them",
+    "eight web servers each remember something else, i want one common memory behind them",
+    "wikipedia runs memcached on a row of machines for all its web servers",
+    "my next click goes to another server and it still has everything ready",
+    "ram pooled across many servers",
+    "five neighbors pool their fridges, and everybody knows which one holds the milk"
+  ],
+  "examples": [
+    {
+      "work": "Hazelcast",
+      "kind": "software",
+      "year": null,
+      "how": "Spreads in-memory data over the members of a cluster."
+    },
+    {
+      "work": "Memcached",
+      "kind": "software",
+      "year": null,
+      "how": "Clients spread keys over a group of independent memory servers."
+    },
+    {
+      "work": "Redis",
+      "kind": "software",
+      "year": null,
+      "how": "Its cluster mode divides keys among several servers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Caching guidance",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/caching",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Distributed cache",
+      "url": "https://en.wikipedia.org/wiki/Distributed_cache",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

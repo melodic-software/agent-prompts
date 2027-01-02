@@ -1,0 +1,44 @@
+{
+  "term": "Signature verification",
+  "aka": ["Digital signature verification"],
+  "meaning": "Before installing a download, your computer checks that it really comes from its publisher and that nobody changed a single bit on the way.",
+  "definition": "Public-key check that a digital signature is valid for the data and the signer's key.",
+  "phrases": [
+    "check that a downloaded program is really from its maker and unchanged",
+    "make our servers refuse packages that were not approved by us",
+    "Linux update says the key of the package source is unknown",
+    "downloaded a wallet app from a mirror, want to be sure it is the maker's own",
+    "android won't install the update because it isn't from the same maker as my app",
+    "gpg says good signature from some name, what did it just do",
+    "check publisher seal before install",
+    "customs officer compares the seal on the crate before letting it in"
+  ],
+  "examples": [
+    {
+      "work": "Debian",
+      "kind": "software",
+      "year": null,
+      "how": "Its package tool checks signed package lists before installing."
+    },
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Can check whether commits and tags were signed with a known key."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Signature verification, NIST CSRC Glossary",
+      "url": "https://csrc.nist.gov/glossary/term/signature_verification",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Digital signature, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Digital_signature",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

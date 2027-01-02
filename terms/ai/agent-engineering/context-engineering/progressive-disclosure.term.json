@@ -1,0 +1,38 @@
+{
+  "term": "Progressive disclosure",
+  "aka": [],
+  "meaning": "The AI sees only short summaries at first and opens the full instructions or details only when the job at hand needs them.",
+  "definition": "Context management that loads summaries first and details only when relevant.",
+  "phrases": [
+    "my AI instructions are so long that it ignores half of them",
+    "give the assistant details only at the moment it needs them",
+    "assistant reads a short list of guides and opens just the right one",
+    "loading every manual at the start is slow, fetch a chapter when needed",
+    "claude's skills show just a name and one line until they're wanted",
+    "first there are only titles, the full page opens when the ai asks",
+    "short overview first, rest on demand",
+    "menu first, then the recipe just for the dish ordered, for ai instructions"
+  ],
+  "examples": [
+    {
+      "work": "Claude Code",
+      "kind": "software",
+      "year": null,
+      "how": "Loads the full text of a skill only when it is used."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Effective context engineering for AI agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Agent Skills overview (Claude documentation)",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

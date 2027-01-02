@@ -1,0 +1,44 @@
+{
+  "term": "Backdrop blur",
+  "aka": ["Background blur"],
+  "meaning": "Whatever lies behind a see-through panel turns soft and out of focus, while the panel’s own text and everything outside it stay sharp.",
+  "definition": "Blur filter applied to content behind a translucent element, leaving the element's own content sharp.",
+  "phrases": [
+    "blur only what is behind my menu, not the menu itself",
+    "text on a see-through bar is hard to read over photos",
+    "phone control panel makes the apps behind it go fuzzy",
+    "my see-through header is unreadable when pictures pass under it",
+    "the windows 11 start menu smears whatever is underneath it",
+    "the popup is crisp but the photo under it looks like through a steamed window",
+    "css smear content under transparent panel",
+    "like breathing on the glass in front of a picture, only under the menu"
+  ],
+  "examples": [
+    {
+      "work": "iOS",
+      "kind": "software",
+      "year": null,
+      "how": "Control Center softens the screen that lies behind it."
+    },
+    {
+      "work": "Windows 11",
+      "kind": "software",
+      "year": null,
+      "how": "Its acrylic surfaces soften what lies behind menus and flyouts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tailwind CSS: backdrop-filter: blur()",
+      "url": "https://tailwindcss.com/docs/backdrop-filter-blur",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Figma Help: Apply shadow or blur effects",
+      "url": "https://help.figma.com/hc/en-us/articles/360041488473-Apply-shadow-or-blur-effects",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

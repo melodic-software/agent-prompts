@@ -1,0 +1,50 @@
+{
+  "term": "Masking-shadowing function",
+  "aka": ["geometry term", "shadowing-masking function", "geometric attenuation"],
+  "meaning": "The part of a shine calculation that accounts for tiny bumps blocking each other, so some never get light and others cannot be seen, above all at low angles.",
+  "definition": "Microfacet BRDF factor giving the fraction of microfacets neither shadowed nor masked.",
+  "phrases": [
+    "rough metal gets far too bright at the edges in my renderer",
+    "formula for tiny bumps hiding each other from light and viewer",
+    "what is the G in the shiny reflection equation",
+    "without one factor my rough floor turns blinding white toward the horizon",
+    "alps at sunset, peaks keep the sun off each other, but tiny, on metal",
+    "looking along the sandpaper i see only the front bumps, the rest is hidden",
+    "grains shade one another, dimmer gleam",
+    "short people behind tall ones at a concert, same with the grains on a surface"
+  ],
+  "examples": [
+    {
+      "work": "Microfacet Models for Refraction through Rough Surfaces",
+      "kind": "paper",
+      "year": 2007,
+      "how": "Derives such a factor for rough reflection and refraction."
+    },
+    {
+      "work": "A Reflectance Model for Computer Graphics",
+      "kind": "paper",
+      "year": 1982,
+      "how": "Includes a factor for small grooves that block light."
+    }
+  ],
+  "sources": [
+    {
+      "title": "glTF 2.0 Specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Based Rendering: Roughness Using Microfacet Theory",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Roughness_Using_Microfacet_Theory",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microfacet Models for Refraction through Rough Surfaces",
+      "url": "https://www.graphics.cornell.edu/~bjw/microfacetbsdf.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "ICtCp",
+  "aka": ["ICtCp color space"],
+  "meaning": "A way to store very bright, colorful video as one brightness number and two color numbers, so that changing brightness hardly shifts the hue and squeezing the file hurts less.",
+  "definition": "Dolby color representation for HDR video with intensity and two chroma components, defined in Rec. 2100.",
+  "phrases": [
+    "blue sky turns purple when I compress or brighten HDR video",
+    "video color format that separates brightness from color better than YCbCr",
+    "which color format does Dolby Vision streaming video use",
+    "squeezing my 10-bit sunset makes faces blotchy with the usual three video channels",
+    "dolby paper that says its three channels beat y, cb and cr",
+    "media player info shows one i and two odd c letters instead of yuv",
+    "intensity, blue-yellow, red-green, hdr video",
+    "eye see tee something, weird letters in my bright film export"
+  ],
+  "examples": [
+    {
+      "work": "Rec. ITU-R BT.2100",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Defines it as a signal format for HDR television."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color HDR Module Level 1",
+      "url": "https://www.w3.org/TR/css-color-hdr-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ICtCp",
+      "url": "https://en.wikipedia.org/wiki/ICtCp",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

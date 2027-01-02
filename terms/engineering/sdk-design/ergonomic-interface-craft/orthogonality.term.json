@@ -1,0 +1,38 @@
+{
+  "term": "Orthogonality",
+  "aka": ["Orthogonal design"],
+  "meaning": "Changing one thing has no side effects on anything unrelated, and any option can be freely combined with any other without special exceptions.",
+  "definition": "Design property: changing one feature or component has no side effects on others, so they combine freely.",
+  "phrases": [
+    "I change one setting and something unrelated changes too",
+    "design options that work in any combination without special cases",
+    "in this language some features only work together in certain ways",
+    "turning on dark mode changed my language, these two should not affect each other",
+    "etch a sketch, one knob only sideways, one only up and down, like that for software",
+    "i can pick any size with any colour with any shape and nothing complains",
+    "independent options, no side effects",
+    "mixer desk, bass knob leaves treble alone, what is the maths word for that in code"
+  ],
+  "examples": [
+    {
+      "work": "The Pragmatic Programmer",
+      "kind": "book",
+      "year": 1999,
+      "how": "A section explains it with helicopter controls that all affect each other."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Orthogonality (programming)",
+      "url": "https://en.wikipedia.org/wiki/Orthogonality_(programming)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "resolver spec",
+      "url": "https://github.com/tokens-studio/resolver-spec",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Untyped lambda calculus",
+  "aka": ["Pure lambda calculus"],
+  "meaning": "A tiny theoretical language made only of functions, where anything may be applied to anything, even to itself, and which can still express every possible calculation.",
+  "definition": "Turing-complete lambda calculus of only variables, abstraction and application, without types.",
+  "phrases": [
+    "build numbers and conditions out of nothing but functions",
+    "smallest language that can calculate everything, without any kinds of data",
+    "function applied to itself that keeps running forever, in Church's notation",
+    "i want to write an interpreter that knows just three sorts of expressions",
+    "the y combinator trick, before it was the name of a startup investor",
+    "page full of greek letters and dots, λx.x x and so on",
+    "only functions, no types, church numerals",
+    "the only toy is a machine that eats machines and spits out machines"
+  ],
+  "examples": [
+    {
+      "work": "An Unsolvable Problem of Elementary Number Theory",
+      "kind": "paper",
+      "year": 1936,
+      "how": "Alonzo Church uses it to define what can be calculated."
+    },
+    {
+      "work": "Lisp",
+      "kind": "software",
+      "year": null,
+      "how": "Borrows its notation for anonymous functions from this calculus."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Well-typed programs can't be blamed",
+      "url": "https://homepages.inf.ed.ac.uk/wadler/papers/blame/blame.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lambda calculus - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lambda_calculus",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Lambda Calculus - Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/lambda-calculus/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

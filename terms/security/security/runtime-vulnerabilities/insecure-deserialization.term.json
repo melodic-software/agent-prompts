@@ -1,0 +1,44 @@
+{
+  "term": "Insecure deserialization",
+  "aka": ["unsafe deserialization", "deserialization of untrusted data"],
+  "meaning": "A program rebuilds its stored objects from a file or message that a stranger could have altered, and while rebuilding them it runs the stranger's commands.",
+  "definition": "Vulnerability in which deserializing untrusted data lets an attacker control which objects are created or code run.",
+  "phrases": [
+    "loading a saved file from a stranger ran commands on my computer",
+    "is it risky to open a downloaded Python pickle file",
+    "session data in the cookie was edited and took over the server",
+    "our java server unpacks objects from a message queue and someone got in that way",
+    "the 2015 java trick that opened weblogic and jenkins with one prepared object",
+    "i changed one letter in a long base64 cookie and the java server did strange things",
+    "loading stored objects runs strangers' code",
+    "a stranger's saved game is like instant soup, add water and the poison wakes up"
+  ],
+  "examples": [
+    {
+      "work": "React2Shell",
+      "kind": "event",
+      "year": 2025,
+      "how": "Crafted messages to React Server Components ran code on servers"
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "Its manual warns against loading pickle data from untrusted sources"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deserialization Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Deserialization_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Insecure deserialization, PortSwigger",
+      "url": "https://portswigger.net/web-security/deserialization",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

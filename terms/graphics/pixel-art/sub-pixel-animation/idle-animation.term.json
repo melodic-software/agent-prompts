@@ -1,0 +1,50 @@
+{
+  "term": "Idle animation",
+  "aka": ["Idle", "Idle motion"],
+  "meaning": "The gentle breathing and swaying that a game character keeps repeating while you do not press anything.",
+  "definition": "Looping animation played while a character has no other action or input.",
+  "phrases": [
+    "my character freezes like a statue when I let go of the controls",
+    "a loop of breathing and swaying for a character who just stands there",
+    "what Mario does while you leave the controller alone",
+    "nobody is touching the buttons and my hero looks like a cardboard cutout",
+    "ryu in street fighter ii bobbing up and down while he waits for you",
+    "chest goes up and down, shoulders too, then it starts again, he just stands",
+    "standing around loop, game hero",
+    "what is it called when the game man waits for me and rocks a little"
+  ],
+  "examples": [
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Characters breathe and shift while they stand around."
+    },
+    {
+      "work": "Super Mario 64",
+      "kind": "game",
+      "year": 1996,
+      "how": "Mario looks around and falls asleep when left alone."
+    },
+    {
+      "work": "Sonic the Hedgehog",
+      "kind": "game",
+      "year": 1991,
+      "how": "Sonic taps his foot when the player waits too long."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Idle animation",
+      "url": "https://en.wikipedia.org/wiki/Idle_animation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/enemy-design-and-enemy-ai-for-melee-combat-systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "NaN",
+  "aka": ["Not a number"],
+  "meaning": "The special result a computer gives when a calculation has no meaningful answer, such as zero divided by zero. It is not even equal to itself.",
+  "definition": "Special floating-point value for undefined or unrepresentable results, unequal to every value including itself.",
+  "phrases": [
+    "my health bar suddenly shows three odd letters instead of an amount",
+    "zero divided by zero in code, what do I get back",
+    "a value in JavaScript that is not equal to itself",
+    "my player vanished and his position has letters instead of digits",
+    "the joke talk where javascript sings the batman song",
+    "i typed the root of minus one and got three letters",
+    "calculation result without meaning",
+    "share zero cookies among zero kids, what does the computer say"
+  ],
+  "examples": [
+    {
+      "work": "IEEE 754",
+      "kind": "standard",
+      "year": 1985,
+      "how": "Defines this value for binary floating-point arithmetic."
+    },
+    {
+      "work": "JavaScript",
+      "kind": "software",
+      "year": null,
+      "how": "Converting a word to a number gives this value."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: NaN",
+      "url": "https://en.wikipedia.org/wiki/NaN",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDN: NaN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NaN",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

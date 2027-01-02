@@ -1,0 +1,38 @@
+{
+  "term": "Specular map",
+  "aka": ["specular mask"],
+  "meaning": "A picture laid over a model that sets how strongly each spot shines, so metal fittings gleam while the wood beside them stays dull.",
+  "definition": "Texture setting per-point intensity, and optionally color, of specular reflection.",
+  "phrases": [
+    "only the metal edge of my crate should shine, not the wood",
+    "picture that controls how strong highlights are at each spot",
+    "lips and eyes should gleam more than the cheeks",
+    "the whole leather bag gleams the same, but only the buckle should",
+    "doom 3 models had an extra image that said where things gleam",
+    "grayscale image where the light parts of my model gleam and the dark parts don't",
+    "black and white image controls shine",
+    "makeup artist asking where to paint which parts of a digital face look oily"
+  ],
+  "examples": [
+    {
+      "work": "Doom 3",
+      "kind": "game",
+      "year": 2004,
+      "how": "Metal and skin get highlights of different strength under moving lights"
+    }
+  ],
+  "sources": [
+    {
+      "title": "LearnOpenGL: Lighting maps",
+      "url": "https://learnopengl.com/Lighting/Lighting-maps",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marmoset: PBR Texture Conversion",
+      "url": "https://marmoset.co/posts/pbr-texture-conversion/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Open GOP",
+  "aka": [],
+  "meaning": "Compressing video so that some pictures at the start of a group borrow from the group before. Saves a little data, but jumping there can briefly show broken pictures.",
+  "definition": "Group of pictures with leading frames that may reference the preceding group.",
+  "phrases": [
+    "Broken pictures right after cutting a compressed clip at a full picture",
+    "Save some bitrate by letting picture groups lean on each other",
+    "Blu-ray encode setting that lets groups borrow from the previous one",
+    "first few pictures after my cut are garbage because they lean on the deleted part",
+    "x265 has this switched on by default and my clips join badly",
+    "i jump to a chapter and two or three broken pictures flash by first",
+    "picture groups not independent, borrow backwards",
+    "a chapter that starts mid-sentence, so you need the last page of the one before"
+  ],
+  "examples": [
+    {
+      "work": "x265",
+      "kind": "software",
+      "year": null,
+      "how": "Offers this structure as an encoder option."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg Codecs Documentation",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Group of pictures (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Group_of_pictures",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Refactoring",
+  "aka": ["Code refactoring"],
+  "meaning": "You tidy up the inside of a program in small steps so it is easier to understand and change, while it keeps doing exactly the same as before.",
+  "definition": "Restructuring existing code in small behavior-preserving transformations to improve its internal structure.",
+  "phrases": [
+    "clean up messy code without changing what it does",
+    "how can I make old code easier to work with safely",
+    "spent a week at work improving code and users noticed nothing",
+    "my script works but is ugly inside, how do i improve it bit by bit",
+    "the menu in intellij with rename, extract and move for tidying a program",
+    "i split long functions and rename things, and the answers stay the same",
+    "improve program structure, same behavior",
+    "reorganizing the kitchen drawers while the restaurant serves the same dishes, but for software"
+  ],
+  "examples": [
+    {
+      "work": "Refactoring",
+      "kind": "book",
+      "year": 1999,
+      "how": "Made the practice widely known and catalogs its steps."
+    },
+    {
+      "work": "IntelliJ IDEA",
+      "kind": "software",
+      "year": null,
+      "how": "Offers automated steps such as renaming and extracting."
+    },
+    {
+      "work": "Visual Studio Code",
+      "kind": "software",
+      "year": null,
+      "how": "Offers automated steps such as renaming a symbol everywhere."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Code refactoring (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Code_refactoring",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Refactoring.com (Martin Fowler)",
+      "url": "https://refactoring.com/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Autocomplete attribute",
+  "aka": ["autocomplete", "HTML autocomplete attribute"],
+  "meaning": "The label in a web page's code that tells the browser which personal detail a box wants, so it can offer my saved email or phone number.",
+  "definition": "HTML attribute declaring a field's expected input purpose, for autofill and assistive technology.",
+  "phrases": [
+    "browser offers my email in the phone number box, how do I tell it",
+    "want the page code to say this box is for a postal code",
+    "password manager does not recognize the new password box on my sign-up page",
+    "iphone does not offer the code from the text message in my login form",
+    "accessibility audit, wcag 1.3.5, says my name and email inputs need a purpose in the code",
+    "i put given-name and family-name in the html, and chrome suggests the right things",
+    "html hint for saved browser data",
+    "name tag on the box so the browser knows whether to hand over street or phone"
+  ],
+  "examples": [
+    {
+      "work": "Web Content Accessibility Guidelines 2.1",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Asks that the purpose of personal data fields is readable by software."
+    },
+    {
+      "work": "HTML5 (W3C Recommendation)",
+      "kind": "standard",
+      "year": 2014,
+      "how": "Defines the attribute and its list of permitted values."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Identify Input Purpose",
+      "url": "https://www.w3.org/WAI/WCAG21/Understanding/identify-input-purpose.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTML attribute: autocomplete",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/autocomplete",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "TIME_WAIT",
+  "aka": ["TIME-WAIT state"],
+  "meaning": "After hanging up, the computer that hung up first keeps the finished connection on its books for a minute or so, in case late messages still turn up.",
+  "definition": "TCP state in which the active closer waits before discarding the connection, absorbing delayed segments.",
+  "phrases": [
+    "thousands of closed connections still show up in the list on my server",
+    "restarted server says address already in use although the old one is gone",
+    "why does a finished connection linger for a minute before it disappears",
+    "our load test dies after 28000 connections because no local ports are left",
+    "stevens' old network book calls this leftover connection state our friend",
+    "netstat on my windows pc is full of finished browser connections with pid 0",
+    "closed socket lingers 60 seconds",
+    "hotel keeps the room blocked a minute after checkout in case a late parcel comes"
+  ],
+  "examples": [
+    {
+      "work": "RFC 793",
+      "kind": "standard",
+      "year": 1981,
+      "how": "Defines it as one of the TCP states."
+    },
+    {
+      "work": "netstat",
+      "kind": "software",
+      "year": null,
+      "how": "Lists connections in this state by name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9293: Transmission Control Protocol (TCP)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9293",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Troubleshoot port exhaustion issues",
+      "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/networking/tcp-ip-port-exhaustion-troubleshooting",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

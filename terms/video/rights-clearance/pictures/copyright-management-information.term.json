@@ -1,0 +1,38 @@
+{
+  "term": "Copyright management information",
+  "aka": ["CMI"],
+  "meaning": "The maker's name, the title and the terms of use that travel with a picture or song, in a caption, a mark or hidden in the file.",
+  "definition": "Identifying information conveyed with a work, such as title, author, owner and terms of use, protected against removal.",
+  "phrases": [
+    "someone cropped my name off my photo and posted it",
+    "keep my name and terms attached to my picture files",
+    "website strips the author details from photos I upload",
+    "shop took my picture, cut out my signature and acts as if it is theirs",
+    "somebody erased the getty images watermark from a photo, is that alone illegal",
+    "right click, properties, and there is the name of the person who took it",
+    "author name and terms inside file",
+    "shirts have a label sewn in that says who made them, what is that for songs"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Its file information panel stores author and copyright details inside an image."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Copyright Law of the United States, Chapter 12",
+      "url": "https://www.copyright.gov/title17/92chap12.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "17 U.S. Code § 1202 - Integrity of copyright management information",
+      "url": "https://www.law.cornell.edu/uscode/text/17/1202",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

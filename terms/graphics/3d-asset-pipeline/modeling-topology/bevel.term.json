@@ -1,0 +1,38 @@
+{
+  "term": "Bevel",
+  "aka": ["beveled edge"],
+  "meaning": "A narrow extra strip along the edge of a modeled object, so that the edge is not razor-sharp and catches a thin line of light.",
+  "definition": "Edge treatment replacing a sharp edge with one or more narrow faces that ease the change of direction.",
+  "phrases": [
+    "my 3D table looks fake because its edges are knife sharp",
+    "make the corners of a model catch a bright line of light",
+    "metal crates in games have softly shining edges",
+    "wooden box looks computer made, real ones have slightly worn corners",
+    "ctrl b in blender rounds off my cube",
+    "i added a thin slanted face where two sides meet and now it shines",
+    "soften hard cube edges",
+    "carpenter planing a table edge so you do not cut your hand, but in 3d"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a tool and as a modifier for edges."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bevel Modifier",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/bevel.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marmoset: Toolbag Baking Tutorial",
+      "url": "https://marmoset.co/posts/toolbag-baking-tutorial/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

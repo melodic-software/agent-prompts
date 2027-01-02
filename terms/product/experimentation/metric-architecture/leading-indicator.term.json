@@ -1,0 +1,44 @@
+{
+  "term": "Leading indicator",
+  "aka": ["leading metric"],
+  "meaning": "An early sign that moves before the result does, like new users inviting friends in week one, and hints at how the year will turn out.",
+  "definition": "Metric that changes ahead of an outcome and so helps predict it.",
+  "phrases": [
+    "early sign that customers will stay or leave later",
+    "what can I measure now that predicts next year's sales",
+    "building permits rise before the economy grows, what is that called",
+    "what shows trouble while i can still react, instead of at year end",
+    "canary in the coal mine, but for our sales",
+    "when fewer people log in this week, i know cancellations follow in a month",
+    "number that hints at the future",
+    "my knee aches a day before the rain, can a business have that"
+  ],
+  "examples": [
+    {
+      "work": "The 4 Disciplines of Execution",
+      "kind": "book",
+      "year": 2012,
+      "how": "Tells teams to act on early measures that predict the goal."
+    },
+    {
+      "work": "The Balanced Scorecard",
+      "kind": "book",
+      "year": 1996,
+      "how": "Advises companies to add early performance drivers to outcome measures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Economic indicator",
+      "url": "https://en.wikipedia.org/wiki/Economic_indicator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Product Outcome (Product Talk glossary)",
+      "url": "https://www.producttalk.org/glossary-discovery-product-outcome/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

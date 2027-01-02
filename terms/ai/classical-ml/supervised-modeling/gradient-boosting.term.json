@@ -1,0 +1,44 @@
+{
+  "term": "Gradient boosting",
+  "aka": [],
+  "meaning": "I want to build a strong predictor step by step from weak ones, where each newcomer is trained on the direction in which the current error would fall fastest.",
+  "definition": "Ensemble method adding weak learners sequentially, each fitted to the negative gradient of the loss.",
+  "phrases": [
+    "combine many weak predictors so each one repairs the remaining error",
+    "general recipe for adding models one at a time to lower any error measure",
+    "why does my prediction improve with every small model added in sequence",
+    "my rule of thumb barely beats guessing, keep adding helpers until the error shrinks",
+    "friedman's greedy recipe, the idea underneath xgboost and lightgbm",
+    "i fit the leftovers, add a bit, compute new leftovers, fit those, and so on",
+    "add weak helpers along steepest drop",
+    "golfer: each shot starts where the last one ended and only covers the remaining distance"
+  ],
+  "examples": [
+    {
+      "work": "Greedy Function Approximation: A Gradient Boosting Machine",
+      "kind": "paper",
+      "year": 2001,
+      "how": "Jerome Friedman sets out the general method."
+    },
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "The Python library offers it for classification and regression."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ensembles: gradient boosting, random forests, bagging, voting, stacking",
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gradient boosting",
+      "url": "https://en.wikipedia.org/wiki/Gradient_boosting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

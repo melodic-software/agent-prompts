@@ -1,0 +1,44 @@
+{
+  "term": "Event correlation",
+  "aka": ["Log correlation"],
+  "meaning": "Automatically connecting small records from different systems, such as a failed login here and an odd download there, so that together they reveal one attack.",
+  "definition": "Linking events from multiple sources by shared attributes to reveal patterns that none shows alone.",
+  "phrases": [
+    "Each record looks harmless, but together they show a break-in",
+    "I want many failed logins followed by a success to raise one warning",
+    "Same user logged in from two countries, recorded in two different systems",
+    "hundreds of tiny alerts every day, i can't see which ones belong to the same attack",
+    "like the detective with red string between photos on the wall, but for computer logs",
+    "the screen joined my door badge, a login and a download into one story",
+    "link related logs across systems",
+    "nurse here, many small symptoms but one illness, how do you spot that with hacked computers"
+  ],
+  "examples": [
+    {
+      "work": "Splunk Enterprise Security",
+      "kind": "software",
+      "year": null,
+      "how": "Searches across several data sources to raise security findings."
+    },
+    {
+      "work": "Wazuh",
+      "kind": "software",
+      "year": null,
+      "how": "Rules can combine several related events into one alert."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Computer Security Incident Handling Guide (NIST SP 800-61 Rev. 2)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r2.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event correlation",
+      "url": "https://en.wikipedia.org/wiki/Event_correlation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Flat shading",
+  "aka": ["Faceted shading", "Constant shading"],
+  "meaning": "Every small face of a 3D shape has one even tone, so a ball looks like a cut gem with hard edges between its faces.",
+  "definition": "Shading model that computes one lighting value per polygon face, leaving facet edges visible.",
+  "phrases": [
+    "ball looks like a cut gem with visible faces",
+    "give each face of my model one even tone",
+    "the angular, hard-edged spaceships in Star Fox",
+    "i want a low poly look where each triangle stands out in one color",
+    "the blocky fighters in the first virtua fighter, one color per panel",
+    "my sphere in blender looks like a disco ball until i click smooth",
+    "one color per polygon faceted look",
+    "like origami, every paper side has its own single tone"
+  ],
+  "examples": [
+    {
+      "work": "Star Fox",
+      "kind": "game",
+      "year": 1993,
+      "how": "Ships and scenery consist of evenly colored faces."
+    },
+    {
+      "work": "Virtua Fighter",
+      "kind": "game",
+      "year": 1993,
+      "how": "Fighters are built from visible flat-toned faces."
+    },
+    {
+      "work": "Virtua Racing",
+      "kind": "game",
+      "year": 1992,
+      "how": "Cars and tracks show untextured, evenly toned faces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blender Manual: Mesh Structure",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/structure.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Flat shading",
+      "url": "https://en.wikipedia.org/wiki/Flat_shading",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

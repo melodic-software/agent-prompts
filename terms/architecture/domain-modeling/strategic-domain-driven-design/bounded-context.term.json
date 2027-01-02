@@ -1,0 +1,56 @@
+{
+  "term": "Bounded context",
+  "aka": [],
+  "meaning": "A clear border within which each business word has exactly one meaning; beyond it, the same word, such as customer, may mean something else and have its own design.",
+  "definition": "Explicit boundary within which one domain model and its ubiquitous language apply consistently.",
+  "phrases": [
+    "Sales and support both say customer but mean different things",
+    "How do I split one huge company-wide design into parts that stay consistent?",
+    "Our microservices fight over one shared definition of product",
+    "our customer table has 200 columns because each department means something else by it",
+    "eric evans's blue book, the part about borders where a word changes its meaning",
+    "in the shipping code a product is a box, in the shop code a photo with a price",
+    "one meaning per word inside border",
+    "football is one thing in england and another in america, so say where you are"
+  ],
+  "examples": [
+    {
+      "work": "Learning Domain-Driven Design",
+      "kind": "book",
+      "year": 2021,
+      "how": "Explains how to find and size them."
+    },
+    {
+      "work": "Building Microservices",
+      "kind": "book",
+      "year": 2015,
+      "how": "Uses them to find good borders for services."
+    },
+    {
+      "work": "Implementing Domain-Driven Design",
+      "kind": "book",
+      "year": 2013,
+      "how": "Builds its example company from several of them."
+    },
+    {
+      "work": "Domain-Driven Design",
+      "kind": "book",
+      "year": 2003,
+      "how": "Introduces the concept."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domain-driven design",
+      "url": "https://en.wikipedia.org/wiki/Domain-driven_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bounded Context (Martin Fowler)",
+      "url": "https://martinfowler.com/bliki/BoundedContext.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

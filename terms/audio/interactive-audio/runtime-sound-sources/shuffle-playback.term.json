@@ -1,0 +1,44 @@
+{
+  "term": "Shuffle playback",
+  "aka": ["shuffle"],
+  "meaning": "Songs or noises come in a mixed-up order, but each one is heard once before any of them comes back.",
+  "definition": "Playback of a list in random order, playing every item once before any repeats.",
+  "phrases": [
+    "play my song list in mixed order without early repeats",
+    "the same scream comes twice in a row, how to avoid that",
+    "portable music player that surprises me with the next song",
+    "my party list always runs the same way and guests can guess the next one",
+    "spotify has two crossing arrows for mixing up my songs",
+    "it jumps around in my album but plays everything before one comes twice",
+    "random song order without doubles",
+    "like dealing cards, every song comes out once before i mix them again"
+  ],
+  "examples": [
+    {
+      "work": "iPod shuffle",
+      "kind": "device",
+      "year": null,
+      "how": "A small player built around songs in mixed order."
+    },
+    {
+      "work": "Spotify",
+      "kind": "software",
+      "year": null,
+      "how": "A button plays a list of songs in mixed order."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mixxx User Manual: Library",
+      "url": "https://manual.mixxx.org/2.4/en/chapters/library.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shuffle play",
+      "url": "https://en.wikipedia.org/wiki/Shuffle_play",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

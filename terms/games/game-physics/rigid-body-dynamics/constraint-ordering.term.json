@@ -1,0 +1,31 @@
+{
+  "term": "Constraint ordering",
+  "aka": ["constraint order"],
+  "meaning": "The sequence in which a physics engine fixes its contacts and links one after another; changing that sequence changes how a stack settles or makes two computers disagree.",
+  "definition": "Sequence in which an iterative solver processes contacts and joints, affecting convergence and determinism.",
+  "phrases": [
+    "Same stack of boxes falls differently when I add them in another sequence",
+    "I want contacts and links handled in a fixed sequence on every computer",
+    "Two players in an online game see the same pile collapse differently",
+    "my replay breaks because the engine goes through the touching pairs in random order",
+    "box2d only repeats itself if i create all bodies and joints in the same order",
+    "i fix the left hinge first and it looks fine, right one first and it sags",
+    "which joint gets solved first",
+    "tightening wheel bolts crosswise or in a circle gives another fit, same thing in physics engines"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Simulation Islands (Box2D blog)",
+      "url": "https://box2d.org/posts/2023/10/simulation-islands/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PhysX: Articulations",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Articulations.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "WebAssembly 3.0",
+  "aka": ["Wasm 3.0"],
+  "meaning": "The 2025 edition of the standard for compiled code in browsers, which added automatic memory cleanup, much larger memory and built-in error handling.",
+  "definition": "WebAssembly standard release of 2025, adding WasmGC, Memory64, multi-memory, tail calls and exception handling.",
+  "phrases": [
+    "which edition of the browser bytecode standard added garbage collection",
+    "newest features of compiled web code in one official version",
+    "what changed in the 2025 release of the Wasm standard",
+    "is 64-bit memory now officially part of compiled web code",
+    "september 2025 news: gc, 64-bit addresses and tail calls in one standard",
+    "docs want version three of the browser bytecode, what is in it",
+    "compiled web code standard after 2.0",
+    "car dealer asks: which model year of web bytecode has the bigger tank and cleans itself"
+  ],
+  "examples": [
+    {
+      "work": "WebAssembly 3.0 announcement",
+      "kind": "event",
+      "year": 2025,
+      "how": "The WebAssembly project announced the completed version in September."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wasm 3.0 Completed",
+      "url": "https://webassembly.org/news/2025-09-17-wasm-3.0/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebAssembly",
+      "url": "https://en.wikipedia.org/wiki/WebAssembly",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Policy decision point",
+  "aka": ["PDP"],
+  "meaning": "One central component answers 'may this user do this?' with yes or no for all the other programs, but does not itself block or open anything.",
+  "definition": "Access control component that evaluates requests against policy and returns permit or deny.",
+  "phrases": [
+    "Every app decides permissions differently; I want one place that answers",
+    "Central service that says allow or deny when programs ask",
+    "Which part only judges access, while a gateway does the blocking?",
+    "permission rules are copied into twelve apps and they all disagree, i want one judge",
+    "open policy agent: i send who and what, and it just answers true or false",
+    "my code asks a little server can bob delete this and it sends back deny",
+    "central yes or no permission service",
+    "video referee only says goal or no goal, somebody else blows the whistle"
+  ],
+  "examples": [
+    {
+      "work": "NIST SP 800-207: Zero Trust Architecture",
+      "kind": "standard",
+      "year": 2020,
+      "how": "Splits it into a policy engine and a policy administrator."
+    },
+    {
+      "work": "XACML 3.0",
+      "kind": "standard",
+      "year": 2013,
+      "how": "Names it as one of the parts of an access control system."
+    },
+    {
+      "work": "Open Policy Agent",
+      "kind": "software",
+      "year": null,
+      "how": "Answers other programs' questions about whether something is allowed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST SP 800-207: Zero Trust Architecture",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Attribute-based access control",
+      "url": "https://en.wikipedia.org/wiki/Attribute-Based_Access_Control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "redhat.com",
+      "url": "https://www.redhat.com/en/blog/applying-an-extensible-policy-framework-for-multicluster-governance",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

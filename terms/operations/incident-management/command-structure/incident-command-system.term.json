@@ -1,0 +1,44 @@
+{
+  "term": "Incident Command System",
+  "aka": ["ICS"],
+  "meaning": "At a wildfire, firefighters, police and medics from many places all use the same ready-made structure of jobs, titles and reporting lines.",
+  "definition": "Standardized emergency management structure with fixed roles, common terminology and scalable chain of command.",
+  "phrases": [
+    "how do many fire departments work together without chaos",
+    "standard structure of roles for any emergency, small or large",
+    "wildfire news mentions sections for operations, planning and logistics",
+    "our village, the red cross and the fire service need the same setup for floods",
+    "after the california fires in the seventies every crew got the same job titles",
+    "people in vests marked planning and logistics, everyone knows whom to report to",
+    "standard disaster org chart, all agencies",
+    "every restaurant kitchen has chef, sous chef, line cook, what's that for disasters"
+  ],
+  "examples": [
+    {
+      "work": "Site Reliability Engineering",
+      "kind": "book",
+      "year": 2016,
+      "how": "Bases Google's handling of outages on this emergency structure."
+    },
+    {
+      "work": "National Incident Management System",
+      "kind": "standard",
+      "year": 2004,
+      "how": "Makes it the common structure for emergencies in the United States."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Incident Command System, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Incident_Command_System",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incident Response, The Site Reliability Workbook",
+      "url": "https://sre.google/workbook/incident-response/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

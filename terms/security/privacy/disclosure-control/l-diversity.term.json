@@ -1,0 +1,38 @@
+{
+  "term": "l-diversity",
+  "aka": [],
+  "meaning": "Everyone in a group of look-alike rows in published data shares the same illness, so blending in hides nothing. You want each group to hold several different secret values.",
+  "definition": "Anonymity property requiring at least l well-represented sensitive values in every equivalence class.",
+  "phrases": [
+    "all rows in one group have the same disease, so the secret leaks",
+    "make sure every group of similar people has a mix of private values",
+    "hospital table hides who is who but still reveals the diagnosis",
+    "everyone over 60 in our table has diabetes, so hiding among them helps nobody",
+    "paper from 2006 that repaired the lookalike groups because everyone in one had cancer",
+    "five rows look alike, but the last column says the same for all five",
+    "several different secrets per group",
+    "if all five in the red team are thieves, guessing which one is pointless"
+  ],
+  "examples": [
+    {
+      "work": "l-Diversity: Privacy Beyond k-Anonymity",
+      "kind": "paper",
+      "year": 2006,
+      "how": "The paper that introduced the rule, using a table of hospital patients."
+    }
+  ],
+  "sources": [
+    {
+      "title": "De-Identification of Personal Information",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "l-diversity (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/L-diversity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

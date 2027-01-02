@@ -1,0 +1,50 @@
+{
+  "term": "Hazard pointer",
+  "aka": [],
+  "meaning": "Before reading a shared item, each worker publicly notes which one it is looking at, so nobody throws that item away until the note is gone.",
+  "definition": "Per-thread published pointer to an object in use, which defers that object's reclamation by other threads.",
+  "phrases": [
+    "program crashes because another thread freed the memory I was reading",
+    "safely delete shared list items while others may still read them",
+    "announce which node I am using so nobody frees it",
+    "how do i tell the other threads hands off, i am still reading this node",
+    "new c++26 thing where a reader flags the one object it is using",
+    "i write the address into my own slot, check it is still the same, then read",
+    "per thread slot protects one node",
+    "slip on the shelf: reader at table four has this, do not throw it out"
+  ],
+  "examples": [
+    {
+      "work": "Hazard Pointers: Safe Memory Reclamation for Lock-Free Objects",
+      "kind": "paper",
+      "year": 2004,
+      "how": "Maged Michael describes the method in full."
+    },
+    {
+      "work": "Folly",
+      "kind": "software",
+      "year": null,
+      "how": "The C++ library includes an implementation for lock-free structures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Practical lock-freedom (Technical Report UCAM-CL-TR-579)",
+      "url": "https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-579.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hazard pointer (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hazard_pointer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

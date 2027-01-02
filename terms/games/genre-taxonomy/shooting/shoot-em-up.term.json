@@ -1,0 +1,62 @@
+{
+  "term": "Shoot 'em up",
+  "aka": ["shmup", "STG"],
+  "meaning": "You steer a small aircraft or spaceship through waves of enemies on a scrolling screen, firing constantly and weaving between their bullets.",
+  "definition": "Action game of piloting a craft or character against waves of enemies, shooting while dodging fire.",
+  "phrases": [
+    "spaceship game with scrolling screen and tons of enemies to blast",
+    "I want to weave a tiny plane through waves of bullets",
+    "arcade game with rows of aliens coming down at my ship",
+    "i want lasers, power-ups and a gigantic mothership at the end of each stage",
+    "1942, the little plane against whole squadrons over the ocean",
+    "my jet flies up the screen, i hold the button and everything explodes",
+    "scrolling spaceship bullets arcade bosses",
+    "pew pew game with the rocket and a thousand pink dots coming down"
+  ],
+  "examples": [
+    {
+      "work": "Ikaruga",
+      "kind": "game",
+      "year": 2001,
+      "how": "The ship switches between black and white to absorb matching bullets."
+    },
+    {
+      "work": "DoDonPachi",
+      "kind": "game",
+      "year": 1997,
+      "how": "Dense bullet patterns fill a vertically scrolling screen."
+    },
+    {
+      "work": "Gradius",
+      "kind": "game",
+      "year": 1985,
+      "how": "A spaceship flies sideways and picks its own weapon upgrades."
+    },
+    {
+      "work": "Space Invaders",
+      "kind": "game",
+      "year": 1978,
+      "how": "A cannon shoots at rows of aliens that move down."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shoot 'em up",
+      "url": "https://en.wikipedia.org/wiki/Shoot_%27em_up",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pcgamer.com",
+      "url": "https://www.pcgamer.com/au/how-hitboxes-work",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - Shmups Wiki",
+      "url": "https://shmups.wiki/library/Help:Glossary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

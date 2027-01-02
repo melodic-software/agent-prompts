@@ -1,0 +1,44 @@
+{
+  "term": "Extract variable",
+  "aka": ["Introduce explaining variable"],
+  "meaning": "You take one piece out of a long formula, store its result under a telling name on the line above, and use that name in the formula.",
+  "definition": "Refactoring that binds an expression, or part of one, to a well-named local variable.",
+  "phrases": [
+    "split a giant formula into named steps",
+    "editor command that pulls the selected expression onto its own line",
+    "same subtotal expression appears three times within one routine",
+    "same price * quantity keeps showing up in my formula, i want it pulled out",
+    "ctrl alt v in intellij, or the light bulb in vs code for an expression",
+    "i highlighted a bit of math and got a const with a name above it",
+    "pull subexpression into local variable",
+    "do the sum in brackets first and write it down on its own line"
+  ],
+  "examples": [
+    {
+      "work": "Refactoring",
+      "kind": "book",
+      "year": 1999,
+      "how": "Includes it under the name Introduce Explaining Variable."
+    },
+    {
+      "work": "IntelliJ IDEA",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as an automated refactoring for a selected expression."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Extract Variable - Refactoring catalog",
+      "url": "https://refactoring.com/catalog/extractVariable.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Extract Variable - Refactoring.Guru",
+      "url": "https://refactoring.guru/extract-variable",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

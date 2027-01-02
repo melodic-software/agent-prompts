@@ -1,0 +1,44 @@
+{
+  "term": "Configuration transition",
+  "aka": ["build configuration transition"],
+  "meaning": "At one point in a project, the pieces below are compiled with different settings than those above, for example a helper for your computer inside a phone app project.",
+  "definition": "Change of build configuration along a dependency edge, applying to everything built below it.",
+  "phrases": [
+    "compile one dependency with other settings than the rest of the project",
+    "app for a phone needs a helper program that runs on my laptop",
+    "one Bazel command should compile the same library for two processor types",
+    "only this one library should be optimized while the rest stays in debug",
+    "bazel android_binary makes my c++ code for several phone chips at once, how",
+    "i set a flag at the top but further down another flag is used",
+    "switch compile flags for subtree",
+    "same road, but after the border the signs count in miles, for compile settings"
+  ],
+  "examples": [
+    {
+      "work": "Bazel",
+      "kind": "software",
+      "year": null,
+      "how": "Lets rules change build settings along a dependency."
+    },
+    {
+      "work": "Buck2",
+      "kind": "software",
+      "year": null,
+      "how": "Lets rules transition dependencies to another configuration."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Configuration transitions - Buck2",
+      "url": "https://buck2.build/docs/rule_authors/configuration_transitions/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bazel: Configurations",
+      "url": "https://bazel.build/extending/config",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

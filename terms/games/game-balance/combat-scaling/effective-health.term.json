@@ -1,0 +1,51 @@
+{
+  "term": "Effective health",
+  "aka": ["Effective HP", "effective hit points", "EHP"],
+  "meaning": "How much raw attack a character can really take before falling, once armor and other protection are counted together with the life bar.",
+  "definition": "Raw damage needed to defeat a character, combining health and damage mitigation.",
+  "phrases": [
+    "should I buy armor or more life to survive longer",
+    "two characters have equal life, but one survives twice as long",
+    "how much can my tank really take before it dies",
+    "what keeps me alive longer, ten percent less harm or two extra hearts",
+    "league of legends, with 100 armor my life counts twice against punches",
+    "my bar says 1000 but it took 2000 worth of blows to bring me down",
+    "life and armor as one number",
+    "thin wall with a steel plate or thick brick wall, how much can each really take"
+  ],
+  "examples": [
+    {
+      "work": "Path of Exile",
+      "kind": "game",
+      "year": 2013,
+      "how": "Players combine life, armor and resistances to judge how sturdy a build is."
+    },
+    {
+      "work": "League of Legends",
+      "kind": "game",
+      "year": 2009,
+      "how": "Players weigh buying health against armor or magic resistance."
+    },
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Tanks compare gear by health and armor taken together."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Health",
+      "url": "https://wiki.leagueoflegends.com/en-us/Health",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - SuperCombo Wiki",
+      "url": "https://wiki.supercombo.gg/w/Glossary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

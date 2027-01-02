@@ -1,0 +1,44 @@
+{
+  "term": "Hover state",
+  "aka": ["Hover", "Hovered state", "Mouseover state"],
+  "meaning": "A link or button changes its look when the mouse pointer rests on it, before anything has been clicked.",
+  "definition": "Interaction state while the pointer is over an element without pressing.",
+  "phrases": [
+    "button changes color when the mouse goes over it",
+    "show that something is clickable before people click",
+    "link gets an underline when I point at it",
+    "the tiles should react as soon as the mouse is on them, even without a click",
+    "netflix on the computer, the cover grows when i go over it",
+    "i only point at it with the arrow and it gets darker",
+    "mouse over link color change",
+    "it blushes when you come near with the mouse, before you even touch it"
+  ],
+  "examples": [
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "Cards in the hand grow when the pointer rests on them."
+    },
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Links are underlined when the pointer rests on them."
+    }
+  ],
+  "sources": [
+    {
+      "title": ":hover (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/:hover",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Button States: Communicate Interaction, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/button-states-communicate-interaction/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

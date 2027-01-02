@@ -1,0 +1,44 @@
+{
+  "term": "Inline function",
+  "aka": ["Inline method"],
+  "meaning": "A tiny routine says no more than its single line does; you put that line back wherever the routine was called and delete the routine.",
+  "definition": "Refactoring that replaces calls to a function with its body and removes the function.",
+  "phrases": [
+    "remove a tiny helper that only makes reading harder",
+    "put the helper's line back where it is called",
+    "jumping through five one-line helpers to follow one simple check",
+    "moreThanFive() just returns x > 5, i want it gone",
+    "ctrl alt n in intellij melts a method into its callers",
+    "i jump to the function and it's only one line, that was pointless",
+    "replace call with body remove method",
+    "why send me to page 90 if it just says yes there"
+  ],
+  "examples": [
+    {
+      "work": "Refactoring",
+      "kind": "book",
+      "year": 1999,
+      "how": "Describes it as a step-by-step entry of its catalog."
+    },
+    {
+      "work": "IntelliJ IDEA",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as an automated refactoring."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Inline Function - Refactoring catalog",
+      "url": "https://refactoring.com/catalog/inlineFunction.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inline Method - Refactoring.Guru",
+      "url": "https://refactoring.guru/inline-method",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

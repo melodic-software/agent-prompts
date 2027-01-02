@@ -1,0 +1,50 @@
+{
+  "term": "Camera tracking",
+  "aka": ["3D camera tracking", "camera solve", "camera solving"],
+  "meaning": "From ordinary video, software works out where the real camera was in space at every moment and how it moved, so virtual objects can stand firmly in the scene.",
+  "definition": "Solving the filming camera's 3D position, orientation and lens from feature motion in footage.",
+  "phrases": [
+    "3D object slides over the ground instead of staying put in my video",
+    "work out how the camera moved from a finished clip",
+    "colored crosses scattered over footage before a monster is added",
+    "i want to put 3d letters on the street in a clip i shot while walking",
+    "after effects says 'analyzing in background' and then 'solving', and colored targets appear",
+    "software drew a line through the air showing where i walked while filming",
+    "recover real camera path from video",
+    "detective work, find out from the film alone where the cameraman stood each second"
+  ],
+  "examples": [
+    {
+      "work": "After Effects",
+      "kind": "software",
+      "year": null,
+      "how": "The 3D Camera Tracker effect calculates a camera from footage."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "The Movie Clip Editor solves camera motion from followed markers."
+    },
+    {
+      "work": "Nuke",
+      "kind": "software",
+      "year": null,
+      "how": "The CameraTracker node creates a virtual camera from footage."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Match moving",
+      "url": "https://en.wikipedia.org/wiki/Match_moving",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://wikipedia.com/wiki/VFX",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

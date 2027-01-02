@@ -1,0 +1,44 @@
+{
+  "term": "Synthetic workload",
+  "aka": ["synthetic traffic", "synthetic load"],
+  "meaning": "The requests in a test are made up by a script, not recorded from real people: invented users, invented clicks, in whatever amount you choose.",
+  "definition": "Artificially generated requests from a script or model, in place of real or replayed traffic.",
+  "phrases": [
+    "create fake traffic because we have no real users yet",
+    "test the server with made-up requests instead of customer recordings",
+    "new app before launch needs pretend shoppers clicking around",
+    "not allowed to touch customer records, need made-up people clicking around in the test",
+    "crash test dummies instead of real drivers, but for website visitors",
+    "my script thinks up names and orders and fires them at the server",
+    "fabricated users fabricated requests test",
+    "can i hire movie extras who act like shoppers in my web shop"
+  ],
+  "examples": [
+    {
+      "work": "Locust",
+      "kind": "software",
+      "year": null,
+      "how": "Python scripts define the behavior of simulated users."
+    },
+    {
+      "work": "YCSB",
+      "kind": "software",
+      "year": null,
+      "how": "Generates artificial mixes of reads and writes to compare databases."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Session (web analytics)",
+      "url": "https://en.wikipedia.org/wiki/Session_(web_analytics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE Workbook: Canarying Releases",
+      "url": "https://sre.google/workbook/canarying-releases/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

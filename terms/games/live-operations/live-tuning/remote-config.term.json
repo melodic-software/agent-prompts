@@ -1,0 +1,44 @@
+{
+  "term": "Remote config",
+  "aka": ["remote configuration"],
+  "meaning": "The makers can change numbers or switch features on and off in an app that is already on your phone, without you downloading a new version.",
+  "definition": "Cloud service holding app settings, changing behavior and features without releasing an update.",
+  "phrases": [
+    "the game changed its prices overnight, but there was no update to download",
+    "change values in my released app without sending out a new version",
+    "turn a broken feature off for all players while the store review takes days",
+    "our boss is too hard, can i lower his health without asking apple again",
+    "that firebase thing where i set a value and all phones follow",
+    "i flip a switch on our website and the button vanishes from everyone's phone",
+    "change app values without new download",
+    "caretaker turning down all the flats' heating from the basement, but with phones"
+  ],
+  "examples": [
+    {
+      "work": "Firebase Remote Config",
+      "kind": "software",
+      "year": null,
+      "how": "Lets developers change app settings online without publishing an app update."
+    },
+    {
+      "work": "Unity Remote Config",
+      "kind": "software",
+      "year": null,
+      "how": "Lets game teams change settings of a released game from a dashboard."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Firebase Remote Config",
+      "url": "https://firebase.google.com/docs/remote-config",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/blog/ares-interactive-live-service-games",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

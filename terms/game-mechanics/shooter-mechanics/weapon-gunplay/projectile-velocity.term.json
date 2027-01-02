@@ -1,0 +1,44 @@
+{
+  "term": "Projectile velocity",
+  "aka": ["bullet velocity", "projectile speed"],
+  "meaning": "How fast a shot flies once it has left the gun; a higher value means you aim less far ahead.",
+  "definition": "Speed of a fired projectile, usually in meters per second.",
+  "phrases": [
+    "make the arrows fly faster so that they are easier to hit with",
+    "number that says how many meters per second my bullet covers",
+    "this rifle's shots feel slower than the other rifle's",
+    "my arrows crawl through the air, which value makes them quicker",
+    "battlefield guns list 600 or 900, and with the higher one i aim less ahead, what is that",
+    "this one goes fsshh and is there, the other one floats like a balloon",
+    "how fast the shot flies",
+    "tennis player here, serve speed, but for the thing that comes out of a gun"
+  ],
+  "examples": [
+    {
+      "work": "Apex Legends",
+      "kind": "game",
+      "year": 2019,
+      "how": "Guns differ in how fast their bullets fly."
+    },
+    {
+      "work": "PUBG: Battlegrounds",
+      "kind": "game",
+      "year": 2017,
+      "how": "Each gun has its own bullet speed, which matters at long range."
+    }
+  ],
+  "sources": [
+    {
+      "title": "External ballistics, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/External_ballistics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skill gem",
+      "url": "https://www.poewiki.net/wiki/Skill_gem",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

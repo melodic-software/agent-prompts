@@ -1,0 +1,44 @@
+{
+  "term": "3:2 pulldown",
+  "aka": ["2:3 pulldown", "Three-two pulldown"],
+  "meaning": "Cinema footage is fitted to the faster picture rate of American television by showing pictures alternately for two and three half-pictures, so slow camera moves look slightly uneven.",
+  "definition": "Cadence mapping four 24 fps film frames onto ten interlaced fields for NTSC-rate display.",
+  "phrases": [
+    "why do slow camera pans in old movies stutter on American TV",
+    "make 24 pictures per second fit a 60 hertz television",
+    "every few frames of my DVD movie show comb-like stripes",
+    "digitized movie tape has two muddled frames out of every five, how do i undo that",
+    "lord of the rings on my american dvd player shudders when the camera flies over mountains",
+    "going picture by picture: clean, clean, clean, smeared, smeared, and again",
+    "24 frames on 60 hertz judder",
+    "films on us television limp when the camera turns, long step, short step, long step"
+  ],
+  "examples": [
+    {
+      "work": "Star Trek: The Next Generation",
+      "kind": "series",
+      "year": 1987,
+      "how": "Shot on film, then finished on American standard-definition videotape."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 6184: RTP Payload Format for H.264 Video",
+      "url": "https://www.rfc-editor.org/rfc/rfc6184",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Three-two pull down",
+      "url": "https://en.wikipedia.org/wiki/3:2_pulldown",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Withdrawal of consent",
+  "aka": ["Consent withdrawal", "consent revocation"],
+  "meaning": "You said yes to tracking or emails earlier and have changed your mind; taking that yes back should be as easy as giving it was.",
+  "definition": "Data subject's revocation of consent, ending processing on that basis without affecting earlier lawfulness.",
+  "phrases": [
+    "I accepted the cookies, how do I take that back",
+    "let users change their mind as easily as they agreed",
+    "joined a medical study and no longer want my data used",
+    "it took one click to agree and ten emails to get out again",
+    "cookiebot icon in the corner of a page that reopens the choices i made",
+    "i said yes last year and now i want it to be no",
+    "revoke earlier permission for data use",
+    "i signed for the school photos, can i take my signature back"
+  ],
+  "examples": [
+    {
+      "work": "General Data Protection Regulation",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Article 7 says it must be as easy as giving consent."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EDPB Guidelines 03/2022 on deceptive design patterns in social media platform interfaces",
+      "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_03-2022_guidelines_on_deceptive_design_patterns_in_social_media_platform_interfaces_v2_en_0.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GDPR Article 7: Conditions for consent",
+      "url": "https://gdpr-info.eu/art-7-gdpr/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

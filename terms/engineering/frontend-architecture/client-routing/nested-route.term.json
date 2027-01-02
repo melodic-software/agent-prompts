@@ -1,0 +1,50 @@
+{
+  "term": "Nested route",
+  "aka": ["nested routing"],
+  "meaning": "Parts of a web address match frames inside frames, so going from one settings tab to another swaps only the inner area while the outer frame stays.",
+  "definition": "Child route rendered within its parent route's layout, extending the URL path.",
+  "phrases": [
+    "switching tabs under settings should keep the sidebar and change only the inside",
+    "put one page's frame inside another based on the address",
+    "sidebar reloads and loses its scroll position whenever I change subpage",
+    "i copy the same settings menu into eight pages, can't the address take care of that",
+    "remix homepage picture where sales, invoices and one invoice are boxes inside boxes",
+    "address goes from /account/profile to /account/billing and only the right half changes",
+    "child pages inside parent layout url",
+    "russian dolls for pages: the outer doll stays while i swap the inner one"
+  ],
+  "examples": [
+    {
+      "work": "Ember.js",
+      "kind": "software",
+      "year": null,
+      "how": "Its router places child templates inside the parent's outlet."
+    },
+    {
+      "work": "Next.js",
+      "kind": "software",
+      "year": null,
+      "how": "Folders inside folders create nested segments with their own layouts."
+    },
+    {
+      "work": "React Router",
+      "kind": "software",
+      "year": null,
+      "how": "Child routes appear in the parent's outlet."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nested Routes, Vue Router",
+      "url": "https://router.vuejs.org/guide/essentials/nested-routes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Routing, React Router",
+      "url": "https://reactrouter.com/start/framework/routing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Chesterton's fence",
+  "aka": [],
+  "meaning": "Before you remove something that looks pointless, first find out why someone put it there. Only then decide whether it can go.",
+  "definition": "Heuristic that forbids removing something until the reason for its existence is understood.",
+  "phrases": [
+    "this weird line looks useless, is it safe to delete",
+    "rule about learning why something exists before you tear it down",
+    "new hire wants to remove an odd check nobody can explain",
+    "i deleted a strange sleep call and production broke, how do i avoid that next time",
+    "the old story of a gate across a road that a reformer wants gone",
+    "there is an odd if in here, should i ask someone before i take it out",
+    "why is it there before removing",
+    "don't pull out a wall until you know if it holds up the roof"
+  ],
+  "examples": [
+    {
+      "work": "The Thing",
+      "kind": "book",
+      "year": 1929,
+      "how": "Chesterton's essay collection contains the original parable of the gate"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Writing good CL descriptions, Google Engineering Practices",
+      "url": "https://google.github.io/eng-practices/review/developer/cl-descriptions.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chesterton's fence",
+      "url": "https://en.wikipedia.org/wiki/Chesterton's_fence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Knowledge Sharing, Software Engineering at Google",
+      "url": "https://abseil.io/resources/swe-book/html/ch03.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

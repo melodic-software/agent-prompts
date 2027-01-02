@@ -1,0 +1,44 @@
+{
+  "term": "2D Fourier transform",
+  "aka": ["2D DFT", "Two-dimensional Fourier transform", "2D discrete Fourier transform"],
+  "meaning": "Turn a whole picture into a map of its repeating stripes, showing how fine, how strong and at what angle each one is, so regular patterns can be removed.",
+  "definition": "Fourier transform of a 2D image into spatial-frequency components, each with orientation, amplitude and phase.",
+  "phrases": [
+    "regular stripes across my scanned photo, how do I isolate and remove them",
+    "turn a picture into a star-like map of its repeating patterns",
+    "what math turns raw MRI scanner signals into a picture",
+    "scanned an old magazine page and there's a dot pattern all over it",
+    "imagej menu item that turns my microscope photo into a bright star",
+    "picture becomes a dark square with a glowing cross in the middle",
+    "image to frequency map, remove stripes",
+    "musician here: show me the bass and treble of a picture, like an equalizer"
+  ],
+  "examples": [
+    {
+      "work": "ImageJ",
+      "kind": "software",
+      "year": null,
+      "how": "Shows the frequency picture of a microscope image"
+    },
+    {
+      "work": "MRI scanner",
+      "kind": "device",
+      "year": null,
+      "how": "Rebuilds body images from measured wave data"
+    }
+  ],
+  "sources": [
+    {
+      "title": "fft2 - 2-D fast Fourier transform",
+      "url": "https://www.mathworks.com/help/matlab/ref/fft2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fourier Transform - HIPR2",
+      "url": "https://homepages.inf.ed.ac.uk/rbf/HIPR2/fourier.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

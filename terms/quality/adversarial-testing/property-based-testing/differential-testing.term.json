@@ -1,0 +1,44 @@
+{
+  "term": "Differential testing",
+  "aka": ["back-to-back testing"],
+  "meaning": "I have two programs that should give the same answer. I run both on the same input and treat any difference as a sign of a bug.",
+  "definition": "Testing comparable programs on identical inputs and investigating every difference in output.",
+  "phrases": [
+    "compare my new version with the old one on the same inputs",
+    "check results without knowing the right answer, using a second program",
+    "two compilers give different results for the same code",
+    "old and new payroll must agree, i want to spot any deviating payslip",
+    "excel and google sheets show different totals for one formula, so somebody is wrong",
+    "i type one sum into two calculators and look whether they match",
+    "same question, two programs, compare answers",
+    "like asking two accountants separately and digging in only when their numbers disagree"
+  ],
+  "examples": [
+    {
+      "work": "Finding and Understanding Bugs in C Compilers",
+      "kind": "paper",
+      "year": 2011,
+      "how": "The same random programs go through several compilers."
+    },
+    {
+      "work": "Differential Testing for Software",
+      "kind": "paper",
+      "year": 1998,
+      "how": "It describes comparing several C compilers on the same programs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Differential testing - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Differential_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

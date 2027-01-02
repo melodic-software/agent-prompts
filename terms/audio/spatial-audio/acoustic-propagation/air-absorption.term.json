@@ -1,0 +1,38 @@
+{
+  "term": "Air absorption",
+  "aka": ["atmospheric absorption", "atmospheric sound absorption"],
+  "meaning": "Far-off noise loses its crisp, high part on the long way to you, so distant thunder is a dull rumble while a near strike cracks sharply.",
+  "definition": "Frequency-dependent loss of sound energy to the air, greatest at high frequencies, varying with humidity and temperature.",
+  "phrases": [
+    "why does distant thunder rumble but close thunder crack",
+    "make faraway gunshots sound dull, not just quieter",
+    "concert from across the park is only boomy, the cymbals are gone",
+    "turning down the volume isn't enough, my explosions across the valley stay too crisp",
+    "new year fireworks across the city just go bum bum, up close they crackle",
+    "plane high in the sky is only a low growl, no hiss at all",
+    "treble lost over long distance outdoors",
+    "does the sky eat the high notes, the church bells are darker up on the hill"
+  ],
+  "examples": [
+    {
+      "work": "ISO 9613-1",
+      "kind": "standard",
+      "year": 1993,
+      "how": "Gives the method to calculate how the atmosphere absorbs sound outdoors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam Audio: Steam Audio Source",
+      "url": "https://valvesoftware.github.io/steam-audio/doc/unity/source.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pyroomacoustics: Room Simulation",
+      "url": "https://pyroomacoustics.readthedocs.io/en/pypi-release/pyroomacoustics.room.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

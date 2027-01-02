@@ -1,0 +1,38 @@
+{
+  "term": "Position map",
+  "aka": [],
+  "meaning": "A rainbow-colored helper image for a 3D model, whose colors record where each spot lies in height, width and depth, for example to put mud only near the bottom.",
+  "definition": "Baked texture map storing each surface point's XYZ position in RGB, usually relative to the model's bounds.",
+  "phrases": [
+    "add dust only to the lower part of my 3D statue automatically",
+    "rainbow-colored helper image that stores where each spot of a model is",
+    "fade snow in from the top of a 3D rock across all its pieces",
+    "wet line on my boat should stop at the same height on every part",
+    "substance painter wants this picture before its bottom-up dirt works",
+    "my statue turns red to the right, green upward and blue toward the front",
+    "rainbow image of spot coordinates",
+    "like gps for every spot of the figure, written as a color"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Substance 3D Painter",
+      "kind": "software",
+      "year": null,
+      "how": "Bakes it so that masks can follow the height of a model."
+    }
+  ],
+  "sources": [
+    {
+      "title": "experienceleague.adobe.com",
+      "url": "https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/effects/generators/mask-builder",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marmoset: Toolbag Baking Tutorial",
+      "url": "https://marmoset.co/posts/toolbag-baking-tutorial/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

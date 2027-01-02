@@ -1,0 +1,44 @@
+{
+  "term": "Small-step semantics",
+  "aka": ["Small-step operational semantics", "Structural operational semantics"],
+  "meaning": "The meaning of a program is defined by rules that rewrite it one tiny move at a time, so every intermediate stage is visible, even if it never ends.",
+  "definition": "Operational semantics whose inference rules describe individual reduction steps.",
+  "phrases": [
+    "define exactly what a program does, one tiny move at a time",
+    "formal rules that can also describe programs that run forever",
+    "paper shows arrows from one program state to the next",
+    "i need to show on paper how my toy language runs, stage after stage",
+    "pierce's types and programming languages book, where terms get reduced line by line",
+    "professor turns 1+2+3 into 3+3 and then 6, with a fraction line above each move",
+    "formal execution rules single steps",
+    "a flipbook of a running program where each page changes just one bit"
+  ],
+  "examples": [
+    {
+      "work": "WebAssembly Core Specification",
+      "kind": "standard",
+      "year": 2019,
+      "how": "Defines execution formally with reduction rules."
+    },
+    {
+      "work": "A Structural Approach to Operational Semantics",
+      "kind": "paper",
+      "year": 1981,
+      "how": "Gordon Plotkin's lecture notes define languages by rules for transitions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Smallstep - Software Foundations",
+      "url": "https://softwarefoundations.cis.upenn.edu/plf-current/Smallstep.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Operational semantics - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Operational_semantics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

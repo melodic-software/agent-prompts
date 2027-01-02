@@ -1,0 +1,44 @@
+{
+  "term": "Compute-bound",
+  "aka": [],
+  "meaning": "The chip's calculating units are fully busy and set the speed; data arrives fast enough, so only more or faster arithmetic would help.",
+  "definition": "Limited by arithmetic throughput rather than memory bandwidth or communication.",
+  "phrases": [
+    "will faster memory help if the chip is already calculating nonstop",
+    "find out if my AI model is limited by math or by data delivery",
+    "reading a long prompt keeps the graphics card's math units fully busy",
+    "should i pay for faster memory or for more math power on my ai server",
+    "nvidia card at full power while training, and quicker memory changed nothing",
+    "math units at 100 percent, memory meter only at 30",
+    "limited by calculation speed not memory",
+    "vegetables pile up at the door, the cooks can't chop any faster, inside a chip"
+  ],
+  "examples": [
+    {
+      "work": "Roofline: An Insightful Visual Performance Model for Multicore Architectures",
+      "kind": "paper",
+      "year": 2009,
+      "how": "Separates programs limited by calculation from those limited by memory."
+    },
+    {
+      "work": "High-Performance Linpack",
+      "kind": "software",
+      "year": null,
+      "how": "Supercomputer benchmark that spends most of its time on matrix arithmetic."
+    }
+  ],
+  "sources": [
+    {
+      "title": "All About Rooflines, How to Scale Your Model",
+      "url": "https://jax-ml.github.io/scaling-book/roofline/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CPU-bound",
+      "url": "https://en.wikipedia.org/wiki/CPU-bound",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "k-CFA",
+  "aka": ["k-control-flow analysis"],
+  "meaning": "A family of methods that work out which functions a call could reach when functions are passed around as values, telling situations apart by a chosen number of recent calls.",
+  "definition": "Family of context-sensitive control-flow analyses for higher-order languages that keeps the last k call sites.",
+  "phrases": [
+    "which function can this variable hold when functions are passed around",
+    "remember only the last one or two callers during analysis",
+    "Shivers, Scheme, and a number for how much history is kept",
+    "i pass lambdas everywhere and my analysis mixes up all the callers of map",
+    "olin shivers' thesis on scheme, the method with a 0 or 1 in front of three letters",
+    "slides show a 0, 1 and 2 version, each remembers more calls and gets much slower",
+    "callback targets with limited caller memory",
+    "looks like the finance exam letters with a k in front, but it is about lambdas"
+  ],
+  "examples": [
+    {
+      "work": "Control-Flow Analysis of Higher-Order Languages (Shivers)",
+      "kind": "paper",
+      "year": 1991,
+      "how": "The thesis that developed the family."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Control-flow analysis",
+      "url": "https://en.wikipedia.org/wiki/Control-flow_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "k-CFA: Determining types and/or control-flow in languages like Python, Java and Scheme (Matt Might)",
+      "url": "https://matt.might.net/articles/implementation-of-kcfa-and-0cfa/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

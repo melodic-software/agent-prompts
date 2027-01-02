@@ -1,0 +1,44 @@
+{
+  "term": "If-Modified-Since",
+  "aka": ["If-Modified-Since header"],
+  "meaning": "The browser tells the server the date of its saved copy and wants the file only if there has been a newer version after that date.",
+  "definition": "HTTP request header making a request conditional on modification after the given date.",
+  "phrases": [
+    "request header with a date, and the server answers without any content",
+    "fetch the news feed only if something was added after my last visit",
+    "my download script should skip files that are no newer than mine",
+    "want to send my file's date along so the server stays quiet when nothing is newer",
+    "wget with -N compares dates before it downloads, what does it send",
+    "there is a date with gmt among the lines that my browser sent, not the server",
+    "request header with my copy's date",
+    "any post for me after tuesday? if not, do not bother coming"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9110: HTTP Semantics",
+      "kind": "standard",
+      "year": 2022,
+      "how": "Defines the header and when a server must ignore it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9110: HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Caching with Rails (Rails Guides)",
+      "url": "https://guides.rubyonrails.org/caching_with_rails.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDN: If-Modified-Since header",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/If-Modified-Since",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

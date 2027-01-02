@@ -1,0 +1,44 @@
+{
+  "term": "Minimal version selection",
+  "aka": ["MVS"],
+  "meaning": "When several borrowed packages need the same other package, the tool picks the oldest release that satisfies them all, instead of grabbing the newest one available.",
+  "definition": "Version resolution that selects, for each module, the highest of all required minimum versions.",
+  "phrases": [
+    "Why does Go not pick the newest release of a package",
+    "Choose package versions predictably, without surprise upgrades when something new comes out",
+    "Two modules need 1.2 and 1.4, and I get 1.4, though 1.9 exists",
+    "want the same library versions next month even without an extra file that freezes them",
+    "russ cox's idea for go modules where the oldest allowed release wins",
+    "go.mod says at least 1.3 and i get precisely 1.3, not the latest",
+    "lowest acceptable library version wins",
+    "each guest names the earliest hour they can come, and the party starts at the latest of those"
+  ],
+  "examples": [
+    {
+      "work": "Bazel",
+      "kind": "software",
+      "year": null,
+      "how": "Its module system, Bzlmod, uses it to choose dependency versions."
+    },
+    {
+      "work": "Go",
+      "kind": "software",
+      "year": null,
+      "how": "The go command uses it to choose module versions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Go Modules Reference",
+      "url": "https://go.dev/ref/mod",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Minimal Version Selection",
+      "url": "https://research.swtch.com/vgo-mvs",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Async script",
+  "aka": [],
+  "meaning": "A piece of page code downloads in the background and runs the moment it arrives, in no fixed order, even if the page is only half read.",
+  "definition": "Script with the async attribute, fetched in parallel and executed on arrival, in no guaranteed order.",
+  "phrases": [
+    "My two code files sometimes run in the wrong order",
+    "Load visitor counting code without holding up the page",
+    "Ad code on a news site should run whenever it arrives",
+    "the counter code from outside shouldn't hold anything up, order doesn't matter",
+    "google's analytics snippet has a word in the script line so nothing waits, which one",
+    "sometimes the widget pops up before the text is there, sometimes after",
+    "run code immediately once downloaded",
+    "page code like pizza, whichever is done first gets eaten first"
+  ],
+  "examples": [
+    {
+      "work": "Google Analytics",
+      "kind": "software",
+      "year": null,
+      "how": "Its standard website tag loads its script with the async attribute."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HTML Standard: Scripting",
+      "url": "https://html.spec.whatwg.org/multipage/scripting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "script element - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/script",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

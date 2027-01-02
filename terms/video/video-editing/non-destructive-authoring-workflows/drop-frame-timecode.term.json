@@ -1,0 +1,44 @@
+{
+  "term": "Drop-frame timecode",
+  "aka": ["drop frame", "DF"],
+  "meaning": "The frame counter of a long American television program slowly drifts from the real clock, so the count skips certain numbers to keep up.",
+  "definition": "Timecode for 29.97 or 59.94 fps that skips certain frame numbers to track real time.",
+  "phrases": [
+    "one-hour program is almost four seconds longer than its counter says",
+    "which counter setting matches real time for American television",
+    "why do some frame numbers go missing at each new minute",
+    "the station in new york wants numbers that agree with the wall clock",
+    "premiere shows semicolons instead of colons between the numbers",
+    "one step forward and it goes from 59 seconds 29 straight to one minute 02",
+    "29.97 counter skipping numbers real time",
+    "leap years in a calendar, but for american video"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Premiere Pro",
+      "kind": "software",
+      "year": null,
+      "how": "Offers this way of counting for suitable frame rates."
+    },
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "Lets editors choose this way of counting for a timeline."
+    }
+  ],
+  "sources": [
+    {
+      "title": "developer.apple.com",
+      "url": "https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/FinalCutPro_XML/Elements/Elements.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SMPTE timecode",
+      "url": "https://en.wikipedia.org/wiki/SMPTE_timecode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

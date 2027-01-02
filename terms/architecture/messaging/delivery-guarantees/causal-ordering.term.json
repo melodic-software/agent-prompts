@@ -1,0 +1,44 @@
+{
+  "term": "Causal ordering",
+  "aka": ["causal order", "causal message ordering"],
+  "meaning": "A rule for arranging events from many machines: whatever could have influenced something comes before it, while events that knew nothing of each other need no order.",
+  "definition": "Partial order of events or messages in which causes precede effects and concurrent ones stay unordered.",
+  "phrases": [
+    "which event could have influenced which, without trusting the clocks",
+    "sort messages so that replies always follow what they answer",
+    "log from several servers shows effects before their causes",
+    "i merged the logs of five machines and want a sequence where no result comes first",
+    "like git history, a commit comes after its parent, but two branches have no order",
+    "arrows between the machines on the drawing, follow them and you get what came before",
+    "cause before effect event sorting",
+    "family tree: grandma before mom before me, but cousins are neither before nor after"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Explains how ordering and causality are related."
+    },
+    {
+      "work": "Time, Clocks, and the Ordering of Events in a Distributed System",
+      "kind": "paper",
+      "year": 1978,
+      "how": "Defines the happens-before relation on which it rests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Verified Causal Broadcast with Liquid Haskell (arXiv)",
+      "url": "https://arxiv.org/abs/2206.14767",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lamport timestamp",
+      "url": "https://en.wikipedia.org/wiki/Lamport_timestamp",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

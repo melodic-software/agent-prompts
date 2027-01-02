@@ -1,0 +1,38 @@
+{
+  "term": "Double buffering",
+  "aka": ["double buffer"],
+  "meaning": "Keeping two copies, one that is shown or read while the next one is prepared out of sight, then swapping them so nobody sees half-finished work.",
+  "definition": "Two buffers, one read while the other is written, swapped when the new one is complete.",
+  "phrases": [
+    "screen flickers because I see things while they are being drawn",
+    "want all characters to react to last frame, not to half-updated neighbors",
+    "Game of Life goes wrong when I change cells in place",
+    "the picture appears half drawn from top to bottom, i want it to show up whole",
+    "in pygame nothing shows up until i call flip, why is that",
+    "i draw everything on a hidden sheet and then show it all at once",
+    "draw hidden, then swap the pictures",
+    "a theater with two stages, one is rebuilt behind the curtain while the other one plays"
+  ],
+  "examples": [
+    {
+      "work": "Conway's Game of Life",
+      "kind": "game",
+      "year": 1970,
+      "how": "Every cell's next state is worked out from the unchanged current generation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Multiple buffering, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Double_buffering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Double Buffer, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/double-buffer.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

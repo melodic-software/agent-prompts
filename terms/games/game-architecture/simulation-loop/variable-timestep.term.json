@@ -1,0 +1,38 @@
+{
+  "term": "Variable timestep",
+  "aka": ["variable time step", "variable delta time"],
+  "meaning": "With every picture, the game moves everything ahead by exactly as long as the last picture took, so its calculation steps are sometimes short and sometimes long.",
+  "definition": "Update stepping in which each step advances by the previous frame's delta time.",
+  "phrases": [
+    "jumps are higher on a faster computer",
+    "move things by the time the last frame took",
+    "objects fly through walls when the game lags for a moment",
+    "my springs start to swing wildly whenever the frame rate dips",
+    "quake 3 players set 125 fps because they jumped higher with it, what causes that",
+    "i calculate with another number each round, once 0.016, then 0.033",
+    "update step length follows frame duration",
+    "long strides when i'm late, short ones when i'm early, a game that walks like that"
+  ],
+  "examples": [
+    {
+      "work": "Quake III Arena",
+      "kind": "game",
+      "year": 1999,
+      "how": "Known for jump heights that depend slightly on the frame rate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fix Your Timestep! - Gaffer On Games",
+      "url": "https://gafferongames.com/post/fix_your_timestep/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Loop - Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/game-loop.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

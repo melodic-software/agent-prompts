@@ -1,0 +1,44 @@
+{
+  "term": "Modular grid",
+  "aka": [],
+  "meaning": "The page is divided both across and down into equal boxes with even gaps, and every picture and text block fills one or several whole boxes.",
+  "definition": "Layout grid whose columns and rows intersect to form uniform modules.",
+  "phrases": [
+    "poster where every picture and text fits into equal invisible boxes",
+    "divide my page into even rows and columns of boxes",
+    "Swiss design book page split into the same small rectangles",
+    "forty product photos and texts in all sizes, i want strict squares for them",
+    "iphone home screen where icons and widgets all fill one or more equal squares",
+    "page is cut into the same squares across and down, things fill some of them",
+    "page of equal squares, even gaps",
+    "like a chessboard for a catalog page, each photo covers one or more fields"
+  ],
+  "examples": [
+    {
+      "work": "Grid Systems in Graphic Design",
+      "kind": "book",
+      "year": 1981,
+      "how": "Josef Müller-Brockmann explains pages built from grids of equal fields."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Grid Systems, Interaction Design Foundation",
+      "url": "https://www.interaction-design.org/literature/topics/grid-systems",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Grids in Interface Designs",
+      "url": "https://www.nngroup.com/articles/using-grids-in-interface-designs/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Space, grids, and layouts (Figma Design Systems)",
+      "url": "https://www.designsystems.com/space-grids-and-layouts/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

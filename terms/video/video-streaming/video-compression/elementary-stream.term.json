@@ -1,0 +1,38 @@
+{
+  "term": "Elementary stream",
+  "aka": ["ES"],
+  "meaning": "Inside a movie file, the bare picture data alone, or one language's sound alone, just as it came out of the compressor, before being packed together with the rest.",
+  "definition": "Single encoder’s coded video or audio bitstream, before multiplexing into a container.",
+  "phrases": [
+    "pulled only the picture data out and the file has no sound or length",
+    "save just the raw audio track without the file wrapped around it",
+    "a .h264 file from my camera will not open in normal players",
+    "the chip wants plain picture data with no wrapper at all",
+    "tsmuxer takes my blu-ray file and spits out a .264 and an .ac3",
+    "player shows no length and i can't skip around, just bare video",
+    "raw h264 or aac, no wrapper",
+    "the flour before it goes into the cake, but for one part of a movie file"
+  ],
+  "examples": [
+    {
+      "work": "MPEG-1",
+      "kind": "standard",
+      "year": 1993,
+      "how": "Defines how separate video and audio data are combined into one stream."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ffmpeg Documentation",
+      "url": "https://ffmpeg.org/ffmpeg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Elementary stream - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Elementary_stream",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

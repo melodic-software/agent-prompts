@@ -1,0 +1,50 @@
+{
+  "term": "Edit decision list",
+  "aka": ["EDL"],
+  "meaning": "A simple text file says, line by line, which piece of which recording goes where, so another system can rebuild the finished film from the originals.",
+  "definition": "Plain-text list of events giving each one's source, source timecode, record timecode and transition.",
+  "phrases": [
+    "plain text file with start and end times of every shot used",
+    "rebuild my edit in another program from only a list",
+    "color studio wants a simple list of all shots with their times",
+    "old project won't open, i only need which tape and which times were used",
+    "davinci resolve reads a cmx 3600 text file and puts the shots back",
+    "i open it in notepad and see 001, a tape name and four times",
+    "plain text shot in out times",
+    "the recipe for the film without the ingredients, just what goes where"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Premiere Pro",
+      "kind": "software",
+      "year": null,
+      "how": "Can export a sequence as such a list."
+    },
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "Can rebuild a timeline from such a list."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenTimelineIO documentation",
+      "url": "https://opentimelineio.readthedocs.io/en/latest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using dead-letter queues in Amazon SQS",
+      "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Edit decision list",
+      "url": "https://en.wikipedia.org/wiki/Edit_decision_list",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

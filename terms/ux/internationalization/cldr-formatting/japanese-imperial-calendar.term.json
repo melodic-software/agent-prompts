@@ -1,0 +1,44 @@
+{
+  "term": "Japanese imperial calendar",
+  "aka": ["Japanese era calendar", "Japanese calendar"],
+  "meaning": "Years in Japan counted from the start of each emperor's reign, so 2019 became year 1 again under a new name.",
+  "definition": "Gregorian-based calendar numbering years within Japanese eras, such as Reiwa.",
+  "phrases": [
+    "Japanese form asks for my birth year as Showa or Heisei",
+    "show 2024 as Reiwa 6 for users in Japan",
+    "year on a Japanese coin or driving license is only a small number",
+    "files from our tokyo office jump from year 31 to year 1 in the same spring",
+    "microsoft had to update windows because japan got a new emperor",
+    "the paper from the city office in osaka gives the year as just 6",
+    "years counted per japanese ruler",
+    "do they start at one again when a new king comes, like in japan"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Excel",
+      "kind": "software",
+      "year": null,
+      "how": "Can format dates with Japanese era names and years."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unicode LDML Part 4: Dates",
+      "url": "https://www.unicode.org/reports/tr35/tr35-dates.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Language Tags and Locale Identifiers for the World Wide Web",
+      "url": "https://www.w3.org/TR/ltli/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Japanese era name",
+      "url": "https://en.wikipedia.org/wiki/Japanese_era_name",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

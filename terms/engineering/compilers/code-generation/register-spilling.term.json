@@ -1,0 +1,44 @@
+{
+  "term": "Register spilling",
+  "aka": ["Spilling"],
+  "meaning": "The processor's fastest slots are all taken, so a value is parked in slower main memory and fetched back when it is needed again.",
+  "definition": "Storing a live value in memory when registers run out, and reloading it before use.",
+  "phrases": [
+    "assembly keeps saving a variable to the stack and loading it right back",
+    "what happens when a function has more live variables than CPU slots",
+    "stop my inner loop from moving values out to memory and back",
+    "my tight loop is full of memory reads i never wrote, where do they come from",
+    "clang writes '4-byte reload' next to lines in my assembly",
+    "mov [rsp+16], rax and three lines later the same thing backwards",
+    "no free register, value to stack",
+    "my desk is full, so a folder goes on the floor until i need it, says the processor"
+  ],
+  "examples": [
+    {
+      "work": "Register Allocation & Spilling via Graph Coloring",
+      "kind": "paper",
+      "year": 1982,
+      "how": "Describes how to choose which values go to memory."
+    },
+    {
+      "work": "LLVM",
+      "kind": "software",
+      "year": null,
+      "how": "Its register allocators insert spill stores and reloads when registers run out."
+    }
+  ],
+  "sources": [
+    {
+      "title": "AMD GPUOpen: Occupancy explained",
+      "url": "https://gpuopen.com/learn/occupancy-explained/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Register allocation",
+      "url": "https://en.wikipedia.org/wiki/Register_allocation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

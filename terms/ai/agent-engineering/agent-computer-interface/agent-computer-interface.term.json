@@ -1,0 +1,38 @@
+{
+  "term": "Agent-computer interface",
+  "aka": ["ACI"],
+  "meaning": "The commands and replies through which an AI operates a machine, designed to suit the AI the way screens and buttons are designed to suit people.",
+  "definition": "Interface through which an agent acts on a computer: its actions and the feedback they return.",
+  "phrases": [
+    "AI keeps misusing the commands I gave it, they are confusing for it",
+    "design commands and error messages that an AI can use without mistakes",
+    "AI fixes code better with a simpler file viewer and editor",
+    "the model gets lost in endless terminal output, how should tools talk to it",
+    "the swe-agent paper gave the model its own small file viewer and search commands",
+    "i changed the wording of a command's reply and the ai stopped making mistakes",
+    "controls designed for ai, not people",
+    "door handles for robots, what is a good button for a machine mind"
+  ],
+  "examples": [
+    {
+      "work": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Introduces the idea and tests commands designed for a language model."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Building effective agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+      "url": "https://arxiv.org/abs/2405.15793",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

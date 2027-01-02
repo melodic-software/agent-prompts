@@ -1,0 +1,44 @@
+{
+  "term": "Readability",
+  "aka": [],
+  "meaning": "How easy or tiring a piece of writing is to get through, depending on its sentence length, word choice and layout.",
+  "definition": "Ease of reading and understanding text, shaped by wording, sentence length, structure and layout.",
+  "phrases": [
+    "long tangled sentences make this article exhausting",
+    "check how easy my text is to get through",
+    "why is this textbook so much harder than that one",
+    "visitors drop out of my blog after two paragraphs because it's such heavy going",
+    "ulysses by james joyce, i gave up after ten pages because it was such hard work",
+    "i had to start that sentence over three times until i reached its end",
+    "smooth or heavy to read",
+    "runner: some books are like deep sand, others like a smooth track"
+  ],
+  "examples": [
+    {
+      "work": "Hemingway Editor",
+      "kind": "software",
+      "year": null,
+      "how": "Highlights sentences that are hard to read."
+    }
+  ],
+  "sources": [
+    {
+      "title": "USWDS: Using color",
+      "url": "https://designsystem.digital.gov/design-tokens/color/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Readability - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Readability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "technical writing",
+      "url": "https://developer.mozilla.org/en-US/blog/technical-writing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

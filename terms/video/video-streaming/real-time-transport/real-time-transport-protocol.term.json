@@ -1,0 +1,44 @@
+{
+  "term": "Real-time Transport Protocol",
+  "aka": ["RTP"],
+  "meaning": "The standard way to send live voice and video in small packets during internet calls, each numbered and stamped with its moment, so the receiver can order them.",
+  "definition": "IETF protocol carrying real-time audio and video in packets with sequence numbers, timestamps and payload type.",
+  "phrases": [
+    "Send live camera pictures over the network with numbers and times",
+    "Put voice packets back in order when they arrive mixed up",
+    "Security camera sends its live picture over UDP to my recorder",
+    "i write my own call app, how should i wrap the sound so the order is kept",
+    "what wireshark shows as lots of small voice packets during a sip phone call",
+    "each bit of sound carries a number and a clock time on its trip",
+    "numbered voice video packets over udp",
+    "postcards numbered one to a thousand so the reader can put the story in order"
+  ],
+  "examples": [
+    {
+      "work": "RFC 3550",
+      "kind": "standard",
+      "year": 2003,
+      "how": "The current core specification, replacing one from 1996."
+    },
+    {
+      "work": "WebRTC",
+      "kind": "software",
+      "year": null,
+      "how": "Browser calls send sound and video with the encrypted form."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 3550: RTP, A Transport Protocol for Real-Time Applications",
+      "url": "https://www.rfc-editor.org/rfc/rfc3550",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real-time Transport Protocol (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Real-time_Transport_Protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

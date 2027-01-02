@@ -1,0 +1,50 @@
+{
+  "term": "Gradient-boosted decision trees",
+  "aka": ["GBDT", "Gradient-boosted trees", "GBM", "Gradient boosting machine"],
+  "meaning": "For spreadsheet-like data I want hundreds of small yes-or-no question charts, built one after another, each fixing what the earlier ones still got wrong.",
+  "definition": "Gradient boosting ensemble whose base learners are shallow decision trees.",
+  "phrases": [
+    "what usually wins prediction contests on spreadsheet data",
+    "many tiny flowcharts added up, each correcting the mistakes so far",
+    "predict house prices from a table with mixed columns and gaps",
+    "tidy table with 50,000 customers, the neural network does badly, what else is there",
+    "airbnb ordered its listings with this before switching to neural networks",
+    "500 little flowcharts, and each adds a plus or a minus to the house price",
+    "small trees in sequence, table data",
+    "a row of apprentices, each asks three yes-or-no questions and patches up the one before"
+  ],
+  "examples": [
+    {
+      "work": "LightGBM: A Highly Efficient Gradient Boosting Decision Tree",
+      "kind": "paper",
+      "year": 2017,
+      "how": "It presents a faster way to train such tree models."
+    },
+    {
+      "work": "XGBoost: A Scalable Tree Boosting System",
+      "kind": "paper",
+      "year": 2016,
+      "how": "It describes a widely used system for training such trees."
+    },
+    {
+      "work": "CatBoost",
+      "kind": "software",
+      "year": null,
+      "how": "The library builds these trees and handles category columns directly."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ensembles: gradient boosting, random forests, bagging, voting, stacking",
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gradient boosting",
+      "url": "https://en.wikipedia.org/wiki/Gradient_boosting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Change failure rate",
+  "aka": ["CFR", "change fail rate"],
+  "meaning": "We want to know what share of our updates to the live system cause trouble that needs an immediate repair or has to be undone.",
+  "definition": "DORA metric: share of deployments causing failures that require immediate intervention, such as rollback or hotfix.",
+  "phrases": [
+    "how many of our updates break something, as a percentage",
+    "measure whether we ship too carelessly",
+    "every fifth update must be undone, is that bad compared with other teams",
+    "boss asks how often our updates go wrong and i have no number",
+    "one of the four numbers in the accelerate book, the one about updates that break things",
+    "three of last month's twenty updates had to be fixed right away, where do i write that down",
+    "share of releases causing trouble",
+    "surgeons count operations that go wrong, what do programmers count"
+  ],
+  "examples": [
+    {
+      "work": "Accelerate",
+      "kind": "book",
+      "year": 2018,
+      "how": "Uses it as one of four measures of software delivery."
+    },
+    {
+      "work": "DORA State of DevOps reports",
+      "kind": "website",
+      "year": null,
+      "how": "Compare teams by this and related delivery measures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GitOps",
+      "url": "https://en.wikipedia.org/wiki/GitOps",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DORA's software delivery performance metrics",
+      "url": "https://dora.dev/guides/dora-metrics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

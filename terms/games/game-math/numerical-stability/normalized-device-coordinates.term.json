@@ -1,0 +1,50 @@
+{
+  "term": "Normalized device coordinates",
+  "aka": ["NDC"],
+  "meaning": "Positions in a 3D view are rescaled so that the left, right, top and bottom edges always have the same numbers, such as minus one and one, on any screen.",
+  "definition": "Coordinate space after perspective divide, in which visible geometry lies within a fixed, resolution-independent volume.",
+  "phrases": [
+    "position from minus one to one across the screen whatever the resolution",
+    "convert a mouse click in pixels so I can pick a 3D object",
+    "my triangle only appears when its corner numbers are between -1 and 1",
+    "want positions that do not care how wide the window is, with zero in the center",
+    "opengl depth goes -1 to 1 but direct3d 0 to 1, what is that box called",
+    "put 0, 0 and my dot is in the middle, put 1, 1 and it is top right",
+    "screen position minus one to one",
+    "like percentages for a poster layout, only the middle counts as zero"
+  ],
+  "examples": [
+    {
+      "work": "Vulkan",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Defines a depth range from zero to one for this space."
+    },
+    {
+      "work": "OpenGL",
+      "kind": "standard",
+      "year": 1992,
+      "how": "Defines this space as a cube from minus one to one."
+    }
+  ],
+  "sources": [
+    {
+      "title": "WebGPU",
+      "url": "https://www.w3.org/TR/webgpu/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coordinate Systems",
+      "url": "https://learnopengl.com/Getting-started/Coordinate-Systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FidelityFX Super Resolution 2 documentation",
+      "url": "https://github.com/GPUOpen-Effects/FidelityFX-FSR2",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

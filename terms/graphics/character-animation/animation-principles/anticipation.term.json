@@ -1,0 +1,56 @@
+{
+  "term": "Anticipation",
+  "aka": ["Wind-up", "Antic"],
+  "meaning": "Before the main action, a figure makes a smaller move the other way, such as crouching before a jump, so viewers sense what is coming.",
+  "definition": "Animation principle of a preparatory movement, often opposite, that precedes and announces the main action.",
+  "phrases": [
+    "character should crouch a little before it jumps",
+    "my punch comes out of nowhere and looks weak",
+    "bosses in Dark Souls raise the weapon before they strike",
+    "viewers miss my character's jump because it starts without any warning",
+    "popeye swings his arm round and round behind him before he punches",
+    "he pulls his arm far back, then throws",
+    "moving back before moving forward",
+    "archer draws the bow before the arrow flies, why do cartoon people do that too"
+  ],
+  "examples": [
+    {
+      "work": "Dark Souls",
+      "kind": "game",
+      "year": 2011,
+      "how": "Enemies draw back visibly before they strike, which gives time to dodge."
+    },
+    {
+      "work": "Punch-Out!!",
+      "kind": "game",
+      "year": 1987,
+      "how": "Opponents give themselves away with a small movement before a punch."
+    },
+    {
+      "work": "The Illusion of Life: Disney Animation",
+      "kind": "book",
+      "year": 1981,
+      "how": "Describes anticipation as one of the twelve principles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "help.figma.com",
+      "url": "https://help.figma.com/hc/en-us/articles/41238219562007",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Animated Transitions in Statistical Data Graphics (Heer and Robertson, 2007)",
+      "url": "https://vis.stanford.edu/files/2007-AnimatedTransitions-InfoVis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Twelve basic principles of animation",
+      "url": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

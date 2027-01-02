@@ -1,0 +1,38 @@
+{
+  "term": "Read-only state",
+  "aka": ["Read-only"],
+  "meaning": "You can look at the text in a form and copy it, but typing in it does nothing.",
+  "definition": "State in which content can be viewed, selected and copied but not edited.",
+  "phrases": [
+    "can copy the text in the field but not change it",
+    "show a value in the form that nobody may edit",
+    "customer number in my account settings cannot be changed",
+    "customers should see their contract number, but not be able to mess with it",
+    "word opens the mail attachment with a yellow bar and won't let me type",
+    "i can mark the words and copy them, but when i type nothing comes",
+    "view text no editing field",
+    "like a museum piece, looking is allowed, touching isn't"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "Can open documents for viewing without letting the original be changed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Read-only states, Carbon Design System",
+      "url": "https://carbondesignsystem.com/patterns/read-only-states-pattern/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": ":read-only, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/:read-only",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

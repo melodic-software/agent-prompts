@@ -1,0 +1,45 @@
+{
+  "term": "Notification badge",
+  "aka": ["Badge"],
+  "meaning": "The small, usually red circle on the corner of an app icon or bell that tells you something new is waiting, often with a number.",
+  "definition": "Small marker on an icon or item signaling new content, often with a count.",
+  "phrases": [
+    "little red circle with a number on the corner of an app icon",
+    "show how many unread messages there are without opening the app",
+    "the red 3 on the envelope on my phone's home screen",
+    "users don't notice new orders until they open the list, put a count on the icon",
+    "facebook with the red 5 on the bell",
+    "my phone says 27 in a red circle on the green icon",
+    "unread count on app icon",
+    "the app has a red pimple with a number on it, is it sick"
+  ],
+  "examples": [
+    {
+      "work": "Facebook",
+      "kind": "website",
+      "year": null,
+      "how": "The bell and other icons show a red count of new items."
+    },
+    {
+      "work": "iOS",
+      "kind": "software",
+      "year": null,
+      "how": "App icons on the home screen can carry a red circle with a count."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Badges (Android Developers)",
+      "url": "https://developer.android.com/develop/ui/compose/components/badges",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Status indicators, Carbon Design System",
+      "url": "https://carbondesignsystem.com/patterns/status-indicator-pattern/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

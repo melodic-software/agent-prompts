@@ -1,0 +1,50 @@
+{
+  "term": "Sticky header",
+  "aka": [],
+  "meaning": "The top strip of a website, with logo and menu, stays fixed at the upper edge of the window while the rest of the page slides underneath.",
+  "definition": "Header that stays pinned at the top while its content scrolls.",
+  "phrases": [
+    "top of the site stays put while the page scrolls under it",
+    "keep the menu reachable without going back up a long page",
+    "table column titles stay visible while I go down the rows",
+    "visitors have to go all the way up again just to reach the search and the cart",
+    "facebook website, the bar with the search never leaves when i go down",
+    "i go down the page and the logo comes along with me",
+    "website top strip won't scroll away",
+    "the head of the page is glued on and only the body moves"
+  ],
+  "examples": [
+    {
+      "work": "Facebook",
+      "kind": "website",
+      "year": null,
+      "how": "The top bar remains visible while the feed scrolls."
+    },
+    {
+      "work": "YouTube",
+      "kind": "website",
+      "year": null,
+      "how": "The bar with the search field stays while the videos scroll."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Table, U.S. Web Design System",
+      "url": "https://designsystem.digital.gov/components/table/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "React Table component, Material UI",
+      "url": "https://mui.com/material-ui/react-table/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sticky Headers: 5 Ways to Make Them Better, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/sticky-headers/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

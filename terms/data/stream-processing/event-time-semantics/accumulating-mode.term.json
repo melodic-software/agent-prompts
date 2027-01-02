@@ -1,0 +1,50 @@
+{
+  "term": "Accumulating mode",
+  "aka": [],
+  "meaning": "Each time a live total for the same time period is sent again, I want the complete total so far, simply replacing the number sent before.",
+  "definition": "Accumulation mode in which each window pane includes all data the window has received so far.",
+  "phrases": [
+    "every update repeats the whole count so far instead of only the new part",
+    "dashboard should overwrite the old number with the latest full total",
+    "summing the hourly updates gives far too much because they overlap",
+    "i want to overwrite one database row with the newest count and be done",
+    "like election night on tv, each update shows all votes counted until now",
+    "the same hour arrives three times, 3, then 8, then 12, always growing",
+    "each update contains whole running sum",
+    "like the odometer in my car, not the distance since the last stop"
+  ],
+  "examples": [
+    {
+      "work": "Streaming Systems",
+      "kind": "book",
+      "year": 2018,
+      "how": "Shows how full results replace earlier ones for the same window."
+    },
+    {
+      "work": "The Dataflow Model",
+      "kind": "paper",
+      "year": 2015,
+      "how": "Describes it as one of three ways to refine window results."
+    },
+    {
+      "work": "Apache Beam",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a choice when a window sends several results."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache Beam Programming Guide",
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Streaming 102: The world beyond batch",
+      "url": "https://www.oreilly.com/radar/the-world-beyond-batch-streaming-102/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

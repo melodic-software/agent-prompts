@@ -1,0 +1,50 @@
+{
+  "term": "Model prediction",
+  "aka": ["Prediction"],
+  "meaning": "What a trained program hands back for a new case, such as a price, a label or a likelihood, before anybody decides what to do with it.",
+  "definition": "Output a trained model computes for an input: a value, class or probability.",
+  "phrases": [
+    "what do you call the answer a trained program gives",
+    "get an estimated price for a house it never saw",
+    "mail program gives each message a spam likelihood, then something else acts",
+    "training is done, now what do i call the number that comes out for a fresh customer",
+    "zillow shows what my house is probably worth, what is that figure to the computer",
+    "i put in one row of new data and get back a 0.83",
+    "result computed for unseen row",
+    "grandma asks what the machine's guess is called when it sees a photo and says cat"
+  ],
+  "examples": [
+    {
+      "work": "Gmail",
+      "kind": "software",
+      "year": null,
+      "how": "Estimates whether a message is spam before it is filed."
+    },
+    {
+      "work": "Google Maps",
+      "kind": "software",
+      "year": null,
+      "how": "Estimates the arrival time of a trip."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Machine Learning Glossary - Google",
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Calibration Error",
+      "url": "https://lightning.ai/docs/torchmetrics/stable/classification/calibration_error.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Classification on imbalanced data, TensorFlow",
+      "url": "https://www.tensorflow.org/tutorials/structured_data/imbalanced_data",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "term": "Build synergy",
+  "aka": ["Synergy"],
+  "meaning": "Two or more of your collected powers work together so well that the result is much stronger than each of them alone.",
+  "definition": "Interaction within a character build that makes items, abilities or cards stronger together than separately.",
+  "phrases": [
+    "two items that are weak alone but amazing together",
+    "I want upgrades that boost each other in surprising ways",
+    "jokers in Balatro that multiply each other's score",
+    "i grab strong things but they do not fit together and i lose",
+    "binding of isaac, brimstone with tammy's head fills the whole room with lasers",
+    "picked up oil, then fire, and suddenly everything explodes",
+    "combo of perks multiplying damage",
+    "chef here, salt and caramel are fine alone and wow together, looking for that with magic rings"
+  ],
+  "examples": [
+    {
+      "work": "Balatro",
+      "kind": "game",
+      "year": 2024,
+      "how": "Jokers combine to multiply the score of simple poker hands."
+    },
+    {
+      "work": "Vampire Survivors",
+      "kind": "game",
+      "year": 2021,
+      "how": "Weapons and passive items strengthen each other during a run."
+    },
+    {
+      "work": "Slay the Spire",
+      "kind": "game",
+      "year": 2017,
+      "how": "Cards and relics that support each other carry a deck."
+    },
+    {
+      "work": "The Binding of Isaac",
+      "kind": "game",
+      "year": 2011,
+      "how": "Items combine to change Isaac's tears in unexpected ways."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cs.cornell.edu",
+      "url": "https://www.cs.cornell.edu/courses/cs5152/2026sp/lectures/lecture15/slides-15.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Magic: The Gathering deck types",
+      "url": "https://en.wikipedia.org/wiki/Magic:_The_Gathering_deck_types",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

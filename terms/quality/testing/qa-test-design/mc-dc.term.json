@@ -1,0 +1,56 @@
+{
+  "term": "MC/DC",
+  "aka": ["modified condition/decision coverage"],
+  "meaning": "For a decision with several yes-or-no parts, show by checks that each part can change the outcome by itself, as demanded for flight software.",
+  "definition": "Coverage criterion requiring each condition to be shown to affect its decision's outcome independently.",
+  "phrases": [
+    "prove that every part of a long if-statement really matters",
+    "how thoroughly must the most critical airplane software be checked",
+    "which few combinations are enough for a rule with five yes-or-no inputs",
+    "certification people want proof for each condition in our autopilot, not all 64 combinations",
+    "strictest test rule for airliner code, level a, the one for boeing and airbus",
+    "i flip one yes to no and the result must flip too",
+    "flip one condition outcome changes avionics",
+    "five switches and one lamp, show that every switch matters on its own"
+  ],
+  "examples": [
+    {
+      "work": "DO-178C",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Requires it for the most critical level of airborne software."
+    },
+    {
+      "work": "ISO 26262",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Highly recommends it for car software at the highest safety level."
+    },
+    {
+      "work": "SQLite",
+      "kind": "software",
+      "year": null,
+      "how": "Its developers report testing the core library to this level."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Source-based Code Coverage (Clang documentation)",
+      "url": "https://clang.llvm.org/docs/SourceBasedCodeCoverage.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modified condition/decision coverage (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Modified_condition%2Fdecision_coverage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SPSCQueue (GitHub)",
+      "url": "https://github.com/rigtorp/SPSCQueue",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

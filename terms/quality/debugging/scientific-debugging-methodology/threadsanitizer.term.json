@@ -1,0 +1,44 @@
+{
+  "term": "ThreadSanitizer",
+  "aka": ["TSan"],
+  "meaning": "A checker that warns during a test run when two parallel parts of a program touch the same data at once without coordination.",
+  "definition": "Compiler-instrumentation detector of data races, reporting the conflicting memory accesses.",
+  "phrases": [
+    "counter is sometimes wrong when two workers update it together",
+    "tool that tells me which two threads touch the same variable unprotected",
+    "Go tests pass, but I suspect parallel code overwrites shared data",
+    "parallel code gives the right sum nine times out of ten, which line is at fault",
+    "go test -race prints a warning with two stack traces",
+    "report says write by thread t1, previous write by main thread",
+    "find data races automatically c++ build",
+    "two people write on the same whiteboard at once, i want an alarm for that in code"
+  ],
+  "examples": [
+    {
+      "work": "Clang",
+      "kind": "software",
+      "year": null,
+      "how": "The compiler can build this check into a program."
+    },
+    {
+      "work": "Go",
+      "kind": "software",
+      "year": null,
+      "how": "Its race detector is based on this tool."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ThreadSanitizer, Clang documentation",
+      "url": "https://clang.llvm.org/docs/ThreadSanitizer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Race condition (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Race_condition",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

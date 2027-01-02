@@ -1,0 +1,44 @@
+{
+  "term": "Transcript",
+  "aka": [],
+  "meaning": "Everything said in a recording, written out as one text on a page that I can read, search or print instead of listening.",
+  "definition": "Text version of audio or video covering speech, speakers, relevant sounds and, descriptively, visuals.",
+  "phrases": [
+    "read a podcast instead of listening to it",
+    "find the spot in a long interview where they mention money",
+    "an entire radio episode written out below the player",
+    "i'm deaf and everybody talks about that podcast, i'd like to have it on paper",
+    "ted talks have the full speech to read next to the video",
+    "i scroll through what she said, word for word, without pressing play",
+    "typed-out version of whole episode",
+    "at court the clerk types every word, i want that for our meeting recording"
+  ],
+  "examples": [
+    {
+      "work": "Serial",
+      "kind": "show",
+      "year": 2014,
+      "how": "The podcast's website offers its episodes as written text."
+    },
+    {
+      "work": "TED",
+      "kind": "website",
+      "year": null,
+      "how": "Shows the written text of a talk beside its video."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Transcripts - Making Audio and Video Media Accessible",
+      "url": "https://www.w3.org/WAI/media/av/transcripts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Video Embed element",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/video",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

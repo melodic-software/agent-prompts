@@ -1,0 +1,44 @@
+{
+  "term": "False sharing",
+  "aka": [],
+  "meaning": "Two processor cores slow each other down although each changes only its own value, because both values happen to sit in the same small block of memory.",
+  "definition": "Slowdown from cores writing different variables on one cache line, forcing coherence traffic.",
+  "phrases": [
+    "adding threads makes my program slower although they use separate variables",
+    "stop cores from slowing each other through values that sit side by side",
+    "each thread has its own counter in one array, yet it crawls",
+    "no locks, nothing in common, and still four threads are slower than one",
+    "intel vtune says my threads keep bouncing the same 64 bytes around",
+    "a belongs to core one, b to core two, moved them apart, five times faster",
+    "neighboring variables slow down threads",
+    "two kids draw in different corners of one sheet and still tug it back and forth"
+  ],
+  "examples": [
+    {
+      "work": "Linux perf",
+      "kind": "software",
+      "year": null,
+      "how": "Its c2c tool finds cache lines that several cores fight over."
+    },
+    {
+      "work": "LMAX Disruptor",
+      "kind": "software",
+      "year": null,
+      "how": "This Java library pads its counters so that they do not share cache lines."
+    }
+  ],
+  "sources": [
+    {
+      "title": "False Sharing, Linux kernel documentation",
+      "url": "https://docs.kernel.org/kernel-hacking/false-sharing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "False sharing",
+      "url": "https://en.wikipedia.org/wiki/False_sharing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

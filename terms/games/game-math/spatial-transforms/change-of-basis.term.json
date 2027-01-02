@@ -1,0 +1,38 @@
+{
+  "term": "Change of basis",
+  "aka": ["Basis conversion", "Change of coordinates"],
+  "meaning": "The same place or direction is written in numbers for a different set of axes, for example when one program's up is another program's forward.",
+  "definition": "Re-expression of a point's or vector's coordinates relative to different basis vectors, leaving the object itself unchanged.",
+  "phrases": [
+    "model lies on its side after moving it to another program",
+    "rewrite the same arrow using a different set of axes",
+    "convert positions when one tool treats y as up, another z",
+    "my spaceship knows left and up, the planet knows north, how do i convert",
+    "the 3blue1brown video where jennifer uses different arrows for her grid",
+    "same arrow reads 3, 2 here and 2, minus 3 there",
+    "same arrow, other axes, new numbers",
+    "my friend faces me, so my left is his right, how do i translate directions"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Exporting to some formats converts its upright axis to another convention."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Change of basis",
+      "url": "https://en.wikipedia.org/wiki/Change_of_basis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Normal Mapping - LearnOpenGL",
+      "url": "https://learnopengl.com/Advanced-Lighting/Normal-Mapping",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

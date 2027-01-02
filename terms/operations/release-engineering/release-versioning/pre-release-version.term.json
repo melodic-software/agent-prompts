@@ -1,0 +1,38 @@
+{
+  "term": "Pre-release version",
+  "aka": ["pre-release"],
+  "meaning": "An early numbered edition, marked with a word such as alpha or beta, that people can try before the finished one and that may still change.",
+  "definition": "Version published before the stable release, such as 2.0.0-beta.1, with lower precedence.",
+  "phrases": [
+    "what does the beta.2 at the end of the number mean",
+    "let volunteers try the next version before it is finished",
+    "Minecraft launcher offers an unfinished update a few days early",
+    "can i already play with next year's version even if it still has bugs",
+    "apple lets people try the next ios in summer before everyone gets it in autumn",
+    "a dash and a word behind the number warn me not to use it for real work",
+    "unfinished early edition for testers",
+    "advance copy of a book that still has typos, how do program makers mark that"
+  ],
+  "examples": [
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "Java Edition players can try pre-releases before many updates."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Semantic Versioning 2.0.0",
+      "url": "https://semver.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Software_versioning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Seed corpus",
+  "aka": ["initial corpus"],
+  "meaning": "The first set of sample files you hand to a tool that bombards a program with altered inputs, so that it does not start from nothing.",
+  "definition": "Initial set of sample inputs from which a fuzzer mutates new ones.",
+  "phrases": [
+    "random input testing never gets past the file header, what should I give it",
+    "I want to give my crash-finding tool good example files to begin with",
+    "zip of sample inputs that OSS-Fuzz asks projects to provide",
+    "my crash finder starts from an empty file and takes days to learn pdf",
+    "afl wants a folder with the -i option before it starts, what goes in",
+    "i put five normal pictures in a folder so the tool can scramble them",
+    "starter files for random crash tester",
+    "sourdough needs a starter, which starter files does my junk-throwing test tool need"
+  ],
+  "examples": [
+    {
+      "work": "Go",
+      "kind": "software",
+      "year": null,
+      "how": "Its built-in fuzzing reads starting inputs from code and test files."
+    },
+    {
+      "work": "OSS-Fuzz",
+      "kind": "software",
+      "year": null,
+      "how": "Projects can supply one as an archive for each fuzz target."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Go Fuzzing - The Go Programming Language",
+      "url": "https://go.dev/doc/security/fuzz/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "libFuzzer documentation",
+      "url": "https://llvm.org/docs/LibFuzzer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Setting up a new project - OSS-Fuzz",
+      "url": "https://google.github.io/oss-fuzz/getting-started/new-project-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

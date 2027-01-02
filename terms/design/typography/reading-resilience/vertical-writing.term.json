@@ -1,0 +1,44 @@
+{
+  "term": "Vertical writing",
+  "aka": ["Vertical writing mode", "vertical text layout", "vertical typesetting", "vertical text"],
+  "meaning": "Text that runs from top to bottom in columns, often starting at the right side of the page, as in Japanese novels and manga.",
+  "definition": "Writing direction with top-to-bottom lines, traditional in East Asian and Mongolian scripts.",
+  "phrases": [
+    "Japanese book where the text goes down the page in columns",
+    "set my Chinese poem in columns from top to bottom",
+    "speech bubbles in original manga read downward, not across",
+    "my chinese shop sign is tall and narrow, so the characters must stand under each other",
+    "old samurai films like seven samurai show the cast names running downward",
+    "i start reading at the top right corner, go down, then hop left",
+    "japanese text running downward",
+    "the words fall down the page like rain, is that how grandma in taiwan reads"
+  ],
+  "examples": [
+    {
+      "work": "One Piece",
+      "kind": "comic",
+      "year": 1997,
+      "how": "The Japanese edition sets its speech balloons in top-to-bottom lines."
+    },
+    {
+      "work": "Akira",
+      "kind": "comic",
+      "year": 1982,
+      "how": "The original Japanese dialogue runs down the balloons."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Writing Modes Level 4",
+      "url": "https://www.w3.org/TR/css-writing-modes-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Horizontal and vertical writing in East Asian scripts",
+      "url": "https://en.wikipedia.org/wiki/Vertical_writing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

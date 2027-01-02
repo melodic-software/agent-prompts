@@ -1,0 +1,44 @@
+{
+  "term": "k-DOP",
+  "aka": ["discrete oriented polytope"],
+  "meaning": "A simple wrapping around a complicated object, made by pressing flat planes against it from a fixed list of directions, like a box with its corners and edges cut off.",
+  "definition": "Bounding volume formed by intersecting slabs along k/2 fixed directions, giving k bounding planes.",
+  "phrases": [
+    "tighter wrapper than a box for quick hit checks",
+    "box around my model with the corners cut off",
+    "simplified tree hull made from 10, 18 or 26 flat sides",
+    "a box is too loose, an exact hull is too slow, something in between with few sides",
+    "the unreal mesh editor menu with the numbers 10, 18 and 26 for making simple solids",
+    "like a crate with its corners sawed away around my statue",
+    "fixed plane directions trimmed hull",
+    "like a gem cutter grinding faces until the stone only just fits inside"
+  ],
+  "examples": [
+    {
+      "work": "Real-Time Collision Detection",
+      "kind": "book",
+      "year": 2004,
+      "how": "Explains these volumes and how to test them."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "The mesh editor can generate simplified collision of this kind."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bounding volume (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bounding_volume",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real Time Dynamic Fracture with Volumetric Approximate Convex Decompositions",
+      "url": "https://matthias-research.github.io/pages/publications/fractureSG2013.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Relighting",
+  "aka": ["Digital relighting", "relight"],
+  "meaning": "Changing where the lamps or the sun seem to be in a picture that is already shot, so that a face or object is lit from another side.",
+  "definition": "Changing the lighting of an existing image, typically using depth and surface normals, without reshooting or rerendering.",
+  "phrases": [
+    "make the sun come from the other side in a video I already shot",
+    "face is lit from the left but the new background from the right",
+    "phone app that moves the lamp on a portrait after taking it",
+    "interview was shot with flat light, can i still add a lamp from the side on the computer",
+    "google photos portrait light, drag the dot and the shine on the face moves",
+    "moved a little sun icon and the shadow of her nose swapped sides",
+    "change lamp direction after shooting",
+    "the sun was in the wrong place on my wedding day, can someone move it"
+  ],
+  "examples": [
+    {
+      "work": "Spider-Man 2",
+      "kind": "film",
+      "year": 2004,
+      "how": "Digital faces were lit to fit scenes from photos under many light directions."
+    },
+    {
+      "work": "Acquiring the Reflectance Field of a Human Face",
+      "kind": "paper",
+      "year": 2000,
+      "how": "Shows a photographed face under new light, from many single-light photos."
+    },
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "The Relight effect adds virtual light sources to filmed footage."
+    },
+    {
+      "work": "Google Photos",
+      "kind": "software",
+      "year": null,
+      "how": "Portrait Light lets people move a light on a photographed face."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Relight, Nuke Reference Guide",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/3d_nodes/relight.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://www.arxiv.org/pdf/2405.21074v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

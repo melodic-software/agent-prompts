@@ -1,0 +1,44 @@
+{
+  "term": "Cross-reference",
+  "aka": [],
+  "meaning": "Instead of repeating something, the text points readers to another place in the same or a related document where it is explained.",
+  "definition": "Pointer in a text to related information elsewhere in the same or another document.",
+  "phrases": [
+    "\"see chapter 4\" style pointer in a manual",
+    "avoid copying the same paragraph, just point to it",
+    "dictionary entry that only says see another entry",
+    "same warning is needed in five chapters, i'd rather send people to one",
+    "little 'main article' line under a wikipedia heading",
+    "it says 'for details go to page 12' and i flip there",
+    "pointer to another section",
+    "in the library we had 'see also' cards, now i want that in a handbook"
+  ],
+  "examples": [
+    {
+      "work": "Encyclopédie",
+      "kind": "book",
+      "year": 1751,
+      "how": "Articles by Diderot and others send readers on to related articles."
+    },
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Articles point to related articles through links and \"See also\" lists."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cross-references and linking, Google style guide",
+      "url": "https://developers.google.com/style/cross-references",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross-reference",
+      "url": "https://en.wikipedia.org/wiki/Cross-reference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Linear BVH",
+  "aka": ["LBVH", "linear bounding volume hierarchy"],
+  "meaning": "Nested boxes around the objects of a scene, rebuilt extremely fast by sorting all objects along one zigzag line through space, though the boxes fit less tightly.",
+  "definition": "Bounding volume hierarchy built by sorting primitives along a Morton curve, fast to build in parallel.",
+  "phrases": [
+    "rebuild the nested boxes for light rays every frame for moving objects",
+    "sort triangles along a zigzag curve to group them into nested boxes",
+    "box tree is built quickly, but tracing through it is slower than before",
+    "everything in my scene moves, so the box tree has to be redone in a millisecond",
+    "nvidia's thinking parallel blog, sorting objects along a z-shaped path to get a tree",
+    "each object gets one long number from its position, they are sorted, and out comes the tree",
+    "quick box tree from sorted codes",
+    "postman numbers the houses along one winding walk and then bundles neighbors together"
+  ],
+  "examples": [
+    {
+      "work": "Fast BVH Construction on GPUs",
+      "kind": "paper",
+      "year": 2009,
+      "how": "Introduces the construction by sorting Morton codes on the GPU."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Bounding Volume Hierarchies",
+      "url": "https://www.pbr-book.org/4ed/Primitives_and_Intersection_Acceleration/Bounding_Volume_Hierarchies",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Thinking Parallel, Part III: Tree Construction on the GPU",
+      "url": "https://developer.nvidia.com/blog/thinking-parallel-part-iii-tree-construction-gpu/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "OETF",
+  "aka": ["Opto-electronic transfer function"],
+  "meaning": "The curve inside a camera that turns the light it captures into the numbers of the video signal.",
+  "definition": "Transfer function by which a camera converts scene light into an electronic signal.",
+  "phrases": [
+    "how does a camera turn scene light into video numbers",
+    "need the curve that encodes camera light for HDR broadcast",
+    "why are camera values not proportional to the light in the room",
+    "writing a fake camera for my simulator, how do i get from photons to recorded numbers",
+    "sony's formula sheet for s-log3, light on one axis and recorded number on the other",
+    "i film one lamp, then two lamps, and the recorded number does not double",
+    "camera side curve, light to signal",
+    "the mirror twin of the tv curve, the one at the lens end"
+  ],
+  "examples": [
+    {
+      "work": "Rec. ITU-R BT.2100",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Defines this function for both HDR television systems."
+    },
+    {
+      "work": "Rec. ITU-R BT.709",
+      "kind": "standard",
+      "year": 1990,
+      "how": "Defines the camera curve for HD television."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Opto-electronic transfer function",
+      "url": "https://en.wikipedia.org/wiki/Opto-electronic_transfer_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CG Cinematography, Chapter 1: Color Management",
+      "url": "https://chrisbrejon.com/cg-cinematography/chapter-1-color-management/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Synchronization barrier",
+  "aka": ["barrier", "Thread barrier"],
+  "meaning": "Everyone in the group must arrive at the same point before anyone may continue, so the quick ones wait there for the slowest.",
+  "definition": "Synchronization primitive at which each thread in a group waits until all have arrived.",
+  "phrases": [
+    "all threads must finish step one before any starts step two",
+    "make the fast workers wait until the slowest has caught up",
+    "simulation workers drift apart, each on a different time step",
+    "some threads already calculate the next round with half finished numbers from the others",
+    "cuda __syncthreads, where the whole block of threads stops until all got there",
+    "i launch eight threads and want them to line up before round two",
+    "threads meet, then go on together",
+    "hiking club rule, nobody walks on from the signpost until the last person is there"
+  ],
+  "examples": [
+    {
+      "work": "C++20 (ISO/IEC 14882:2020)",
+      "kind": "standard",
+      "year": 2020,
+      "how": "Added a reusable version to the standard library."
+    },
+    {
+      "work": "MPI",
+      "kind": "standard",
+      "year": 1994,
+      "how": "Has an operation that makes all processes of a group wait for each other."
+    },
+    {
+      "work": "Java SE",
+      "kind": "software",
+      "year": null,
+      "how": "Its concurrency library offers a reusable one for a fixed group of threads."
+    }
+  ],
+  "sources": [
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/sync/synchronization-barriers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Barrier (computer science) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Barrier_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

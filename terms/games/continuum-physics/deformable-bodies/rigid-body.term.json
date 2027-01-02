@@ -1,0 +1,50 @@
+{
+  "term": "Rigid body",
+  "aka": [],
+  "meaning": "An object that never bends, stretches or dents, however hard it is hit; it can only move and turn as a whole, like a stone.",
+  "definition": "Idealized solid body that translates and rotates but never deforms.",
+  "phrases": [
+    "simulate crates and stones that never bend",
+    "object should fall and tumble but keep its exact shape",
+    "simplest kind of solid object in a physics engine",
+    "i need a brick for my game that tumbles but has no squish at all",
+    "the weighted companion cube in portal, it drops and turns but keeps its form",
+    "i throw it, it spins around, and its corners stay where they belong",
+    "hard undeformable thing in simulation",
+    "opposite of jelly and cloth, what do physics people call a brick-like thing"
+  ],
+  "examples": [
+    {
+      "work": "Half-Life 2",
+      "kind": "game",
+      "year": 2004,
+      "how": "Crates, barrels and planks fall, tumble and stack."
+    },
+    {
+      "work": "Box2D",
+      "kind": "software",
+      "year": null,
+      "how": "The whole engine simulates bodies of this kind in two dimensions."
+    },
+    {
+      "work": "PhysX",
+      "kind": "software",
+      "year": null,
+      "how": "Simulates them as static and dynamic actors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rigid body (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rigid_body",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

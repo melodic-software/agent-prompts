@@ -1,0 +1,38 @@
+{
+  "term": "Flag argument",
+  "aka": ["Flag parameter", "Boolean flag argument"],
+  "meaning": "A call ends in a bare true or false, and nobody can tell from reading it what that switches on or off.",
+  "definition": "Function argument, typically Boolean, that selects which of several behaviors the function performs.",
+  "phrases": [
+    "what does the true at the end of this call mean",
+    "routine does two different things depending on a yes or no input",
+    "book(customer, true) in our booking code is unreadable",
+    "render(true) or render(false), i always have to look up which is which",
+    "martin fowler and clean code both tell you to make two functions instead",
+    "i added a yes/no to the brackets so it can skip the email",
+    "bool parameter split into two functions",
+    "a light switch on the wall without a label"
+  ],
+  "examples": [
+    {
+      "work": "Clean Code",
+      "kind": "book",
+      "year": 2008,
+      "how": "Advises against passing a boolean that selects behavior."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Flag Argument - Martin Fowler",
+      "url": "https://martinfowler.com/bliki/FlagArgument.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Remove Flag Argument - Refactoring catalog",
+      "url": "https://refactoring.com/catalog/removeFlagArgument.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "LOD transition threshold",
+  "aka": ["LOD threshold", "LOD screen size"],
+  "meaning": "The set point, often a share of the picture height, at which a shrinking object is swapped for its simpler copy.",
+  "definition": "Screen coverage or error value at which the engine switches to another level of detail.",
+  "phrases": [
+    "trees switch to the simple model too early, where do I change that",
+    "at what size on screen should the rough model take over",
+    "building visibly changes shape when I step back a little",
+    "i notice the pop when the house changes, can it happen later",
+    "unity component with a colored bar and percentages i can drag for near and far models",
+    "at 10 percent of the view the plain rock appears, i want 5",
+    "when to switch to simpler model",
+    "eye doctor wondering from which size nobody can tell the fancy one from the plain one"
+  ],
+  "examples": [
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Sliders set the apparent size at which each model takes over."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Each simpler model has a size at which it appears."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mesh level of detail (LOD), Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/mesh_lod.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quality (Unity Manual)",
+      "url": "https://docs.unity3d.com/Manual/class-QualitySettings.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "ML-KEM",
+  "aka": ["Module-lattice-based key-encapsulation mechanism"],
+  "meaning": "The new standard way for two computers to set up a shared secret that even a quantum computer should not be able to work out.",
+  "definition": "Lattice-based post-quantum key-encapsulation mechanism standardized in FIPS 203, derived from CRYSTALS-Kyber.",
+  "phrases": [
+    "what replaces elliptic curve key exchange because of quantum computers",
+    "protect recorded traffic from being opened by quantum computers later",
+    "new name for the Kyber algorithm in the NIST standard",
+    "which quantum safe piece do i need for the connection setup, not for signing",
+    "it was named after the lightsaber crystals in star wars until nist renamed it",
+    "the public key in the handshake is 1184 bytes now, it used to be 32",
+    "fips 203 lattice shared secret",
+    "letterbox for passing a secret key that even a quantum machine can't pry open"
+  ],
+  "examples": [
+    {
+      "work": "FIPS 203",
+      "kind": "standard",
+      "year": 2024,
+      "how": "Defines the algorithm and its three strength levels."
+    },
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it together with a classical method for secure connections."
+    },
+    {
+      "work": "OpenSSH",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it combined with a classical method for new sessions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard",
+      "url": "https://csrc.nist.gov/pubs/fips/203/final",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ML-KEM",
+      "url": "https://en.wikipedia.org/wiki/ML-KEM",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

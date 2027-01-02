@@ -1,0 +1,44 @@
+{
+  "term": "Peak luminance",
+  "aka": ["Peak brightness", "Display peak luminance", "maximum luminance"],
+  "meaning": "The most light a screen can give off at its very brightest spot, the number of nits printed on the box of a TV.",
+  "definition": "Maximum luminance a display can produce, in nits, often only briefly over a small area.",
+  "phrases": [
+    "how many nits does my TV need for good HDR",
+    "sun glints in HDR movies look dull on my cheap TV",
+    "HDR calibration screen asks me to move a slider until the logo disappears",
+    "shopping for a tv, one says 600 and the other 1500, worth it",
+    "apple says up to 2000 outdoors for the iphone 15, what number is that",
+    "a tiny white square on black glares, but a full white page is far dimmer",
+    "maximum nits, small bright spot",
+    "top speed of a car, but for how strongly a screen can shine"
+  ],
+  "examples": [
+    {
+      "work": "VESA DisplayHDR",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Names its monitor classes after the nits they must reach."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color HDR Module Level 1",
+      "url": "https://www.w3.org/TR/css-color-hdr-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High-dynamic-range television",
+      "url": "https://en.wikipedia.org/wiki/High-dynamic-range_television",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

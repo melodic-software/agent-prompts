@@ -1,0 +1,44 @@
+{
+  "term": "eBPF",
+  "aka": ["extended Berkeley Packet Filter"],
+  "meaning": "Load small, safety-checked programs into the running core of the system, to watch or change what it does without rebuilding or restarting it.",
+  "definition": "Linux kernel technology for running sandboxed, verified programs in the kernel on chosen events.",
+  "phrases": [
+    "see what the system core does on a live server, without restart",
+    "run my own small checked program inside the system core",
+    "tool shows every file opened on Linux with hardly any slowdown",
+    "writing a real kernel module is too risky, i only want a tiny safe hook",
+    "cilium and bpftrace both run on it, what's underneath",
+    "i write a few lines of c, load them, and they run at every system call",
+    "sandboxed programs inside linux kernel",
+    "like browser add-ons, but for the heart of linux"
+  ],
+  "examples": [
+    {
+      "work": "bpftrace",
+      "kind": "software",
+      "year": null,
+      "how": "Turns short scripts into tracing programs for the kernel."
+    },
+    {
+      "work": "Cilium",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it for networking and security between containers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The LLVM Target-Independent Code Generator",
+      "url": "https://llvm.org/docs/CodeGenerator.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "eBPF, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/EBPF",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

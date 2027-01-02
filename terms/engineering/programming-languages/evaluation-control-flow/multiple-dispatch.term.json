@@ -1,0 +1,50 @@
+{
+  "term": "Multiple dispatch",
+  "aka": ["Multimethods"],
+  "meaning": "One action name has many versions, and the program picks which to run by looking at what all the things involved actually are, not just the first.",
+  "definition": "Dynamic dispatch on the run-time types of more than one argument.",
+  "phrases": [
+    "asteroid hits ship needs different code than asteroid hits asteroid",
+    "pick the right version of a function from both arguments while running",
+    "why does Julia have hundreds of versions of the plus function",
+    "rock paper scissors, the outcome depends on both hands and i hate the nested ifs",
+    "common lisp, one method for cat meets dog and another for dog meets cat",
+    "i wrote three versions of collide and it took the one matching both things i passed",
+    "choose function by all argument types",
+    "a dance teacher picks the step after looking at both partners, not just the leader"
+  ],
+  "examples": [
+    {
+      "work": "Clojure",
+      "kind": "software",
+      "year": null,
+      "how": "Multimethods choose an implementation by a programmer-defined dispatch function."
+    },
+    {
+      "work": "Common Lisp Object System",
+      "kind": "software",
+      "year": null,
+      "how": "Generic functions can specialize on any of their required arguments."
+    },
+    {
+      "work": "Julia",
+      "kind": "software",
+      "year": null,
+      "how": "Nearly every function is a set of methods chosen by all argument types."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Methods, The Julia Language",
+      "url": "https://docs.julialang.org/en/v1/manual/methods/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multiple dispatch",
+      "url": "https://en.wikipedia.org/wiki/Multiple_dispatch",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

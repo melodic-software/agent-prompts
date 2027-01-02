@@ -1,0 +1,50 @@
+{
+  "term": "User space",
+  "aka": ["Userland"],
+  "meaning": "The part of a running computer where ordinary applications live, fenced off from the hardware and from the core, so a crash there harms only that application.",
+  "definition": "Unprivileged processor mode and memory in which ordinary programs run, separated from kernel space.",
+  "phrases": [
+    "why does one crashing app not take down the whole computer",
+    "move a driver out of the kernel so its crash is harmless",
+    "where do normal programs run, as opposed to the kernel",
+    "which code can i get wrong without taking the whole laptop down with me",
+    "the outermost circle, ring 3, in the drawing of processor privileges",
+    "top shows a us number and a sy number, what does the us part mean",
+    "area for ordinary apps, fewer rights",
+    "the customers' side of the bank counter, where nobody can reach the money"
+  ],
+  "examples": [
+    {
+      "work": "FUSE",
+      "kind": "software",
+      "year": null,
+      "how": "Lets file systems run as ordinary programs outside the kernel."
+    },
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Runs applications and most system services apart from the kernel."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is eBPF?",
+      "url": "https://ebpf.io/what-is-ebpf/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Documentation for /proc/sys/vm/ (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User space and kernel space (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/User_space",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

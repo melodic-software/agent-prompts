@@ -1,0 +1,50 @@
+{
+  "term": "Best-of-three",
+  "aka": ["Bo3", "best-of-three match"],
+  "meaning": "You play the same opponent until one of you has won two games, so a single unlucky game does not decide it.",
+  "definition": "Match format of up to three games, won by the first player to take two.",
+  "phrases": [
+    "first player to win two games takes the whole match",
+    "one bad hand knocked me out and I want a fairer match",
+    "tournament where you swap some cards between games against the same opponent",
+    "drew nothing useful once and i'm out, i want a second try against the same guy",
+    "magic arena has this longer mode where you swap cards from the side after game one",
+    "i lost, then i won, now comes the deciding one",
+    "two wins needed for match",
+    "in tennis i need two sets, do card players do that as well"
+  ],
+  "examples": [
+    {
+      "work": "Magic: The Gathering Arena",
+      "kind": "game",
+      "year": 2018,
+      "how": "Offers traditional matches of up to three games with sideboards."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Most tabletop tournament matches are won by taking two games."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Playoff format",
+      "url": "https://en.wikipedia.org/wiki/Best-of-three",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://www.Wikipedia.com/wiki/Fighting_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "List of Magic slang (MTG Wiki)",
+      "url": "https://mtg.wiki/page/List_of_Magic_slang",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

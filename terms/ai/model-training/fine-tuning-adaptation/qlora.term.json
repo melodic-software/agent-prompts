@@ -1,0 +1,50 @@
+{
+  "term": "QLoRA",
+  "aka": ["quantized LoRA"],
+  "meaning": "Specializing a large AI on a single graphics card: the original is squeezed into very coarse numbers and stays fixed, and only small add-on pieces learn.",
+  "definition": "Fine-tuning method that trains LoRA adapters over a frozen base model quantized to 4 bits.",
+  "phrases": [
+    "customize a huge chatbot on one graphics card without running out of memory",
+    "how do hobbyists tune such big language AIs at home",
+    "shrink the original, then teach it with a small add-on",
+    "only one 24 gb card and i want to teach a 33b model my texts",
+    "how was guanaco made on one gpu in a day",
+    "load_in_4bit is true and small adapters sit on top, what is this setup called",
+    "4-bit frozen base trainable adapters",
+    "pack the thick book very small and write only on sticky notes"
+  ],
+  "examples": [
+    {
+      "work": "QLoRA: Efficient Finetuning of Quantized LLMs",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Introduces the method and the Guanaco models tuned with it."
+    },
+    {
+      "work": "bitsandbytes",
+      "kind": "software",
+      "year": null,
+      "how": "Library that supplies the 4-bit layers commonly used for it."
+    },
+    {
+      "work": "Unsloth",
+      "kind": "software",
+      "year": null,
+      "how": "Fine-tuning tool that supports this method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LoRA developer guide (Hugging Face PEFT)",
+      "url": "https://huggingface.co/docs/peft/developer_guides/lora",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+      "url": "https://arxiv.org/abs/2305.14314",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

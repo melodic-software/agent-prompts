@@ -1,0 +1,44 @@
+{
+  "term": "IOPS",
+  "aka": ["I/O operations per second"],
+  "meaning": "How many separate small reads and writes a drive can handle each second, which matters more than copying speed when a computer juggles thousands of tiny files.",
+  "definition": "Storage performance metric: read and write operations completed per second.",
+  "phrases": [
+    "drive copies big movies quickly but chokes on thousands of tiny files",
+    "cloud disk plan limits how many small requests I can make",
+    "compare drives for a database with many little lookups",
+    "my server feels sluggish although the disk's megabytes per second look great",
+    "the number on Amazon volumes you can pay to raise, next to throughput",
+    "benchmark says 4K random and then 90,000, what is it counting",
+    "random small requests per second",
+    "how many tiny errands can a hard disk run in one second"
+  ],
+  "examples": [
+    {
+      "work": "Amazon Elastic Block Store",
+      "kind": "website",
+      "year": null,
+      "how": "Some volume types let customers choose the request rate they pay for."
+    },
+    {
+      "work": "CrystalDiskMark",
+      "kind": "software",
+      "year": null,
+      "how": "Can show results for small random accesses as a request rate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ceph documentation: Hardware recommendations",
+      "url": "https://docs.ceph.com/en/latest/start/hardware-recommendations/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IOPS",
+      "url": "https://en.wikipedia.org/wiki/IOPS",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

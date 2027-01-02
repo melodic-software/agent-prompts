@@ -1,0 +1,38 @@
+{
+  "term": "Cross product",
+  "aka": ["Vector product"],
+  "meaning": "From two arrows in 3D, calculate a third that stands at a right angle to both, for example to find which way a flat piece faces.",
+  "definition": "Product of two 3D vectors giving a perpendicular vector whose length equals their parallelogram's area.",
+  "phrases": [
+    "find the direction that sticks straight out of a triangle",
+    "get a sideways direction from forward and up",
+    "which axis should I spin around to turn one arrow into another",
+    "i know where my plane's nose and wing point, now i need its up",
+    "the thumb and two fingers rule for magnets and current in physics class",
+    "i lay two pencils on the table and want the one standing up from both",
+    "arrow square to two others",
+    "carpenter, two beams lie flat, which way does the post stand straight off both"
+  ],
+  "examples": [
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Its vector type has a built-in function for it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dyn4j: GJK (Gilbert-Johnson-Keerthi)",
+      "url": "https://dyn4j.org/2010/04/gjk-gilbert-johnson-keerthi/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross product",
+      "url": "https://en.wikipedia.org/wiki/Cross_product",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

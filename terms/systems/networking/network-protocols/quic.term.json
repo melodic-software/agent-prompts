@@ -1,0 +1,44 @@
+{
+  "term": "QUIC",
+  "aka": [],
+  "meaning": "A newer way to carry internet data that starts quickly, is always encrypted, survives a network switch and keeps one lost piece from stopping everything.",
+  "definition": "Encrypted, multiplexed, connection-oriented transport protocol over UDP, the basis of HTTP/3.",
+  "phrases": [
+    "encrypted connection over UDP that starts faster than the old way",
+    "what does Chrome use instead of TCP to talk to Google",
+    "one lost packet freezes all my parallel downloads, want a fix",
+    "first contact with a far server takes three trips, want secure and ready in one",
+    "school filter guide says block udp 443 because chrome slips past it",
+    "wireshark says initial, handshake, protected payload for my youtube traffic",
+    "google transport encrypted streams udp",
+    "registered mail as fast as throwing paper planes, what do browsers use like that"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9000",
+      "kind": "standard",
+      "year": 2021,
+      "how": "Defines the protocol."
+    },
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it to load pages from sites that support HTTP/3."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9000: QUIC",
+      "url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "QUIC",
+      "url": "https://en.wikipedia.org/wiki/QUIC",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

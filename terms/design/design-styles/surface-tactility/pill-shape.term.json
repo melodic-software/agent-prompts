@@ -1,0 +1,44 @@
+{
+  "term": "Pill shape",
+  "aka": ["capsule", "stadium shape"],
+  "meaning": "A long button or label whose left and right ends are complete half circles, with straight lines above and below.",
+  "definition": "Rectangle with fully semicircular short ends, common for buttons, tags, switches and slider tracks.",
+  "phrases": [
+    "button with completely round ends and straight top and bottom",
+    "I want my tags to be as round as possible on both sides",
+    "the black cutout at the top of newer iPhones",
+    "my tag is 24 pixels high, how much rounding until the sides are semicircles",
+    "spotify's filter buttons for music and podcasts with the fully round sides",
+    "the button looks like a sausage or a stretched circle",
+    "fully rounded button ends css",
+    "like the running track at school, two straights and two bends, but as a label"
+  ],
+  "examples": [
+    {
+      "work": "iOS",
+      "kind": "software",
+      "year": null,
+      "how": "On-off switches slide in a track with fully round ends"
+    },
+    {
+      "work": "iPhone with Dynamic Island",
+      "kind": "device",
+      "year": null,
+      "how": "A black bar with round ends surrounds the front camera"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stadium (geometry)",
+      "url": "https://en.wikipedia.org/wiki/Pill_shape",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Similarity Principle in Visual Design, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/gestalt-similarity/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

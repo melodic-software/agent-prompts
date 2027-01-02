@@ -1,0 +1,50 @@
+{
+  "term": "Two-phase locking",
+  "aka": ["2PL"],
+  "meaning": "A job may first only collect claims on the data it needs; once it lets go of one, it may not take any more.",
+  "definition": "Locking protocol with a growing phase that only acquires locks and a shrinking phase that only releases them.",
+  "phrases": [
+    "why may a transaction not lock anything new after releasing a lock",
+    "locking rule that makes simultaneous transactions equal to one at a time",
+    "database lecture shows locks growing and then shrinking over time",
+    "our homemade locking lets go and grabs again, and the totals come out wrong",
+    "cmu database course on youtube, the lecture with a growing and a shrinking part",
+    "i let go of one row and now the rule says i can't grab another",
+    "acquire all locks before releasing any",
+    "climbing rule: going up you only grab holds, coming down you only let go"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Presents it as one way to achieve serializable transactions."
+    },
+    {
+      "work": "The Notions of Consistency and Predicate Locks in a Database System",
+      "kind": "paper",
+      "year": 1976,
+      "how": "Introduces the two phases and shows why they are needed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Two-phase locking",
+      "url": "https://en.wikipedia.org/wiki/Two-phase_locking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

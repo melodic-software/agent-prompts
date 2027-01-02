@@ -1,0 +1,38 @@
+{
+  "term": "Overflow-wrap",
+  "aka": ["word-wrap", "emergency wrapping"],
+  "meaning": "A web page setting that splits a very long word or address in the middle, but only when it would otherwise stick out of its box.",
+  "definition": "CSS property allowing breaks within otherwise unbreakable strings to prevent overflow.",
+  "phrases": [
+    "a long web address sticks out of my comment box",
+    "split a huge word only if it does not fit",
+    "chat bubble on my site gets stretched by a long link",
+    "somebody posts aaaaaaaaaaaa in my forum and the page gets a sideways scrollbar",
+    "the css thing internet explorer came up with for chopping overlong words",
+    "the link pokes through the right border of the box",
+    "css chop long url inside box",
+    "only saw the plank if it won't go through the door, same for giant words"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "The browser splits overlong strings when a page's styles ask for it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Text Module Level 3",
+      "url": "https://www.w3.org/TR/css-text-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "overflow-wrap (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/overflow-wrap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "term": "Draw-order keyframe",
+  "aka": [],
+  "meaning": "In a flat jointed figure, the swinging arm must pass behind the body and then in front; at a set moment, the software changes which part covers which.",
+  "definition": "Keyframe that changes the draw order of a 2D skeleton's parts at a set time.",
+  "phrases": [
+    "arm should go behind the body halfway through the walk",
+    "change which body part is on top during the movement",
+    "crossed legs of my flat character overlap the wrong way",
+    "sword must go behind his back during the spin and come out in front again",
+    "in spine i drag the arm above the body halfway along the timeline",
+    "she hugs him and her hand has to jump on top at the right second",
+    "swap front and back mid-movement",
+    "weaving goes over, then under, and so should the walking legs of my paper man"
+  ],
+  "examples": [
+    {
+      "work": "Spine",
+      "kind": "software",
+      "year": null,
+      "how": "Stores changes of the stacking as keys on the timeline."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Esoteric Software",
+      "url": "https://eu.esotericsoftware.com/blog/keyable-draw-order",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

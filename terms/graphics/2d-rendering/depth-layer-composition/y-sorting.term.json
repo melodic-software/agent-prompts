@@ -1,0 +1,50 @@
+{
+  "term": "Y-sorting",
+  "aka": ["Y-sort", "Y-sorted rendering"],
+  "meaning": "In a game seen from above, whoever stands lower on the screen is drawn in front, so that a character can walk behind a tree and then before it.",
+  "definition": "Draw order by vertical screen position: lower sprites are drawn later, covering higher ones.",
+  "phrases": [
+    "character walks over the tree instead of behind it",
+    "let people pass both in front of and behind furniture",
+    "overlap of villagers and houses, as in Stardew Valley",
+    "my farmer's feet are below the bush but the bush still covers him",
+    "in undertale i can stand behind a table and then walk around to its front",
+    "whoever is further down the picture should cover the others",
+    "draw order by feet position",
+    "class photo rule for little game people, the lower row stands in front"
+  ],
+  "examples": [
+    {
+      "work": "Stardew Valley",
+      "kind": "game",
+      "year": 2016,
+      "how": "The farmer can walk behind and in front of trees."
+    },
+    {
+      "work": "Undertale",
+      "kind": "game",
+      "year": 2015,
+      "how": "Characters pass behind or in front of objects in the rooms."
+    },
+    {
+      "work": "Godot",
+      "kind": "software",
+      "year": null,
+      "how": "Can sort 2D objects by their vertical position."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CanvasItem - Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_canvasitem.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.allout.game",
+      "url": "https://docs.allout.game/using-the-editor/tilemap",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "term": "Quest log",
+  "aka": ["Quest journal", "Mission log", "Journal"],
+  "meaning": "A page that you open to read all the tasks you have taken on, what each one asks for and which are already done.",
+  "definition": "Menu listing active and completed quests with their descriptions, objectives and rewards.",
+  "phrases": [
+    "where do I see all the tasks I have accepted",
+    "I came back after months and forgot what I was doing",
+    "book with all my tasks in Skyrim",
+    "an old man asked me for something yesterday, where can i read it again",
+    "witcher 3, the page with main story, side jobs and monster contracts",
+    "i open the book and see a long list, some lines have check marks",
+    "list of accepted missions page",
+    "like a homework planner, but for knights"
+  ],
+  "examples": [
+    {
+      "work": "The Witcher 3: Wild Hunt",
+      "kind": "game",
+      "year": 2015,
+      "how": "A menu page lists main quests, side quests and contracts."
+    },
+    {
+      "work": "The Elder Scrolls V: Skyrim",
+      "kind": "game",
+      "year": 2011,
+      "how": "A journal lists active and completed quests."
+    },
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "A list holds all accepted quests with text and goals."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Narrative Design in Elden Ring",
+      "url": "https://www.gamedeveloper.com/game-platforms/narrative-design-in-elden-ring",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+      "url": "https://dev.to/feed/nickkeepkind",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

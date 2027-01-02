@@ -95,6 +95,7 @@ const READERS: {
     design: oneOf(["align-brownfield", "challenge-greenfield"], raw.design),
   }),
   document: (raw) => ({ path: text(raw.path) }),
+  term: (raw) => ({ name: text(raw.name) }),
 };
 
 function readChoice(value: unknown): CopyChoice | null {

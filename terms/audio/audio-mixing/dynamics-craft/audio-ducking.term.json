@@ -1,0 +1,50 @@
+{
+  "term": "Audio ducking",
+  "aka": ["Ducking"],
+  "meaning": "Music automatically gets quieter whenever somebody speaks or another important sound plays, and comes back up afterwards.",
+  "definition": "Automatic level reduction of one signal while a priority signal, such as dialogue, is present.",
+  "phrases": [
+    "music dips every time the announcer talks",
+    "make background music go quieter automatically under my voice",
+    "navigation voice turns my song down in the car",
+    "viewers can't hear me over the song in my stream, it should lower itself",
+    "when a call comes in, windows turns the other sounds down by 80 percent",
+    "i talk and the band sinks, i stop and it creeps back up",
+    "music lowers itself under speech",
+    "the song should behave like a polite guest and go quiet when grandma speaks"
+  ],
+  "examples": [
+    {
+      "work": "Google Maps",
+      "kind": "software",
+      "year": null,
+      "how": "Music on the phone can drop while spoken directions play."
+    },
+    {
+      "work": "OBS Studio",
+      "kind": "software",
+      "year": null,
+      "how": "Streamers set up a compressor so the microphone lowers the game or music."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ducking",
+      "url": "https://en.wikipedia.org/wiki/Ducking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "You are here",
+      "url": "https://www.soundonsound.com/reviews/firesonic-firespacer",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Long-term memory",
+  "aka": ["Persistent memory", "Cross-session memory"],
+  "meaning": "The assistant still knows your preferences and earlier decisions days later, in a completely new conversation, without being told again.",
+  "definition": "Agent memory that persists across sessions.",
+  "phrases": [
+    "I have to tell the AI the same things again every day",
+    "make the assistant remember my preferences between chats",
+    "chatbot brought up something I told it weeks ago",
+    "new chat, and again i must explain who i am and what i like",
+    "chatgpt still knew about my trip to rome in a brand new chat",
+    "i closed everything, came back next week, and it still used my nickname",
+    "remembers me in a new chat",
+    "i want an elephant and not a goldfish as my ai"
+  ],
+  "examples": [
+    {
+      "work": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Simulated characters store experiences and recall them on later days."
+    },
+    {
+      "work": "ChatGPT",
+      "kind": "software",
+      "year": null,
+      "how": "Its memory feature carries details about the user into new chats."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Subagents (Claude Code documentation)",
+      "url": "https://code.claude.com/docs/en/sub-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cognitive Architectures for Language Agents",
+      "url": "https://arxiv.org/html/2309.02427",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM Powered Autonomous Agents (Lilian Weng)",
+      "url": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

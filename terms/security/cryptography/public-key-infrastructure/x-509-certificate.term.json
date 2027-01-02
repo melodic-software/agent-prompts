@@ -1,0 +1,44 @@
+{
+  "term": "X.509 certificate",
+  "aka": [],
+  "meaning": "The standard digital ID card behind secure websites: it holds a name, a key, dates and the signature of the office that issued it.",
+  "definition": "Public key certificate in the ITU-T standard format, binding a name to a key, issuer-signed.",
+  "phrases": [
+    "what is in the file I see when clicking the browser padlock",
+    "need the standard file that proves my server owns its name",
+    "my server wants a PEM file with issuer, subject and expiry date",
+    "hosting company wants me to upload a crt file and a chain, what is the first one",
+    "cert.pem that let's encrypt puts on my server, what format is that",
+    "i clicked the padlock and saw issued to, issued by, valid from and valid until",
+    "website identity file issuer key expiry",
+    "passport for a web address, with stamp, holder and end date"
+  ],
+  "examples": [
+    {
+      "work": "X.509",
+      "kind": "standard",
+      "year": 1988,
+      "how": "The standard that defines the fields of such a document."
+    },
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Shows a website's certificate with its name, issuer and dates."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 5280: Internet X.509 Public Key Infrastructure Certificate and CRL Profile",
+      "url": "https://www.rfc-editor.org/rfc/rfc5280.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "X.509, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/X.509",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

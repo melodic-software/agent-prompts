@@ -1,0 +1,44 @@
+{
+  "term": "Data augmentation",
+  "aka": [],
+  "meaning": "You have too few example pictures to teach an AI, so you make altered copies: flipped, turned, cropped or recolored, with the right answer still the same.",
+  "definition": "Label-preserving transformation of existing training examples to enlarge and diversify a dataset.",
+  "phrases": [
+    "too few photos, and my model only recognizes those exact ones",
+    "get more examples out of a small set without collecting new ones",
+    "flip, rotate and recolor cat photos before the model sees them",
+    "only eighty x-rays, and the network memorizes them instead of learning",
+    "yolo glues four photos together and mirrors them during training, why",
+    "the same dog appears upside down, darker and zoomed in while it trains",
+    "random crops flips more training images",
+    "show the kid one apple from the side, in the dark and half covered"
+  ],
+  "examples": [
+    {
+      "work": "AlexNet",
+      "kind": "paper",
+      "year": 2012,
+      "how": "Image network trained with randomly cropped, mirrored and recolored photos."
+    },
+    {
+      "work": "Albumentations",
+      "kind": "software",
+      "year": null,
+      "how": "Library that applies random changes to images for training."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2410.14602",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data augmentation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Data_augmentation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

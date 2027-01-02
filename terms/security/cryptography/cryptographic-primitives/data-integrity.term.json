@@ -1,0 +1,38 @@
+{
+  "term": "Data integrity",
+  "aka": ["Integrity", "Message integrity"],
+  "meaning": "The assurance that data arrives or stays exactly as it was, with nothing altered, added or removed without being noticed.",
+  "definition": "Security property that data has not been altered without authorization or by accident.",
+  "phrases": [
+    "how do I know a file was not altered on its way to me",
+    "make sure nobody changed the records since they were saved",
+    "download finished but the file differs from the original, which protection was missing",
+    "worried somebody quietly edited our lab results in the database",
+    "like the unbroken ring on a bottle cap, tells me nobody touched what is inside",
+    "the zip opens but some photos are half grey, did something get lost on the way",
+    "data complete unchanged not corrupted",
+    "accountant here, i must be certain the numbers in the file are still the ones we entered"
+  ],
+  "examples": [
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Detects changed content, because every object is named by its hash."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data integrity (NIST glossary)",
+      "url": "https://csrc.nist.gov/glossary/term/data_integrity",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Error_detection_and_correction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

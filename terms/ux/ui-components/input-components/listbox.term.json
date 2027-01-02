@@ -1,0 +1,38 @@
+{
+  "term": "Listbox",
+  "aka": [],
+  "meaning": "A box in a form that shows several choices at once, one per line, with scrolling if needed, and you click one or more to mark them.",
+  "definition": "Widget displaying a list of options for single or multiple selection.",
+  "phrases": [
+    "box with a scrolling list where I can mark several lines",
+    "show the options all the time instead of hiding them in a dropdown",
+    "hold Ctrl and click to pick several entries in an old form",
+    "only a handful of options, i'd rather have them all in sight inside a frame",
+    "old windows font window with the names in a scrolling frame, one lit up blue",
+    "a small frame full of names, i click one and the whole line turns blue",
+    "scrollable options field select several",
+    "like the jukebox with all songs in view, and i mark the ones i want"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "The font dialog shows fonts and sizes in scrolling lists."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Listbox Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/listbox/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "List box, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_box",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

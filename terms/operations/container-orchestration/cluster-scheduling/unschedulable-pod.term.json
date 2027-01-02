@@ -1,0 +1,38 @@
+{
+  "term": "Unschedulable pod",
+  "aka": [],
+  "meaning": "A program that should start keeps waiting because no machine has enough room or meets its conditions; nothing crashed, it just never gets a place.",
+  "definition": "Pending pod for which the scheduler finds no feasible node.",
+  "phrases": [
+    "My new program has been waiting for an hour and never starts",
+    "Message says zero of five machines are available for my program",
+    "Find out why no machine accepts my program",
+    "deploy hangs, no logs, no error, status just says pending",
+    "kubectl describe pod shows failedscheduling again and again",
+    "my pod has age 45m, status pending and no node next to it",
+    "pending, insufficient cpu, no node",
+    "stuck on the airport waiting list because no plane has a seat for me"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "The events of a waiting pod name the reasons of the nodes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Node Autoscaling",
+      "url": "https://kubernetes.io/docs/concepts/cluster-administration/node-autoscaling/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "github.com",
+      "url": "https://github.com/kubernetes/autoscaler/blob/master/cluster-autoscaler/FAQ.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

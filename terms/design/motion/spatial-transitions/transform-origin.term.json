@@ -1,0 +1,31 @@
+{
+  "term": "Transform origin",
+  "aka": [],
+  "meaning": "The fixed point around which something turns or from which it grows, so a menu can unfold from its button's corner instead of from its own middle.",
+  "definition": "Fixed point around which an element is rotated, scaled or skewed.",
+  "phrases": [
+    "my menu grows from its middle, not from the button",
+    "make a picture turn around its corner",
+    "clock hand on my web page spins around the wrong spot",
+    "my door picture swings around its belly instead of its hinge",
+    "photoshop's little crosshair i can drag to a corner before turning the picture",
+    "the square spins in place, but i want it pinned at the top left",
+    "css pin corner before rotating",
+    "where do i put the nail so the poster swings from its top edge"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Transforms Module Level 1, W3C",
+      "url": "https://www.w3.org/TR/css-transforms-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "transform-origin, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/transform-origin",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

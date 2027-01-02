@@ -1,0 +1,38 @@
+{
+  "term": "Cyber kill chain",
+  "aka": ["Intrusion kill chain"],
+  "meaning": "A well-known model that describes a hacker break-in as seven steps in a row, from scouting to the final goal, where stopping any step stops the attack.",
+  "definition": "Lockheed Martin model of intrusions in seven phases, from reconnaissance to actions on objectives.",
+  "phrases": [
+    "Seven steps of a hacker attack from scouting to stealing",
+    "I want to explain at which step we could have stopped the break-in",
+    "Slide shows a computer attack as a row of linked stages",
+    "management asks how far the intruders got and i need a simple scale for it",
+    "lockheed martin's model that starts with reconnaissance and ends with the goal",
+    "i sort each event under headings: looking around, delivery, break-in, install, remote control, goal",
+    "hacker attack stages in order",
+    "like stopping a bank robbery at the scouting, the van or the door, seven chances"
+  ],
+  "examples": [
+    {
+      "work": "Intelligence-Driven Computer Network Defense Informed by Analysis of Adversary Campaigns and Intrusion Kill Chains",
+      "kind": "paper",
+      "year": 2011,
+      "how": "Lockheed Martin authors introduce the seven-stage model for computer intrusions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cyber Kill Chain",
+      "url": "https://www.lockheedmartin.com/en-us/capabilities/cyber/cyber-kill-chain.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cyber kill chain",
+      "url": "https://en.wikipedia.org/wiki/Cyber_kill_chain",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Model merging",
+  "aka": ["weight-space merging"],
+  "meaning": "Blend the learned numbers of two or more finished AIs into one new AI that has skills of each, without any further training.",
+  "definition": "Combination of several models' weights, usually from a shared base, into one model without further training.",
+  "phrases": [
+    "combine two finished AIs into one without training",
+    "I want one AI with the skills of both",
+    "mix two image generator files to get a style in between",
+    "no money for more training, can i just fuse my two fine-tunes",
+    "the tab in automatic1111 with model a, model b and a slider",
+    "people upload models with two names glued together and say they trained nothing",
+    "fuse weights of two models",
+    "cross two chatbots like dog breeds and get one puppy with both talents"
+  ],
+  "examples": [
+    {
+      "work": "Evolutionary Optimization of Model Merging Recipes",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Searches automatically for good ways to combine existing models."
+    },
+    {
+      "work": "Model soups",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Averages several tuned models into one more accurate model."
+    },
+    {
+      "work": "mergekit",
+      "kind": "software",
+      "year": null,
+      "how": "An open-source tool made for this purpose."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Merge Large Language Models with mergekit - Hugging Face",
+      "url": "https://huggingface.co/blog/mlabonne/merge-models",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2408.07057",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

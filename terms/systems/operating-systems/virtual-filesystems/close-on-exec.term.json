@@ -1,0 +1,50 @@
+{
+  "term": "Close-on-exec",
+  "aka": ["O_CLOEXEC", "FD_CLOEXEC", "Close-on-exec flag"],
+  "meaning": "A mark on an opened file or connection that makes it shut automatically when the program starts a different program in its place, so nothing is passed on by accident.",
+  "definition": "File descriptor flag that makes the kernel close the descriptor when the process executes another program.",
+  "phrases": [
+    "started helper program still holds my network port open",
+    "keep opened files from leaking into programs that I launch",
+    "port stays busy after a restart because a child process inherited it",
+    "the shell that my server launches can still read my secret file, how to stop that",
+    "python 3.4 changed this, opened files no longer reach the programs you launch",
+    "lsof shows my log file open in a program that never opened it",
+    "open file flag not inherited exec",
+    "before the new tenant moves in, all my doors should lock themselves, but for files"
+  ],
+  "examples": [
+    {
+      "work": "PEP 446",
+      "kind": "paper",
+      "year": 2013,
+      "how": "Explains inherited descriptors and proposes safe defaults for Python"
+    },
+    {
+      "work": "POSIX",
+      "kind": "standard",
+      "year": 1988,
+      "how": "Defines the flag that closes a descriptor when a new program starts"
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "Makes new file descriptors non-inheritable by default"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PEP 446: Make newly created file descriptors non-inheritable",
+      "url": "https://peps.python.org/pep-0446/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "open(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/open.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

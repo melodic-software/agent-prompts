@@ -1,0 +1,44 @@
+{
+  "term": "Samples per pixel",
+  "aka": ["SPP", "Sample count"],
+  "meaning": "How many random light measurements the computer averages for each dot of the picture: too few leave grain, and more make it cleaner but slower.",
+  "definition": "Number of samples taken per pixel, trading Monte Carlo noise against render time.",
+  "phrases": [
+    "my render is grainy, which number do I raise",
+    "get rid of speckles without waiting all night for the picture",
+    "what do 64, 256 or 4096 mean in Blender's render settings",
+    "picture takes four hours, how far can i lower the quality number before grain shows",
+    "the counter like 37/128 that runs up while blender makes the picture",
+    "with 10 it looks like sand, with 1000 it looks clean but my pc runs all night",
+    "rays for each dot setting",
+    "how many people do i ask per village before the result stops wobbling, but per dot"
+  ],
+  "examples": [
+    {
+      "work": "Ray Tracing in One Weekend",
+      "kind": "book",
+      "year": 2016,
+      "how": "The reader raises it to smooth edges and reduce noise."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its Cycles renderer has a maximum number of samples to set."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blender Manual: Sampling",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/sampling.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ray Tracing in One Weekend",
+      "url": "https://raytracing.github.io/books/RayTracingInOneWeekend.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

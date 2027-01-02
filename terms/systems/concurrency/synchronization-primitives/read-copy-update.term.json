@@ -1,0 +1,38 @@
+{
+  "term": "Read-copy-update",
+  "aka": ["RCU"],
+  "meaning": "Readers never wait: a change is made on a fresh duplicate, which is swapped in at once, and the old version is thrown away after its last readers leave.",
+  "definition": "Synchronization mechanism for read-mostly data: writers publish modified copies and reclaim old ones after a grace period.",
+  "phrases": [
+    "change a shared list without ever making readers wait",
+    "readers keep seeing the old version until they finish, then it is deleted",
+    "how does the Linux kernel update tables that are read constantly",
+    "routing table is read a million times a second, changed hourly, nobody may wait",
+    "that linux thing by paul mckenney with the grace period",
+    "i copy the config, change my copy, switch the pointer and delete the old one later",
+    "swap pointer, free old version later",
+    "guests keep the old menu until they are done, newcomers get the new one, for data"
+  ],
+  "examples": [
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it widely for data that is read constantly and rarely changed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is RCU? (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/RCU/whatisRCU.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Read-copy-update (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Read-copy-update",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

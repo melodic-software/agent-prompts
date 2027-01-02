@@ -1,0 +1,50 @@
+{
+  "term": "Core Web Vitals",
+  "aka": ["CWV"],
+  "meaning": "Google's three key grades for a page: how soon the main content appears, how quickly it reacts to taps, and how little it jumps.",
+  "definition": "Google's key user experience metrics: LCP for loading, INP for responsiveness and CLS for visual stability.",
+  "phrases": [
+    "Google's website tool says my page failed its assessment",
+    "Which few speed numbers does Google care about most",
+    "Is my shop fast, responsive and steady enough for real visitors",
+    "the seo agency says we must get all three google values green, which three",
+    "search console sorts my addresses into poor, needs improvement and good, by what",
+    "pagespeed says failed at the top and shows bars in green, orange and red",
+    "google's three page quality numbers",
+    "doctor takes pulse, temperature and blood pressure, what does google take from my homepage"
+  ],
+  "examples": [
+    {
+      "work": "Google Search Console",
+      "kind": "website",
+      "year": null,
+      "how": "Groups a site's pages as good, needing improvement or poor."
+    },
+    {
+      "work": "PageSpeed Insights",
+      "kind": "website",
+      "year": null,
+      "how": "States whether a page passes the assessment for real users."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web Vitals - web.dev",
+      "url": "https://web.dev/articles/vitals",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Measuring soft navigations - Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/web-platform/soft-navigations-experiment",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beaconing in Practice - NicJ.net",
+      "url": "https://nicj.net/beaconing-in-practice/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

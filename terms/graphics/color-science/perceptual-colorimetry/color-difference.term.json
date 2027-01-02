@@ -1,0 +1,44 @@
+{
+  "term": "Color difference",
+  "aka": ["Delta E", "ΔE", "Color difference metric"],
+  "meaning": "A single number for how far apart two colors look: near zero nobody can tell them apart, higher means the mismatch is obvious.",
+  "definition": "Metric distance between two colors in a color space, approximating how different they look.",
+  "phrases": [
+    "number that says how much two shades differ to the eye",
+    "I want to check that the printed logo matches the brand shade closely enough",
+    "monitor review says average error below 2, what is being measured",
+    "two batches of yarn, need a figure that says close enough or not",
+    "kuku kube game, one tile is slightly off, how do you measure how much",
+    "these two whites look the same until i hold them together, how far apart are they",
+    "how unlike two shades are, number",
+    "dentist matching a crown to the tooth, is there a score for the mismatch"
+  ],
+  "examples": [
+    {
+      "work": "DisplayCAL",
+      "kind": "software",
+      "year": null,
+      "how": "Reports it for measured patches when it checks a screen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2604.02055",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color difference",
+      "url": "https://en.wikipedia.org/wiki/Color_difference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

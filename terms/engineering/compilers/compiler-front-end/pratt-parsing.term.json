@@ -1,0 +1,44 @@
+{
+  "term": "Pratt parsing",
+  "aka": ["Pratt parser", "Top-down operator precedence parsing"],
+  "meaning": "Reading formulas like 1 + 2 * 3 correctly with very little code, by giving each symbol a number for how tightly it grabs its neighbors.",
+  "definition": "Top-down operator-precedence parsing driven by token binding powers and prefix and infix handlers.",
+  "phrases": [
+    "simple way to read math expressions with correct order of operations in code",
+    "my hand-written expression reader needs a function for every precedence level",
+    "read expressions using binding power numbers for each operator",
+    "i want to add my own operators with their strength and not rewrite half the grammar",
+    "the book crafting interpreters reads expressions this way in its c version",
+    "times holds on tighter than plus, so the 2 goes to the 3 first",
+    "operator strength numbers short recursion",
+    "magnets of different strength tug at the numbers beside them, that's my calculator"
+  ],
+  "examples": [
+    {
+      "work": "Crafting Interpreters",
+      "kind": "book",
+      "year": 2021,
+      "how": "Its bytecode compiler parses expressions with a table of handlers and precedences."
+    },
+    {
+      "work": "Top Down Operator Precedence",
+      "kind": "paper",
+      "year": 1973,
+      "how": "Vaughan Pratt introduces the method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Operator-precedence parser",
+      "url": "https://en.wikipedia.org/wiki/Pratt_parser",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compiling Expressions",
+      "url": "https://craftinginterpreters.com/compiling-expressions.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

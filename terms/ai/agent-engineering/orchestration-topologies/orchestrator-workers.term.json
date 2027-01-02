@@ -1,0 +1,44 @@
+{
+  "term": "Orchestrator-workers",
+  "aka": ["Orchestrator-worker pattern", "Supervisor pattern"],
+  "meaning": "One lead AI breaks a big job into parts while it works, gives each part to a helper, and puts the results together.",
+  "definition": "Workflow in which an orchestrator dynamically decomposes a task, delegates subtasks to workers and synthesizes results.",
+  "phrases": [
+    "one AI gets lost in a big job, can it share the work out",
+    "have a main AI hand out parts and combine the results",
+    "research assistant sent several helpers to search and then wrote one report",
+    "the task is too big for one ai and i can't split it beforehand",
+    "like danny ocean in ocean's eleven giving everyone their role, but with ais",
+    "one ai is boss, tells five others what to do, writes the final page",
+    "boss ai with several helper ais",
+    "robot foreman hands out work on the building site as it comes up"
+  ],
+  "examples": [
+    {
+      "work": "Claude Code",
+      "kind": "software",
+      "year": null,
+      "how": "The main agent can delegate parts of a task to subagents."
+    },
+    {
+      "work": "Claude Research",
+      "kind": "software",
+      "year": null,
+      "how": "A lead agent sends subagents to search and combines their findings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Building effective agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Workflows and agents (LangGraph documentation)",
+      "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

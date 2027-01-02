@@ -1,0 +1,48 @@
+{
+  "term": "F0",
+  "aka": [
+    "base reflectance",
+    "normal-incidence reflectance",
+    "specular reflectance at normal incidence"
+  ],
+  "meaning": "How much light a material mirrors when you look at it straight on: about four percent for plastic, most of it, often tinted, for gold.",
+  "definition": "Fresnel reflectance at normal incidence: the specular reflectance of a surface viewed head-on.",
+  "phrases": [
+    "number for how reflective a material is when viewed head-on",
+    "which reflection color should I enter for gold or copper",
+    "why does plastic use four percent in the shader code",
+    "which starting reflectivity do i type in for water, an eye and a diamond",
+    "that 0.04 at the start of the learnopengl code for realistic materials",
+    "looking straight down at my desk i see only a faint lamp in it",
+    "facing it squarely, mirror percent",
+    "standing square to my shop window i see a faint me, how faint in numbers"
+  ],
+  "examples": [
+    {
+      "work": "An Inexpensive BRDF Model for Physically-based Rendering",
+      "kind": "paper",
+      "year": 1994,
+      "how": "Its simple formula starts from the reflectance at a head-on view."
+    }
+  ],
+  "sources": [
+    {
+      "title": "google.github.io",
+      "url": "https://google.github.io/filament/main/filament.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: PBR Theory",
+      "url": "https://learnopengl.com/PBR/Theory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real Shading in Unreal Engine 4",
+      "url": "https://blog.selfshadow.com/publications/s2013-shading-course/karis/s2013_pbs_epic_notes_v2.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "std140",
+  "aka": ["std140 layout"],
+  "meaning": "The older, stricter rule for where values sit in a block of settings shared with a graphics program: every list item is padded to a multiple of sixteen bytes.",
+  "definition": "GLSL block memory layout with fixed offsets, rounding array and structure alignment up to 16 bytes.",
+  "phrases": [
+    "my list of numbers arrives in the shader with wrong values",
+    "why must each array item in my settings block fill sixteen bytes",
+    "light colors are shifted after I add a three-part position",
+    "my float array works in c++, but the shader sees only every fourth number",
+    "learnopengl exercise where you count the byte offsets 0, 16, 32, 48 by hand",
+    "i add a useless dummy number after my vec3 and suddenly all is right",
+    "uniform block padding sixteen bytes rule",
+    "parking lot rule: every motorbike takes up a whole car space"
+  ],
+  "examples": [
+    {
+      "work": "OpenGL 3.1",
+      "kind": "standard",
+      "year": 2009,
+      "how": "Introduced this fixed arrangement together with uniform blocks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The OpenGL Shading Language 4.60 Specification",
+      "url": "https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Advanced GLSL (LearnOpenGL)",
+      "url": "https://learnopengl.com/Advanced-OpenGL/Advanced-GLSL",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

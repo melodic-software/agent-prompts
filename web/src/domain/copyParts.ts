@@ -37,6 +37,7 @@ export type CopyPart =
   | { readonly kind: "stage"; readonly flow: string; readonly stage: string }
   | { readonly kind: "assignment" }
   | { readonly kind: "document"; readonly title: string }
+  | { readonly kind: "term"; readonly name: string }
   | { readonly kind: "setting"; readonly name: keyof PromptSettings; readonly words: string }
   | { readonly kind: "profile"; readonly name: string }
   | { readonly kind: "overrides"; readonly included: boolean; readonly canInclude: boolean }
@@ -132,6 +133,7 @@ const WORDS: ForEachPart<string, [short: boolean]> = {
   stage: ({ flow, stage }) => `${flow}, stage ${stage}`,
   assignment: () => "Assignment",
   document: ({ title }) => title,
+  term: ({ name }) => `The term “${name}”`,
   setting: ({ words }) => words,
   profile: ({ name }) => `Profile ${name}`,
   overrides: ({ included, canInclude }) => {
@@ -161,7 +163,7 @@ function describeSingle(parts: readonly CopyPart[]): string | null {
   );
   if (!only || others.length > 0) return null;
   if (only.kind === "cards" && only.items.length === 1) return `${describePart(only)}, card`;
-  const isSingle = ["lists", "terms", "document", "own-rules"].includes(only.kind);
+  const isSingle = ["lists", "terms", "document", "term", "own-rules"].includes(only.kind);
   const counts = only.kind === "lists" && only.items.length > 1;
   return isSingle && !counts ? describePart(only) : null;
 }

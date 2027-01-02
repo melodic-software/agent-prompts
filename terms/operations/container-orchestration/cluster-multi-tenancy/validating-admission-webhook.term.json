@@ -1,0 +1,44 @@
+{
+  "term": "Validating admission webhook",
+  "aka": ["validating webhook", "ValidatingAdmissionWebhook"],
+  "meaning": "Before a change is stored, the system asks your own outside checker, which can only say yes or no, for example to refuse programs from unknown sources.",
+  "definition": "Admission webhook that accepts or rejects API requests without modifying objects.",
+  "phrases": [
+    "Refuse every deployment that breaks our company rules, with a clear message",
+    "Our own service should approve or reject changes before they are saved",
+    "My change is rejected with a message from some company policy checker",
+    "somebody deployed from docker hub again, our own checker must be able to turn that down",
+    "kyverno answers denied the request when i apply my yaml, how does it hook in",
+    "my small https service gets the yaml as json and answers allowed true or false",
+    "external yes no check on create",
+    "customs officer may wave the suitcase through or stop it, but never repacks it"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Calls registered webhooks before it stores an object."
+    },
+    {
+      "work": "OPA Gatekeeper",
+      "kind": "software",
+      "year": null,
+      "how": "Checks Kubernetes objects against policies through an admission webhook."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dynamic Admission Control",
+      "url": "https://kubernetes.io/docs/reference/access-authn-authz/extensible-admission-controllers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tenant Isolation: Amazon EKS Best Practices",
+      "url": "https://docs.aws.amazon.com/eks/latest/best-practices/tenant-isolation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

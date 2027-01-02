@@ -1,0 +1,44 @@
+{
+  "term": "Content light level",
+  "aka": ["CLL", "Content light level information", "Content light level metadata"],
+  "meaning": "Two numbers stored with a video for extra-bright televisions: how bright its brightest dot gets, and how bright its brightest whole picture is on average.",
+  "definition": "Static HDR metadata stating MaxCLL and MaxFALL, the content's peak pixel and frame-average light levels.",
+  "phrases": [
+    "numbers in a movie file that tell the TV how bright it gets",
+    "my TV dims bright scenes wrongly because the video lacks brightness information",
+    "two brightness values asked for when exporting a video for modern bright televisions",
+    "editor will not finish my hdr10 file until i type in two brightness values",
+    "forum people post two nit numbers for every 4k blu-ray, like 1000 and 400",
+    "file info shows a peak and a frame average in nits, no idea what for",
+    "hdr file peak and average nits",
+    "weight sign before a bridge, the film warns the tv how much light is coming"
+  ],
+  "examples": [
+    {
+      "work": "PNG Specification, Third Edition",
+      "kind": "standard",
+      "year": 2025,
+      "how": "Defines a chunk that stores these values in an image."
+    },
+    {
+      "work": "HDR10",
+      "kind": "standard",
+      "year": 2015,
+      "how": "Carries these values along with the video."
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C: Portable Network Graphics (PNG) Specification",
+      "url": "https://www.w3.org/TR/png-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ffmpeg Documentation",
+      "url": "https://ffmpeg.org/ffmpeg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

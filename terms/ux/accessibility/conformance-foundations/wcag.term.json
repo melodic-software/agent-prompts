@@ -1,0 +1,50 @@
+{
+  "term": "WCAG",
+  "aka": ["Web Content Accessibility Guidelines"],
+  "meaning": "The worldwide rulebook that says what a website must do so that people who cannot see, hear or move well can use it.",
+  "definition": "W3C standard for web content accessibility, with testable success criteria at Levels A, AA and AAA.",
+  "phrases": [
+    "official rules for making a website usable by blind people",
+    "which checklist do laws point to for disabled visitors",
+    "got a complaint that our shop website shuts out disabled customers",
+    "new law says our shop has to work for disabled shoppers, what exactly do we follow",
+    "domino's was sued because a blind man couldn't order pizza online, which rules did he mean",
+    "the audit is full of numbers like 1.4.3 and 2.1.1, where do they come from",
+    "international web standard for disabled users",
+    "builders have a code for ramps and doors, what is the one for websites"
+  ],
+  "examples": [
+    {
+      "work": "WCAG 2.2",
+      "kind": "standard",
+      "year": 2023,
+      "how": "The edition that added rules on dragging, button size and login."
+    },
+    {
+      "work": "WCAG 2.1",
+      "kind": "standard",
+      "year": 2018,
+      "how": "The edition that added rules for mobile devices and low vision."
+    },
+    {
+      "work": "WCAG 2.0",
+      "kind": "standard",
+      "year": 2008,
+      "how": "The edition that introduced four principles and testable criteria."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Web_Content_Accessibility_Guidelines",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

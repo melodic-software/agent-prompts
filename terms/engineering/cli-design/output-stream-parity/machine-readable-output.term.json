@@ -1,0 +1,50 @@
+{
+  "term": "Machine-readable output",
+  "aka": ["structured output", "machine-parsable output"],
+  "meaning": "The command gives its results in a strict, predictable layout that another program can pick apart reliably, instead of a pretty table for people.",
+  "definition": "Output in a stable, documented format that other programs can parse reliably.",
+  "phrases": [
+    "my script breaks whenever the tool changes its table layout",
+    "get command results as JSON so my program can use them",
+    "want Docker to list containers in a form my script understands",
+    "i cut columns out of the text with tricks and it broke after the update",
+    "git status has a --porcelain switch for scripts, what is that kind of thing called",
+    "i added --json and got curly brackets instead of a neat table",
+    "strict results for other programs",
+    "barcode instead of a handwritten price tag, i want that from my command"
+  ],
+  "examples": [
+    {
+      "work": "FFmpeg",
+      "kind": "software",
+      "year": null,
+      "how": "Its ffprobe tool can describe media files as JSON."
+    },
+    {
+      "work": "GitHub CLI",
+      "kind": "software",
+      "year": null,
+      "how": "Can return chosen fields as JSON."
+    },
+    {
+      "work": "kubectl",
+      "kind": "software",
+      "year": null,
+      "how": "Can return objects as JSON or YAML."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Using EXPLAIN (PostgreSQL documentation)",
+      "url": "https://www.postgresql.org/docs/current/using-explain.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Constraint satisfaction problem",
+  "aka": ["CSP"],
+  "meaning": "A puzzle such as sudoku or map coloring: give every blank one of its allowed values so that no rule between the blanks is broken.",
+  "definition": "Problem defined by variables, their domains and constraints, solved by assigning every variable a value satisfying all constraints.",
+  "phrases": [
+    "assign a value to every blank so that no rule is broken",
+    "placing rooms, keys and doors by hand always breaks some rule",
+    "what kind of problem are sudoku and coloring a map in general",
+    "making a school timetable where no teacher is in two rooms at once",
+    "einstein's riddle about who owns the fish, what class of puzzle is that",
+    "i have blanks, a list of values and rules, and everything has to fit",
+    "variables, allowed values and rules",
+    "wedding table plan, aunt not beside uncle, everyone gets a chair"
+  ],
+  "examples": [
+    {
+      "work": "WaveFunctionCollapse",
+      "kind": "software",
+      "year": null,
+      "how": "Every grid cell needs a tile that fits all its neighbors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CS 188 textbook: Ordering",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/csp/ordering.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Constraint satisfaction problem",
+      "url": "https://en.wikipedia.org/wiki/Constraint_satisfaction_problem",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dev.to",
+      "url": "https://dev.to/_a80b26c075279295b18e9/griductive-vs-sudoku-two-different-theories-of-what-a-logic-puzzle-is-2g3m",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

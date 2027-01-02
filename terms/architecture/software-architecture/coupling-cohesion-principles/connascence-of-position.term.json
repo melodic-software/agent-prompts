@@ -1,0 +1,44 @@
+{
+  "term": "Connascence of position",
+  "aka": ["CoP"],
+  "meaning": "You must hand over several values in exactly the right order; swap two of them and the result is wrong, often without any warning.",
+  "definition": "Static connascence: components must agree on the order of values, such as positional parameters.",
+  "phrases": [
+    "I swapped two arguments and the program gave wrong results",
+    "function takes six values and I always mix up their order",
+    "spreadsheet import breaks when somebody moves a column",
+    "booked the customer from rome to paris instead of paris to rome because of swapped inputs",
+    "excel vlookup with its four values, i never know which goes where",
+    "i wrote resize 600, 400 and the picture came out tall instead of wide",
+    "order of values in function call",
+    "american writes month first, i write day first, same mess with my function's inputs"
+  ],
+  "examples": [
+    {
+      "work": "Fundamentals of Software Architecture",
+      "kind": "book",
+      "year": 2020,
+      "how": "Lists it among the static kinds, with the order of parameters."
+    },
+    {
+      "work": "What Every Programmer Should Know About Object-Oriented Design",
+      "kind": "book",
+      "year": 1995,
+      "how": "Describes it among the kinds that are visible in code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Connascence",
+      "url": "https://en.wikipedia.org/wiki/Connascence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Connascence of Position",
+      "url": "https://connascence.io/position.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

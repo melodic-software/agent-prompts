@@ -1,0 +1,38 @@
+{
+  "term": "Command-query separation",
+  "aka": ["CQS"],
+  "meaning": "A rule for functions: one that answers a question must not alter anything, and one that alters something should not also give an answer.",
+  "definition": "Design principle that each method is either a command with side effects or a query returning data.",
+  "phrases": [
+    "asking for a value secretly altered my data",
+    "should a function both alter something and return a result",
+    "calling the same getter twice gives me two different answers",
+    "my getter also saves to the database and reading twice ruins things",
+    "bertrand meyer's idea from eiffel: asking should not change the answer",
+    "i only printed the value and then the program behaved differently",
+    "read or write never both function",
+    "looking in the fridge shouldn't make the milk disappear"
+  ],
+  "examples": [
+    {
+      "work": "Object-Oriented Software Construction",
+      "kind": "book",
+      "year": 1988,
+      "how": "Bertrand Meyer's book that made the principle known"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Command-query separation",
+      "url": "https://en.wikipedia.org/wiki/Command-query_separation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Query Separation",
+      "url": "https://martinfowler.com/bliki/CommandQuerySeparation.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

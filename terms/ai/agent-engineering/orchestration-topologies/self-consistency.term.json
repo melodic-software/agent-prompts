@@ -1,0 +1,38 @@
+{
+  "term": "Self-consistency",
+  "aka": ["Self-consistency prompting"],
+  "meaning": "Letting the AI work out the same problem several times in different ways and taking the final answer that comes up most often.",
+  "definition": "Decoding strategy that samples multiple reasoning paths and takes the majority final answer.",
+  "phrases": [
+    "ask the AI the same math problem many times and take the majority",
+    "get more reliable answers to puzzles by comparing several attempts",
+    "AI solves my word problem right only three times out of five",
+    "one try gives a wrong sum, what if i let it do ten and count the votes",
+    "like ask the audience on who wants to be a millionaire, but one ai votes with itself",
+    "i ran it five times, three times it said 42, so i took 42",
+    "several tries, pick most common result",
+    "carpenter measures five times and trusts the length that turns up most"
+  ],
+  "examples": [
+    {
+      "work": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Introduces the method and tests it on arithmetic and common-sense questions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+      "url": "https://arxiv.org/abs/2203.11171",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Self-Consistency",
+      "url": "https://www.promptingguide.ai/techniques/consistency",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

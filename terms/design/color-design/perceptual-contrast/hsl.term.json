@@ -1,0 +1,38 @@
+{
+  "term": "HSL",
+  "aka": ["hue, saturation, lightness"],
+  "meaning": "Picking a color with three simple controls: where it sits on the color wheel, how strong it is, and how close to black or white.",
+  "definition": "Cylindrical representation of RGB using hue angle, saturation and lightness.",
+  "phrases": [
+    "color picker with a wheel angle and two percentages",
+    "I want lighter and darker versions of a color by changing one number",
+    "web color written as degrees and two percent values",
+    "i need a slightly darker hover color without guessing six letters and digits",
+    "lightroom panel with three sliders per color, i used it to make grass less yellow",
+    "i spin the wheel for which color, then one slider for gray and one for dark",
+    "color wheel, strength, lightness sliders",
+    "like rgb but for humans, h something l, for my homepage"
+  ],
+  "examples": [
+    {
+      "work": "CSS Color Module Level 3",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Lets web pages write colors with the hsl() notation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HSL and HSV",
+      "url": "https://en.wikipedia.org/wiki/HSL",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

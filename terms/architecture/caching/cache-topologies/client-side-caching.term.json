@@ -1,0 +1,50 @@
+{
+  "term": "Client-side caching",
+  "aka": ["client-side cache"],
+  "meaning": "Copies of data are kept on the user's device or inside the program that asks for it, so many requests never have to travel over the network.",
+  "definition": "Caching at the requesting side, in a browser, application or client library, avoiding network round trips.",
+  "phrases": [
+    "keep data on the visitor's device so it need not be fetched again",
+    "app server asks the remote store for the same value thousands of times",
+    "website opens faster the second time because files are already on my laptop",
+    "phone app reloads the same profile on each screen, could it just remember it",
+    "redis 6 can tell my app when a value it remembers has changed",
+    "went back to the page and it came up at once, with no loading circle",
+    "store responses on user's device",
+    "keep the phone book at home instead of calling directory assistance every time"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps downloaded files on the device for later visits."
+    },
+    {
+      "work": "Redis",
+      "kind": "software",
+      "year": null,
+      "how": "Can tell clients when values that they hold have changed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Client-side caching reference - Redis Docs",
+      "url": "https://redis.io/docs/latest/develop/reference/client-side-caching/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microsoft Learn: Caching guidance",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/caching",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "File locking - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/File_locking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "JPEG XL",
+  "aka": ["JXL"],
+  "meaning": "A newer photo file type meant to replace the old common one: smaller, see-through areas, brighter colors, and existing old photo files can be repacked smaller and restored exactly.",
+  "definition": "Image file format with lossy and lossless modes, HDR, alpha and reversible JPEG transcoding.",
+  "phrases": [
+    "shrink my old photo library without losing anything, and be able to go back",
+    "new kind of picture file that my browser cannot open",
+    "one modern photo format for both exact and smaller, lossy copies",
+    "2 tb of old photos, repack them smaller and get the very same files back later",
+    "the picture type chrome kicked out and safari 17 brought in",
+    "download ends in three letters starting with j and x and no program opens it",
+    "next generation photo file successor",
+    "photo type with a t-shirt size in its name, yet it makes files smaller"
+  ],
+  "examples": [
+    {
+      "work": "ISO/IEC 18181-1",
+      "kind": "standard",
+      "year": 2022,
+      "how": "Defines the core coding system of the format."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Overview of JPEG XL - JPEG committee",
+      "url": "https://jpeg.org/jpegxl/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JPEG XL",
+      "url": "https://en.wikipedia.org/wiki/JPEG_XL",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

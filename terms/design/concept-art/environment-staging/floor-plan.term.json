@@ -1,0 +1,44 @@
+{
+  "term": "Floor plan",
+  "aka": [],
+  "meaning": "A flat drawing shows a building as if the roof were gone and you looked straight down, with all walls, doors and rooms.",
+  "definition": "Scaled orthographic drawing of one story, cut horizontally, showing walls, openings and rooms.",
+  "phrases": [
+    "drawing of a house from above with the rooms and doors",
+    "I need to sketch where the rooms go before building the level",
+    "the mansion on the Clue board seen from above",
+    "i'm renting out my flat and need a drawing that shows how the rooms lie",
+    "the sims in build mode, looking straight down with the roof off",
+    "house without a lid from above, you see walls and doors as lines",
+    "house drawing from top, rooms",
+    "the sheet on the hotel door that shows where my room and the exit are"
+  ],
+  "examples": [
+    {
+      "work": "Monaco: What's Yours Is Mine",
+      "kind": "game",
+      "year": 2013,
+      "how": "Buildings appear from above like a blueprint during heists."
+    },
+    {
+      "work": "Cluedo",
+      "kind": "game",
+      "year": 1949,
+      "how": "The board shows the rooms of a mansion from above."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Floor plan",
+      "url": "https://en.wikipedia.org/wiki/Floor_plan",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Layout, The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/layout",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

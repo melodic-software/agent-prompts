@@ -1,0 +1,44 @@
+{
+  "term": "Async-signal safety",
+  "aka": ["Signal safety"],
+  "meaning": "The guarantee that a function may be called from code that suddenly interrupts a program at any point, without freezing or corrupting whatever was half finished.",
+  "definition": "Property of functions that a signal handler can safely call, whatever code the signal interrupted.",
+  "phrases": [
+    "program sometimes freezes when it prints a message after Ctrl+C",
+    "which functions may I call when the system interrupts my code",
+    "crash handler hangs while it tries to reserve memory",
+    "program hangs about once in a thousand times when my handler cleans up at shutdown",
+    "linux manual has a list where write is allowed in handlers but printf isn't",
+    "in my handler i only set a flag because someone warned me about doing anything more",
+    "malloc printf forbidden in signal handler",
+    "cook is interrupted mid-stir, which jobs may he do without ruining the pot, for code"
+  ],
+  "examples": [
+    {
+      "work": "regreSSHion disclosure",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Describes an OpenSSH server flaw caused by unsafe calls in a signal handler"
+    },
+    {
+      "work": "POSIX",
+      "kind": "standard",
+      "year": 1988,
+      "how": "Lists the functions that a signal handler may call safely"
+    }
+  ],
+  "sources": [
+    {
+      "title": "signal-safety(7)",
+      "url": "https://man7.org/linux/man-pages/man7/signal-safety.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Signal_(IPC)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

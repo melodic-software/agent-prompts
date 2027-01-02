@@ -1,0 +1,57 @@
+{
+  "term": "Roguelike deckbuilder",
+  "aka": ["deck-building roguelike", "roguelike deck-building game", "deckbuilding roguelike"],
+  "meaning": "In each attempt you start with a few weak cards, add better ones after every fight, and losing means building a new set from nothing.",
+  "definition": "Roguelike that combines deck-building with procedurally generated runs and permadeath.",
+  "phrases": [
+    "card game where I pick a new card after every fight and often restart",
+    "I want a solo card game that is different every attempt",
+    "climbing a tower by fighting monsters with cards",
+    "buying card packs is too expensive, i want to collect a fresh set every evening",
+    "balatro, poker hands with crazy jokers, and when you lose you begin again",
+    "i choose one of three cards, meet the boss, die, and they're all gone",
+    "solo cards random runs monsters",
+    "like magic the gathering, only alone and from zero each time"
+  ],
+  "examples": [
+    {
+      "work": "Balatro",
+      "kind": "game",
+      "year": 2024,
+      "how": "Poker hands score points, and joker cards change the rules each run."
+    },
+    {
+      "work": "Inscryption",
+      "kind": "game",
+      "year": 2021,
+      "how": "A card game in a dark cabin where lost runs start over."
+    },
+    {
+      "work": "Monster Train",
+      "kind": "game",
+      "year": 2020,
+      "how": "Players defend a train on several floors with cards gathered each run."
+    },
+    {
+      "work": "Slay the Spire",
+      "kind": "game",
+      "year": 2017,
+      "how": "Players climb a tower and gain cards after fights."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Roguelike deck-building game",
+      "url": "https://en.wikipedia.org/wiki/Roguelike_deck-building_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://www.wikipedia.com/wiki/Roguelite_deck-building",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Date picker",
+  "aka": ["Calendar picker"],
+  "meaning": "When a form asks for a day, a small month page opens and I click the day instead of typing it.",
+  "definition": "Control for choosing a date from a popup calendar.",
+  "phrases": [
+    "little month page pops up so I can click the day",
+    "let guests choose arrival and departure days without typing them",
+    "booking a flight, I click the day of departure on a month view",
+    "people write the delivery day in ten different ways, i want them to click it",
+    "booking.com shows two months side by side and i mark my nights",
+    "i click in the field and a tiny calendar drops down",
+    "small calendar in form field",
+    "at reception i'd rather point at the wall planner than write 03/04 and get it wrong"
+  ],
+  "examples": [
+    {
+      "work": "Booking.com",
+      "kind": "website",
+      "year": null,
+      "how": "Travelers choose arrival and departure days from a calendar."
+    },
+    {
+      "work": "Google Flights",
+      "kind": "website",
+      "year": null,
+      "how": "Travelers choose flight days from a calendar."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Date Picker Dialog Example, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/examples/datepicker-dialog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Date picker, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Date_picker",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

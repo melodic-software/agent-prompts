@@ -1,0 +1,38 @@
+{
+  "term": "Placeholder text",
+  "aka": ["placeholder", "Input placeholder"],
+  "meaning": "The faint gray example inside an empty box, such as a sample email address, that vanishes when I start typing.",
+  "definition": "Hint or example shown inside an empty field, disappearing once a value is entered.",
+  "phrases": [
+    "gray example inside an empty box that disappears when I type",
+    "show a sample email address inside the box",
+    "search bar says what I can look for before I type",
+    "people stare at the blank box, give them a sample of what to write in it",
+    "facebook asks what's on your mind inside the blank box",
+    "pale words in the box go away as soon as i hit a key",
+    "gray sample words in blank box",
+    "like the dotted letters in my handwriting book that show what goes on the line"
+  ],
+  "examples": [
+    {
+      "work": "HTML5 (W3C Recommendation)",
+      "kind": "standard",
+      "year": 2014,
+      "how": "Defines an attribute for hint text in empty fields."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Form Instructions - W3C Web Accessibility Initiative",
+      "url": "https://www.w3.org/WAI/tutorials/forms/instructions/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Placeholders in Form Fields Are Harmful (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/form-design-placeholders/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

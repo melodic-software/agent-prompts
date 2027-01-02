@@ -1,0 +1,50 @@
+{
+  "term": "Akaike information criterion",
+  "aka": ["AIC"],
+  "meaning": "I have several fitted models and want one number per model that rewards a close fit and charges a fixed two points per extra parameter, however much data there is.",
+  "definition": "Model selection criterion penalizing twice the parameter count against twice the log-likelihood; lower is better.",
+  "phrases": [
+    "score to compare models that punishes extra parameters by a fixed amount",
+    "my bigger model always fits better, how do I compare fairly",
+    "what number in the regression summary is better when it is lower",
+    "three formulas fit my fish data, which one do i keep without rewarding needless terms",
+    "the last number r prints under a glm summary, below the deviance",
+    "i add a useless variable and this score goes up by almost two",
+    "lower wins, flat fee per parameter",
+    "like golf for formulas: lowest score wins and every extra club costs you two strokes"
+  ],
+  "examples": [
+    {
+      "work": "An Introduction to Statistical Learning",
+      "kind": "book",
+      "year": 2013,
+      "how": "Presents it among the criteria for choosing between linear models."
+    },
+    {
+      "work": "A New Look at the Statistical Model Identification",
+      "kind": "paper",
+      "year": 1974,
+      "how": "Hirotugu Akaike presents the criterion for choosing statistical models."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Replication and Analysis of Ebbinghaus' Forgetting Curve",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A taxonomy of exponential smoothing methods",
+      "url": "https://otexts.com/fpp3/taxonomy.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Akaike information criterion",
+      "url": "https://en.wikipedia.org/wiki/Akaike_information_criterion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

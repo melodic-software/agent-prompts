@@ -1,0 +1,38 @@
+{
+  "term": "Strongly typed ID",
+  "aka": ["Strongly typed identifier", "Typed ID"],
+  "meaning": "Customer numbers and order numbers each get their own kind in the code, so that mixing them up is an error before the program even runs.",
+  "definition": "Identifier with its own type per kind of domain entity, preventing accidental interchange.",
+  "phrases": [
+    "I passed the customer number where the order number belonged",
+    "make the compiler stop me from swapping two kinds of keys",
+    "both are plain integers, so nobody noticed the wrong one was used",
+    "refunded the wrong person because two numbers got swapped in a function call",
+    "plugs that only fit their own socket, but for the numbers in my code",
+    "i made a tiny class customerid that has just one number in it",
+    "separate type for each key kind",
+    "in the hospital tubes are color-coded against mix-ups, can database keys do that"
+  ],
+  "examples": [
+    {
+      "work": "StronglyTypedId",
+      "kind": "software",
+      "year": null,
+      "how": "A .NET library that generates a separate type for each identifier."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Strongly typed identifier",
+      "url": "https://en.wikipedia.org/wiki/Strongly_typed_identifier",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using strongly-typed entity IDs to avoid primitive obsession",
+      "url": "https://andrewlock.net/using-strongly-typed-entity-ids-to-avoid-primitive-obsession-part-1/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

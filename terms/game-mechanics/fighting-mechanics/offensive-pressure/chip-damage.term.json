@@ -1,0 +1,51 @@
+{
+  "term": "Chip damage",
+  "aka": ["chip", "block damage"],
+  "meaning": "The small amount of health you still lose although you guarded against the attack correctly.",
+  "definition": "Reduced damage an attack deals through a successful block.",
+  "phrases": [
+    "I defended the fireball but still lost a little health",
+    "want to stop players from hiding behind their guard forever",
+    "Street Fighter special moves hurt a bit even when I defend",
+    "my guard is perfect and i'm still slowly losing health, is that normal",
+    "mortal kombat takes a sliver off my bar although i block",
+    "hands up, hit stopped, bar got a tiny bit shorter anyway",
+    "health loss through a guard",
+    "like rain getting through an umbrella, my shield leaks a bit of life"
+  ],
+  "examples": [
+    {
+      "work": "Street Fighter 6",
+      "kind": "game",
+      "year": 2023,
+      "how": "Blocked special moves cost health once the Drive gauge is used up."
+    },
+    {
+      "work": "Marvel vs. Capcom 3",
+      "kind": "game",
+      "year": 2011,
+      "how": "Blocked special and super moves still take some health."
+    },
+    {
+      "work": "Street Fighter II",
+      "kind": "game",
+      "year": 1991,
+      "how": "Blocked special moves take a sliver of health."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jump to content",
+      "url": "https://en.wiktionary.org/wiki/Appendix:Glossary_of_fighting_games",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - SuperCombo Wiki",
+      "url": "https://wiki.supercombo.gg/w/Glossary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

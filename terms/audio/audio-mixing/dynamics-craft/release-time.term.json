@@ -1,0 +1,50 @@
+{
+  "term": "Release time",
+  "aka": ["release", "compressor release"],
+  "meaning": "How quickly an automatic volume control lets the sound come back up to normal once a loud moment has passed.",
+  "definition": "Compressor setting for how quickly gain recovers after the signal falls below the compression threshold.",
+  "phrases": [
+    "background noise swells up after every loud word, which setting is that",
+    "I want the volume to recover more smoothly after loud hits",
+    "the knob on a compressor that decides how fast it lets go",
+    "after each snare hit the guitars take forever to come back",
+    "1176 knob for letting go, turned fully right it is fastest",
+    "i turn it short and the music flutters, i turn it long and it stays small",
+    "how fast volume recovers afterwards",
+    "locksmith, doors have a screw for how quickly they swing back, where is that on a leveler"
+  ],
+  "examples": [
+    {
+      "work": "Teletronix LA-2A",
+      "kind": "device",
+      "year": null,
+      "how": "It has no knob for this; its light-sensitive cell sets the recovery."
+    },
+    {
+      "work": "UREI 1176",
+      "kind": "device",
+      "year": null,
+      "how": "One of its front-panel knobs sets how fast the compression recovers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "create.roblox.com",
+      "url": "https://create.roblox.com/docs/resources/beyond-the-dark/sound-design.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic range compression (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_range_compression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

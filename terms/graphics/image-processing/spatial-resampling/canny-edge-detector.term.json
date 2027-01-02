@@ -1,0 +1,50 @@
+{
+  "term": "Canny edge detector",
+  "aka": ["Canny edge detection"],
+  "meaning": "Turn a photo into clean, one-pixel-thin white outlines on black, with weak lines kept only where they connect to strong ones.",
+  "definition": "Multistage edge detection with smoothing, gradients, non-maximum suppression and hysteresis thresholding, yielding thin edges.",
+  "phrases": [
+    "turn a photo into thin clean outlines on black",
+    "outline finder gives thick noisy lines, want thin connected ones",
+    "the line drawing that steers an AI picture generator",
+    "need just the outline of parts on a conveyor belt, not a thick fuzzy mess",
+    "opencv tutorial where two numbers decide which lines stay",
+    "photo went black with thin white wires around everything",
+    "thin white outlines, two thresholds",
+    "make my holiday photo into a colouring page with really skinny lines"
+  ],
+  "examples": [
+    {
+      "work": "A Computational Approach to Edge Detection",
+      "kind": "paper",
+      "year": 1986,
+      "how": "John Canny's article that presents the method"
+    },
+    {
+      "work": "ControlNet",
+      "kind": "software",
+      "year": null,
+      "how": "Can steer AI image generation with such outlines"
+    },
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "Provides it as a ready-made function"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Canny edge detector",
+      "url": "https://en.wikipedia.org/wiki/Canny_edge_detector",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Speculation eagerness",
+  "aka": ["Eagerness"],
+  "meaning": "Choosing how clear a sign of interest must be, from merely seeing a link to pressing on it, before the browser starts loading that next page ahead of time.",
+  "definition": "Speculation rule setting for how early a prefetch or prerender fires, from immediate to conservative.",
+  "phrases": [
+    "load the next page only when the pointer rests on its link",
+    "browser fetches too many pages that visitors never open",
+    "when should my shop start loading a product page in advance",
+    "our server load tripled because the browser fetches every link it sees in advance",
+    "wordpress starts loading the next page only when i press the link, can that be earlier",
+    "hover, touch or just visible, i can pick what sets off the early loading",
+    "hover or mousedown triggers early load",
+    "should the cook start when you glance at the menu or when you order"
+  ],
+  "examples": [
+    {
+      "work": "WordPress",
+      "kind": "software",
+      "year": null,
+      "how": "Loads linked pages ahead at a cautious level by default."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prerender pages in Chrome - Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/web-platform/prerender-pages",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Speculation rules script type - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/script/type/speculationrules",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

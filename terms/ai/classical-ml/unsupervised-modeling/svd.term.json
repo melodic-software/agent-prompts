@@ -1,0 +1,44 @@
+{
+  "term": "SVD",
+  "aka": ["Singular value decomposition"],
+  "meaning": "Breaking any table of numbers into a rotation, a stretch and another rotation, so that keeping only the strongest stretches still gives a close copy.",
+  "definition": "Factorization of any matrix into orthogonal, diagonal and orthogonal factors, exposing its singular values.",
+  "phrases": [
+    "split a big table of numbers into a few strongest patterns",
+    "compress a picture by keeping only the most important matrix parts",
+    "break a matrix into three simpler ones, including a diagonal one",
+    "my matrix is huge and repeats itself, can i store a short version that is nearly the same",
+    "netflix prize teams broke the table of users and movies into a few hidden tastes",
+    "i get three tables back and the middle one only has numbers on the slant",
+    "turn, stretch, turn a matrix",
+    "baker turns the dough, pulls it, turns it again, is there math for that with number tables"
+  ],
+  "examples": [
+    {
+      "work": "Netflix Prize",
+      "kind": "event",
+      "year": 2006,
+      "how": "Made matrix factorization methods inspired by it popular for movie recommendations."
+    },
+    {
+      "work": "NumPy",
+      "kind": "software",
+      "year": null,
+      "how": "Provides the factorization in its linear algebra module."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Decomposing signals in components",
+      "url": "https://scikit-learn.org/stable/modules/decomposition.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Singular value decomposition",
+      "url": "https://en.wikipedia.org/wiki/Singular_value_decomposition",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

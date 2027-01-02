@@ -1,0 +1,37 @@
+{
+  "term": "Decorative image",
+  "aka": [],
+  "meaning": "A picture that is only there to look nice and tells you nothing, so read-aloud software for blind people should pass over it silently.",
+  "definition": "Image serving only visual formatting or ornament, or redundant with adjacent text, and so hidden from assistive technology.",
+  "phrases": [
+    "should I describe a picture that is just there for mood",
+    "stop the screen reader from announcing every ornament on the page",
+    "stock photo of smiling people on the company page says nothing",
+    "do i really have to describe every swirl and divider line for blind readers",
+    "powerpoint checkbox that says a picture needs no description",
+    "i hear \"image, image, image\" and it is only little flowers between the paragraphs",
+    "picture just for looks no description",
+    "web picture like the parsley on my plates, pretty but it tells you nothing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Decorative Images, W3C WAI Images Tutorial",
+      "url": "https://www.w3.org/WAI/tutorials/images/decorative/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Empty states (Carbon Design System)",
+      "url": "https://carbondesignsystem.com/patterns/empty-states-pattern/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ensure High Contrast for Text Over Images (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/text-over-images/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Abstract syntax tree",
+  "aka": ["AST"],
+  "meaning": "The computer's picture of a piece of code as a branching outline: what contains what, without the brackets, spaces and punctuation that the author typed.",
+  "definition": "Tree intermediate representation of source code's syntactic structure, omitting punctuation and other concrete syntax.",
+  "phrases": [
+    "how does a tool see code as a structure instead of text",
+    "branching picture of 1 + 2 * 3 with multiplication below plus",
+    "how do code checkers find a pattern regardless of spacing and brackets",
+    "i want to count how deeply my ifs are nested, searching the text isn't enough",
+    "scratch blocks sit inside each other, what does typed code have instead",
+    "the tool shows my line like a family tree with the plus on top",
+    "simplified tree of source code",
+    "the sentence diagram from english class, drawn for a program"
+  ],
+  "examples": [
+    {
+      "work": "Crafting Interpreters",
+      "kind": "book",
+      "year": 2021,
+      "how": "Builds one for a small language and walks it to run programs."
+    },
+    {
+      "work": "AST Explorer",
+      "kind": "website",
+      "year": null,
+      "how": "Shows the tree of pasted code next to its text."
+    },
+    {
+      "work": "ESLint",
+      "kind": "software",
+      "year": null,
+      "how": "Its rules visit the nodes of the tree to find problems."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Abstract syntax tree",
+      "url": "https://en.wikipedia.org/wiki/Abstract_syntax_tree",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An Introduction to Speculative Optimization in V8",
+      "url": "https://benediktmeurer.de/2017/12/13/an-introduction-to-speculative-optimization-in-v8/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

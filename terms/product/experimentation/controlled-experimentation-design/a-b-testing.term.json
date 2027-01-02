@@ -1,0 +1,56 @@
+{
+  "term": "A/B testing",
+  "aka": ["A/B test", "split testing", "online controlled experiment"],
+  "meaning": "Show half of the visitors one version and the other half another, picked by chance, and see which one does better.",
+  "definition": "Randomized controlled experiment that shows users different variants concurrently and compares their metrics.",
+  "phrases": [
+    "How do I find out which of two button texts gets more clicks?",
+    "My friend sees a different version of the same app than I do",
+    "Try the new page on some visitors before giving it to everyone",
+    "my partner and i argue about which headline is better, let the visitors decide",
+    "obama's 2008 website tried different photos and buttons to see which got more sign-ups",
+    "half of our guests get the green button, the rest the orange, then i count",
+    "two versions, random visitors, compare results",
+    "i bake two batches, hand them out blindly and count which cookies go first"
+  ],
+  "examples": [
+    {
+      "work": "Trustworthy Online Controlled Experiments",
+      "kind": "book",
+      "year": 2020,
+      "how": "A practical guide to running these experiments on websites and apps"
+    },
+    {
+      "work": "Firebase A/B Testing",
+      "kind": "software",
+      "year": null,
+      "how": "Lets app developers compare variants on groups of their users"
+    },
+    {
+      "work": "Optimizely",
+      "kind": "software",
+      "year": null,
+      "how": "Serves different versions of a page and compares the results"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Controlled experiments on the web: survey and practical guide",
+      "url": "https://ai.stanford.edu/~ronnyk/2009controlledExperimentsOnTheWebSurvey.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A/B testing - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/A/B_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Icon testing, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/icon-testing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

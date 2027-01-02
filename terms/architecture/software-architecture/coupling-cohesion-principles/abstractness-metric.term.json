@@ -1,0 +1,50 @@
+{
+  "term": "Abstractness metric",
+  "aka": ["abstractness"],
+  "meaning": "A number from zero to one for a part of a program: how much of it only promises what can be done, compared with code that really does it.",
+  "definition": "Package metric: ratio of abstract classes and interfaces to all classes in a package, from 0 to 1.",
+  "phrases": [
+    "score for how much of my code is only interfaces",
+    "measure whether a heavily used package is too concrete to change",
+    "code analysis report shows a letter A between 0 and 1",
+    "our tool says this package is nothing but empty promises, how is that counted",
+    "the upright axis in uncle bob's chart with the zone of pain",
+    "i count the classes without a body and divide by all of them",
+    "share of interfaces in package",
+    "what part of this kitchen is recipe cards and what part is cooked food"
+  ],
+  "examples": [
+    {
+      "work": "Clean Architecture",
+      "kind": "book",
+      "year": 2017,
+      "how": "Plots it against instability to judge components."
+    },
+    {
+      "work": "JDepend",
+      "kind": "software",
+      "year": null,
+      "how": "Calculates it for each Java package."
+    },
+    {
+      "work": "NDepend",
+      "kind": "software",
+      "year": null,
+      "how": "Reports it for each .NET assembly."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ArchUnit User Guide",
+      "url": "https://www.archunit.org/userguide/html/000_Index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software package metrics - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Software_package_metrics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "term": "Squash and stretch",
+  "aka": [],
+  "meaning": "A bouncing ball flattens when it hits the floor and gets long and thin while it flies, so it feels soft, heavy and alive instead of stiff.",
+  "definition": "Animation principle of flattening and elongating shapes to show force and flexibility while preserving volume.",
+  "phrases": [
+    "character gets flat on landing and tall when jumping",
+    "my jump animation feels stiff and lifeless",
+    "why does the girl in Celeste change shape when she jumps",
+    "my rubber ball hits the ground like a marble, no bounce feeling",
+    "mickey gets short when he lands and long when he leaps",
+    "on the ground it is a pancake, in the air it is an egg",
+    "flat on impact, long in flight",
+    "a water balloon squishes wide and then gets long, my jumping frog should do that"
+  ],
+  "examples": [
+    {
+      "work": "Celeste",
+      "kind": "game",
+      "year": 2018,
+      "how": "The heroine lengthens when jumping and flattens when landing."
+    },
+    {
+      "work": "LocoRoco",
+      "kind": "game",
+      "year": 2006,
+      "how": "Round, soft creatures deform as they roll and land."
+    },
+    {
+      "work": "The Illusion of Life: Disney Animation",
+      "kind": "book",
+      "year": 1981,
+      "how": "Two Disney animators explain it as their first principle."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Animated Transitions in Statistical Data Graphics (Heer and Robertson, 2007)",
+      "url": "https://vis.stanford.edu/files/2007-AnimatedTransitions-InfoVis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Squash and stretch",
+      "url": "https://en.wikipedia.org/wiki/Squash_and_stretch",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

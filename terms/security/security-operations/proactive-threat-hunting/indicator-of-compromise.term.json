@@ -1,0 +1,44 @@
+{
+  "term": "Indicator of compromise",
+  "aka": ["IOC"],
+  "meaning": "A concrete trace showing that a computer was probably broken into, such as a known bad file, web address or internet address, which others can search for on their machines.",
+  "definition": "Forensic artifact, such as a file hash, domain or IP address, suggesting a system is compromised.",
+  "phrases": [
+    "found a strange file fingerprint and server address listed in a hacking report",
+    "want a list of known bad addresses to check our computers against",
+    "security bulletin ended with a table of suspicious domains and file hashes",
+    "another firm got hacked, what do i look for on our pcs to rule it out here",
+    "like a muddy boot print after a burglary, but on a computer",
+    "i searched for the odd file name from the warning and found it on two pcs",
+    "telltale signs pc was hacked",
+    "doctor asking, which symptoms prove a computer is already infected"
+  ],
+  "examples": [
+    {
+      "work": "MISP",
+      "kind": "software",
+      "year": null,
+      "how": "Organizations use it to store and share such traces."
+    },
+    {
+      "work": "VirusTotal",
+      "kind": "website",
+      "year": null,
+      "how": "People look up suspicious files, domains and addresses there."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSIRT Services Framework (FIRST)",
+      "url": "https://www.first.org/standards/frameworks/csirts/csirt_services_framework_v2.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Indicator of compromise (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Indicator_of_compromise",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

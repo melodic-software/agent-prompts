@@ -1,0 +1,44 @@
+{
+  "term": "Up axis",
+  "aka": ["Up-axis convention"],
+  "meaning": "The agreement in a 3D program about which of the three coordinates points to the sky; if two programs disagree, imported models lie on their side.",
+  "definition": "Coordinate axis that software or a file format treats as vertical, usually Y or Z.",
+  "phrases": [
+    "imported model lies on its back in the other program",
+    "which of x, y and z means height in this 3D program",
+    "setting in the export window that stops models from arriving tipped over",
+    "things fall sideways because my two programs disagree on where the sky is",
+    "exporting fbx from blender, what do i pick in the box for the sky direction",
+    "x, y or z makes the box rise, but every program picks another one",
+    "which letter is height 3d program",
+    "my figure lies on its belly on the print bed after i load the file"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Some export windows let the user choose which axis points up."
+    },
+    {
+      "work": "OpenUSD",
+      "kind": "software",
+      "year": null,
+      "how": "Each scene file can state which axis points up."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenUSD: stage up axis",
+      "url": "https://openusd.org/release/api/group___usd_geom_up_axis__group.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SideFX Houdini: Labs Vertex Animation Textures",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/out/labs--vertex_animation_textures-3.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Phi node",
+  "aka": ["Phi function", "φ-function", "φ-node"],
+  "meaning": "After an if/else, a translated program needs one marker saying \"take this value if we came from the left path, that one if from the right\".",
+  "definition": "SSA pseudo-instruction at a control-flow merge that selects a value according to the incoming edge.",
+  "phrases": [
+    "what merges two versions of a variable after an if else",
+    "weird instruction in LLVM output listing values paired with block labels",
+    "how does a translator pick x1 or x2 where two branches meet",
+    "each variable may be set just once, so what do i write after an if that changed x",
+    "in ssa diagrams a greek letter stands in front of x1 and x2",
+    "where both arrows meet there's an extra line choosing the right x",
+    "choose value by incoming branch",
+    "at the junction you ask which train just came in, red or blue, and take its cargo"
+  ],
+  "examples": [
+    {
+      "work": "Efficiently Computing Static Single Assignment Form and the Control Dependence Graph",
+      "kind": "paper",
+      "year": 1991,
+      "how": "Shows how to place these functions only where they are needed."
+    },
+    {
+      "work": "LLVM",
+      "kind": "software",
+      "year": null,
+      "how": "Its intermediate code has a phi instruction at the start of blocks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Maglev - V8's Fastest Optimizing JIT (V8 blog)",
+      "url": "https://v8.dev/blog/maglev",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static single-assignment form",
+      "url": "https://en.wikipedia.org/wiki/Static_single-assignment_form",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

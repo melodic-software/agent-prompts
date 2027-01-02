@@ -1,0 +1,44 @@
+{
+  "term": "Character controller",
+  "aka": [],
+  "meaning": "The part of a game that turns button presses into walking, jumping, climbing steps and stopping at walls, without the hero being knocked around like a loose crate.",
+  "definition": "Component that moves a character from player or AI input, handling collisions, slopes, steps and ground.",
+  "phrases": [
+    "make my hero walk up stairs and slide along walls",
+    "player moved by forces feels slippery and tips over",
+    "ready-made component for walking and jumping in a game engine",
+    "i want tight platformer movement, not a barrel that gets shoved and spins",
+    "the unity thing where you call move and it deals with walls and stairs itself",
+    "i press the stick and he walks, goes up the curb, stops at the fence",
+    "player movement code walls stairs jumping",
+    "who is the puppeteer inside the game that turns my stick into steps"
+  ],
+  "examples": [
+    {
+      "work": "PhysX",
+      "kind": "software",
+      "year": null,
+      "how": "The library includes a module for walking characters."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Has a built-in component of this name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Character Controller component, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/class-CharacterController.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Character Controllers, PhysX SDK guide",
+      "url": "https://docs.nvidia.com/gameworks/content/gameworkslibrary/physx/guide/Manual/CharacterControllers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

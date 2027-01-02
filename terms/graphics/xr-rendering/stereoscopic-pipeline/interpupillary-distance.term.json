@@ -1,0 +1,44 @@
+{
+  "term": "Interpupillary distance",
+  "aka": ["IPD", "pupillary distance"],
+  "meaning": "How far apart a person's two eyes are, which a headset or a pair of glasses must match to look sharp and comfortable.",
+  "definition": "Distance between the centers of the pupils, about 63 mm in an average adult.",
+  "phrases": [
+    "Headset picture is blurry until I slide the lenses closer together",
+    "Measure the gap between my eyes before buying glasses online",
+    "Optician wrote a number around 63 millimeters on my form",
+    "my face is narrow and the goggles never line up with my pupils",
+    "little wheel under the quest 3 that shows 64 when i turn it",
+    "hold a ruler under my pupils in front of the mirror",
+    "pupil to pupil millimeters",
+    "bird watcher folds his binoculars until he sees one circle, which measure is that"
+  ],
+  "examples": [
+    {
+      "work": "Meta Quest",
+      "kind": "device",
+      "year": null,
+      "how": "Lets the wearer adjust lens spacing to fit the eyes."
+    },
+    {
+      "work": "Valve Index",
+      "kind": "device",
+      "year": null,
+      "how": "Has a slider that moves the lenses closer together or apart."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Comfort - Mixed Reality",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/comfort",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pupillary distance, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Interpupillary_distance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

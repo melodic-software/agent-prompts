@@ -1,0 +1,44 @@
+{
+  "term": "Think-aloud protocol",
+  "aka": ["think-aloud", "thinking aloud", "Think-aloud testing"],
+  "meaning": "While people try out a product, you ask them to keep saying what goes through their mind, so that you hear where and why they get confused.",
+  "definition": "Usability testing method in which participants verbalize their thoughts while or after performing tasks.",
+  "phrases": [
+    "ask testers to say what they are thinking while they use it",
+    "find out why people get stuck, not just where",
+    "tester talks to himself the whole time while clicking through a website",
+    "she clicks away silently and i have no idea why she hesitates",
+    "like a let's play on youtube where the player comments every move, but for my website",
+    "hm, where is it, maybe up here, no, that's what i said the whole time",
+    "speak your mind while clicking",
+    "mechanic apprentice must mutter every thought while looking for the fault, does that exist for websites"
+  ],
+  "examples": [
+    {
+      "work": "Don't Make Me Think",
+      "kind": "book",
+      "year": 2000,
+      "how": "Steve Krug recommends simple tests in which people voice their thoughts."
+    },
+    {
+      "work": "Protocol Analysis",
+      "kind": "book",
+      "year": 1984,
+      "how": "Ericsson and Simon examine spoken thoughts as research data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Think aloud protocol",
+      "url": "https://en.wikipedia.org/wiki/Think_aloud_protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Thinking Aloud: The #1 Usability Tool",
+      "url": "https://www.nngroup.com/articles/thinking-aloud-the-1-usability-tool/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

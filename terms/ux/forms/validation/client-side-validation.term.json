@@ -1,0 +1,44 @@
+{
+  "term": "Client-side validation",
+  "aka": ["Client-side form validation", "Browser-side validation"],
+  "meaning": "The page itself notices a wrong entry right on my device, before anything is sent over the internet.",
+  "definition": "Input validation run in the browser before data reaches the server.",
+  "phrases": [
+    "form tells me the email is wrong without loading or sending anything",
+    "want mistakes caught on the visitor's own device before anything is sent",
+    "sign-up page blocked me instantly even though my connection was down",
+    "stop bothering our server with pages that are obviously incomplete",
+    "chrome's little bubble please fill out this field pops up and nothing gets sent",
+    "i press send in airplane mode and it still says my zip is too short",
+    "browser checks entries before sending",
+    "doorman looks at my papers before i even get into the office, for a website"
+  ],
+  "examples": [
+    {
+      "work": "HTML5 (W3C Recommendation)",
+      "kind": "standard",
+      "year": 2014,
+      "how": "Defines rules that browsers can check before a form is sent."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Client-side form validation (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Input Validation Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inline Validation in Web Forms",
+      "url": "https://alistapart.com/article/inline-validation-in-web-forms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

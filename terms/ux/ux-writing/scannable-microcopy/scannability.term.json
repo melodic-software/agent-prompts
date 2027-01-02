@@ -1,0 +1,38 @@
+{
+  "term": "Scannability",
+  "aka": [],
+  "meaning": "How well people who only skim a page can pick out what they need, thanks to headings, short chunks, bold words and lists.",
+  "definition": "Ease with which readers can skim text or screens to locate key information.",
+  "phrases": [
+    "visitors only skim my page and miss the important part",
+    "arrange text so the eye finds things at a glance",
+    "recipe site is one wall of text while I cook",
+    "my report is correct, but the boss can't find the figures in it quickly",
+    "amazon product pages with those five short bullet points beside the photo",
+    "my eyes jump from bold word to bold word and i get the idea",
+    "headings and small blocks for skimmers",
+    "nobody reads a phone book, you run your finger down, make my page like that"
+  ],
+  "examples": [
+    {
+      "work": "GOV.UK",
+      "kind": "website",
+      "year": null,
+      "how": "Guidance pages use clear headings, short paragraphs and lists."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cross-references and linking, Google style guide",
+      "url": "https://developers.google.com/style/cross-references",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Concise, SCANNABLE, and Objective: How to Write for the Web - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/concise-scannable-and-objective-how-to-write-for-the-web/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

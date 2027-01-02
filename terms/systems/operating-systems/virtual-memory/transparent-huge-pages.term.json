@@ -1,0 +1,44 @@
+{
+  "term": "Transparent huge pages",
+  "aka": ["THP"],
+  "meaning": "The operating system quietly joins many small pieces of a program's memory into much larger ones, without the program asking, which speeds lookups but sometimes causes pauses.",
+  "definition": "Linux feature that automatically backs process memory with huge pages, without application changes.",
+  "phrases": [
+    "database warns about a Linux memory setting that causes delays",
+    "get bigger memory pages without changing my program",
+    "memory use and random pauses grew after the kernel merged small pages",
+    "my program needs 40 gigabytes and i cannot rewrite it, can linux map it in bigger chunks",
+    "redis install guide tells me to echo never into a file under /sys/kernel/mm",
+    "khugepaged eats processor time in top and i never started it",
+    "automatic 2 mb memory blocks linux",
+    "a warehouse clerk secretly repacks small boxes onto one pallet while everybody waits"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a system-wide memory setting."
+    },
+    {
+      "work": "Redis",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation warns that the setting can cause delays."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Transparent Hugepage Support (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/admin-guide/mm/transhuge.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Page (computer memory) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Page_(computer_memory)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

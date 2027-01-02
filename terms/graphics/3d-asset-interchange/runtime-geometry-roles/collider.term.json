@@ -1,0 +1,44 @@
+{
+  "term": "Collider",
+  "aka": ["Collision proxy", "Collision volume", "collision shape", "collision geometry"],
+  "meaning": "The simple invisible shape that decides where a game object can be touched, stood on or bumped into, whatever its visible model looks like.",
+  "definition": "Invisible shape that stands in for an object's visible model in collision detection and physics simulation.",
+  "phrases": [
+    "I bump into thin air next to a rock",
+    "objects fall through the floor because nothing makes it solid",
+    "invisible simple shape that makes a detailed model solid",
+    "my imported castle looks great but the player walks right through it",
+    "the green wire outlines around models in unity, what are they for",
+    "the barrel i see is round but what i run into is a box",
+    "invisible outline that stops player",
+    "stage builder: props have a hidden solid core you can lean on, what is that in games"
+  ],
+  "examples": [
+    {
+      "work": "Godot",
+      "kind": "software",
+      "year": null,
+      "how": "Physics bodies get their form from separate collision shapes."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Components of this name make objects solid."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Introduction to colliders, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/CollidersOverview.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "github.com",
+      "url": "https://github.com/fabiommendes/easymunk/blob/main/docs/overview.rst",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

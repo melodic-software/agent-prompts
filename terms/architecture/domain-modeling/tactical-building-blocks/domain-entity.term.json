@@ -1,0 +1,44 @@
+{
+  "term": "Domain entity",
+  "aka": ["Entity", "DDD entity"],
+  "meaning": "Something in the business that stays the same individual although all its details may change, such as a person who moves and marries, and is recognized by a number.",
+  "definition": "Domain object defined by a continuous identity rather than by its attribute values.",
+  "phrases": [
+    "Two customers have the same name and birthday but are different people",
+    "How do I recognize the same thing after all its details have changed?",
+    "In hospital software, a patient changes name and address but stays one patient",
+    "two john smiths in the system, and the program thinks they are one",
+    "ship of theseus, all planks replaced but still the same ship",
+    "i change the name, the address and the phone number, and it is still customer 1047",
+    "identity stays, attributes change",
+    "my dog got a haircut and a new collar, but he is still my dog"
+  ],
+  "examples": [
+    {
+      "work": "Implementing Domain-Driven Design",
+      "kind": "book",
+      "year": 2013,
+      "how": "Devotes a chapter to identity and behavior."
+    },
+    {
+      "work": "Domain-Driven Design",
+      "kind": "book",
+      "year": 2003,
+      "how": "Distinguishes objects by identity from objects by value."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Use tactical DDD to design microservices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/model/tactical-ddd",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Evans Classification (Martin Fowler)",
+      "url": "https://martinfowler.com/bliki/EvansClassification.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

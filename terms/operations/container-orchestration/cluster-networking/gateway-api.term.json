@@ -1,0 +1,50 @@
+{
+  "term": "Gateway API",
+  "aka": ["Kubernetes Gateway API"],
+  "meaning": "One standard way to describe how visitors from outside reach our apps, where the platform team runs the entrance and each app team adds its own routes.",
+  "definition": "Family of Kubernetes resource kinds for role-oriented traffic routing to services.",
+  "phrases": [
+    "send ten percent of visitors to the new version with a standard setting",
+    "app teams should manage their own web paths without touching the shared entrance",
+    "newer replacement for the old web entrance rules on our app platform",
+    "our ingress is full of nginx annotations, want something that works with any vendor",
+    "kubernetes httproute objects that hook onto an entrance the admins own",
+    "i write an httproute in yaml with weights 90 and 10",
+    "ingress successor, httproute, gatewayclass",
+    "landlord looks after the front door, tenants put their own name on the bell"
+  ],
+  "examples": [
+    {
+      "work": "Envoy Gateway",
+      "kind": "software",
+      "year": null,
+      "how": "Implements these resources on top of the Envoy proxy."
+    },
+    {
+      "work": "Istio",
+      "kind": "software",
+      "year": null,
+      "how": "Accepts these resources to configure its traffic routing."
+    },
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation presents it as the successor to Ingress."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gateway API",
+      "url": "https://kubernetes.io/docs/concepts/services-networking/gateway/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "istio.io",
+      "url": "https://istio.io/latest/docs/tasks/traffic-management/ingress/gateway-api/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

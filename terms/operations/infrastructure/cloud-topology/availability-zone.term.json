@@ -1,0 +1,44 @@
+{
+  "term": "Availability zone",
+  "aka": ["AZ"],
+  "meaning": "One of several separate data center sites near the same city, each with its own power and cooling, so a fire or blackout at one leaves the others running.",
+  "definition": "Isolated group of data centers within a cloud region, with independent power, cooling and networking.",
+  "phrases": [
+    "one data center lost power but the others nearby kept working",
+    "keep my app running if a single building burns down",
+    "choosing a letter like a or b after the location when renting a server",
+    "want two copies of my database in different buildings of the same city",
+    "what is the a at the end of us-east-1a in amazon's cloud",
+    "the form asks me to pick 1, 2 or 3 after i already picked ireland",
+    "separate data centers same area",
+    "like a hospital with several wings, each with its own generator"
+  ],
+  "examples": [
+    {
+      "work": "Amazon Web Services",
+      "kind": "software",
+      "year": null,
+      "how": "Customers choose one when they create a subnet for their servers."
+    },
+    {
+      "work": "Microsoft Azure",
+      "kind": "software",
+      "year": null,
+      "how": "Many services can be spread over several of them in one region."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Regions and Zones, Amazon EC2",
+      "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Availability zone",
+      "url": "https://en.wikipedia.org/wiki/Availability_zone",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

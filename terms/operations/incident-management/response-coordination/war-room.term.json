@@ -1,0 +1,44 @@
+{
+  "term": "War room",
+  "aka": ["incident war room"],
+  "meaning": "One physical place, or one call, where everybody working on a crisis gathers to share information and decide together until it is over.",
+  "definition": "Dedicated physical or virtual space where crisis responders work together.",
+  "phrases": [
+    "get everyone into one room until the outage is fixed",
+    "place where all crisis responders sit together with screens",
+    "film scene where generals argue around a huge round table",
+    "everybody works on this crisis from home, we need to be in one place",
+    "photo of obama and his people watching the bin laden raid together",
+    "pizza boxes, laptops, big screens, nobody goes home until it's solved",
+    "crisis room, everyone together",
+    "day before the wedding we all sit at one table with phones until it's sorted"
+  ],
+  "examples": [
+    {
+      "work": "Darkest Hour",
+      "kind": "film",
+      "year": 2017,
+      "how": "Churchill and his cabinet debate in underground rooms in London."
+    },
+    {
+      "work": "Dr. Strangelove",
+      "kind": "film",
+      "year": 1964,
+      "how": "The president and generals argue around a vast round table."
+    }
+  ],
+  "sources": [
+    {
+      "title": "War room, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/War_room",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Managing Incidents, Site Reliability Engineering",
+      "url": "https://sre.google/sre-book/managing-incidents/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

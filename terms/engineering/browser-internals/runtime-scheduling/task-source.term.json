@@ -1,0 +1,31 @@
+{
+  "term": "Task source",
+  "aka": [],
+  "meaning": "The browser labels each waiting job by its origin, such as timers, user input or networking; jobs with the same label keep their order.",
+  "definition": "HTML Standard category, such as user interaction or networking, grouping related tasks to preserve order.",
+  "phrases": [
+    "are timer callbacks and click events guaranteed to run in order",
+    "which waiting browser jobs keep their order relative to each other",
+    "browser standard groups jobs by where they come from",
+    "can a network reply overtake a mouse click that came first",
+    "html standard sorts jobs into dom manipulation, user interaction, networking, what are these",
+    "two timers always come in order, but a click sometimes slips in between",
+    "event loop job origin category",
+    "airport lines for crew and passengers: order only holds within one line, for browser events"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Import maps",
+      "url": "https://html.spec.whatwg.org/multipage/webappapis.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prioritized Task Scheduling",
+      "url": "https://wicg.github.io/scheduling-apis/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

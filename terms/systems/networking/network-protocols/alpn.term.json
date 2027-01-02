@@ -1,0 +1,50 @@
+{
+  "term": "ALPN",
+  "aka": ["Application-Layer Protocol Negotiation"],
+  "meaning": "While setting up the encrypted connection, browser and server also settle which language they will speak inside it, without an extra exchange.",
+  "definition": "TLS extension that negotiates the application protocol during the TLS handshake, without extra round trips.",
+  "phrases": [
+    "how does my browser know the server supports the newer web version",
+    "agree on the web version during the encryption greeting",
+    "server always falls back to the old web version over a secure connection",
+    "two kinds of traffic on one encrypted port, how does the server know which is meant",
+    "curl -v says it offers h2 and http/1.1 and the server accepted h2",
+    "there is a list with h2 and http/1.1 inside the very first hello",
+    "choose http version during encryption setup",
+    "two people agree to speak french while they are still shaking hands"
+  ],
+  "examples": [
+    {
+      "work": "HTTP/3 (RFC 9114)",
+      "kind": "standard",
+      "year": 2022,
+      "how": "Selects the protocol with the token h3 during the handshake."
+    },
+    {
+      "work": "HTTP/2 (RFC 7540)",
+      "kind": "standard",
+      "year": 2015,
+      "how": "Selects the protocol with the token h2 over TLS."
+    },
+    {
+      "work": "ALPN (RFC 7301)",
+      "kind": "standard",
+      "year": 2014,
+      "how": "Defines the extension."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 7301: TLS Application-Layer Protocol Negotiation Extension",
+      "url": "https://www.rfc-editor.org/rfc/rfc7301",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Application-Layer Protocol Negotiation",
+      "url": "https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Discrete wavelet transform",
+  "aka": ["DWT"],
+  "meaning": "The math that splits a picture again and again into a half-size version plus the fine details that were lost at each size.",
+  "definition": "Multiresolution transform that splits an image into a coarse approximation and detail subbands.",
+  "phrases": [
+    "store a picture as a small version plus layers of detail",
+    "compress images without the little square blocks that JPEG shows",
+    "what math do digital cinema files and fingerprint databases use",
+    "need compression where squeezing harder gives softness, not squares",
+    "jpeg 2000 uses something other than 8 by 8 blocks, what is it",
+    "a tiny copy in the corner and faint edge drawings in the other three quarters",
+    "repeated halving plus detail layers",
+    "musician asking: is there something like splitting into octaves, but for pictures"
+  ],
+  "examples": [
+    {
+      "work": "JPEG 2000",
+      "kind": "standard",
+      "year": 2000,
+      "how": "Compresses images with wavelets instead of cosine blocks."
+    },
+    {
+      "work": "Wavelet Scalar Quantization",
+      "kind": "standard",
+      "year": 1993,
+      "how": "The FBI's compression format for fingerprint images."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cseweb.ucsd.edu",
+      "url": "https://cseweb.ucsd.edu/%7Eravir/prtpaper.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Discrete wavelet transform",
+      "url": "https://en.wikipedia.org/wiki/Discrete_wavelet_transform",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Edge-Avoiding À-Trous Wavelet Transform for fast Global Illumination Filtering",
+      "url": "https://jo.dreggn.org/home/2010_atrous.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

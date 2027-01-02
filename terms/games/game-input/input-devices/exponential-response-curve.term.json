@@ -1,0 +1,32 @@
+{
+  "term": "Exponential response curve",
+  "aka": [],
+  "meaning": "Small pushes of the thumbstick move your aim very gently, and the speed climbs more and more steeply toward the rim.",
+  "definition": "Response curve mapping stick deflection to output exponentially: gentle near center, steep near rim.",
+  "phrases": [
+    "make small thumbstick movements gentler but keep full speed at the rim",
+    "aim too twitchy when I barely push the thumbstick",
+    "thumbstick setting where speed grows faster the further I push",
+    "tiny corrections are impossible, yet i don't want slower turns overall",
+    "my drone remote has a setting that softens the middle of the sticks",
+    "a little push does almost nothing, then it gets quicker and quicker",
+    "soft middle, steep toward the end",
+    "bank interest for my thumb: hardly anything first, then it races"
+  ],
+  "examples": [
+    {
+      "work": "Call of Duty: Modern Warfare",
+      "kind": "game",
+      "year": 2019,
+      "how": "Its standard thumbstick aiming follows a simple power curve."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dev.epicgames.com",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/API/Plugins/EnhancedInput/UInputModifierResponseCurveExpon-",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

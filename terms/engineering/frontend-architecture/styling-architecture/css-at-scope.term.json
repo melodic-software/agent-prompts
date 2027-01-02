@@ -1,0 +1,31 @@
+{
+  "term": "CSS @scope",
+  "aka": ["@scope"],
+  "meaning": "Style rules that apply only inside one chosen section of a page and can stop before a nested section, directly in the browser, without special class names.",
+  "definition": "CSS at-rule confining selectors to a subtree between a scoping root and optional limit.",
+  "phrases": [
+    "style links in the card but not in its nested content",
+    "limit my styles to one section without renaming classes",
+    "two nested themes and the nearest one should win",
+    "only pictures inside the article should get a border, and without inventing class names",
+    "vue keeps a component's styles to itself, can the browser do that alone now",
+    "i write from here to there in the stylesheet and the rules only count in between",
+    "limit css rules to page part",
+    "house rules that only count in the kitchen, but for the styles of a website"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Cascading and Inheritance Level 6, W3C",
+      "url": "https://www.w3.org/TR/css-cascade-6/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "@scope, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@scope",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "System prompt",
+  "aka": ["system message"],
+  "meaning": "Hidden standing instructions, written by the maker of a chatbot, tell it before every conversation who it is, how to behave and what to avoid.",
+  "definition": "Developer instructions preceding user messages that set a model's role, rules and behavior for the conversation.",
+  "phrases": [
+    "where does a chatbot get its personality and its rules",
+    "set rules that the AI follows in every conversation",
+    "someone made the chatbot reveal its secret instructions",
+    "my shop's bot should never mention competitors, where do i write that down for good",
+    "the text anthropic publishes that claude reads before my first message",
+    "the bot already has a name and manners before i have typed anything",
+    "secret starting text behind chatbot",
+    "is there a job description the robot reads each morning before the customers come in"
+  ],
+  "examples": [
+    {
+      "work": "Claude",
+      "kind": "software",
+      "year": null,
+      "how": "Anthropic publishes the system prompts of its chat apps."
+    },
+    {
+      "work": "OpenAI API",
+      "kind": "software",
+      "year": null,
+      "how": "Developers can put instructions ahead of the user's messages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "System prompts (Claude documentation)",
+      "url": "https://platform.claude.com/docs/en/release-notes/system-prompts",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "STAC: When Innocent Tools Form Dangerous Chains for LLM Agents",
+      "url": "https://arxiv.org/pdf/2509.25624",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "llama.cpp HTTP server documentation",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

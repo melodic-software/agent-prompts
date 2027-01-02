@@ -1,0 +1,38 @@
+{
+  "term": "Dark launch",
+  "aka": ["dark launching"],
+  "meaning": "The new function already runs in the live system and is used by real traffic in the background, but users see nothing of it until we know it copes.",
+  "definition": "Production release of new functionality, often exercised by real traffic, while hidden from users.",
+  "phrases": [
+    "try a new backend with real load before users can see the feature",
+    "new feature collapsed on opening day because too many people used it",
+    "pages secretly called the new chat servers before chat was announced",
+    "how do we find out whether the servers can handle the new thing before we announce it",
+    "facebook practiced for its username rush with invisible traffic beforehand",
+    "the log shows our new search answering thousands of people, but nothing new is on the page",
+    "hidden feature, live load test",
+    "restaurant cooks the new menu for weeks on full evenings but doesn't serve it yet"
+  ],
+  "examples": [
+    {
+      "work": "Launch of Facebook Chat",
+      "kind": "event",
+      "year": 2008,
+      "how": "Users' pages silently sent test traffic to the chat servers beforehand."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Martin Fowler: Dark Launching",
+      "url": "https://martinfowler.com/bliki/DarkLaunching.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Site Reliability Engineering: The Evolving SRE Engagement Model",
+      "url": "https://sre.google/sre-book/evolving-sre-engagement-model/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

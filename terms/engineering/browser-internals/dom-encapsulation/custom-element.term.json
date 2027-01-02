@@ -1,0 +1,44 @@
+{
+  "term": "Custom element",
+  "aka": [],
+  "meaning": "Inventing your own HTML tag, with a hyphen in its name, that the browser then treats like a built-in one and that runs your code.",
+  "definition": "Author-defined HTML element, backed by a JavaScript class registered with the browser.",
+  "phrases": [
+    "make my own html tag that works in any framework",
+    "what are these page tags with a hyphen in the name",
+    "reuse one button widget on sites built with different tools",
+    "one team uses react, the other vue, we want one date box for both",
+    "youtube's page code is full of tags like ytd-app, how are those made",
+    "i write my-clock between angle brackets and a clock shows up",
+    "make own tag html javascript",
+    "teach the browser a new word, like teaching a dog a new command"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Its pages use hyphenated tags of its own for small interactive parts."
+    },
+    {
+      "work": "YouTube",
+      "kind": "website",
+      "year": null,
+      "how": "The desktop site is built from many hyphenated tags of its own."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HTML Standard: Custom elements",
+      "url": "https://html.spec.whatwg.org/multipage/custom-elements.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using custom elements (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_custom_elements",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

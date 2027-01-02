@@ -1,0 +1,38 @@
+{
+  "term": "BRDF integration map",
+  "aka": ["BRDF lookup table", "BRDF LUT", "DFG LUT"],
+  "meaning": "A small ready-made red and green picture that games read to know how strongly a surface mirrors its surroundings, by viewing angle and smoothness, instead of calculating it.",
+  "definition": "Precomputed split-sum lookup texture giving F0 scale and bias by view angle and roughness.",
+  "phrases": [
+    "strange red and green square image in the renderer's files",
+    "precalculate mirror strength by viewing angle and smoothness",
+    "second image besides the blurred sky needed for fast reflections",
+    "reflections are too slow on phones, can i look the strength up in a table image",
+    "the red and green gradient square in the learnopengl lesson about reflecting the sky",
+    "tiny file going from red to green to yellow, no model is wearing it",
+    "two-axis lookup picture for reflections",
+    "a times table on a card so the game need not calculate the shine"
+  ],
+  "examples": [
+    {
+      "work": "Real Shading in Unreal Engine 4",
+      "kind": "paper",
+      "year": 2013,
+      "how": "Presents it as one half of the split-sum approximation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Specular IBL - LearnOpenGL",
+      "url": "https://learnopengl.com/PBR/IBL/Specular-IBL",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

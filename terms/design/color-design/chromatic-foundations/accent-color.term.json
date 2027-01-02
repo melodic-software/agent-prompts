@@ -1,0 +1,38 @@
+{
+  "term": "Accent color",
+  "aka": ["Color accent"],
+  "meaning": "One bright color, used only in a few small spots of an otherwise quiet design, so that the eye goes straight to them.",
+  "definition": "Color used sparingly against dominant colors to emphasize key elements and interactive states.",
+  "phrases": [
+    "single pop of bright color in a mostly gray design",
+    "I want the important button to jump out by its color",
+    "black and white movie where only the girl's coat is red",
+    "nobody notices the sign up button because everything on my page is equally loud",
+    "mirror's edge, the white city where things i can climb are red",
+    "everything is beige except one yellow cushion and i keep looking at it",
+    "one highlight color buttons links",
+    "the single loud flower in a quiet bouquet, but for my website"
+  ],
+  "examples": [
+    {
+      "work": "Schindler's List",
+      "kind": "film",
+      "year": 1993,
+      "how": "A girl's red coat stands out in a black-and-white film."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Color in Windows",
+      "url": "https://learn.microsoft.com/en-us/windows/apps/design/signature-experiences/color",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Color to Enhance Your Design",
+      "url": "https://www.nngroup.com/articles/color-enhance-design/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

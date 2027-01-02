@@ -1,0 +1,50 @@
+{
+  "term": "glTF",
+  "aka": ["GL Transmission Format"],
+  "meaning": "The open standard file type for sending finished 3D models to web pages and apps, often called the JPEG of 3D, with realistic materials and motion included.",
+  "definition": "Open Khronos delivery format for 3D scenes and models, built for efficient loading and rendering.",
+  "phrases": [
+    "what is the JPEG of 3D models",
+    "best open file type for showing a 3D model on a website",
+    "shop page lets me turn the shoe around, what model file is that",
+    "i need a free standard so three.js, babylon and others all load my model",
+    "khronos, the opengl and vulkan people, made a 3d file for the internet",
+    "i downloaded a model and got a readable text file, a .bin and some pictures",
+    "open web 3d model standard",
+    "what is the mp3 of 3d objects for online stores"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Imports and exports models in this format."
+    },
+    {
+      "work": "Sketchfab",
+      "kind": "website",
+      "year": null,
+      "how": "Offers downloadable models in this format."
+    },
+    {
+      "work": "three.js",
+      "kind": "software",
+      "year": null,
+      "how": "Recommends it for loading 3D models into web pages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "glTF 2.0 Specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "glTF",
+      "url": "https://en.wikipedia.org/wiki/GlTF",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

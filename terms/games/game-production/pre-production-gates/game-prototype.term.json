@@ -1,0 +1,44 @@
+{
+  "term": "Game prototype",
+  "aka": ["Prototype"],
+  "meaning": "A quick, cheap, often ugly trial version of a game idea, built to find out whether it works and is fun, and often thrown away afterward.",
+  "definition": "Rough trial build of a game or mechanic made to answer a design question, often then discarded.",
+  "phrases": [
+    "I have a game idea and want to test quickly whether it is fun",
+    "quick throwaway test version of a game with squares instead of characters",
+    "how did they try out the new Zelda ideas before making it",
+    "before i quit my job i want to know whether my idea is any good",
+    "double fine's amnesia fortnight, where teams make rough little game ideas in two weeks",
+    "circles chase a square on my screen and i already laugh, graphics come later",
+    "quick rough trial of game idea",
+    "i'd glue a cardboard model before building a chair, what do game inventors do"
+  ],
+  "examples": [
+    {
+      "work": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "year": 2017,
+      "how": "The team tested its ideas in a flat version resembling the first Zelda."
+    },
+    {
+      "work": "Splatoon",
+      "kind": "game",
+      "year": 2015,
+      "how": "It grew from a test in which plain blocks shot ink."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Video game development",
+      "url": "https://en.wikipedia.org/wiki/Video_game_development",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/game-platforms/storytelling-in-games-and-interactive-media-chapter-7",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

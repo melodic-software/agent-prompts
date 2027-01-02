@@ -1,0 +1,38 @@
+{
+  "term": "PASTA",
+  "aka": ["Process for Attack Simulation and Threat Analysis", "PASTA threat modeling"],
+  "meaning": "A seven-stage way to work out how a system could be attacked, starting from what the business could lose and ending with played-through attacks and ranked dangers.",
+  "definition": "Risk-centric threat modeling methodology in seven stages, from business objectives to attack simulation and risk analysis.",
+  "phrases": [
+    "seven-step method to find how criminals could attack our product",
+    "link possible attacks to what they would cost the business",
+    "consultant began the attack workshop by asking about our business goals",
+    "management only listens to money, so our attack review must begin with the business losses",
+    "the method by tony ucedavelez that begins with what the business wants to achieve",
+    "we are in step four of seven, looking up who would attack us and how",
+    "seven stages business risk attack planning",
+    "spaghetti method, or was it lasagna, for guessing how robbers would hit the firm"
+  ],
+  "examples": [
+    {
+      "work": "Risk Centric Threat Modeling",
+      "kind": "book",
+      "year": 2015,
+      "how": "Its authors, who created the method, explain all seven stages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Threat model (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Threat_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Threat Modeling Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Luminous intensity",
+  "aka": [],
+  "meaning": "How strongly a lamp shines in one particular direction, as the eye sees it: a narrow beam scores far higher than a bare bulb giving the same total light.",
+  "definition": "Luminous flux per unit solid angle in a given direction, measured in candelas.",
+  "phrases": [
+    "same bulb looks much stronger straight ahead once I add a reflector",
+    "measure how strong a flashlight beam is toward one direction",
+    "number for spotlight strength on stage that ignores distance",
+    "i need a headlamp that reaches far, and the total on the box does not tell me that",
+    "lighthouse seen for miles because its lens gathers a modest lamp into one beam",
+    "i twist the flashlight head narrow and the spot gets fierce, same battery, same bulb",
+    "candela beam strength one direction",
+    "grandpa says lamps were once counted in candles, what is that number"
+  ],
+  "examples": [
+    {
+      "work": "SI Brochure",
+      "kind": "standard",
+      "year": 1970,
+      "how": "Defines the candela, the base unit for this quantity."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "The brightness of lamps can be entered in candela."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physical Light Units - Unity HDRP",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Physical-Light-Units.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "google.github.io",
+      "url": "https://google.github.io/filament/main/filament.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Luminous intensity - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Luminous_intensity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

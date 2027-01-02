@@ -1,0 +1,44 @@
+{
+  "term": "Server action",
+  "aka": ["server function"],
+  "meaning": "A form or button in the browser calls a function that runs on the server, without the developer building a separate web address for it.",
+  "definition": "Async server-side function that client code calls, with the framework handling the request.",
+  "phrases": [
+    "save a form to the database without writing an API endpoint",
+    "call backend code directly from a button in React",
+    "what does 'use server' at the top of a function do?",
+    "tired of writing a route file and a fetch call for every tiny form",
+    "next.js conf slide with sql written right inside a button",
+    "i put my function in the form's action and it prints in the terminal, not in the browser",
+    "call backend function from form react",
+    "a buzzer at the counter that makes someone in the back office do the job"
+  ],
+  "examples": [
+    {
+      "work": "Next.js",
+      "kind": "software",
+      "year": null,
+      "how": "Functions marked \"use server\" can be used in forms and event handlers."
+    },
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "Documents them as Server Functions, used as actions in forms."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Server Functions, React",
+      "url": "https://react.dev/reference/rsc/server-functions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mutating Data, Next.js",
+      "url": "https://nextjs.org/docs/app/getting-started/mutating-data",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

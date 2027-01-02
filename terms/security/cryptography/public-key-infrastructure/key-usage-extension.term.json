@@ -1,0 +1,44 @@
+{
+  "term": "Key usage extension",
+  "aka": ["Key usage"],
+  "meaning": "A field inside a digital ID card that says what its key may be used for, such as sealing documents but not issuing other cards.",
+  "definition": "X.509 certificate extension restricting which operations, such as signing, the public key may perform.",
+  "phrases": [
+    "certificate is rejected because its key is not allowed to sign",
+    "restrict a certificate so it cannot issue other certificates",
+    "what does digitalSignature, keyCertSign mean in the certificate details",
+    "openssl complains about the purpose of my certificate though dates and name are fine",
+    "driving licence lists which vehicles i may drive, same thing inside a website id",
+    "windows certificate window has a line with a yellow triangle and a0 in brackets",
+    "certificate allowed purposes field bits",
+    "employee badge says may open doors but may not print new badges"
+  ],
+  "examples": [
+    {
+      "work": "RFC 5280",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Defines this field and its permitted values for internet certificates."
+    },
+    {
+      "work": "Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "Its certificate viewer lists the permitted uses of a key."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 5280: Internet X.509 Public Key Infrastructure Certificate and CRL Profile",
+      "url": "https://www.rfc-editor.org/rfc/rfc5280",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "spiffe.io",
+      "url": "https://spiffe.io/docs/latest/spiffe-specs/x509-svid/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

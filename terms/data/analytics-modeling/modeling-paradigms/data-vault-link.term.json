@@ -1,0 +1,38 @@
+{
+  "term": "Data Vault link",
+  "aka": ["Link table", "Link"],
+  "meaning": "In a warehouse split into keys, relationships and details, I need the table that only says which customer, product and shop belong together.",
+  "definition": "Data Vault table recording a relationship between hub business keys, without descriptive attributes.",
+  "phrases": [
+    "table holding nothing but which customer key goes with which product key",
+    "store relationships apart from descriptions, so many-to-many always works",
+    "where the connection between an account and its owner is recorded",
+    "an account can have three owners and an owner five accounts, where to put that",
+    "the wedding register just says who belongs to whom, no life stories, for ids",
+    "the table has two id columns and a load time, no names, nothing else",
+    "who belongs to whom, ids only",
+    "the strings between the pins on the detective's board, without the photos"
+  ],
+  "examples": [
+    {
+      "work": "Building a Scalable Data Warehouse with Data Vault 2.0",
+      "kind": "book",
+      "year": 2015,
+      "how": "Explains links as one of the three basic table types."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bridge tables – AutomateDV documentation",
+      "url": "https://automate-dv.readthedocs.io/en/latest/tutorial/tut_bridges/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data vault modeling - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Data_vault_modeling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

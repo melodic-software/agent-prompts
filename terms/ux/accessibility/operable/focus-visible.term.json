@@ -1,0 +1,38 @@
+{
+  "term": "Focus visible",
+  "aka": [],
+  "meaning": "The basic rule that anyone moving through a page by keyboard must be able to see which item they are on, whatever the mark looks like.",
+  "definition": "WCAG criterion requiring a mode of operation in which the keyboard focus indicator is visible.",
+  "phrases": [
+    "designer removed the outlines and now I cannot see where I am",
+    "which rule says keyboard users must see their current position",
+    "website shows nothing when I press Tab",
+    "our shop failed a check because nothing marks where a mouse-free visitor is",
+    "netflix on my tv frames the chosen film, must a website do that too",
+    "i hit tab a few times and nothing on the page lights up",
+    "rule: mark selected link without mouse",
+    "i'm a lawyer, must a site point out your spot when you have no mouse"
+  ],
+  "examples": [
+    {
+      "work": "WCAG 2.0",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Requires a visible keyboard focus indicator at level AA."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.4.7: Focus Visible (W3C)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Button, GitLab Pajamas Design System",
+      "url": "https://design.gitlab.com/components/button/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

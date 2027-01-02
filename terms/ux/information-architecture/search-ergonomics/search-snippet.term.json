@@ -1,0 +1,50 @@
+{
+  "term": "Search snippet",
+  "aka": ["Snippet", "Result snippet"],
+  "meaning": "The short bit of text under each title in a list of results, showing what the page says about your words before you open it.",
+  "definition": "Excerpt or summary shown with a search result, often highlighting query terms.",
+  "phrases": [
+    "two lines of gray text under the blue link on Google",
+    "show why each result matched what the person typed",
+    "the results list shows only titles and I cannot tell them apart",
+    "people skip our page on google because the few lines under the title are useless",
+    "duckduckgo shows a sentence or two from the page below each title",
+    "i read the little text below the blue line before i click",
+    "short preview text below result title",
+    "like the blurb on the back of a book, but for each search hit"
+  ],
+  "examples": [
+    {
+      "work": "Google Search",
+      "kind": "website",
+      "year": null,
+      "how": "Most results show a few lines of text from the page."
+    },
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "The search results page shows excerpts with the matching words in bold."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Control your snippets in search results",
+      "url": "https://developers.google.com/search/docs/appearance/snippet",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Large-Scale Validation and Analysis of Interleaved Search Evaluation",
+      "url": "https://www.cs.cornell.edu/people/tj/publications/chapelle_etal_12a.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

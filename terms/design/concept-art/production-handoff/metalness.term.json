@@ -1,0 +1,56 @@
+{
+  "term": "Metalness",
+  "aka": ["metallic"],
+  "meaning": "A setting from zero to one that says whether a surface should shine like bare steel or gold, or like paint, wood or plastic.",
+  "definition": "Material parameter from dielectric (0) to conductor (1) that sets how base color is used.",
+  "phrases": [
+    "slider that turns gray plastic into steel",
+    "my gold ring looks like yellow plastic",
+    "should rust and painted steel be set to zero or one",
+    "my spoon stays gray like putty although very smooth, what slider is missing",
+    "slider right under the color in blender, drag it and the cup becomes steel",
+    "dragged it all the way right and the blue plastic became a christmas ball",
+    "iron or not iron slider",
+    "make my robot real clanky stuff instead of toy stuff, which knob"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its main material has a slider for it."
+    },
+    {
+      "work": "three.js",
+      "kind": "software",
+      "year": null,
+      "how": "Its standard material has a number for it."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Its standard material has an input for it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity HDRP: StackLit master stack",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/master-stack-stacklit.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: PBR Theory",
+      "url": "https://learnopengl.com/PBR/Theory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marmoset: Physically Based Rendering, and You Can Too",
+      "url": "https://marmoset.co/posts/physically-based-rendering-and-you-can-too/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "ISO 4217 currency code",
+  "aka": ["ISO 4217", "ISO currency code"],
+  "meaning": "The three capital letters for a kind of money, such as USD, EUR or JPY, which tell all the different dollars apart.",
+  "definition": "Three-letter currency code, such as USD or JPY, standardized by ISO with a matching numeric code.",
+  "phrases": [
+    "does $ mean American or Canadian dollars here",
+    "store which money a price is in, without the sign",
+    "three letters such as CHF or JPY on an exchange rate board",
+    "the invoice says 100 dollars and the customer in sydney paid the wrong kind",
+    "the xe converter calls swiss francs CHF, where do those letters come from",
+    "my plane ticket says NOK 1200 and i don't know what money that is",
+    "three-letter money abbreviation list",
+    "i collect coins, do all the world's moneys have nicknames with three letters"
+  ],
+  "examples": [
+    {
+      "work": "ISO 4217",
+      "kind": "standard",
+      "year": 1978,
+      "how": "The standard that defines the codes."
+    },
+    {
+      "work": "XE Currency Converter",
+      "kind": "website",
+      "year": null,
+      "how": "Lists currencies by their three-letter codes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "UTS #35 Part 3: Numbers",
+      "url": "https://www.unicode.org/reports/tr35/tr35-numbers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ISO 4217",
+      "url": "https://en.wikipedia.org/wiki/ISO_4217",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intl.NumberFormat() constructor (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat/NumberFormat",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

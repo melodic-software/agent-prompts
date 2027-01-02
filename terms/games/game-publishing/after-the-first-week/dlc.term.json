@@ -1,0 +1,50 @@
+{
+  "term": "DLC",
+  "aka": ["downloadable content", "add-on content"],
+  "meaning": "Extra characters, levels or costumes that you get separately for a game you already own, after or beside the main purchase.",
+  "definition": "Additional game content distributed online separately from the base game, free or paid.",
+  "phrases": [
+    "extra levels you pay for after buying the game",
+    "want to sell new outfits and missions for our finished game",
+    "paid horse armor in Oblivion",
+    "finished the story and want a bit more, is there anything extra to buy",
+    "the cuphead island with the chef that i bought years after the game",
+    "store page lists small extras under my game, each with its own price",
+    "buy additional characters for owned game",
+    "my son has the game but says he must buy another piece of it"
+  ],
+  "examples": [
+    {
+      "work": "Elden Ring: Shadow of the Erdtree",
+      "kind": "game",
+      "year": 2024,
+      "how": "Adds a new land to a game that players already own."
+    },
+    {
+      "work": "Mario Kart 8 Deluxe",
+      "kind": "game",
+      "year": 2017,
+      "how": "Sold extra race tracks in several waves."
+    },
+    {
+      "work": "The Elder Scrolls IV: Oblivion",
+      "kind": "game",
+      "year": 2006,
+      "how": "Sold armor for the player's horse as a small extra."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Downloadable Content (Steamworks Documentation)",
+      "url": "https://partner.steamgames.com/doc/store/application/dlc",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Downloadable content",
+      "url": "https://en.wikipedia.org/wiki/Downloadable_content",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Client-side storage",
+  "aka": ["Browser storage"],
+  "meaning": "A website remembers my settings, drafts or files on my own device, even after I close the window, without an account or a server.",
+  "definition": "Any browser mechanism by which a website persists data on the user's device.",
+  "phrases": [
+    "where does a website save my draft without an account",
+    "keep the user's settings on their own device",
+    "clearing site data deleted my progress in a web game",
+    "i do not want to run a database just for a visitor's notes",
+    "excalidraw still has my sketch after i close the browser, without signing up",
+    "i came back the next day and the site still had what i typed",
+    "ways to save data in browser",
+    "does a website have its own drawer in my computer for its things"
+  ],
+  "examples": [
+    {
+      "work": "Excalidraw",
+      "kind": "website",
+      "year": null,
+      "how": "Keeps an unfinished drawing in the browser without an account."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Client-side storage - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Client-side_storage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Client-side storage",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Client-side_storage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

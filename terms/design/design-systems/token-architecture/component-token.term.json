@@ -1,0 +1,50 @@
+{
+  "term": "Component token",
+  "aka": ["component-specific token"],
+  "meaning": "A named value that belongs to one kind of interface part only, such as the background color of buttons, so I can change it without touching anything else.",
+  "definition": "Design token scoped to one UI component, usually aliasing a semantic token or primitive token.",
+  "phrases": [
+    "change the corner roundness of all buttons but leave cards and fields alone",
+    "name for a stored color that only the button uses",
+    "when I change our main action color, I want cards to keep theirs",
+    "i want paler input fields without changing everything else that uses that gray",
+    "material design's long names like filled-button-container-color",
+    "in the file it says button-background, and that points to the brand blue",
+    "css variable only for button background",
+    "like one light switch just for the kitchen, but for the color of our menus"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Spectrum",
+      "kind": "website",
+      "year": null,
+      "how": "Its token documentation separates global, alias and component-specific tokens."
+    },
+    {
+      "work": "Material Design",
+      "kind": "website",
+      "year": null,
+      "how": "Each component has its own tokens that point to system tokens."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Design tokens - Adobe Spectrum",
+      "url": "https://spectrum.adobe.com/page/design-tokens/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Table, Ant Design",
+      "url": "https://ant.design/components/table/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Token-Based UI Architecture",
+      "url": "https://martinfowler.com/articles/design-token-based-ui-architecture.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Monorepo",
+  "aka": ["monolithic repository"],
+  "meaning": "A company keeps the code of all its apps and shared parts together in one big version-controlled project, so one change can update everything at once.",
+  "definition": "Single version control repository holding many projects, which may be built and released separately.",
+  "phrases": [
+    "All our apps and shared code live in one giant git project",
+    "Change a shared part and every app that uses it in a single commit",
+    "How Google keeps most of its code in one place",
+    "sick of syncing library versions across thirty git projects, can everything sit together",
+    "babel on github has all its npm packages in one packages folder",
+    "cloned the company code and got the website, the phone app and the server all together",
+    "one git repository, many projects",
+    "the whole firm's code in one huge cupboard instead of a drawer per team"
+  ],
+  "examples": [
+    {
+      "work": "Why Google Stores Billions of Lines of Code in a Single Repository",
+      "kind": "paper",
+      "year": 2016,
+      "how": "Describes the reasons and the tools behind Google's shared repository."
+    },
+    {
+      "work": "Babel",
+      "kind": "software",
+      "year": null,
+      "how": "Its many packages are developed in one repository."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lexicon",
+      "url": "https://yarnpkg.com/advanced/lexicon",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monorepo",
+      "url": "https://en.wikipedia.org/wiki/Monorepo",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "monorepo.tools",
+      "url": "https://monorepo.tools/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

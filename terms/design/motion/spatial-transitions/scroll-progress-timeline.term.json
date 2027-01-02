@@ -1,0 +1,31 @@
+{
+  "term": "Scroll progress timeline",
+  "aka": ["ScrollTimeline", "scroll()"],
+  "meaning": "An animation follows how far I am through the whole page or box: nothing at the top, finished at the bottom, like a thin bar that fills while I read.",
+  "definition": "Scroll-driven animation timeline that maps a scroll container's scroll progress from start to end.",
+  "phrases": [
+    "bar at the top fills as I read down the article",
+    "link an animation to how far the whole page has moved",
+    "news article with a line showing how much is left to read",
+    "readers quit my long guide because they can't tell how far along they are",
+    "kindle shows 40 percent read, i want such a strip on my blog",
+    "thin colored stripe on top gets longer the further down i go",
+    "reading bar css without script",
+    "thermometer on my article that hits the top exactly at the last line"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Scroll-driven Animations, W3C",
+      "url": "https://www.w3.org/TR/scroll-animations-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ScrollTimeline, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/ScrollTimeline",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

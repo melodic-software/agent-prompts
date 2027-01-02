@@ -1,0 +1,44 @@
+{
+  "term": "Snapshot-at-the-beginning marking",
+  "aka": ["SATB", "snapshot-at-the-beginning"],
+  "meaning": "Cleanup running alongside the program keeps everything that was in use when it started, even if the program drops some of it meanwhile.",
+  "definition": "Concurrent marking that treats everything reachable when marking started as live for that cycle.",
+  "phrases": [
+    "cleanup runs while the program changes links, how is nothing lost",
+    "record the old link before it gets overwritten during cleanup",
+    "why does Java keep objects that died while cleanup was running",
+    "my collector works beside the program and must not miss links that get overwritten",
+    "java's g1 goes by a photo of memory taken when it started looking",
+    "i overwrite a link while cleanup runs and the old target is still looked at",
+    "keep everything alive at cycle start",
+    "counting guests from the group photo at the door, even if some have left since"
+  ],
+  "examples": [
+    {
+      "work": "Real-Time Garbage Collection on General-Purpose Machines",
+      "kind": "paper",
+      "year": 1990,
+      "how": "Taiichi Yuasa's collector records references before they are overwritten."
+    },
+    {
+      "work": "Java HotSpot VM",
+      "kind": "software",
+      "year": null,
+      "how": "The G1 collector marks live objects this way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Garbage-First (G1) Garbage Collector (Oracle)",
+      "url": "https://docs.oracle.com/en/java/javase/21/gctuning/garbage-first-g1-garbage-collector1.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: Glossary S",
+      "url": "https://www.memorymanagement.org/glossary/s.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

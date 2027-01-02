@@ -1,0 +1,62 @@
+{
+  "term": "Painterly",
+  "aka": ["painterly style"],
+  "meaning": "It looks made with a brush: visible strokes and patches of tone, soft edges that melt together, instead of crisp drawn contours.",
+  "definition": "Quality of forming images from visible brushwork and tonal masses rather than precise contour.",
+  "phrases": [
+    "game that looks like a moving oil painting",
+    "make my 3D scene look as if made with brush strokes",
+    "animated film where every frame looks painted in oils",
+    "my digital pictures look too clean and hard, i want them to look brushed",
+    "arcane, the league of legends series, where faces look daubed on by hand",
+    "up close it's only smears, from far away it's a face",
+    "visible brush strokes soft edges look",
+    "i ice cakes, and this picture looks like it was spread with a knife"
+  ],
+  "examples": [
+    {
+      "work": "Arcane",
+      "kind": "series",
+      "year": 2021,
+      "how": "Animated 3D characters carry painted-looking surfaces and brushwork."
+    },
+    {
+      "work": "Disco Elysium",
+      "kind": "game",
+      "year": 2019,
+      "how": "Portraits and city scenes resemble loose oil paintings."
+    },
+    {
+      "work": "Loving Vincent",
+      "kind": "film",
+      "year": 2017,
+      "how": "Its frames were painted in oils in van Gogh's manner."
+    },
+    {
+      "work": "The Starry Night",
+      "kind": "artwork",
+      "year": 1889,
+      "how": "Van Gogh's swirling strokes remain plainly visible."
+    }
+  ],
+  "sources": [
+    {
+      "title": "mitchell team fortress",
+      "url": "https://www.cs.princeton.edu/courses/archive/fall07/cos597B/papers/mitchell-team-fortress.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Painterliness",
+      "url": "https://en.wikipedia.org/wiki/Painterly",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Illustrative Rendering in Team Fortress 2",
+      "url": "https://steamcdn-a.akamaihd.net/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "term": "Sound propagation",
+  "aka": ["acoustic propagation"],
+  "meaning": "How a noise travels from where it is made to your ears: through the air, around corners, off walls and through doors, changing on the way.",
+  "definition": "Travel of sound from source to listener, including reflection, diffraction and transmission, or its simulation.",
+  "phrases": [
+    "how does a noise travel through a building to reach me",
+    "noises in the level should find their way through hallways and doors",
+    "guards hear my steps on metal floors from another room",
+    "a dropped vase should alert guards depending on the way the noise takes",
+    "thief the dark project, guards heard me from several halls away",
+    "friend shouts in the cellar and it comes up the stairs and round the corner to my bed",
+    "way noise takes to ear",
+    "how is a shout delivered from one end of the house to the other, asks the mailman"
+  ],
+  "examples": [
+    {
+      "work": "Gears of War 4",
+      "kind": "game",
+      "year": 2016,
+      "how": "Its sounds use wave simulation of the level computed in advance."
+    },
+    {
+      "work": "Thief: The Dark Project",
+      "kind": "game",
+      "year": 1998,
+      "how": "Noise spreads through rooms, and both you and the guards hear it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "valvesoftware.github.io",
+      "url": "https://valvesoftware.github.io/steam-audio/doc/unity/guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Meta XR Audio SDK: Acoustic Ray Tracing overview",
+      "url": "https://developers.meta.com/horizon/documentation/unity/meta-xr-acoustic-ray-tracing-unity-overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

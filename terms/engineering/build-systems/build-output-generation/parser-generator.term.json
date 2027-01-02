@@ -1,0 +1,56 @@
+{
+  "term": "Parser generator",
+  "aka": [],
+  "meaning": "You write down the grammar rules of a language, and a tool produces the finished program code that reads text in that language.",
+  "definition": "Tool generating parser source code from a formal grammar.",
+  "phrases": [
+    "do I have to write the code that reads my language by hand",
+    "turn a list of grammar rules into working reading code",
+    "compiler course project with a grammar file that becomes C code",
+    "i have the grammar on paper and don't want to type the reader by hand",
+    "yacc, bison and antlr all do that job",
+    "i write expr: expr '+' expr in a file and get a big c file out",
+    "grammar in, reader code out",
+    "a machine that builds machines that understand sentences"
+  ],
+  "examples": [
+    {
+      "work": "ANTLR",
+      "kind": "software",
+      "year": null,
+      "how": "Generates parsers in several programming languages from one grammar."
+    },
+    {
+      "work": "GNU Bison",
+      "kind": "software",
+      "year": null,
+      "how": "Generates parsers from a grammar file, in the tradition of Yacc."
+    },
+    {
+      "work": "Tree-sitter",
+      "kind": "software",
+      "year": null,
+      "how": "Generates parsers that code editors use for highlighting."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compiler-compiler (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Parser_generator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compiling Expressions",
+      "url": "https://craftinginterpreters.com/compiling-expressions.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

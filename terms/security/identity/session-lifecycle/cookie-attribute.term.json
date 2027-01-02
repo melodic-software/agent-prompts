@@ -1,0 +1,44 @@
+{
+  "term": "Cookie attribute",
+  "aka": ["Cookie flag"],
+  "meaning": "When a website stores a small note in my browser, extra settings on it say when it expires, where it is sent and who may read it.",
+  "definition": "Cookie setting controlling the browser's expiry, scope and security handling of the cookie.",
+  "phrases": [
+    "settings that say how long the browser keeps a site's small note",
+    "limit which pages get the login note stored in the browser",
+    "column names beside each stored site note in browser developer tools",
+    "my login cookie goes to the wrong subdomain, where do i set that",
+    "chrome started complaining about samesite, what are all those extra words after the cookie value",
+    "i see name=value and then a bunch of words with semicolons, what do they do",
+    "cookie options expiry domain path",
+    "label on the cookie jar with the best before date and who may have one"
+  ],
+  "examples": [
+    {
+      "work": "HTTP State Management Mechanism (RFC 6265)",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Defines the attributes and how browsers treat them."
+    },
+    {
+      "work": "Chrome DevTools",
+      "kind": "software",
+      "year": null,
+      "how": "Shows the attributes of each stored cookie in a table."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HTTP cookie",
+      "url": "https://en.wikipedia.org/wiki/HTTP_cookie",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Set-Cookie header (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

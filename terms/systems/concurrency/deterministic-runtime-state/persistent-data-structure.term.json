@@ -1,0 +1,50 @@
+{
+  "term": "Persistent data structure",
+  "aka": [],
+  "meaning": "Every change to a collection gives you a new version while all the old versions stay intact and usable, without copying everything.",
+  "definition": "Data structure that preserves its previous versions when modified.",
+  "phrases": [
+    "keep every earlier version of my list after each change",
+    "undo history without saving a full copy each time",
+    "how does Clojure change a map without altering the old one",
+    "players should rewind the match, but storing the whole board every turn is too big",
+    "git keeps each old version and shares the files that did not change",
+    "i added an item and got a new list, and the old one still has three things",
+    "old versions survive, unchanged parts shared",
+    "i am a printer: keep each edition of the book but only reprint the page that changed"
+  ],
+  "examples": [
+    {
+      "work": "Purely Functional Data Structures",
+      "kind": "book",
+      "year": 1998,
+      "how": "Okasaki's textbook on designing such structures."
+    },
+    {
+      "work": "Making Data Structures Persistent",
+      "kind": "paper",
+      "year": 1986,
+      "how": "Driscoll and colleagues give general methods for making structures persistent."
+    },
+    {
+      "work": "Clojure",
+      "kind": "software",
+      "year": null,
+      "how": "Its standard lists, vectors and maps are persistent."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Persistent data structure - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Persistent_data_structure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/command.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

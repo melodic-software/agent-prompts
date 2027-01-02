@@ -1,0 +1,44 @@
+{
+  "term": "Tickless kernel",
+  "aka": ["NO_HZ"],
+  "meaning": "The operating system's core stops its regular heartbeat interruption on processors that are idle or busy with a single job, to save power or avoid tiny delays.",
+  "definition": "Kernel that stops the periodic timer tick on processors that do not need it.",
+  "phrases": [
+    "processor wakes hundreds of times a second although nothing is running",
+    "stop the regular timer from interrupting my one critical program",
+    "laptop battery drains while idle because of constant timer wakeups",
+    "my trading program gets tiny hiccups every millisecond even on a core of its own",
+    "powertop used to show hundreds of wakeups per second, newer linux got rid of them",
+    "i watch the timer count in /proc/interrupts and on one core it stands still",
+    "no periodic timer on idle cores",
+    "night nurse stops looking into every room each minute once all patients are asleep"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Can stop the regular timer interruption on idle processors."
+    },
+    {
+      "work": "macOS",
+      "kind": "software",
+      "year": null,
+      "how": "Its kernel sets timers on demand rather than at a fixed rate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NO_HZ: Reducing Scheduling-Clock Ticks (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/timers/no_hz.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tickless kernel (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tickless_kernel",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Intersection over union",
+  "aka": ["IoU", "Jaccard index"],
+  "meaning": "I want one number for how well two outlines or boxes match: the area they share, divided by the total area they cover together.",
+  "definition": "Overlap metric for two regions or sets: intersection size divided by union size.",
+  "phrases": [
+    "score how well the computer's box fits the real object",
+    "shared area divided by total area of two shapes",
+    "how do contests decide whether a detected car counts as found",
+    "the box my program drew is a bit too big, how badly does it miss",
+    "pascal voc contest counted a find only if this was above one half",
+    "i color the common part of two rectangles and divide it by everything colored",
+    "overlap score for two boxes",
+    "two cookie cutters pressed into the same dough, how well do the shapes agree"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft COCO: Common Objects in Context",
+      "kind": "paper",
+      "year": 2014,
+      "how": "Results on this image collection are scored by overlap."
+    },
+    {
+      "work": "The PASCAL Visual Object Classes (VOC) Challenge",
+      "kind": "paper",
+      "year": 2010,
+      "how": "A detection counts only if its box overlaps the true box enough."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2209.08199",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Jaccard index",
+      "url": "https://en.wikipedia.org/wiki/Jaccard_index",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

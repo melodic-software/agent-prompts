@@ -1,0 +1,44 @@
+{
+  "term": "Information foraging theory",
+  "aka": ["Information foraging"],
+  "meaning": "People hunt for facts online like animals hunt for food: they follow promising hints, stay while a site pays off and leave when it stops.",
+  "definition": "Theory that information seekers, like foraging animals, maximize information gained per unit cost.",
+  "phrases": [
+    "why do visitors leave my site after a few seconds",
+    "want to predict which links people will follow when looking for answers",
+    "I jump between search results until one smells right",
+    "our links are worded so vaguely that readers give up before they reach the answer",
+    "falling down a wikipedia hole, always clicking whatever link looks most useful next",
+    "i open a result, glance around, then go back and try another one",
+    "web users sniffing out useful pages",
+    "is looking things up on the internet like a bear searching for berries"
+  ],
+  "examples": [
+    {
+      "work": "Information Foraging",
+      "kind": "paper",
+      "year": 1999,
+      "how": "Introduced the comparison between people seeking facts and animals seeking food."
+    },
+    {
+      "work": "Google Search",
+      "kind": "website",
+      "year": null,
+      "how": "Titles and short extracts help people judge which result is worth a visit."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Information foraging",
+      "url": "https://en.wikipedia.org/wiki/Information_foraging",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Information Foraging: A Theory of How People Navigate on the Web",
+      "url": "https://www.nngroup.com/articles/information-foraging/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

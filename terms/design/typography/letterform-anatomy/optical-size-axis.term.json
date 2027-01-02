@@ -1,0 +1,44 @@
+{
+  "term": "Optical size axis",
+  "aka": ["opsz axis", "opsz"],
+  "meaning": "A built-in slider in one adjustable font file that smoothly changes the drawing from sturdy for small print to delicate for headlines.",
+  "definition": "Registered variable font axis, tagged opsz, adapting glyph design to text size.",
+  "phrases": [
+    "one font file that adapts its shapes to small and large text",
+    "headline got thinner strokes automatically when I made it bigger",
+    "font setting in CSS that matches letter detail to text size",
+    "don't want separate files for captions and titles, can the font tune its own detail",
+    "google fonts link has 9..40 in it besides the thickness numbers, what's that range for",
+    "i drag a control that counts in points and the hairlines get finer",
+    "adjustable font automatic detail by size",
+    "letters that put on sturdy boots when small and slippers when big, all one file"
+  ],
+  "examples": [
+    {
+      "work": "Roboto Flex",
+      "kind": "software",
+      "year": null,
+      "how": "This variable font includes the axis among many others."
+    },
+    {
+      "work": "Segoe UI Variable",
+      "kind": "software",
+      "year": null,
+      "how": "The Windows interface font adapts its shapes to text size."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Fonts Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design-variation axis tag: 'opsz' (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/dvaraxistag_opsz",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

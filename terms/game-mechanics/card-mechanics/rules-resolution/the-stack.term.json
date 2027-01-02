@@ -1,0 +1,51 @@
+{
+  "term": "The stack",
+  "aka": ["Chain"],
+  "meaning": "When someone plays a card, others can answer it before it takes effect, and the last answer happens first, working back to the original card.",
+  "definition": "Card zone where spells and abilities await resolution, last in, first out, allowing responses.",
+  "phrases": [
+    "the last card played takes effect first, why",
+    "want players to answer a card before it happens",
+    "arguing in Magic about which spell happens first",
+    "i answered her spell and she answered mine, now which one do we carry out first",
+    "legends of runeterra spells lined up in the middle and the newest goes first",
+    "we pile our spells on top of each other and then take them off from above",
+    "spells happen in reverse order",
+    "canteen worker knows it from plates, last one on is first one off, why with spells too"
+  ],
+  "examples": [
+    {
+      "work": "Legends of Runeterra",
+      "kind": "game",
+      "year": 2020,
+      "how": "Spells wait in a visible row and resolve in reverse order."
+    },
+    {
+      "work": "Yu-Gi-Oh! Trading Card Game",
+      "kind": "game",
+      "year": 1999,
+      "how": "Card effects answer each other and resolve backward."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Spells and abilities wait for responses before they resolve."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magic: The Gathering rules",
+      "url": "https://en.wikipedia.org/wiki/Magic:_The_Gathering_rules",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Stack",
+      "url": "https://mtg.wiki/page/Stack",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

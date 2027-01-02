@@ -1,0 +1,56 @@
+{
+  "term": "Copy-on-write",
+  "aka": ["COW"],
+  "meaning": "Two owners share one set of data as long as both only read; a private duplicate is made only at the moment when one of them changes something.",
+  "definition": "Resource sharing in which data stays shared until one owner writes, and only then is copied.",
+  "phrases": [
+    "duplicating something huge is instant and takes almost no extra space",
+    "share data until somebody changes it, then give them their own version",
+    "new process starts at once although its parent uses gigabytes",
+    "want to hand out the same big list to many parts without duplicating each time",
+    "swift arrays do this, assigning is free until you change one",
+    "i duplicated a 50 gb folder on my mac in a second and free space stayed",
+    "lazy duplicate only when modified",
+    "two flatmates share one cookbook, and only whoever wants to scribble in it photocopies the page"
+  ],
+  "examples": [
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "Containers share image layers and copy a file when changing it"
+    },
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "A forked process shares its parent's memory pages until one writes"
+    },
+    {
+      "work": "Redis",
+      "kind": "software",
+      "year": null,
+      "how": "Forks itself to save a snapshot while the original keeps serving"
+    },
+    {
+      "work": "Swift",
+      "kind": "software",
+      "year": null,
+      "how": "Its standard arrays and dictionaries share storage until one copy changes"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Copy-on-write",
+      "url": "https://en.wikipedia.org/wiki/Copy-on-write",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "fork(2)",
+      "url": "https://man7.org/linux/man-pages/man2/fork.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Ontology",
+  "aka": [],
+  "meaning": "I want to write down which kinds of things exist in our subject, what properties they have and how they relate, so that people and computers mean the same.",
+  "definition": "Formal, shared specification of a domain's concepts, properties and relationships, readable by machines.",
+  "phrases": [
+    "describe formally what things exist in our subject and how they relate",
+    "teach a computer that a composer is a person who creates works",
+    "hospitals need one shared model of diseases, organs and treatments",
+    "three departments mean different things by customer, and our software mixes them up",
+    "that stanford program protégé, where i enter classes, properties and how they connect",
+    "i draw that a dog is an animal and has an owner, so the computer knows",
+    "formal model of concepts and relations",
+    "i studied philosophy, what do computer people mean by describing what exists"
+  ],
+  "examples": [
+    {
+      "work": "Web Ontology Language",
+      "kind": "standard",
+      "year": 2004,
+      "how": "The W3C language for writing such descriptions."
+    },
+    {
+      "work": "Gene Ontology",
+      "kind": "website",
+      "year": null,
+      "how": "Describes the functions of genes in concepts shared by biologists."
+    },
+    {
+      "work": "Protégé",
+      "kind": "software",
+      "year": null,
+      "how": "A free editor from Stanford for building such models."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.2",
+      "url": "https://www.w3.org/TR/wai-aria-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ontology (information science) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ontology_(information_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Taxonomy 101: Definition, Best Practices, and How It Complements Other IA Work",
+      "url": "https://www.nngroup.com/articles/taxonomy-101/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

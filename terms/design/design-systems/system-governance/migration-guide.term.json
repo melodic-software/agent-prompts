@@ -1,0 +1,44 @@
+{
+  "term": "Migration guide",
+  "aka": ["upgrade guide"],
+  "meaning": "Instructions for moving from an old major release of a product to the next: what stopped working, what replaces it, and which changes to make in order.",
+  "definition": "Documentation moving users to a new version or product, detailing breaking changes and required adaptations.",
+  "phrases": [
+    "new major version broke my code, what do I have to change",
+    "steps to move our app from the old release to the next",
+    "Vue 2 project has to run on Vue 3, where do I start",
+    "update gives me 60 errors, is there a page that lists what to rename",
+    "angular has a site where you pick old and new version and get a checklist",
+    "left column old way, right column new way, and i go through one by one",
+    "upgrade instructions between major versions",
+    "moving-house checklist, but for going from version 4 to version 5 of a program"
+  ],
+  "examples": [
+    {
+      "work": "React 19 Upgrade Guide",
+      "kind": "website",
+      "year": null,
+      "how": "Explains breaking changes and the steps to adopt the release"
+    },
+    {
+      "work": "Vue 3 Migration Guide",
+      "kind": "website",
+      "year": null,
+      "how": "Lists the changes from Vue 2 and how to adapt"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vue 3 Migration Guide",
+      "url": "https://v3-migration.vuejs.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "React 19 Upgrade Guide",
+      "url": "https://react.dev/blog/2024/04/25/react-19-upgrade-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

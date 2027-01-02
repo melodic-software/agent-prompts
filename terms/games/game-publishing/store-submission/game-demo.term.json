@@ -1,0 +1,50 @@
+{
+  "term": "Game demo",
+  "aka": ["demo"],
+  "meaning": "A short, free part of a game that you can play to find out whether you like it before you buy it.",
+  "definition": "Free trial version of a game limited in content or play time.",
+  "phrases": [
+    "play the first level free before I decide to buy",
+    "let people try a bit of our game without paying",
+    "free opening part of Final Fantasy XVI",
+    "sixty euros is a lot, can i check first whether it annoys me",
+    "playstation magazine discs with the first level of several games on them",
+    "played half an hour, then a screen said buy the full version",
+    "free sample part before buying",
+    "can i taste a game like the cheese at the market before paying"
+  ],
+  "examples": [
+    {
+      "work": "Final Fantasy XVI",
+      "kind": "game",
+      "year": 2023,
+      "how": "The opening hours could be played free, and progress carried over."
+    },
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "The first episode was given away to sell the rest."
+    },
+    {
+      "work": "The Stanley Parable",
+      "kind": "game",
+      "year": 2013,
+      "how": "Its free sample is a separate joke about samples."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Demos (Steamworks Documentation)",
+      "url": "https://partner.steamgames.com/doc/store/application/demos",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game demo",
+      "url": "https://en.wikipedia.org/wiki/Game_demo",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

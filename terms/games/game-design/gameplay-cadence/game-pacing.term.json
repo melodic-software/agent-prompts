@@ -1,0 +1,57 @@
+{
+  "term": "Game pacing",
+  "aka": ["Pacing"],
+  "meaning": "How a game alternates busy and quiet stretches, so that fights, exploring and story arrive at the right moment and nothing drags or exhausts you.",
+  "definition": "Rhythm of tension, rest and variety across a level or whole game.",
+  "phrases": [
+    "one fight after another, I never get a moment to breathe",
+    "the middle of the game drags, how do I fix the rhythm",
+    "after a big battle in The Last of Us we just walk and talk",
+    "testers are exhausted halfway through because the shooting never lets up",
+    "half-life 2, after creepy ravenholm comes a drive by the sea",
+    "first bang bang, then a quiet walk, then a puzzle, then bang again",
+    "rhythm of action and rest",
+    "drummer would say the game rushes and never leaves a pause"
+  ],
+  "examples": [
+    {
+      "work": "The Last of Us",
+      "kind": "game",
+      "year": 2013,
+      "how": "Quiet walks and conversation separate tense fights."
+    },
+    {
+      "work": "Left 4 Dead",
+      "kind": "game",
+      "year": 2008,
+      "how": "A hidden director alternates zombie attacks with calm."
+    },
+    {
+      "work": "Half-Life 2",
+      "kind": "game",
+      "year": 2004,
+      "how": "Alternates shooting, driving, puzzles and quiet exploration."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Examining Game Pace: How Single-Player Levels Tick",
+      "url": "https://www.gamedeveloper.com/design/examining-game-pace-how-single-player-levels-tick",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Level Design Book: Encounter design",
+      "url": "https://book.leveldesignbook.com/process/combat/encounter",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chapter 11: Mixed-initiative content creation",
+      "url": "https://pcgbook.com/wp-content/uploads/chapter11.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

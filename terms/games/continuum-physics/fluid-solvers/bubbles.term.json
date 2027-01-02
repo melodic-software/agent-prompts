@@ -1,0 +1,44 @@
+{
+  "term": "Bubbles",
+  "aka": ["air bubbles"],
+  "meaning": "Small pockets of air that rise through churned water below the surface, for example behind a propeller or after a dive.",
+  "definition": "Gas pocket in a liquid; in effects, a whitewater particle moving below the surface.",
+  "phrases": [
+    "tiny air pockets rising after someone dives into water",
+    "show trapped air under the surface behind a ship's propeller",
+    "rising white trails around swimmers in an underwater film",
+    "diver in my animation looks dead, no air comes up from the mask",
+    "blender liquid has spray, foam and a third kind that stays under the surface",
+    "i blow through a straw into my glass and round balls wobble upward",
+    "underwater air particles rising wake",
+    "the fizzy pearls in the fish tank, how do i make them in 3d"
+  ],
+  "examples": [
+    {
+      "work": "Subnautica",
+      "kind": "game",
+      "year": 2014,
+      "how": "Bubbles rise around the diver under water."
+    },
+    {
+      "work": "Finding Nemo",
+      "kind": "film",
+      "year": 2003,
+      "how": "Bubbles rise in the ocean and in the dentist's fish tank."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Liquid Particles - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/physics/fluid/type/domain/liquid/particles.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bubble (physics) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bubble_(physics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Modulepreload",
+  "aka": ["Module preload"],
+  "meaning": "A line in the page tells the browser to fetch and prepare a code file that other code will import later, so it need not discover it step by step.",
+  "definition": "Link type that fetches a JavaScript module early and parses and compiles it before import.",
+  "phrases": [
+    "imported code files load one after another, fetch them all early",
+    "tell the browser in advance which import files it will need",
+    "build tool adds link tags for my split code files",
+    "file a imports b and b imports c, four round trips before my app starts",
+    "chrome's network tab shows my js imports as a staircase, how do i flatten it",
+    "i list my js pieces in the head so the main one finds them ready",
+    "link rel early fetch js imports",
+    "lay out all the ingredients before the cook reads the recipe, but for javascript files"
+  ],
+  "examples": [
+    {
+      "work": "SvelteKit",
+      "kind": "software",
+      "year": null,
+      "how": "Uses such links so that a page's code files load together."
+    },
+    {
+      "work": "Vite",
+      "kind": "software",
+      "year": null,
+      "how": "Adds these links for the code files that a page needs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Preload modules",
+      "url": "https://web.dev/articles/modulepreload",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "rel=\"modulepreload\" - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/rel/modulepreload",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Scene-referred",
+  "aka": ["Scene-referred color"],
+  "meaning": "Picture values that describe the light that was in front of the camera, not what a particular screen should show, so bright things can go far beyond white.",
+  "definition": "Image state whose values relate to light in the original scene, independent of any display.",
+  "phrases": [
+    "recover the sky outside the window after darkening the picture",
+    "keep the real light values instead of values made for one monitor",
+    "raw photo editor says its values describe the scene, not the screen",
+    "i want to relight my landscape later, so the file must not be squeezed for one monitor",
+    "files in ilm's exr format, what does it mean that numbers go above one",
+    "the sun is 5000 and the wall is 0.2 in this image, there is no top end",
+    "pixels describe world, not monitor",
+    "a land survey rather than a postcard of the place, but for pixels"
+  ],
+  "examples": [
+    {
+      "work": "darktable",
+      "kind": "software",
+      "year": null,
+      "how": "Processes raw photos mainly in this state before converting for display."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Academy Color Encoding System",
+      "url": "https://en.wikipedia.org/wiki/Academy_Color_Encoding_System",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OCIO, Display Transforms and Misconceptions",
+      "url": "https://chrisbrejon.com/articles/ocio-display-transforms-and-misconceptions/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "INT8",
+  "aka": ["8-bit integer"],
+  "meaning": "Model values are rounded to one of 256 evenly spaced whole-number steps, one byte each, which halves the memory and runs quickly even on ordinary processors and phones.",
+  "definition": "Eight-bit integer number format, with 256 levels mapped to real values by a scale factor.",
+  "phrases": [
+    "round model values to 256 even steps to run faster",
+    "one byte per value with whole numbers only",
+    "make a model run on a phone without decimal numbers",
+    "my image recognizer is too slow on a raspberry pi without a graphics card",
+    "google's coral usb stick only accepts models converted to this",
+    "all the decimals turned into whole numbers between -128 and 127",
+    "one-byte whole number model",
+    "a staircase with 256 equally high steps instead of a ramp"
+  ],
+  "examples": [
+    {
+      "work": "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Runs very large language models with 8-bit matrix multiplication"
+    },
+    {
+      "work": "TensorFlow Lite",
+      "kind": "software",
+      "year": null,
+      "how": "Runs models in this format on phones and small devices"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hugging Face: Quantization concepts",
+      "url": "https://huggingface.co/docs/transformers/quantization/concept_guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2312.05693",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

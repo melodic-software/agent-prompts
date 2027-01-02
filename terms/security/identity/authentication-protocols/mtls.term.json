@@ -1,0 +1,50 @@
+{
+  "term": "mTLS",
+  "aka": ["Mutual TLS", "mutual TLS authentication"],
+  "meaning": "When two programs connect over a protected line, each must show the other its digital ID first, not just the server to the visitor.",
+  "definition": "TLS in which both client and server authenticate with certificates.",
+  "phrases": [
+    "both the server and the client have to prove who they are",
+    "make my services refuse any caller without its own valid digital ID",
+    "company API rejects my connection because I did not send a client certificate",
+    "only our own apps may call the payment service, a password alone is not enough",
+    "istio puts something between all my pods so both ends check each other",
+    "browser pops up a window asking me to pick a certificate before the page loads",
+    "both sides show certificates connection",
+    "the doorman shows me his badge and i must show him mine before we talk"
+  ],
+  "examples": [
+    {
+      "work": "Cloudflare Access",
+      "kind": "software",
+      "year": null,
+      "how": "Can require a client certificate before a device reaches an application."
+    },
+    {
+      "work": "Istio",
+      "kind": "software",
+      "year": null,
+      "how": "Gives services certificates and secures the traffic between them on both sides."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8705: OAuth 2.0 Mutual-TLS Client Authentication",
+      "url": "https://www.rfc-editor.org/rfc/rfc8705.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic Admission Control",
+      "url": "https://kubernetes.io/docs/reference/access-authn-authz/extensible-admission-controllers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mutual authentication, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mutual_authentication",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

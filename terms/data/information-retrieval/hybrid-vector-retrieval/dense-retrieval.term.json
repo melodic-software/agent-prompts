@@ -1,0 +1,38 @@
+{
+  "term": "Dense retrieval",
+  "aka": [],
+  "meaning": "Searching by comparing learned number lists for the question and every text, so a fitting text is found even if it shares no words with the question.",
+  "definition": "Retrieval that ranks documents by the nearness of their dense embeddings to the query's dense embedding.",
+  "phrases": [
+    "find answers that use completely different words than my question",
+    "search compares lists of numbers from an AI model, not words",
+    "help center search finds reset password when I type cannot log in",
+    "people ask about a broken screen and our page says display damage, so they miss it",
+    "that facebook paper where wikipedia passages are found by vectors, not by keywords",
+    "i asked in my own words and it found a text with none of them",
+    "search by meaning using vectors only",
+    "like a good librarian who gets what i mean though i say it all wrong"
+  ],
+  "examples": [
+    {
+      "work": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "kind": "paper",
+      "year": 2020,
+      "how": "Shows learned vectors beating keyword search at finding answer passages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Retrieve and re-rank, Sentence Transformers documentation",
+      "url": "https://www.sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dense Text Retrieval based on Pretrained Language Models: A Survey",
+      "url": "https://arxiv.org/abs/2211.14876",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

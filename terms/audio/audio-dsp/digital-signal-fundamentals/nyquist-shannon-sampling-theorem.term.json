@@ -1,0 +1,44 @@
+{
+  "term": "Nyquist-Shannon sampling theorem",
+  "aka": ["sampling theorem", "Nyquist theorem", "Shannon sampling theorem"],
+  "meaning": "The proof that separate measurements can capture a smooth sound completely, as long as you measure more than twice as often as its fastest vibration.",
+  "definition": "Theorem that a band-limited signal is exactly reconstructible if sampled above twice its highest frequency.",
+  "phrases": [
+    "how can separate dots bring back a smooth sound wave exactly",
+    "how many measurements per second do I need to record a sound perfectly",
+    "why were 44,100 measurements per second chosen for music discs",
+    "a friend says digital is a staircase and only vinyl is smooth, prove him wrong",
+    "monty's xiph video shows digital sound has no stair steps, which law is behind it",
+    "teacher put dots on a wave and said only one curve can fit them",
+    "measure twice per wiggle rule",
+    "how often must i look at something swinging to know exactly how it swings"
+  ],
+  "examples": [
+    {
+      "work": "Communication in the Presence of Noise",
+      "kind": "paper",
+      "year": 1949,
+      "how": "Claude Shannon states and proves the theorem here."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Sampling Theory",
+      "url": "https://pbr-book.org/4ed/Sampling_and_Reconstruction/Sampling_Theory",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "heng 2026 muspercept",
+      "url": "https://www.mcgill.ca/mpcl/files/mpcl/heng_2026_muspercept.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nyquist-Shannon sampling theorem - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nyquist-Shannon_sampling_theorem",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

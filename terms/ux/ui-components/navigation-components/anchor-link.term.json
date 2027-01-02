@@ -1,0 +1,38 @@
+{
+  "term": "Anchor link",
+  "aka": ["jump link", "in-page link"],
+  "meaning": "Clicking a line in the contents at the top of a long web page takes me straight down to that part of the same page.",
+  "definition": "Link targeting a fragment within a page, usually the current one.",
+  "phrases": [
+    "click a heading in the contents and the page scrolls down to it",
+    "send someone a web address that opens at the right paragraph",
+    "clicking the contents box of a Wikipedia article moves me further down",
+    "my recipe blog needs a \"jump to recipe\" on top so people can skip my story",
+    "github headings have a little chain sign that gives the address of that exact spot",
+    "i press a line up here and whoosh, i'm at the chapter further down",
+    "same page jump to section",
+    "like an elevator in a long page, press 5 and it drops me at part 5"
+  ],
+  "examples": [
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "The contents list of an article jumps to its sections."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anchor link, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Anchor_link",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "In-Page Links, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/in-page-links/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

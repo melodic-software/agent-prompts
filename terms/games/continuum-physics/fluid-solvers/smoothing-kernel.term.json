@@ -1,0 +1,38 @@
+{
+  "term": "Smoothing kernel",
+  "aka": ["SPH kernel"],
+  "meaning": "In water made of particles, the bell-shaped formula that makes near neighbors count a lot, farther ones less, and distant ones not at all.",
+  "definition": "Weighting function of distance that blends neighboring particle values in particle methods.",
+  "phrases": [
+    "formula for how much each nearby water particle counts by distance",
+    "particle water jitters because neighbors suddenly start to count",
+    "poly6 and spiky functions in a particle water tutorial",
+    "i need a falloff curve so close drops push more than ones further out",
+    "little hill graph in sebastian lague's water video, how strongly dots affect each other",
+    "a round soft spot around each drop that fades to nothing at the rim",
+    "hill shaped weight curve between particles",
+    "like a soft brush instead of a hard one, but for counting water dots"
+  ],
+  "examples": [
+    {
+      "work": "Particle-Based Fluid Simulation for Interactive Applications",
+      "kind": "paper",
+      "year": 2003,
+      "how": "Introduced weight functions widely used for interactive particle fluids."
+    }
+  ],
+  "sources": [
+    {
+      "title": "projekter.aau.dk",
+      "url": "https://projekter.aau.dk/projekter/files/76946426/Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Fluids",
+      "url": "https://mmacklin.com/pbf_sig_preprint.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

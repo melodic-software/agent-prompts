@@ -1,0 +1,44 @@
+{
+  "term": "Zero value",
+  "aka": [],
+  "meaning": "A variable that was created without giving it any content still holds something predictable, such as 0, an empty text or \"no\", and can be used.",
+  "definition": "Default value, notably in Go, of a variable declared without an explicit initializer.",
+  "phrases": [
+    "what is in my Go variable if I never set it",
+    "want new objects to be usable without any setup call",
+    "cannot tell whether the user entered 0 or left the field out",
+    "do i have to fill every field of my struct before i use it",
+    "go's mutex and bytes.Buffer work right away without creating them first",
+    "i only wrote var count int and it printed 0",
+    "what unset variables contain go",
+    "fresh scoreboard already shows 0 to 0 though nobody touched it"
+  ],
+  "examples": [
+    {
+      "work": "Go",
+      "kind": "software",
+      "year": null,
+      "how": "Variables declared without an initial value receive one determined by their type."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Go Programming Language Specification",
+      "url": "https://go.dev/ref/spec",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Odin overview",
+      "url": "https://odin-lang.org/docs/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Uber Go Style Guide",
+      "url": "https://github.com/uber-go/guide/blob/master/style.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

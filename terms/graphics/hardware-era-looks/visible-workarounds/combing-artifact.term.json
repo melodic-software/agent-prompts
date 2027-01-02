@@ -1,0 +1,38 @@
+{
+  "term": "Combing artifact",
+  "aka": ["Combing", "Interlace combing", "Mouse teeth"],
+  "meaning": "In old video shown on a modern screen, the edges of anything that moves split into fine horizontal teeth, while still parts look normal.",
+  "definition": "Interlace artifact of toothed moving edges, where two fields captured at different moments form one frame.",
+  "phrases": [
+    "jagged horizontal lines on moving people in my old camcorder video",
+    "get rid of stripes at the edges of movement in digitized tapes",
+    "fringed edges when I pause an old television recording on my computer",
+    "had our wedding vhs converted and everyone who dances has ragged, striped arms",
+    "paused an old football dvd and the ball is sliced into thin strips",
+    "the passing car looks like torn paper, the parked ones are fine",
+    "striped edges moving objects captured tape",
+    "do i need to delace my video, waving hands look like a rake"
+  ],
+  "examples": [
+    {
+      "work": "VLC media player",
+      "kind": "software",
+      "year": null,
+      "how": "Offers deinterlacing to remove these teeth from video"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Media Queries Level 5, W3C",
+      "url": "https://www.w3.org/TR/mediaqueries-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deinterlacing",
+      "url": "https://en.wikipedia.org/wiki/Deinterlacing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

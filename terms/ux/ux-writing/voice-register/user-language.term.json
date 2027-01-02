@@ -1,0 +1,31 @@
+{
+  "term": "User language",
+  "aka": ["user vocabulary"],
+  "meaning": "The words customers themselves choose when they search, ask for help or describe a problem, used in the product instead of the company's own names.",
+  "definition": "Words and phrases users naturally use for their tasks and objects, adopted in the interface.",
+  "phrases": [
+    "name menu items the way our customers would say them",
+    "people search for a word our website never uses",
+    "support calls show customers have another name for it",
+    "visitors type cheap flights but our page says low-cost air travel solutions",
+    "nhs website says pee and poo because that is what patients type",
+    "i read the support chats and copy down how people put their problem",
+    "everyday wording of customers in menus",
+    "patients say water pills and we pharmacists say diuretics, which goes on the leaflet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Usability",
+      "url": "https://en.wikipedia.org/wiki/Usability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Match Between the System and the Real World (NN/g)",
+      "url": "https://www.nngroup.com/articles/match-system-real-world/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

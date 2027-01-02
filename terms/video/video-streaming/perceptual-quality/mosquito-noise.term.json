@@ -1,0 +1,31 @@
+{
+  "term": "Mosquito noise",
+  "aka": [],
+  "meaning": "Tiny flickering specks that swarm around sharp edges in a compressed video, such as around lettering or a person in front of a plain background.",
+  "definition": "Compression artifact of flickering specks around sharp edges.",
+  "phrases": [
+    "Flickering specks buzz around the titles in my exported video",
+    "Get rid of the shimmering dirt around edges after compressing",
+    "Cartoon on digital TV has dancing dots around the outlines",
+    "clean up the crawling specks around the logo in my compressed ad",
+    "the fuzz that saved jpegs have around letters, only here it moves",
+    "little dots swarm round the newsreader's head",
+    "flickering dots around edges, compressed video",
+    "there are gnats flying around the words on the tv"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mosquito noise (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mosquito_noise",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web video codec guide - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

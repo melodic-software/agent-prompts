@@ -1,0 +1,44 @@
+{
+  "term": "Toggle switch",
+  "aka": ["Switch", "Toggle"],
+  "meaning": "A small pill with a round knob that slides sideways and changes color, turning a setting such as Wi-Fi on or off immediately.",
+  "definition": "On/off control with a sliding thumb, typically taking effect immediately.",
+  "phrases": [
+    "little slider with a round knob that turns Wi-Fi on",
+    "on/off control for a setting that works without a Save button",
+    "phone settings with green pills that slide left and right",
+    "tick boxes feel wrong for settings that take effect right away",
+    "iphone settings where bluetooth has that oval i flick to green",
+    "i flick the ball to the right and the background goes from gray to green",
+    "slide on off setting phone",
+    "the light flipper from the wall, but flat on my tablet"
+  ],
+  "examples": [
+    {
+      "work": "Android",
+      "kind": "software",
+      "year": null,
+      "how": "System settings turn many options on and off this way."
+    },
+    {
+      "work": "iOS",
+      "kind": "software",
+      "year": null,
+      "how": "The Settings app uses them for Wi-Fi, Bluetooth and many options."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Switch Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/switch/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Toggle-Switch Guidelines, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/toggle-switch-guidelines/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

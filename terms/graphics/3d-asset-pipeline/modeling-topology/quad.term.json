@@ -1,0 +1,44 @@
+{
+  "term": "Quad",
+  "aka": ["quadrilateral", "four-sided polygon"],
+  "meaning": "A single face of a 3D model with exactly four corners and four edges; many of them together form neat rows that bend and smooth well.",
+  "definition": "Four-vertex mesh face, preferred in modeling because it forms clean edge loops and subdivides evenly.",
+  "phrases": [
+    "why do 3D artists want every face to have four corners",
+    "my model smooths badly where faces have three corners",
+    "neat checkered wire grid on animated characters",
+    "triangles ruin my animation, what shape should the pieces have instead",
+    "zremesher in zbrush gives me only these neat four-cornered patches",
+    "when i show the wires, my hand is covered in tiny boxes",
+    "four corners one surface piece",
+    "the bathroom tile of a 3d model, not the pizza slice kind"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its default cube is made of six four-sided faces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Retopology",
+      "url": "https://en.wikipedia.org/wiki/Retopology",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sega Saturn Architecture",
+      "url": "https://www.copetti.org/writings/consoles/sega-saturn/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

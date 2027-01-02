@@ -1,0 +1,44 @@
+{
+  "term": "Lang attribute",
+  "aka": ["language attribute"],
+  "meaning": "A hidden label in a web page tells the browser whether its words are French or Japanese, so a read-aloud voice pronounces them properly.",
+  "definition": "HTML attribute declaring, with a language tag, the language of a page or element.",
+  "phrases": [
+    "screen reader reads my French page with an English accent",
+    "mark one foreign phrase in HTML so it is pronounced correctly",
+    "Japanese website shows Chinese-looking shapes for some characters",
+    "blind visitors say the english quote on our spanish page sounds like gibberish",
+    "chrome keeps offering to translate my english page, did i mark it wrong",
+    "right at the top of the html it says en, what does that do",
+    "tell browser what language page is",
+    "a name tag on the text, so the reading machine knows which accent to put on"
+  ],
+  "examples": [
+    {
+      "work": "Web Content Accessibility Guidelines 2.0",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Requires the language of pages and passages to be machine-readable"
+    },
+    {
+      "work": "HTML 4.0",
+      "kind": "standard",
+      "year": 1997,
+      "how": "Defines the attribute for the language of an element's text"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Declaring language in HTML",
+      "url": "https://www.w3.org/International/questions/qa-html-language-declarations",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTML lang global attribute",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/lang",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

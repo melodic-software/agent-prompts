@@ -1,0 +1,44 @@
+{
+  "term": "PR-AUC",
+  "aka": ["AUPRC", "Area under the precision-recall curve"],
+  "meaning": "One number for how well a detector finds rare cases at every cutoff, summarizing how clean its alerts stay as it catches more.",
+  "definition": "Area under the precision-recall curve across all decision thresholds; higher is better.",
+  "phrases": [
+    "fraud is one in a thousand, which single score should I compare models with",
+    "ROC score looks excellent, but most alerts are still wrong",
+    "summarize the curve of clean alerts against cases caught",
+    "three in a thousand parts are broken, every detector claims 99 percent, which total score is fair",
+    "kaggle credit card fraud page says forget accuracy, use the area under that other curve",
+    "my curve starts at the top left and falls to the right, how much lies below it",
+    "single score for rare event detectors",
+    "gold digger wants one grade for how much dirt comes along as he collects more nuggets"
+  ],
+  "examples": [
+    {
+      "work": "The Relationship Between Precision-Recall and ROC Curves",
+      "kind": "paper",
+      "year": 2006,
+      "how": "Explains how both curves relate and why their areas can disagree."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Machine Learning Glossary - Google",
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Classification on imbalanced data, TensorFlow",
+      "url": "https://www.tensorflow.org/tutorials/structured_data/imbalanced_data",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Evaluation measures (information retrieval)",
+      "url": "https://en.wikipedia.org/wiki/Evaluation_measures_(information_retrieval)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

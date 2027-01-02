@@ -1,0 +1,44 @@
+{
+  "term": "Squircle",
+  "aka": [],
+  "meaning": "App icon shape between a box and a circle: the sides bulge slightly and flow into the bends, so you cannot see where the bend begins.",
+  "definition": "Shape between square and circle whose sides blend into corners with continuous curvature.",
+  "phrases": [
+    "iPhone app icons are not normal rounded boxes, what shape is that",
+    "I want icon edges that flow smoothly without a visible start of the curve",
+    "plate that is halfway between round and square",
+    "my app icon looks wrong next to apple's, the bends start too suddenly",
+    "samsung's phone icons, rounder than a box but not a ring",
+    "it's a box that got fat, with no straight bit anywhere",
+    "between square and circle icon",
+    "what you get when a circle and a square have a baby"
+  ],
+  "examples": [
+    {
+      "work": "iOS",
+      "kind": "software",
+      "year": null,
+      "how": "App icons have sides that flow smoothly into their corners"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Figma Help: Adjust corner radius and smoothing",
+      "url": "https://help.figma.com/hc/en-us/articles/360050986854-Adjust-corner-radius-and-smoothing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Borders and Box Decorations Module Level 4",
+      "url": "https://drafts.csswg.org/css-borders-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Squircle",
+      "url": "https://en.wikipedia.org/wiki/Squircle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

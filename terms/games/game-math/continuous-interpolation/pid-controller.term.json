@@ -1,0 +1,50 @@
+{
+  "term": "PID controller",
+  "aka": ["Proportional-integral-derivative controller", "PID", "PID control"],
+  "meaning": "Something should hold a target, such as speed or height, by reacting to how far off it is, how long it has been off and how fast that changes.",
+  "definition": "Feedback controller combining proportional, integral and derivative terms of the error from the setpoint.",
+  "phrases": [
+    "my drone keeps bobbing above and below the height I set",
+    "keep a car at exactly the set speed uphill and downhill",
+    "which three gains do I tune so my hovering ship stops wobbling",
+    "heater in my workshop gets too hot, then too cold, then too hot again",
+    "segway keeps itself upright by correcting all the time, how do i program that",
+    "i correct too hard, it swings over, i correct back, it swings again",
+    "hold target value, correct error, overshoot",
+    "little box on my espresso machine that keeps the water at exactly 93 degrees"
+  ],
+  "examples": [
+    {
+      "work": "Stormworks: Build and Rescue",
+      "kind": "game",
+      "year": 2018,
+      "how": "Players place such controllers in vehicle logic to steady their machines."
+    },
+    {
+      "work": "ArduPilot",
+      "kind": "software",
+      "year": null,
+      "how": "This autopilot software uses them to steady drones and other vehicles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/vn/blog/games/animation-curves-the-ultimate-design-lever",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rapier: Character controller",
+      "url": "https://rapier.rs/docs/user_guides/javascript/character_controller",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PID controller",
+      "url": "https://en.wikipedia.org/wiki/PID_controller",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Kinsoku shori",
+  "aka": ["kinsoku", "Japanese line-breaking rules"],
+  "meaning": "In Japanese text, a full stop, closing bracket or small kana must never start a new row, and an opening bracket must never end one.",
+  "definition": "Japanese line-breaking rules forbidding certain characters at line start or end, adjusting spacing or position to comply.",
+  "phrases": [
+    "Japanese full stop sits alone at the start of the next row",
+    "stop closing brackets from starting a row in Japanese text",
+    "why does my word processor squeeze Japanese punctuation at the row's edge",
+    "our japanese client sent the brochure back because commas stood at the left edge",
+    "the asian typography option in word about which signs may begin a line",
+    "a tiny っ sits all alone at the beginning of the line and looks odd",
+    "signs forbidden at line start japan",
+    "in a tokyo print shop a closing bracket may never be first in the queue"
+  ],
+  "examples": [
+    {
+      "work": "JIS X 4051",
+      "kind": "standard",
+      "year": 1993,
+      "how": "Japanese standard for line composition, including characters forbidden at line edges"
+    },
+    {
+      "work": "Adobe InDesign",
+      "kind": "software",
+      "year": null,
+      "how": "Offers kinsoku settings for Japanese text composition"
+    },
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "Has options for characters not allowed to start or end lines"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Requirements for Japanese Text Layout",
+      "url": "https://www.w3.org/TR/jlreq/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unicode Line Breaking Algorithm (UAX #14)",
+      "url": "https://www.unicode.org/reports/tr14/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Line breaking rules in East Asian languages",
+      "url": "https://en.wikipedia.org/wiki/Kinsoku_shori",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

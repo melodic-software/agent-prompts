@@ -1,0 +1,44 @@
+{
+  "term": "Calling convention",
+  "aka": [],
+  "meaning": "The agreed rule for where a function finds its inputs, where it leaves its result, and which processor storage it must leave as it found it.",
+  "definition": "ABI rules for passing arguments and return values, preserving registers and cleaning up the stack.",
+  "phrases": [
+    "which registers hold the arguments when one function runs another",
+    "my assembly function gets garbage arguments when C code runs it",
+    "who cleans up the stack after a function returns",
+    "my rust code calls a c function and the numbers arrive mixed up",
+    "windows api functions are marked __stdcall, what does that settle",
+    "in the debugger the first value is always in rdi and the second in rsi",
+    "passing parameters and return values, assembly",
+    "who does the dishes after dinner, guest or host, and now ask that about functions"
+  ],
+  "examples": [
+    {
+      "work": "Compiler Explorer",
+      "kind": "website",
+      "year": null,
+      "how": "Shows which registers compiled functions use for arguments."
+    },
+    {
+      "work": "Windows API",
+      "kind": "software",
+      "year": null,
+      "how": "Its functions on 32-bit Windows mostly use stdcall."
+    }
+  ],
+  "sources": [
+    {
+      "title": "x64 calling convention",
+      "url": "https://learn.microsoft.com/en-us/cpp/build/x64-calling-convention",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Calling convention",
+      "url": "https://en.wikipedia.org/wiki/Calling_convention",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

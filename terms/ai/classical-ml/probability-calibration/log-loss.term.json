@@ -1,0 +1,44 @@
+{
+  "term": "Log loss",
+  "aka": ["Logarithmic loss", "Cross-entropy loss"],
+  "meaning": "I want to grade predicted chances so that being confident and wrong costs enormously, while being confident and right costs almost nothing.",
+  "definition": "Proper scoring rule: mean negative logarithm of the probability assigned to the true class.",
+  "phrases": [
+    "model said 99 percent sure and was wrong, how should that be punished",
+    "score predicted chances, not just right or wrong answers",
+    "contest score that became terrible because of one overconfident answer",
+    "our tipster said 100 percent and lost, how many penalty points is that, infinite",
+    "kaggle's march madness contest, one cocksure miss and you drop to the bottom",
+    "i take the logarithm of the chance i gave to the real result, minus in front",
+    "punish confident wrong chances hard",
+    "quiz where you say how sure you are and get crushed if cocky and wrong"
+  ],
+  "examples": [
+    {
+      "work": "Kaggle",
+      "kind": "website",
+      "year": null,
+      "how": "Many of its contests have ranked entries by this score."
+    },
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "The library provides it as a metric for classifiers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Metrics and scoring",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross-entropy",
+      "url": "https://en.wikipedia.org/wiki/Cross-entropy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

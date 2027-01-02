@@ -1,0 +1,44 @@
+{
+  "term": "Track changes",
+  "aka": ["Tracked changes", "Suggesting mode"],
+  "meaning": "Edits to a text stay visible, with deletions crossed out and additions in color, so that you can accept or refuse each one.",
+  "definition": "Editing mode that records insertions and deletions as attributed revisions to accept or reject.",
+  "phrases": [
+    "see crossed-out and colored edits in my document",
+    "I want to approve each correction to my text one by one",
+    "lawyer sent back the Word contract with colored corrections",
+    "my co-author rewrote my chapter and i can't tell what he touched",
+    "google docs, green text from my colleague with a tick to accept",
+    "my letter is full of red lines and strikethrough, how do i get rid of them",
+    "show corrections, accept or reject each",
+    "the teacher's red pen on my essay, but on the computer"
+  ],
+  "examples": [
+    {
+      "work": "Google Docs",
+      "kind": "software",
+      "year": null,
+      "how": "Edits can be made as suggestions that the owner decides on."
+    },
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "Edits are marked and can be accepted or rejected one by one."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Track changes in Word",
+      "url": "https://support.microsoft.com/en-us/office/track-changes-in-word-197ba630-0f5f-4a8e-9a77-3712475e806a",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local-first software: You own your data, in spite of the cloud",
+      "url": "https://www.inkandswitch.com/essay/local-first/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

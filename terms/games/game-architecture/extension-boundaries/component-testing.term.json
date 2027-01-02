@@ -1,0 +1,44 @@
+{
+  "term": "Component testing",
+  "aka": ["module testing"],
+  "meaning": "One building block of a program is tried out on its own, apart from the rest of the product, before it is put together with the others.",
+  "definition": "Testing of an individual software component in isolation, often with test doubles.",
+  "phrases": [
+    "try just the date picker without starting the whole app",
+    "make sure one building block works before we join everything",
+    "whole product works, but the block fails when used in another project",
+    "want to be sure the login box is fine before we plug it into the shop",
+    "cypress can show just my button in the browser, not the entire site",
+    "only the calendar piece is on the screen and i click around in it",
+    "single piece tried by itself",
+    "we run the engine on the bench before it goes in the car, is there that for apps"
+  ],
+  "examples": [
+    {
+      "work": "Cypress",
+      "kind": "software",
+      "year": null,
+      "how": "Can mount and test one user interface component without the full app."
+    },
+    {
+      "work": "Storybook",
+      "kind": "software",
+      "year": null,
+      "how": "Shows and tests user interface components outside the app."
+    }
+  ],
+  "sources": [
+    {
+      "title": "grafana.com",
+      "url": "https://grafana.com/blog/2023/02/14/load-testing-grafana-k6-peak-spike-and-soak-tests",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Component testing",
+      "url": "https://en.wikipedia.org/wiki/Component_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Tail-based sampling",
+  "aka": ["tail sampling"],
+  "meaning": "Waiting until a request is finished before deciding whether to keep its recording, so that the slow and failed ones are kept and most ordinary ones are thrown away.",
+  "definition": "Trace sampling decided after all or most spans arrive, based on the trace's content.",
+  "phrases": [
+    "keep only the traces with errors or slow responses",
+    "the one failed request I need was never stored",
+    "storing every request recording costs too much",
+    "i need all broken checkouts recorded but can't afford to store the good ones",
+    "opentelemetry collector waits thirty seconds for all pieces, then picks by error or latency",
+    "everything sits in memory first, and a moment later most of it is deleted",
+    "choose traces after completion errors slow",
+    "photographer: shoot everything, look at the end, keep only the interesting pictures, for requests"
+  ],
+  "examples": [
+    {
+      "work": "Observability Engineering",
+      "kind": "book",
+      "year": 2022,
+      "how": "Compares sampling decisions at the start and end of a request."
+    },
+    {
+      "work": "OpenTelemetry Collector",
+      "kind": "software",
+      "year": null,
+      "how": "A processor can hold traces and choose by status or latency."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sampling | OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/concepts/sampling/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "jaegertracing.io",
+      "url": "https://www.jaegertracing.io/docs/latest/sampling/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

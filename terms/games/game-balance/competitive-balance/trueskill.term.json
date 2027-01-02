@@ -1,0 +1,44 @@
+{
+  "term": "TrueSkill",
+  "aka": [],
+  "meaning": "A way to estimate how good each online player is, even from team matches, by storing a best guess and how unsure that guess is.",
+  "definition": "Microsoft's Bayesian skill rating system tracking skill estimate and uncertainty, supporting teams and multiplayer.",
+  "phrases": [
+    "rate single players fairly when they only win as a team",
+    "opponent ranking that also knows how unsure it is",
+    "how Halo 3 found equally good opponents online",
+    "eight people against each other, how does finishing third change each one's level",
+    "xbox live ranking from microsoft that guesses my level with a plus-minus",
+    "everyone starts at 25 with a wide margin that gets narrower with each match",
+    "microsoft player ranking for teams",
+    "i coach volleyball with mixed teams every week, who is really good and how sure am i"
+  ],
+  "examples": [
+    {
+      "work": "Halo 3",
+      "kind": "game",
+      "year": 2007,
+      "how": "Online matches pair players by their estimated skill."
+    },
+    {
+      "work": "TrueSkill: A Bayesian Skill Rating System",
+      "kind": "paper",
+      "year": 2006,
+      "how": "Describes the method and tests it on Halo 2 matches."
+    }
+  ],
+  "sources": [
+    {
+      "title": "TrueSkill Ranking System (Microsoft Research)",
+      "url": "https://www.microsoft.com/en-us/research/project/trueskill-ranking-system/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TrueSkill (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/TrueSkill",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

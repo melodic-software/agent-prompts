@@ -1,0 +1,31 @@
+{
+  "term": "Commutativity property",
+  "aka": [],
+  "meaning": "I want to check that swapping the two inputs, or doing two things in the other order, gives exactly the same result.",
+  "definition": "Property that operand order leaves the result unchanged: a + b = b + a.",
+  "phrases": [
+    "result is different when I swap the two arguments",
+    "test that the order of two inputs does not matter",
+    "two people edit offline and end up with different documents after syncing",
+    "customer gets another discount when the coupon is entered before the gift card",
+    "some minecraft recipes work wherever i lay the items, can i test my function for that",
+    "3 times 5 and 5 times 3, the computer should check that for my own function",
+    "a with b, b with a",
+    "milk first or tea first should be the same cup, can code be tested for that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Commutative property - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Commutative_property",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interleaving anomalies in collaborative text editors",
+      "url": "https://martin.kleppmann.com/papers/interleaving-papoc19.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

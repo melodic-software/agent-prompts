@@ -1,0 +1,63 @@
+{
+  "term": "Video see-through",
+  "aka": ["Video see-through display", "video passthrough", "VST", "camera passthrough"],
+  "meaning": "Cameras film your real surroundings, and a screen before your eyes shows them live, with virtual things added to the picture.",
+  "definition": "See-through mode that films the surroundings and composites virtual content onto the video on opaque displays.",
+  "phrases": [
+    "see my real room through cameras while wearing closed goggles",
+    "put solid looking virtual objects into the live view around me",
+    "creatures in my own street on the phone screen in Pokémon GO",
+    "i need really black objects over my kitchen, clear glasses cannot do that",
+    "vision pro shows my living room on little displays, not through glass",
+    "when the battery died i stood in the dark, so it was no real window",
+    "camera feed goggles plus digital objects",
+    "tank driver sees outside only on a monitor, are there glasses like that"
+  ],
+  "examples": [
+    {
+      "work": "Pokémon GO",
+      "kind": "game",
+      "year": 2016,
+      "how": "Creatures can appear in the phone's live camera picture."
+    },
+    {
+      "work": "Face Raiders",
+      "kind": "game",
+      "year": 2011,
+      "how": "Flying faces appear in the handheld's live camera picture."
+    },
+    {
+      "work": "Apple Vision Pro",
+      "kind": "device",
+      "year": null,
+      "how": "Shows the surroundings on its displays through cameras."
+    },
+    {
+      "work": "Meta Quest 3",
+      "kind": "device",
+      "year": null,
+      "how": "Shows the real room in color through its cameras."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/4.8/tutorials/xr/ar_passthrough.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The OpenXR Specification",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Augmented reality",
+      "url": "https://en.wikipedia.org/wiki/Augmented_reality",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

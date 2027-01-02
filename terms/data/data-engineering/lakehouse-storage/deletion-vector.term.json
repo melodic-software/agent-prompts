@@ -1,0 +1,44 @@
+{
+  "term": "Deletion vector",
+  "aka": [],
+  "meaning": "Instead of rewriting a huge file to remove a few rows, a small companion list marks which row positions no longer count, and readers skip them.",
+  "definition": "Sidecar bitmap marking deleted row positions in a data file, avoiding an immediate rewrite of that file.",
+  "phrases": [
+    "removing one row makes it rewrite a giant file, avoid that",
+    "mark rows as gone without touching the big stored file",
+    "erasing one customer from our huge analytics table takes forever",
+    "privacy requests force us to rebuild gigabyte files just to drop a single person",
+    "delta lake setting that finishes a delete quickly by just noting which rows are dead",
+    "i delete a row, the large file stays untouched and a mini file appears next to it",
+    "bitmap of removed rows beside file",
+    "crossing names off on a separate slip instead of reprinting the whole phone book"
+  ],
+  "examples": [
+    {
+      "work": "Apache Iceberg",
+      "kind": "software",
+      "year": null,
+      "how": "Its table specification defines them for row-level deletes."
+    },
+    {
+      "work": "Delta Lake",
+      "kind": "software",
+      "year": null,
+      "how": "Can mark deleted rows in bitmaps instead of rewriting Parquet files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What are deletion vectors? - Delta Lake Documentation",
+      "url": "https://docs.delta.io/latest/delta-deletion-vectors.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Apache Iceberg: Table Spec",
+      "url": "https://iceberg.apache.org/spec/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

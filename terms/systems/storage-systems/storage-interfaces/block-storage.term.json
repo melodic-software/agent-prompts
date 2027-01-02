@@ -1,0 +1,50 @@
+{
+  "term": "Block storage",
+  "aka": ["block-level storage"],
+  "meaning": "A rented virtual disk that looks to the server like a raw, empty hard drive: numbered pieces of equal size, which you must format before you can save files.",
+  "definition": "Storage presented as a raw block device of fixed-size blocks, formatted and managed by the host.",
+  "phrases": [
+    "attach an extra virtual hard drive to my cloud server",
+    "which kind of cloud space should my database run on",
+    "new disk appears on the server but I have to format it first",
+    "my rented server has just 20 gigabytes and the database is growing out of it",
+    "amazon ebs, the volume i hook to my machine and then mount",
+    "there is a new empty vdb in the list but no folder to put anything in",
+    "raw cloud disk attach format mount",
+    "like renting an empty hall with numbered spots, i have to put up the shelves myself"
+  ],
+  "examples": [
+    {
+      "work": "Amazon Elastic Block Store",
+      "kind": "website",
+      "year": null,
+      "how": "Provides volumes that cloud servers attach like hard drives."
+    },
+    {
+      "work": "Ceph",
+      "kind": "software",
+      "year": null,
+      "how": "Offers virtual disks that are spread over many servers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/sk-sk/azure/remote-rendering/overview/features/pbr-materials",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Block-level storage",
+      "url": "https://en.wikipedia.org/wiki/Block-level_storage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "File storage, block storage, or object storage?",
+      "url": "https://www.redhat.com/en/topics/data-storage/file-block-object-storage",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

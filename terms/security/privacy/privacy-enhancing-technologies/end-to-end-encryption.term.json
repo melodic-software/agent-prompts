@@ -1,0 +1,56 @@
+{
+  "term": "End-to-end encryption",
+  "aka": ["E2EE"],
+  "meaning": "Only the people in the chat can read the messages. The company that carries and stores them sees nothing but scrambled text.",
+  "definition": "Encryption where only the communicating endpoints hold the keys, leaving intermediaries with ciphertext only.",
+  "phrases": [
+    "the chat company says even they cannot read my messages",
+    "I want messages that only the receiver can open, not the server",
+    "banner in WhatsApp saying nobody outside this chat can read it",
+    "i don't want the messenger company reading our family chat",
+    "why signal could hand a court almost nothing about what people wrote",
+    "chat shows a lock and a 60 digit number to compare with my friend",
+    "private chat only sender and receiver",
+    "tin can phone where whoever holds the string in the middle hears only mumbling"
+  ],
+  "examples": [
+    {
+      "work": "iMessage",
+      "kind": "software",
+      "year": null,
+      "how": "Messages between Apple devices are encrypted from device to device."
+    },
+    {
+      "work": "Signal",
+      "kind": "software",
+      "year": null,
+      "how": "Messages and calls are readable only on the devices of the participants."
+    },
+    {
+      "work": "WhatsApp",
+      "kind": "software",
+      "year": null,
+      "how": "Chats show a notice that nobody outside the chat can read them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple privacy features",
+      "url": "https://www.apple.com/privacy/features/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "End-to-end encryption",
+      "url": "https://en.wikipedia.org/wiki/End-to-end_encryption",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local-first software: You own your data, in spite of the cloud",
+      "url": "https://www.inkandswitch.com/essay/local-first/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

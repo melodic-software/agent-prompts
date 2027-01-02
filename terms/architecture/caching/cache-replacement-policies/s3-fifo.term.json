@@ -1,0 +1,38 @@
+{
+  "term": "S3-FIFO",
+  "aka": [],
+  "meaning": "Three simple waiting lines decide what to keep: newcomers pass a small trial line, reused ones move to the big line, and a third remembers names of those thrown out.",
+  "definition": "Cache eviction algorithm using three FIFO queues: small, main and a ghost queue of keys.",
+  "phrases": [
+    "most stored items are used once and crowd out the useful ones",
+    "simple queue-based way to choose what to drop, fast on many cores",
+    "looking for the 2023 research method with small, main and ghost queues",
+    "our store needs a lock on every read and gets no faster past eight threads",
+    "the 2023 paper from carnegie mellon that says plain queues are all you need",
+    "new entry sits in a short line first and is gone quickly if nobody asks twice",
+    "three static queues against one-hit wonders",
+    "not the amazon storage one, the other s3 with three queues for memory"
+  ],
+  "examples": [
+    {
+      "work": "FIFO queues are all you need for cache eviction",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Introduces the algorithm and compares it with other eviction algorithms."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cache replacement policies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "S3-FIFO",
+      "url": "https://s3fifo.com/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Distributed tracing",
+  "aka": ["distributed request tracing"],
+  "meaning": "One click passes through many separate programs, and I want to follow that single request from start to finish and see how long each program took.",
+  "definition": "Tracing that follows one request across services as a tree of spans.",
+  "phrases": [
+    "page is slow but ten services are involved, which one is it",
+    "follow one customer request through all our backend services",
+    "checkout in our online shop hangs somewhere between the cart and payment servers",
+    "the order took nine seconds and every team swears its own part was quick",
+    "like tracking a parcel from depot to depot, but for one web request",
+    "i click a button and want a timeline of every program that touched it",
+    "request path across microservices timeline tool",
+    "one patient's way through all hospital departments with waiting times, but for a click"
+  ],
+  "examples": [
+    {
+      "work": "Dapper, a Large-Scale Distributed Systems Tracing Infrastructure",
+      "kind": "paper",
+      "year": 2010,
+      "how": "Google describes how it follows requests through its own services."
+    },
+    {
+      "work": "Jaeger",
+      "kind": "software",
+      "year": null,
+      "how": "Shows each request as a timeline of nested steps."
+    },
+    {
+      "work": "Zipkin",
+      "kind": "software",
+      "year": null,
+      "how": "Collects timing data from services and looks up single requests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Observability primer | OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/concepts/observability-primer/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High cardinality, Honeycomb documentation",
+      "url": "https://docs.honeycomb.io/get-started/basics/observability/concepts/high-cardinality/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Trace Context | W3C",
+      "url": "https://www.w3.org/TR/trace-context/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

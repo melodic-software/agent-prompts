@@ -1,0 +1,51 @@
+{
+  "term": "In-game inflation",
+  "aka": ["currency inflation", "inflation"],
+  "meaning": "Players earn more and more gold that never leaves the online world, so everything they buy from each other keeps getting more expensive.",
+  "definition": "General rise in player prices because resource faucets create currency faster than resource sinks remove it.",
+  "phrases": [
+    "Why does a simple potion cost a million gold now?",
+    "How do I stop prices from climbing in our online game?",
+    "New players on our old server cannot afford anything from others",
+    "i saved for weeks and now the horse costs three times as much",
+    "the diablo iii auction house, where good gear ended up costing billions of gold",
+    "monsters give everyone coins all day and the numbers at the market get longer and longer",
+    "too much gold, rising market prices",
+    "grandpa says bread used to cost pennies, and swords on our server are going the same way"
+  ],
+  "examples": [
+    {
+      "work": "Diablo III",
+      "kind": "game",
+      "year": 2012,
+      "how": "Gold in its auction houses lost much of its value."
+    },
+    {
+      "work": "Diablo II",
+      "kind": "game",
+      "year": 2000,
+      "how": "Gold became so worthless that players traded in rings and runes."
+    },
+    {
+      "work": "Ultima Online",
+      "kind": "game",
+      "year": 1997,
+      "how": "An early online world whose gold piled up and lost value."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gold sink",
+      "url": "https://en.wikipedia.org/wiki/Gold_sink",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.Wikipedia.com/wiki/Gold_sink",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

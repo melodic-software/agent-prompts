@@ -1,0 +1,44 @@
+{
+  "term": "Journaling file system",
+  "aka": [],
+  "meaning": "Before changing anything on the disk, the system writes down what it is about to do, so that after a power cut it can finish or discard half-done changes quickly.",
+  "definition": "File system that logs pending changes in a journal before applying them in place.",
+  "phrases": [
+    "computer lost power while saving, yet the disk is fine after restart",
+    "want a disk that survives power cuts without an hour of checking",
+    "why does my drive no longer need a long scan after a crash",
+    "my raspberry pi gets unplugged all the time, the card should come back in order",
+    "why ntfs copes better than an old fat32 stick when you pull the plug",
+    "boot screen says recovering and two seconds later the disk is clean",
+    "disk keeps log against power failure",
+    "nurse: we write down each step before doing it, does a hard drive too"
+  ],
+  "examples": [
+    {
+      "work": "ext4",
+      "kind": "software",
+      "year": null,
+      "how": "The usual file system of many Linux systems."
+    },
+    {
+      "work": "NTFS",
+      "kind": "software",
+      "year": null,
+      "how": "The Windows file system logs changes to its structure."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Crash Consistency: FSCK and Journaling",
+      "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Journaling file system (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Journaling_file_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

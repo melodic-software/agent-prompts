@@ -1,0 +1,50 @@
+{
+  "term": "Filter",
+  "aka": ["Search filter"],
+  "meaning": "A long list should show only the items that meet a condition I choose, such as unread or under 20 euros, and hide the rest.",
+  "definition": "Control that narrows a collection to items meeting chosen criteria.",
+  "phrases": [
+    "show only the unread messages and hide the others",
+    "cut a long product list down to what I can afford",
+    "see only free apartments in a list of hundreds",
+    "there are 3,000 entries and i only care about those from berlin",
+    "amazon's left side where i tick four stars and up and the rest vanishes",
+    "i tick vegetarian and all the meat dishes are gone from the page",
+    "only show what matches my condition",
+    "like a sieve for a list, small stones fall through and the big ones stay"
+  ],
+  "examples": [
+    {
+      "work": "Airbnb",
+      "kind": "website",
+      "year": null,
+      "how": "Places can be narrowed by price, type and amenities."
+    },
+    {
+      "work": "Microsoft Excel",
+      "kind": "software",
+      "year": null,
+      "how": "Rows that do not meet the chosen conditions are hidden."
+    }
+  ],
+  "sources": [
+    {
+      "title": "create your backlog",
+      "url": "https://learn.microsoft.com/da-dk/azure/devops/boards/backlogs/create-your-backlog?view=azure-devops",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Eyes Have It (Shneiderman, 1996)",
+      "url": "https://www.cs.umd.edu/~ben/papers/Shneiderman1996eyes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Filters vs. Facets: Definitions, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/filters-vs-facets/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

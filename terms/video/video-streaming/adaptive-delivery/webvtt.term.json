@@ -1,0 +1,38 @@
+{
+  "term": "WebVTT",
+  "aka": ["Web Video Text Tracks"],
+  "meaning": "The simple plain-text file type for subtitles on web pages: a start and end time with an arrow between, then the line to show, loaded by the browser.",
+  "definition": "W3C plain-text timed text format of timed cues for web captions, subtitles and chapters.",
+  "phrases": [
+    "subtitles do not show up in my web page's video",
+    "add subtitles to a video on my website with a text file",
+    "subtitle file whose times have an arrow between them, for browsers",
+    "my html player ignores the srt file, what should i convert it to",
+    "the file that goes in the track tag under an html5 video",
+    "i type 00:01, two dashes and a pointy bracket, 00:04, then the words for my site",
+    "subtitle text file for html video",
+    "the little note file that makes words pop up under films on my homepage"
+  ],
+  "examples": [
+    {
+      "work": "YouTube",
+      "kind": "website",
+      "year": null,
+      "how": "Accepts this file type when creators upload captions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "WebVTT: The Web Video Text Tracks Format - W3C",
+      "url": "https://www.w3.org/TR/webvtt1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebVTT - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/WebVTT",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "HTTP/1.1",
+  "aka": [],
+  "meaning": "The 1990s version of the rules for fetching web pages, still in wide use: readable text messages, answered one after another on each connection.",
+  "definition": "Text-based HTTP version with persistent connections and in-order responses, first standardized in 1997.",
+  "phrases": [
+    "old web request format that I can read and type by hand",
+    "why does my browser open six connections to an older website",
+    "text line at the end of GET /index.html in server logs",
+    "small gadget can only handle the plain text version of the web protocol",
+    "we used to glue all icons into one picture, which web version forced that",
+    "first line of the answer says 200 ok in readable letters",
+    "text web protocol keep alive 1997",
+    "one question, one answer, next question, just like at the town hall counter"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9112",
+      "kind": "standard",
+      "year": 2022,
+      "how": "The current definition of its message format."
+    },
+    {
+      "work": "RFC 2068",
+      "kind": "standard",
+      "year": 1997,
+      "how": "The first published specification of this version."
+    },
+    {
+      "work": "curl",
+      "kind": "software",
+      "year": null,
+      "how": "Prints the text request and response in verbose mode."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9112: HTTP/1.1",
+      "url": "https://www.rfc-editor.org/rfc/rfc9112.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Target groups for your Application Load Balancers",
+      "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-target-groups.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP persistent connection",
+      "url": "https://en.wikipedia.org/wiki/HTTP_persistent_connection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

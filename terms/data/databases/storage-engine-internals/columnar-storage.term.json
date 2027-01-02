@@ -1,0 +1,50 @@
+{
+  "term": "Columnar storage",
+  "aka": ["column-oriented storage", "column store"],
+  "meaning": "Keep all values of one field together on disk instead of whole records, so totals over millions of records read very little.",
+  "definition": "Physical data layout storing each column's values contiguously rather than each row's.",
+  "phrases": [
+    "summing one field over a billion records should not read whole records",
+    "which way of storing data suits reports rather than single orders",
+    "why analytics warehouses squeeze the same table so much smaller",
+    "averages over one field take minutes in postgres, should i store the table sideways",
+    "clickhouse adds up a billion rows in a second, how does it lay them out",
+    "file where first come all the names, then all the ages, then all the cities",
+    "analytics table stored by field",
+    "every person's birthday in one drawer and every address in another, no folder per person"
+  ],
+  "examples": [
+    {
+      "work": "C-Store: A Column-oriented DBMS",
+      "kind": "paper",
+      "year": 2005,
+      "how": "Influential research system built around this layout."
+    },
+    {
+      "work": "Amazon Redshift",
+      "kind": "software",
+      "year": null,
+      "how": "A data warehouse that stores its tables by column."
+    },
+    {
+      "work": "Apache Parquet",
+      "kind": "software",
+      "year": null,
+      "how": "An open file format with this layout."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Amazon Redshift: Columnar storage",
+      "url": "https://docs.aws.amazon.com/redshift/latest/dg/c_columnar_storage_disk_mem_mgmnt.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Column store",
+      "url": "https://en.wikipedia.org/wiki/Column_store",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

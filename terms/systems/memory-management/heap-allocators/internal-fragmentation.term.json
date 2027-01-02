@@ -1,0 +1,44 @@
+{
+  "term": "Internal fragmentation",
+  "aka": [],
+  "meaning": "A program asks for a little memory and gets a bigger piece than it needs, so the unused rest inside that piece is wasted.",
+  "definition": "Fragmentation inside allocated blocks: space handed out beyond the requested size.",
+  "phrases": [
+    "asked for 33 bytes but the allocator used up 48",
+    "memory use is much higher than the sum of my data",
+    "reduce waste when small items sit in fixed-size blocks",
+    "millions of 20 byte records each take up 32 bytes, how do i avoid the loss",
+    "like a tiny text file that takes a whole 4 kb on my usb stick, but in ram",
+    "i ask for 17 bytes and the usable size says 24",
+    "wasted space inside allocated block",
+    "post clerk: small thing in a much too big box, you pay for the air"
+  ],
+  "examples": [
+    {
+      "work": "jemalloc",
+      "kind": "software",
+      "year": null,
+      "how": "Chooses its block sizes so that little is lost to rounding."
+    },
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Memory comes in whole pages, so the last one is often partly empty."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Memory Management Reference: Glossary I",
+      "url": "https://www.memorymanagement.org/glossary/i.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Internal fragmentation (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Internal_fragmentation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

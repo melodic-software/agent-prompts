@@ -1,0 +1,38 @@
+{
+  "term": "Incident severity",
+  "aka": ["Incident severity level", "Severity level", "SEV level", "severity tier"],
+  "meaning": "A simple scale from 1 to 4 or so that says how badly an outage hurts customers, and therefore how strongly we react.",
+  "definition": "Impact-based incident rank, usually numbered, that sets the scale of response.",
+  "phrases": [
+    "is this outage bad enough to wake everybody up",
+    "number that says how serious a breakdown is",
+    "colleagues shout \"it's a one\" when the whole site is down",
+    "half the team panics over small glitches, we need levels",
+    "hurricanes have categories one to five, what do website troubles have",
+    "a 1 means drop everything, a 4 means look at it tomorrow",
+    "outage level 1 2 3, how bad",
+    "earthquakes get a richter number, which number does our broken shop get"
+  ],
+  "examples": [
+    {
+      "work": "The Phoenix Project",
+      "kind": "book",
+      "year": 2013,
+      "how": "Novel in which an IT department fights one top-level outage after another."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PagerDuty Incident Response: Severity Levels",
+      "url": "https://response.pagerduty.com/before/severity_levels/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atlassian: Understanding incident severity levels",
+      "url": "https://www.atlassian.com/incident-management/kpis/severity-levels",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

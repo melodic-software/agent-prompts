@@ -1,0 +1,38 @@
+{
+  "term": "Visual dubbing",
+  "aka": [],
+  "meaning": "In a finished film, the actors' mouths are redrawn so that they match the translated or rewritten lines we hear.",
+  "definition": "Re-synthesis of an on-screen speaker's mouth and lower face to match new speech, typically translated.",
+  "phrases": [
+    "foreign film where the mouths really fit the English voices",
+    "replace a swear word in a finished movie without filming again",
+    "translated speech doesn't fit the speaker's lips in our training film",
+    "our boss speaks only german, in the spanish version his mouth should look right too",
+    "the malaria clip where david beckham speaks nine languages",
+    "i switch the language, and her lips move as if she really spoke it",
+    "change lip movements for translated film",
+    "grandpa hates old kung fu films because the lips flap wrong, can that be fixed"
+  ],
+  "examples": [
+    {
+      "work": "Fall",
+      "kind": "film",
+      "year": 2022,
+      "how": "Mouths were altered to replace swear words without reshoots."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Neural Style-Preserving Visual Dubbing",
+      "url": "https://arxiv.org/abs/1909.02518",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Auto lip-sync",
+      "url": "https://en.wikipedia.org/wiki/Auto_lip-sync",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

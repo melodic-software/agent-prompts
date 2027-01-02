@@ -1,0 +1,38 @@
+{
+  "term": "Jump buffering",
+  "aka": ["jump buffer"],
+  "meaning": "I press the button to leap a moment before my character's feet touch the ground, and it still leaps right on touchdown instead of ignoring me.",
+  "definition": "Input buffering that stores a jump pressed shortly before landing and executes it on ground contact.",
+  "phrases": [
+    "pressing jump just before landing should still work",
+    "my character ignores the button when I press before touching ground",
+    "bouncing from platform to platform in Celeste without perfect timing",
+    "hopping again and again fails because my thumb is a touch ahead of the landing",
+    "hollow knight still lets me hop when i press a bit above the floor",
+    "i hit the button while still falling and he hops when he touches down",
+    "early hop press counts at landing",
+    "i said hop before i was down and the trampoline man still did it"
+  ],
+  "examples": [
+    {
+      "work": "Celeste",
+      "kind": "game",
+      "year": 2018,
+      "how": "A jump pressed just before landing happens on landing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2011.09201",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Celeste & Forgiveness",
+      "url": "https://www.maddymakesgames.com/articles/celeste_and_forgiveness/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Deadline propagation",
+  "aka": ["Timeout propagation"],
+  "meaning": "When one service calls another, it passes along how much time is left, so that no service deeper down keeps working on an answer nobody is waiting for anymore.",
+  "definition": "Passing a request's remaining time limit to every downstream call it triggers.",
+  "phrases": [
+    "servers keep working on requests the user already gave up on",
+    "pass the remaining time along to every service a request calls",
+    "each service has its own time limit and they add up wrongly",
+    "the user left after two seconds, yet the database worked on it for thirty",
+    "grpc in go passes my time limit along to the next service",
+    "the request carries a number like 300 ms left, and it shrinks at every hop",
+    "remaining time budget across services",
+    "the guest has a train at eight, so waiter, cook and dishwasher should all know"
+  ],
+  "examples": [
+    {
+      "work": "Site Reliability Engineering",
+      "kind": "book",
+      "year": 2016,
+      "how": "Recommends it in the chapter on cascading failures."
+    },
+    {
+      "work": "gRPC",
+      "kind": "software",
+      "year": null,
+      "how": "Can pass a deadline from an incoming call to outgoing calls."
+    }
+  ],
+  "sources": [
+    {
+      "title": "gRPC: Deadlines",
+      "url": "https://grpc.io/docs/guides/deadlines/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Addressing Cascading Failures (Google SRE Book)",
+      "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

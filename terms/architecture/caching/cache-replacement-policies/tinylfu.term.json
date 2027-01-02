@@ -1,0 +1,44 @@
+{
+  "term": "TinyLFU",
+  "aka": [],
+  "meaning": "When the quick store is full, a newcomer gets in only if rough, space-saving counts show it was requested more often than the item it would replace.",
+  "definition": "Cache admission policy using a frequency sketch to admit newcomers more popular than the eviction victim.",
+  "phrases": [
+    "one-time items keep pushing out things that people request often",
+    "decide whether a new item deserves a place, using very little memory",
+    "popularity counts for millions of keys take up too much space",
+    "crawler asks for a million odd pages once and our bestsellers lose their place",
+    "ristretto for go has a doorkeeper that turns rare keys away, what is the idea behind it",
+    "i store something new and it is refused because hardly anyone asked for it",
+    "admit only if requested more often",
+    "club doorman with a rough tally, you get in only if you come more often than somebody inside"
+  ],
+  "examples": [
+    {
+      "work": "TinyLFU: A Highly Efficient Cache Admission Policy",
+      "kind": "paper",
+      "year": 2015,
+      "how": "Introduces the policy and its variant with a window."
+    },
+    {
+      "work": "Ristretto",
+      "kind": "software",
+      "year": null,
+      "how": "This Go cache library uses it to decide on admission."
+    }
+  ],
+  "sources": [
+    {
+      "title": "TinyLFU: A Highly Efficient Cache Admission Policy (arXiv)",
+      "url": "https://arxiv.org/abs/1512.00727",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Efficiency (Caffeine wiki)",
+      "url": "https://github.com/ben-manes/caffeine/wiki/Efficiency",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

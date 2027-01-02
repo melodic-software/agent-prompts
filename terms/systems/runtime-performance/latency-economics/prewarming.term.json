@@ -1,0 +1,50 @@
+{
+  "term": "Prewarming",
+  "aka": ["warm-up"],
+  "meaning": "The first visitor after a pause always waits longest. So you start things and load the data before anyone arrives, and the first use is as quick as the rest.",
+  "definition": "Initializing instances, caches or code ahead of demand to avoid cold starts.",
+  "phrases": [
+    "first request after a restart is very slow, get it ready beforehand",
+    "keep a few cloud functions running so that nobody waits for startup",
+    "fill the cache before the big sale starts",
+    "every morning the first customer waits ten seconds, can i wake things up earlier",
+    "aws lambda is slow the first time, so people ping it every five minutes",
+    "after each deploy i click through all the pages myself so visitors get them fast",
+    "load everything before first user",
+    "turn on the oven before the guests want pizza, but for a server"
+  ],
+  "examples": [
+    {
+      "work": "AWS Lambda",
+      "kind": "software",
+      "year": null,
+      "how": "Provisioned concurrency keeps function instances initialized and ready to answer."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "The pg_prewarm module loads table data into memory before queries need it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "pg_prewarm - PostgreSQL documentation",
+      "url": "https://www.postgresql.org/docs/current/pgprewarm.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prewarm shaders (Unity Manual)",
+      "url": "https://docs.unity3d.com/Manual/shader-prewarm.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prompt caching (Claude documentation)",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

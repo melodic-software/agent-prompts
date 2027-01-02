@@ -1,0 +1,37 @@
+{
+  "term": "Structured clone",
+  "aka": ["Structured clone algorithm", "Structured cloning"],
+  "meaning": "The browser makes a full, independent copy of nested data, even data that refers to itself, when passing it to a background script or saving it.",
+  "definition": "Algorithm deep-copying JavaScript values, including cycles, for messaging and storage.",
+  "phrases": [
+    "deep copy an object with dates, maps and circular references in JavaScript",
+    "error says my function could not be cloned when sending a message",
+    "changed the data in the background script but the page still has old values",
+    "json stringify turns my dates into text when i duplicate an object",
+    "datacloneerror in chrome when i put a page element into indexeddb",
+    "i copied an object with three dots and the inner list is still connected",
+    "javascript duplicate nested object circular",
+    "photocopier that also copies every folder inside the folder, for javascript data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "jestjs.io",
+      "url": "https://jestjs.io/docs/configuration",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resource Hints - W3C",
+      "url": "https://www.w3.org/TR/resource-hints/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The structured clone algorithm",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Structured_clone_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "term": "Patrol route",
+  "aka": ["patrol path", "guard route"],
+  "meaning": "The fixed way that a guard walks again and again, which you can watch and learn so that you slip past at the right moment.",
+  "definition": "Path a guard follows on rounds, usually a loop between waypoints.",
+  "phrases": [
+    "guards always walk the same loop and I time it",
+    "I want enemies to walk between set points in my level",
+    "watching where the watchman goes before I sneak past",
+    "my guards just stand around, i want them to go on rounds",
+    "commandos game where the soldiers march up and down the same stretch",
+    "he goes to the window, turns, goes to the door and starts over",
+    "guards walking path back and forth",
+    "on night shift at the hospital i pass the same doors in the same order every hour"
+  ],
+  "examples": [
+    {
+      "work": "Desperados III",
+      "kind": "game",
+      "year": 2020,
+      "how": "Guards walk set paths that players study before acting."
+    },
+    {
+      "work": "Hitman",
+      "kind": "game",
+      "year": 2016,
+      "how": "Guards and targets move through the level on repeating paths."
+    },
+    {
+      "work": "Metal Gear Solid",
+      "kind": "game",
+      "year": 1998,
+      "how": "Guards repeat paths that the radar lets players follow."
+    },
+    {
+      "work": "Thief: The Dark Project",
+      "kind": "game",
+      "year": 1998,
+      "how": "Guards walk rounds that the player learns from the shadows."
+    }
+  ],
+  "sources": [
+    {
+      "title": "huggingface.co",
+      "url": "https://huggingface.co/datasets/taesiri/GMTK-Transcripts/viewer/default/train?p=24",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/game-design-deep-dive-dynamic-detection-in-i-shadow-tactics-i-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

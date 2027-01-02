@@ -1,0 +1,44 @@
+{
+  "term": "Render-blocking resource",
+  "aka": [],
+  "meaning": "Any file, whether design or code, that the browser insists on finishing before it shows the visitor anything of the page at all.",
+  "definition": "File, typically a style sheet or head script, that must be processed before the browser renders.",
+  "phrases": [
+    "which files keep my page white at the start",
+    "speed test tells me to remove files that delay the first view",
+    "plugins add files to the page head and nothing shows for seconds",
+    "white for three seconds and i don't know whether css or js is to blame",
+    "lighthouse line that says eliminate, with css and js files listed under it",
+    "empty screen while a whole row of files in the head downloads",
+    "css and js holding first view",
+    "no guest may enter until chairs, band and flowers have all arrived"
+  ],
+  "examples": [
+    {
+      "work": "Lighthouse",
+      "kind": "software",
+      "year": null,
+      "how": "Reports files that delay the first display of a page."
+    },
+    {
+      "work": "WebPageTest",
+      "kind": "software",
+      "year": null,
+      "how": "Marks such files in its chart of downloads."
+    }
+  ],
+  "sources": [
+    {
+      "title": "web.dev",
+      "url": "https://web.dev/learn/performance/optimize-web-fonts?authuser=6",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lazy loading - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Lazy_loading",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

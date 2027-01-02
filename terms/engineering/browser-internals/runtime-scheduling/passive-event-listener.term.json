@@ -1,0 +1,38 @@
+{
+  "term": "Passive event listener",
+  "aka": ["Passive listener"],
+  "meaning": "Code that watches my finger or mouse wheel promises in advance never to block the movement, so the page glides at once instead of waiting for that code.",
+  "definition": "Event listener registered as never calling preventDefault(), so scrolling need not wait for it.",
+  "phrases": [
+    "page sticks for a moment when I start swiping on my phone",
+    "let my code watch finger movement without holding up the scroll",
+    "browser console warns that my touch handler may delay scrolling",
+    "since i count swipes for statistics my mobile page feels sticky",
+    "lighthouse complains about my touch and wheel handlers and scrolling",
+    "i call preventdefault in my touch code and the console says it is ignored",
+    "touch handler that never blocks scrolling",
+    "passenger promises not to grab the steering wheel, my swipe code should too"
+  ],
+  "examples": [
+    {
+      "work": "Google Lighthouse",
+      "kind": "software",
+      "year": null,
+      "how": "Its audits have flagged touch and wheel handlers that may delay scrolling."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Use passive listeners to improve scrolling performance",
+      "url": "https://developer.chrome.com/docs/lighthouse/best-practices/uses-passive-event-listeners",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "EventTarget: addEventListener() method",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

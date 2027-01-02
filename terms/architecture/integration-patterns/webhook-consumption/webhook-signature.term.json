@@ -1,0 +1,44 @@
+{
+  "term": "Webhook signature",
+  "aka": [],
+  "meaning": "An automatic notice from another company's server carries a code calculated from its contents, so you can check who really sent it and that nobody altered it.",
+  "definition": "Cryptographic signature on a webhook request that verifies its sender and integrity.",
+  "phrases": [
+    "how do I know this payment notice really came from the provider",
+    "stop strangers from sending fake 'order paid' calls to our address",
+    "provider gave me a secret to check its incoming calls",
+    "anyone who guesses our url could tell us an invoice has been paid",
+    "stripe sends a header with t= and v1= that i am supposed to check",
+    "there is a long jumble of letters in the header and it never matches mine",
+    "hmac header, verify incoming call",
+    "wax seal on a letter, so you see it's from the king and nobody opened it"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Signs webhook deliveries when a secret has been set."
+    },
+    {
+      "work": "Stripe",
+      "kind": "website",
+      "year": null,
+      "how": "Signs the events it sends so that receivers can verify them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Receive Stripe events in your webhook endpoint",
+      "url": "https://docs.stripe.com/webhooks",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Standard Webhooks specification",
+      "url": "https://github.com/standard-webhooks/standard-webhooks/blob/main/spec/standard-webhooks.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

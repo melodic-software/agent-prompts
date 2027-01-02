@@ -1,0 +1,44 @@
+{
+  "term": "Walk-forward validation",
+  "aka": ["Time series cross-validation", "Rolling-origin evaluation"],
+  "meaning": "Testing a forecast as it would really be used: learn only from the past, predict the next stretch, step ahead in time and repeat.",
+  "definition": "Time series cross-validation that trains on past observations, tests on the next period, and rolls the origin forward.",
+  "phrases": [
+    "test a sales forecast without ever letting it see the future",
+    "shuffling my daily data before testing gives unrealistically good scores",
+    "replay history month by month to see how good my forecasts were",
+    "my betting system must prove itself day by day, knowing only what was known that morning",
+    "scikit-learn time split figure where the blue part grows and the red block steps right",
+    "i learn until march, guess april, then learn until april and guess may",
+    "learn past, guess next, repeat",
+    "reading a crime story and guessing the next chapter before turning each page"
+  ],
+  "examples": [
+    {
+      "work": "Prophet",
+      "kind": "software",
+      "year": null,
+      "how": "Measures forecast error by replaying history from several cutoff dates."
+    },
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "Includes a splitter whose test data always comes after the training data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Time series cross-validation, Forecasting: Principles and Practice",
+      "url": "https://otexts.com/fpp3/tscv.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is data leakage in machine learning?, IBM",
+      "url": "https://www.ibm.com/think/topics/data-leakage-machine-learning",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

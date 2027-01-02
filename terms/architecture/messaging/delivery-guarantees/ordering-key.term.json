@@ -1,0 +1,44 @@
+{
+  "term": "Ordering key",
+  "aka": ["message group ID"],
+  "meaning": "A label the sender puts on each message, such as a customer number, so that messages with the same label arrive in the sequence sent, while others may overtake.",
+  "definition": "Message attribute grouping messages that the broker must deliver in publication order.",
+  "phrases": [
+    "updates for the same customer arrive in the wrong sequence",
+    "keep messages about one account in sequence, others can run in parallel",
+    "Google Pub/Sub delivers changes to one record mixed up",
+    "address change overtakes the account creation for one client, sender should tie them together",
+    "amazon sqs fifo makes me fill in a group field when sending, what goes there",
+    "i put the client id on what i publish, now his news comes in line",
+    "publish field keeps same-customer messages sequential",
+    "kids with the same colored wristband stay behind each other, other colors may pass"
+  ],
+  "examples": [
+    {
+      "work": "Amazon SQS",
+      "kind": "software",
+      "year": null,
+      "how": "FIFO queues keep order within each message group ID."
+    },
+    {
+      "work": "Google Cloud Pub/Sub",
+      "kind": "software",
+      "year": null,
+      "how": "Publishers set an ordering key to get related messages in order."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Order messages - Pub/Sub",
+      "url": "https://cloud.google.com/pubsub/docs/ordering",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Amazon SQS visibility timeout",
+      "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

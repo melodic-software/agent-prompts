@@ -1,0 +1,38 @@
+{
+  "term": "Functional options pattern",
+  "aka": ["Functional options"],
+  "meaning": "In Go, I create something with only the settings I care about, by passing any number of small functions that each change one setting; everything else keeps its default.",
+  "definition": "Go idiom configuring a constructor through variadic option functions that override defaults.",
+  "phrases": [
+    "Go constructor with many optional settings, without a huge parameter list",
+    "add new settings later without breaking everybody's Go code",
+    "those WithTimeout-style arguments when creating a gRPC client in Go",
+    "my newserver function in go already takes nine arguments and someone wants a tenth",
+    "rob pike's blog post about passing functions to set up a go object",
+    "newclient in golang takes dot dot dot and i hand it withport and withlogger",
+    "golang constructor variadic settings functions",
+    "python has keyword arguments with defaults, how do people fake that in go"
+  ],
+  "examples": [
+    {
+      "work": "gRPC-Go",
+      "kind": "software",
+      "year": null,
+      "how": "Dial and server options are passed as With-style functions"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Functional options for friendly APIs, Dave Cheney",
+      "url": "https://dave.cheney.net/2014/10/17/functional-options-for-friendly-apis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Uber Go Style Guide",
+      "url": "https://github.com/uber-go/guide/blob/master/style.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

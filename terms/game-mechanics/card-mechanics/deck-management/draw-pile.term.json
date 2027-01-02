@@ -1,0 +1,62 @@
+{
+  "term": "Draw pile",
+  "aka": ["library", "draw deck"],
+  "meaning": "The face-down stack that I take my next cards from, without knowing what comes up.",
+  "definition": "Face-down stack, normally in hidden order, from which players draw cards.",
+  "phrases": [
+    "what is the face-down stack called that you take cards from",
+    "show players how many cards are left to pick up",
+    "the stack in the middle of the table in Uno that you take from",
+    "where do i take my next card from, and may i count what's left",
+    "solitaire, the closed stack in the corner that i click for new cards",
+    "pile with only the backs showing, i take the top one each turn",
+    "closed stack to take cards from",
+    "the pick-up heap, upside down so nobody can cheat"
+  ],
+  "examples": [
+    {
+      "work": "Slay the Spire",
+      "kind": "game",
+      "year": 2017,
+      "how": "Each turn deals new cards from it, and players may inspect its contents."
+    },
+    {
+      "work": "Dominion",
+      "kind": "game",
+      "year": 2008,
+      "how": "Each player draws new cards from a personal shuffled stack."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Each player draws from a personal stack called the library."
+    },
+    {
+      "work": "UNO",
+      "kind": "game",
+      "year": 1971,
+      "how": "Players who cannot play take a card from it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary of card game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_card_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Magic: The Gathering Comprehensive Rules, hyperlinked",
+      "url": "https://yawgatog.com/resources/magic-rules/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mulligan",
+      "url": "https://mtg.wiki/page/Mulligan",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "term": "Screen reader",
+  "aka": [],
+  "meaning": "Software that speaks aloud or puts into braille everything on a phone or computer, so blind people can move through it and use it.",
+  "definition": "Assistive software that renders content and controls as speech or braille and enables nonvisual operation.",
+  "phrases": [
+    "How do blind people use a phone or a website?",
+    "Program that says every button and link out loud",
+    "My phone suddenly talks and reads everything I touch",
+    "i am losing my sight and still need to do my emails",
+    "the thing in my iphone that says what is under my finger, for blind people",
+    "the computer says button, link, heading, button while i press keys",
+    "talking computer for the blind",
+    "my blind neighbour has a robot lady in her laptop who tells her everything"
+  ],
+  "examples": [
+    {
+      "work": "The Last of Us Part II",
+      "kind": "game",
+      "year": 2020,
+      "how": "Can read menus and on-screen text aloud to the player."
+    },
+    {
+      "work": "JAWS",
+      "kind": "software",
+      "year": null,
+      "how": "Long-established program for Windows, common in workplaces."
+    },
+    {
+      "work": "NVDA",
+      "kind": "software",
+      "year": null,
+      "how": "Free program that speaks the contents of a Windows computer."
+    },
+    {
+      "work": "VoiceOver",
+      "kind": "software",
+      "year": null,
+      "how": "Built into Apple devices and controlled by gestures or keys."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tools and techniques",
+      "url": "https://www.w3.org/WAI/people-use-web/tools-techniques/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Screen reader",
+      "url": "https://en.wikipedia.org/wiki/Screen_reader",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

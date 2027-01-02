@@ -1,0 +1,38 @@
+{
+  "term": "Pilot test",
+  "aka": ["Pilot study", "pilot testing", "pilot session"],
+  "meaning": "A small rehearsal of your study with one or a few people, to find unclear instructions, technical trouble and bad timing before the real one.",
+  "definition": "Small trial run that checks a study's tasks, wording, timing and technology before data collection.",
+  "phrases": [
+    "our first interview failed because nobody understood the instructions",
+    "try out my survey on a few people before sending it out",
+    "rehearsing an experiment with one volunteer to see how long it takes",
+    "i don't want to discover confusing tasks when fifty participants are already booked",
+    "mythbusters always tried things small before the big bang, i need that for my experiment with people",
+    "i let my flatmate go through all my study tasks first and note where she gets stuck",
+    "trial run of study, few people",
+    "theater folks have a dress rehearsal, what do scientists have before the real thing"
+  ],
+  "examples": [
+    {
+      "work": "Rocket Surgery Made Easy",
+      "kind": "book",
+      "year": 2009,
+      "how": "Steve Krug recommends a trial run before the real usability tests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pilot study - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pilot_study",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pilot Testing: Getting It Right Before the First Time - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/pilot-testing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

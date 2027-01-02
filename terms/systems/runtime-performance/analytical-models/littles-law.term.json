@@ -1,0 +1,38 @@
+{
+  "term": "Little's law",
+  "aka": [],
+  "meaning": "A simple rule: the average number of people inside a shop equals how many arrive per minute times how many minutes each one stays.",
+  "definition": "Queueing law: mean number in a stable system equals arrival rate times mean time inside.",
+  "phrases": [
+    "work out the average wait from the line length and arrival rate",
+    "formula linking unfinished tasks, finishing rate and how long each takes",
+    "how many requests are open at once at 200 per second",
+    "we have 40 open tickets and close 8 a day, how long does one take",
+    "kanban rule that says start fewer things and each one is done sooner",
+    "from heads in the cafe and arrivals per hour i get how long they stay",
+    "number inside equals arrivals times stay",
+    "how many hospital beds if 10 patients come daily and each stays 4 days"
+  ],
+  "examples": [
+    {
+      "work": "A Proof for the Queuing Formula: L = λW",
+      "kind": "paper",
+      "year": 1961,
+      "how": "John Little proves the rule in general form."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scaling Memcache at Facebook - USENIX NSDI 2013",
+      "url": "https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Little's law - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Little's_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

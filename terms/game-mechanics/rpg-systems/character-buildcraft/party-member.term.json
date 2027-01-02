@@ -1,0 +1,56 @@
+{
+  "term": "Party member",
+  "aka": [],
+  "meaning": "One of the heroes who travel and fight together in your group, each with their own health, skills and equipment.",
+  "definition": "Character in an adventuring group, controlled by a player or the computer.",
+  "phrases": [
+    "what do you call each hero in my traveling group",
+    "show health bars for everyone who adventures together with me",
+    "the healer in our Dungeons & Dragons group, seen as one of the team",
+    "i can only change clothes for my main hero, what about the girl who travels with him",
+    "tifa or barret in final fantasy vii, the people who fight beside cloud",
+    "four faces at the side of the screen, each with its own health",
+    "companion fighting at my side",
+    "like one musician in the band, but with a sword"
+  ],
+  "examples": [
+    {
+      "work": "Baldur's Gate 3",
+      "kind": "game",
+      "year": 2020,
+      "how": "Hero and companions each have their own turn, skills and equipment."
+    },
+    {
+      "work": "Dungeons & Dragons",
+      "kind": "game",
+      "year": 1974,
+      "how": "Each player usually plays one adventurer of the group."
+    },
+    {
+      "work": "Final Fantasy VII",
+      "kind": "game",
+      "year": 1997,
+      "how": "Cloud and his allies fight side by side, each with own commands."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Party (role-playing games)",
+      "url": "https://en.wikipedia.org/wiki/Party_(role-playing_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/upgrades-equipment-and-skill-trees",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "itch.io",
+      "url": "https://itch.io/blog/775334/turn-based-rpgs",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Adversarial evaluation",
+  "aka": ["adversarial testing"],
+  "meaning": "Checking an AI by deliberately feeding it tricky or hostile inputs, made to trip it up, instead of the ordinary questions it usually gets.",
+  "definition": "Evaluation using inputs deliberately crafted to provoke failure and expose weaknesses.",
+  "phrases": [
+    "try to trick my chatbot on purpose before customers do",
+    "it does fine normally but falls apart on sneaky questions",
+    "test whether a few misleading sentences fool the reading model",
+    "before launch i want someone to throw nasty trick questions at our assistant",
+    "like the grandma bedtime story trick on chatbots, only done as a planned test",
+    "i change a few letters on purpose and watch whether it gets confused",
+    "hostile trick inputs robustness test",
+    "boxing coach: don't pat the thing, hit it where it hurts and see if it stays up"
+  ],
+  "examples": [
+    {
+      "work": "Adversarial NLI: A New Benchmark for Natural Language Understanding",
+      "kind": "paper",
+      "year": 2019,
+      "how": "People wrote examples specifically to fool the current best model."
+    },
+    {
+      "work": "Adversarial Examples for Evaluating Reading Comprehension Systems",
+      "kind": "paper",
+      "year": 2017,
+      "how": "Distracting sentences added to passages mislead question-answering systems."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Adversarial Testing for Generative AI",
+      "url": "https://developers.google.com/machine-learning/guides/adv-testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adversarial Examples for Evaluating Reading Comprehension Systems",
+      "url": "https://arxiv.org/abs/1707.07328",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

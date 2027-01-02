@@ -1,0 +1,44 @@
+{
+  "term": "Smoothing group",
+  "aka": [],
+  "meaning": "Numbered sets of faces on a 3D model: neighbors in the same set look like one rounded surface, while a crisp edge shows between different sets.",
+  "definition": "Numbered face set: shading blends smoothly across faces sharing a number and breaks into hard edges otherwise.",
+  "phrases": [
+    "make the can's side look round but keep its rim crisp",
+    "number the faces so some blend softly and others stay crisp",
+    "imported model looks blotchy because the soft and crisp edges were lost",
+    "my barrel's lid and side melt together, i need them sorted into separate sets",
+    "3ds max panel with little buttons from 1 to 32",
+    "i give two sides the number 1 and the line between them disappears",
+    "same number means soft join",
+    "faces on the same team blend, rival teams keep a border"
+  ],
+  "examples": [
+    {
+      "work": "Autodesk 3ds Max",
+      "kind": "software",
+      "year": null,
+      "how": "Artists assign numbers to faces to control soft and hard edges."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/en/blog/games/e-book-for-level-designers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Smoothing group",
+      "url": "https://en.wikipedia.org/wiki/Smoothing_group",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Texture Baking",
+      "url": "https://wiki.polycount.com/wiki/Texture_Baking",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

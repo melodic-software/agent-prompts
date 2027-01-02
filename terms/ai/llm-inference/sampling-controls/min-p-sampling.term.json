@@ -1,0 +1,44 @@
+{
+  "term": "Min-p sampling",
+  "aka": ["min-p"],
+  "meaning": "A setting that drops every next word whose chance is below a set fraction of the likeliest word's chance, so the cutoff moves with the AI's confidence.",
+  "definition": "Truncation sampling that keeps tokens whose probability is at least a set fraction of the top token's.",
+  "phrases": [
+    "AI writes nonsense when I turn up the creativity",
+    "cut unlikely words relative to the most likely one",
+    "story-writing AI settings, a cutoff that adapts to how sure it is",
+    "at high creativity my story characters suddenly speak chinese in the middle of a scene",
+    "sillytavern people recommend 0.05 to 0.1 of it instead of the older cutoffs",
+    "when one word has 80 percent almost nothing else survives, when all have 3 many stay",
+    "cutoff as fraction of best word",
+    "only runners with at least a tenth of the winner's points may enter the raffle"
+  ],
+  "examples": [
+    {
+      "work": "Turning Up the Heat: Min-p Sampling for Creative and Coherent LLM Outputs",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Describes the method and compares it with top-p."
+    },
+    {
+      "work": "llama.cpp",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it among the sampling settings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Generation, Hugging Face Transformers",
+      "url": "https://huggingface.co/docs/transformers/main_classes/text_generation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Turning Up the Heat: Min-p Sampling for Creative and Coherent LLM Outputs",
+      "url": "https://arxiv.org/abs/2407.01082",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

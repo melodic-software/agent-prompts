@@ -1,0 +1,38 @@
+{
+  "term": "Above the fold",
+  "aka": ["above-the-fold content"],
+  "meaning": "The part of a web page visible right after it opens, before you scroll, like a newspaper's top half on the stand.",
+  "definition": "Region of a page visible without scrolling, named for a folded newspaper's upper half.",
+  "phrases": [
+    "What do you call the part of a page visible without scrolling?",
+    "I want visitors to see the main button before they scroll",
+    "The biggest headline on a newspaper that is folded in half",
+    "nobody clicks sign up because it sits too far down the page",
+    "amazon shows its best offers before i even touch the mouse wheel",
+    "page opens and i see a photo and half a sentence, the rest is lower down",
+    "first visible part of page",
+    "i run a kiosk, which half of the paper do people see on the rack"
+  ],
+  "examples": [
+    {
+      "work": "Google Search",
+      "kind": "website",
+      "year": null,
+      "how": "The home page shows the search box and its buttons without scrolling."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Above the fold (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Above-the-fold",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Fold Manifesto (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/page-fold-manifesto/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

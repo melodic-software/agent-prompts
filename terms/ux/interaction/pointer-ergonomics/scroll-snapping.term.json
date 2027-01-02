@@ -1,0 +1,38 @@
+{
+  "term": "Scroll snapping",
+  "aka": ["Scroll snap"],
+  "meaning": "You flick through a row of pictures or pages and let go anywhere, and the view always comes to rest neatly on one item, never halfway between two.",
+  "definition": "Settling of a scroll at defined snap positions, aligning an item with the viewport's edge or center.",
+  "phrases": [
+    "photo row always stops exactly on one picture after I flick",
+    "make my sideways gallery stop aligned instead of between two cards",
+    "short video app always lands on one full video per flick",
+    "my product cards always stop cut in half on phones",
+    "app store preview pictures line up each time i push them along",
+    "i let go and it slid the last bit into place by itself",
+    "carousel lines up after flick",
+    "turntable for dishes that clicks, so a plate always stops right in front of me"
+  ],
+  "examples": [
+    {
+      "work": "TikTok",
+      "kind": "software",
+      "year": null,
+      "how": "The feed settles on one full-screen video after each swipe."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Scroll Snap Module Level 1",
+      "url": "https://www.w3.org/TR/css-scroll-snap-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS scroll snap",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll_snap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

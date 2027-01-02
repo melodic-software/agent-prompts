@@ -1,0 +1,44 @@
+{
+  "term": "Deduplication window",
+  "aka": ["deduplication interval", "duplicate detection window"],
+  "meaning": "For a limited time, say five minutes, the system remembers which messages it has seen and ignores repeats; a repeat that comes later counts as new.",
+  "definition": "Time span during which a broker remembers message IDs and discards duplicates.",
+  "phrases": [
+    "repeat was ignored at first but accepted ten minutes later",
+    "how long does the system remember that it already saw a message",
+    "client resends an order after an hour and it goes through twice",
+    "double click is caught, but the same order sent again tomorrow goes through",
+    "amazon sqs fifo ignores the same message id for five minutes only",
+    "i test with the same id and have to wait minutes until it is accepted again",
+    "how long repeats are ignored",
+    "bouncer remembers my face for an hour, after that i count as a new guest"
+  ],
+  "examples": [
+    {
+      "work": "Amazon SQS",
+      "kind": "software",
+      "year": null,
+      "how": "Ordered queues ignore repeats that arrive within five minutes."
+    },
+    {
+      "work": "Azure Service Bus",
+      "kind": "software",
+      "year": null,
+      "how": "Remembers message identifiers for a period that can be set."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Duplicate detection (Azure Service Bus)",
+      "url": "https://learn.microsoft.com/en-us/azure/service-bus-messaging/duplicate-detection",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exactly-once processing in Amazon SQS",
+      "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/FIFO-queues-exactly-once-processing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

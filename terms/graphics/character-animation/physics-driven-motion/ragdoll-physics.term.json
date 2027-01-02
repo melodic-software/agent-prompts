@@ -1,0 +1,56 @@
+{
+  "term": "Ragdoll physics",
+  "aka": ["Ragdoll"],
+  "meaning": "When someone in a game dies, the body goes limp and tumbles down the stairs differently every time.",
+  "definition": "Physics simulation of a character body as jointed rigid bodies that fall and collide.",
+  "phrases": [
+    "dead enemies flop and tumble differently every time",
+    "make the body fall limp down the stairs",
+    "game where a goat goes floppy after crashing into things",
+    "my enemies always die with the same fall, i want them to crumple by themselves",
+    "skate 3, when you crash and he rolls down the steps like a sack",
+    "he is dead and his arms and legs fly around like cooked spaghetti",
+    "lifeless body tumbling in game",
+    "our crash test dummies fall like that too, what do game people call it"
+  ],
+  "examples": [
+    {
+      "work": "Goat Simulator",
+      "kind": "game",
+      "year": 2014,
+      "how": "The goat can go limp and tumble through the scenery."
+    },
+    {
+      "work": "Skate 3",
+      "kind": "game",
+      "year": 2010,
+      "how": "Crashing skaters tumble limply, with a mode built around falls."
+    },
+    {
+      "work": "Half-Life 2",
+      "kind": "game",
+      "year": 2004,
+      "how": "Killed enemies collapse limply and bump into their surroundings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PhysX: Articulations",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Articulations.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2011.09201",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Ragdoll physics",
+      "url": "https://en.wikipedia.org/wiki/Ragdoll_physics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

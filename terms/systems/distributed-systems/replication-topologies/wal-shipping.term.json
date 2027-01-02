@@ -1,0 +1,44 @@
+{
+  "term": "WAL shipping",
+  "aka": ["Write-ahead log shipping", "Log shipping"],
+  "meaning": "The main server's diary of changes is constantly copied to a spare server, which replays it and can take over after a failure.",
+  "definition": "Replication that sends a primary's write-ahead log to a standby, which replays it.",
+  "phrases": [
+    "keep a standby Postgres server current by copying its change files",
+    "spare database that can take over when the main one dies",
+    "standby server is always a few minutes behind the main one",
+    "if our main postgres burns down i want a second one almost up to date",
+    "postgres archive_command copies each finished 16 mb file to another machine",
+    "a folder on the second server keeps receiving files and it replays them",
+    "send transaction log files to standby",
+    "an assistant copies my diary pages every hour and could carry on if i fall ill"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft SQL Server",
+      "kind": "software",
+      "year": null,
+      "how": "Its log shipping restores transaction log backups on a second server."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Standby servers can replay shipped or streamed log records."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Log-Shipping Standby Servers",
+      "url": "https://www.postgresql.org/docs/current/warm-standby.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Log shipping",
+      "url": "https://en.wikipedia.org/wiki/Log_shipping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

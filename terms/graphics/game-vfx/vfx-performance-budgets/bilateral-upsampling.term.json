@@ -1,0 +1,38 @@
+{
+  "term": "Bilateral upsampling",
+  "aka": ["joint bilateral upsampling", "bilateral upscaling"],
+  "meaning": "Draw smoke or soft shadows at half size to save time, then enlarge them so that they stop cleanly at object outlines without glowing or blocky borders.",
+  "definition": "Upsampling guided by a full-resolution image, such as depth, to keep edges aligned.",
+  "phrases": [
+    "smoke drawn at low resolution leaves blocky outlines around my characters",
+    "enlarge a small effect layer without it leaking over object edges",
+    "cheap way to draw fog small and still get clean borders",
+    "my half size shadow pass has stair steps around the characters when scaled up",
+    "older console shooters had blocky explosions around the gun, how do others avoid that",
+    "fog layer looks right in the sky but spills over the roof line when stretched",
+    "depth aware half resolution upscale",
+    "blowing up a stencil, but the paint must stop exactly at each figure's edge"
+  ],
+  "examples": [
+    {
+      "work": "Joint Bilateral Upsampling",
+      "kind": "paper",
+      "year": 2007,
+      "how": "Enlarges small results with the full-size photo as a guide"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Edge-preserving smoothing",
+      "url": "https://en.wikipedia.org/wiki/Edge-preserving_smoothing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Joint Bilateral Upsampling",
+      "url": "https://johanneskopf.de/publications/jbu/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

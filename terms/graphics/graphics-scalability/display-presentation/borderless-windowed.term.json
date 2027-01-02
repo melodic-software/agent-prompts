@@ -1,0 +1,50 @@
+{
+  "term": "Borderless windowed",
+  "aka": ["borderless fullscreen", "windowed fullscreen", "fullscreen windowed"],
+  "meaning": "The game fills my whole screen but is really a window without a frame, so I can switch to other programs instantly without the screen going black.",
+  "definition": "Display mode with a frameless window covering the whole screen, allowing instant switching to other programs.",
+  "phrases": [
+    "game fills the screen but other programs open instantly on top",
+    "switch between game and chat without the screen going black",
+    "play on one monitor and use the browser on the other",
+    "answer messages in the middle of a match without the game minimizing itself",
+    "League of Legends has full screen, window and a third choice without a frame",
+    "game covers everything, but the windows key makes the taskbar pop up over it",
+    "frameless full-size game window",
+    "game is as big as the screen, but dad can open his mail on top right away"
+  ],
+  "examples": [
+    {
+      "work": "Cyberpunk 2077",
+      "kind": "game",
+      "year": 2020,
+      "how": "Its video settings offer this beside ordinary window and fullscreen modes."
+    },
+    {
+      "work": "Overwatch",
+      "kind": "game",
+      "year": 2016,
+      "how": "Its video settings offer this as one of the display modes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Demystifying Fullscreen Optimizations",
+      "url": "https://devblogs.microsoft.com/directx/demystifying-full-screen-optimizations/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crowd control (video games)",
+      "url": "https://en.wikipedia.org/wiki/Crowd_control_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nonblurry integer-ratio scaling (Marat Tanalin)",
+      "url": "https://tanalin.com/en/articles/integer-scaling/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

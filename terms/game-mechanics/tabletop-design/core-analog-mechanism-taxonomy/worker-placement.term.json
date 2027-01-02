@@ -1,0 +1,51 @@
+{
+  "term": "Worker placement",
+  "aka": [],
+  "meaning": "You put your little figures on spots of the board to do what the spot offers, and a taken spot is usually closed to everybody else this round.",
+  "definition": "Mechanism of placing workers on action spaces to claim actions, usually blocking others.",
+  "phrases": [
+    "someone took the spot I needed and I had to do something else",
+    "board game where you send little people to do jobs",
+    "sending family members to plow and fetch wood in Agricola",
+    "want players to fight over jobs on the board without any battles",
+    "lords of waterdeep, sending my agents to a building before others get there",
+    "i put my little wooden man on the forest and got wood",
+    "pawns on job spots first come",
+    "like the shift plan at work, once a task has a name on it nobody else gets it"
+  ],
+  "examples": [
+    {
+      "work": "Dune: Imperium",
+      "kind": "game",
+      "year": 2020,
+      "how": "Agents are sent to board spaces, guided by the cards played."
+    },
+    {
+      "work": "Lords of Waterdeep",
+      "kind": "game",
+      "year": 2012,
+      "how": "Agents go to city buildings to recruit adventurers for quests."
+    },
+    {
+      "work": "Agricola",
+      "kind": "game",
+      "year": 2007,
+      "how": "Family members take farm actions that are then closed to others."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Game mechanics",
+      "url": "https://en.wikipedia.org/wiki/Game_mechanics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://wikipedia.com/wiki/Gamemode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Dynamic friction",
+  "aka": ["kinetic friction"],
+  "meaning": "The rubbing resistance between two surfaces that are already sliding over each other, which slows a skidding box until it stops.",
+  "definition": "Friction between surfaces in relative sliding motion, opposing the sliding and usually weaker than static friction.",
+  "phrases": [
+    "Why is a heavy box easier to push once it is moving",
+    "I want a sliding crate to slow down and stop by itself",
+    "What slows a hockey puck or a skidding car with locked wheels",
+    "my thrown book glides across the table forever, it should lose speed as it scrapes",
+    "curling players sweep the ice so the stone glides farther, what do they make smaller",
+    "the fridge is moving now, it scrapes along and stops when i stop",
+    "resistance while already sliding",
+    "hands burn when i slide down the gym rope, what is that rubbing called"
+  ],
+  "examples": [
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Physics materials have separate static and dynamic friction values."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PhysX: Rigid Body Dynamics",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/RigidBodyDynamics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Friction",
+      "url": "https://en.wikipedia.org/wiki/Kinetic_friction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

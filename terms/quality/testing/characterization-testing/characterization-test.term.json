@@ -1,0 +1,38 @@
+{
+  "term": "Characterization test",
+  "aka": ["Pinning test", "characterization testing"],
+  "meaning": "Before touching old code that nobody fully understands, people write automatic checks that record what it does today, right or wrong, to notice any accidental change.",
+  "definition": "Test that pins down the actual current behavior of legacy code to detect unintended changes.",
+  "phrases": [
+    "have to change ancient code without tests and fear breaking it",
+    "capture what the old system does now before I clean it up",
+    "inherited a payroll program that no one understands, want a safety net",
+    "boss wants a small change in a 20-year-old program, i don't dare touch it",
+    "book by michael feathers about old code, first pin down what it really does",
+    "i run it, see 42, and write 'must be 42', right or not",
+    "record current behavior before refactoring",
+    "i repair old clocks and photograph every gear before taking one apart, same with programs"
+  ],
+  "examples": [
+    {
+      "work": "Working Effectively with Legacy Code",
+      "kind": "book",
+      "year": 2004,
+      "how": "Michael Feathers introduces the term as preparation for changing old code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Characterization test",
+      "url": "https://en.wikipedia.org/wiki/Characterization_test",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The key points of Working Effectively with Legacy Code",
+      "url": "https://understandlegacycode.com/blog/key-points-of-working-effectively-with-legacy-code/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "NO_COLOR",
+  "aka": ["NO_COLOR convention"],
+  "meaning": "One setting that tells all command line tools to print plain text without any red, green or other tints.",
+  "definition": "Environment variable by which users ask command-line tools to omit color from output.",
+  "phrases": [
+    "turn off colored text in every command line tool at once",
+    "yellow text on my white command window is impossible to read",
+    "my tool should respect users who want only plain black and white",
+    "i am color blind and the red on green text in my terminal is useless to me",
+    "pytest paints everything yellow and red, one switch to make it and all others plain",
+    "i want the letters all the same shade, no green, no purple",
+    "plain terminal text for every program",
+    "black and white television setting for all my command programs"
+  ],
+  "examples": [
+    {
+      "work": "Homebrew",
+      "kind": "software",
+      "year": null,
+      "how": "Prints without color when the variable is set."
+    },
+    {
+      "work": "no-color.org",
+      "kind": "website",
+      "year": null,
+      "how": "States the convention and lists software that follows it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NO_COLOR",
+      "url": "https://no-color.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "esbuild: API",
+      "url": "https://esbuild.github.io/api/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FORCE_COLOR",
+      "url": "https://force-color.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

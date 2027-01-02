@@ -1,0 +1,38 @@
+{
+  "term": "Feature flag",
+  "aka": ["feature toggle", "feature switch"],
+  "meaning": "The new function is already in the program, but hidden. We can turn it on or off for chosen people without putting out a new version.",
+  "definition": "Runtime condition that enables or disables functionality through configuration, without deploying new code.",
+  "phrases": [
+    "colleague has the new menu but I do not, same app version",
+    "turn a new function on for some people without a new release",
+    "hidden page in Chrome where you switch on unfinished functions",
+    "want to show the new page only to my test customers for now",
+    "minecraft has switches for trying unfinished things when i make a new world",
+    "there is an if around my new code and a website where i click it on",
+    "turn app functions on remotely",
+    "light switch for parts of an app, so the boss can flip them himself"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Its flags page lets users switch experimental functions on and off."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Feature toggle",
+      "url": "https://en.wikipedia.org/wiki/Feature_toggle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Feature Toggles (aka Feature Flags)",
+      "url": "https://martinfowler.com/articles/feature-toggles.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

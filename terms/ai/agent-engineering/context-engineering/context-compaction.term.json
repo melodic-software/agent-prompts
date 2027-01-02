@@ -1,0 +1,44 @@
+{
+  "term": "Context compaction",
+  "aka": ["Compaction", "Conversation compaction"],
+  "meaning": "When a long conversation with an AI nears its size limit, the older part is replaced by a short summary so that work can go on.",
+  "definition": "Context management that replaces earlier session history with a summary to stay within the context window.",
+  "phrases": [
+    "AI summarized our long chat and then forgot a detail I had mentioned",
+    "keep a very long AI session going without starting a new one",
+    "coding assistant pauses, shortens the history and carries on",
+    "the chat is nearly full, boil it down so i needn't start over",
+    "claude code made room in our conversation and now knows only the outline",
+    "a bar hits 100 percent, then a short recap stands where our messages were",
+    "shorten old chat, keep going",
+    "'previously on' recap like in a tv series, but for my endless ai chat"
+  ],
+  "examples": [
+    {
+      "work": "Claude Code",
+      "kind": "software",
+      "year": null,
+      "how": "Summarizes earlier conversation when the session gets too long."
+    },
+    {
+      "work": "Codex CLI",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a command that condenses a long conversation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Effective context engineering for AI agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compaction (Claude documentation)",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/compaction",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

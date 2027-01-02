@@ -1,0 +1,38 @@
+{
+  "term": "Steering vector",
+  "aka": ["Control vector"],
+  "meaning": "A list of numbers added to an AI's inner activity while it writes, which pushes its answers toward a trait such as politeness, without retraining.",
+  "definition": "Direction in activation space representing a trait or concept, added at inference to steer output.",
+  "phrases": [
+    "make a model more cheerful without retraining or longer instructions",
+    "add something inside the model that pushes every answer toward honesty",
+    "local chatbot settings with a file that shifts its personality",
+    "small add-on that makes my local model always polite, no long prompt",
+    "blog post where mistral went on an acid trip after adding numbers to its layers",
+    "subtract sad from happy, add the rest to the layers and it gets jolly",
+    "add numbers inside model, change tone",
+    "a pinch of salt in the robot's pot and every spoonful tastes of it"
+  ],
+  "examples": [
+    {
+      "work": "Steering Llama 2 via Contrastive Activation Addition",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Adds averaged differences between contrasting examples to shift behavior"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steering Language Models With Activation Engineering",
+      "url": "https://arxiv.org/abs/2308.10248",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet",
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

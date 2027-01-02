@@ -1,0 +1,38 @@
+{
+  "term": "Data Vault bridge table",
+  "aka": ["Bridge table"],
+  "meaning": "Our warehouse splits everything into keys, relationships and history, so reports must connect many tables. I want the chain of keys across several relationships stored ready-made.",
+  "definition": "Data Vault query-assistance table storing keys along a path of hubs and links.",
+  "phrases": [
+    "query walks through five relationship tables and takes forever",
+    "store the path from customer to order to product once, ready-made",
+    "speed up reports on a warehouse split into keys and relationships",
+    "each report hops over the same six tables again, save that hop somewhere",
+    "saved route in google maps, no working out each turn again, but between tables",
+    "one helper table has all the ids side by side, so i join once",
+    "shortcut table for long joins",
+    "direct flight instead of changing planes five times, but between our tables"
+  ],
+  "examples": [
+    {
+      "work": "Building a Scalable Data Warehouse with Data Vault 2.0",
+      "kind": "book",
+      "year": 2015,
+      "how": "Covers such helper tables for faster queries."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bridge tables – AutomateDV documentation",
+      "url": "https://automate-dv.readthedocs.io/en/latest/tutorial/tut_bridges/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data vault modeling - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Data_vault_modeling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

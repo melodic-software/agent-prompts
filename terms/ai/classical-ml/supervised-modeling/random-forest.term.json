@@ -1,0 +1,44 @@
+{
+  "term": "Random forest",
+  "aka": [],
+  "meaning": "Hundreds of yes-or-no question charts, each grown from a different lucky draw of rows and columns, vote together on the answer.",
+  "definition": "Bagging ensemble of decision trees with random feature subsampling, predicting by vote or average.",
+  "phrases": [
+    "many decision trees vote and the majority wins",
+    "one decision tree changes completely with slightly different data",
+    "good first model for a spreadsheet without much tuning",
+    "one yes or no chart is too moody, can i ask a few hundred and take the majority",
+    "xbox kinect found my arms and legs with lots of little question trees",
+    "it grew 500 flowcharts, every one saw other rows, and then they all voted",
+    "crowd of voting question charts",
+    "that accidental woods method for tables, my colleague swears by it"
+  ],
+  "examples": [
+    {
+      "work": "Random Forests",
+      "kind": "paper",
+      "year": 2001,
+      "how": "Leo Breiman's paper that established the method and its name."
+    },
+    {
+      "work": "Kinect",
+      "kind": "device",
+      "year": null,
+      "how": "Its body tracking was built on decision forests that label body parts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ensembles: gradient boosting, random forests, bagging, voting, stacking",
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Random forest",
+      "url": "https://en.wikipedia.org/wiki/Random_forest",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

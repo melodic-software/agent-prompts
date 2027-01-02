@@ -1,0 +1,44 @@
+{
+  "term": "Big-step semantics",
+  "aka": ["Big-step operational semantics", "Natural semantics"],
+  "meaning": "Rules define a language by saying directly which final result each whole piece of a program gives, without listing the moments in between.",
+  "definition": "Operational semantics whose inference rules relate each expression directly to its final value.",
+  "phrases": [
+    "rules that jump from an expression straight to its final value",
+    "define how my little language runs, like a recursive interpreter",
+    "lecture notes use a down arrow between expression and result",
+    "for my interpreter proof i only care what comes out, not every tiny move",
+    "gilles kahn's style of rules, where a whole expression gives its value in one go",
+    "on the slide 2 + 3 * 4 goes straight to 14 below one long line",
+    "rules straight to the end result",
+    "a travel diary that only says left berlin, arrived in rome, as rules for code"
+  ],
+  "examples": [
+    {
+      "work": "The Definition of Standard ML",
+      "kind": "book",
+      "year": 1990,
+      "how": "Defines a whole language with evaluation rules in this style."
+    },
+    {
+      "work": "Natural Semantics",
+      "kind": "paper",
+      "year": 1987,
+      "how": "Gilles Kahn's paper gives the style its other name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Smallstep - Software Foundations",
+      "url": "https://softwarefoundations.cis.upenn.edu/plf-current/Smallstep.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Big-step semantics",
+      "url": "https://en.wikipedia.org/wiki/Big-step_semantics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

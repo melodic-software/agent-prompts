@@ -1,0 +1,50 @@
+{
+  "term": "Chart tooltip",
+  "aka": ["data tooltip", "tooltip"],
+  "meaning": "When you point at a spot on a graph, a small box pops up beside it with the exact numbers for that spot.",
+  "definition": "Pop-up showing exact values for a graphical mark on hover, tap or focus.",
+  "phrases": [
+    "little box with the exact number when I hover over a graph",
+    "show the value of a point only when the mouse is on it",
+    "the popup on a stock price graph when you move along the line",
+    "graph is too small to print every value, they should only appear when somebody points",
+    "our world in data maps tell me the country's figure when i touch it",
+    "i hold the mouse over a column and a tiny window says 4,312",
+    "number appears on mouse over",
+    "waiter who whispers the price when i point at a dish, but for graphs"
+  ],
+  "examples": [
+    {
+      "work": "Grafana",
+      "kind": "software",
+      "year": null,
+      "how": "Hovering over a time graph shows the values at that moment."
+    },
+    {
+      "work": "Our World in Data",
+      "kind": "website",
+      "year": null,
+      "how": "Pointing at a country or line opens a box with its values."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tooltip | Chart.js",
+      "url": "https://www.chartjs.org/docs/latest/configuration/tooltip.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tooltip - ApexCharts documentation",
+      "url": "https://apexcharts.com/docs/tooltip/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tooltip - Highcharts documentation",
+      "url": "https://www.highcharts.com/docs/chart-concepts/tooltip",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "HTTP pipelining",
+  "aka": ["pipelining"],
+  "meaning": "The browser sends several page requests in a row without waiting for answers, but the website must still answer them strictly in the order asked.",
+  "definition": "HTTP/1.1 feature that sends several requests without awaiting responses, which must return in request order.",
+  "phrases": [
+    "send several web requests without waiting for each answer",
+    "answers must return in the order asked, so one slow one blocks",
+    "old Firefox speed tweak that sent many requests at once",
+    "satellite internet, want to ask for ten pages at once over plain http/1.1",
+    "old opera browser fired off the next requests before the first reply was back",
+    "i paste three get requests into one connection and the replies come back in the same sequence",
+    "http 1.1 requests back to back",
+    "ordering five drinks in one breath, barman serves them strictly first to last"
+  ],
+  "examples": [
+    {
+      "work": "RFC 2068",
+      "kind": "standard",
+      "year": 1997,
+      "how": "Allows clients to send requests without waiting for each response."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9112: HTTP/1.1",
+      "url": "https://www.rfc-editor.org/rfc/rfc9112.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP pipelining",
+      "url": "https://en.wikipedia.org/wiki/HTTP_pipelining",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Connection coalescing experiments (Cloudflare)",
+      "url": "https://blog.cloudflare.com/connection-coalescing-experiments/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

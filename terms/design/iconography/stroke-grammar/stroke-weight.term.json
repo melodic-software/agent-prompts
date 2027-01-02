@@ -1,0 +1,44 @@
+{
+  "term": "Stroke weight",
+  "aka": ["stroke width", "line weight"],
+  "meaning": "How thick or thin the lines of a drawing or a set of small symbols are.",
+  "definition": "Thickness of the lines forming a drawing, icon or letterform.",
+  "phrases": [
+    "lines of some symbols look bolder than the others",
+    "make all symbols in my set look equally bold",
+    "our app symbols look too thin next to the text",
+    "my symbols look skinny beside the bold heading, how do i fatten the lines",
+    "powerpoint, where i pick one and a half or three points for a line",
+    "i used a fat marker for one drawing and a fine pen for the other",
+    "how fat should lines be",
+    "tattoo artist: fine needle or thick one, but for little screen symbols"
+  ],
+  "examples": [
+    {
+      "work": "Material Symbols",
+      "kind": "software",
+      "year": null,
+      "how": "Line thickness can be adjusted from thin to bold."
+    },
+    {
+      "work": "SF Symbols",
+      "kind": "software",
+      "year": null,
+      "how": "Symbols come in weights that match the text beside them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C: SVG 2, Painting",
+      "url": "https://www.w3.org/TR/SVG2/painting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Typeface anatomy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Typeface_anatomy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

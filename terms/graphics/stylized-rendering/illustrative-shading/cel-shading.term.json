@@ -1,0 +1,50 @@
+{
+  "term": "Cel shading",
+  "aka": ["Toon shading", "stepped shading"],
+  "meaning": "A computer-made 3D object looks like a cartoon because its light and shade fall into a few flat tones with hard borders instead of blending smoothly.",
+  "definition": "Non-photorealistic shading that quantizes the light gradient into a few flat, hard-edged tones.",
+  "phrases": [
+    "3D game that looks like a cartoon with flat colors and hard shadows",
+    "make shadows on my 3D model one sharp step, not a smooth blend",
+    "that sailing game where the boy with big eyes looks like a cartoon",
+    "tired of realistic graphics, my game should have only light and dark patches like a comic",
+    "jet set radio, the skaters with hard two-step shadows",
+    "the ball has a bright half and a dark half and nothing in between",
+    "3d cartoon look hard shadows",
+    "i paint model kits with just a light and a dark tone, can games do that"
+  ],
+  "examples": [
+    {
+      "work": "Hi-Fi Rush",
+      "kind": "game",
+      "year": 2023,
+      "how": "The whole world is rendered like a colorful comic or cartoon."
+    },
+    {
+      "work": "The Legend of Zelda: The Wind Waker",
+      "kind": "game",
+      "year": 2002,
+      "how": "Characters show flat colors with a hard step into shade."
+    },
+    {
+      "work": "Jet Set Radio",
+      "kind": "game",
+      "year": 2000,
+      "how": "Skaters have flat tones and bold outlines, an early well-known example."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/blog/game-art-styles-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cel shading, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cel_shading",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

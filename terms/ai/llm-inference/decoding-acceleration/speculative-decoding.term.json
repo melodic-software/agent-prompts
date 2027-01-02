@@ -1,0 +1,50 @@
+{
+  "term": "Speculative decoding",
+  "aka": ["speculative sampling", "assisted generation"],
+  "meaning": "A small, fast AI guesses the next several words, and the big one checks them all in one go, so the same quality of answer arrives sooner.",
+  "definition": "Inference acceleration in which cheaply drafted tokens are verified in parallel by the target model.",
+  "phrases": [
+    "big model writes painfully slowly, one word at a time",
+    "speed up answers without changing what the large model would say",
+    "small helper model guesses ahead and the large one approves",
+    "70b at three words a second is unbearable, but i won't accept worse answers",
+    "google says it speeds up the ai overviews in search at the same quality",
+    "four or five words appear in one jump, sometimes only one",
+    "guess ahead, verify together, same output",
+    "the intern finishes the boss's sentences, and the boss nods five words through at once"
+  ],
+  "examples": [
+    {
+      "work": "Fast Inference from Transformers via Speculative Decoding",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Introduces the method with guaranteed identical output distribution."
+    },
+    {
+      "work": "llama.cpp",
+      "kind": "software",
+      "year": null,
+      "how": "Can pair a large local model with a small drafting one."
+    },
+    {
+      "work": "vLLM",
+      "kind": "software",
+      "year": null,
+      "how": "Supports several ways of drafting tokens ahead."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fast Inference from Transformers via Speculative Decoding",
+      "url": "https://arxiv.org/abs/2211.17192",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Speculative decoding, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Speculative_decoding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Downward expansion",
+  "aka": ["downward expander"],
+  "meaning": "Making quiet background noise between words even quieter, gradually rather than cutting it off completely, while the loud parts stay as they are.",
+  "definition": "Dynamics processing that further attenuates signals below a threshold, widening dynamic range.",
+  "phrases": [
+    "room noise creeps up between my sentences",
+    "push quiet background hum down without chopping off words",
+    "reduce drum spill in the pauses but keep it natural",
+    "hard muting sounds unnatural in my interview, the air conditioner should just sink a bit in pauses",
+    "the gentle obs filter that lowers background noise instead of shutting it off",
+    "when i stop talking the hum slides away slowly and does not snap off",
+    "quiet parts quieter, not silent",
+    "i need the reverse of squashing, whatever is already small should get smaller"
+  ],
+  "examples": [
+    {
+      "work": "OBS Studio",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a filter for this that streamers use on microphones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic range compression (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_range_compression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Loop invariant",
+  "aka": [],
+  "meaning": "A fact that is true before the first round of a repeated block of code and after every round, which explains why the final result is right.",
+  "definition": "Assertion true before a loop and preserved by every iteration, hence true on exit.",
+  "phrases": [
+    "what stays true every time my while block repeats",
+    "prove that a repeated summing step gives the right total",
+    "verifier asks me for a condition that each iteration preserves",
+    "my binary search is off by one, i want a sentence that stays right each round",
+    "the algorithms book by cormen proves insertion sort with initialization, maintenance and termination",
+    "i check before the for, after one pass, after two passes, and it is still right",
+    "true before and after every iteration",
+    "while i pick up cards, those in my left hand are always sorted already"
+  ],
+  "examples": [
+    {
+      "work": "Introduction to Algorithms",
+      "kind": "book",
+      "year": 1990,
+      "how": "Textbook that uses it to argue that algorithms are correct."
+    },
+    {
+      "work": "Dafny",
+      "kind": "software",
+      "year": null,
+      "how": "Programmers write it at a loop so the verifier can prove the code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Loop invariant",
+      "url": "https://en.wikipedia.org/wiki/Loop_invariant",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

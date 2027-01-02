@@ -1,0 +1,44 @@
+{
+  "term": "Image prompt adapter",
+  "aka": ["IP-Adapter"],
+  "meaning": "A small add-on that lets an AI picture maker take a picture as its instruction, next to or instead of words, without training the big model again.",
+  "definition": "Adapter that conditions a pretrained text-to-image model on image prompts through decoupled cross-attention.",
+  "phrases": [
+    "use a photo instead of words to tell the AI what I want",
+    "add-on for Stable Diffusion that copies the look of one example picture",
+    "steer the AI with a sample picture without training anything myself",
+    "my generator only takes text, is there a small file so it accepts photos too",
+    "box in comfyui where you plug in a picture beside the text, with a weight number",
+    "i drop a photo into the extra slot and the result takes over its mood",
+    "small extra module, picture as input",
+    "travel plug for the text-only drawing machine, so that it understands photos as well"
+  ],
+  "examples": [
+    {
+      "work": "IP-Adapter: Text Compatible Image Prompt Adapter for Text-to-Image Diffusion Models",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Introduces the add-on with separate attention layers for images."
+    },
+    {
+      "work": "ComfyUI",
+      "kind": "software",
+      "year": null,
+      "how": "Community nodes add it to image workflows."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is Image-to-Image?",
+      "url": "https://huggingface.co/tasks/image-to-image",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IP-Adapter: Text Compatible Image Prompt Adapter for Text-to-Image Diffusion Models",
+      "url": "https://arxiv.org/abs/2308.06721",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

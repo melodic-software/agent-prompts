@@ -1,0 +1,44 @@
+{
+  "term": "Law of common region",
+  "aka": ["Common region", "Principle of common region"],
+  "meaning": "Items inside the same box or on the same colored patch look like a group, even if they are far apart or look different.",
+  "definition": "Gestalt grouping principle that elements within the same bounded or shaded area are perceived as one group.",
+  "phrases": [
+    "putting a box around things makes them look like a set",
+    "group a photo, title and button without moving them",
+    "shaded background behind some fields ties them together",
+    "my form is one long mess of fields, would frames around some of them help",
+    "iphone settings, where related switches sit on one white patch",
+    "i put a gray rectangle behind two distant words and now they're a couple",
+    "shared background makes a group",
+    "like kids in the same sandbox, everyone in there is one gang"
+  ],
+  "examples": [
+    {
+      "work": "Common Region: A New Principle of Perceptual Grouping (Stephen Palmer)",
+      "kind": "paper",
+      "year": 1992,
+      "how": "Introduces the principle with dots enclosed by ovals."
+    },
+    {
+      "work": "Trello",
+      "kind": "software",
+      "year": null,
+      "how": "Cards are grouped inside the panel of a list."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Law of Common Region, Laws of UX",
+      "url": "https://lawsofux.com/law-of-common-region/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Principle of Common Region, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/common-region/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

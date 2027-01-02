@@ -1,0 +1,44 @@
+{
+  "term": "Fuzz testing",
+  "aka": ["fuzz test"],
+  "meaning": "I want to throw huge amounts of random, broken or nonsensical input at my program, to see whether it crashes or hangs.",
+  "definition": "Automated testing that feeds a program random or malformed inputs and watches for crashes or hangs.",
+  "phrases": [
+    "bombard my program with garbage input until it crashes",
+    "find security holes by feeding in broken files automatically",
+    "app crashes on a damaged picture, how do I find more of these",
+    "customers upload corrupt files and my app dies, find those crashes before they do",
+    "how google finds thousands of chrome crashes by feeding it nonsense day and night",
+    "i let the computer mash the keyboard all night until the program freezes",
+    "random rubbish input, crash hunt",
+    "like a toddler hammering every button on the remote until the tv gives up"
+  ],
+  "examples": [
+    {
+      "work": "An Empirical Study of the Reliability of UNIX Utilities",
+      "kind": "paper",
+      "year": 1990,
+      "how": "Random characters crash many common command-line programs."
+    },
+    {
+      "work": "OSS-Fuzz",
+      "kind": "software",
+      "year": null,
+      "how": "Google's service tests open source projects with generated inputs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Go Fuzzing - The Go Programming Language",
+      "url": "https://go.dev/doc/security/fuzz/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fuzzing, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fuzzing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

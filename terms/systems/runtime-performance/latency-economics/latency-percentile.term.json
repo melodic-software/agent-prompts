@@ -1,0 +1,50 @@
+{
+  "term": "Latency percentile",
+  "aka": ["percentile latency"],
+  "meaning": "A number that says: out of every hundred requests, this many were answered at least this quickly, and the rest took longer. Used instead of the average.",
+  "definition": "Latency value at or below which a given percentage of requests complete.",
+  "phrases": [
+    "what does p99 mean on my response time dashboard",
+    "want to promise that 95 of 100 requests finish within 300 ms",
+    "better number than the average for how slow my website feels",
+    "contract says nearly all customers get an answer within a second, which figure proves that",
+    "the p50 and p95 lines on a datadog graph",
+    "i sort a hundred response times and take the one in place 95",
+    "95 of 100 answered faster than",
+    "growth chart says my kid is taller than 90 of 100, but for web pages"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Explains response times with the median, p95, p99 and p999."
+    },
+    {
+      "work": "Site Reliability Engineering",
+      "kind": "book",
+      "year": 2016,
+      "how": "Recommends percentiles over averages for service targets."
+    },
+    {
+      "work": "The Tail at Scale",
+      "kind": "paper",
+      "year": 2013,
+      "how": "Uses high percentiles to show how rare slow answers hurt large services."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cs.princeton.edu",
+      "url": "https://www.cs.princeton.edu/~mfreed/docs/switchkv-nsdi16.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

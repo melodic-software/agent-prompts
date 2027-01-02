@@ -1,0 +1,44 @@
+{
+  "term": "True negative rate",
+  "aka": ["TNR", "specificity"],
+  "meaning": "Of all the cases that are really fine, the share that the test correctly calls fine; a low share means many false alarms.",
+  "definition": "Classification metric: proportion of actual negatives correctly predicted negative, TN / (TN + FP).",
+  "phrases": [
+    "how many healthy people does the test correctly call healthy",
+    "how good is my spam filter at leaving normal mail alone",
+    "percentage of good answers that the automatic checker correctly passes",
+    "too many healthy people are sent on for nothing, how do i grade the test there",
+    "covid quick test box says 99 percent for people without the virus, what is that number",
+    "80 good apples went through and the machine let 76 of them pass",
+    "harmless cases correctly left alone",
+    "guard dog that does not bark at the mailman, how often does it rightly stay quiet"
+  ],
+  "examples": [
+    {
+      "work": "imbalanced-learn",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a metric under the name specificity."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Metrics and scoring",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sensitivity and specificity",
+      "url": "https://en.wikipedia.org/wiki/Sensitivity_and_specificity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM Evals: Everything You Need to Know (Hamel Husain and Shreya Shankar)",
+      "url": "https://hamel.dev/blog/posts/evals-faq/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

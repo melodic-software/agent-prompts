@@ -1,0 +1,44 @@
+{
+  "term": "Isolation forest",
+  "aka": ["iForest"],
+  "meaning": "I want to spot odd records by cutting the data at random again and again: the strange ones end up alone after only a few cuts.",
+  "definition": "Tree ensemble for anomaly detection that flags points isolated by few random splits.",
+  "phrases": [
+    "find strange transactions without any labeled examples of fraud",
+    "random cuts that separate oddballs faster than normal points",
+    "which machine readings are weird when I have no examples of faults",
+    "a million log lines, no examples of trouble, something quick that singles out loners",
+    "the liu, ting and zhou paper where strange points need fewer splits",
+    "i keep splitting by chance until a point sits by itself, few splits means odd",
+    "random splits find loners",
+    "cut a cake any which way, the lone cherry at the edge soon has its own piece"
+  ],
+  "examples": [
+    {
+      "work": "Isolation Forest",
+      "kind": "paper",
+      "year": 2008,
+      "how": "Liu, Ting and Zhou introduce the method."
+    },
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "The library includes it among its tools for outlier detection."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Novelty and Outlier Detection",
+      "url": "https://scikit-learn.org/stable/modules/outlier_detection.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Isolation forest",
+      "url": "https://en.wikipedia.org/wiki/Isolation_forest",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Radiometry",
+  "aka": [],
+  "meaning": "The science of measuring light as physical energy, including kinds we cannot see, without asking how bright it looks to a human eye.",
+  "definition": "Science of measuring electromagnetic radiation, including light, in physical energy units.",
+  "phrases": [
+    "which science measures light in watts instead of lumens",
+    "I want to learn the physical units of light before writing a renderer",
+    "how do satellites measure the energy of sunlight and infrared",
+    "my sensor also counts ultraviolet, and lumens make no sense for that",
+    "chapter of the physically based rendering book about watts, angles and areas before any code",
+    "i read w, sr and m2 everywhere and want to learn what they mean together",
+    "measuring light energy physics basics",
+    "i am a nurse with a uv lamp, which field covers how much invisible light hits skin"
+  ],
+  "examples": [
+    {
+      "work": "Physically Based Rendering",
+      "kind": "book",
+      "year": 2004,
+      "how": "Explains the quantities of light before it builds a renderer on them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Radiometry",
+      "url": "https://pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Radiometry",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Radiometry",
+      "url": "https://en.wikipedia.org/wiki/Radiometry",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

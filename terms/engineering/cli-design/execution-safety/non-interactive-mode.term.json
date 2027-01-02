@@ -1,0 +1,50 @@
+{
+  "term": "Non-interactive mode",
+  "aka": ["batch mode", "unattended mode"],
+  "meaning": "You tell a command beforehand never to stop and ask anything, so it can run on its own overnight or inside another program.",
+  "definition": "Mode that never prompts, taking all answers from options, files or defaults.",
+  "phrases": [
+    "run an installer from start to finish without anyone at the keyboard",
+    "command must never wait for input when started by a schedule",
+    "installing packages in a Dockerfile keeps stopping at questions",
+    "update must run at 3 am while i sleep, it may not ask me a single thing",
+    "claude code with -p gives its answer and leaves without chatting",
+    "i start it, walk away, and it finishes without a single question",
+    "never ask, just run through",
+    "babysitter gets all instructions on the fridge, so that the program never has to call me"
+  ],
+  "examples": [
+    {
+      "work": "Debian",
+      "kind": "software",
+      "year": null,
+      "how": "Its package configuration can run without asking any questions."
+    },
+    {
+      "work": "GnuPG",
+      "kind": "software",
+      "year": null,
+      "how": "Has a batch option under which it never asks."
+    },
+    {
+      "work": "OpenSSH",
+      "kind": "software",
+      "year": null,
+      "how": "Can be told to fail instead of asking for a password."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Linker (computing)",
+      "url": "https://en.wikipedia.org/wiki/Linker_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Loop - Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/game-loop.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

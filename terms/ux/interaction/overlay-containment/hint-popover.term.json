@@ -1,0 +1,38 @@
+{
+  "term": "Hint popover",
+  "aka": [],
+  "meaning": "A small explanation bubble opens over a page without closing the menu that is already open, and disappears by itself when another bubble appears.",
+  "definition": "Popover state for tooltips that closes other hint popovers but not auto popovers.",
+  "phrases": [
+    "my tooltip closes the open menu every time it appears",
+    "little help bubble that shows without shutting other open panels",
+    "explanation on a menu item should leave the menu open",
+    "hovering over an icon shuts the list i have just opened",
+    "old windows showed a yellow bubble over a button without closing anything, want that in html",
+    "a small note floats up when i point at the icon, the menu behind stays",
+    "html tooltip without closing menu",
+    "whispering a tip to someone without interrupting the talk, for little web bubbles"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Supports the hint type of the popover attribute."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The popover attribute (HTML Standard)",
+      "url": "https://html.spec.whatwg.org/multipage/popover.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using the Popover API, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Popover_API/Using",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

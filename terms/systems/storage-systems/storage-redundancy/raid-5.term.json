@@ -1,0 +1,50 @@
+{
+  "term": "RAID 5",
+  "aka": [],
+  "meaning": "Three or more drives share the files plus rotating check data worth one drive, so any single drive can die without loss, but not two.",
+  "definition": "RAID level that stripes data with distributed single parity, surviving one drive failure.",
+  "phrases": [
+    "four disks, lose only one disk of space, survive one failure",
+    "home file server with three drives that survives one dead drive",
+    "second drive died while the first was being replaced, all gone",
+    "want to give up as little space as possible, but one dead disk must not matter",
+    "disk layout that articles said would stop working in 2009 because drives got too big",
+    "three 4 TB disks in the box, but only 8 TB shown",
+    "three drives, one may fail",
+    "three friends share a secret, any two can work out what the missing one knew, with disks"
+  ],
+  "examples": [
+    {
+      "work": "A Case for Redundant Arrays of Inexpensive Disks (RAID)",
+      "kind": "paper",
+      "year": 1988,
+      "how": "Describes it as the fifth level, with check data spread over all disks."
+    },
+    {
+      "work": "mdadm",
+      "kind": "software",
+      "year": null,
+      "how": "Linux tool that can create such arrays."
+    }
+  ],
+  "sources": [
+    {
+      "title": "zpoolconcepts(7), OpenZFS",
+      "url": "https://openzfs.github.io/openzfs-docs/man/master/7/zpoolconcepts.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Row-Diagonal Parity for Double Disk Failure Correction",
+      "url": "https://www.usenix.org/conference/fast-04/row-diagonal-parity-double-disk-failure-correction",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Standard RAID levels (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/RAID_5",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

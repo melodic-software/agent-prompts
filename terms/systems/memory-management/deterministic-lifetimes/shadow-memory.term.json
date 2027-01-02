@@ -1,0 +1,50 @@
+{
+  "term": "Shadow memory",
+  "aka": [],
+  "meaning": "A hidden second map that notes, for each bit of a program's memory, whether it may be used, so a testing tool can catch forbidden access immediately.",
+  "definition": "Side memory in which a tool records the state of application memory, such as addressability.",
+  "phrases": [
+    "how does a bug finder know that my program touched forbidden memory",
+    "catch reads of values that were never set",
+    "why does my program need far more memory under a checking tool",
+    "writing a checker that must know for every byte whether it was already set",
+    "valgrind keeps secret notes about each byte of my program",
+    "address checker prints rows of fa and fd around my bad access, what are those",
+    "parallel map of valid bytes",
+    "see-through sheet over the seating plan that marks which chairs may be used"
+  ],
+  "examples": [
+    {
+      "work": "AddressSanitizer: A Fast Address Sanity Checker",
+      "kind": "paper",
+      "year": 2012,
+      "how": "Describes the compact notes that the error detector keeps for memory."
+    },
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "KASAN uses it to find memory errors in the kernel."
+    },
+    {
+      "work": "Valgrind",
+      "kind": "software",
+      "year": null,
+      "how": "Its Memcheck tool tracks which bytes are valid and accessible."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kernel Address Sanitizer (Linux kernel)",
+      "url": "https://docs.kernel.org/dev-tools/kasan.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shadow memory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shadow_memory",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

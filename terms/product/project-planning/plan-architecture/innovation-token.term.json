@@ -1,0 +1,38 @@
+{
+  "term": "Innovation token",
+  "aka": [],
+  "meaning": "A team pretends to own about three coins and pays one for every new, unproven tool it picks, so it saves them for what matters most.",
+  "definition": "Notional unit of a team's limited capacity for unproven technology; each new adoption spends one.",
+  "phrases": [
+    "Our team wants a new database, new language and new framework at once",
+    "How many unfamiliar tools can a small company handle at a time?",
+    "Essay that says a company should mostly choose dull, proven software",
+    "how do i limit the number of untested frameworks my developers bring in",
+    "dan mckinley's essay where each company gets only three coins to spend",
+    "my lead says we already paid for kubernetes and have nothing left for rust",
+    "limited budget for risky new tech",
+    "genie gives you three wishes, do not waste one on a trendy database"
+  ],
+  "examples": [
+    {
+      "work": "Choose Boring Technology",
+      "kind": "website",
+      "year": null,
+      "how": "Dan McKinley's essay gives every company about three to spend."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Choose Boring Technology",
+      "url": "https://mcfunley.com/choose-boring-technology",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Choose Boring Technology (talk)",
+      "url": "https://boringtechnology.club/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

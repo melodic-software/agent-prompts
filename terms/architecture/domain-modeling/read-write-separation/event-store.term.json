@@ -1,0 +1,44 @@
+{
+  "term": "Event store",
+  "aka": [],
+  "meaning": "A database that only ever adds new entries about what happened, in order and grouped by the thing concerned, and never changes or removes old ones.",
+  "definition": "Append-only database of events, organized in streams, that serves as the system of record.",
+  "phrases": [
+    "database where you can only add facts and never edit them",
+    "where do I save every change of an order in sequence",
+    "read back everything that ever happened to one customer account",
+    "normal tables let people edit old rows, i need storage that refuses that",
+    "the database by greg young's team that was renamed to kurrent",
+    "i write that order 17 was paid, and it becomes number 5 in that order's own list",
+    "database for streams of facts",
+    "an archive room where papers only come in and none is ever corrected or thrown out"
+  ],
+  "examples": [
+    {
+      "work": "KurrentDB",
+      "kind": "software",
+      "year": null,
+      "how": "Is a database made for storing streams of events"
+    },
+    {
+      "work": "Marten",
+      "kind": "software",
+      "year": null,
+      "how": "Turns PostgreSQL into a place for event streams"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Event Sourcing pattern",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event store",
+      "url": "https://en.wikipedia.org/wiki/Event_store",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

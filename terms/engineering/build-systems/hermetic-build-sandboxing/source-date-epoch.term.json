@@ -1,0 +1,56 @@
+{
+  "term": "SOURCE_DATE_EPOCH",
+  "aka": [],
+  "meaning": "An agreed setting that gives all build tools one fixed date to write into their output, instead of the current time, so two builds come out identical.",
+  "definition": "Environment variable giving build tools a fixed Unix timestamp to use instead of the current time.",
+  "phrases": [
+    "two builds of the same source differ only in the embedded date",
+    "make the compiler stop writing the current time into files",
+    "which environment variable do Debian packages use for a fixed build time",
+    "__DATE__ in my c program is different with every compile and ruins the comparison",
+    "nix packages claim to be made on 1 january 1980, which variable does that",
+    "i set a number of seconds since 1970 and the manual always shows the same day",
+    "environment variable to freeze build timestamp",
+    "stop all clocks in the factory so that each product gets the same date stamp"
+  ],
+  "examples": [
+    {
+      "work": "Debian",
+      "kind": "software",
+      "year": null,
+      "how": "Package builds set it from the latest changelog entry."
+    },
+    {
+      "work": "GCC",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it for the built-in date and time macros."
+    },
+    {
+      "work": "Sphinx",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it for dates in generated documentation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SOURCE_DATE_EPOCH",
+      "url": "https://reproducible-builds.org/docs/source-date-epoch/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Options (LD)",
+      "url": "https://sourceware.org/binutils/docs/ld/Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reproducible builds",
+      "url": "https://en.wikipedia.org/wiki/Reproducible_builds",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

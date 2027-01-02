@@ -1,0 +1,44 @@
+{
+  "term": "Machinations diagram",
+  "aka": ["Machinations model"],
+  "meaning": "You draw a game's economy as circles and arrows, then press play to watch coins and materials flow, pile up or run dry.",
+  "definition": "Executable diagram of a game economy, with pools, sources, drains and other nodes joined by connections.",
+  "phrases": [
+    "draw where gold comes from and goes and simulate it",
+    "test a game economy before building it, without a spreadsheet",
+    "book about game mechanics with flowcharts that actually run",
+    "will players run out of wood in hour three, i want to see it move",
+    "joris dormans' way of drawing games with circles and triangles that runs by itself",
+    "i press play and little dots run along the arrows from one circle to the next",
+    "game economy flowchart that runs",
+    "i'm a plumber, is there a pipe plan for gold where i can open the valve and watch?"
+  ],
+  "examples": [
+    {
+      "work": "Game Mechanics: Advanced Game Design",
+      "kind": "book",
+      "year": 2012,
+      "how": "Ernest Adams and Joris Dormans explain game economies with these diagrams."
+    },
+    {
+      "work": "Machinations.io",
+      "kind": "software",
+      "year": null,
+      "how": "A browser tool for drawing and simulating game economies."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dl.digra.org",
+      "url": "https://dl.digra.org/index.php/dl/article/download/593/593",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/design/emergent-mechanic-design-for-video-games-with-procedural-content",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Gridline",
+  "aka": [],
+  "meaning": "The thin, pale lines running across a graph behind the data, so your eye can follow a bar or dot back to the number at the side.",
+  "definition": "Faint line across the plot area at a chart axis value to aid reading.",
+  "phrases": [
+    "faint lines behind a graph that help you read the numbers",
+    "the lines behind my bars are too dark and distracting",
+    "spreadsheet graph with horizontal lines across it, how to remove them",
+    "i can't tell how high the bar is, something should lead my eye to the number",
+    "the fine pink squares behind the heartbeat curve on ECG paper",
+    "light gray stripes go across the whole graph, behind the columns",
+    "pale helper lines behind bars",
+    "my chart looks like my math notebook with the little boxes, i want them gone"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Excel",
+      "kind": "software",
+      "year": null,
+      "how": "Charts can show lines across the plot at the axis values."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data visualisation: charts (Government Analysis Function)",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vega-Lite: Axis",
+      "url": "https://vega.github.io/vega-lite/docs/axis.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

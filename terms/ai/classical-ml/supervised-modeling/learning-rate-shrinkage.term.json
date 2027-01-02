@@ -1,0 +1,44 @@
+{
+  "term": "Learning rate shrinkage",
+  "aka": ["Shrinkage"],
+  "meaning": "My model is built from many small trees added in turn, and I want each to contribute only a fraction, so it learns slowly and memorizes less.",
+  "definition": "Boosting regularization that scales each new tree's contribution by a small learning rate.",
+  "phrases": [
+    "each added tree should count only a tenth",
+    "my chain of trees memorizes the training data after a few rounds",
+    "why do smaller steps with more trees give better predictions",
+    "after twenty trees it already memorizes, each new one should whisper instead of shout",
+    "xgboost's eta, lower it and you need more rounds",
+    "i set 0.05 instead of 0.3, now need 2,000 trees, but the score is better",
+    "each new tree contributes only little",
+    "salt the soup a pinch at a time and keep tasting, for a chain of trees"
+  ],
+  "examples": [
+    {
+      "work": "Greedy Function Approximation: A Gradient Boosting Machine",
+      "kind": "paper",
+      "year": 2001,
+      "how": "Friedman shows that small steps improve predictions on new data."
+    },
+    {
+      "work": "XGBoost",
+      "kind": "software",
+      "year": null,
+      "how": "One setting scales the contribution of every new tree."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ensembles: gradient boosting, random forests, bagging, voting, stacking",
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gradient boosting",
+      "url": "https://en.wikipedia.org/wiki/Gradient_boosting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

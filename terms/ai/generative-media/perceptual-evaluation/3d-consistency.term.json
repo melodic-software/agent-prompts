@@ -1,0 +1,38 @@
+{
+  "term": "3D consistency",
+  "aka": ["Geometric consistency"],
+  "meaning": "As the view moves around a computer-made object or room, it keeps one solid shape and believable perspective, instead of bending, stretching or changing its proportions.",
+  "definition": "Multi-view geometric coherence of generated images or frames, as if all depicted one rigid scene.",
+  "phrases": [
+    "the building in my AI video bends when the camera circles it",
+    "I want a made-up room to stay solid from every side",
+    "chair legs change length as I orbit a generated product shot",
+    "i orbit around the generated car and its hood slowly gets longer",
+    "genie 3 rooms that still look solid when i walk around in them",
+    "the table grows and shrinks while the view goes round it",
+    "solid objects when ai camera turns",
+    "architect: your walk-through video has walls that no longer meet at right angles"
+  ],
+  "examples": [
+    {
+      "work": "Novel View Synthesis with Diffusion Models",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Proposes a score for how well generated views fit one object."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Video generation models as world simulators",
+      "url": "https://openai.com/index/video-generation-models-as-world-simulators/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Novel View Synthesis with Diffusion Models",
+      "url": "https://arxiv.org/abs/2210.04628",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

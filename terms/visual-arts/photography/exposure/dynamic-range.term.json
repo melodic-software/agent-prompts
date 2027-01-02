@@ -1,0 +1,38 @@
+{
+  "term": "Dynamic range",
+  "aka": [],
+  "meaning": "How big the gap between the darkest and brightest parts of a scene can be before a camera loses detail in one of them.",
+  "definition": "Ratio between the brightest and darkest levels a scene contains or a medium captures or shows.",
+  "phrases": [
+    "window turns pure white when I photograph a dark room",
+    "which camera keeps detail in both bright clouds and dark shadows",
+    "my eyes see both the room and garden but my phone cannot",
+    "either the sunset looks good or the people are black, never both",
+    "why film people praise the arri alexa for keeping both sky and shadows",
+    "phone shows the lamp as a white blob and the corner of the room as nothing",
+    "camera range from deep shadow to sun",
+    "like quietest to loudest in a recording, but for light in a camera"
+  ],
+  "examples": [
+    {
+      "work": "Google Pixel",
+      "kind": "device",
+      "year": null,
+      "how": "The camera merges quick frames to keep bright and dark detail."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color HDR Module Level 1",
+      "url": "https://www.w3.org/TR/css-color-hdr-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bartwronski.com",
+      "url": "https://bartwronski.com/2016/08/29/localized-tonemapping/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

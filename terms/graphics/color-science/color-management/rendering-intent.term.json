@@ -1,0 +1,44 @@
+{
+  "term": "Rendering intent",
+  "aka": [],
+  "meaning": "The choice of what to give up when a picture's colors do not all fit the printer or screen: exact colors, natural look, or vividness.",
+  "definition": "ICC color conversion setting that chooses how source colors are mapped into a destination color gamut.",
+  "phrases": [
+    "print dialog offers four ways to convert colors, which one do I pick",
+    "decide what happens to colors my printer cannot print",
+    "same photo printed twice with different color conversion choices",
+    "photo lab asks how to convert, i have no clue what to answer",
+    "krita asks for one of four conversion styles when i change an image's colors",
+    "i pick one entry and the print is paler, another and the reds go flat",
+    "printing conversion priority, four kinds",
+    "poem translator, keep the words, the rhyme or the punch, same question with printed colors"
+  ],
+  "examples": [
+    {
+      "work": "PDF (ISO 32000-1)",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Lets a document state it for its graphics."
+    },
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Asks for it when converting to a profile or printing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rendering intent (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rendering_intent",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

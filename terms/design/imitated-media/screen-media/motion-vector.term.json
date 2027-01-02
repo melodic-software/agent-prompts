@@ -1,0 +1,56 @@
+{
+  "term": "Motion vector",
+  "aka": [],
+  "meaning": "A small stored arrow for each patch of a compressed video picture, saying how far and in which direction to fetch that patch from another picture.",
+  "definition": "Horizontal and vertical displacement pointing to a block’s match in a reference frame.",
+  "phrases": [
+    "Overlay shows little arrows all over the moving parts of my video",
+    "Get direction and distance for every block in a compressed clip",
+    "Glitch music video where a face melts along with the next shot's movement",
+    "i want to read out of my mp4 how far each block travels",
+    "the numbers glitch artists change in ffglitch to drag a face around",
+    "each square has a tiny line showing where it came from",
+    "block shift direction and distance",
+    "a treasure map note for each tile, three steps left, two up"
+  ],
+  "examples": [
+    {
+      "work": "Evident Utensil",
+      "kind": "music",
+      "year": 2009,
+      "how": "The music video melts one shot into the next with datamoshing."
+    },
+    {
+      "work": "Welcome to Heartbreak",
+      "kind": "music",
+      "year": 2009,
+      "how": "The music video smears shots into each other by misusing stored movement."
+    },
+    {
+      "work": "FFmpeg",
+      "kind": "software",
+      "year": null,
+      "how": "Can draw these arrows over a decoded video."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "x265 command line options",
+      "url": "https://x265.readthedocs.io/en/master/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Motion vector (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Motion_vector",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Reading level",
+  "aka": ["reading grade level"],
+  "meaning": "The school year someone must have reached to understand a text, for example \"a thirteen-year-old could follow this\".",
+  "definition": "Estimated education, usually a school grade, needed to understand a text.",
+  "phrases": [
+    "which school year can understand this text",
+    "rewrite it so a twelve-year-old could follow",
+    "health leaflet should suit people with little schooling",
+    "is my story too hard for third graders",
+    "the 'step 2' on the cover of my kid's step into reading books",
+    "i'm in fifth grade and i got every word of it",
+    "grade needed to follow text",
+    "shoe seller: texts should have sizes like shoes, what fits a ten-year-old"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "Can report a school grade for a document."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Readability - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reading_level",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cloze Test for Reading Comprehension - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/cloze-test-reading-comprehension/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to be specific in your copywriting",
+      "url": "https://copyhackers.com/how-to-be-specific/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

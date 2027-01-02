@@ -1,0 +1,38 @@
+{
+  "term": "Halo exchange",
+  "aka": ["Ghost cell exchange"],
+  "meaning": "A huge map or grid is split among many computers, and after each step neighbors send each other copies of their edge values so calculations at the borders stay right.",
+  "definition": "Parallel-simulation step in which neighboring subdomains copy border cells into each other's ghost cells.",
+  "phrases": [
+    "computers sharing one big simulation need their neighbors' edge values",
+    "get rid of seams where a split simulation grid meets",
+    "how weather models pass border cells between machines",
+    "my simulation pieces disagree along the cuts, heat does not cross from one to the next",
+    "conway's game of life split over several computers, the rows along the cut get sent around",
+    "i copy my outermost row to the left and right process after each round",
+    "mpi border rows swap",
+    "quilters show each other the rim of their square so the pattern fits, but for computers"
+  ],
+  "examples": [
+    {
+      "work": "Weather Research and Forecasting Model (WRF)",
+      "kind": "software",
+      "year": null,
+      "how": "Neighboring processors swap the edges of their map patches during a forecast."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MPI - PyOP2 documentation",
+      "url": "https://op2.github.io/PyOP2/mpi.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Benchmarking CUDA-Aware MPI - NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/benchmarking-cuda-aware-mpi/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

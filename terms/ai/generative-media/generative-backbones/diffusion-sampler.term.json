@@ -1,0 +1,50 @@
+{
+  "term": "Diffusion sampler",
+  "aka": ["Sampler", "Diffusion solver"],
+  "meaning": "The step-by-step recipe that an image AI follows from static to finished picture: how far each cleanup step goes and whether new randomness is added. Often a menu choice.",
+  "definition": "Numerical procedure that turns noise into a sample by iteratively applying a diffusion model's predictions over timesteps.",
+  "phrases": [
+    "what does the menu with Euler and DPM++ change in my picture",
+    "get a clean AI image with fewer steps",
+    "same words and same seed, but another menu choice changes the image",
+    "there are twenty odd names in the drop-down and i don't know which to take",
+    "comfyui box with seed, steps and names like heun and lms, what are those names",
+    "same sentence, i switch the method and the face changes a bit",
+    "method that turns static into image",
+    "like different routes down the same mountain, some quick, some winding"
+  ],
+  "examples": [
+    {
+      "work": "ComfyUI",
+      "kind": "software",
+      "year": null,
+      "how": "The central generation node asks for one."
+    },
+    {
+      "work": "Stable Diffusion web UI",
+      "kind": "software",
+      "year": null,
+      "how": "A menu offers many of them by name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Progressive Distillation for Fast Sampling of Diffusion Models",
+      "url": "https://arxiv.org/abs/2202.00512",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Diffusion model - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Diffusion_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Generative Modeling by Estimating Gradients of the Data Distribution",
+      "url": "https://yang-song.net/blog/2021/score/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

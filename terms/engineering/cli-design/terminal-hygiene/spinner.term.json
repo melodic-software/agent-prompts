@@ -1,0 +1,50 @@
+{
+  "term": "Spinner",
+  "aka": ["activity indicator", "throbber"],
+  "meaning": "The little circle that keeps turning while you wait for something to load, without telling you how long it will take.",
+  "definition": "Looping animation, usually a rotating ring, used as an indeterminate progress indicator.",
+  "phrases": [
+    "small circle going round and round while the page loads",
+    "show that the app is busy when the waiting time is unknown",
+    "video stops and a turning ring appears in the middle",
+    "people think my page is frozen, i need some small moving sign without a percentage",
+    "windows starting up with those dots chasing each other in a circle",
+    "a ring keeps chasing its own tail and nothing else happens",
+    "loading wheel animation endless",
+    "the hamster wheel you see when the computer is thinking"
+  ],
+  "examples": [
+    {
+      "work": "Netscape Navigator",
+      "kind": "software",
+      "year": null,
+      "how": "An animated logo in the corner moved while a page loaded."
+    },
+    {
+      "work": "YouTube",
+      "kind": "website",
+      "year": null,
+      "how": "A turning ring covers the video while it buffers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Claude Code settings",
+      "url": "https://code.claude.com/docs/en/settings",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Throbber",
+      "url": "https://en.wikipedia.org/wiki/Throbber",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skeleton Screens 101, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/skeleton-screens/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Claim check pattern",
+  "aka": ["claim check"],
+  "meaning": "The attachment is too big to send along, so I store it somewhere and send only a small ticket with which the receiver can fetch it.",
+  "definition": "Messaging pattern that stores a large payload externally and sends only a reference for later retrieval.",
+  "phrases": [
+    "message queue refuses my message because the file is too large",
+    "send only a reference and let the receiver download the big part",
+    "passing huge scanned documents through a chain of small processing steps",
+    "video files clog our queue, each message should stay tiny",
+    "outlook puts the big attachment on onedrive and only mails the link",
+    "the message only contains a link and the real file sits in storage",
+    "store payload elsewhere, pass reference",
+    "cloakroom number for my coat, but with big files between programs"
+  ],
+  "examples": [
+    {
+      "work": "Enterprise Integration Patterns",
+      "kind": "book",
+      "year": 2003,
+      "how": "Explains it with the ticket for checked luggage"
+    },
+    {
+      "work": "Amazon SQS Extended Client Library",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps large message contents in Amazon S3 and queues a reference"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Claim-Check pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/claim-check",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Claim Check - Enterprise Integration Patterns",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/StoreInLibrary.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

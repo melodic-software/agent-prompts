@@ -1,0 +1,44 @@
+{
+  "term": "Middle gray",
+  "aka": ["18 percent gray", "18% gray", "Mid-gray"],
+  "meaning": "The tone that looks halfway between black and white, although it reflects only about a fifth of the light; cameras take it as the normal brightness of a scene.",
+  "definition": "Tone of about 18 percent reflectance, perceived as midway between black and white, used as exposure anchor.",
+  "phrases": [
+    "snow comes out dull and dark in my photos, what does the camera assume",
+    "card to hold in front of the camera to set exposure",
+    "tone halfway between black and white to the eye",
+    "my black cat always comes out too light, what is the meter aiming at",
+    "ansel adams and his steps from black to white, the one at number five",
+    "i photographed a white wall, then a black one, and both look the same",
+    "eighteen percent card exposure tone",
+    "house painter, mix me the shade exactly between coal and chalk, as the eye sees it"
+  ],
+  "examples": [
+    {
+      "work": "The Negative",
+      "kind": "book",
+      "year": 1948,
+      "how": "Ansel Adams places this tone in the middle of his Zone System."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Middle gray",
+      "url": "https://en.wikipedia.org/wiki/Middle_gray",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

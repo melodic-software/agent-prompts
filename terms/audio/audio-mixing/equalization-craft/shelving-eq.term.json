@@ -1,0 +1,50 @@
+{
+  "term": "Shelving EQ",
+  "aka": ["shelving filter", "shelf EQ", "shelf filter"],
+  "meaning": "Turning all the deep or all the high sounds up or down together, from a chosen point outward, like the bass and treble knobs on a stereo.",
+  "definition": "Equalizer filter that boosts or cuts all frequencies above or below a corner frequency roughly equally.",
+  "phrases": [
+    "what do the bass and treble knobs on a stereo actually do",
+    "I want everything above a certain pitch a bit brighter",
+    "equalizer curve that rises and then stays flat to the edge",
+    "my speakers lack bass in general, not at one spot, what do i turn",
+    "car radio bass at plus five lifts everything deep and not one note, how",
+    "the line goes up and then runs level to the edge of the window",
+    "raise everything above a point",
+    "bookcase equalizer or so, the one where the curve ends like a flat board"
+  ],
+  "examples": [
+    {
+      "work": "FabFilter Pro-Q",
+      "kind": "software",
+      "year": null,
+      "how": "Low shelf and high shelf are among its filter shapes."
+    },
+    {
+      "work": "Pultec EQP-1A",
+      "kind": "device",
+      "year": null,
+      "how": "A classic studio equalizer that boosts or cuts the lows with a shelf."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spectral Selection, Audacity Manual",
+      "url": "https://manual.audacityteam.org/man/spectral_selection.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shelving filter (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shelving_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Enabling team",
+  "aka": [],
+  "meaning": "A small group of specialists visits other groups of programmers, teaches them a missing skill for a while, and moves on once they can manage alone.",
+  "definition": "Team Topologies team of specialists that helps other teams acquire missing capabilities.",
+  "phrases": [
+    "specialists who coach our developers instead of doing the work",
+    "help several teams learn test automation without building it for them",
+    "what to call the group that upskills product teams then leaves",
+    "our coders are weak at security, can experts visit for two months and then go",
+    "the group type in team topologies that goes around and leaves others smarter",
+    "three colleagues sat with us until we could write tests, now they are with the next group",
+    "traveling experts teach then leave",
+    "like a swimming teacher who lets go once you float, but a whole crew for other departments"
+  ],
+  "examples": [
+    {
+      "work": "Team Topologies",
+      "kind": "book",
+      "year": 2019,
+      "how": "Describes it as one of four fundamental types of team."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Key concepts",
+      "url": "https://teamtopologies.com/key-concepts",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Team Topologies",
+      "url": "https://martinfowler.com/bliki/TeamTopologies.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

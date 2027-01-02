@@ -1,0 +1,44 @@
+{
+  "term": "Double machine learning",
+  "aka": ["DML", "Debiased machine learning"],
+  "meaning": "Estimating how much one action really changes an outcome by letting programs predict both from everything else, then comparing only what those predictions could not explain.",
+  "definition": "Causal effect estimator using cross-fitted machine learning models to remove confounding from outcome and treatment.",
+  "phrases": [
+    "did the discount cause more sales, with hundreds of other things in play",
+    "measure a true effect using machine learning without the usual distortion",
+    "economists estimating a policy's effect with random forests and leftover errors",
+    "hundreds of customer traits muddle whether our loyalty card really raises spending",
+    "microsoft's econml toolbox does it: two predictors first, then leftovers against leftovers",
+    "predict price, predict demand, subtract both guesses, draw a line through what remains",
+    "effect from leftovers of two predictions",
+    "wash the same dirt off cause and result, then see if they still move together"
+  ],
+  "examples": [
+    {
+      "work": "Double/Debiased Machine Learning for Treatment and Causal Parameters",
+      "kind": "paper",
+      "year": 2016,
+      "how": "Introduces the method under this name."
+    },
+    {
+      "work": "EconML",
+      "kind": "software",
+      "year": null,
+      "how": "Offers estimators of this kind for treatment effects."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DoubleML documentation",
+      "url": "https://docs.doubleml.org/stable/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Double/Debiased Machine Learning for Treatment and Causal Parameters",
+      "url": "https://arxiv.org/abs/1608.00060",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Two-way door",
+  "aka": ["two-way door decision", "type 2 decision"],
+  "meaning": "A choice that you can easily take back if it turns out wrong. So decide quickly, try it, and do not hold long meetings about it.",
+  "definition": "Easily reversible decision that can be made quickly, by few people, with incomplete information.",
+  "phrases": [
+    "we spend weeks on choices that we could simply undo",
+    "which choices can a small group make quickly without approval",
+    "Jeff Bezos on choices that you can walk back from",
+    "we hold four meetings over a button color we could change back tomorrow",
+    "like ctrl z in word, just try it, you can go back, but for business decisions",
+    "let's just do it for a month, if it's bad we return to how it was",
+    "easy to undo, so decide fast",
+    "trying on shoes versus getting a tattoo, what do you call the shoes kind of decision"
+  ],
+  "examples": [
+    {
+      "work": "Amazon 2015 letter to shareholders",
+      "kind": "paper",
+      "year": 2016,
+      "how": "Jeff Bezos separates decisions that can be reversed from those that cannot."
+    }
+  ],
+  "sources": [
+    {
+      "title": "How Amazon defines and operationalizes a Day 1 culture",
+      "url": "https://aws.amazon.com/executive-insights/content/how-amazon-defines-and-operationalizes-a-day-1-culture/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Amazon 2016 letter to shareholders",
+      "url": "https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

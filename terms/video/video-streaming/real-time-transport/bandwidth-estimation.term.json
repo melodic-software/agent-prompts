@@ -1,0 +1,44 @@
+{
+  "term": "Bandwidth estimation",
+  "aka": ["BWE"],
+  "meaning": "During a video call, the software keeps judging how much data the connection can carry right now, so that it sends neither too much nor too little.",
+  "definition": "Sender or receiver estimate of available network capacity, derived from packet delay, loss and arrival rate.",
+  "phrases": [
+    "my video call starts blurry and sharpens after a few seconds",
+    "how does a call app know how fast my connection is",
+    "find the sending speed my network can take without lag",
+    "our call app floods weak wifi and then everybody freezes, it should notice sooner",
+    "google meet sends less when my brother starts gaming, how does it notice",
+    "the kilobit number in the call statistics climbs and falls by itself",
+    "measure connection capacity during live call",
+    "how does a video chat find out how much water fits through the pipe"
+  ],
+  "examples": [
+    {
+      "work": "Google Meet",
+      "kind": "software",
+      "year": null,
+      "how": "Call quality adapts to the measured connection."
+    },
+    {
+      "work": "WebRTC",
+      "kind": "software",
+      "year": null,
+      "how": "Adjusts the sending rate of browser calls to the network."
+    }
+  ],
+  "sources": [
+    {
+      "title": "BWE - WebRTC Glossary",
+      "url": "https://webrtcglossary.com/bwe/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "QUIC",
+      "url": "https://en.wikipedia.org/wiki/QUIC",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

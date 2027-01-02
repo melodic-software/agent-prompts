@@ -1,0 +1,50 @@
+{
+  "term": "Boolean operation",
+  "aka": ["boolean", "CSG operation", "mesh Boolean"],
+  "meaning": "Combining two solid shapes by joining them, cutting one out of the other, or keeping only the part where they overlap.",
+  "definition": "Solid modeling operation combining two shapes by union, difference or intersection.",
+  "phrases": [
+    "cut a round hole through a 3D block using a cylinder",
+    "merge two overlapping 3D shapes into one clean solid",
+    "punching windows out of walls in a modeling program",
+    "i want to drill a keyhole through my 3d lock without editing every point",
+    "tinkercad hole shape that eats away whatever it touches when you group",
+    "two shapes stuck through each other and i only want the bit they share",
+    "subtract one shape from another",
+    "cookie cutter that presses a star out of a 3d lump of dough"
+  ],
+  "examples": [
+    {
+      "work": "Dreams",
+      "kind": "game",
+      "year": 2019,
+      "how": "Players sculpt by adding shapes and cutting others away."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "A modifier joins, cuts or intersects two meshes."
+    },
+    {
+      "work": "OpenSCAD",
+      "kind": "software",
+      "year": null,
+      "how": "Objects are written as unions, differences and intersections."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boolean operations - Figma",
+      "url": "https://help.figma.com/hc/en-us/articles/360039957534-Boolean-operations",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Constructive solid geometry",
+      "url": "https://en.wikipedia.org/wiki/Constructive_solid_geometry",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

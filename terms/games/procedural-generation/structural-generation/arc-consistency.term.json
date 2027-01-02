@@ -1,0 +1,44 @@
+{
+  "term": "Arc consistency",
+  "aka": [],
+  "meaning": "Before guessing, strike out every option in a cell that has no matching option left in the neighboring cell, until each pair of neighbors agrees.",
+  "definition": "Local consistency of a constraint satisfaction problem: every value has a supporting value in each linked variable's domain.",
+  "phrases": [
+    "remove tile options that no neighbor could ever match",
+    "my tile solver keeps choosing pieces that cannot fit next to anything",
+    "how does a sudoku solver cross out impossible numbers between two cells",
+    "my map filler tries hopeless pieces for minutes, clean those out before guessing",
+    "the pairwise neighbor check inside the wave function collapse program on github",
+    "i cross out every color on this square that has no partner next door",
+    "remove unsupported options between two cells",
+    "seating plan, drop every guest who could not sit beside anyone left for the next chair"
+  ],
+  "examples": [
+    {
+      "work": "Consistency in Networks of Relations",
+      "kind": "paper",
+      "year": 1977,
+      "how": "Alan Mackworth compares algorithms that make constraint networks consistent."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CS 188 textbook: Ordering",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/csp/ordering.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local consistency",
+      "url": "https://en.wikipedia.org/wiki/Arc_consistency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Constraint-Based Tile Generators",
+      "url": "https://www.boristhebrave.com/2021/10/31/constraint-based-tile-generators/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

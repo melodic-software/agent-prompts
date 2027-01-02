@@ -1,0 +1,31 @@
+{
+  "term": "Megamorphic access",
+  "aka": ["Megamorphic", "Megamorphic inline cache"],
+  "meaning": "One line of code reads the same property from objects built in very many different ways, so the script engine gives up remembering where to look and becomes slow.",
+  "definition": "Property access seeing too many hidden classes to cache, falling back to generic lookup.",
+  "phrases": [
+    "same property lookup became slow once many kinds of objects passed through",
+    "make a helper that handles many object types fast again",
+    "profiling my JavaScript library shows one shared getter slowing everything",
+    "get-name helper called with users, cars, invoices and fifty others got terribly slow",
+    "node's trace-ic output marks my getter with a capital n, is that bad",
+    "with two sorts of objects it is quick, with five it suddenly drops",
+    "too many object layouts slow lookup",
+    "postman knew four houses by heart, with a hundred he reads labels, my function too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Inline caching (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inline_caching",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What's up with monomorphism?",
+      "url": "https://mrale.ph/blog/2015/01/11/whats-up-with-monomorphism.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

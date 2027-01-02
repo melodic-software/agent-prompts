@@ -1,0 +1,44 @@
+{
+  "term": "Content enricher",
+  "aka": ["message enricher"],
+  "meaning": "The message contains too little for the receiver, only a customer number for instance, so on the way someone looks up the missing details and adds them.",
+  "definition": "Message transformation that adds missing data to a message, typically from an external source.",
+  "phrases": [
+    "receiver needs the full address but the message only has an ID",
+    "add missing customer details to a message before it arrives",
+    "doctor's office sends only a patient number but billing needs insurance data",
+    "our crm only passes on an email address and sales wants company and city too",
+    "like my phone showing the name from my contacts beside the bare number",
+    "a message goes in with two fields and comes out with ten",
+    "look up missing fields, append them",
+    "pharmacist gets a half filled prescription and rings the doctor for the rest first"
+  ],
+  "examples": [
+    {
+      "work": "Enterprise Integration Patterns",
+      "kind": "book",
+      "year": 2003,
+      "how": "Explains how to add data the original sender does not have"
+    },
+    {
+      "work": "Apache Camel",
+      "kind": "software",
+      "year": null,
+      "how": "Its enrich step adds data from another source to a message"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Enrich - Apache Camel",
+      "url": "https://camel.apache.org/components/latest/eips/enrich-eip.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Content Enricher - Enterprise Integration Patterns",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/DataEnricher.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

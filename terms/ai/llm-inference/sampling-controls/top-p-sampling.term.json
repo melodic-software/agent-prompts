@@ -1,0 +1,50 @@
+{
+  "term": "Top-p sampling",
+  "aka": ["nucleus sampling", "top-p"],
+  "meaning": "The AI picks its next word at random from the smallest group of likely words that together cover, say, ninety percent of the chance.",
+  "definition": "Truncation sampling from the smallest set of likeliest tokens whose cumulative probability reaches p.",
+  "phrases": [
+    "word choice should be narrow when obvious and wide when open",
+    "limit randomness by a share of probability instead of a fixed count",
+    "setting between 0 and 1, often 0.9, next to the creativity slider",
+    "always forty candidates is silly when only two words make sense here",
+    "from holtzman's paper about why machine text gets dull, now a slider in openai's playground",
+    "it adds up 50, 25, 10, 6 percent until it reaches 0.9 and ignores the rest",
+    "cumulative chance cutoff random words",
+    "shopkeeper stocks just the bestsellers that together make up nine tenths of sales"
+  ],
+  "examples": [
+    {
+      "work": "The Curious Case of Neural Text Degeneration",
+      "kind": "paper",
+      "year": 2019,
+      "how": "Introduces the method under the name nucleus sampling."
+    },
+    {
+      "work": "Google AI Studio",
+      "kind": "website",
+      "year": null,
+      "how": "Lists it among the advanced run settings."
+    },
+    {
+      "work": "OpenAI Playground",
+      "kind": "website",
+      "year": null,
+      "how": "Shows it as a slider among the model settings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Curious Case of Neural Text Degeneration",
+      "url": "https://arxiv.org/abs/1904.09751",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Top-p sampling, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Top-p_sampling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

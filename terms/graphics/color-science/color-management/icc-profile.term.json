@@ -1,0 +1,50 @@
+{
+  "term": "ICC profile",
+  "aka": ["ICC color profile"],
+  "meaning": "A small file that describes how one particular screen, printer or scanner shows colors, so that programs can translate pictures and keep them looking the same everywhere.",
+  "definition": "ICC-standard data file characterizing a device or color space relative to the profile connection space.",
+  "phrases": [
+    "my photo looks different on every screen and in print",
+    "file that tells the computer how my monitor shows colors",
+    "print shop asks me to embed a color file in my PDF",
+    "i bought a measuring puck for my monitor, what does it save at the end",
+    "that thing you download from epson or ilford for each kind of paper",
+    "a window asks whether to keep, convert or throw away the embedded colors of my photo",
+    "monitor printer color description file",
+    "a passport for my printer that tells others how it sees colors"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Assigns, embeds and converts profiles so that pictures keep their colors."
+    },
+    {
+      "work": "ColorSync",
+      "kind": "software",
+      "year": null,
+      "how": "Manages these files for screens and printers on the Mac."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Standard Default Color Space for the Internet: sRGB (W3C)",
+      "url": "https://www.w3.org/Graphics/Color/sRGB.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ICC profile",
+      "url": "https://en.wikipedia.org/wiki/ICC_profile",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://Wikipedia.com/wiki/Color_calibration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

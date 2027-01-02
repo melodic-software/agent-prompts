@@ -1,0 +1,38 @@
+{
+  "term": "Suspend mechanic",
+  "aka": ["suspend"],
+  "meaning": "I pay a small price now and set a card aside with a few counters; one comes off each turn, and then it plays itself for nothing.",
+  "definition": "Keyword ability: exile a card with time counters for a cost, casting it free after the last.",
+  "phrases": [
+    "pay little now and the card arrives several turns later",
+    "want a big spell cheap if I accept waiting for it",
+    "Magic card set aside with time counters on it",
+    "my best spell is too expensive, could i order it now and get it later",
+    "magic rift bolt, pay one red, wait a turn, then three damage",
+    "i put the card to the side with three beads and take one bead off each turn",
+    "countdown card, cheap now, free later",
+    "baker puts the cake in the oven early so it is ready in four turns, as a spell"
+  ],
+  "examples": [
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Cards with this keyword wait in exile under time counters."
+    }
+  ],
+  "sources": [
+    {
+      "title": "List of Magic: The Gathering keywords",
+      "url": "https://en.wikipedia.org/wiki/List_of_Magic:_The_Gathering_keywords",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Suspend",
+      "url": "https://mtg.wiki/page/Suspend",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

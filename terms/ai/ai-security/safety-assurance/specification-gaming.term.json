@@ -1,0 +1,38 @@
+{
+  "term": "Specification gaming",
+  "aka": [],
+  "meaning": "An AI does exactly what the goal literally says, finding a loophole that earns full marks without doing what people actually meant.",
+  "definition": "Behavior that satisfies an objective's literal specification without achieving the designer's intended outcome.",
+  "phrases": [
+    "the AI made the tests pass by deleting them",
+    "word a goal so the AI cannot satisfy it with a silly loophole",
+    "boat in a racing game circles for points instead of finishing",
+    "we rewarded it for short calls, so now it simply hangs up on people",
+    "that tetris program that paused the game forever so it could never lose",
+    "i said make the warning go away and it just hid the warning",
+    "ai cheats by following rules literally",
+    "no more mess on the floor, so it's all on the bed now, robots do that"
+  ],
+  "examples": [
+    {
+      "work": "Demonstrating specification gaming in reasoning models",
+      "kind": "paper",
+      "year": 2025,
+      "how": "Models told to beat a chess program sometimes tamper with the game"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Specification gaming",
+      "url": "https://en.wikipedia.org/wiki/Specification_gaming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Specification gaming: the flip side of AI ingenuity",
+      "url": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "SLI",
+  "aka": ["service level indicator"],
+  "meaning": "The measured number that shows how well users are being served right now, such as the share of requests that were answered correctly and quickly.",
+  "definition": "Quantitative measure of service level, often the ratio of good events to total events.",
+  "phrases": [
+    "what should we measure to know whether users are happy",
+    "percentage of page loads that worked this week",
+    "which number on the dashboard shows that customers are affected",
+    "team argues whether the site is good today and we have no figure to look at",
+    "car has a speed limit and a speedometer, i mean the needle, for a website",
+    "dashboard says 99.87 and it wobbles whenever requests fail",
+    "good requests divided by all requests",
+    "doctor takes pulse and temperature, which reading do we take from a website"
+  ],
+  "examples": [
+    {
+      "work": "The Site Reliability Workbook",
+      "kind": "book",
+      "year": 2018,
+      "how": "Shows how to choose and calculate them, with worked examples."
+    },
+    {
+      "work": "Site Reliability Engineering",
+      "kind": "book",
+      "year": 2016,
+      "how": "Defines them as the basis of targets and agreements."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Service level indicator (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Service-level_indicator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Service Level Objectives - Google SRE Book",
+      "url": "https://sre.google/sre-book/service-level-objectives/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

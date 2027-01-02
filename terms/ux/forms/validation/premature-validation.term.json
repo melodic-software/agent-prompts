@@ -1,0 +1,37 @@
+{
+  "term": "Premature validation",
+  "aka": ["Premature error message"],
+  "meaning": "The page scolds me in red that my email is wrong when I have only typed its first letters and had no chance to finish.",
+  "definition": "Form fault: error shown before the user has had a fair chance to finish answering.",
+  "phrases": [
+    "red error shows before I have finished typing my email",
+    "stop showing errors before people had a chance to answer",
+    "sign-up page is full of red before I typed anything",
+    "testers feel insulted because we say invalid after the first letter",
+    "like clippy butting in before i finished my sentence, but with red email errors",
+    "i typed j and it already says not a valid address",
+    "error shown too early while typing",
+    "mom scolds me for the wrong answer while i'm still saying it, website does too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Usability Testing of Inline Form Validation (Baymard Institute)",
+      "url": "https://baymard.com/blog/inline-form-validation",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Complete Guide To Live Validation UX",
+      "url": "https://www.smashingmagazine.com/2022/09/inline-validation-web-forms-ux/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inline Validation in Web Forms",
+      "url": "https://alistapart.com/article/inline-validation-in-web-forms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

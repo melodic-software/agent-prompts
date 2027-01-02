@@ -1,0 +1,37 @@
+{
+  "term": "Block axis",
+  "aka": ["block dimension"],
+  "meaning": "The direction in which paragraphs pile up one after another: downward in English, but sideways in Japanese text that is written from top to bottom.",
+  "definition": "CSS logical axis along which blocks stack; vertical in horizontal writing modes.",
+  "phrases": [
+    "What is the direction called in which paragraphs follow each other?",
+    "I want spacing between paragraphs that also works for vertical Japanese text",
+    "Why does CSS not simply say vertical for top and bottom?",
+    "margin-top is wrong when my page is set vertically, what do i call that way instead",
+    "margin-block in css, along which way does that go",
+    "one paragraph under the other here, one beside the other in old japanese books",
+    "direction paragraphs stack",
+    "which way does a wall of text grow when i lay row after row like bricks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Writing Modes Level 4",
+      "url": "https://www.w3.org/TR/css-writing-modes-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Borders and Box Decorations Module Level 4",
+      "url": "https://drafts.csswg.org/css-borders-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS logical properties and values (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_logical_properties_and_values",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

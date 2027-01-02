@@ -1,0 +1,50 @@
+{
+  "term": "Test group",
+  "aka": ["test category", "test tag"],
+  "meaning": "A label put on some checks, such as \"slow\" or \"payments\", so that you can choose to run only those or leave them out.",
+  "definition": "Labeled subset of tests that can be included or excluded at run time.",
+  "phrases": [
+    "run only the slow checks at night and skip them by day",
+    "label my checks so I can pick just the database ones",
+    "how do pytest markers let me leave some checks out",
+    "payment tests need a password i don't have, can i run everything except those",
+    "junit lets me stick the word slow on a test and filter by it",
+    "i type the word database after the command and only those twenty tests start",
+    "filter tests by category",
+    "can i put coloured stickers on tests and only play the blue ones"
+  ],
+  "examples": [
+    {
+      "work": "JUnit",
+      "kind": "software",
+      "year": null,
+      "how": "Tags tests so that a run can filter them"
+    },
+    {
+      "work": "pytest",
+      "kind": "software",
+      "year": null,
+      "how": "Uses markers to select or leave out tests"
+    },
+    {
+      "work": "TestNG",
+      "kind": "software",
+      "year": null,
+      "how": "Lets tests belong to named groups that runs include or exclude"
+    }
+  ],
+  "sources": [
+    {
+      "title": "TestNG Documentation",
+      "url": "https://testng.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command-Line Reference",
+      "url": "https://bazel.build/reference/command-line-reference",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

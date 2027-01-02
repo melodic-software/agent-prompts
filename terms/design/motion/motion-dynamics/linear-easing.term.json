@@ -1,0 +1,44 @@
+{
+  "term": "Linear easing",
+  "aka": ["Linear curve", "Linear timing"],
+  "meaning": "Something moves at exactly the same speed from start to finish, with no gentle start and no slowing down at the end.",
+  "definition": "Easing function with constant rate: progress equals elapsed time.",
+  "phrases": [
+    "movement looks robotic because it never speeds up or slows down",
+    "keep a loading circle turning at one steady speed",
+    "progress bar should follow my finger exactly, without lagging or rushing",
+    "my loading wheel hiccups each time round because it brakes near the end",
+    "the yellow star wars text that rolls up at one even pace",
+    "the square travels like on a conveyor belt, no hurry and no braking",
+    "constant pace the whole way",
+    "truck driver here: is there cruise control for a moving picture"
+  ],
+  "examples": [
+    {
+      "work": "Adobe After Effects",
+      "kind": "software",
+      "year": null,
+      "how": "New keyframes move at constant speed until the animator eases them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Easing Functions Level 1, W3C",
+      "url": "https://www.w3.org/TR/css-easing-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Explore SwiftUI animation, WWDC23",
+      "url": "https://developer.apple.com/videos/play/wwdc2023/10156/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDN: easing-function",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

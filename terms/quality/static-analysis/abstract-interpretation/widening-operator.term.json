@@ -1,0 +1,50 @@
+{
+  "term": "Widening operator",
+  "aka": ["Widening"],
+  "meaning": "A deliberate jump to a much rougher estimate, such as no upper limit, so that a code checker stops going round a loop forever.",
+  "definition": "Operator in abstract interpretation that over-approximates ascending chains, forcing fixpoint iteration over loops to terminate.",
+  "phrases": [
+    "analyzer never finishes because the loop counter keeps growing",
+    "want the value estimate for a loop to settle after a few rounds",
+    "why does the tool claim the variable can reach infinity",
+    "my own analyzer counts 1, 2, 3, 4 and never gets done with a while loop",
+    "the cousots' 1977 paper, the trick that throws the upper bound to infinity",
+    "upside down triangle in the loop example and suddenly the range is 0 to infinity",
+    "force loop estimate to settle quickly",
+    "kid gets bored counting and just says a gazillion, so the counting is over"
+  ],
+  "examples": [
+    {
+      "work": "Abstract Interpretation: A Unified Lattice Model for Static Analysis of Programs",
+      "kind": "paper",
+      "year": 1977,
+      "how": "Introduces widening to approximate fixpoints in finite time."
+    },
+    {
+      "work": "Astrée",
+      "kind": "software",
+      "year": null,
+      "how": "Uses widening to analyze loops in embedded C code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Widening (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Widening_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "k-CFA: Determining types and/or control-flow in languages like Python, Java and Scheme (Matt Might)",
+      "url": "https://matt.might.net/articles/implementation-of-kcfa-and-0cfa/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

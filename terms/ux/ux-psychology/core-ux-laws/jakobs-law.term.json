@@ -1,0 +1,44 @@
+{
+  "term": "Jakob's law",
+  "aka": ["Jakob's law of the internet user experience"],
+  "meaning": "Visitors spend most of their time on other websites, so they expect yours to work the same way as the ones they already know.",
+  "definition": "Usability principle: users spend most time on other sites, so expect yours to work alike.",
+  "phrases": [
+    "new shop hid the cart somewhere odd and I gave up",
+    "want a reason to keep familiar page layouts instead of inventing new ones",
+    "every app puts search at the top, except this one",
+    "customers get lost in our webshop because nothing is where they are used to finding it",
+    "bing looks almost like google, so i knew right away how to use it",
+    "i clicked the logo to get back to the start page and nothing happened",
+    "page should behave like all others",
+    "every supermarket has the milk at the back, why should a web store be different"
+  ],
+  "examples": [
+    {
+      "work": "Laws of UX",
+      "kind": "book",
+      "year": 2020,
+      "how": "Opens with this principle and advises designers to build on familiar patterns."
+    }
+  ],
+  "sources": [
+    {
+      "title": "End of Web Design",
+      "url": "https://www.nngroup.com/articles/end-of-web-design/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mental Model | Laws of UX",
+      "url": "https://lawsofux.com/mental-model/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Articulation Barrier: Prompt-Driven AI UX Hurts Usability",
+      "url": "https://www.uxtigers.com/post/ai-articulation-barrier",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

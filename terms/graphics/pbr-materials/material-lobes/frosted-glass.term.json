@@ -1,0 +1,38 @@
+{
+  "term": "Frosted glass",
+  "aka": [],
+  "meaning": "A bathroom window or office door that lets daylight in, but shows people behind it only as soft blurred shapes.",
+  "definition": "Glass with a roughened surface whose rough transmission blurs the view behind it.",
+  "phrases": [
+    "see-through door that blurs whoever stands behind it",
+    "bathroom window material that lets light in but hides details",
+    "my glass only gets fainter, but I want the background blurred",
+    "want privacy in the bathroom without curtains but keep the daylight",
+    "window borders in windows vista, see-through but all blurry",
+    "i see a blob moving behind the shower door but not who it is",
+    "milky privacy pane",
+    "the dentist's door looks like somebody breathed on it and it never goes away"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Raising the roughness of a glass material gives this look."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Materials used in Windows apps",
+      "url": "https://learn.microsoft.com/en-us/windows/apps/design/signature-experiences/materials",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Frosted glass (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Frosted_glass",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

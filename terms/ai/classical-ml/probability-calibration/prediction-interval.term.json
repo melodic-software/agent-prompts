@@ -1,0 +1,38 @@
+{
+  "term": "Prediction interval",
+  "aka": [],
+  "meaning": "Instead of one guessed number, I want a low and a high limit that will contain the next single outcome, say, nine times out of ten.",
+  "definition": "Range expected to contain a future observation with a stated probability.",
+  "phrases": [
+    "give a range for tomorrow's sales instead of one number",
+    "shaded band around a forecast line that widens into the future",
+    "range that should contain the next measurement ninety percent of the time",
+    "i promised delivery in 5 days and it took 9, i should have given a from and to",
+    "hurricane cone on the news shows where the storm will probably be",
+    "two dashed lines around my guess and nearly all new dots land between them",
+    "likely range for next value",
+    "midwife wants to say between which two dates the next baby will probably come"
+  ],
+  "examples": [
+    {
+      "work": "Forecasting: Principles and Practice",
+      "kind": "book",
+      "year": 2013,
+      "how": "Shows forecasts with shaded bands that usually widen over time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Time series cross-validation, Forecasting: Principles and Practice",
+      "url": "https://otexts.com/fpp3/tscv.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prediction interval",
+      "url": "https://en.wikipedia.org/wiki/Prediction_interval",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

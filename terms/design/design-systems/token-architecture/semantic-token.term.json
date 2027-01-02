@@ -1,0 +1,50 @@
+{
+  "term": "Semantic token",
+  "aka": ["Alias token", "system token"],
+  "meaning": "A named style value that tells me its job, like \"error text\" or \"page background\", and can stand for a different color in dark mode.",
+  "definition": "Design token named for its purpose, usually aliasing a primitive token and varying by theme.",
+  "phrases": [
+    "name colors by what they are for instead of by hue",
+    "one color name that turns light or dark automatically",
+    "setting called \"text danger\" that points to some red",
+    "in dark mode our variable called white is black, we need better names",
+    "iphone apps have a color simply called label, black by day and white at night",
+    "i type warning-background and get some yellow without knowing which yellow",
+    "color name describes role, not shade",
+    "in theater we say villain's cloak, not red cloak, do colors in code have such names"
+  ],
+  "examples": [
+    {
+      "work": "Material Design 3",
+      "kind": "standard",
+      "year": 2021,
+      "how": "System tokens name color roles such as primary and on-surface."
+    },
+    {
+      "work": "Adobe Spectrum",
+      "kind": "website",
+      "year": null,
+      "how": "Documents alias tokens that point to global tokens by purpose."
+    },
+    {
+      "work": "Chakra UI",
+      "kind": "software",
+      "year": null,
+      "how": "Lets teams define tokens with different values for light and dark."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Design tokens - Adobe Spectrum",
+      "url": "https://spectrum.adobe.com/page/design-tokens/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Semantic Tokens - Chakra UI",
+      "url": "https://chakra-ui.com/docs/theming/semantic-tokens",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

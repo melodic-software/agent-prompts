@@ -1,0 +1,44 @@
+{
+  "term": "CJK",
+  "aka": ["CJK text"],
+  "meaning": "The writing of China, Japan and Korea taken together: thousands of square characters that need huge fonts and often have no spaces between words.",
+  "definition": "Chinese, Japanese and Korean writing as one technical group, sharing Han characters and related text-handling needs.",
+  "phrases": [
+    "empty boxes instead of Chinese and Japanese letters in my game",
+    "one font for Chinese, Japanese and Korean text",
+    "why are fonts for East Asian languages so large",
+    "our font file grew to 20 megabytes when we added the east asian countries",
+    "the noto sans download that is extra huge because of tokyo, seoul and beijing",
+    "lots of square signs in a row with no gaps, and i can't see where a word stops",
+    "far east writing font support",
+    "my print shop needs a type case with ten thousand letters for our asian customers"
+  ],
+  "examples": [
+    {
+      "work": "The Unicode Standard",
+      "kind": "standard",
+      "year": 1991,
+      "how": "Groups shared characters as CJK unified ideographs"
+    },
+    {
+      "work": "Noto CJK",
+      "kind": "software",
+      "year": null,
+      "how": "Font family that covers Chinese, Japanese and Korean"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chinese and Japanese FAQ",
+      "url": "https://www.unicode.org/faq/han_cjk.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CJK characters",
+      "url": "https://en.wikipedia.org/wiki/CJK_characters",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

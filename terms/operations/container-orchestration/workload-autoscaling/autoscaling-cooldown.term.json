@@ -1,0 +1,44 @@
+{
+  "term": "Autoscaling cooldown",
+  "aka": ["cooldown period", "scaling cooldown"],
+  "meaning": "After copies of an app or servers were just added or removed, the system waits a fixed time before it may change the number again.",
+  "definition": "Period after a scaling action during which further scaling is blocked or limited.",
+  "phrases": [
+    "make automatic scaling pause a few minutes after each change",
+    "new servers keep being added before the last ones have even started",
+    "setting for the waiting time between two automatic server count changes",
+    "it launched ten machines because the first had not booted before the next alarm came",
+    "aws auto scaling group does nothing for 300 seconds after it launched an instance",
+    "i see it add one machine and then sit still for a while, although load is high",
+    "minimum pause between scaling actions",
+    "after you turn the dial, hands off for five minutes and let it settle"
+  ],
+  "examples": [
+    {
+      "work": "Amazon EC2 Auto Scaling",
+      "kind": "software",
+      "year": null,
+      "how": "Simple scaling policies wait for it before the next action."
+    },
+    {
+      "work": "KEDA",
+      "kind": "software",
+      "year": null,
+      "how": "Waits for it after the last activity before scaling to zero."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scaling cooldowns for Amazon EC2 Auto Scaling",
+      "url": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-scaling-cooldowns.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Autoscaling",
+      "url": "https://en.wikipedia.org/wiki/Autoscaling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

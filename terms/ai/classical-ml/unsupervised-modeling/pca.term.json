@@ -1,0 +1,44 @@
+{
+  "term": "PCA",
+  "aka": ["Principal component analysis"],
+  "meaning": "My table has dozens of overlapping columns; I want a few new blended ones, straight mixes of the old, that keep most of the spread.",
+  "definition": "Linear dimensionality reduction onto uncorrelated orthogonal components ordered by explained variance.",
+  "phrases": [
+    "squash fifty related measurements into two numbers I can plot",
+    "many columns say nearly the same thing, how do I combine them",
+    "map of people's genes that ends up looking like Europe",
+    "eighty sensor columns slow everything down, can i blend them into a handful",
+    "any face mixed together from a few ghostly ones, like the old eigenfaces pictures",
+    "i turned the cloud of points until i saw it at its widest",
+    "blend many columns into few",
+    "photographer asks from which angle a 3d thing shows the most in a flat shadow"
+  ],
+  "examples": [
+    {
+      "work": "Genes mirror geography within Europe",
+      "kind": "paper",
+      "year": 2008,
+      "how": "Two blended genetic axes place Europeans roughly as on a map."
+    },
+    {
+      "work": "Eigenfaces for Recognition",
+      "kind": "paper",
+      "year": 1991,
+      "how": "Describes each face as a mix of a few ghostly standard faces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Decomposing signals in components",
+      "url": "https://scikit-learn.org/stable/modules/decomposition.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Principal component analysis",
+      "url": "https://en.wikipedia.org/wiki/Principal_component_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

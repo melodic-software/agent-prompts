@@ -1,0 +1,51 @@
+{
+  "term": "Item pool",
+  "aka": ["Loot pool", "drop pool"],
+  "meaning": "Behind each chest, shop or boss reward is a hidden list of things that could come out, and the game draws from that list.",
+  "definition": "Set of items from which a source such as a shop, chest or boss draws rewards.",
+  "phrases": [
+    "which rewards can this chest give at all",
+    "I want shops and bosses to draw from different reward lists",
+    "some things only ever appear in secret rooms, never in shops",
+    "i want the good sword and need to know which chests can even have it",
+    "binding of isaac, treasure rooms give other things than shops, where are those lists",
+    "opened a hundred boss chests and always the same twenty things come out",
+    "possible drops for each source",
+    "only tickets somebody put in the raffle drum can be drawn, so what is in the drum"
+  ],
+  "examples": [
+    {
+      "work": "Balatro",
+      "kind": "game",
+      "year": 2024,
+      "how": "Jokers that the player unlocks can then turn up in shops."
+    },
+    {
+      "work": "Dead Cells",
+      "kind": "game",
+      "year": 2017,
+      "how": "Unlocked blueprints add weapons to those that can appear in runs."
+    },
+    {
+      "work": "The Binding of Isaac",
+      "kind": "game",
+      "year": 2011,
+      "how": "Treasure rooms, shops and bosses draw from different sets of items."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Binding of Isaac: Rebirth Wiki: Item Pool",
+      "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Item_Pool",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rarity - PoE Wiki",
+      "url": "https://www.poewiki.net/wiki/Rarity",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

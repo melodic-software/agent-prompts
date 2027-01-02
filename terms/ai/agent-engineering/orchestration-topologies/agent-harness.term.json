@@ -1,0 +1,50 @@
+{
+  "term": "Agent harness",
+  "aka": ["Agent scaffold", "Harness"],
+  "meaning": "The software wrapped around an AI model that lets it actually do work: it runs its commands, feeds back results, remembers progress and enforces limits.",
+  "definition": "Software around a language model that makes it an agent: tools, context management, permissions and agent loop.",
+  "phrases": [
+    "same AI model works much better in one coding app than in another",
+    "what is the program around the model that runs its commands",
+    "build the software that turns a bare language model into a working assistant",
+    "i have a model but it only talks, what do i need so it acts",
+    "claude code and cursor run the same model differently, what is that outer part",
+    "the chat window can't touch my files, this other program lets the ai",
+    "software shell around the ai model",
+    "i've bought the engine, now i need the car around it, for an ai"
+  ],
+  "examples": [
+    {
+      "work": "Claude Code",
+      "kind": "software",
+      "year": null,
+      "how": "Wraps a language model with file, search and command-line tools."
+    },
+    {
+      "work": "Codex CLI",
+      "kind": "software",
+      "year": null,
+      "how": "Runs a model that reads, edits and executes code on your computer."
+    },
+    {
+      "work": "SWE-agent",
+      "kind": "software",
+      "year": null,
+      "how": "Connects a language model to a code repository to fix issues."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Effective harnesses for long-running agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Agent_harness",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

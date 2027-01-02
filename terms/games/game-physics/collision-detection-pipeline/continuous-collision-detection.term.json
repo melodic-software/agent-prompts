@@ -1,0 +1,44 @@
+{
+  "term": "Continuous collision detection",
+  "aka": ["CCD"],
+  "meaning": "Checking the whole path of a fast object between two frames, not only where it ends up, so a bullet cannot skip through a thin wall.",
+  "definition": "Collision detection that tests motion across a whole time step, catching contacts between the start and end positions.",
+  "phrases": [
+    "My bullet flies through thin walls when it moves too fast",
+    "I want very fast objects to always hit what is in their way",
+    "In Unity my ball sometimes falls straight through the floor",
+    "my pinball leaves the table when the flipper hits it really hard",
+    "in unity you switch the rigidbody from discrete to another mode for bullets",
+    "one moment the puck is before the wall, next moment behind it, it never touched",
+    "quick projectile skips wall fix",
+    "a film camera misses the arrow between two pictures, how does a game check what lies between"
+  ],
+  "examples": [
+    {
+      "work": "Box2D",
+      "kind": "software",
+      "year": null,
+      "how": "Prevents fast bodies from passing through static shapes."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Rigidbodies offer continuous modes for fast objects."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity Manual: Continuous collision detection",
+      "url": "https://docs.unity3d.com/Manual/ContinuousCollisionDetection.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Collision detection",
+      "url": "https://en.wikipedia.org/wiki/Continuous_collision_detection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

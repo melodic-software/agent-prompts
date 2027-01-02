@@ -1,0 +1,31 @@
+{
+  "term": "Attribute-based breadcrumbs",
+  "aka": [],
+  "meaning": "Above a shop's product list, a row of links names the properties chosen so far, such as shoes, red, size 42, instead of where the page sits in the site.",
+  "definition": "Breadcrumbs built from the displayed items' attributes rather than their place in the site hierarchy.",
+  "phrases": [
+    "row of links above products listing the color and brand I picked",
+    "show shoppers which properties led to this page, as a link trail",
+    "shoe shop trail says Women, Boots, Leather, but those are not folders",
+    "shoppers combine color and size, how do i show that path at the top",
+    "electronics store, the line on top said laptops, 16 inch, under 800 dollars",
+    "i ticked red and leather, now both words stand in a line above the results",
+    "chosen properties as link row, shop",
+    "i sell flats, above the list it should say balcony, third floor, garage, each clickable"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "design.visa.com",
+      "url": "https://design.visa.com/components/breadcrumbs/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Breadcrumbs in Web Design - Smashing Magazine",
+      "url": "https://www.smashingmagazine.com/2009/03/breadcrumbs-in-web-design-examples-and-best-practices/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

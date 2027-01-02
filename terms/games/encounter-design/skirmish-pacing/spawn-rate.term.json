@@ -1,0 +1,50 @@
+{
+  "term": "Spawn rate",
+  "aka": [],
+  "meaning": "How quickly new enemies keep appearing: a few now and then feels calm, a constant stream overwhelms you.",
+  "definition": "Number of enemies or objects spawned per unit of time.",
+  "phrases": [
+    "new enemies show up faster than I can kill them",
+    "control how many monsters appear per minute",
+    "Terraria candle that makes more monsters come",
+    "my game is either empty or flooded, how fast should new monsters come",
+    "vampire survivors sends them quicker and quicker, what number controls that",
+    "i shoot one and two more are there already",
+    "new monsters per minute",
+    "where is the tap for monsters, it drips, drips and then it pours"
+  ],
+  "examples": [
+    {
+      "work": "Vampire Survivors",
+      "kind": "game",
+      "year": 2021,
+      "how": "Enemies arrive in ever larger numbers as the minutes pass."
+    },
+    {
+      "work": "Risk of Rain 2",
+      "kind": "game",
+      "year": 2019,
+      "how": "Rising difficulty over time brings more and tougher enemies."
+    },
+    {
+      "work": "Terraria",
+      "kind": "game",
+      "year": 2011,
+      "how": "Certain candles make enemies appear more or less often."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NPC spawning - Terraria Wiki",
+      "url": "https://terraria.wiki.gg/wiki/NPC_spawning",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mob spawning - Minecraft Wiki",
+      "url": "https://minecraft.wiki/w/Mob_spawning",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

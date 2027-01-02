@@ -1,0 +1,45 @@
+{
+  "term": "Flocking",
+  "aka": ["Flocking behavior"],
+  "meaning": "Many animals or figures move as one loose, flowing swarm, like starlings or a school of fish, without a leader and without bumping into each other.",
+  "definition": "Emergent group motion in which each member steers only by its neighbors.",
+  "phrases": [
+    "birds in the sky that move together like one big cloud",
+    "make a school of fish that splits and joins again naturally",
+    "underwater game where huge groups of fish swirl around me",
+    "my crows all fly alone, they should look like one mass that changes shape",
+    "wildebeest stampede in the lion king, how do they pour down as one",
+    "dark cloud of birds at sunset that keeps stretching and folding",
+    "swarm moves together without leader",
+    "like a big bunch of cyclists flowing through town, close together and nobody crashes"
+  ],
+  "examples": [
+    {
+      "work": "ABZÛ",
+      "kind": "game",
+      "year": 2016,
+      "how": "Large schools of fish swirl around the diver."
+    },
+    {
+      "work": "Batman Returns",
+      "kind": "film",
+      "year": 1992,
+      "how": "Computer-animated bats fly in swarms."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Flocking (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Flocking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boids (Craig Reynolds)",
+      "url": "https://www.red3d.com/cwr/boids/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

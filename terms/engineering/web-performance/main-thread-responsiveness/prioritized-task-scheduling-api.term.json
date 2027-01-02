@@ -1,0 +1,38 @@
+{
+  "term": "Prioritized Task Scheduling API",
+  "aka": ["Scheduler API", "scheduler.postTask"],
+  "meaning": "A browser feature with which your code hands over jobs marked as urgent, normal or unimportant, and the browser runs them in that order.",
+  "definition": "Browser API for scheduling tasks with one of three priorities, and reprioritizing or aborting them.",
+  "phrases": [
+    "tell the browser which of my jobs is urgent and which can wait",
+    "run statistics code only after everything visible is done",
+    "setTimeout gives me no control over what runs first",
+    "background sync keeps getting in front of work the user is waiting for",
+    "react decides by itself what is urgent, can i do that with plain browser functions",
+    "i want to label my functions now, soon or whenever, and have the browser sort them",
+    "browser job queue with importance levels",
+    "like the emergency room nurse who decides who goes first, but for code"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Offers this interface to the code of web pages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Use scheduler.yield() to break up long tasks - Chrome for Developers",
+      "url": "https://developer.chrome.com/blog/use-scheduler-yield",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prioritized Task Scheduling API - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Prioritized_Task_Scheduling_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

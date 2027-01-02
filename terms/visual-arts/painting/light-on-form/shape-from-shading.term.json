@@ -1,0 +1,44 @@
+{
+  "term": "Shape from shading",
+  "aka": [],
+  "meaning": "From nothing but lighter and darker areas, the eye decides whether something bulges out or is dented; turn the picture upside down and bumps become hollows.",
+  "definition": "Perception or computational recovery of three-dimensional form from gradations of light and dark.",
+  "phrases": [
+    "moon craters look like hills when I turn the photo upside down",
+    "make a flat painted circle look like a round bump",
+    "why do buttons on a screen look raised when the top is lighter",
+    "can a computer work out the relief of a face from the gray tones in one photo",
+    "gray moon photos from the apollo flights where i can still tell hill from hole",
+    "only gray smudges on paper, yet i could swear the nose sticks out",
+    "see depth from light and dark",
+    "my robot's camera sees gray patches, how can it know what bulges"
+  ],
+  "examples": [
+    {
+      "work": "Perception of shape from shading",
+      "kind": "paper",
+      "year": 1988,
+      "how": "Ramachandran shows how shaded discs look like bumps or hollows."
+    },
+    {
+      "work": "Shape from Shading: A Method for Obtaining the Shape of a Smooth Opaque Object from One View",
+      "kind": "paper",
+      "year": 1970,
+      "how": "Horn's thesis computes a surface from the shading in one image."
+    }
+  ],
+  "sources": [
+    {
+      "title": "pmc.ncbi.nlm.nih.gov",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6181920/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shading, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shading",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

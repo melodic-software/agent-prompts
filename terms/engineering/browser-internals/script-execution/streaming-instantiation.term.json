@@ -1,0 +1,31 @@
+{
+  "term": "Streaming instantiation",
+  "aka": ["instantiateStreaming"],
+  "meaning": "One call takes a program file straight from the network, translates it during download, connects it to the page's functions and hands back a ready-to-run copy.",
+  "definition": "Compiling and instantiating a WebAssembly module directly from a streaming network response.",
+  "phrases": [
+    "load a compiled module from the network and run it in one step",
+    "error about wrong MIME type when loading my wasm file",
+    "skip the intermediate buffer when starting compiled code on a page",
+    "shortest way to fetch a .wasm file and call its functions",
+    "rust's wasm loader warns that my server sends the wrong content type",
+    "i have fetch, then arraybuffer, then instantiate, can that be a single line",
+    "fetch wasm and start directly",
+    "pizza baked in the delivery van and served ready to eat, for wasm files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebAssembly Web API",
+      "url": "https://webassembly.github.io/spec/web-api/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebAssembly.instantiateStreaming()",
+      "url": "https://developer.mozilla.org/en-US/docs/WebAssembly/Reference/JavaScript_interface/instantiateStreaming_static",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

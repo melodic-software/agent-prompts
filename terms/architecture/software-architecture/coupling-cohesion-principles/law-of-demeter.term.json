@@ -1,0 +1,38 @@
+{
+  "term": "Law of Demeter",
+  "aka": ["principle of least knowledge", "LoD"],
+  "meaning": "A piece of code should talk only to things it directly knows, not reach through one object to get at another behind it.",
+  "definition": "Design guideline limiting coupling: a method calls only its immediate collaborators, never strangers reached through them.",
+  "phrases": [
+    "code like customer.getWallet().getMoney() with long chains of dots",
+    "one object reaches through another to get at a third one",
+    "paperboy should ask for payment, not take the customer's wallet",
+    "wanted the order's city, went through customer and address, and now a small change broke it",
+    "like telling the dog to walk, not ordering its legs one by one, for objects",
+    "my line has five dots in a row and the reviewer circled it",
+    "only talk to direct neighbours",
+    "do not ask your friend's friend's cousin for sugar, ask next door, in code"
+  ],
+  "examples": [
+    {
+      "work": "The Pragmatic Programmer",
+      "kind": "book",
+      "year": 1999,
+      "how": "Recommends it as a way to reduce coupling."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Law of Demeter - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Law_of_Demeter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mocks Aren't Stubs",
+      "url": "https://martinfowler.com/articles/mocksArentStubs.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

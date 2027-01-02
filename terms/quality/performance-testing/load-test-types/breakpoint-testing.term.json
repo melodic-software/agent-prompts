@@ -1,0 +1,38 @@
+{
+  "term": "Breakpoint testing",
+  "aka": ["breakpoint test"],
+  "meaning": "Sending a website more and more visitors, without stopping at the expected number, to learn at exactly which amount it gives up.",
+  "definition": "Load test that ramps load incrementally until thresholds or the system fail, revealing capacity limits.",
+  "phrases": [
+    "how many users can my site take before it falls over",
+    "keep raising traffic until something fails and note the number",
+    "find the maximum our ticket shop can handle before sales open",
+    "boss wants one number, at how many visitors does our site die",
+    "school contest where you pile weights on a paper bridge until it snaps, but for websites",
+    "i add fake users every minute and wait for the first errors",
+    "increase traffic until it crashes",
+    "truck driver asks how much you can load on a server before the axle goes"
+  ],
+  "examples": [
+    {
+      "work": "Grafana k6",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation describes this as one of the standard load test types."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Breakpoint testing, Grafana k6 documentation",
+      "url": "https://grafana.com/docs/k6/latest/testing-guides/test-types/breakpoint-testing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software performance testing",
+      "url": "https://en.wikipedia.org/wiki/Software_performance_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

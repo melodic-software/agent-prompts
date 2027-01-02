@@ -1,0 +1,51 @@
+{
+  "term": "Push notification",
+  "aka": ["push message", "Push"],
+  "meaning": "A short message from an app pops up on your locked phone, although you are not using the app at that moment.",
+  "definition": "Message an app or website sends to a device, shown even when it is closed.",
+  "phrases": [
+    "message pops up on my lock screen although the app is closed",
+    "tell people on their phone when their order is ready",
+    "farm game tells my phone that the crops are ready",
+    "customers forget our shop exists, how can it reach them in their pocket",
+    "whatsapp shows me a new text at the top while the screen was off",
+    "phone buzzes and a small banner slides down with the app's logo",
+    "phone alert banner app closed",
+    "restaurant owner here, can guests get a ping on their phone like those table buzzers"
+  ],
+  "examples": [
+    {
+      "work": "Clash Royale",
+      "kind": "game",
+      "year": 2016,
+      "how": "The phone can tell players when a chest is ready."
+    },
+    {
+      "work": "Hay Day",
+      "kind": "game",
+      "year": 2012,
+      "how": "Alerts tell players about finished farm work."
+    },
+    {
+      "work": "WhatsApp",
+      "kind": "software",
+      "year": null,
+      "how": "New messages appear on the phone while the app is closed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Push notification",
+      "url": "https://en.wikipedia.org/wiki/Push_notification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "twilio.com",
+      "url": "https://www.twilio.com/en-us/blog/insights/retention-marketing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

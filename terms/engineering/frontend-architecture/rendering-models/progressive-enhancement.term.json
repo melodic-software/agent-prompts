@@ -1,0 +1,44 @@
+{
+  "term": "Progressive enhancement",
+  "aka": [],
+  "meaning": "Build a website first so that its essentials work in any browser, even a very old one, then add looks and conveniences for browsers that can handle them.",
+  "definition": "Design strategy that starts from a universal baseline and layers on features where supported.",
+  "phrases": [
+    "website should still work when scripts fail or the browser is old",
+    "start with a simple working page and add extras for newer browsers",
+    "government site works without JavaScript, only with less comfort",
+    "visitors with old phones get a blank page, the basics must work for everyone",
+    "opened a news site on my kindle's browser, plain looking but everything was readable",
+    "on my old computer the site looks simple but works, on the new one it has animations",
+    "html first, then css, then javascript",
+    "a broken escalator is still a staircase, i want websites like that"
+  ],
+  "examples": [
+    {
+      "work": "Adaptive Web Design",
+      "kind": "book",
+      "year": 2011,
+      "how": "Aaron Gustafson's book is devoted to this strategy."
+    },
+    {
+      "work": "GOV.UK",
+      "kind": "website",
+      "year": null,
+      "how": "Its published guidance asks services to work from plain HTML upward."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Progressive enhancement, MDN Glossary",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Progressive enhancement, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Progressive_enhancement",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

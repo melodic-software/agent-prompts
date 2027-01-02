@@ -1,0 +1,50 @@
+{
+  "term": "Online schema change",
+  "aka": ["online DDL", "OSC", "online schema migration", "zero-downtime schema migration"],
+  "meaning": "Changing the layout of a big table, such as adding or retyping a column, while the application goes on reading and writing it, without a maintenance break.",
+  "definition": "Schema change applied while the table stays available for reads and writes, often via a shadow table.",
+  "phrases": [
+    "adding a column locks our biggest table for an hour",
+    "change a column type while the shop stays open",
+    "tool that rebuilds a huge MySQL table in the background",
+    "alter table on 300 million rows would mean a night shift, i want it at lunchtime",
+    "github's tool that copies the table to a ghost one and swaps them",
+    "a second table named _orders_new appeared, filled up, then took the place of the old",
+    "alter huge table without downtime",
+    "changing the wheels while the car is driving, for table layouts"
+  ],
+  "examples": [
+    {
+      "work": "gh-ost",
+      "kind": "software",
+      "year": null,
+      "how": "GitHub's tool copies a MySQL table and then swaps it."
+    },
+    {
+      "work": "pt-online-schema-change",
+      "kind": "software",
+      "year": null,
+      "how": "Percona's tool fills a changed copy of a MySQL table."
+    },
+    {
+      "work": "Vitess",
+      "kind": "software",
+      "year": null,
+      "how": "Runs structure changes in the background and lets you track them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "pt-online-schema-change, Percona Toolkit",
+      "url": "https://docs.percona.com/percona-toolkit/pt-online-schema-change.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gh-ost: GitHub's online schema migration tool for MySQL",
+      "url": "https://github.com/github/gh-ost",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

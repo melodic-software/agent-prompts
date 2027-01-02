@@ -1,0 +1,50 @@
+{
+  "term": "Collaborative filtering",
+  "aka": [],
+  "meaning": "I want suggestions of the kind \"people with your taste also liked this\", learned only from what everyone rated or bought, not from what the items are.",
+  "definition": "Recommendation method predicting a user's preferences from the ratings or behavior of many users.",
+  "phrases": [
+    "people who bought this also bought, how does that work",
+    "suggest films from the ratings of people with similar taste",
+    "how did contestants in the Netflix competition predict star ratings",
+    "our library only knows who borrowed what, nothing about the books, can it suggest some",
+    "last.fm showed me neighbours with the same music taste and the bands they played",
+    "someone with nearly my stars loved this film, so it shows up on my page",
+    "suggestions from similar people's ratings",
+    "my hairdresser tells me what other clients like me enjoyed, can software do that"
+  ],
+  "examples": [
+    {
+      "work": "Netflix Prize",
+      "kind": "event",
+      "year": 2006,
+      "how": "Teams competed to predict film ratings from other ratings."
+    },
+    {
+      "work": "Amazon.com Recommendations: Item-to-Item Collaborative Filtering",
+      "kind": "paper",
+      "year": 2003,
+      "how": "Describes how the shop recommended products from customer behavior."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Collaborative filtering, Google for Developers",
+      "url": "https://developers.google.com/machine-learning/recommendation/collaborative/basics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Collaborative Filtering, Spark documentation",
+      "url": "https://spark.apache.org/docs/latest/ml-collaborative-filtering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Collaborative filtering",
+      "url": "https://en.wikipedia.org/wiki/Collaborative_filtering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

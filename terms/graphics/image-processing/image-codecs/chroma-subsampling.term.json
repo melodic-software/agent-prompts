@@ -1,0 +1,44 @@
+{
+  "term": "Chroma subsampling",
+  "aka": [],
+  "meaning": "Save space in photos and video by storing color more coarsely than brightness, because eyes notice blurry color far less than blurry light and dark.",
+  "definition": "Encoding of color images with lower resolution for chroma than for luma.",
+  "phrases": [
+    "make video smaller by keeping less color than brightness",
+    "why does colored text look fuzzy in saved photos and video",
+    "trick that uses our eyes being bad at fine color detail",
+    "red letters turned smeary after i exported my screen recording",
+    "hooked my pc to the samsung tv and windows text had colored smudges",
+    "zoomed in, the color is blocky but the black and white part is sharp",
+    "video 4:2:0 or 4:4:4 difference",
+    "coloring book with neat lines but sloppy crayon, done on purpose to save space"
+  ],
+  "examples": [
+    {
+      "work": "DVD-Video",
+      "kind": "standard",
+      "year": 1996,
+      "how": "Stores movies with color coarser than brightness"
+    },
+    {
+      "work": "JPEG",
+      "kind": "standard",
+      "year": 1992,
+      "how": "Most photo files keep color coarser than brightness"
+    }
+  ],
+  "sources": [
+    {
+      "title": "H.264 Video Encoding Guide - FFmpeg wiki",
+      "url": "https://trac.ffmpeg.org/wiki/Encode/H.264",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chroma subsampling",
+      "url": "https://en.wikipedia.org/wiki/Chroma_subsampling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

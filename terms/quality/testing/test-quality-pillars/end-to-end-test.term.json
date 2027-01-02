@@ -1,0 +1,44 @@
+{
+  "term": "End-to-end test",
+  "aka": ["E2E test", "end-to-end testing"],
+  "meaning": "Let a script use the finished app as a customer would, from opening the page to paying, with the real server and database running behind it.",
+  "definition": "Test of a complete user workflow through the whole running system, from UI to database.",
+  "phrases": [
+    "script that logs in, buys something and checks that the order arrived",
+    "all small checks pass, but signing up on the real site still fails",
+    "try the whole journey through the app automatically before every release",
+    "checkout was dead all weekend, a robot should shop there every night",
+    "cypress video of a browser shopping by itself from home page to receipt",
+    "a robot registers, orders and pays on our site, and everything behind is real",
+    "full user journey automated real backend",
+    "dress rehearsal of our web shop with everything switched on, is that a thing"
+  ],
+  "examples": [
+    {
+      "work": "Cypress",
+      "kind": "software",
+      "year": null,
+      "how": "Runs scripted user journeys against a web app in the browser."
+    },
+    {
+      "work": "Playwright",
+      "kind": "software",
+      "year": null,
+      "how": "Scripts whole user tasks in real browsers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Just Say No to More End-to-End Tests, Google Testing Blog",
+      "url": "https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Practical Test Pyramid",
+      "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

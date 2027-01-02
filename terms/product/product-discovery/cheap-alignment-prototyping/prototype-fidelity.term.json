@@ -1,0 +1,50 @@
+{
+  "term": "Prototype fidelity",
+  "aka": ["fidelity"],
+  "meaning": "How close an early test version comes to the finished product, in its look, behavior and content, from rough paper sketch to almost the real thing.",
+  "definition": "Closeness of a prototype to the intended design, which can vary by dimension.",
+  "phrases": [
+    "should my test version be a rough sketch or look almost real",
+    "testers only talk about colors because my draft looks too finished",
+    "how realistic does a clickable draft need to be for testing",
+    "how polished must a test version be before i dare to show it to customers",
+    "the palm pilot began as a wooden block, later tries were almost real, what's that scale",
+    "first gray boxes, then real text, then real colors, each version closer to the end result",
+    "how real a test version looks",
+    "stick figure or photo, how alike should the trial piece be, asks a sculptor"
+  ],
+  "examples": [
+    {
+      "work": "Sketching User Experiences",
+      "kind": "book",
+      "year": 2007,
+      "how": "Discusses how rough or finished a design drawing should look."
+    },
+    {
+      "work": "Breaking the Fidelity Barrier",
+      "kind": "paper",
+      "year": 2006,
+      "how": "Argues for judging closeness to the product separately for each aspect."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What do Prototypes Prototype? (Houde and Hill)",
+      "url": "https://hci.stanford.edu/courses/cs247/2012/readings/WhatDoPrototypesPrototype.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Website wireframe",
+      "url": "https://en.wikipedia.org/wiki/Website_wireframe",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "UX Prototypes: Low Fidelity vs. High Fidelity (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Confidentiality",
+  "aka": ["Data confidentiality"],
+  "meaning": "The promise that information can be read only by those who are meant to read it, whether it is stored, sent or talked about.",
+  "definition": "Security property that information is not disclosed to unauthorized parties; one leg of the CIA triad.",
+  "phrases": [
+    "make sure nobody but the intended people can read our records",
+    "wrong person could read the email with all the salaries",
+    "what is it called when patient files must stay unseen by outsiders",
+    "our interns should not be able to look into the payroll folder",
+    "the c in cia, but not the spy agency",
+    "i saw a stranger's test results on the nurse's monitor",
+    "keep information away from outsiders",
+    "the priest never tells what he heard, computers should do that as well"
+  ],
+  "examples": [
+    {
+      "work": "The Imitation Game",
+      "kind": "film",
+      "year": 2014,
+      "how": "Codebreakers work to read messages that the enemy believes are secret."
+    },
+    {
+      "work": "ISO/IEC 27001",
+      "kind": "standard",
+      "year": 2005,
+      "how": "Requires managing risks to it, next to integrity and availability."
+    },
+    {
+      "work": "Signal",
+      "kind": "software",
+      "year": null,
+      "how": "Encrypts messages so that only the people in the chat can read them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Confidentiality, NIST glossary",
+      "url": "https://csrc.nist.gov/glossary/term/confidentiality",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Information security, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Information_security",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

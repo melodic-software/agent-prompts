@@ -1,0 +1,50 @@
+{
+  "term": "Conditional logic",
+  "aka": ["Conditional branching", "branching logic", "Form branching", "Skip logic"],
+  "meaning": "The questions I get next depend on what I answered before, so different people take different routes through the same questionnaire.",
+  "definition": "Rules routing respondents to different questions or pages based on earlier answers.",
+  "phrases": [
+    "questionnaire jumped from question 3 to question 9 after I said no",
+    "want each person to get only questions that fit their earlier answers",
+    "online survey asked my friend completely different questions than me",
+    "vegetarians should not have to answer ten questions about steak in my survey",
+    "google forms can send people to another section based on their answer",
+    "i clicked no kids and it skipped the whole part about school",
+    "survey path changes with answers",
+    "like those books where you choose and turn to page 47, but as a quiz"
+  ],
+  "examples": [
+    {
+      "work": "Google Forms",
+      "kind": "software",
+      "year": null,
+      "how": "Can send people to different sections based on their answer."
+    },
+    {
+      "work": "Qualtrics",
+      "kind": "software",
+      "year": null,
+      "how": "Surveys can skip questions depending on earlier answers."
+    },
+    {
+      "work": "Typeform",
+      "kind": "software",
+      "year": null,
+      "how": "Authors can set rules that jump to different questions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Enable Conditional Logic",
+      "url": "https://docs.gravityforms.com/enable-conditional-logic/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skip Logic",
+      "url": "https://www.qualtrics.com/support/survey-platform/survey-module/question-options/skip-logic/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

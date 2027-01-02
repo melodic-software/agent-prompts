@@ -1,0 +1,50 @@
+{
+  "term": "SIEM",
+  "aka": ["Security information and event management"],
+  "meaning": "A central system that gathers the activity records of all a company's computers and devices, looks for suspicious patterns across them, and raises alarms.",
+  "definition": "Platform that centralizes security logs, correlates events, raises alerts and retains records for investigation.",
+  "phrases": [
+    "see all security events from every server and firewall in one place",
+    "get warned when a strange login and a big download happen together",
+    "what is the main screen that analysts watch in a security center",
+    "logs sit on forty machines and nobody reads them, want one place that watches and warns",
+    "splunk and microsoft sentinel, what kind of product is that",
+    "big wall screen with a search bar, all the firewall and login events streaming in, red alarms",
+    "collect all logs, detect attacks, alarm",
+    "sounds like seem or sim, security people say it all the time, something with logs"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Sentinel",
+      "kind": "software",
+      "year": null,
+      "how": "Cloud service that collects security records and raises alerts."
+    },
+    {
+      "work": "Splunk Enterprise Security",
+      "kind": "software",
+      "year": null,
+      "how": "Searches and links security records from many sources."
+    },
+    {
+      "work": "Wazuh",
+      "kind": "software",
+      "year": null,
+      "how": "Open-source platform that collects and analyzes security records."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST SP 800-92: Guide to Computer Security Log Management",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Security information and event management (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Security_information_and_event_management",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

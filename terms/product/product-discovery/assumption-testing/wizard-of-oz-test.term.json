@@ -1,0 +1,44 @@
+{
+  "term": "Wizard of Oz test",
+  "aka": ["Wizard of Oz prototyping", "Wizard of Oz MVP", "Wizard of Oz method"],
+  "meaning": "People try a machine or app that seems to work by itself, but a hidden person secretly produces its answers.",
+  "definition": "Moderated research method where users believe a system is autonomous while a hidden human operates it.",
+  "phrases": [
+    "fake a smart assistant with a human typing the replies",
+    "test a talking machine before the technology exists",
+    "users think it is automatic but someone behind the curtain does it",
+    "want to try my chatbot idea but can't program it yet, can i answer myself",
+    "the mechanical turk chess robot had a man hidden inside, same trick for apps",
+    "i type the answers in the next room and the visitor thinks it's the computer",
+    "secret human plays the computer",
+    "puppet theater for software, somebody pulls the strings and the audience doesn't know"
+  ],
+  "examples": [
+    {
+      "work": "The Lean Startup",
+      "kind": "book",
+      "year": 2011,
+      "how": "Tells how the startup Aardvark had people behind its answer service."
+    },
+    {
+      "work": "The Wonderful Wizard of Oz",
+      "kind": "book",
+      "year": 1900,
+      "how": "Gave the name: a man behind a screen plays a mighty wizard."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Wizard of Oz Method in UX (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/wizard-of-oz/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fake Door Testing (Learning Loop)",
+      "url": "https://learningloop.io/plays/fake-door-testing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

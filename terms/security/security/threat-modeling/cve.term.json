@@ -1,0 +1,50 @@
+{
+  "term": "CVE",
+  "aka": ["Common Vulnerabilities and Exposures"],
+  "meaning": "The worldwide public list that gives every known software security hole its own number, so that everyone talks about the same one.",
+  "definition": "Program cataloging publicly disclosed vulnerabilities, each under a unique identifier; also that identifier.",
+  "phrases": [
+    "What does the number with a year in this security update mean",
+    "I need one official number for a security hole we found",
+    "News about Log4j mentions a code with 2021 in it",
+    "our supplier and our scanner call the same hole different names, what is the common number",
+    "heartbleed also has a dull number, 2014-0160, where does that come from",
+    "i read patch notes and see three letters, a year and a long number",
+    "public numbered list of software holes",
+    "like a licence plate for a software mistake, each one has its own"
+  ],
+  "examples": [
+    {
+      "work": "Log4Shell",
+      "kind": "event",
+      "year": 2021,
+      "how": "The flaw in Log4j was tracked worldwide as CVE-2021-44228."
+    },
+    {
+      "work": "Heartbleed",
+      "kind": "event",
+      "year": 2014,
+      "how": "The OpenSSL flaw was tracked as CVE-2014-0160."
+    }
+  ],
+  "sources": [
+    {
+      "title": "BOD 22-01 (CISA)",
+      "url": "https://www.cisa.gov/news-events/directives/bod-22-01-reducing-significant-risk-known-exploited-vulnerabilities",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Guide to Integrating Forensic Techniques into Incident Response (NIST SP 800-86)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-86.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Common Vulnerabilities and Exposures",
+      "url": "https://en.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Procedure linkage table",
+  "aka": ["PLT"],
+  "meaning": "Inside a program file is a row of tiny jump stubs. Calls to separately loaded shared code go through them, because the real addresses are known only at run time.",
+  "definition": "Table of ELF code stubs through which calls reach shared library functions.",
+  "phrases": [
+    "Disassembly shows a call to a tiny stub instead of printf itself",
+    "How does a program call a function whose address is unknown until it starts",
+    "Small jump stubs in objdump before my own code begins",
+    "first call to a library function takes a detour and later ones are quicker, where is that detour",
+    "ghidra shows printf as a one-line function that only jumps somewhere else",
+    "stepping in the debugger i land in a strange three-line piece before the real strlen",
+    "elf jump stubs for external functions",
+    "switchboard inside a program that forwards calls because nobody knew the extension beforehand"
+  ],
+  "examples": [
+    {
+      "work": "Linkers and Loaders",
+      "kind": "book",
+      "year": 1999,
+      "how": "Explains how ELF programs call shared library functions through it."
+    },
+    {
+      "work": "GNU Binutils",
+      "kind": "software",
+      "year": null,
+      "how": "Its disassembler marks calls through this table with the suffix @plt."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ld.so(8)",
+      "url": "https://man7.org/linux/man-pages/man8/ld.so.8.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "All about Procedure Linkage Table",
+      "url": "https://maskray.me/blog/2021-09-19-all-about-procedure-linkage-table",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

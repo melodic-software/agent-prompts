@@ -1,0 +1,44 @@
+{
+  "term": "Obstacle avoidance",
+  "aka": [],
+  "meaning": "A moving character notices a tree or pillar just ahead and curves around it in time, without stopping or planning a whole new route.",
+  "definition": "Detection of obstacles in a mover's way and course change to miss them.",
+  "phrases": [
+    "my characters bump into trees and lampposts while they run",
+    "make a flying drone swerve around pillars in its way",
+    "robot vacuum that turns away before it hits the chair",
+    "my computer driver sees the rock too late and scrapes it, he should curve early",
+    "speeder bikes dodging the trees in the endor forest in star wars",
+    "it feels ahead with an invisible stick and turns away when the stick touches something",
+    "curve around tree ahead without replanning",
+    "skier sees a pole coming up and leans to the left in time"
+  ],
+  "examples": [
+    {
+      "work": "Steering Behaviors For Autonomous Characters",
+      "kind": "paper",
+      "year": 1999,
+      "how": "Describes steering around obstacles with a virtual cylinder ahead of the character."
+    },
+    {
+      "work": "Real-Time Obstacle Avoidance for Manipulators and Mobile Robots",
+      "kind": "paper",
+      "year": 1986,
+      "how": "Lets robots avoid objects by means of artificial forces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Obstacle avoidance (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Obstacle_avoidance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Steering Behaviors For Autonomous Characters (Craig Reynolds)",
+      "url": "https://www.red3d.com/cwr/steer/gdc99/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

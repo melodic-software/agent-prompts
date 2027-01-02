@@ -1,0 +1,44 @@
+{
+  "term": "Extract class",
+  "aka": [],
+  "meaning": "One part of the program does two jobs; you move the data and behavior of one job together into a new unit of its own.",
+  "definition": "Refactoring that moves cohesive fields and methods out of a class into a new class.",
+  "phrases": [
+    "split one overloaded part into two that each do one job",
+    "move phone number data and behavior out of the person object",
+    "customer object also does address formatting, how to separate it",
+    "our User does login, address, billing and emails, i want to break a part off",
+    "fowler shows it with a telephone number leaving Person",
+    "half of my variables are only about the address, so they get their own file",
+    "split responsibilities into new class",
+    "the shop became too big, so the bakery moved out into its own shop"
+  ],
+  "examples": [
+    {
+      "work": "Refactoring",
+      "kind": "book",
+      "year": 1999,
+      "how": "Describes it as a step-by-step entry of its catalog."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Code refactoring (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Code_refactoring",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Extract Class - Refactoring catalog",
+      "url": "https://refactoring.com/catalog/extractClass.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Extract Class - Refactoring.Guru",
+      "url": "https://refactoring.guru/extract-class",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

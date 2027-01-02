@@ -1,0 +1,50 @@
+{
+  "term": "Leveled compaction",
+  "aka": ["LCS"],
+  "meaning": "Background tidying that keeps stored files in tiers, each about ten times larger than the last, without overlaps inside a tier. Lookups stay quick, but data is rewritten often.",
+  "definition": "LSM compaction strategy keeping levels of growing size with non-overlapping SSTables in each level beyond the first.",
+  "phrases": [
+    "my write-heavy store needs too many files for a single lookup",
+    "keep disk use and lookups low even if data is rewritten more",
+    "choosing a cleanup strategy for a Cassandra table that is mostly read",
+    "stale copies waste half my disk, ssd wear is fine, please tidy harder",
+    "leveldb's l0, l1, l2 files, each group ten times the one before",
+    "rocksdb log prints l1 256 mb, l2 2.5 gb, l3 25 gb and keeps moving files down",
+    "tiers times ten, few overlapping files",
+    "drawer, cupboard, cellar, each ten times roomier, always passing stuff down in neat order"
+  ],
+  "examples": [
+    {
+      "work": "Apache Cassandra",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as one of several strategies for each table."
+    },
+    {
+      "work": "LevelDB",
+      "kind": "software",
+      "year": null,
+      "how": "Takes its name from these levels."
+    },
+    {
+      "work": "RocksDB",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps its files in levels this way by default."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Leveled Compaction Strategy, Apache Cassandra",
+      "url": "https://cassandra.apache.org/doc/latest/cassandra/managing/operating/compaction/lcs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compaction, RocksDB wiki",
+      "url": "https://github.com/facebook/rocksdb/wiki/Compaction",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Bytecode interpreter",
+  "aka": [],
+  "meaning": "A program that runs other programs by reading their compact, prepared instructions one after another and carrying out each on the spot, without turning them into the processor's own instructions.",
+  "definition": "Interpreter that fetches, decodes and dispatches bytecode instructions one at a time.",
+  "phrases": [
+    "loop that reads one small instruction at a time and does it",
+    "how does Python run my script without making machine code",
+    "build a small engine that carries out compact instructions one by one",
+    "my toy language walks a tree and crawls, i want a tight loop over small codes",
+    "the giant switch statement inside python that never stops spinning",
+    "it fetches a number, looks up what that number means, does it, fetches the next",
+    "fetch opcode, execute, repeat",
+    "a robot cook who follows a shorthand recipe line by line and never learns it by heart"
+  ],
+  "examples": [
+    {
+      "work": "Crafting Interpreters",
+      "kind": "book",
+      "year": 2021,
+      "how": "Its second half builds one in C."
+    },
+    {
+      "work": "CPython",
+      "kind": "software",
+      "year": null,
+      "how": "Compiles Python source to bytecode and carries it out in a loop."
+    },
+    {
+      "work": "V8",
+      "kind": "software",
+      "year": null,
+      "how": "Ignition runs JavaScript as bytecode before any compiler takes over."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Options That Control Optimization (GCC)",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interpreter (computing)",
+      "url": "https://en.wikipedia.org/wiki/Bytecode_interpreter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Baseline Interpreter: a faster JS interpreter in Firefox 70",
+      "url": "https://hacks.mozilla.org/2019/08/the-baseline-interpreter-a-faster-js-interpreter-in-firefox-70/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

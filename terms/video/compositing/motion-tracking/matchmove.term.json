@@ -1,0 +1,44 @@
+{
+  "term": "Matchmove",
+  "aka": ["match moving"],
+  "meaning": "Working out from filmed footage exactly how the real camera moved, so that computer-made things added later stay fixed in the place as the view moves.",
+  "definition": "Reconstruction of real camera or object motion in 3D, so added elements align with footage.",
+  "phrases": [
+    "my 3D model slides around when the camera moves in the video",
+    "put a computer-made creature into handheld footage so it stays put",
+    "how did they make dinosaurs stand in real moving camera shots",
+    "spaceship model should park on the field in my drone clip while i fly past",
+    "end credits job where people rebuild the real camera's movement in the computer",
+    "put a cube on my desk with blender's video thing and it sticks when i press play",
+    "copy real camera movement into 3d",
+    "cameraman was wobbly, can the computer stagger the same way so my monster stays put"
+  ],
+  "examples": [
+    {
+      "work": "Jurassic Park",
+      "kind": "film",
+      "year": 1993,
+      "how": "Computer-generated dinosaurs stay in place in live-action shots with a moving camera."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its motion tracking tools reconstruct a camera from footage."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Match moving",
+      "url": "https://en.wikipedia.org/wiki/Match_moving",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://wikipedia.com/wiki/VFX",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

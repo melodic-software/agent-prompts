@@ -1,0 +1,44 @@
+{
+  "term": "Happens-before relation",
+  "aka": ["Happens-before", "Happened-before relation"],
+  "meaning": "A rule that tells which of two things on different computers could have influenced the other, and when neither could, without looking at any clock.",
+  "definition": "Partial order linking events by process order and message passing, independent of physical clocks.",
+  "phrases": [
+    "which of these two events could have caused the other if clocks are wrong",
+    "one thread writes a value but the other still sees the old one",
+    "decide whether two edits were made without knowledge of each other",
+    "did my thread really see the finished object or was i just lucky",
+    "the java memory model has that phrase for locks and volatile",
+    "follow the arrows between the dots; if there is no path, neither came first",
+    "could influence or unrelated events",
+    "as a detective i ask: could he have known about the letter when he acted"
+  ],
+  "examples": [
+    {
+      "work": "Java Language Specification",
+      "kind": "standard",
+      "year": 1996,
+      "how": "Defines which writes a thread is guaranteed to see."
+    },
+    {
+      "work": "Time, Clocks, and the Ordering of Events in a Distributed System",
+      "kind": "paper",
+      "year": 1978,
+      "how": "Introduces the relation between events and messages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Happened-before",
+      "url": "https://en.wikipedia.org/wiki/Happened-before",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Time, Clocks, and the Ordering of Events in a Distributed System",
+      "url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

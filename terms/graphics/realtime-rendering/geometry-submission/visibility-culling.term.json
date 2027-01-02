@@ -1,0 +1,38 @@
+{
+  "term": "Visibility culling",
+  "aka": ["culling"],
+  "meaning": "The computer leaves out everything the camera cannot see, whether behind it, hidden by walls or too small, so no time is spent drawing it.",
+  "definition": "Rejecting objects that cannot contribute to the image before they are drawn.",
+  "phrases": [
+    "do not draw things behind me or behind walls",
+    "game gets slow even when I face a wall with the city behind",
+    "the world vanishes outside the view when the camera is frozen",
+    "machine is busy with the whole town while the player looks at one bench",
+    "making-of clip of horizon zero dawn where the land exists only inside the camera's cone",
+    "when i look at the floor the game runs twice as fast",
+    "skip everything the camera misses",
+    "does the room behind me still exist in the game when nobody looks"
+  ],
+  "examples": [
+    {
+      "work": "Quake",
+      "kind": "game",
+      "year": 1996,
+      "how": "Knows in advance which rooms can be seen from each place."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dev.epicgames.com",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/visibility-and-occlusion-culling-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visibility culling",
+      "url": "https://en.wikipedia.org/wiki/Visibility_culling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

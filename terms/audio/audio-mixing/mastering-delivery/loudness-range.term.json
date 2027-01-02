@@ -1,0 +1,38 @@
+{
+  "term": "Loudness range",
+  "aka": ["LRA"],
+  "meaning": "A number that tells how far the quiet and the loud passages of a program lie apart, as with whispered scenes followed by booming battles.",
+  "definition": "Statistical measure, in loudness units, of loudness variation across a program, excluding extremes.",
+  "phrases": [
+    "number for the gap between whispers and explosions in my film",
+    "always reaching for the remote because quiet scenes are followed by booming ones",
+    "is my mix too uneven for people who watch on a phone",
+    "my film came back with a note that soft and loud scenes are 22 apart",
+    "interstellar at home, whisper, whisper, rocket, what figure describes that",
+    "the meter shows 4 for my pop song and 18 for the orchestra",
+    "distance between soft and loud scenes",
+    "weather man knows the coldest and hottest day of the year, what is that spread in volume"
+  ],
+  "examples": [
+    {
+      "work": "EBU Tech 3342",
+      "kind": "standard",
+      "year": 2010,
+      "how": "Defines how this value is calculated."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EBU Tech 3342: Loudness Range",
+      "url": "https://tech.ebu.ch/docs/tech/tech3342.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "EBU R 128",
+      "url": "https://en.wikipedia.org/wiki/EBU_R_128",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "term": "Camera dead zone",
+  "aka": ["dead zone", "camera window"],
+  "meaning": "You can take small steps in the middle of the screen and the picture stays still; it starts moving only when you go farther.",
+  "definition": "Screen region in which the tracked target moves without the camera following.",
+  "phrases": [
+    "screen wobbles with every tiny step and makes me dizzy",
+    "let the player move a little before the picture follows",
+    "the picture stays still for short hops, then scrolls when I run on",
+    "every time i turn on the spot the whole screen twitches, gives me a headache",
+    "cinemachine guide, the clear box in the middle where nothing reacts",
+    "i can go three steps left and right and nothing scrolls",
+    "small free area before scrolling",
+    "steering wheel has a bit of slack before the car reacts, same for the following picture"
+  ],
+  "examples": [
+    {
+      "work": "Sonic the Hedgehog",
+      "kind": "game",
+      "year": 1991,
+      "how": "Small movements near the middle leave the picture still."
+    },
+    {
+      "work": "Unity Cinemachine",
+      "kind": "software",
+      "year": null,
+      "how": "An area on the screen can be set where nothing moves the camera."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cinemachine Position Composer",
+      "url": "https://docs.unity3d.com/Packages/com.unity.cinemachine@3.1/manual/CinemachinePositionComposer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scroll Back: The Theory and Practice of Cameras in Side-Scrollers",
+      "url": "https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

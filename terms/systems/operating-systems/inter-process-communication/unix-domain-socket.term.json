@@ -1,0 +1,50 @@
+{
+  "term": "Unix domain socket",
+  "aka": ["UDS", "Local domain socket", "IPC socket"],
+  "meaning": "Two programs on the same machine hold a two-way conversation through an address that looks like a file, without using the network.",
+  "definition": "Socket for communication between processes on one machine, with data passed directly by the kernel.",
+  "phrases": [
+    "cannot connect to the Docker daemon at a file ending in .sock",
+    "let two local programs talk both ways without opening a port",
+    "connect to my database through a file path instead of localhost",
+    "web server and app sit on one machine, is there something faster than localhost",
+    "nginx hands requests to php through a file called php-fpm.sock",
+    "ls -l shows a file whose line begins with an s and cat cannot open it",
+    "local two-way channel with file path",
+    "tin can telephone between two rooms of the same house, no street line needed"
+  ],
+  "examples": [
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "Its command-line tool talks to the background service this way."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Accepts local connections through it on Unix-like systems."
+    },
+    {
+      "work": "X Window System",
+      "kind": "software",
+      "year": null,
+      "how": "Local programs can reach the display server this way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unix(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/unix.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unix domain socket (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Unix_domain_socket",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

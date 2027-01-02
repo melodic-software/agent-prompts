@@ -1,0 +1,44 @@
+{
+  "term": "Architectural fitness function",
+  "aka": ["fitness function", "architecture fitness function"],
+  "meaning": "An automatic check that warns you when a change harms a quality you want the whole system to keep, such as its speed, its security or its structure.",
+  "definition": "Objective, usually automated check of how well a system meets an architecture characteristic.",
+  "phrases": [
+    "automatically stop changes that break our design rules",
+    "test that the system stays fast and well structured as it grows",
+    "build pipeline should fail when the web code calls the database directly",
+    "we agree on rules for the system and three months later nobody keeps them, automate that",
+    "a test written with archunit that guards which layer may call which",
+    "i push my change and a red cross says response time rose above the limit",
+    "automated test for system qualities",
+    "a smoke detector for the structure of a program"
+  ],
+  "examples": [
+    {
+      "work": "Building Evolutionary Architectures",
+      "kind": "book",
+      "year": 2017,
+      "how": "Introduces the idea and builds its approach on it."
+    },
+    {
+      "work": "ArchUnit",
+      "kind": "software",
+      "year": null,
+      "how": "Lets Java teams write structure rules as tests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Software architecture",
+      "url": "https://en.wikipedia.org/wiki/Software_architecture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architectural fitness function",
+      "url": "https://www.thoughtworks.com/radar/techniques/architectural-fitness-function",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

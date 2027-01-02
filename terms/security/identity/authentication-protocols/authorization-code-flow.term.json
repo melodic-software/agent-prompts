@@ -1,0 +1,38 @@
+{
+  "term": "Authorization code flow",
+  "aka": ["Authorization code grant", "Auth code flow"],
+  "meaning": "An app sends me to another site to sign in, gets a one-time code back, and trades it behind the scenes for permission to use my data.",
+  "definition": "OAuth grant in which the client receives a one-time code by redirect and exchanges it for tokens.",
+  "phrases": [
+    "app sends me to another site's login page and then back again",
+    "let users connect their cloud files without giving us their password",
+    "what happens between pressing connect and the app reading my calendar",
+    "google sends my server a short code after sign in, what do i swap it for",
+    "calendly sends me to google, i say yes, and land back there with it connected",
+    "i pressed allow, the address bar showed code and a long string, then the app opened",
+    "swap one-time code for permission",
+    "like a cloakroom slip you hand in once at the back door for the real thing"
+  ],
+  "examples": [
+    {
+      "work": "OAuth 2.0 (RFC 6749)",
+      "kind": "standard",
+      "year": 2012,
+      "how": "Defines this flow as one of its grants."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 6749: The OAuth 2.0 Authorization Framework",
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Authorization code grant",
+      "url": "https://oauth.net/2/grant-types/authorization-code/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

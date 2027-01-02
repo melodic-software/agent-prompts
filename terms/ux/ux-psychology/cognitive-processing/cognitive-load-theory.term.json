@@ -1,0 +1,38 @@
+{
+  "term": "Cognitive load theory",
+  "aka": ["CLT"],
+  "meaning": "A scientific explanation of why lessons fail when they ask learners to hold too much in mind at once, with advice on designing better ones.",
+  "definition": "Instructional design theory, developed by John Sweller, built on working memory limits.",
+  "phrases": [
+    "what research explains why beginners learn better from worked examples",
+    "how should I design a lesson so learners are not swamped",
+    "my textbook puts labels far from the drawing and I get lost",
+    "i'm rewriting our training course and want a scientific reason to cut it into smaller pieces",
+    "john sweller's idea that teachers keep quoting, about limited working memory in class",
+    "the lecture was about why students learn nothing when everything comes at once",
+    "science of not overwhelming learners",
+    "driving instructor looking for a proper explanation why beginners can't steer, shift and listen together"
+  ],
+  "examples": [
+    {
+      "work": "Cognitive Load During Problem Solving: Effects on Learning",
+      "kind": "paper",
+      "year": 1988,
+      "how": "John Sweller argues that ordinary problem solving can hinder learning."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Cognitive load theory",
+      "url": "https://en.wikipedia.org/wiki/Cognitive_load_theory",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Laws of UX: Cognitive Load",
+      "url": "https://lawsofux.com/cognitive-load/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

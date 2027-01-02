@@ -1,0 +1,50 @@
+{
+  "term": "MAC grid",
+  "aka": ["marker-and-cell grid", "staggered grid"],
+  "meaning": "A layout for computing water or smoke in boxes: pressure sits in the middle of each box, while the flow speeds sit on its sides.",
+  "definition": "Staggered grid storing pressure at cell centers and velocity components on cell faces.",
+  "phrases": [
+    "where should I store velocity and pressure in each fluid cell",
+    "my smoke solver shows a checkerboard pattern in the pressure",
+    "store flow speed on cell faces instead of in the cell center",
+    "even and odd cells in my smoke do not talk, somebody said shift speeds half a box",
+    "harlow and welch 1965 water drawings with arrows on the box walls",
+    "i draw squares, put the push in the middle and arrows on the borders",
+    "arrows on edges, pressure in middle",
+    "house plan with the warmth noted in each room and the draft at each door"
+  ],
+  "examples": [
+    {
+      "work": "Fluid Simulation for Computer Graphics",
+      "kind": "book",
+      "year": 2008,
+      "how": "Uses this layout as the base for its smoke and water solvers."
+    },
+    {
+      "work": "Numerical Calculation of Time-Dependent Viscous Incompressible Flow",
+      "kind": "paper",
+      "year": 1965,
+      "how": "Harlow and Welch introduce the layout with their liquid method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Computer-Generated Watercolor, University of Washington",
+      "url": "https://grail.cs.washington.edu/projects/watercolor/paper_small.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Staggered grid",
+      "url": "https://en.wikipedia.org/wiki/Staggered_grid",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems, Chapter 38: Fast Fluid Dynamics Simulation on the GPU",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

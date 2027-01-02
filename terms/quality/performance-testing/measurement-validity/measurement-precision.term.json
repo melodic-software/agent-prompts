@@ -1,0 +1,38 @@
+{
+  "term": "Measurement precision",
+  "aka": ["precision"],
+  "meaning": "How closely repeated readings of the same thing agree with each other, whether or not they are right.",
+  "definition": "Closeness of agreement among replicate measurements under specified conditions, regardless of the true value.",
+  "phrases": [
+    "measuring the same thing five times gives five very different numbers",
+    "how well do my repeated results agree with each other",
+    "arrows all land in one tight group but far from the middle",
+    "want a gauge that says the same thing each time, even if it's a bit off",
+    "dartboard drawing from school with all darts bunched in the wrong corner",
+    "weighed the same apple ten times and got 150 grams ten times",
+    "repeat readings close together",
+    "my sewing cuts are all equally wrong, at least they match, what's the word"
+  ],
+  "examples": [
+    {
+      "work": "ISO 5725",
+      "kind": "standard",
+      "year": 1994,
+      "how": "Describes how to determine the agreement of repeated test results."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Measurement precision, International Vocabulary of Metrology",
+      "url": "https://jcgm.bipm.org/vim/en/2.15.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accuracy and precision",
+      "url": "https://en.wikipedia.org/wiki/Accuracy_and_precision",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

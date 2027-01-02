@@ -1,0 +1,44 @@
+{
+  "term": "Local outlier factor",
+  "aka": ["LOF"],
+  "meaning": "I want to spot points that are lonelier than their own neighbors are, even when some parts of my data are naturally crowded and others sparse.",
+  "definition": "Anomaly score comparing a point's local density with that of its nearest neighbors.",
+  "phrases": [
+    "point looks normal overall but strange next to its nearest neighbors",
+    "spot oddities when some regions are dense and others thin",
+    "score how lonely a record is compared with the records around it",
+    "my alarm misses a strange machine because machines elsewhere are spread out even more",
+    "scikit-learn example with red circles around dots, the bigger the circle, the odder the point",
+    "near 1 is normal, 3 means much emptier here than around the points next door",
+    "odd compared to nearby points",
+    "a house two kilometers from the next is normal in alaska but weird in a suburb"
+  ],
+  "examples": [
+    {
+      "work": "LOF: Identifying Density-Based Local Outliers",
+      "kind": "paper",
+      "year": 2000,
+      "how": "Breunig and colleagues introduce the score."
+    },
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "The library includes it among its outlier detection tools."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Novelty and Outlier Detection",
+      "url": "https://scikit-learn.org/stable/modules/outlier_detection.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local outlier factor",
+      "url": "https://en.wikipedia.org/wiki/Local_outlier_factor",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

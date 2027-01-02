@@ -1,0 +1,56 @@
+{
+  "term": "Difficulty curve",
+  "aka": ["difficulty ramp", "difficulty progression"],
+  "meaning": "How the challenge of a game rises and falls from the first minutes to the end, drawn as a line: gentle at the start, tougher later.",
+  "definition": "Progression of a game's challenge across time or levels, often graphed.",
+  "phrases": [
+    "game starts easy and slowly gets harder, what is that line called",
+    "plan how tough each level should be from start to finish",
+    "later levels of my platform game feel easier than the first ones",
+    "testers cruise through the beginning and quit in the middle, how do i plan the rise",
+    "portal begins with simple rooms and slowly gets trickier, how do i plan that",
+    "i drew a line over all my stages, low on the left, high on the right",
+    "hardness over whole game graph",
+    "hiking map shows flat, hilly, then steep, is there such a drawing for a game"
+  ],
+  "examples": [
+    {
+      "work": "Portal",
+      "kind": "game",
+      "year": 2007,
+      "how": "Each test chamber builds on ideas taught in earlier ones."
+    },
+    {
+      "work": "Tetris",
+      "kind": "game",
+      "year": 1989,
+      "how": "Pieces fall faster as the player advances."
+    },
+    {
+      "work": "Super Mario Bros.",
+      "kind": "game",
+      "year": 1985,
+      "how": "Later worlds bring longer jumps and more dangerous enemies."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1610.03138.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learning curve - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Learning_curve",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/design/balancing-inverse-difficulty-curves-in-game-design",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

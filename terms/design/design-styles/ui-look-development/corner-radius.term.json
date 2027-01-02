@@ -1,0 +1,38 @@
+{
+  "term": "Corner radius",
+  "aka": ["border radius", "corner rounding"],
+  "meaning": "How strongly the tips of a box or button are rounded: the number that takes it from sharp points to gentle curves.",
+  "definition": "Radius of the circular arc rounding a corner; zero leaves the corner sharp.",
+  "phrases": [
+    "setting that makes my button less pointy and more round",
+    "inner card looks wrong inside a rounded outer card",
+    "how rounded app windows are on newer computers",
+    "my buttons look too sharp and unfriendly, which number do i change",
+    "in figma the little field with a curve where i type 8 to soften a box",
+    "i drag the small dot inside the box and its points get softer",
+    "how round box edges pixels setting",
+    "as a carpenter i'd ask how big a coin to trace for the table's edges"
+  ],
+  "examples": [
+    {
+      "work": "Figma",
+      "kind": "software",
+      "year": null,
+      "how": "Rectangles have a number field that rounds their corners."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Figma Help: Adjust corner radius and smoothing",
+      "url": "https://help.figma.com/hc/en-us/articles/360050986854-Adjust-corner-radius-and-smoothing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDN: border-radius",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

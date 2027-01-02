@@ -1,0 +1,44 @@
+{
+  "term": "Decoupled weight decay",
+  "aka": [],
+  "meaning": "While an AI learns, all its inner numbers are shrunk slightly at every step, as a separate action that is not mixed into the correction computed from its mistakes.",
+  "definition": "Weight decay applied directly to the weights, separately from the gradient-based optimizer update.",
+  "phrases": [
+    "pulling numbers toward zero works badly with Adam, how do I fix that",
+    "shrink the network's numbers separately from the error correction",
+    "what does the W in the AdamW setting actually change",
+    "with adam the penalty on large weights hardly bites, want it applied outside",
+    "loshchilov and hutter paper repaired regularization in adam, what was the trick",
+    "each update ends with an extra line that multiplies all weights by almost one",
+    "weight shrinking outside gradient update",
+    "trim the hedge a bit every week no matter how much you watered it"
+  ],
+  "examples": [
+    {
+      "work": "Decoupled Weight Decay Regularization",
+      "kind": "paper",
+      "year": 2017,
+      "how": "Introduces the rule and the optimizers SGDW and AdamW."
+    },
+    {
+      "work": "PyTorch",
+      "kind": "software",
+      "year": null,
+      "how": "Its AdamW optimizer applies the shrinking apart from the gradient."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Decoupled Weight Decay Regularization",
+      "url": "https://arxiv.org/abs/1711.05101",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stochastic gradient descent - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AdamW",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

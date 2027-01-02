@@ -1,0 +1,38 @@
+{
+  "term": "Ease-in",
+  "aka": ["Accelerate easing", "Acceleration curve"],
+  "meaning": "A movement starts slowly, gets faster and faster, and is at its quickest at the end, like a car pulling away.",
+  "definition": "Easing function that starts slowly and accelerates until the end.",
+  "phrases": [
+    "panel leaves the screen slowly at first and then shoots away",
+    "movement that gains speed like a falling stone",
+    "button reacts late because its movement begins too slowly",
+    "popup should leave as if sucked away, picking up speed until it is gone",
+    "like a spacex launch, hardly moving at first and then racing off",
+    "the box barely moves when i click, then suddenly races out of the picture",
+    "slow start fast end movement",
+    "my sled at the top of the hill, first it hardly goes, then whee"
+  ],
+  "examples": [
+    {
+      "work": "Figma",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a named curve for prototype animations"
+    }
+  ],
+  "sources": [
+    {
+      "title": "web.dev: The basics of easing",
+      "url": "https://web.dev/articles/the-basics-of-easing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDN: easing-function",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

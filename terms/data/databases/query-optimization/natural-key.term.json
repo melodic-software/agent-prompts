@@ -1,0 +1,44 @@
+{
+  "term": "Natural key",
+  "aka": ["Business key"],
+  "meaning": "Telling records apart by something that already identifies them in real life, such as a book's ISBN or a country code, instead of a made-up number.",
+  "definition": "Key formed from attributes that already identify the entity in the business domain, such as ISBN.",
+  "phrases": [
+    "should I use the email address or an invented number to identify customers",
+    "identify each product by a code that people outside the system know",
+    "a person changed their email and now all linked records break",
+    "can i use the tax number as the primary key or will i regret it",
+    "cars have the vin stamped into the frame, can that be the id in my table",
+    "the tutorial uses letters like de and fr as ids, no counting up",
+    "real world id versus auto increment",
+    "farmer here, our cows already wear ear tags, do they need another number in the database"
+  ],
+  "examples": [
+    {
+      "work": "ISO 3166",
+      "kind": "standard",
+      "year": 1974,
+      "how": "Its country codes often identify countries directly in tables."
+    },
+    {
+      "work": "ISBN",
+      "kind": "standard",
+      "year": 1970,
+      "how": "Identifies a book edition in shops, libraries and their databases."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Use tactical DDD to design microservices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/model/tactical-ddd",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Natural key",
+      "url": "https://en.wikipedia.org/wiki/Natural_key",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

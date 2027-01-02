@@ -1,0 +1,44 @@
+{
+  "term": "Head-based sampling",
+  "aka": ["head sampling"],
+  "meaning": "Deciding at the very start of a request, before anyone knows how it will end, whether its whole path through the services is recorded.",
+  "definition": "Trace sampling decided at a trace's start, before its outcome is known, and propagated downstream.",
+  "phrases": [
+    "record only one in a hundred requests, chosen when they come in",
+    "cheap way to cut request recordings without holding them all in memory",
+    "failed checkout is missing from our traces because the choice was made too early",
+    "i only want to store five percent of requests without running any extra collector",
+    "opentelemetry setting traceidratio 0.1, it picks requests right at the entrance",
+    "a coin is tossed when the request arrives and all later services obey it",
+    "keep percentage decided at first service",
+    "doorman picks every hundredth guest for an interview on arrival, long before the party ends"
+  ],
+  "examples": [
+    {
+      "work": "Dapper, a Large-Scale Distributed Systems Tracing Infrastructure",
+      "kind": "paper",
+      "year": 2010,
+      "how": "Google records only a small share of requests to keep the cost low."
+    },
+    {
+      "work": "OpenTelemetry",
+      "kind": "software",
+      "year": null,
+      "how": "Its SDKs can decide at the start of a trace whether to record it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sampling | OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/concepts/sampling/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sampling (Jaeger documentation)",
+      "url": "https://www.jaegertracing.io/docs/1.60/sampling/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

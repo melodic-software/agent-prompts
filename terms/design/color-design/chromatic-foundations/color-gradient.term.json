@@ -1,0 +1,44 @@
+{
+  "term": "Color gradient",
+  "aka": ["gradient"],
+  "meaning": "One color fades smoothly into another across an area, like the sky at sunset, without a visible line between them.",
+  "definition": "Smooth transition between colors across an area, such as linear, radial or conic.",
+  "phrases": [
+    "background that fades smoothly from pink to orange",
+    "I want one color to melt into the next",
+    "app icon that blends from yellow through pink to purple",
+    "a flat single color behind my title is boring, i want it to shift softly downward",
+    "spotify playlist page that goes from the cover's color down to black",
+    "the top is dark blue and it slowly gets lighter until the bottom is white",
+    "smooth color fade background",
+    "like hair dyed dark at the roots and blond at the tips, for my flyer"
+  ],
+  "examples": [
+    {
+      "work": "Instagram",
+      "kind": "software",
+      "year": null,
+      "how": "Its app icon blends several warm and purple colors into each other."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Paint Servers: Gradients and Patterns - SVG 2 Working Draft, 2015",
+      "url": "https://www.w3.org/TR/2015/WD-SVG2-20150915/pservers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color gradient",
+      "url": "https://en.wikipedia.org/wiki/Color_gradient",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Free blue noise textures",
+      "url": "https://momentsingraphics.de/BlueNoise.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

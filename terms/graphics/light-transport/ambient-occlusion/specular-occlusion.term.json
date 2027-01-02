@@ -1,0 +1,38 @@
+{
+  "term": "Specular occlusion",
+  "aka": ["Reflection occlusion"],
+  "meaning": "Cracks, folds and the inside of a dark mouth shine as if sky could reach them; shiny reflections should be dimmed where surroundings block them.",
+  "definition": "Attenuation of specular reflection where nearby geometry blocks the reflected direction.",
+  "phrases": [
+    "inside of the nose and mouth glows with reflections",
+    "metal in a dark corner still mirrors the bright sky",
+    "dim the shine in pores and folds",
+    "character's nostrils reflect the sky, ambient shade does not touch the shiny part",
+    "unity lit material option that uses bent normals to kill glare in cracks",
+    "the gap between the car door and the body is brighter than the door",
+    "block reflections inside crevices",
+    "inside of a boot should not gleam, no window can reach down there"
+  ],
+  "examples": [
+    {
+      "work": "Filament",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation describes how reflections are dimmed by occlusion."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Godot Docs: Standard Material 3D",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/standard_material_3d.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

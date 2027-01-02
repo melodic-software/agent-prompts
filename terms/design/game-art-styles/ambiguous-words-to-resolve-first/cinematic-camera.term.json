@@ -1,0 +1,45 @@
+{
+  "term": "Cinematic camera",
+  "aka": ["Scripted camera", "camera takeover"],
+  "meaning": "The game takes the view out of your hands for a moment, shows a gate opening or a monster entering as in a movie, then hands it back.",
+  "definition": "Game-directed camera with authored angles, movements and cuts that overrides player camera control.",
+  "phrases": [
+    "game takes the view away to show me a door opening",
+    "show the entrance of the monster like in a movie, then continue",
+    "view flies through the room when you enter a new dungeon",
+    "players miss that the bridge came down, i want to show it for three seconds",
+    "zelda, i step on a switch and the game shows me which door opened",
+    "i can't steer, black bars appear, a dragon lands, then i can move again",
+    "short film moment during play",
+    "like a guide who turns my head, look, there's the gate, now walk on"
+  ],
+  "examples": [
+    {
+      "work": "Monster Hunter: World",
+      "kind": "game",
+      "year": 2018,
+      "how": "Large monsters are introduced with film-like shots."
+    },
+    {
+      "work": "The Legend of Zelda: Ocarina of Time",
+      "kind": "game",
+      "year": 1998,
+      "how": "The view leaves the hero to show what has just changed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Platformer",
+      "url": "https://en.wikipedia.org/wiki/2D_platformer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/illusion-of-choice-is-better-than-choice-choices-and-illusions-as-narrative-mechanics",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

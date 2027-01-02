@@ -1,0 +1,44 @@
+{
+  "term": "Graph grammar",
+  "aka": ["Graph rewriting", "Graph rewriting system"],
+  "meaning": "Rules that find a small piece in a diagram of connected rooms or tasks and swap it for a bigger piece, growing a dungeon plan step by step.",
+  "definition": "Grammar of graph rewriting rules, each replacing a matched subgraph with another.",
+  "phrases": [
+    "grow a dungeon from start and goal by replacing connections with detours",
+    "rules that turn one link between rooms into a lock and a key",
+    "how does Unexplored make dungeons with loops that feel designed",
+    "i have a flowchart of my quest and want software to make it richer by itself",
+    "ludoscope tool where you draw a before and an after picture of linked circles",
+    "left two circles with an arrow, right four circles, and it swaps one for the other",
+    "replacement rules for nodes and links",
+    "like chemistry, this little molecule reacts and becomes a bigger one"
+  ],
+  "examples": [
+    {
+      "work": "Unexplored",
+      "kind": "game",
+      "year": 2017,
+      "how": "Builds dungeons by applying replacement rules to a graph of rooms."
+    },
+    {
+      "work": "Adventures in Level Design",
+      "kind": "paper",
+      "year": 2010,
+      "how": "Joris Dormans generates missions with graph grammars, then builds spaces for them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Graph rewriting",
+      "url": "https://en.wikipedia.org/wiki/Graph_rewriting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Graph Rewriting for Procedural Level Generation",
+      "url": "https://www.boristhebrave.com/2021/04/02/graph-rewriting/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

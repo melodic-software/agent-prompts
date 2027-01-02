@@ -1,0 +1,44 @@
+{
+  "term": "Command pattern",
+  "aka": [],
+  "meaning": "Each action a user takes is stored as its own object, so the program can undo it, repeat it, queue it or assign it to another button.",
+  "definition": "Behavioral design pattern that encapsulates a request as an object, allowing deferred execution, queuing and undo.",
+  "phrases": [
+    "add undo and redo to my drawing app",
+    "let players assign any action to any button",
+    "record every move so the game can play it back",
+    "my editor needs ctrl z and i don't know how to remember what was done",
+    "game programming patterns starts with this one, for button remapping",
+    "i made a class called JumpAction with an execute method",
+    "action as object undo queue",
+    "each order goes on a slip that the kitchen can hold, redo or cancel"
+  ],
+  "examples": [
+    {
+      "work": "Game Programming Patterns",
+      "kind": "book",
+      "year": 2014,
+      "how": "Uses it for configurable controls and undo"
+    },
+    {
+      "work": "Design Patterns",
+      "kind": "book",
+      "year": 1994,
+      "how": "Catalogs it among the patterns for object behavior"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Command pattern",
+      "url": "https://en.wikipedia.org/wiki/Command_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/command.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

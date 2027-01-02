@@ -1,0 +1,50 @@
+{
+  "term": "Architecture decision record",
+  "aka": ["ADR", "architectural decision record"],
+  "meaning": "A short note that keeps one important technical choice: the situation, what was chosen, why, and what follows from it.",
+  "definition": "Decision record capturing one architecturally significant decision with its context and consequences.",
+  "phrases": [
+    "write down why we picked this database so nobody asks again",
+    "short template for noting one technical choice and its reasons",
+    "found a numbered file in a repository with context, decision, consequences",
+    "we argue about the same tool every six months because nobody noted the reasons",
+    "the one-page format michael nygard blogged about in 2011",
+    "i fill in one page, what was the problem, what did we pick, what now",
+    "one page note technical choice",
+    "a doctor writes in the file why this pill and not the other, programmers should too"
+  ],
+  "examples": [
+    {
+      "work": "Fundamentals of Software Architecture",
+      "kind": "book",
+      "year": 2020,
+      "how": "Describes its structure and when to write one."
+    },
+    {
+      "work": "adr-tools",
+      "kind": "software",
+      "year": null,
+      "how": "Command-line tool that creates and links the numbered files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Architectural decision",
+      "url": "https://en.wikipedia.org/wiki/Architectural_decision",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Documenting Architecture Decisions",
+      "url": "https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architectural Decision Records",
+      "url": "https://adr.github.io/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

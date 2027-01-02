@@ -1,0 +1,44 @@
+{
+  "term": "Pessimistic locking",
+  "aka": ["pessimistic concurrency control"],
+  "meaning": "Reserve a record before touching it, so that anyone else who wants to change it must wait until you have finished.",
+  "definition": "Concurrency control that locks data before using it, making conflicting transactions wait.",
+  "phrases": [
+    "make others wait while I am changing this record",
+    "keep two clerks from selling the same seat by reserving it first",
+    "file says it is checked out by a colleague and I cannot edit",
+    "rather make people queue than let them redo an hour of edits on the same contract",
+    "ticketmaster holds my seats for a few minutes while i pay",
+    "select for update, and the second window just sits there until i commit",
+    "lock first, then edit",
+    "barber's chair, sit down and it's yours, next customer waits till you get up"
+  ],
+  "examples": [
+    {
+      "work": "Hibernate ORM",
+      "kind": "software",
+      "year": null,
+      "how": "Offers lock modes that reserve rows in the database."
+    },
+    {
+      "work": "Ruby on Rails",
+      "kind": "software",
+      "year": null,
+      "how": "Active Record can lock a row while it is being changed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Transaction locking and row versioning guide",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mutex - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mutex",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

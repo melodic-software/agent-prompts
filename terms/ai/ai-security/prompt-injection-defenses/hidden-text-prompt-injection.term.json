@@ -1,0 +1,31 @@
+{
+  "term": "Hidden-text prompt injection",
+  "aka": ["Hidden prompt injection"],
+  "meaning": "Commands for an AI assistant placed in a page, email or document so that human readers cannot see them, for example in white letters on a white background.",
+  "definition": "Prompt injection concealed from human readers but parsed by the model, via invisible styling, comments or special characters.",
+  "phrases": [
+    "white text on a white page that tells an AI what to do",
+    "stop invisible instructions in emails from tricking my AI assistant",
+    "research paper with invisible notes telling AI reviewers to praise it",
+    "our bot found a sentence in the supplier's pdf that none of us could see",
+    "job seekers put tiny white lines in their resume so the software picks them",
+    "selected the blank area with the mouse and there was a message to chatgpt",
+    "invisible orders for ai in documents",
+    "letter in lemon juice ink that only the robot can read, and it obeys"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AgentLAB: Benchmarking LLM Agents against Long-Horizon Attacks",
+      "url": "https://arxiv.org/pdf/2602.16901",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simonwillison.net",
+      "url": "https://simonwillison.net/2023/Oct/14/multi-modal-prompt-injection/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Memoization",
+  "aka": [],
+  "meaning": "The first time, the program works out an answer and writes it down. When the same question comes again, it looks the answer up instead of calculating it.",
+  "definition": "Caching of function results keyed by arguments, so repeated calls skip recomputation.",
+  "phrases": [
+    "stop my function from calculating the same answer twice",
+    "remember earlier results so that repeated calls return at once",
+    "recursive Fibonacci takes forever because it repeats the same work",
+    "my function gets the same inputs constantly and does the hard work each time",
+    "react's usememo that only works something out again when the inputs change",
+    "i keep a dictionary of inputs and answers and check it first",
+    "store function results by input",
+    "i wrote 17 times 23 on my hand so i needn't work it out again"
+  ],
+  "examples": [
+    {
+      "work": "Memo Functions and Machine Learning",
+      "kind": "paper",
+      "year": 1968,
+      "how": "Donald Michie introduces functions that remember their results."
+    },
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "The useMemo hook keeps a computed value until its inputs change."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deriving Data with Selectors, Redux",
+      "url": "https://redux.js.org/usage/deriving-data-selectors",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Build Systems à la Carte",
+      "url": "https://www.microsoft.com/en-us/research/uploads/prod/2018/03/build-systems.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memoization - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Memoization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

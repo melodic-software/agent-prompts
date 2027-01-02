@@ -1,0 +1,44 @@
+{
+  "term": "Interest management",
+  "aka": ["network relevancy", "relevancy", "area of interest management"],
+  "meaning": "In a big online world, each player gets news only about things that are near or matter to them, not about everything on the whole map.",
+  "definition": "Filtering that sends each client updates only for the objects relevant to that player.",
+  "phrases": [
+    "a hundred players on one map, send each only what is nearby",
+    "why do faraway players not exist for my game",
+    "server sends everyone everything and it is too much data",
+    "each player should hear about his squad and his surroundings, not about all 500 people",
+    "world of warcraft, i hear about my group everywhere but strangers only when they're close",
+    "others appear when i walk over the hill and are gone when i go back",
+    "who needs to know which updates",
+    "local newspaper, i want what happens in my street and to my family, not the whole country"
+  ],
+  "examples": [
+    {
+      "work": "Fortnite",
+      "kind": "game",
+      "year": 2017,
+      "how": "With a hundred players, each receives mainly what matters around them."
+    },
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Your game learns only about characters and creatures in your surroundings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Interest Management (Mirror Networking documentation)",
+      "url": "https://mirror-networking.gitbook.io/docs/manual/interest-management",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Demolishing Wallhacks with VALORANT's Fog of War - Riot Games Technology",
+      "url": "https://technology.riotgames.com/news/demolishing-wallhacks-valorants-fog-war",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

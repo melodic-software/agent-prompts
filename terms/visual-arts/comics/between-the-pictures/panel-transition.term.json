@@ -1,0 +1,38 @@
+{
+  "term": "Panel transition",
+  "aka": ["panel-to-panel transition"],
+  "meaning": "How much changes from one comic picture to the next: a blink of time, a new action, another person or a whole new place.",
+  "definition": "Change in content between consecutive comic panels that the reader bridges; McCloud classifies six kinds.",
+  "phrases": [
+    "different ways a comic can move from one picture to the next",
+    "how big a jump should I make between two comic pictures",
+    "manga lingers on details while superhero comics go from action to action",
+    "my comic feels jumpy, how do i decide what to skip from box to box",
+    "scott mccloud's six kinds of jumps in understanding comics",
+    "sometimes the next box is a second later, sometimes it is another country",
+    "kinds of jumps between comic images",
+    "i edit films, what is a cut called when it's in a comic"
+  ],
+  "examples": [
+    {
+      "work": "Understanding Comics",
+      "kind": "comic",
+      "year": 1993,
+      "how": "Presents six kinds and compares how often different comics use them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2409.17263v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://wikipedia.com/wiki/Comic",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

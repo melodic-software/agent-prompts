@@ -1,0 +1,44 @@
+{
+  "term": "Easing curve",
+  "aka": ["Easing function", "Timing function", "Easing"],
+  "meaning": "The pattern of speeding up and slowing down during a movement; with one constant speed, things look like a robot moved them.",
+  "definition": "Function mapping elapsed time to animation progress, which sets acceleration and deceleration.",
+  "phrases": [
+    "moving things in my app look robotic at constant speed",
+    "make a movement start and stop naturally instead of abruptly",
+    "graph with two handles that sets how a movement speeds up",
+    "everything i move looks cheap and stiff, what do professionals change",
+    "the bent line in the after effects graph editor",
+    "css has four strange numbers like 0.4, 0, 0.2, 1 behind the time",
+    "speed change over time motion",
+    "bus driver's drawing of how hard to step on gas and brake between stops"
+  ],
+  "examples": [
+    {
+      "work": "After Effects",
+      "kind": "software",
+      "year": null,
+      "how": "The graph editor shapes how values change between keyframes"
+    },
+    {
+      "work": "Figma",
+      "kind": "software",
+      "year": null,
+      "how": "Prototype animations offer preset and custom curves"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MDN: easing-function",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Easing function",
+      "url": "https://en.wikipedia.org/wiki/Easing_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

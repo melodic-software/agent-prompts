@@ -1,0 +1,37 @@
+{
+  "term": "Long animation frame",
+  "aka": ["LoAF"],
+  "meaning": "One single refresh of the page on screen takes over a twentieth of a second, counting all code, styling and drawing work, so the page briefly feels stuck.",
+  "definition": "Frame whose rendering update is delayed beyond 50 milliseconds.",
+  "phrases": [
+    "one screen update takes far too long and the page feels stuck",
+    "find out which script delayed a single redraw of the page",
+    "web page hitches for a moment when I open a menu",
+    "sidebar opens with a hiccup, i want to catch redraws that take more than 50 ms",
+    "chrome's performance panel shows one very wide picture update when i open the sidebar",
+    "i scroll and everything hangs for a blink, then it leaps ahead",
+    "single slow redraw over 50 ms",
+    "one sheet of the flip book sticks to my thumb and the cartoon stops"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Long Animation Frames API - Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/web-platform/long-animation-frames",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Long Animation Frames API",
+      "url": "https://w3c.github.io/long-animation-frames/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Long animation frame timing - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Performance_API/Long_animation_frame_timing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

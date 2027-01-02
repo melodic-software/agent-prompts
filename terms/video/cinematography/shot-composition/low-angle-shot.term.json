@@ -1,0 +1,50 @@
+{
+  "term": "Low-angle shot",
+  "aka": ["low angle"],
+  "meaning": "The camera is down near the ground looking up at someone, so they seem tall, powerful or threatening.",
+  "definition": "Shot from below the subject's eye line, angled up toward it.",
+  "phrases": [
+    "camera looks up at the villain and he seems huge",
+    "make my hero look powerful just by moving the camera",
+    "view up at gangsters from inside a car trunk",
+    "my villain is a short actor but should tower over everybody",
+    "citizen kane, you even see the ceilings because the camera sits in the floor",
+    "i lie on the grass and film my dad, he looks like a giant",
+    "camera near floor, looks up",
+    "the way a toddler sees grown-ups"
+  ],
+  "examples": [
+    {
+      "work": "Pulp Fiction",
+      "kind": "film",
+      "year": 1994,
+      "how": "Two gangsters are seen from inside an open car trunk."
+    },
+    {
+      "work": "Citizen Kane",
+      "kind": "film",
+      "year": 1941,
+      "how": "Kane is filmed from floor level, with the ceiling visible above him."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wan",
+      "url": "https://huggingface.co/docs/diffusers/api/pipelines/wan",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Low-angle shot (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Low-angle_shot",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wan2.1",
+      "url": "https://github.com/Wan-Video/Wan2.1",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Typestate analysis",
+  "aka": ["Typestate checking"],
+  "meaning": "Checking, without running the code, that operations on an object happen in an allowed order, such as never reading a file after closing it.",
+  "definition": "Static analysis that tracks each object's state and reports operations invalid in that state.",
+  "phrases": [
+    "code reads from a file that was already closed, catch this early",
+    "want the compiler to enforce open, then use, then close",
+    "connection used before it was opened, can a tool find that",
+    "people call send before connect on our client class and only notice in production",
+    "microsoft's static driver verifier finds a lock that gets released twice",
+    "warning says stream used after close on the line where i read again",
+    "check order of method calls",
+    "first coin, then button, then snack, can a program check that code keeps that order"
+  ],
+  "examples": [
+    {
+      "work": "Typestate: A Programming Language Concept for Enhancing Software Reliability",
+      "kind": "paper",
+      "year": 1986,
+      "how": "Strom and Yemini introduce the idea of typestate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Checker Framework Manual",
+      "url": "https://checkerframework.org/manual/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Typestate analysis",
+      "url": "https://en.wikipedia.org/wiki/Typestate_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

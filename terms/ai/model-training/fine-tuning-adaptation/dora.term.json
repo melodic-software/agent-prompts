@@ -1,0 +1,44 @@
+{
+  "term": "DoRA",
+  "aka": ["weight-decomposed low-rank adaptation"],
+  "meaning": "A cheap add-on for teaching a finished AI something new that treats how strong each inner connection group is and which way it points as two separate things.",
+  "definition": "LoRA variant that decomposes each weight matrix into magnitude and direction, adapting the direction with low-rank matrices.",
+  "phrases": [
+    "cheap add-on like LoRA but closer to fully retraining the AI",
+    "LoRA results fall short of full retraining, what small change helps",
+    "option in an add-on library that splits weights into size and direction",
+    "my lora adapter stays below the full finetune at the same size, any drop-in upgrade",
+    "nvidia researchers showed an improved lora at icml 2024, what was it called",
+    "i see an extra magnitude vector next to the two small lora matrices",
+    "lora variant separate magnitude direction",
+    "sounds like the explorer girl with the backpack, but it's for teaching ai cheaply"
+  ],
+  "examples": [
+    {
+      "work": "DoRA: Weight-Decomposed Low-Rank Adaptation",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Introduces the method and compares it with LoRA."
+    },
+    {
+      "work": "Hugging Face PEFT",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as an option of its LoRA adapters."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LoRA developer guide (Hugging Face PEFT)",
+      "url": "https://huggingface.co/docs/peft/developer_guides/lora",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DoRA: Weight-Decomposed Low-Rank Adaptation",
+      "url": "https://arxiv.org/abs/2402.09353",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Vertex attribute",
+  "aka": [],
+  "meaning": "A value stored with each corner point of a 3D model, such as its position, color or facing direction, which the graphics card reads separately for every point.",
+  "definition": "Per-vertex input, such as position, normal, color or texture coordinate.",
+  "phrases": [
+    "give each corner of my triangle its own color",
+    "store extra data like wetness at every point of a mesh",
+    "my model is garbled because the point data is read with wrong spacing",
+    "wind should bend only the tips of my leaves, so tips need their own number",
+    "i painted colors onto mesh points in Blender, how does the shader get them",
+    "my triangle fades from red to green because i typed one color per corner",
+    "per point data of a mesh",
+    "every pin in my sewing pattern carries a tag with its color and direction"
+  ],
+  "examples": [
+    {
+      "work": "WebGL",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Programs describe each value per point before they draw a mesh."
+    }
+  ],
+  "sources": [
+    {
+      "title": "WebGPU Fundamentals: Vertex Buffers",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-vertex-buffers.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "meshoptimizer documentation",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

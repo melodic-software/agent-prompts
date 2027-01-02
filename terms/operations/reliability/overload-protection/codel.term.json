@@ -1,0 +1,44 @@
+{
+  "term": "CoDel",
+  "aka": ["Controlled Delay"],
+  "meaning": "The router looks at how long packets have been waiting, not how many there are, and drops some once the wait stays too long.",
+  "definition": "Active queue management algorithm that drops packets when minimum queuing delay stays above a target.",
+  "phrases": [
+    "drop packets by how long they have waited in line",
+    "router setting against lag that needs hardly any tuning",
+    "game lags during uploads and the router's buffer is to blame",
+    "limiting the queue by length never suits my changing wifi speed, what else is there",
+    "van jacobson's idea with 5 and 100 milliseconds against swollen router buffers",
+    "whatever sat in the router too long gets thrown out, fresh stuff stays",
+    "queue delay limit five milliseconds router",
+    "bakery tosses bread by its age, not by how full the shelf is"
+  ],
+  "examples": [
+    {
+      "work": "Controlling Queue Delay",
+      "kind": "paper",
+      "year": 2012,
+      "how": "Nichols and Jacobson introduce the algorithm."
+    },
+    {
+      "work": "OpenWrt",
+      "kind": "software",
+      "year": null,
+      "how": "Uses its fair-queuing variant on home routers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8289: Controlled Delay Active Queue Management",
+      "url": "https://www.rfc-editor.org/rfc/rfc8289",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CoDel",
+      "url": "https://en.wikipedia.org/wiki/CoDel",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

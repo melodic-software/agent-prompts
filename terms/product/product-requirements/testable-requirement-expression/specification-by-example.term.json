@@ -1,0 +1,50 @@
+{
+  "term": "Specification by example",
+  "aka": ["SBE"],
+  "meaning": "A team agrees what software should do through concrete cases with real values, then reuses those cases as automatic checks and as its always-current description.",
+  "definition": "Collaborative specification using concrete examples that become automated acceptance tests and living documentation.",
+  "phrases": [
+    "describe software with real sample cases instead of abstract sentences",
+    "turn agreed cases with real numbers into automatic tests",
+    "documentation that fails when the program no longer matches it",
+    "we all read the same sentence in the spec and built three different things",
+    "cucumber files that people can read and the computer can run",
+    "cart 49 euros, shipping 5, cart 50 euros, shipping free, and the computer checks it",
+    "sample cases as spec and tests",
+    "math teacher shows worked sums instead of the formula, then uses them as the exam"
+  ],
+  "examples": [
+    {
+      "work": "Specification by Example",
+      "kind": "book",
+      "year": 2011,
+      "how": "Gojko Adzic describes the practice through case studies of teams."
+    },
+    {
+      "work": "Cucumber",
+      "kind": "software",
+      "year": null,
+      "how": "Runs plain-language examples as automated checks."
+    },
+    {
+      "work": "FitNesse",
+      "kind": "software",
+      "year": null,
+      "how": "A wiki whose tables of examples run as tests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Specification by example - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Specification_by_example",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GivenWhenThen, Martin Fowler",
+      "url": "https://martinfowler.com/bliki/GivenWhenThen.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

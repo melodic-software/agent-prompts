@@ -1,0 +1,50 @@
+{
+  "term": "Distance field",
+  "aka": ["SDF"],
+  "meaning": "A picture or volume in which every point stores how far it is from the nearest edge or surface, used for sharp scalable letters, outlines, glows and soft shadows.",
+  "definition": "Grid or function giving each point's distance to the nearest surface, with sign marking inside or outside.",
+  "phrases": [
+    "letters in my game get blurry when I zoom in",
+    "add an outline and a glow to any shape with little effort",
+    "store for each pixel how far away the nearest edge is",
+    "my small icon image gets ugly when it is shown huge, but it must stay one small image",
+    "how valve kept signs and letters crisp in team fortress 2 from tiny images",
+    "blurry looking gray letter in the file, yet on screen its border is razor sharp",
+    "image storing how far to edge",
+    "like a map that says at every spot how many steps it is to the coast"
+  ],
+  "examples": [
+    {
+      "work": "Dreams",
+      "kind": "game",
+      "year": 2019,
+      "how": "Sculptures that players make are based on this kind of data."
+    },
+    {
+      "work": "Improved Alpha-Tested Magnification for Vector Textures and Special Effects",
+      "kind": "paper",
+      "year": 2007,
+      "how": "Valve's method for sharp signs and letters in games."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distance Field Soft Shadows, Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/distance-field-soft-shadows-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Signed distance function",
+      "url": "https://en.wikipedia.org/wiki/Signed_distance_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2D Global Illumination in Godot",
+      "url": "https://samuelbigos.github.io/posts/2dgi1-2d-global-illumination-in-godot.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

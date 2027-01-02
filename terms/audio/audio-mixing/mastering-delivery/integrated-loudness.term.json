@@ -1,0 +1,37 @@
+{
+  "term": "Integrated loudness",
+  "aka": ["program loudness", "programme loudness"],
+  "meaning": "A single number that says how loud a whole song, show or film is to the ear on average, from first to last second.",
+  "definition": "Gated loudness of a whole program from start to end, expressed in LUFS.",
+  "phrases": [
+    "one number for how loud my whole episode is",
+    "average volume of an entire song as people hear it",
+    "upload page shows how loud my complete track is, what is that value",
+    "the station wants the loudness of my complete show, not of one moment",
+    "youlean meter, the number that settles down the longer the song plays",
+    "i have to press reset and let all 40 minutes run before i can trust the value",
+    "whole program average loudness value",
+    "teachers give one grade for the entire year, i need that for the volume of a film"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "EBU R 128 s4: Loudness in cinematic content",
+      "url": "https://tech.ebu.ch/docs/r/r128s4.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "EBU R 128",
+      "url": "https://en.wikipedia.org/wiki/EBU_R_128",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

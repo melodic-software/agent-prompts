@@ -1,0 +1,44 @@
+{
+  "term": "Dependency inversion principle",
+  "aka": ["DIP"],
+  "meaning": "Code for the main business rules should not rely directly on a certain database or device; both sides rely on an agreed contract in between.",
+  "definition": "SOLID principle: high-level and low-level modules depend on abstractions; details depend on abstractions, never the reverse.",
+  "phrases": [
+    "swapping the database means rewriting our core business code",
+    "how to make important code not depend on low-level details",
+    "the D in the five letters of object-oriented design advice",
+    "i want to check my order rules without a real mail server behind them",
+    "uncle bob's copy program that reads from a keyboard and writes to a printer",
+    "my main class creates the mysql connection itself and the tutor wants an interface there",
+    "business logic, interface between, no concrete database",
+    "the lamp doesn't care about the power plant, both just stick to the plug shape, in code"
+  ],
+  "examples": [
+    {
+      "work": "Clean Architecture",
+      "kind": "book",
+      "year": 2017,
+      "how": "Robert C. Martin makes it central to the structure of systems"
+    },
+    {
+      "work": "Agile Software Development, Principles, Patterns, and Practices",
+      "kind": "book",
+      "year": 2002,
+      "how": "Robert C. Martin explains it in a chapter of its own"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dependency inversion principle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dependency_inversion_principle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hexagonal architecture - Alistair Cockburn",
+      "url": "https://alistair.cockburn.us/hexagonal-architecture",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Example mapping",
+  "aka": [],
+  "meaning": "A short workshop with colored cards: the team lays out one planned feature, its rules, a concrete case under each rule, and the questions nobody can answer yet.",
+  "definition": "Conversation decomposing a user story into rules, examples and open questions on colored cards.",
+  "phrases": [
+    "meeting with yellow, blue, green and red cards about one feature",
+    "quick workshop to find out whether a feature is understood well enough",
+    "25 minute session to collect rules and open questions before coding",
+    "find the open questions in half an hour before we start coding a feature",
+    "the cucumber people's method where blue cards are rules and green ones are cases",
+    "we write a rule on a card and hang sample cases beneath it",
+    "rules, cases, questions on colored cards",
+    "pupils sort a topic into rules, samples and don't-knows, programmers have that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Example Mapping - Cucumber documentation",
+      "url": "https://cucumber.io/docs/bdd/example-mapping/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Specification by example - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Specification_by_example",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Ray depth",
+  "aka": ["Bounce limit", "Maximum path depth", "Max bounces"],
+  "meaning": "How many times light may bounce or pass through something before the computer stops following it. Too few, and stacked glass or facing mirrors turn black.",
+  "definition": "Maximum number of times a path may bounce before the renderer terminates it.",
+  "phrases": [
+    "stacked drinking glasses turn black in the middle of my render",
+    "let light pass through more layers of glass before the computer gives up",
+    "two mirrors facing each other end in black in Blender",
+    "my glass bottle behind another bottle is just black",
+    "elevator with mirrors on both sides, but in my render the copies stop after four",
+    "i raise the number from 4 to 12 and the dark glass turns clear",
+    "how often may light bounce setting",
+    "after how many bumps does the pinball machine take the ball away, but for light"
+  ],
+  "examples": [
+    {
+      "work": "Ray Tracing in One Weekend",
+      "kind": "book",
+      "year": 2016,
+      "how": "Its small renderer stops each ray after a maximum number of bounces."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its Cycles renderer has separate bounce limits for each type of surface."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blender Manual: Light Path Node",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/light_path.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dev.epicgames.com",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/path-tracer-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ray Tracing in One Weekend",
+      "url": "https://raytracing.github.io/books/RayTracingInOneWeekend.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

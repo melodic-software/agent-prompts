@@ -1,0 +1,38 @@
+{
+  "term": "Pairwise testing",
+  "aka": ["all-pairs testing", "2-way testing"],
+  "meaning": "Too many settings to try every mix, so choose a small set of runs in which any two choices appear together at least once.",
+  "definition": "Combinatorial testing that covers every value pair of any two parameters at least once.",
+  "phrases": [
+    "ten settings with four values each, I can't try every mix",
+    "fewest runs so each browser meets each language and each payment method",
+    "the fault only appears when two certain options are switched on together",
+    "five phones, six languages, four plans, how few runs until each two have met",
+    "microsoft's little pict tool that spits out a short table of setting combinations",
+    "in my short table of runs, any two options share a row somewhere",
+    "every two options together few runs",
+    "speed dating plan for app settings so everybody meets everybody once"
+  ],
+  "examples": [
+    {
+      "work": "PICT",
+      "kind": "software",
+      "year": null,
+      "how": "Microsoft's tool generates compact sets of test cases from a list of settings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "All-pairs testing (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/All-pairs_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pairwise Testing",
+      "url": "https://www.pairwise.org/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

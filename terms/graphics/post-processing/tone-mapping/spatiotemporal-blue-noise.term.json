@@ -1,0 +1,38 @@
+{
+  "term": "Spatiotemporal blue noise",
+  "aka": ["STBN"],
+  "meaning": "A set of random-looking dot patterns, one per frame, evenly scattered within each picture and also over time, so that grain averages away faster.",
+  "definition": "Noise texture sequence with blue-noise distribution both across each frame and over time per pixel.",
+  "phrases": [
+    "random dots that stay evenly spread over several frames",
+    "grain in my renderer clumps and takes long to smooth out",
+    "noise texture that changes each frame but still averages out quickly",
+    "shaking the same dot picture around every frame still leaves my soft shadows boiling",
+    "nvidia's stack of animated dot textures for cleaner soft shadows",
+    "i flip through the dot pictures, no clumps, and never the same place twice",
+    "grain texture stack, one per frame",
+    "sowing seeds evenly each day without hitting yesterday's holes, but with dots"
+  ],
+  "examples": [
+    {
+      "work": "Spatiotemporal Blue Noise SDK",
+      "kind": "software",
+      "year": null,
+      "how": "NVIDIA offers ready-made noise images and sample code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rendering in Real Time with Spatiotemporal Blue Noise Textures, Part 1",
+      "url": "https://developer.nvidia.com/blog/rendering-in-real-time-with-spatiotemporal-blue-noise-textures-part-1/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spatiotemporal Blue Noise SDK",
+      "url": "https://github.com/NVIDIAGameWorks/SpatiotemporalBlueNoiseSDK",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

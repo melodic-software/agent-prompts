@@ -1,0 +1,50 @@
+{
+  "term": "Escape analysis",
+  "aka": [],
+  "meaning": "The compiler checks whether an object created in a function can still be reached after it ends or from elsewhere; if not, it can use cheap temporary memory.",
+  "definition": "Static analysis determining whether references to an object outlive or leave its creating function or thread.",
+  "phrases": [
+    "why does Go put my local variable on the heap",
+    "avoid garbage collection for objects used only inside one function",
+    "can the compiler tell that an object never leaves its function",
+    "my java loop makes millions of little points, does the garbage collector suffer",
+    "go build -gcflags=-m prints 'moved to heap' next to my variable",
+    "i return a pointer to a local variable and go doesn't even complain",
+    "object stays local, stack not heap",
+    "i'm a librarian, does this book ever leave the reading room, only it's an object"
+  ],
+  "examples": [
+    {
+      "work": "Escape Analysis for Java",
+      "kind": "paper",
+      "year": 1999,
+      "how": "Shows how to find objects that stay in a method or thread."
+    },
+    {
+      "work": "Go",
+      "kind": "software",
+      "year": null,
+      "how": "Its compiler decides with it whether variables live on stack or heap."
+    },
+    {
+      "work": "HotSpot",
+      "kind": "software",
+      "year": null,
+      "how": "Its optimizing compiler uses it to avoid creating some Java objects."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Guide to the Go Garbage Collector",
+      "url": "https://go.dev/doc/gc-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Escape analysis",
+      "url": "https://en.wikipedia.org/wiki/Escape_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

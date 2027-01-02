@@ -1,0 +1,50 @@
+{
+  "term": "Parallax factor",
+  "aka": ["scroll factor", "parallax ratio"],
+  "meaning": "A number for each layer of a flat background that says how fast it slides past compared with the ground you walk on.",
+  "definition": "Per-layer multiplier on camera movement, setting a layer's scroll speed and apparent depth.",
+  "phrases": [
+    "what number makes my mountains move slower than the trees",
+    "set how fast each background picture slides when the player walks",
+    "clouds in my flat jumping game move as fast as the ground",
+    "my distant hills rush by as quickly as the road and it looks wrong",
+    "godot background setting where 0.5 means half as quick as the level",
+    "i type a smaller value and the clouds crawl instead of race",
+    "speed number per background layer",
+    "from the train the fence whizzes and the church barely moves, how much slower exactly"
+  ],
+  "examples": [
+    {
+      "work": "Hollow Knight",
+      "kind": "game",
+      "year": 2017,
+      "how": "Foreground and background layers slide past at different speeds."
+    },
+    {
+      "work": "Moon Patrol",
+      "kind": "game",
+      "year": 1982,
+      "how": "Distant scenery slides more slowly than the ground under the buggy."
+    },
+    {
+      "work": "Tiled",
+      "kind": "software",
+      "year": null,
+      "how": "Each map layer can be given its own scrolling rate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Working with Layers, Tiled documentation",
+      "url": "https://doc.mapeditor.org/en/stable/manual/layers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cameras (Phaser documentation)",
+      "url": "https://docs.phaser.io/phaser/concepts/cameras",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Natural mapping",
+  "aka": [],
+  "meaning": "The controls are laid out like the things they operate, so I see at once which knob belongs to which burner.",
+  "definition": "Spatial or behavioral correspondence between controls and their effects that makes the relationship obvious.",
+  "phrases": [
+    "I always turn on the wrong stove burner",
+    "arrange light switches so people know which lamp they control",
+    "car seat buttons shaped like the seat",
+    "four knobs in a row, four hot plates in a square, guests never know which is which",
+    "window buttons on my car door, front ones for the front, back ones for the back",
+    "i pushed the left switch and the left lamp went on without thinking",
+    "switch order same as lamp order",
+    "crane lever goes left and the arm goes left, so nobody has to learn it"
+  ],
+  "examples": [
+    {
+      "work": "The Design of Everyday Things",
+      "kind": "book",
+      "year": 1988,
+      "how": "Don Norman explains it with stove knobs and burners."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Natural mapping (interface design)",
+      "url": "https://en.wikipedia.org/wiki/Natural_mapping_(interface_design)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Feel: The Secret Ingredient",
+      "url": "https://www.gamedeveloper.com/design/game-feel-the-secret-ingredient",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "10 Usability Heuristics for User Interface Design - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

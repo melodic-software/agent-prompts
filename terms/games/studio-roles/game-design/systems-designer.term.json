@@ -1,0 +1,44 @@
+{
+  "term": "Systems designer",
+  "aka": ["game systems designer"],
+  "meaning": "The person who works out a game's connected rules and numbers, such as fighting, crafting and growing stronger, and adjusts them until they work well together everywhere in the game.",
+  "definition": "Game designer who builds and tunes interconnected systems such as combat, crafting and progression.",
+  "phrases": [
+    "who decides how damage, crafting and gaining strength work together",
+    "one weapon beats everything and our rules need rebalancing",
+    "who works out the numbers behind skills in role-playing games",
+    "everyone picks the fire mage because the other classes are useless, somebody has to fix the math",
+    "who worked out that water beats fire and fire beats grass in pokemon",
+    "i change armor from 12 to 14 and look what happens to every fight",
+    "numbers behind fighting, skills and crafting",
+    "watchmaker who turns one wheel and checks that all the others still run, for game rules"
+  ],
+  "examples": [
+    {
+      "work": "Advanced Game Design: A Systems Approach",
+      "kind": "book",
+      "year": 2018,
+      "how": "Textbook by Michael Sellers on designing games as connected systems."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Video game design",
+      "url": "https://en.wikipedia.org/wiki/Video_game_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://www.wikipedia.com/wiki/Video_game_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/programming/the-art-and-science-of-creating-weather-in-slime-rancher-2",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

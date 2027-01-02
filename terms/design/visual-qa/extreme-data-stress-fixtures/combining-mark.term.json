@@ -1,0 +1,38 @@
+{
+  "term": "Combining mark",
+  "aka": ["combining character"],
+  "meaning": "An accent or vowel sign stored as its own character, which attaches itself to the letter before it instead of standing alone.",
+  "definition": "Character that attaches to a preceding base character, such as an accent or vowel sign.",
+  "phrases": [
+    "accent is a separate character that sits on the previous letter",
+    "put several accents on top of one letter",
+    "how do people make creepy text with marks piled up and dripping",
+    "backspace takes away only the accent and leaves the letter standing",
+    "the vietnamese keyboard in windows adds the tone as an extra sign after the vowel",
+    "i copied just the little hat and it landed on the letter before",
+    "accent stored separately from letter",
+    "a hat without a head of its own that sits on whoever stands in front"
+  ],
+  "examples": [
+    {
+      "work": "The Unicode Standard",
+      "kind": "standard",
+      "year": 1991,
+      "how": "Encodes accents as characters that follow their base letter"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Characters and Combining Marks FAQ",
+      "url": "https://www.unicode.org/faq/char_combmark.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Combining character",
+      "url": "https://en.wikipedia.org/wiki/Combining_character",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

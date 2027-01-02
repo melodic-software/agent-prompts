@@ -1,0 +1,53 @@
+{
+  "term": "CSPRNG",
+  "aka": [
+    "Cryptographically secure pseudorandom number generator",
+    "Cryptographically secure PRNG"
+  ],
+  "meaning": "A generator of random-looking numbers whose next output nobody can guess, even after seeing many earlier ones, so it is safe for making keys.",
+  "definition": "Pseudorandom number generator, seeded from an entropy source, whose output attackers cannot predict or distinguish from random.",
+  "phrases": [
+    "is the normal random function safe for password reset links",
+    "make random tokens that attackers cannot predict",
+    "someone predicted the numbers from my online card shuffle",
+    "players worked out the next dice roll in our online casino",
+    "debian bug where all ssh keys came from only some thousand possibilities, what part was broken",
+    "math.random gives me numbers but a warning says do not use it for security",
+    "unguessable random numbers for keys",
+    "a dice machine that even a genius watching all day cannot predict"
+  ],
+  "examples": [
+    {
+      "work": "Debian OpenSSL vulnerability",
+      "kind": "event",
+      "year": 2008,
+      "how": "A faulty seed left only a small number of possible keys."
+    },
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Provides one to programs through /dev/urandom and getrandom."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8446: TLS Protocol Version 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cryptographically secure pseudorandom number generator",
+      "url": "https://en.wikipedia.org/wiki/Cryptographically_secure_pseudorandom_number_generator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "hardened_malloc",
+      "url": "https://github.com/GrapheneOS/hardened_malloc",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

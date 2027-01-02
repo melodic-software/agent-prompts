@@ -1,0 +1,38 @@
+{
+  "term": "Static batching",
+  "aka": [],
+  "meaning": "Houses, rocks and walls that never move are glued together into one big model in advance, so that they can be drawn with far fewer commands.",
+  "definition": "Draw call batching that premerges non-moving meshes sharing a material into large buffers.",
+  "phrases": [
+    "combine all unmoving scenery so the game runs faster",
+    "thousands of walls that never move slow down my game",
+    "merge scenery with the same material when building the level",
+    "town of fixed props makes too many draw calls, fuse them when building the game",
+    "unity static tick box on my buildings cut the draw count, how",
+    "benches cannot be moved any more, but the frame rate doubled",
+    "merge immovable objects one mesh",
+    "glue all the furniture of the doll's house to one board and carry it in one go"
+  ],
+  "examples": [
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Objects marked as static can be combined when the game is built."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Static batching (Unity Manual)",
+      "url": "https://docs.unity3d.com/Manual/static-batching.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Best practices for profiling game performance, Unity",
+      "url": "https://unity.com/how-to/best-practices-for-profiling-game-performance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

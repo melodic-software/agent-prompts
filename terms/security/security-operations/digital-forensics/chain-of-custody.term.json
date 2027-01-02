@@ -1,0 +1,38 @@
+{
+  "term": "Chain of custody",
+  "aka": [],
+  "meaning": "Written proof of everyone who held a piece of evidence, and when, from the moment it was collected until court, so nobody can claim it was swapped.",
+  "definition": "Documented, unbroken record of who collected, held, transferred and examined each item of evidence.",
+  "phrases": [
+    "How do police prove nobody swapped the seized laptop before trial",
+    "I need to hand over a hard drive as evidence properly",
+    "Evidence bag with signatures, dates and times for every handover",
+    "the lawyer asks who had the phone between tuesday and friday and we have no paper",
+    "o j simpson trial, where the defence attacked how the blood samples were handled",
+    "i sign and write the time each time the sealed bag goes to the next person",
+    "evidence handover list with signatures",
+    "like a parcel's tracking list, but for proof in court"
+  ],
+  "examples": [
+    {
+      "work": "The O. J. Simpson murder trial",
+      "kind": "event",
+      "year": 1995,
+      "how": "The defense attacked how blood evidence was collected and handled."
+    }
+  ],
+  "sources": [
+    {
+      "title": "chain of custody - Glossary",
+      "url": "https://csrc.nist.gov/glossary/term/chain_of_custody",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chain of custody",
+      "url": "https://en.wikipedia.org/wiki/Chain_of_custody",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

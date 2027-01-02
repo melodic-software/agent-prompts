@@ -1,0 +1,50 @@
+{
+  "term": "Hierarchical level of detail",
+  "aka": ["HLOD", "hierarchical LOD"],
+  "meaning": "Far away, I want a whole group of buildings replaced by one simple merged model, and even larger groups farther out, instead of simplifying every object alone.",
+  "definition": "LOD scheme that organizes objects in a tree, replacing distant groups with merged, simplified proxies.",
+  "phrases": [
+    "distant city block turns into one rough merged model",
+    "show a huge world to the horizon without drawing every house separately",
+    "buildings far below a glider in a battle royale look melted together",
+    "a thousand tiny houses on the horizon each cost something, fuse them into one lump",
+    "unreal's world partition builds merged stand-ins for far-off map squares",
+    "as i fly closer, the gray lump of village splits into separate houses",
+    "merged proxy mesh for distant clusters",
+    "on my map a town is one dot until i zoom in, same for 3d houses"
+  ],
+  "examples": [
+    {
+      "work": "Fortnite",
+      "kind": "game",
+      "year": 2017,
+      "how": "From the air, distant places appear as simplified merged models."
+    },
+    {
+      "work": "Cesium",
+      "kind": "software",
+      "year": null,
+      "how": "Maps load coarse city tiles first and refine them when near."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Can build merged stand-ins for distant parts of a level."
+    }
+  ],
+  "sources": [
+    {
+      "title": "3D Tiles Specification, Open Geospatial Consortium",
+      "url": "https://docs.ogc.org/cs/22-025r4/22-025r4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Level of detail (computer graphics), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Level_of_detail_(computer_graphics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

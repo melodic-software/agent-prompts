@@ -1,0 +1,44 @@
+{
+  "term": "Build artifact",
+  "aka": ["artifact"],
+  "meaning": "Any file that comes out when source code is turned into software, such as an installer, a library or a zipped package, which you can keep, test or ship.",
+  "definition": "File produced by a build from source code, kept for testing, release or reuse.",
+  "phrases": [
+    "what do you call the files that come out of compiling",
+    "where can I download the finished installer from the CI run",
+    "GitHub Actions deletes the files my workflow produced after some weeks",
+    "my tester needs the apk that the server made last night",
+    "jenkins offers .jar files at the end of a job, what are those called",
+    "i pressed build and there is a dist folder with stuff, what is that stuff",
+    "finished files produced by compile run",
+    "carpenter calls it the finished chair, what do programmers call the finished file"
+  ],
+  "examples": [
+    {
+      "work": "GitHub Actions",
+      "kind": "software",
+      "year": null,
+      "how": "Lets workflows upload files for later download."
+    },
+    {
+      "work": "Jenkins",
+      "kind": "software",
+      "year": null,
+      "how": "Can archive the files that a job produced."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Jenkins",
+      "url": "https://www.jenkins.io/doc/book/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Binary repository manager",
+      "url": "https://en.wikipedia.org/wiki/Binary_repository_manager",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

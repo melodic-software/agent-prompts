@@ -1,0 +1,50 @@
+{
+  "term": "3D accelerator",
+  "aka": ["3D accelerator card"],
+  "meaning": "An extra part that people put into a late-1990s home computer so that games with depth ran faster and surfaces looked smooth instead of blocky.",
+  "definition": "Graphics hardware that rasterizes textured triangles in place of the CPU, often a separate 1990s PC card.",
+  "phrases": [
+    "late nineties computer games suddenly had smooth walls and glowing colored lights",
+    "extra board that made old computer games run faster and look smoother",
+    "what did people buy in 1998 to play Unreal properly",
+    "my old pentium runs quake like a slideshow, which part is missing",
+    "the voodoo thing my brother plugged in so tomb raider stopped looking like lego",
+    "put a new card in and the game walls aren't blocky anymore",
+    "1990s pc add-on card for games",
+    "the clerk sold me some board so my grandson's racing games run better"
+  ],
+  "examples": [
+    {
+      "work": "Unreal",
+      "kind": "game",
+      "year": 1998,
+      "how": "Showcased colored light and smooth textures on accelerated PCs"
+    },
+    {
+      "work": "Quake II",
+      "kind": "game",
+      "year": 1997,
+      "how": "Offered both software rendering and accelerated rendering"
+    },
+    {
+      "work": "3dfx Voodoo Graphics",
+      "kind": "device",
+      "year": null,
+      "how": "Add-in card that popularized accelerated 3D in home PCs"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rendering (computer graphics)",
+      "url": "https://en.wikipedia.org/wiki/Rendering_(computer_graphics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nintendo DS Architecture",
+      "url": "https://www.copetti.org/writings/consoles/nintendo-ds/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

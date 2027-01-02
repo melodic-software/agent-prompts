@@ -1,0 +1,50 @@
+{
+  "term": "Curves adjustment",
+  "aka": ["Curves", "Tone curve"],
+  "meaning": "Bending a line on a small graph to make only the shadows, middle tones or bright parts of a photo lighter or darker.",
+  "definition": "Tonal adjustment through an editable curve that maps input levels to output levels.",
+  "phrases": [
+    "the diagonal line in photo editors that you drag to change brightness",
+    "brighten only the dark parts and leave the sky alone",
+    "give my photo more punch with an S shaped line",
+    "shadows should get brighter but my highlights must not move",
+    "the photoshop graph under ctrl m that you bend with points",
+    "i grab a slanted line, pull it up and the middle of the photo gets lighter",
+    "bendy line graph photo brightness",
+    "like the tone knobs on a guitar amp, but one line for dark and light parts"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Lightroom",
+      "kind": "software",
+      "year": null,
+      "how": "Its Tone Curve panel reshapes shadows, midtones and highlights."
+    },
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Offers Curves as an adjustment with a draggable line on a graph."
+    },
+    {
+      "work": "GIMP",
+      "kind": "software",
+      "year": null,
+      "how": "Its Curves tool changes brightness, color channels or transparency with a graph."
+    }
+  ],
+  "sources": [
+    {
+      "title": "darktable user manual: tone curve",
+      "url": "https://docs.darktable.org/usermanual/4.0/en/module-reference/processing-modules/tone-curve/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Curve (tonality)",
+      "url": "https://en.wikipedia.org/wiki/Curves_(tonality)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "De Casteljau's algorithm",
+  "aka": [],
+  "meaning": "A way to find any spot on a handle-shaped curve by repeatedly marking the same fraction along straight lines between points until only one point is left.",
+  "definition": "Recursive method that evaluates or splits a Bézier curve by repeated lerp between control points.",
+  "phrases": [
+    "animation where lines slide along lines and the last dot draws a curve",
+    "how to split a handle-shaped curve into two at any spot",
+    "find a point on a curve using only repeated straight-line blends",
+    "i want to draw curves by hand with only a ruler and halving lines",
+    "the method a citroën engineer used for drawing car bodies",
+    "i mark the middle of each line, join the marks, and do it again",
+    "curve by repeated midpoints of lines",
+    "string art teacher, threads between threads until one spot of the round line is left"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "cg.tuwien.ac.at",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2016/JAHRMANN-2016-IGR/JAHRMANN-2016-IGR-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "De Casteljau's algorithm",
+      "url": "https://en.wikipedia.org/wiki/De_Casteljau's_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

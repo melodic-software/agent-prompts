@@ -1,0 +1,44 @@
+{
+  "term": "Color checker",
+  "aka": ["Color chart", "Macbeth chart"],
+  "meaning": "A card with rows of exactly known color and gray squares, held in front of the camera so that colors can be judged and corrected later.",
+  "definition": "Reference card of color and gray patches with published values, used to calibrate and match cameras and renders.",
+  "phrases": [
+    "card with colored squares that film crews hold up before a scene",
+    "what can I film so I can fix my colors exactly later",
+    "grid of painted squares beside gray and chrome balls in a 3D model preview",
+    "afterward i never know the real color of the dress, what can i hold up",
+    "museum photos with a strip of colored patches lying beside the painting",
+    "she holds a card with little painted squares into the picture, then they start",
+    "card colored squares for camera",
+    "the ruler in a crime scene photo, only for colors instead of size"
+  ],
+  "examples": [
+    {
+      "work": "A Color-Rendition Chart",
+      "kind": "paper",
+      "year": 1976,
+      "how": "Introduced the 24-patch card that became the common reference."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 5",
+      "url": "https://www.w3.org/TR/css-color-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2611.27822",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ColorChecker",
+      "url": "https://en.wikipedia.org/wiki/ColorChecker",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

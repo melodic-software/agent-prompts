@@ -1,0 +1,56 @@
+{
+  "term": "Sparkline",
+  "aka": [],
+  "meaning": "A tiny line graph, about as tall as a word, without axes, placed in a sentence or table cell to show how a number has been moving.",
+  "definition": "Word-sized line chart without axes or labels, showing a trend's shape inline.",
+  "phrases": [
+    "mini line graph inside a table row next to the number",
+    "show a trend in very little space without axes",
+    "little squiggle beside each stock or coin price",
+    "my table is full of numbers and i'd like a miniature curve after each row",
+    "Tufte's tiny blood sugar curve right in the middle of the text",
+    "there is a mini zigzag in the cell, no numbers on it",
+    "mini curve, word size",
+    "a doodle of a heartbeat in the middle of the sentence"
+  ],
+  "examples": [
+    {
+      "work": "Beautiful Evidence",
+      "kind": "book",
+      "year": 2006,
+      "how": "Edward Tufte presents these word-sized graphics in a chapter."
+    },
+    {
+      "work": "CoinMarketCap",
+      "kind": "website",
+      "year": null,
+      "how": "The price table shows a tiny seven-day line for each coin."
+    },
+    {
+      "work": "Microsoft Excel",
+      "kind": "software",
+      "year": null,
+      "how": "Can draw a tiny chart inside a single cell."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sparkline - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sparkline",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dashboard Design Patterns",
+      "url": "https://dashboarddesignpatterns.github.io/patterns.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "datawrapper.de",
+      "url": "https://www.datawrapper.de/blog/guide-what-to-consider-when-creating-tables",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

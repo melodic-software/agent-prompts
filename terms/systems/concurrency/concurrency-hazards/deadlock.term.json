@@ -1,0 +1,44 @@
+{
+  "term": "Deadlock",
+  "aka": [],
+  "meaning": "Two parts of a program each hold something the other needs, and both wait for the other to let go, so everything stands still forever.",
+  "definition": "Liveness failure in which each member of a group waits for a resource another holds, permanently.",
+  "phrases": [
+    "program hangs forever with no error and no processor load",
+    "two threads wait for each other's lock, how do I fix that",
+    "database aborted my transaction because two of them blocked each other",
+    "my app stops dead now and then and only a restart helps",
+    "philosophers at a round table with one fork each, nobody can eat",
+    "nothing moves anymore, cpu at zero, both threads say waiting",
+    "both stuck holding what other needs",
+    "four cars at a crossing, each blocked by the next, nobody can move"
+  ],
+  "examples": [
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Detects deadlocks between transactions and aborts one of them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Python documentation",
+      "url": "https://docs.python.org/3/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Common Concurrency Problems - Operating Systems: Three Easy Pieces",
+      "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deadlock (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Deadlock_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

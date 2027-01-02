@@ -1,0 +1,50 @@
+{
+  "term": "LoRA",
+  "aka": ["Low-rank adaptation"],
+  "meaning": "A small add-on file, trained on a few examples, that gives a big finished AI a new style, character or skill while the big AI itself stays unchanged.",
+  "definition": "PEFT method that freezes pretrained weights and trains low-rank matrices added to them.",
+  "phrases": [
+    "small file that makes an image generator draw my character",
+    "teach a big AI my style on one home graphics card",
+    "download a style add-on for Stable Diffusion",
+    "full finetune needs eight gpus, i have one, how do i teach our brand voice",
+    "civitai has small anime character files to load on top of a checkpoint",
+    "i drop a 100 megabyte file in a folder and it paints like my aunt",
+    "cheap finetuning small file frozen model",
+    "clip-on lens, the camera stays what it is but the pictures look different"
+  ],
+  "examples": [
+    {
+      "work": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "kind": "paper",
+      "year": 2021,
+      "how": "The paper that introduced the method."
+    },
+    {
+      "work": "Civitai",
+      "kind": "website",
+      "year": null,
+      "how": "People share add-ons for image generators there."
+    },
+    {
+      "work": "Hugging Face PEFT",
+      "kind": "software",
+      "year": null,
+      "how": "The library trains and loads these adapters."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LoRA - Hugging Face PEFT",
+      "url": "https://huggingface.co/docs/peft/main/en/conceptual_guides/lora",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "url": "https://arxiv.org/abs/2106.09685",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

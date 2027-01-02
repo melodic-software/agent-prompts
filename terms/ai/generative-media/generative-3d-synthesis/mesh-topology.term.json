@@ -1,0 +1,50 @@
+{
+  "term": "Mesh topology",
+  "aka": ["Topology"],
+  "meaning": "Two 3D models can have the same shape, yet their points, edges and faces are laid out differently. That layout decides whether a face smiles smoothly or creases badly.",
+  "definition": "Connectivity and arrangement of a mesh's vertices, edges and faces, independent of its shape.",
+  "phrases": [
+    "why does my character's elbow pinch when it bends",
+    "what is a good layout of faces for an animated face",
+    "same shape but the wireframe is a mess",
+    "teacher says my head has the right shape but the lines run wrong",
+    "wireframe pictures on artstation that other artists praise or tear apart",
+    "i switch on the wire view and the squares go in all directions",
+    "how the wire grid flows",
+    "same sweater, but the stitches run another way and it stretches badly, for 3d heads"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its wireframe display shows how the faces of a model are laid out."
+    },
+    {
+      "work": "ZBrush",
+      "kind": "software",
+      "year": null,
+      "how": "Can rebuild the face layout of a sculpt automatically."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Retopology",
+      "url": "https://en.wikipedia.org/wiki/Retopology",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Topology",
+      "url": "https://wiki.polycount.com/wiki/Topology",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

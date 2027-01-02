@@ -1,0 +1,50 @@
+{
+  "term": "ML signature",
+  "aka": ["Signature"],
+  "meaning": "A separate description lists which kinds and functions a bundle of code shows to others, and everything not listed stays hidden.",
+  "definition": "Interface in ML-family languages specifying the types and values an ML structure exposes.",
+  "phrases": [
+    "describe what a module offers without showing how it is done",
+    "hide the helper functions of my OCaml module",
+    "OCaml file ending in .mli that lists only names and types",
+    "users of my ocaml stack should not see that it is really a list inside",
+    "sig and val lines in standard ml, no code there, just names and types",
+    "i left a function out of the mli file and now the other file can't find it",
+    "public face of an ocaml module",
+    "the menu outside the restaurant, dishes listed but no look into the kitchen, for ocaml"
+  ],
+  "examples": [
+    {
+      "work": "The Definition of Standard ML",
+      "kind": "book",
+      "year": 1990,
+      "how": "Defines how structures are matched against signatures."
+    },
+    {
+      "work": "OCaml",
+      "kind": "software",
+      "year": null,
+      "how": "Interface files and module types describe what a module exposes."
+    },
+    {
+      "work": "Standard ML",
+      "kind": "software",
+      "year": null,
+      "how": "The keyword \"signature\" introduces such a description."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The module system, OCaml manual",
+      "url": "https://ocaml.org/manual/5.2/moduleexamples.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Standard ML",
+      "url": "https://en.wikipedia.org/wiki/Standard_ML",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

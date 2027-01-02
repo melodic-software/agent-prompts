@@ -1,0 +1,38 @@
+{
+  "term": "Metastable failure",
+  "aka": [],
+  "meaning": "A short spike pushes the service into collapse, and it stays collapsed long after the spike is over, because its own repeated attempts keep it overloaded.",
+  "definition": "Failure sustained by a feedback loop after its trigger is gone.",
+  "phrases": [
+    "traffic is back to normal but the site is still down",
+    "service only recovers when we switch off nearly all traffic",
+    "a short hiccup started an outage that feeds itself for hours",
+    "we fixed the cause hours ago but the system is still stuck in overload",
+    "traffic jam on the highway that remains long after the accident was cleared",
+    "visitor numbers are low again and it still does not get better on its own",
+    "outage continues after trigger is gone",
+    "somebody panics, breathes too fast and panics more from that, though the scare is long gone"
+  ],
+  "examples": [
+    {
+      "work": "Metastable Failures in Distributed Systems",
+      "kind": "paper",
+      "year": 2021,
+      "how": "Names and describes this class of outage."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Metastable Failures in the Wild (USENIX OSDI 2022)",
+      "url": "https://www.usenix.org/conference/osdi22/presentation/huang-lexiang",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Metastable Failures in Distributed Systems (HotOS 2021)",
+      "url": "https://sigops.org/s/conferences/hotos/2021/papers/hotos21-s11-bronson.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Roberts cross",
+  "aka": ["Roberts operator"],
+  "meaning": "The oldest and smallest way to find outlines in a picture: in each block of two by two pixels, subtract the diagonal neighbors. Fast, but easily fooled by noise.",
+  "definition": "Edge detection operator using diagonal differences over 2×2 pixel blocks.",
+  "phrases": [
+    "find outlines using only four neighboring pixels",
+    "cheapest way to draw ink lines around objects in my shader",
+    "outline method from the 1960s that compares pixels diagonally",
+    "chip is too slow for a three by three edge finder, need something smaller",
+    "the edge finder by the man who later helped build the arpanet",
+    "i take a pixel minus the one down right, and lines appear",
+    "2x2 diagonal subtraction edges",
+    "a window with four panes, compare the opposite corners to find borders"
+  ],
+  "examples": [
+    {
+      "work": "Machine Perception of Three-Dimensional Solids",
+      "kind": "paper",
+      "year": 1963,
+      "how": "Lawrence Roberts's thesis finds the edges of blocks in photographs."
+    },
+    {
+      "work": "scikit-image",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as one of its ready-made edge filters."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Laplacian/Laplacian of Gaussian - HIPR2, University of Edinburgh",
+      "url": "https://homepages.inf.ed.ac.uk/rbf/HIPR2/log.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Roberts cross",
+      "url": "https://en.wikipedia.org/wiki/Roberts_cross",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "5 ways to draw an outline",
+      "url": "https://ameye.dev/notes/rendering-outlines/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

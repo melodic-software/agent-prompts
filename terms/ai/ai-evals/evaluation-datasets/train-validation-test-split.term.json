@@ -1,0 +1,38 @@
+{
+  "term": "Train-validation-test split",
+  "aka": ["training, validation and test sets"],
+  "meaning": "Dividing data into three separate portions: one to learn from, one to compare settings with, and one for a single final check.",
+  "definition": "Partition of a dataset into a training set, a validation set for hyperparameter tuning, and a held-out test set.",
+  "phrases": [
+    "why do people divide their data into 70, 15 and 15 percent",
+    "which portion do I use for choosing settings and which for the final score",
+    "how to portion my examples before building a model",
+    "i have 10000 photos, how many for learning, how many for tweaking, how many for the end",
+    "imagenet has a big pile to learn from, 50000 to compare and a hidden rest, why three",
+    "three folders on my disk, i learn from one, try knobs on the second, third stays shut",
+    "three piles of data, what proportions",
+    "textbook, mock exam and real exam, but for a computer"
+  ],
+  "examples": [
+    {
+      "work": "ImageNet Large Scale Visual Recognition Challenge",
+      "kind": "event",
+      "year": 2010,
+      "how": "Provided separate training, validation and test images."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Evaluation concepts (LangSmith documentation)",
+      "url": "https://docs.langchain.com/langsmith/evaluation-concepts",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Operator Boosting Produces Pareto-Efficient PDE Surrogates",
+      "url": "https://arxiv.org/pdf/2606.17460",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

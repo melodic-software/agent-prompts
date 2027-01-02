@@ -1,0 +1,31 @@
+{
+  "term": "Animation blocking",
+  "aka": ["Blocking", "pose blocking", "blocking pass"],
+  "meaning": "The first rough version of a moving scene: only the main poses at the right moments, without smooth movement between them, to test the idea early.",
+  "definition": "First animation pass that establishes key poses and timing before in-betweens and polish.",
+  "phrases": [
+    "rough first version of an animated scene with only the main poses",
+    "I polished a shot for days and the idea was wrong",
+    "making-of clip where the cartoon figures jump stiffly from pose to pose",
+    "i want to show my director the idea before spending weeks on smooth movement",
+    "stepped keys in maya, the figure stands still and then hops to the next pose",
+    "the figure stands, then pop, it sits, then pop, it points",
+    "rough key poses first",
+    "sculptor starts with a rough lump of clay, what is that stage in a moving cartoon"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "aws.amazon.com",
+      "url": "https://aws.amazon.com/blogs/media/aws-artist-series-animating-noa",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Blocking (animation)",
+      "url": "https://en.wikipedia.org/wiki/Blocking_(animation)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

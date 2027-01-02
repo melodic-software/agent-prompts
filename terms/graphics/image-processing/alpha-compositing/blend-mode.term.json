@@ -1,0 +1,50 @@
+{
+  "term": "Blend mode",
+  "aka": ["blending mode", "Transfer mode"],
+  "meaning": "A setting that decides how a picture layer mixes its colors with those below, for example only darkening, only brightening or adding light.",
+  "definition": "Compositing function that computes the resulting color from a layer's color and the backdrop color.",
+  "phrases": [
+    "fire clip on black background, make the black disappear without cutting it out",
+    "setting on a layer that makes it darken or brighten what is underneath",
+    "lay a paper texture over my drawing so both show",
+    "scanned ink drawing on white paper, want to color under it without cutting",
+    "photoshop dropdown that says normal, multiply, screen, overlay",
+    "i scrolled through the list above my layers and the colors went wild",
+    "how top layer mixes with below",
+    "two coloured glasses held over each other, where do i pick how they combine"
+  ],
+  "examples": [
+    {
+      "work": "CSS",
+      "kind": "standard",
+      "year": 1996,
+      "how": "Later modules let web page elements mix with their background"
+    },
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a list of them for every layer"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Working with Layers, Tiled documentation",
+      "url": "https://doc.mapeditor.org/en/stable/manual/layers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.krita.org",
+      "url": "https://docs.krita.org/en/general_concepts/colors/scene_linear_painting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Blend modes (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Blend_modes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

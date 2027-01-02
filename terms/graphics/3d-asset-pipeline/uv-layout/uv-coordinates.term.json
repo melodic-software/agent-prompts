@@ -1,0 +1,37 @@
+{
+  "term": "UV coordinates",
+  "aka": ["UVs", "texture coordinates"],
+  "meaning": "The pair of numbers at each corner of a model that says which spot of a flat picture belongs there, so that the picture lands in the right place.",
+  "definition": "Two-dimensional coordinates at mesh vertices that map each surface point to a place in a texture.",
+  "phrases": [
+    "how does a model know which part of the picture goes where",
+    "numbers from 0 to 1 stored with each corner of a model",
+    "label on my bottle model appears shifted, how to move it",
+    "i exported my model and now the picture is scrambled all over it",
+    "like latitude and longitude on a globe, but for putting pictures on models",
+    "i move a corner point in the 2d window and the picture slides",
+    "two numbers per corner picture position",
+    "x, y, z are taken, so which two letters say where the picture goes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Image Texture, Physically Based Rendering",
+      "url": "https://www.pbr-book.org/3ed-2018/Texture/Image_Texture",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "UV coordinates",
+      "url": "https://en.wikipedia.org/wiki/UV_coordinates",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video Game Blurs (and how the best one works)",
+      "url": "https://blog.frost.kiwi/dual-kawase/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

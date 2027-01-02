@@ -1,0 +1,50 @@
+{
+  "term": "TUF",
+  "aka": ["The Update Framework"],
+  "meaning": "We want a design for delivering updates that stays safe even if the download server or some signing keys are stolen, by splitting trust among several keys with separate jobs.",
+  "definition": "Software update security framework dividing trust among roles with separate keys, signed metadata and thresholds.",
+  "phrases": [
+    "keep our updates safe even if the download server is hacked",
+    "ready-made design for an updater that survives a stolen key",
+    "how do cars get software updates safely if a key leaks",
+    "our gadgets update themselves, and if one server key gets out we are finished",
+    "datadog's agent fetches its add-ons this way, so a hacked server can't slip in fakes",
+    "the update server has little files named root, targets, snapshot and timestamp",
+    "hack-proof auto update blueprint",
+    "at our bank vault, stamp and calendar have different keepers, do software updates too"
+  ],
+  "examples": [
+    {
+      "work": "Survivable Key Compromise in Software Update Systems",
+      "kind": "paper",
+      "year": 2010,
+      "how": "The research paper in which the design was presented."
+    },
+    {
+      "work": "Sigstore",
+      "kind": "software",
+      "year": null,
+      "how": "Delivers its trusted keys to users by this framework."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Update Framework Specification",
+      "url": "https://theupdateframework.github.io/specification/latest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Update Framework",
+      "url": "https://theupdateframework.io/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/The_Update_Framework",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

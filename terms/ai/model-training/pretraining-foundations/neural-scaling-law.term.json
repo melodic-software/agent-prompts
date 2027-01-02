@@ -1,0 +1,43 @@
+{
+  "term": "Neural scaling law",
+  "aka": ["scaling law"],
+  "meaning": "AIs get better in a surprisingly regular way as you add size, reading material and computing power, so you can estimate the gain before building a bigger one.",
+  "definition": "Empirical power law relating model loss to parameter count, training data and compute.",
+  "phrases": [
+    "how much better will the AI get if we make it bigger",
+    "estimate the quality of a huge AI from small test versions",
+    "why do companies keep building ever larger AIs",
+    "is ten times more compute worth the price, how much quality does that buy",
+    "chart where the error falls in a straight line once both axes are logarithmic",
+    "more compute more data predictable improvement",
+    "you can tell a dog's size from the puppy's paws, same with ai brains?"
+  ],
+  "examples": [
+    {
+      "work": "Training Compute-Optimal Large Language Models",
+      "kind": "paper",
+      "year": 2022,
+      "how": "The Chinchilla paper balances model size against the amount of text."
+    },
+    {
+      "work": "Scaling Laws for Neural Language Models",
+      "kind": "paper",
+      "year": 2020,
+      "how": "Shows regular curves for language models over a wide range of sizes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scaling Laws for Neural Language Models",
+      "url": "https://arxiv.org/abs/2001.08361",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Neural scaling law - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Neural_scaling_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

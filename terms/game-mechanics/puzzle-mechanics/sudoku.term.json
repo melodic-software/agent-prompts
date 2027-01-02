@@ -1,0 +1,45 @@
+{
+  "term": "Sudoku",
+  "aka": [],
+  "meaning": "Fill a nine-by-nine grid with the digits 1 to 9 so that no digit repeats in any row, column or three-by-three box.",
+  "definition": "Number-placement logic puzzle: digits 1–9 never repeat in any row, column or 3×3 box.",
+  "phrases": [
+    "number puzzle with nine boxes of nine squares",
+    "I want a daily puzzle where every row needs 1 to 9",
+    "newspaper puzzle with some digits already filled in",
+    "something for my head in the waiting room, with digits but no calculating",
+    "that number craze from 2005, every newspaper and every train was full of it",
+    "there are two sevens in this column, so i went wrong somewhere",
+    "nine by nine digits, no repeats",
+    "the japanese number squares my granny does with a pencil every morning"
+  ],
+  "examples": [
+    {
+      "work": "Good Sudoku",
+      "kind": "game",
+      "year": 2020,
+      "how": "A digital version that teaches solving techniques."
+    },
+    {
+      "work": "World Sudoku Championship",
+      "kind": "event",
+      "year": 2006,
+      "how": "Solvers from many countries compete on speed and accuracy."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sudoku, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sudoku",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dev.to",
+      "url": "https://dev.to/_a80b26c075279295b18e9/griductive-vs-sudoku-two-different-theories-of-what-a-logic-puzzle-is-2g3m",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

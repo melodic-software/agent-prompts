@@ -1,0 +1,38 @@
+{
+  "term": "Sequence node",
+  "aka": ["sequence"],
+  "meaning": "In a character's branching decision chart, the point that does its steps strictly one after another and gives up as soon as one of them fails.",
+  "definition": "Behavior tree node that runs children in order, stopping at failure; succeeds only if all succeed.",
+  "phrases": [
+    "character must walk to the door, open it, then go through",
+    "decision chart should stop the whole plan when one step fails",
+    "guard keeps opening a door he never managed to reach",
+    "my guard shoots before he has drawn the gun, order matters",
+    "unreal engine box that needs every child to succeed, left to right",
+    "box one green, box two red, and the others never start",
+    "all steps in order or abort",
+    "pilot, one item on my checklist fails and we don't fly, same for a robot"
+  ],
+  "examples": [
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Its behavior tree editor offers this node as a basic building block."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Composites (py_trees documentation)",
+      "url": "https://py-trees.readthedocs.io/en/devel/composites.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Behavior tree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Behavior_tree_(artificial_intelligence,_robotics_and_control)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

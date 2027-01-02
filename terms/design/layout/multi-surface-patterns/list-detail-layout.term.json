@@ -1,0 +1,44 @@
+{
+  "term": "List-detail layout",
+  "aka": ["master-detail layout", "list-detail view", "master-detail interface"],
+  "meaning": "Choose an item, such as an email, on one side, and its full content appears beside it; on a phone, it opens as a separate screen.",
+  "definition": "Canonical layout pairing a list pane with a detail pane for the selected item.",
+  "phrases": [
+    "pick an email on the left and read it on the right",
+    "show all items and the selected one next to each other",
+    "settings app on a tablet with topics left and options right",
+    "people jump back and forth between the overview and the message, show both at once",
+    "apple mail on the ipad, messages in a column and the open one beside it",
+    "i tap a name in the left column and the person's info appears right",
+    "pick left, read right app screen",
+    "like pointing at a dish on the menu and the recipe lies beside it"
+  ],
+  "examples": [
+    {
+      "work": "Apple Mail",
+      "kind": "software",
+      "year": null,
+      "how": "On a computer, selecting a message in the list shows it alongside."
+    },
+    {
+      "work": "Microsoft Outlook",
+      "kind": "software",
+      "year": null,
+      "how": "The message list can sit beside a reading pane."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Canonical layouts",
+      "url": "https://developer.android.com/develop/ui/compose/layouts/adaptive/canonical-layouts",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Master–detail interface, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Master-detail_interface",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

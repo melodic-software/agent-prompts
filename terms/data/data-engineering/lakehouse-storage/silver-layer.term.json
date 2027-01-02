@@ -1,0 +1,44 @@
+{
+  "term": "Silver layer",
+  "aka": [],
+  "meaning": "The middle of three stages in a data platform: records are already cleaned, deduplicated and matched up, but not yet summarized for particular reports.",
+  "definition": "Medallion architecture layer holding cleansed, validated, deduplicated and conformed data, still largely non-aggregated.",
+  "phrases": [
+    "the cleaned middle stage between raw data and report tables",
+    "where do deduplicated, corrected records go before the final summaries",
+    "analysts want clean detailed rows, not raw files or monthly totals",
+    "raw is too dirty and the monthly sums too coarse, our analysts need something in between",
+    "databricks step number two, after the dump and before the dashboards",
+    "in these tables doubles are gone and names are tidy, but every single order is there",
+    "second stage, cleaned detailed records",
+    "vegetables washed and cut but not cooked yet, that step, for company data"
+  ],
+  "examples": [
+    {
+      "work": "Databricks",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation describes this layer as validated, cleaned data."
+    },
+    {
+      "work": "Microsoft Fabric",
+      "kind": "software",
+      "year": null,
+      "how": "Its lakehouse guidance uses this layer for enriched data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Databricks: What is the medallion lakehouse architecture?",
+      "url": "https://docs.databricks.com/aws/en/lakehouse/medallion",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microsoft Learn: Medallion lakehouse architecture",
+      "url": "https://learn.microsoft.com/en-us/azure/databricks/lakehouse/medallion",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

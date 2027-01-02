@@ -1,0 +1,44 @@
+{
+  "term": "Demand paging",
+  "aka": [],
+  "meaning": "A huge program starts quickly because only the pieces it actually touches are fetched from disk, each one at the moment it is first needed.",
+  "definition": "Paging in which a page is loaded into physical memory only on first access.",
+  "phrases": [
+    "why does a huge program start before all of it is loaded",
+    "load parts of a program only when they are first used",
+    "first click on each menu is slow, later clicks are instant",
+    "my program opens a 20 gb file as memory but uses only a few megabytes of ram",
+    "mmap in linux returns instantly, and the reading only happens when i touch the bytes",
+    "first run of the program makes the disk work bit by bit, not all at the start",
+    "load memory pages only when touched",
+    "library fetches a volume from the cellar only once a reader really opens it, for programs"
+  ],
+  "examples": [
+    {
+      "work": "Atlas Computer",
+      "kind": "device",
+      "year": null,
+      "how": "Early computer that fetched pages from drum storage when needed."
+    },
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Loads the pages of a program file when they are first accessed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Concepts overview - The Linux Kernel documentation",
+      "url": "https://docs.kernel.org/admin-guide/mm/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Demand paging, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Demand_paging",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

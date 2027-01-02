@@ -1,0 +1,56 @@
+{
+  "term": "Interprocedural analysis",
+  "aka": ["Interprocedural dataflow analysis", "IPA"],
+  "meaning": "Checking a program by following facts from one function into the others it uses and back again, instead of looking at each function alone.",
+  "definition": "Static analysis across function boundaries, propagating facts through calls and returns.",
+  "phrases": [
+    "find a bug where one function returns nothing and another uses it",
+    "checker should follow a value across several functions",
+    "scan takes hours because it looks at how all functions interact",
+    "checker misses the null because it is made in a helper and used somewhere else",
+    "facebook infer shows a bug trace that hops from one method into another",
+    "warning lists a chain, called from here, then here, then it crashes there",
+    "bug search across function calls",
+    "detective who follows the money from house to house instead of searching just one house"
+  ],
+  "examples": [
+    {
+      "work": "Compilers: Principles, Techniques, and Tools",
+      "kind": "book",
+      "year": 1986,
+      "how": "Has a chapter on it."
+    },
+    {
+      "work": "CodeQL",
+      "kind": "software",
+      "year": null,
+      "how": "Can follow data through many functions."
+    },
+    {
+      "work": "Infer",
+      "kind": "software",
+      "year": null,
+      "how": "Finds bugs that span several functions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Static Analyzer Options, GCC manual",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Static-Analyzer-Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interprocedural optimization",
+      "url": "https://en.wikipedia.org/wiki/Interprocedural_optimization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

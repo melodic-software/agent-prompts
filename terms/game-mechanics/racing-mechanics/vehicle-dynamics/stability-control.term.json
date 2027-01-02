@@ -1,0 +1,44 @@
+{
+  "term": "Stability control",
+  "aka": ["ESC", "electronic stability control"],
+  "meaning": "When the car starts to spin or slide wide, a computer brakes single wheels and cuts power to bring it back to where you steer.",
+  "definition": "Driver aid correcting skids by braking individual wheels and reducing engine power.",
+  "phrases": [
+    "car corrects itself when the back starts to slide out",
+    "help beginners avoid spinning out in fast corners",
+    "the dashboard light with a skidding car and wavy lines",
+    "swerved for a deer and the car sorted itself out, what did that",
+    "the small mercedes that tipped over in the elk test, and what they added afterwards",
+    "a little yellow lamp flickers and i hear one brake grinding by itself",
+    "computer brakes single wheel prevents spin",
+    "guardian angel in the car that catches me when i skid, does it have a name"
+  ],
+  "examples": [
+    {
+      "work": "Gran Turismo 7",
+      "kind": "game",
+      "year": 2022,
+      "how": "Offers it as an aid that players can switch off."
+    },
+    {
+      "work": "Modern passenger car",
+      "kind": "device",
+      "year": null,
+      "how": "Brakes single wheels when the car begins to skid."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Xbox Accessibility Guideline 108: Game difficulty options",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/108",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Electronic stability control",
+      "url": "https://en.wikipedia.org/wiki/Electronic_stability_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

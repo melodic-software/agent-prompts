@@ -1,0 +1,44 @@
+{
+  "term": "Multiple render targets",
+  "aka": ["MRT"],
+  "meaning": "While drawing the scene once, the graphics chip fills several pictures at the same time, such as one with colors, one with surface directions and one with shininess.",
+  "definition": "Writing of several render targets by one fragment shader in a single pass.",
+  "phrases": [
+    "write color and surface direction into separate images in a single drawing pass",
+    "I draw the whole scene three times just to get three images",
+    "fill all the images for deferred lighting at once in my engine",
+    "three passes over the same city is too slow, i want all the surface images in one go",
+    "killzone 2 wrote color, direction and shine pictures together while drawing the level once",
+    "my fragment code has out color 0, 1 and 2 and each lands in another image",
+    "one draw, several output images",
+    "like writing on carbon paper, one stroke and the note is on three different sheets"
+  ],
+  "examples": [
+    {
+      "work": "Killzone 2",
+      "kind": "game",
+      "year": 2009,
+      "how": "Fills several images with surface data before it calculates the lights."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Multiple Render Targets",
+      "url": "https://en.wikipedia.org/wiki/Multiple_Render_Targets",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Bloom",
+      "url": "https://learnopengl.com/Advanced-Lighting/Bloom",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3: Motion Blur as a Post-Processing Effect",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-iv-image-effects/chapter-27-motion-blur-post-processing-effect",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

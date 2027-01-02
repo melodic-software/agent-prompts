@@ -1,0 +1,50 @@
+{
+  "term": "Temporary directory",
+  "aka": ["temp directory", "tmpdir"],
+  "meaning": "A scratch place on the disk where programs put working files that nobody needs to keep, and which may be emptied at any time.",
+  "definition": "Directory for short-lived working files, which the system or programs periodically clear.",
+  "phrases": [
+    "where do programs put files they only need for a moment",
+    "give each test its own scratch folder and delete it afterwards",
+    "files I saved in /tmp disappeared after a restart",
+    "my installer needs somewhere to unpack the download before it copies the real files",
+    "the place you open with windows key r and percent temp percent to clear out junk",
+    "folder full of odd names like tmpa8f3 that i never made myself",
+    "throwaway folder for short-lived files",
+    "scrap paper on the workbench that gets swept away every evening, but for programs"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Uses the folder /tmp for short-lived files."
+    },
+    {
+      "work": "pytest",
+      "kind": "software",
+      "year": null,
+      "how": "Can hand each test its own fresh folder."
+    },
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Gives each user a folder for short-lived program files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Guide to Integrating Forensic Techniques into Incident Response (NIST SP 800-86)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-86.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporary directory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Temporary_directory",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Sobel operator",
+  "aka": ["Sobel filter"],
+  "meaning": "A classic way to find outlines in a picture: for each pixel, compare both sides in a three by three square, counting the nearest neighbors double.",
+  "definition": "Edge detection operator estimating horizontal and vertical intensity gradients with two 3×3 kernels.",
+  "phrases": [
+    "turn a photo into white outlines on black",
+    "find how strongly and in which direction brightness changes at each pixel",
+    "three by three numbers with 1 2 1 and minus 1 2 1",
+    "find coin borders and how steep the change from dark to light is",
+    "computerphile video where a small grid slides across a picture and edges light up",
+    "i slide nine numbers over the photo, once sideways, once down, only edges stay",
+    "3x3 edge grid horizontal vertical",
+    "treat gray as hills and tell me how steep and which way is down"
+  ],
+  "examples": [
+    {
+      "work": "GIMP",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it among the edge detection filters."
+    },
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "Has a ready-made function for it, used in many tutorials."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sobel operator",
+      "url": "https://en.wikipedia.org/wiki/Sobel_operator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dwight house digipen master of science in computer science thesis non photorealistic real time edge rendering using non duplicate parallel detection and capping",
+      "url": "https://www.digipen.edu/sites/default/files/public/docs/theses/dwight-house-digipen-master-of-science-in-computer-science-thesis-non-photorealistic-real-time-edge-rendering-using-non-duplicate-parallel-detection-and-capping.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

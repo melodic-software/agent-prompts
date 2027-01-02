@@ -1,0 +1,38 @@
+{
+  "term": "Aesthetic score",
+  "aka": [],
+  "meaning": "A program gives each picture a number for how beautiful people would probably find it, without checking whether it shows what was requested.",
+  "definition": "Image quality metric from a model trained on human ratings, predicting visual appeal independently of the prompt.",
+  "phrases": [
+    "sort thousands of pictures by how pretty people would find them",
+    "automatically throw out the ugly images before training a model",
+    "a number beside each generated image that rates its looks",
+    "too many holiday photos, let the computer tell me which look nicest",
+    "laion picked its prettiest pictures with a grade from one to ten",
+    "it says 6.8 next to my sunset and 3.1 next to my selfie",
+    "automatic beauty rating for images",
+    "like a figure skating jury holding up numbers, but for photos"
+  ],
+  "examples": [
+    {
+      "work": "LAION-Aesthetics",
+      "kind": "website",
+      "year": null,
+      "how": "Image collections selected with a model that predicts beauty ratings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/html/2311.17982",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improved aesthetic predictor",
+      "url": "https://github.com/christophschuhmann/improved-aesthetic-predictor",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

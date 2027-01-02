@@ -1,0 +1,44 @@
+{
+  "term": "MAC",
+  "aka": ["Message authentication code"],
+  "meaning": "A short code sent along with a message that only someone with the shared secret could have made, so changes and impostors are noticed.",
+  "definition": "Short tag computed with a shared secret key, proving message integrity and authenticity.",
+  "phrases": [
+    "how does the receiver notice that a message was changed on the way",
+    "two servers share a secret and want to detect forged messages",
+    "short code after each message that proves it was not altered",
+    "our two machines swap orders over an open line and a prankster could change them",
+    "card terminal sends a short code with each payment so the bank trusts the amount",
+    "there are 16 extra bytes at the end of every packet, without them it gets refused",
+    "shared secret tag detects tampering",
+    "a mark on each note that only we two know how to draw"
+  ],
+  "examples": [
+    {
+      "work": "NIST SP 800-38B",
+      "kind": "standard",
+      "year": 2005,
+      "how": "Specifies CMAC, a version built from a block cipher."
+    },
+    {
+      "work": "EMV payment card",
+      "kind": "device",
+      "year": null,
+      "how": "The chip creates such a code for each transaction."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 4271: A Border Gateway Protocol 4 (BGP-4)",
+      "url": "https://www.rfc-editor.org/rfc/rfc4271",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Message authentication code",
+      "url": "https://en.wikipedia.org/wiki/Message_authentication_code",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "term": "Skin swapping",
+  "aka": ["skin swap"],
+  "meaning": "One flat jointed game character changes its entire look at once, for example from knight to pirate, while using exactly the same movements as before.",
+  "definition": "Exchange of a 2D skeleton's whole image set, keeping its bones and animations.",
+  "phrases": [
+    "same 2D character moves but a completely different costume",
+    "add new looks without animating the 2D character again",
+    "mobile game hero changes outfit but still runs the same way",
+    "sell a halloween version of my flat hero without touching any of the moves",
+    "brawlhalla fighter dressed as someone else but punching exactly the same",
+    "one click and the knight is a vampire, still walking the same",
+    "complete new look, same moves",
+    "carnival costume shop for my game man, whole outfit at once and he walks as before"
+  ],
+  "examples": [
+    {
+      "work": "Spine",
+      "kind": "software",
+      "year": null,
+      "how": "One skeleton can hold several named sets of images."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ex sprite swap",
+      "url": "https://docs.unity3d.com/Packages/com.unity.2d.animation@9.1/manual/ex-sprite-swap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

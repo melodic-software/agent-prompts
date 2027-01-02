@@ -1,0 +1,38 @@
+{
+  "term": "BVH construction",
+  "aka": ["BVH build", "BVH building"],
+  "meaning": "The step that arranges the triangles of a scene into a tree of nested boxes before light rays can search it, trading building time against later search speed.",
+  "definition": "Building a bounding volume hierarchy by partitioning primitives, trading build speed against traversal cost.",
+  "phrases": [
+    "preparing the nested boxes takes longer than tracing the light itself",
+    "make the tree of boxes on the graphics card again in every frame",
+    "renderer says it is building something before the first picture appears",
+    "my animated scene waits longer for getting its box tree ready than for the actual picture",
+    "cycles in blender sits there preparing the whole scene again after i move one object",
+    "the program groups my triangles first and nothing is drawn until that is done",
+    "group triangles into box tree beforehand",
+    "before the post can deliver quickly, somebody has to sort the letters into bags and sacks"
+  ],
+  "examples": [
+    {
+      "work": "Fast BVH Construction on GPUs",
+      "kind": "paper",
+      "year": 2009,
+      "how": "Researchers show how to build the tree in parallel."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Bounding Volume Hierarchies",
+      "url": "https://www.pbr-book.org/3ed-2018/Primitives_and_Intersection_Acceleration/Bounding_Volume_Hierarchies",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Thinking Parallel, Part III: Tree Construction on the GPU",
+      "url": "https://developer.nvidia.com/blog/thinking-parallel-part-iii-tree-construction-gpu/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

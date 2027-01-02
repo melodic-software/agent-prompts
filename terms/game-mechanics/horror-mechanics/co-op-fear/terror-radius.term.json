@@ -1,0 +1,38 @@
+{
+  "term": "Terror radius",
+  "aka": [],
+  "meaning": "Around the killer there is an invisible circle; when you are inside it, your character's heart pounds, louder the closer the killer comes.",
+  "definition": "Area around a killer within which survivors hear a heartbeat that intensifies with proximity.",
+  "phrases": [
+    "my heartbeat gets louder the closer the killer comes",
+    "warn hidden players when the hunter is within a certain distance",
+    "how far away can survivors hear the killer's music",
+    "how can hidden players sense danger nearby without seeing a marker",
+    "dead by daylight, where my chest starts thumping before i see him",
+    "boom boom boom gets faster, so i know he is around the corner",
+    "thumping heart when killer nearby",
+    "like playing hot and cold, but your pulse tells you how near the bad man is"
+  ],
+  "examples": [
+    {
+      "work": "Dead by Daylight",
+      "kind": "game",
+      "year": 2016,
+      "how": "Survivors hear a heartbeat when the killer is within range."
+    }
+  ],
+  "sources": [
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Dead_by_Daylight",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Terror Radius",
+      "url": "https://deadbydaylight.wiki.gg/wiki/Terror_Radius",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

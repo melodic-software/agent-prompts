@@ -1,0 +1,31 @@
+{
+  "term": "Closed shadow root",
+  "aka": [],
+  "meaning": "I want the inside of my page component hidden so that scripts of the surrounding page get nothing when they ask for it.",
+  "definition": "Shadow root in closed mode, which the host's shadowRoot property does not expose.",
+  "phrases": [
+    "hide the inside of my web component from other scripts",
+    "asking an element for its inner tree returns null",
+    "stop page code from reaching into my embedded widget",
+    "the shop's own code must not poke around in the payment widget i ship",
+    "the browser's video player has buttons my script cannot reach, i want that",
+    "i see the parts in the inspector, but page code cannot get at them",
+    "lock component internals from page scripts",
+    "how do i put a padlock on my widget so nobody can look in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ShadowRoot: mode property - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/ShadowRoot/mode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DOMPurify",
+      "url": "https://github.com/cure53/DOMPurify",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

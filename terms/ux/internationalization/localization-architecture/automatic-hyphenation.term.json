@@ -1,0 +1,44 @@
+{
+  "term": "Automatic hyphenation",
+  "aka": ["auto-hyphenation"],
+  "meaning": "The software itself splits long words at the end of a line and puts a small stroke there, following the rules of the language.",
+  "definition": "Hyphenation performed by software using language-specific dictionaries or patterns.",
+  "phrases": [
+    "my website should split long words at line ends by itself",
+    "why does Word break words in two at the right edge",
+    "narrow newspaper column has huge gaps because long words do not split",
+    "long german words blow up the narrow columns on my phone page",
+    "my kindle cuts long words in two at the edge of the page",
+    "i type, a little dash appears and the rest of the word moves down",
+    "software splits words at line end",
+    "why is half the word up here and the other half down there, mom"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "Can split words at line ends through a layout setting."
+    },
+    {
+      "work": "TeX",
+      "kind": "software",
+      "year": null,
+      "how": "Breaks words with language patterns while it composes paragraphs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Text Module Level 3",
+      "url": "https://www.w3.org/TR/css-text-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unicode Line Breaking Algorithm (UAX #14)",
+      "url": "https://www.unicode.org/reports/tr14/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

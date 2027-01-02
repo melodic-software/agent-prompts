@@ -1,0 +1,38 @@
+{
+  "term": "Data transfer cost",
+  "aka": ["data transfer charge", "network transfer cost"],
+  "meaning": "What a server provider charges for moving information over its network, whether out to the internet, between countries or between its own buildings.",
+  "definition": "Cloud network charge, typically per gigabyte, for egress and for traffic between regions or availability zones.",
+  "phrases": [
+    "hosting bill has a large line for gigabytes moved",
+    "pay less for all the files that go in and out",
+    "video site's bill rises with every gigabyte sent anywhere",
+    "want an estimate of what all the moving about of files will add to our hosting",
+    "aws price page with one table for in, out and between locations",
+    "storage is cheap on my invoice, but 'bandwidth' is a big number",
+    "price per gigabyte moved",
+    "like road tolls for bits: every trip is charged, long or short"
+  ],
+  "examples": [
+    {
+      "work": "Amazon Web Services",
+      "kind": "software",
+      "year": null,
+      "how": "Bills many kinds of data movement per gigabyte, at different rates."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Overview of Data Transfer Costs for Common Architectures",
+      "url": "https://aws.amazon.com/blogs/architecture/overview-of-data-transfer-costs-for-common-architectures/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Access tiers for blob data",
+      "url": "https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

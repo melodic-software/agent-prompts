@@ -1,0 +1,44 @@
+{
+  "term": "Sunburst chart",
+  "aka": ["sunburst diagram", "sunburst"],
+  "meaning": "A round picture made of rings, where the center is the whole and each ring outward splits the pieces into smaller parts.",
+  "definition": "Radial hierarchy chart of concentric rings, with the root at the center and descendants outward.",
+  "phrases": [
+    "pie chart with several rings, each splitting into smaller slices",
+    "show folders inside folders as a circle",
+    "colorful ring picture of what fills my hard drive",
+    "which main groups and subgroups do i spend on, all in one round picture",
+    "coffee tasters' flavor wheel, fruity inside, then berry, then blackberry outside",
+    "circle in the middle, more circles around it, always more and smaller pieces",
+    "rings with parts of parts",
+    "a cut onion where each skin shows smaller groups"
+  ],
+  "examples": [
+    {
+      "work": "DaisyDisk",
+      "kind": "software",
+      "year": null,
+      "how": "Shows folders and files on a disk as nested rings."
+    },
+    {
+      "work": "GNOME Disk Usage Analyzer",
+      "kind": "software",
+      "year": null,
+      "how": "Its rings view shows which folders take up space."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sunburst charts in Python - Plotly",
+      "url": "https://plotly.com/python/sunburst-charts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sunburst chart - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sunburst_chart",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

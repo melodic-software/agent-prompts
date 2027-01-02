@@ -1,0 +1,38 @@
+{
+  "term": "Screen tearing",
+  "aka": ["tearing"],
+  "meaning": "During fast movement the picture looks cut along a horizontal line: the upper and lower parts show different moments and do not line up.",
+  "definition": "Artifact in which one refresh shows parts of several frames, split along a horizontal line.",
+  "phrases": [
+    "horizontal line across the picture when I turn quickly in a game",
+    "get rid of the split picture when the camera moves sideways",
+    "upright pillars look broken in two while I look around in a shooter",
+    "the picture looks sliced in the middle whenever i run fast, is my monitor broken",
+    "first Assassin's Creed on the old consoles, the image split while i turned the camera",
+    "the top half of the door is already further left than the bottom half",
+    "picture sliced during fast turns",
+    "like two halves of a poster glued on crooked"
+  ],
+  "examples": [
+    {
+      "work": "Uncharted: Drake's Fortune",
+      "kind": "game",
+      "year": 2007,
+      "how": "The original PlayStation 3 release often shows split frames during camera movement."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Screen tearing",
+      "url": "https://en.wikipedia.org/wiki/Screen_tearing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Swap chain, Vulkan Tutorial",
+      "url": "https://vulkan-tutorial.com/Drawing_a_triangle/Presentation/Swap_chain",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

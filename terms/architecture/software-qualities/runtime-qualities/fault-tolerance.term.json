@@ -1,0 +1,44 @@
+{
+  "term": "Fault tolerance",
+  "aka": [],
+  "meaning": "The system keeps working correctly although one of its parts has broken, like an airplane that flies on with one dead engine.",
+  "definition": "Ability of a system to keep working correctly despite failed components.",
+  "phrases": [
+    "keep everything running even if one part breaks",
+    "a disk died in the storage box and no data was lost",
+    "airplane continues its flight normally after one computer quits",
+    "i can't have the whole thing stop because one cheap part dies",
+    "space shuttle had several computers that voted, so one broken one didn't matter",
+    "one of the two power plugs is out and the server just keeps humming",
+    "continues working despite broken part",
+    "a spider runs on with seven legs, can a computer do that too"
+  ],
+  "examples": [
+    {
+      "work": "RAID",
+      "kind": "device",
+      "year": null,
+      "how": "Most RAID levels keep data available when a disk dies."
+    },
+    {
+      "work": "Space Shuttle",
+      "kind": "device",
+      "year": null,
+      "how": "Several computers ran the same flight software and compared their results."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fault tolerance (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Fault_tolerance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Pressure Poisson equation",
+  "aka": ["PPE"],
+  "meaning": "The formula a computer must solve over the whole water or smoke to find how hard each spot pushes, so that nothing gets squeezed or vanishes.",
+  "definition": "Poisson equation giving the pressure that makes an incompressible velocity field divergence-free.",
+  "phrases": [
+    "formula for finding the push inside simulated water so it keeps its volume",
+    "my smoke solver needs the right push in every cell",
+    "big system of linked cell values in a fluid simulation paper",
+    "i know how much each cell overflows, which formula gives me the push",
+    "matrix with minus four on the diagonal and ones beside it in smoke tutorials",
+    "one line per cell, its push against four neighbors equals the leftover flow",
+    "equation linking neighbor cells push",
+    "crowded lift as math, how hard does each person lean so nobody is crushed"
+  ],
+  "examples": [
+    {
+      "work": "Fluid Simulation for Computer Graphics",
+      "kind": "book",
+      "year": 2008,
+      "how": "Derives the equation and shows how to solve it on a grid."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Discrete Poisson equation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Discrete_Poisson_equation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3, Chapter 30: Real-Time Simulation and Rendering of 3D Fluids",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-v-physics-simulation/chapter-30-real-time-simulation-and-rendering-3d-fluids",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

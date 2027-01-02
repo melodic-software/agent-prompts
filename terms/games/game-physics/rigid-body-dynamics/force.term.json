@@ -1,0 +1,50 @@
+{
+  "term": "Force",
+  "aka": [],
+  "meaning": "A push or pull that acts on an object for as long as it lasts and gradually speeds it up, slows it down or turns it, like steady wind.",
+  "definition": "Push or pull that changes a body's motion, equal to mass times acceleration.",
+  "phrases": [
+    "I want a rocket to speed up smoothly while the button is held",
+    "How do I let wind keep pushing objects in my game",
+    "What makes an object gain speed slowly instead of all at once",
+    "my hoverboard needs something that keeps shoving it each tick while the key is down",
+    "measured in newtons, the jedi borrowed the word",
+    "i keep pressing and it gets faster and faster",
+    "continuous push measured in newtons",
+    "tug of war, what do you call how hard each team yanks"
+  ],
+  "examples": [
+    {
+      "work": "Kerbal Space Program",
+      "kind": "game",
+      "year": 2011,
+      "how": "Engines push rockets against gravity for as long as they burn."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Scripts can add a force to a Rigidbody in each physics step."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Force",
+      "url": "https://en.wikipedia.org/wiki/Force",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Integration Basics (Gaffer On Games)",
+      "url": "https://gafferongames.com/post/integration_basics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Dynamics",
+      "url": "https://matthias-research.github.io/pages/publications/posBasedDyn.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

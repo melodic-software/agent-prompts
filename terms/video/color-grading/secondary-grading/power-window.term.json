@@ -1,0 +1,38 @@
+{
+  "term": "Power window",
+  "aka": ["grading window"],
+  "meaning": "I want to draw a circle or other soft-edged shape on a video picture and brighten or recolor only what is inside it.",
+  "definition": "Soft-edged shape that confines secondary color correction to the area inside or outside it.",
+  "phrases": [
+    "only one corner of my video needs to be brighter",
+    "draw a soft oval on a face and lighten just that",
+    "how do movies make a face glow while the room stays dark",
+    "speaker stands in gloom, i need a soft pool of light on him after filming",
+    "darkened corners like in old portraits, made with a big round shape in davinci resolve",
+    "i drag a circle over the cake and only the inside gets brighter",
+    "soft circle brighten part of video",
+    "a torch beam i can add later, on my daughter in the school play"
+  ],
+  "examples": [
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "Shapes on the Color page limit a grade to part of the picture."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color grading",
+      "url": "https://en.wikipedia.org/wiki/Color_grading",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

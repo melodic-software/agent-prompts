@@ -1,0 +1,50 @@
+{
+  "term": "Slab allocation",
+  "aka": ["slab allocator"],
+  "meaning": "Set aside whole chunks of memory for one kind of thing, each cut into equal slots, so the system can reuse slots quickly without gaps.",
+  "definition": "Allocation from per-type caches of equal slots, keeping freed slots ready for reuse.",
+  "phrases": [
+    "operating system creates and destroys the same small records all the time",
+    "reuse equal slots so memory does not get full of gaps",
+    "Linux shows lots of memory used by caches for kernel objects",
+    "kernel makes and drops thousands of equal process records, setup should not repeat each time",
+    "memcached cuts its memory into 1 mb chunks with equal slots",
+    "i list the linux kernel caches and see names like dentry and inode_cache",
+    "chunks per object type equal slots",
+    "baker: one tray only for rolls, one only for croissants, empty spots get refilled"
+  ],
+  "examples": [
+    {
+      "work": "The Slab Allocator: An Object-Caching Kernel Memory Allocator",
+      "kind": "paper",
+      "year": 1994,
+      "how": "Jeff Bonwick introduces the method for the SunOS kernel."
+    },
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Supplies small kernel objects from caches of equal slots."
+    },
+    {
+      "work": "Memcached",
+      "kind": "software",
+      "year": null,
+      "how": "Stores items in chunks grouped by size to avoid fragmentation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magazines and Vmem: Extending the Slab Allocator to Many CPUs and Arbitrary Resources",
+      "url": "https://www.usenix.org/legacy/publications/library/proceedings/usenix01/full_papers/bonwick/bonwick_html/index.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Slab allocation (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Slab_allocation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

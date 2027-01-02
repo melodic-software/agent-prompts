@@ -1,0 +1,25 @@
+{
+  "term": "Superwhite",
+  "aka": [],
+  "meaning": "Picture values brighter than the level that counts as full white, such as glints or flames, which may still hold detail if no step cuts them off.",
+  "definition": "Signal values above nominal white, such as above code 235 in 8-bit narrow-range video.",
+  "phrases": [
+    "flames turn flat gray when I darken the clip",
+    "bring back highlight detail that lies above 100 percent",
+    "video scope shows the sky going above the top line",
+    "clouds show up in one player and are blank in another, something above 235",
+    "my sony films skies at 109 percent, is there still something in it",
+    "my shirt is 235, the lamp behind it is 250, so white is not the top",
+    "above legal white, 109 ire",
+    "can something be whiter than white, like in the detergent advert, but in video"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

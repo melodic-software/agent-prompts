@@ -1,0 +1,44 @@
+{
+  "term": "DNS TTL",
+  "aka": ["time to live", "TTL"],
+  "meaning": "After a website moves to a new address, some people still reach the old one for hours, because looked-up addresses are remembered for a set number of seconds.",
+  "definition": "Number of seconds a resolver may cache a DNS record before querying again.",
+  "phrases": [
+    "moved my website but some visitors still see the old server",
+    "how long do computers remember a site's address before asking again",
+    "what number to lower before switching a domain to new hosting",
+    "switching hosts on friday, how do i avoid a day with half the visitors lost",
+    "cloudflare shows auto or 5 minutes next to each record, what is that",
+    "my friend sees the new page and i still get the old one",
+    "record lifetime 3600 seconds domain",
+    "how long may i trust the phone number on my note before checking it again"
+  ],
+  "examples": [
+    {
+      "work": "RFC 1035",
+      "kind": "standard",
+      "year": 1987,
+      "how": "Defines the field in every DNS resource record."
+    },
+    {
+      "work": "dig",
+      "kind": "software",
+      "year": null,
+      "how": "Shows the remaining seconds next to each record in an answer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 1035: Domain names, implementation and specification",
+      "url": "https://www.rfc-editor.org/rfc/rfc1035.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Time to live",
+      "url": "https://en.wikipedia.org/wiki/Time_to_live",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

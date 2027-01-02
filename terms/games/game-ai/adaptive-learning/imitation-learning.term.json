@@ -1,0 +1,50 @@
+{
+  "term": "Imitation learning",
+  "aka": ["learning from demonstration"],
+  "meaning": "I want a robot or computer player to pick up a skill by copying recordings of a person doing it, instead of by rewards or trial and error.",
+  "definition": "Policy learning from expert demonstrations instead of from a reward signal.",
+  "phrases": [
+    "teach a robot arm by showing it the movement a few times",
+    "computer opponent that drives the way I drive",
+    "train a game character from recorded human matches instead of points",
+    "nobody can write down points for folding laundry, i can only show it",
+    "openai bot that picked up minecraft from videos of people playing",
+    "i steer with the gamepad a hundred times, and afterwards the robot does it alone",
+    "learn from watching people",
+    "monkey see, monkey do, but for machines"
+  ],
+  "examples": [
+    {
+      "work": "Forza Motorsport",
+      "kind": "game",
+      "year": 2023,
+      "how": "Its Drivatar learns to drive from the player's own driving."
+    },
+    {
+      "work": "Grandmaster level in StarCraft II using multi-agent reinforcement learning",
+      "kind": "paper",
+      "year": 2019,
+      "how": "AlphaStar first learned from human replays, then from playing itself."
+    },
+    {
+      "work": "A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning",
+      "kind": "paper",
+      "year": 2011,
+      "how": "It introduces DAgger, which asks the expert for corrections."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1709.00084",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Imitation learning",
+      "url": "https://en.wikipedia.org/wiki/Imitation_learning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Pathfinding",
+  "aka": [],
+  "meaning": "You click a far place, and the character works out by itself which way to go, around walls and water, to get there.",
+  "definition": "Search of a graph for the shortest or cheapest route from start to goal.",
+  "phrases": [
+    "how does a unit find its way through a maze by itself",
+    "enemies should find the shortest way to the player around walls",
+    "click on the map and my villagers walk there around the lake",
+    "my enemy just runs against the wall instead of going around through the door",
+    "league of legends, i right-click somewhere and my champion walks around the walls",
+    "i tap across the river and he goes over the bridge by himself",
+    "find way around obstacles to goal",
+    "sat nav, but for the little people in my game"
+  ],
+  "examples": [
+    {
+      "work": "StarCraft II: Wings of Liberty",
+      "kind": "game",
+      "year": 2010,
+      "how": "Units ordered to a far point go around cliffs and buildings."
+    },
+    {
+      "work": "Age of Empires II: The Age of Kings",
+      "kind": "game",
+      "year": 1999,
+      "how": "Villagers and soldiers find their way around forests, water and walls."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Introduction to A* (Amit Patel)",
+      "url": "https://theory.stanford.edu/~amitp/GameProgramming/AStarComparison.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pathfinding (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pathfinding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

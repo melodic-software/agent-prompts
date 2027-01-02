@@ -1,0 +1,44 @@
+{
+  "term": "RDMA",
+  "aka": ["remote direct memory access"],
+  "meaning": "One computer reads or writes straight in the working memory of another over the network, without keeping the other's processor busy.",
+  "definition": "Direct memory access between hosts over a network, bypassing their operating systems.",
+  "phrases": [
+    "copy data into another machine's memory without using its processor",
+    "network is fast but the processor is swamped with copying data",
+    "how do AI training clusters swap data between machines so quickly",
+    "storage servers move 100 gigabit and the cpu does nothing but shovel bytes",
+    "windows server smb direct copies files while the processor stays idle",
+    "cluster manual talks about infiniband cards and memory regions i must register",
+    "infiniband roce network memory copy",
+    "reaching into the neighbor's fridge through a hatch without ringing her bell"
+  ],
+  "examples": [
+    {
+      "work": "RFC 8166",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Defines remote procedure calls over this technique."
+    },
+    {
+      "work": "SMB Direct",
+      "kind": "software",
+      "year": null,
+      "how": "Windows file sharing that uses such network cards."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Remote direct memory access",
+      "url": "https://en.wikipedia.org/wiki/Remote_direct_memory_access",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

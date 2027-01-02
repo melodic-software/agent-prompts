@@ -1,0 +1,50 @@
+{
+  "term": "Audit log",
+  "aka": ["Audit logging", "Audit trail"],
+  "meaning": "A running record of who did what and when in a system, so that you can later find out which person changed or opened something.",
+  "definition": "Chronological security record of who did what, when and to which object.",
+  "phrases": [
+    "Who deleted this shared file and when did it happen",
+    "I want a history of every change each administrator makes",
+    "Hospital needs to prove who opened a patient's file",
+    "prices in the shop system were changed and nobody admits it",
+    "discord list in the server settings that shows who kicked my friend",
+    "i scroll through lines with a name, a time and what the person changed",
+    "record who changed what when",
+    "like the sign-out sheet for the chemicals cupboard, only for our files"
+  ],
+  "examples": [
+    {
+      "work": "AWS CloudTrail",
+      "kind": "software",
+      "year": null,
+      "how": "Records account activity and calls to cloud services."
+    },
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Organizations can review the actions their members performed."
+    },
+    {
+      "work": "Google Workspace",
+      "kind": "software",
+      "year": null,
+      "how": "Administrators can search records of user and administrator activity."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Audit trail",
+      "url": "https://en.wikipedia.org/wiki/Audit_trail",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain Event",
+      "url": "https://martinfowler.com/eaaDev/DomainEvent.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

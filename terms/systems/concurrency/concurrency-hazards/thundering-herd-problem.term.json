@@ -1,0 +1,38 @@
+{
+  "term": "Thundering herd problem",
+  "aka": ["Thundering herd"],
+  "meaning": "Something becomes available and everyone who was waiting jumps up at once, though only one can have it; the rest rushed in for nothing and the system chokes.",
+  "definition": "Load spike when one event wakes many waiting processes or clients, though few can proceed.",
+  "phrases": [
+    "all waiting processes wake up although only one can get the work",
+    "stop everyone from rushing in at the same moment",
+    "cached page expired and suddenly all visitors hit the database together",
+    "after a short outage all clients reconnect in the same second and knock us down again",
+    "old apache had all its child processes wake up for each single connection",
+    "one connection comes in and all my sleeping processes twitch, then all but one doze off",
+    "mass wakeup, one winner, load spike",
+    "one cookie falls off the table and all twelve dogs come running"
+  ],
+  "examples": [
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Offers ways to wake only one waiter when a connection arrives."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Thundering herd problem (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Thundering_herd_problem",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "epoll(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/epoll.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

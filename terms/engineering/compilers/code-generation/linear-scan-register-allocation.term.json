@@ -1,0 +1,44 @@
+{
+  "term": "Linear-scan register allocation",
+  "aka": ["Linear scan"],
+  "meaning": "Variables' lifetimes are lined up by start, and one quick pass hands out the processor's few fast slots, freeing each when a lifetime ends; leftovers go to memory.",
+  "definition": "Register allocation in one pass over live ranges sorted by start point.",
+  "phrases": [
+    "how do runtime compilers hand out processor slots so quickly",
+    "assign variables to the processor's storage in one pass, speed over perfection",
+    "talk about a fast compiler showed variables as bars on a timeline",
+    "painting the graph takes too long in my runtime compiler, i need something quicker",
+    "java's c1 hands out registers this way, c2 paints a graph",
+    "bars sorted by where they begin, and each one gets a free slot or none",
+    "registers by sorted lifetimes, single sweep",
+    "hotel desk gives out rooms by arrival date, and late guests without one sleep elsewhere, but variables"
+  ],
+  "examples": [
+    {
+      "work": "Linear Scan Register Allocation",
+      "kind": "paper",
+      "year": 1999,
+      "how": "Poletto and Sarkar present the method and compare it with graph coloring."
+    },
+    {
+      "work": "Java HotSpot VM",
+      "kind": "software",
+      "year": null,
+      "how": "Its fast client compiler assigns registers this way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Register allocation",
+      "url": "https://en.wikipedia.org/wiki/Register_allocation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Greedy Register Allocation in LLVM 3.0 (LLVM Project Blog)",
+      "url": "https://blog.llvm.org/2011/09/greedy-register-allocation-in-llvm-30.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

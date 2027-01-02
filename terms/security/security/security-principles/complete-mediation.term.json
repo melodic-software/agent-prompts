@@ -1,0 +1,44 @@
+{
+  "term": "Complete mediation",
+  "aka": ["principle of complete mediation"],
+  "meaning": "Permission is checked every single time anything is opened or used, with no shortcut and no relying on an earlier yes that may be outdated.",
+  "definition": "Security design principle: check authorization on every access to every object, without bypass or stale cached decisions.",
+  "phrases": [
+    "someone lost their access but can still open files from before",
+    "check permission on every request and not only at login",
+    "one forgotten page in our app skips the permission check",
+    "fired employee's open session keeps working for hours because we ask only once",
+    "saltzer and schroeder's old list of security rules, the one about asking at each access",
+    "i took away his rights, but he could still read since the page was already open",
+    "no access without fresh check",
+    "museum guard wants to see my ticket in every single room"
+  ],
+  "examples": [
+    {
+      "work": "The Protection of Information in Computer Systems",
+      "kind": "paper",
+      "year": 1975,
+      "how": "Names it as one of its design principles for protection."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LLM06:2025 Excessive Agency",
+      "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Protection of Information in Computer Systems, University of Virginia copy",
+      "url": "https://www.cs.virginia.edu/~evans/cs551/saltzer/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Protection of Information in Computer Systems",
+      "url": "https://web.mit.edu/Saltzer/www/publications/protection/Basic.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

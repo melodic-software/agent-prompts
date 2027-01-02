@@ -1,0 +1,37 @@
+{
+  "term": "Save-Data",
+  "aka": ["Save-Data client hint"],
+  "meaning": "A visitor switches on a setting to use less mobile data, and the browser tells every website about it, so the site can send lighter pictures and skip extras.",
+  "definition": "Client hint request header signaling that the user prefers reduced data usage.",
+  "phrases": [
+    "site should send lighter pages when I have little data left",
+    "detect that a visitor wants to use less mobile data",
+    "browser on my prepaid phone asks websites for smaller content",
+    "our users pay per megabyte, how can the site know they want the light version",
+    "chrome on android used to have a lite mode, how did my server notice it",
+    "i set my phone to use less internet and some sites now show smaller photos",
+    "request header visitor wants less traffic",
+    "my kid's phone plan is nearly empty, can websites please go on a diet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Media Queries Level 5, W3C",
+      "url": "https://www.w3.org/TR/mediaqueries-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 8942: HTTP Client Hints",
+      "url": "https://www.rfc-editor.org/rfc/rfc8942",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Save-Data header - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Save-Data",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

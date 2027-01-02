@@ -1,0 +1,50 @@
+{
+  "term": "Gaussian blur",
+  "aka": ["Gaussian filter", "Gaussian smoothing"],
+  "meaning": "Make a picture evenly soft, as if seen through frosted glass: nearby dots count most farther ones fade off in a smooth bell shape, with no boxy or streaky look.",
+  "definition": "Blur that convolves an image with a Gaussian kernel, weighting nearer pixels more.",
+  "phrases": [
+    "soft frosted glass look behind a menu",
+    "smooth away specks before finding outlines in a photo",
+    "soften a picture evenly without square-looking smears",
+    "picture behind my headline should go out of focus so people can read the words",
+    "the photoshop one with a single radius slider that everybody tries first",
+    "i drag one slider and everything goes soft, like when i take off my glasses",
+    "bell curve softening image",
+    "breath on a cold window, the same haze everywhere, on my photo"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a standard blur filter."
+    },
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "GaussianBlur smooths images before further analysis."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gaussian blur - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gaussian_blur",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Bloom",
+      "url": "https://learnopengl.com/Advanced-Lighting/Bloom",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "5 ways to draw an outline",
+      "url": "https://ameye.dev/notes/rendering-outlines/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

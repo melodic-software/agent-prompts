@@ -1,0 +1,31 @@
+{
+  "term": "Focus-within",
+  "aka": ["Focus-within state"],
+  "meaning": "A whole box, such as a search bar or form group, lights up because the keyboard cursor is in something inside it.",
+  "definition": "Pseudo-class matching an element that has focus or contains the focused element.",
+  "phrases": [
+    "highlight the whole form group when one field is being typed in",
+    "style the parent box when its input is being used",
+    "whole search bar lights up when I click into it",
+    "i want the surrounding card to change color as soon as someone types in one of its fields",
+    "google homepage, the long rounded bar casts a shadow once the cursor is in it",
+    "i type my street and the frame around the whole address part turns blue",
+    "css parent highlight when child typed",
+    "like a house with the porch light on because somebody is in one of the rooms"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Selectors Level 4",
+      "url": "https://www.w3.org/TR/selectors-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": ":focus-within (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-within",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

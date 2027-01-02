@@ -1,0 +1,38 @@
+{
+  "term": "Items per minute",
+  "aka": ["IPM"],
+  "meaning": "A number on a machine or conveyor tells how many pieces it makes or moves in sixty seconds.",
+  "definition": "Rate unit: items produced, consumed or transported each minute.",
+  "phrases": [
+    "how many gears does this machine make in sixty seconds",
+    "compare how fast my machines produce with how much I need",
+    "number next to recipes in Satisfactory that tells the speed",
+    "is this belt quick enough to feed my four smelters",
+    "satisfactory, first belt carries 60 and the next one 120, of what exactly",
+    "i counted with a stopwatch, forty screws before the hand came round once",
+    "production rate number machine output",
+    "like the heartbeats a nurse counts, but for plates coming off the belt"
+  ],
+  "examples": [
+    {
+      "work": "Satisfactory",
+      "kind": "game",
+      "year": 2019,
+      "how": "Recipes and belts state their speed in this unit."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Conveyor Belts - Satisfactory Wiki",
+      "url": "https://satisfactory.wiki.gg/wiki/Conveyor_Belts",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Science pack - Factorio Wiki",
+      "url": "https://wiki.factorio.com/Science_pack",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

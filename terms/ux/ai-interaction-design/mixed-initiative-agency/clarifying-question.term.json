@@ -1,0 +1,44 @@
+{
+  "term": "Clarifying question",
+  "aka": ["Clarification question"],
+  "meaning": "My request could mean several things, so the assistant first asks me a short thing back instead of guessing and doing the wrong job.",
+  "definition": "System question that disambiguates an unclear or underspecified request before answering or acting.",
+  "phrases": [
+    "the chatbot guesses wrong instead of checking what I meant",
+    "make the assistant ask me when my request is vague",
+    "I said book a table and it asked for how many",
+    "it should check with me before writing five pages about the wrong kind of jaguar",
+    "like the barista saying 'small or large?' before making the coffee",
+    "i typed 'make it better' and it came back with 'shorter or friendlier?'",
+    "assistant asks back when unclear",
+    "why does the computer say 'which anna?' when i tell it to ring anna"
+  ],
+  "examples": [
+    {
+      "work": "Claude Code",
+      "kind": "software",
+      "year": null,
+      "how": "Can ask the user multiple-choice questions before it continues."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Writing effective tools for agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Asking Clarifying Questions in Open-Domain Information-Seeking Conversations",
+      "url": "https://arxiv.org/abs/1907.06554",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM Powered Autonomous Agents (Lilian Weng)",
+      "url": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

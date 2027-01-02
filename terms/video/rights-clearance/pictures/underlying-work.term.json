@@ -1,0 +1,44 @@
+{
+  "term": "Underlying work",
+  "aka": ["preexisting work"],
+  "meaning": "The earlier creation that a newer one is made from, such as the novel behind a film or the statue shown in a photo.",
+  "definition": "Preexisting work on which a derivative work is based, keeping its own separate copyright.",
+  "phrases": [
+    "photo is free to use but the statue in it is not",
+    "what do you call the book that a movie is made from",
+    "scanned a toy into a 3D model, does the toymaker have a say",
+    "the old movie is free for all, but the novel it came from may still cause trouble",
+    "west side story comes from romeo and juliet, what do you call the older one",
+    "i took a picture of a sculpture, so two artists are in one photo, which one came first",
+    "original that newer piece builds on",
+    "every story has a grandma story it came from, what is the grandma called"
+  ],
+  "examples": [
+    {
+      "work": "Clueless",
+      "kind": "film",
+      "year": 1995,
+      "how": "Moves the story of Jane Austen's novel Emma to a modern school."
+    },
+    {
+      "work": "L.H.O.O.Q.",
+      "kind": "artwork",
+      "year": 1919,
+      "how": "Marcel Duchamp drew a mustache on a print of the Mona Lisa."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Circular 14: Copyright in Derivative Works and Compilations - U.S. Copyright Office",
+      "url": "https://www.copyright.gov/circs/circ14.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Derivative work - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Derivative_work",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

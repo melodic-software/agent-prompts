@@ -1,0 +1,44 @@
+{
+  "term": "Epsilon comparison",
+  "aka": ["Approximate equality"],
+  "meaning": "Treating two decimal values as the same when they differ by less than a tiny allowed amount, because computers rarely hit exactly the same value.",
+  "definition": "Floating-point equality test that accepts differences within a chosen tolerance.",
+  "phrases": [
+    "0.1 plus 0.2 is not equal to 0.3 in my code",
+    "check if two decimal values are close enough to count as equal",
+    "my object never stops because it never reaches the exact position",
+    "my if never fires because the number is 4.999999 and not 5",
+    "unity's approximately function for decimals that are almost the same",
+    "i ask whether both are the same and it says no, but they look the same",
+    "nearly same decimals count as same",
+    "cashier, when the till is off by a hair, may i call it correct"
+  ],
+  "examples": [
+    {
+      "work": "NumPy",
+      "kind": "software",
+      "year": null,
+      "how": "Has functions that test whether values are close."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a ready-made function for approximate equality."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PEP 485 - A Function for testing approximate equality",
+      "url": "https://peps.python.org/pep-0485/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Comparing Floating Point Numbers, 2012 Edition",
+      "url": "https://randomascii.wordpress.com/2012/02/25/comparing-floating-point-numbers-2012-edition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

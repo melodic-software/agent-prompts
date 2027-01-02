@@ -1,0 +1,56 @@
+{
+  "term": "Grouped-query attention",
+  "aka": ["GQA"],
+  "meaning": "A model's memory of a long chat grows too large, so small teams of its parallel readers share notes, a compromise between separate notes and one set for all.",
+  "definition": "Attention in which each group of query heads shares one key-value head.",
+  "phrases": [
+    "let several readers inside the model share one set of notes",
+    "chat memory fills the graphics card, shrink it inside the model design",
+    "middle way between own notes per reader and one for all",
+    "a full set of stored notes per head is too much, a single set hurts quality, what now",
+    "llama 3 config says 32 attention heads but only 8 for key value, why",
+    "diagram shows eight blue boxes on top sharing two green boxes below",
+    "fewer key value heads than queries",
+    "four pupils per textbook, instead of one each or a single one for the class"
+  ],
+  "examples": [
+    {
+      "work": "The Llama 3 Herd of Models",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Describes models that use this design"
+    },
+    {
+      "work": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Introduces the design"
+    },
+    {
+      "work": "Mistral 7B",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Describes a model that uses it for faster inference"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+      "url": "https://arxiv.org/abs/2305.13245",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mastering LLM Techniques: Inference Optimization (NVIDIA)",
+      "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM inference performance engineering: best practices, Databricks",
+      "url": "https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

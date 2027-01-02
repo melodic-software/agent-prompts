@@ -1,0 +1,38 @@
+{
+  "term": "Cold-start problem",
+  "aka": ["Cold start"],
+  "meaning": "A new member or a brand-new product gets poor suggestions, or is never suggested, because nobody has clicked or rated anything there yet.",
+  "definition": "Recommender difficulty with new users or items that lack interaction history.",
+  "phrases": [
+    "new users get useless suggestions because we know nothing about them",
+    "freshly added products never show up in anyone's recommendations",
+    "why a music app asks for favorite artists when you sign up",
+    "we opened our shop last week and the suggestion box has nothing to go on",
+    "tiktok shows random stuff on a fresh account until i have swiped for a while",
+    "my item has zero clicks, so it is never shown, so it gets zero clicks",
+    "no history yet, bad recommendations",
+    "a new waiter doesn't know the regulars yet, how does a website handle that"
+  ],
+  "examples": [
+    {
+      "work": "Methods and Metrics for Cold-Start Recommendations",
+      "kind": "paper",
+      "year": 2002,
+      "how": "Studies recommending items that nobody has rated yet."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Collaborative Filtering, Spark documentation",
+      "url": "https://spark.apache.org/docs/latest/ml-collaborative-filtering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cold start (recommender systems)",
+      "url": "https://en.wikipedia.org/wiki/Cold_start_(recommender_systems)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

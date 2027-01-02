@@ -1,0 +1,50 @@
+{
+  "term": "Dendrogram",
+  "aka": [],
+  "meaning": "A tree-like chart of brackets that joins the most similar items first, then joins those groups into bigger ones, until everything hangs together.",
+  "definition": "Tree diagram of hierarchical clustering in which merge height shows dissimilarity between clusters.",
+  "phrases": [
+    "chart with brackets that shows which items people put together most often",
+    "how to see natural groups after people sorted our menu topics",
+    "branching diagram next to a colored grid in a biology paper",
+    "our sorting tool exports a weird tree with brackets, how do i read it",
+    "the tree of species where dogs and wolves join first, but with our menu topics",
+    "lots of sideways brackets, the more alike two words are the earlier they meet",
+    "tree chart of similar items joining",
+    "looks like a tennis tournament chart, only it pairs up what is alike"
+  ],
+  "examples": [
+    {
+      "work": "OptimalSort",
+      "kind": "software",
+      "year": null,
+      "how": "Draws one from the results of a card sort."
+    },
+    {
+      "work": "SciPy",
+      "kind": "software",
+      "year": null,
+      "how": "Includes a function that plots the result of hierarchical clustering."
+    }
+  ],
+  "sources": [
+    {
+      "title": "How HDBSCAN Works",
+      "url": "https://hdbscan.readthedocs.io/en/latest/how_hdbscan_works.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dendrogram",
+      "url": "https://en.wikipedia.org/wiki/Dendrogram",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

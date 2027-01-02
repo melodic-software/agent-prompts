@@ -1,0 +1,44 @@
+{
+  "term": "Normal distribution function",
+  "aka": ["NDF", "microfacet distribution"],
+  "meaning": "The formula stating how many of a surface's invisible tiny mirrors point in each direction, which gives a bright spot its size and the softness of its edge.",
+  "definition": "Function giving the orientation statistics of microfacet normals, setting highlight size and shape.",
+  "phrases": [
+    "formula that decides how wide and soft a bright spot is",
+    "which math gives highlights a long soft glow around the center",
+    "what is the D in the shiny reflection equation",
+    "i want to swap only the part of my shader that shapes the highlight",
+    "ggx and beckmann in blender's list, what kind of formula are these two",
+    "curve is tall and thin for polished steel, low and wide for dull steel",
+    "highlight width curve, tilt statistics",
+    "i study statistics, is there a bell curve for the tilts of microscopic slopes"
+  ],
+  "examples": [
+    {
+      "work": "Microfacet Models for Refraction through Rough Surfaces",
+      "kind": "paper",
+      "year": 2007,
+      "how": "Introduces the GGX function to match rough glass."
+    },
+    {
+      "work": "Average irregularity representation of a rough surface for ray reflection",
+      "kind": "paper",
+      "year": 1975,
+      "how": "Presents the curve later known in graphics as GGX."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Roughness Using Microfacet Theory",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Roughness_Using_Microfacet_Theory",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: PBR Theory",
+      "url": "https://learnopengl.com/PBR/Theory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

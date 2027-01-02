@@ -1,0 +1,50 @@
+{
+  "term": "Fitts's law",
+  "aka": ["Fitts' law"],
+  "meaning": "Small, distant buttons take longer to hit than big, close ones. The time can be predicted from how far away and how wide the target is.",
+  "definition": "Predictive model of pointing time as a function of target distance and width.",
+  "phrases": [
+    "tiny close button far away takes me forever to click",
+    "want to know how big and near a button must be",
+    "why are menus at the screen edge so quick to reach",
+    "people keep missing the tiny x and tapping the ad instead",
+    "in osu the small circles far apart are way harder to hit than the big close ones",
+    "i need ages to get the mouse onto that tiny checkbox in the corner",
+    "button size, distance, time to click",
+    "drummer, the big drum near me i hit blind, the small far cymbal i have to aim for"
+  ],
+  "examples": [
+    {
+      "work": "Laws of UX",
+      "kind": "book",
+      "year": 2020,
+      "how": "Explains why touch targets should be large enough and easy to reach."
+    },
+    {
+      "work": "The Sims",
+      "kind": "game",
+      "year": 2000,
+      "how": "Choices open in a ring around the pointer, all equally close."
+    },
+    {
+      "work": "macOS",
+      "kind": "software",
+      "year": null,
+      "how": "The menu bar lies on the screen edge, where the pointer cannot overshoot."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fitts's law",
+      "url": "https://en.wikipedia.org/wiki/Fitts's_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fitts's Law",
+      "url": "https://lawsofux.com/fittss-law/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

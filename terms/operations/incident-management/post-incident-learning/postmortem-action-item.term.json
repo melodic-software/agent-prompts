@@ -1,0 +1,50 @@
+{
+  "term": "Postmortem action item",
+  "aka": ["action item", "corrective action"],
+  "meaning": "A concrete follow-up job written down after an outage review, with one named owner, so that the same failure becomes less likely or less harmful.",
+  "definition": "Tracked, owned follow-up task from a postmortem to prevent or soften recurrence.",
+  "phrases": [
+    "we discussed the outage but nobody fixed anything afterwards",
+    "how to write follow-up jobs after an outage review",
+    "last section of an outage report listing who will do what",
+    "the review was nice, now who changes what until when",
+    "safety recommendations at the end of a plane crash report, but with a name on each",
+    "line in the report: add disk alarm, jana, due friday",
+    "outage follow-up task with owner",
+    "after the kitchen fire we wrote: dad buys a fire blanket by sunday"
+  ],
+  "examples": [
+    {
+      "work": "The Site Reliability Workbook",
+      "kind": "book",
+      "year": 2018,
+      "how": "Compares weak and strong follow-up tasks in sample postmortems."
+    },
+    {
+      "work": "Site Reliability Engineering",
+      "kind": "book",
+      "year": 2016,
+      "how": "Its example postmortem includes a table of follow-up tasks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Root cause analysis, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Root_cause_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Postmortem Culture, The Site Reliability Workbook",
+      "url": "https://sre.google/workbook/postmortem-culture/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atlassian: Incident postmortems",
+      "url": "https://www.atlassian.com/incident-management/postmortem",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

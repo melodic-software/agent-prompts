@@ -1,0 +1,44 @@
+{
+  "term": "Visual language",
+  "aka": ["Visual grammar"],
+  "meaning": "Colors, shapes and materials always mean the same thing throughout a game, so that after a while you understand a new room without being told.",
+  "definition": "Consistent scheme of colors, shapes, materials and symbols whose gameplay meanings players learn to read.",
+  "phrases": [
+    "use the same color for everything that players can interact with",
+    "players misread my puzzle rooms because looks and function do not match",
+    "how do I know at once which walls work in Portal",
+    "red means danger in one room and health in the next, testers are confused",
+    "in mario every block with a question mark gives something, wherever you are",
+    "i noticed that round blue things always open and square gray ones never do",
+    "same colors shapes same meaning everywhere",
+    "traffic signs work in every town, round forbids, pointed warns, i need that too"
+  ],
+  "examples": [
+    {
+      "work": "Mirror's Edge",
+      "kind": "game",
+      "year": 2008,
+      "how": "Red repeatedly marks objects that are useful for running and climbing."
+    },
+    {
+      "work": "Portal",
+      "kind": "game",
+      "year": 2007,
+      "how": "Pale panels usually accept portals, while dark metal does not."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/blog/level-design-basics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dev.to",
+      "url": "https://dev.to/nickkeepkind/the-design-of-trust-or-how-a-game-designer-manipulates--mnp",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

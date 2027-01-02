@@ -1,0 +1,50 @@
+{
+  "term": "Mipmap",
+  "aka": [],
+  "meaning": "A picture for a 3D surface is stored together with ever smaller, already smoothed copies of itself, so distant surfaces use a small copy and do not flicker.",
+  "definition": "Precomputed chain of successively half-resolution texture copies, sampled according to screen footprint.",
+  "phrases": [
+    "distant floor tiles sparkle and crawl when the camera moves",
+    "store half-size, quarter-size and smaller versions of a picture for far surfaces",
+    "brick road turns into a noisy pattern near the horizon in my game",
+    "textures look fine up close but turn into buzzing static further down the street",
+    "minecraft video settings has a slider that calms the noisy blocks far away",
+    "one image file and inside it there is a row of tinier and tinier copies",
+    "shrinking texture copies for distance",
+    "russian nesting dolls, but with the same wallpaper picture getting smaller each time"
+  ],
+  "examples": [
+    {
+      "work": "Quake",
+      "kind": "game",
+      "year": 1996,
+      "how": "Wall and floor textures are stored in several sizes for distance."
+    },
+    {
+      "work": "Pyramidal Parametrics",
+      "kind": "paper",
+      "year": 1983,
+      "how": "Lance Williams introduces the technique and its name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CanvasItem - Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_canvasitem.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d9/texture-filtering-with-mipmaps",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mipmap",
+      "url": "https://en.wikipedia.org/wiki/Mipmap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

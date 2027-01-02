@@ -1,0 +1,38 @@
+{
+  "term": "Partial prerendering",
+  "aka": ["PPR"],
+  "meaning": "One page is mostly prepared in advance and sent instantly, with gaps for personal or fresh parts that the server fills in during the same visit.",
+  "definition": "Rendering that prerenders a static shell and streams dynamic content into it per request.",
+  "phrases": [
+    "whole page became slow because of one personal greeting",
+    "send the fixed part instantly and fill the cart in afterward",
+    "Next.js feature that mixes ready-made and live content on one page",
+    "product page never changes except stock and cart, don't make all of it wait for the server",
+    "vercel's demo shop where the frame is instant and recommendations drop in, all in one request",
+    "photo and text come from a stored copy, my basket number is made fresh, in the same answer",
+    "static and dynamic in one page request",
+    "form letter printed beforehand, with blanks the clerk fills in by hand while you wait"
+  ],
+  "examples": [
+    {
+      "work": "Next.js",
+      "kind": "software",
+      "year": null,
+      "how": "The framework that introduced it under this name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Partial prerendering, Vercel",
+      "url": "https://vercel.com/blog/partial-prerendering-with-next-js-creating-a-new-default-rendering-model",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache Components, Next.js",
+      "url": "https://nextjs.org/docs/app/getting-started/cache-components",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

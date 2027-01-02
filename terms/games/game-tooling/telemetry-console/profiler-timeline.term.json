@@ -1,0 +1,56 @@
+{
+  "term": "Profiler timeline",
+  "aka": ["timeline view", "profiler timeline view"],
+  "meaning": "I want to see one frame of my game as colored bars from left to right, showing which task ran when, for how long, and alongside what.",
+  "definition": "Profiler view plotting each thread's timed samples as bars along a time axis.",
+  "phrases": [
+    "see which task takes the longest inside one frame",
+    "colored bars showing what each processor thread did and when",
+    "game hitches now and then, which function is waiting for what",
+    "eight cores and the game is still slow, are seven of them just waiting",
+    "the colored stripes per thread in chrome's performance tab, but for my game",
+    "rows of colored blocks, one row per core, with big empty gaps",
+    "tasks as bars per core",
+    "a building site plan with bars for each crew, but for a sixtieth of a second"
+  ],
+  "examples": [
+    {
+      "work": "Chrome DevTools",
+      "kind": "software",
+      "year": null,
+      "how": "The Performance panel shows a page's recorded work over time."
+    },
+    {
+      "work": "Tracy Profiler",
+      "kind": "software",
+      "year": null,
+      "how": "Shows zones of code as nested bars along a time axis."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "The Profiler can show each thread's work along a time axis."
+    },
+    {
+      "work": "Unreal Insights",
+      "kind": "software",
+      "year": null,
+      "how": "Shows recorded work of processor threads and graphics card over time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CPU Usage Profiler module, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/ProfilerCPU.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Best practices for profiling game performance, Unity",
+      "url": "https://unity.com/how-to/best-practices-for-profiling-game-performance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

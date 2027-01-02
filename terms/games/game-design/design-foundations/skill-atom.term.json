@@ -1,0 +1,44 @@
+{
+  "term": "Skill atom",
+  "aka": [],
+  "meaning": "The smallest piece of learning in a game: you try one thing, see what the game does in return, and understand it a little better.",
+  "definition": "Daniel Cook's smallest unit of player learning: action, simulation, feedback and mental model update.",
+  "phrases": [
+    "how players learn a single thing like jumping by trying it",
+    "break a game down into the smallest things a player learns",
+    "pressing a button, seeing Mario jump, and understanding why",
+    "newcomers do not get my jump, i want to put that one moment under a microscope",
+    "lost garden article, chemistry of game design, what was the tiny unit called",
+    "i bumped the block from below, a coin came out, ah, so that is what it does",
+    "smallest unit of game learning",
+    "chemist here: if learning a game were matter, what is its tiniest indivisible bit"
+  ],
+  "examples": [
+    {
+      "work": "The Chemistry of Game Design",
+      "kind": "paper",
+      "year": 2007,
+      "how": "Daniel Cook's essay introduces the concept and its diagrams."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dl.digra.org",
+      "url": "https://dl.digra.org/index.php/dl/article/download/593/593",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Chemistry of Game Design (Game Developer)",
+      "url": "https://www.gamedeveloper.com/design/the-chemistry-of-game-design",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Loops and Arcs",
+      "url": "https://lostgarden.com/2012/04/30/loops-and-arcs/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

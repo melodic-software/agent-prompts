@@ -1,0 +1,44 @@
+{
+  "term": "Attack surface",
+  "aka": [],
+  "meaning": "All the places where an outsider could try to get into a system, counted together: every open door, form, connection, account and forgotten old page.",
+  "definition": "Set of all points where an attacker can enter, affect or extract data from a system.",
+  "phrases": [
+    "how many ways into our system could an intruder try",
+    "get an overview of everything that outsiders can reach",
+    "old test page still online that nobody remembered",
+    "boss wants to know what a hacker sees of us from outside",
+    "home alone, kevin thinks of every way the burglars could come in",
+    "i wrote down every login page, open port and wifi and the list got very long",
+    "all entry points for hackers",
+    "house with doors, windows, cat flap and chimney, what do computer people call all that together"
+  ],
+  "examples": [
+    {
+      "work": "Measuring Relative Attack Surfaces",
+      "kind": "paper",
+      "year": 2003,
+      "how": "Proposes comparing systems by how much they expose."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Attack surface, NIST glossary",
+      "url": "https://csrc.nist.gov/glossary/term/attack_surface",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Attack surface reduction, Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Attack surface, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Attack_surface",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

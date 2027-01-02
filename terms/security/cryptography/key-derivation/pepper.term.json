@@ -1,0 +1,31 @@
+{
+  "term": "Pepper",
+  "aka": ["Password pepper", "Secret salt"],
+  "meaning": "One extra hidden ingredient mixed into every stored login before scrambling, kept away from the database so that a stolen copy alone cannot be guessed.",
+  "definition": "Secret value added during password hashing, shared across passwords and stored apart from the database.",
+  "phrases": [
+    "one shared hidden value added to all logins, stored outside the database",
+    "leaked user table should be useless without a second secret",
+    "where do I keep the server-wide secret for hashing logins",
+    "database got copied but the app server didn't, could something kept there protect the logins",
+    "like coca-cola's secret ingredient, the same in every bottle and locked away elsewhere",
+    "config has one long random text that gets added to every login before saving",
+    "global secret added before hashing logins",
+    "cook puts the same hidden spice in every dish and never writes it in the recipe"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pepper (cryptography), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pepper_(cryptography)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Password Storage Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Safetensors",
+  "aka": [],
+  "meaning": "A file type for sharing trained AI models that holds only the numbers and a short description, so opening one cannot start a hidden program.",
+  "definition": "Serialization format for tensors, such as model weights, that executes no code on loading.",
+  "phrases": [
+    "which AI model download is harmless to open",
+    "share my trained model so nobody has to fear hidden code",
+    "two download versions on an image model page, one marked as safer",
+    "our it department only allows model weights that can't carry a virus",
+    "on civitai everyone says never take the ckpt, take the other one",
+    "two files with the same name, one ends in .bin, which one is harmless",
+    "harmless format for ai weights",
+    "lunchbox that only food fits in, so nobody hides a firecracker in the robot's lunch"
+  ],
+  "examples": [
+    {
+      "work": "Hugging Face Hub",
+      "kind": "website",
+      "year": null,
+      "how": "Many shared models offer their weights in this format"
+    },
+    {
+      "work": "Stable Diffusion web UI",
+      "kind": "software",
+      "year": null,
+      "how": "Loads image models that are shared in this format"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Safetensors documentation",
+      "url": "https://huggingface.co/docs/safetensors/index",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.nvidia.com",
+      "url": "https://docs.nvidia.com/nemo/automodel/nightly/whats-new/release-notes.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stable Diffusion web UI: Features",
+      "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

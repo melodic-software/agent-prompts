@@ -1,0 +1,44 @@
+{
+  "term": "HSTS",
+  "aka": ["HTTP Strict Transport Security"],
+  "meaning": "After one safe visit, the browser remembers to use only the encrypted connection to that website, even if I type or click the old unencrypted address.",
+  "definition": "HTTP response header telling browsers to use only HTTPS with a site for a set period.",
+  "phrases": [
+    "browser changes the address to the encrypted one before contacting the site",
+    "stop a cafe network from downgrading visitors to the unencrypted version",
+    "cannot click past the certificate warning on this website",
+    "how do i make returning visitors never use plain http again, not even for one click",
+    "chrome shows a 307 internal redirect to https before it even asks my server",
+    "i switched my site back to http and my own browser refuses to open it",
+    "browser remembers always use https",
+    "a friend who, after one visit, always takes the guarded road to my house"
+  ],
+  "examples": [
+    {
+      "work": "RFC 6797",
+      "kind": "standard",
+      "year": 2012,
+      "how": "Defines the rule and how browsers must follow it"
+    },
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Ships with a list of sites it contacts only encrypted"
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 6797: HTTP Strict Transport Security",
+      "url": "https://www.rfc-editor.org/rfc/rfc6797",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Strict Transport Security, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

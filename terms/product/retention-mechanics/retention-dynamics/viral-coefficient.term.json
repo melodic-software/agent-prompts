@@ -1,0 +1,38 @@
+{
+  "term": "Viral coefficient",
+  "aka": ["K-factor", "viral K-factor"],
+  "meaning": "How many new users each existing user brings in on average by inviting others; above one, the crowd keeps growing by itself.",
+  "definition": "Average number of new users each existing user brings in through invitations or sharing.",
+  "phrases": [
+    "how many friends does each of our users bring along",
+    "does our app grow by itself through invitations",
+    "every person who joined invited two more",
+    "ads are too expensive, i want to know if users pull in enough others",
+    "hotmail line at the bottom of every mail, how many joined per sender",
+    "ten people sent links, twelve new ones came, so 1.2",
+    "new people per existing member",
+    "nurses count how many others one sick person infects, is there that for apps"
+  ],
+  "examples": [
+    {
+      "work": "The Lean Startup",
+      "kind": "book",
+      "year": 2011,
+      "how": "Uses it to explain the viral engine of growth."
+    }
+  ],
+  "sources": [
+    {
+      "title": "K-factor (marketing) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/K-factor_(marketing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lessons Learned - Viral Marketing - For Entrepreneurs",
+      "url": "https://www.forentrepreneurs.com/lessons-learnt-viral-marketing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

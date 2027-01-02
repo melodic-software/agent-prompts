@@ -1,0 +1,44 @@
+{
+  "term": "Stacked diffs",
+  "aka": ["Stacked pull requests", "Stacked PRs", "Stacked changes", "Stacked changesets"],
+  "meaning": "A big piece of coding work split into a chain of small proposals, each built on the one before, so you can go on while colleagues check the first.",
+  "definition": "Chain of small dependent changes, each reviewed separately on top of the one below.",
+  "phrases": [
+    "continue coding while my first change still waits for approval",
+    "split a big feature into small parts that build on each other",
+    "my second GitHub change needs the first, which is not in yet",
+    "part two needs part one, which is still waiting, and i won't sit idle",
+    "graphite is a tool for piling one github change on top of another",
+    "i make a branch from my branch from my branch, each gets its own approval",
+    "chain of dependent small changes",
+    "like pancakes, each code change lies on the one below and the bottom goes first"
+  ],
+  "examples": [
+    {
+      "work": "Graphite",
+      "kind": "software",
+      "year": null,
+      "how": "Creates and updates chains of dependent pull requests on GitHub."
+    },
+    {
+      "work": "Phabricator",
+      "kind": "software",
+      "year": null,
+      "how": "Lets a code revision depend on another revision that is still in review."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stacked Diffs",
+      "url": "https://newsletter.pragmaticengineer.com/p/stacked-diffs",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stacked Diffs Versus Pull Requests",
+      "url": "https://jg.gg/2018/09/29/stacked-diffs-versus-pull-requests/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

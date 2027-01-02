@@ -1,0 +1,38 @@
+{
+  "term": "Systematic error",
+  "aka": ["systematic measurement error"],
+  "meaning": "Every measurement is off in the same direction by about the same amount, like a scale that always shows one kilo too much. Repeating and averaging does not help.",
+  "definition": "Measurement error component that stays constant or varies predictably across replicate measurements.",
+  "phrases": [
+    "results agree with each other but are all too high",
+    "averaging more runs does not fix my wrong number",
+    "kitchen scale shows 20 grams with nothing on it",
+    "all my lengths come out three millimeters short because the ruler's end is worn off",
+    "hubble's mirror was polished very neatly to the wrong shape because the tester was off",
+    "car thermometer is always four degrees above the one at home",
+    "always off by same amount",
+    "my clock is five minutes fast, looking at it twice doesn't help"
+  ],
+  "examples": [
+    {
+      "work": "An Introduction to Error Analysis",
+      "kind": "book",
+      "year": 1982,
+      "how": "John Taylor's textbook separates it from the random kind."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 7679: A One-Way Delay Metric for IP Performance Metrics (IPPM)",
+      "url": "https://www.rfc-editor.org/rfc/rfc7679",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Observational error",
+      "url": "https://en.wikipedia.org/wiki/Observational_error",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

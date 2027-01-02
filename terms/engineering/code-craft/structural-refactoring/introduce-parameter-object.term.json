@@ -1,0 +1,38 @@
+{
+  "term": "Introduce parameter object",
+  "aka": [],
+  "meaning": "The same few values always travel together from call to call, such as start and end date; you bundle them into one thing and pass that.",
+  "definition": "Refactoring that replaces a recurring group of parameters with a parameter object.",
+  "phrases": [
+    "start date and end date are passed together everywhere",
+    "shorten a call that takes seven values",
+    "bundle minimum and maximum temperature into one thing to hand over",
+    "i want to refactor from, to out of twelve signatures into a DateRange",
+    "fowler's catalog step where amountInvoiced(start, end) gets a range",
+    "i put the two numbers in a small class and changed all the calls",
+    "refactor repeated arguments into class",
+    "put the loose screws in one bag before you hand them over"
+  ],
+  "examples": [
+    {
+      "work": "Refactoring",
+      "kind": "book",
+      "year": 1999,
+      "how": "Describes it with a pair of dates as a range."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Introduce Parameter Object (Refactoring catalog)",
+      "url": "https://refactoring.com/catalog/introduceParameterObject.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduce Parameter Object - Refactoring.Guru",
+      "url": "https://refactoring.guru/introduce-parameter-object",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

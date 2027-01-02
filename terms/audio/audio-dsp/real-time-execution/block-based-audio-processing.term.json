@@ -1,0 +1,50 @@
+{
+  "term": "block-based audio processing",
+  "aka": ["block processing"],
+  "meaning": "Instead of working out each tiny sound value separately, the program always calculates a fixed bundle, say 64 or 128 at once, which is much faster.",
+  "definition": "Processing of samples in fixed-size blocks rather than one sample at a time.",
+  "phrases": [
+    "why does my synth code get 128 samples at a time",
+    "speed up sound code by not calling a function for every sample",
+    "knob changes only take effect every 64 samples",
+    "my synth melts the cpu because i work out values one at a time",
+    "pure data always handles 64 at a time, why not one",
+    "i get a little array, loop over it, hand it back, and the next one comes",
+    "sound samples in bundles",
+    "baking one cookie at a time is silly, do a whole tray of sound"
+  ],
+  "examples": [
+    {
+      "work": "Web Audio API",
+      "kind": "standard",
+      "year": 2021,
+      "how": "Renders sound in fixed groups of samples."
+    },
+    {
+      "work": "JUCE",
+      "kind": "software",
+      "year": null,
+      "how": "Plugins built with it receive their audio as blocks."
+    },
+    {
+      "work": "Pure Data",
+      "kind": "software",
+      "year": null,
+      "how": "Visual audio language that computes its signals in blocks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dsp architecture",
+      "url": "https://bangcorrupt.github.io/freetribe-docs/dsp-architecture",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Fractal noise",
+  "aka": ["Fractal Brownian motion", "fBm", "FBM noise"],
+  "meaning": "Stack several layers of the same smooth random pattern, each layer finer and weaker, so hills get broad shapes and small bumps, or clouds get wispy edges.",
+  "definition": "Noise formed by summing noise octaves of rising frequency and falling amplitude.",
+  "phrases": [
+    "my generated hills are too smooth, how do I add small bumps",
+    "make a random cloudy texture with both big and small detail",
+    "the smoky gray cloud effect used for fog in video editing",
+    "one smooth layer is boring, i want big mountains with little rocks on them",
+    "photoshop filter that fills the page with soft gray clouds",
+    "big blotches with smaller blotches in them and even smaller ones in those",
+    "add several scales of random pattern",
+    "like an orchestra, deep tones make the hills and high tones the pebbles"
+  ],
+  "examples": [
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "Hills and mountains come from several layers of noise added together."
+    },
+    {
+      "work": "Adobe After Effects",
+      "kind": "software",
+      "year": null,
+      "how": "Has an effect of this name for clouds, smoke and fog."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Perlin noise - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Perlin_noise",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Book of Shaders: Fractal Brownian Motion",
+      "url": "https://thebookofshaders.com/13/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

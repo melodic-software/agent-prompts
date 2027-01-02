@@ -1,0 +1,38 @@
+{
+  "term": "Parallel run",
+  "aka": ["parallel running"],
+  "meaning": "For a while, old and new systems both do the same real work, and we compare their results before we trust the new one alone.",
+  "definition": "Changeover strategy running old and new systems simultaneously and comparing their results before retiring the old.",
+  "phrases": [
+    "new payroll gives other amounts than the old one, compare both for months",
+    "keep the old system going beside the new one until we trust it",
+    "both accounting programs are filled in every day until results match",
+    "scared to throw away the old billing program before i know the new one counts right",
+    "github ran old and new merge code side by side and compared the answers",
+    "i type every invoice twice, once in the old program and once in the new",
+    "old and new together, compare results",
+    "two cooks make the same soup every day until the new one's tastes right"
+  ],
+  "examples": [
+    {
+      "work": "GitHub Scientist",
+      "kind": "software",
+      "year": null,
+      "how": "Runs old and new code together and reports where results differ."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Parallel running",
+      "url": "https://en.wikipedia.org/wiki/Parallel_running",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Martin Fowler: Dark Launching",
+      "url": "https://martinfowler.com/bliki/DarkLaunching.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Salt",
+  "aka": ["Password salt", "Cryptographic salt"],
+  "meaning": "Two people choose the same login phrase, yet the stored scrambled versions differ, because something random and personal was mixed into each.",
+  "definition": "Non-secret random value, unique per password, added before hashing to defeat precomputed tables.",
+  "phrases": [
+    "same login phrase gives different stored hashes for two users",
+    "stop thieves from using ready-made tables on my user database",
+    "what is the random text stored next to each hashed login",
+    "if two staff members pick the same login, the admin can see it in the table",
+    "linkedin's leaked logins from 2012 were cracked in days, what did they forget to mix in",
+    "there are 22 random looking characters in the middle of each stored login",
+    "random value per user before hashing",
+    "every cookie gets its own random sprinkles, so no two look alike even from the same dough"
+  ],
+  "examples": [
+    {
+      "work": "LinkedIn data breach",
+      "kind": "event",
+      "year": 2012,
+      "how": "Leaked hashes lacked it, so many passwords were cracked quickly."
+    },
+    {
+      "work": "bcrypt",
+      "kind": "software",
+      "year": null,
+      "how": "Creates it automatically and stores it within the hash text."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Salt (cryptography), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Salt_(cryptography)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Password Storage Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Clickjacking",
+  "aka": ["UI redressing", "UI redress attack"],
+  "meaning": "You think you press a harmless button, but an invisible page lies on top, and your press actually confirms something on another site where you are signed in.",
+  "definition": "Attack that overlays an invisible framed site on a decoy page to hijack the victim's clicks.",
+  "phrases": [
+    "clicked a play button and it liked a page I never saw",
+    "keep other sites from hiding our page under fake buttons",
+    "prize page where the button secretly pressed something on another site",
+    "how do i forbid others to put my site in a frame and trick my users",
+    "twitter don't click link in 2009, everyone posted it without wanting to",
+    "i closed an ad and suddenly my webcam was on",
+    "transparent frame over fake button",
+    "i signed a birthday card, but below lay a contract and carbon paper"
+  ],
+  "examples": [
+    {
+      "work": "RFC 7034: HTTP Header Field X-Frame-Options",
+      "kind": "standard",
+      "year": 2013,
+      "how": "Documents a header that lets sites refuse to be framed."
+    },
+    {
+      "work": "Busting Frame Busting",
+      "kind": "paper",
+      "year": 2010,
+      "how": "Studies how websites tried to prevent it with scripts, and failed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clickjacking, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Clickjacking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Clickjacking, OWASP",
+      "url": "https://owasp.org/www-community/attacks/Clickjacking",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

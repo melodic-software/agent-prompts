@@ -1,0 +1,38 @@
+{
+  "term": "Gradient plot",
+  "aka": [],
+  "meaning": "Instead of a hard line with end caps, an estimate is drawn as a colored strip that fades out where the true value becomes less likely.",
+  "definition": "Uncertainty plot mapping probability density or confidence to the opacity of an interval strip.",
+  "phrases": [
+    "bar that fades out at the ends to show we are not sure",
+    "show doubt around an average without hard end lines",
+    "poll graph where each result is a blurry strip",
+    "people read my end caps as sharp limits, but the chance just slowly gets smaller",
+    "science talk where the average was a dark stripe that melted into white up and down",
+    "the bar looks smeared at both ends, darkest in the middle",
+    "blurry bar for unsure value",
+    "breath on a mirror, strong in the middle and gone at the rim, for guessed numbers"
+  ],
+  "examples": [
+    {
+      "work": "Error Bars Considered Harmful",
+      "kind": "paper",
+      "year": 2014,
+      "how": "Tests fading strips and violin shapes as replacements for bars with error bars."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ggdist: Slab + interval stats and geoms",
+      "url": "https://mjskay.github.io/ggdist/articles/slabinterval.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hypothetical Outcome Plots Outperform Error Bars and Violin Plots",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0142444",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

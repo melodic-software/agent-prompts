@@ -1,0 +1,44 @@
+{
+  "term": "Variable bitrate",
+  "aka": ["VBR"],
+  "meaning": "The file spends more data per second on busy scenes and less on calm ones, so quality stays even while the amount of data goes up and down.",
+  "definition": "Rate control that varies bitrate with content complexity.",
+  "phrases": [
+    "data per second of my video jumps up in action scenes",
+    "save space in quiet scenes but keep explosions sharp",
+    "why two films of equal length have different sizes on DVD",
+    "calm interviews come out as big as action clips, let the file spend data where needed",
+    "mp3 files whose kbps number keeps jumping while winamp plays them",
+    "the data counter goes up when things explode and down when they talk",
+    "data rate changes with scene difficulty",
+    "pack a big lunch for hiking days and a small one for couch days"
+  ],
+  "examples": [
+    {
+      "work": "DVD-Video",
+      "kind": "standard",
+      "year": 1996,
+      "how": "Allows the video data rate to rise and fall with the scene."
+    },
+    {
+      "work": "HandBrake",
+      "kind": "software",
+      "year": null,
+      "how": "Its quality setting lets the data rate follow the content."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg Codecs Documentation",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Variable bitrate - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Variable_bitrate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

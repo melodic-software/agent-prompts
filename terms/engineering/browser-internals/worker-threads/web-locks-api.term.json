@@ -1,0 +1,37 @@
+{
+  "term": "Web Locks API",
+  "aka": ["Web Locks"],
+  "meaning": "Several open tabs of the same site must take turns: only one may do a certain job at a time, and the others wait until it finishes.",
+  "definition": "API for acquiring named locks that coordinate resource use across same-origin tabs and workers.",
+  "phrases": [
+    "two tabs of my app sync at once and overwrite each other",
+    "let only one open tab do the background refresh",
+    "make browser tabs wait their turn before saving",
+    "three windows renew the login simultaneously and the user gets thrown out",
+    "supabase login hangs because another tab is still holding on to something",
+    "i have my app open twice and the upload runs twice",
+    "only one browser tab may proceed",
+    "one toilet key for the whole cafe: who has it goes in, for open tabs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Web Locks API (W3C)",
+      "url": "https://www.w3.org/TR/web-locks/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ASP.NET Core SignalR JavaScript client, Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/signalr/javascript-client",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Locks API, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Locks_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

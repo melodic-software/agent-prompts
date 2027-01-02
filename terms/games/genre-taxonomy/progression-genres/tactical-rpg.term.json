@@ -1,0 +1,51 @@
+{
+  "term": "Tactical RPG",
+  "aka": ["strategy RPG", "SRPG", "tactical role-playing game", "tactics RPG", "TRPG"],
+  "meaning": "You move a small group of heroes one by one across a battlefield of squares, and between fights they grow stronger, learn jobs and get better gear.",
+  "definition": "Role-playing game with tactical, usually turn-based, grid combat where positioning matters.",
+  "phrases": [
+    "chess-like battles, but my fighters gain levels and have a story",
+    "I want to raise a band of heroes and place them on a grid",
+    "what kind of game is Fire Emblem",
+    "i like chess, but my pawns should have names and learn things",
+    "final fantasy tactics, where my squire becomes a knight and i place him on tiles",
+    "i walk my archer three squares, she attacks and gets experience",
+    "grid battles heroes level up classes",
+    "board game with toy soldiers who get better after every fight and remember it"
+  ],
+  "examples": [
+    {
+      "work": "Triangle Strategy",
+      "kind": "game",
+      "year": 2022,
+      "how": "Story choices alternate with grid battles over high and low ground."
+    },
+    {
+      "work": "Fire Emblem: Three Houses",
+      "kind": "game",
+      "year": 2019,
+      "how": "You teach students, then lead them in grid battles."
+    },
+    {
+      "work": "Final Fantasy Tactics",
+      "kind": "game",
+      "year": 1997,
+      "how": "Characters change jobs and fight on small, hilly grid maps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "store.steampowered.com",
+      "url": "https://store.steampowered.com/app/4083460/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tactical role-playing game - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tactical_role-playing_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

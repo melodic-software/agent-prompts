@@ -1,0 +1,44 @@
+{
+  "term": "Letterpress",
+  "aka": [],
+  "meaning": "Cards or pages where raised metal or wooden letters were inked and pushed into thick paper, so you can feel a slight dent in every letter.",
+  "definition": "Relief printing from inked type or plates pressed into paper, often leaving an impression.",
+  "phrases": [
+    "Wedding invitation with letters pressed into thick, soft paper",
+    "I want text that looks stamped into the card with ink",
+    "How did Gutenberg print his Bible?",
+    "want business cards where you can feel the inked name with your thumb",
+    "wanted posters in westerns with their fat wooden characters",
+    "set small lead letters in a row, roll ink on them, pull the handle",
+    "dented ink card thick cotton paper",
+    "like a cookie stamp, but it leaves black words on a card"
+  ],
+  "examples": [
+    {
+      "work": "The Kelmscott Chaucer",
+      "kind": "book",
+      "year": 1896,
+      "how": "William Morris's ornate book was printed on a hand press."
+    },
+    {
+      "work": "Gutenberg Bible",
+      "kind": "book",
+      "year": 1455,
+      "how": "Its text was printed from movable metal letters."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Requirements for Japanese Text Layout",
+      "url": "https://www.w3.org/TR/jlreq/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Letterpress printing - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Letterpress_printing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

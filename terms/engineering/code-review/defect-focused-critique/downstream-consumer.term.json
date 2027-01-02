@@ -1,0 +1,31 @@
+{
+  "term": "Downstream consumer",
+  "aka": ["Downstream dependent"],
+  "meaning": "Another program or team that takes what yours produces, and so breaks or must adapt when you change it.",
+  "definition": "Program, team or data job that depends on an upstream component's output or interface.",
+  "phrases": [
+    "who will break if I change the output of this service",
+    "find everyone who relies on our data before we rename a column",
+    "our nightly report failed because another team changed their export",
+    "changed our file format and people we never heard of are complaining",
+    "like the towns further along the river when the factory up there changes something, for data",
+    "arrow goes from our box to theirs, they take what we put out",
+    "who uses what we produce",
+    "baker suffers when the miller grinds coarser, what do you call the baker in software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Choreography pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/choreography",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/html/2603.12614",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

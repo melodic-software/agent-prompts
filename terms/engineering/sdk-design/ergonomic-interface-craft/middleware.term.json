@@ -1,0 +1,50 @@
+{
+  "term": "Middleware",
+  "aka": ["HTTP middleware"],
+  "meaning": "Every web request passes through a row of small functions, such as logging, login check and error handling, before it reaches the code that answers it; each passes it on.",
+  "definition": "Function in a request pipeline that acts, passes the request on or short-circuits it.",
+  "phrases": [
+    "check the login before any page handler of my web server runs",
+    "stack small reusable steps around every request to my server",
+    "what are the app.use functions with next in Express",
+    "i want one place on the server that counts visits and blocks strangers before my pages run",
+    "django settings have an ordered list with session, csrf and authentication classes",
+    "i forgot to call next and the browser just keeps loading",
+    "server request passes chain of functions",
+    "airport line, passport, bags, gate, but for web requests arriving at my server"
+  ],
+  "examples": [
+    {
+      "work": "ASP.NET Core",
+      "kind": "software",
+      "year": null,
+      "how": "Requests flow through a configured pipeline of components"
+    },
+    {
+      "work": "Django",
+      "kind": "software",
+      "year": null,
+      "how": "Hooks process requests and responses for the whole site"
+    },
+    {
+      "work": "Express",
+      "kind": "software",
+      "year": null,
+      "how": "Functions run in order on each request and call the next"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Using middleware, Express",
+      "url": "https://expressjs.com/en/guide/using-middleware.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ASP.NET Core Middleware, Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/middleware/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

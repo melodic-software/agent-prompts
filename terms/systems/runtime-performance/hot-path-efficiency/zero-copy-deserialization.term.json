@@ -1,0 +1,50 @@
+{
+  "term": "Zero-copy deserialization",
+  "aka": [],
+  "meaning": "Using a received message or loaded file directly as finished data, by pointing into its original bytes, instead of unpacking it into new objects first.",
+  "definition": "Deserialization that reads data in place from the source buffer instead of copying into new objects.",
+  "phrases": [
+    "use data straight from the file without unpacking it first",
+    "loading a big saved file takes ages because everything gets rebuilt",
+    "read one field of a huge message without decoding all of it",
+    "2 gb level file takes half a minute to turn into objects, skip that",
+    "flatbuffers or cap'n proto, you read the message right where it lies",
+    "i map the file and point my struct at the bytes, no decoding step",
+    "use raw bytes as objects directly",
+    "furniture that arrives already built, no assembling, but for data files"
+  ],
+  "examples": [
+    {
+      "work": "Cap'n Proto",
+      "kind": "software",
+      "year": null,
+      "how": "Uses the same layout in memory as in the message."
+    },
+    {
+      "work": "FlatBuffers",
+      "kind": "software",
+      "year": null,
+      "how": "Format whose fields can be read without unpacking the message."
+    },
+    {
+      "work": "rkyv",
+      "kind": "software",
+      "year": null,
+      "how": "Rust library that reads stored data in place."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Zero-copy deserialization, rkyv",
+      "url": "https://rkyv.org/zero-copy-deserialization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deserializer lifetimes, Serde",
+      "url": "https://serde.rs/lifetimes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

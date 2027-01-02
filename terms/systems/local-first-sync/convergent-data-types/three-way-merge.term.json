@@ -1,0 +1,44 @@
+{
+  "term": "Three-way merge",
+  "aka": ["3-way merge"],
+  "meaning": "Combining two changed versions of a file by comparing both with the original they started from, to see who changed what.",
+  "definition": "Merge of two versions using their common ancestor to determine which side changed what.",
+  "phrases": [
+    "combine two edited versions using the original both started from",
+    "tool should know which side changed a line",
+    "Git joined our two branches and only complained about one line",
+    "i have my file, her file and the old one, how to get one good file",
+    "kdiff3 shows base, mine and theirs next to each other",
+    "i see three columns: the old text, my text and the other person's text",
+    "base, mine, theirs, one result",
+    "two students corrected my essay, i lay the untouched page beside both to join them"
+  ],
+  "examples": [
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Combines branches by comparing both with their common ancestor."
+    },
+    {
+      "work": "KDiff3",
+      "kind": "software",
+      "year": null,
+      "how": "Shows the original and both versions side by side."
+    }
+  ],
+  "sources": [
+    {
+      "title": "git-merge Documentation",
+      "url": "https://git-scm.com/docs/git-merge",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Merge (version control)",
+      "url": "https://en.wikipedia.org/wiki/Merge_(version_control)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

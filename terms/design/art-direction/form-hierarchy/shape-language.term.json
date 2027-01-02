@@ -1,0 +1,44 @@
+{
+  "term": "Shape language",
+  "aka": [],
+  "meaning": "Building figures and places from simple basic forms that suggest a character: round for friendly, square for solid, pointed for dangerous.",
+  "definition": "Consistent use of basic shapes, such as circles, squares and triangles, to convey character.",
+  "phrases": [
+    "why are cartoon villains all spikes and the nice ones all round",
+    "my characters all feel the same, how do I show personality by outline",
+    "old man drawn as a box, the boy next to him as an egg",
+    "testers think my villain is cuddly, what must change in his outline",
+    "in inside out joy is a star, sadness a teardrop and anger a brick",
+    "i start the nice bear with circles and the wolf with triangles",
+    "circle square triangle personality characters",
+    "carpenter: why do pointed chairs look mean and round ones kind"
+  ],
+  "examples": [
+    {
+      "work": "Inside Out",
+      "kind": "film",
+      "year": 2015,
+      "how": "Each emotion is built on its own simple form, such as a teardrop."
+    },
+    {
+      "work": "Up",
+      "kind": "film",
+      "year": 2009,
+      "how": "The stubborn old man is square, the cheerful boy is round."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/blog/game-art-styles-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dev.epicgames.com",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/designer-01-project-setup-and-level-blockout-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

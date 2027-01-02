@@ -1,0 +1,38 @@
+{
+  "term": "ARIA state",
+  "aka": [],
+  "meaning": "A note in a page's code that changes as you use it and tells reading-aloud software whether something is open, checked, pressed or selected.",
+  "definition": "ARIA attribute expressing an element's current condition, which changes with user interaction.",
+  "phrases": [
+    "screen reader does not say whether the menu is open or closed",
+    "I want blind users to hear that the box is now checked",
+    "code for telling screen readers a button is currently pressed",
+    "the blind tester cannot tell whether the filter is switched on",
+    "voiceover says \"on\" after wi-fi, how does my own web switch do that",
+    "i open the folder and the voice changes from collapsed to expanded",
+    "open closed checked spoken in code",
+    "fingers feel whether a light switch is up, how do blind people know online"
+  ],
+  "examples": [
+    {
+      "work": "WAI-ARIA 1.0",
+      "kind": "standard",
+      "year": 2014,
+      "how": "Defines the states and the roles that may use them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Core Accessibility API Mappings 1.2",
+      "url": "https://www.w3.org/TR/core-aam-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ARIA states and properties (attributes)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

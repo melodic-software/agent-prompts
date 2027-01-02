@@ -1,0 +1,44 @@
+{
+  "term": "VMAF",
+  "aka": ["Video Multimethod Assessment Fusion"],
+  "meaning": "A score from 0 to 100 for how good a compressed film looks beside its original, trained on real viewers’ ratings.",
+  "definition": "Netflix-led open-source full-reference video quality metric fusing several measures by machine learning.",
+  "phrases": [
+    "score of 93 out of 100 for my compressed film, is that good",
+    "check whether viewers would notice the loss in the smaller file",
+    "the picture score that Netflix developed and gave away for free",
+    "how small can i make the file before the netflix grade falls under 90",
+    "the trained score on netflix's github for comparing a clip with its source",
+    "ffmpeg printed 95.3 out of a hundred after comparing my two files",
+    "netflix 0 to 100 picture score",
+    "school grade for squashed movies, made by the red n people"
+  ],
+  "examples": [
+    {
+      "work": "FFmpeg",
+      "kind": "software",
+      "year": null,
+      "how": "A filter can calculate this score for a compressed video."
+    },
+    {
+      "work": "Netflix",
+      "kind": "website",
+      "year": null,
+      "how": "Uses the score to choose how its films are compressed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Video Multimethod Assessment Fusion - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Video_Multimethod_Assessment_Fusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "VMAF on GitHub",
+      "url": "https://github.com/Netflix/vmaf",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

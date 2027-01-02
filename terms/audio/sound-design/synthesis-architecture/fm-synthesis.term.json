@@ -1,0 +1,50 @@
+{
+  "term": "FM synthesis",
+  "aka": ["frequency modulation synthesis", "FM"],
+  "meaning": "One tone wobbles another so fast that we no longer hear a wobble but a new, glassy or metallic color, like bells and electric pianos.",
+  "definition": "Sound synthesis in which a modulator oscillator varies a carrier's frequency at audio rate, creating sidebands.",
+  "phrases": [
+    "glassy electric piano sound in eighties ballads",
+    "how to make bell and metal sounds from two simple tones",
+    "why does old Sega console music sound so metallic",
+    "i want that cold shiny eighties keyboard and my warm old one can't do it",
+    "the yamaha dx7 that everyone used in the eighties, how does it make its bells",
+    "i make one tone shake another faster and faster and suddenly it's a gong",
+    "one tone shaking another, metallic result",
+    "if my singing trembled a thousand times faster, would it turn into a new sound"
+  ],
+  "examples": [
+    {
+      "work": "Streets of Rage 2",
+      "kind": "game",
+      "year": 1992,
+      "how": "Its club-style music plays on the console's built-in chip of this type."
+    },
+    {
+      "work": "Stria",
+      "kind": "music",
+      "year": 1977,
+      "how": "John Chowning's composition is built entirely from this kind of sound."
+    },
+    {
+      "work": "Yamaha DX7",
+      "kind": "device",
+      "year": null,
+      "how": "The eighties keyboard that made this sound common in pop."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Frequency modulation synthesis",
+      "url": "https://en.wikipedia.org/wiki/Frequency_modulation_synthesis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mega Drive / Genesis Architecture",
+      "url": "https://www.copetti.org/writings/consoles/mega-drive-genesis/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Anomaly detection",
+  "aka": ["Outlier detection"],
+  "meaning": "I want the computer to point out the few records that look strange compared with all the others, such as an odd card payment, without describing every oddity beforehand.",
+  "definition": "Identification of observations, events or patterns that depart substantially from expected behavior.",
+  "phrases": [
+    "automatically flag weird records that do not look like the rest",
+    "find suspicious payments when I have no examples of fraud",
+    "server numbers suddenly look odd at night and nobody noticed",
+    "one of our 400 pumps acts up and i only find it by staring at charts",
+    "my bank texted me about a purchase abroad because it was not like me",
+    "most dots sit together, a few are way off, i want those circled",
+    "find the odd ones out automatically",
+    "i keep bees, can a computer tell me when one hive sounds different"
+  ],
+  "examples": [
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "Offers several estimators that mark observations as inliers or outliers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Novelty and Outlier Detection",
+      "url": "https://scikit-learn.org/stable/modules/outlier_detection.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Anomaly detection",
+      "url": "https://en.wikipedia.org/wiki/Anomaly_detection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "PID namespace",
+  "aka": ["Process ID namespace"],
+  "meaning": "A group of programs has its own numbering of running programs, starting at 1, and cannot see the programs outside the group.",
+  "definition": "Linux namespace isolating process IDs, so processes see only their own PID numbering.",
+  "phrases": [
+    "Inside my container only three processes are listed, and mine is number 1",
+    "Hide the other running programs of the machine from one program",
+    "Why does the same program have two different numbers in Docker?",
+    "build job should not be able to list or kill other people's programs",
+    "shareprocessnamespace in kubernetes, after that i see the other container's programs too",
+    "ps aux in the container shows two lines, on the host hundreds",
+    "own process numbers starting at one",
+    "our class numbers its pupils from 1, so does the next, can linux programs too"
+  ],
+  "examples": [
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "The main program of a container normally runs as process number 1."
+    }
+  ],
+  "sources": [
+    {
+      "title": "pid_namespaces(7) - Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/pid_namespaces.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cgroups",
+      "url": "https://en.wikipedia.org/wiki/Cgroups",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

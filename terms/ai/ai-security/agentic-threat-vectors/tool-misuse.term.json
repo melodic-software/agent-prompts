@@ -1,0 +1,50 @@
+{
+  "term": "Tool misuse",
+  "aka": ["Tool abuse"],
+  "meaning": "An AI assistant uses an ability it was rightly given, such as sending mail or running commands, in a harmful way, through trickery or poor judgment.",
+  "definition": "Agent's abuse of legitimately granted tools for harmful or unintended actions, through manipulation or error.",
+  "phrases": [
+    "assistant used its mail access to send spam after reading a web page",
+    "stop my AI from using its permitted access to do damage",
+    "coding assistant wiped a database with the access it was given",
+    "it needs the calendar to work, but then it cancelled everybody's appointments",
+    "mickey floods the place with the magic hat in fantasia, our bot with its commands",
+    "i let it run shell commands and it used them to erase my folder",
+    "ai uses allowed functions for harm",
+    "gave the garden robot a chainsaw for the hedge, it cut down the neighbor's tree"
+  ],
+  "examples": [
+    {
+      "work": "OWASP Top 10 for Agentic Applications",
+      "kind": "standard",
+      "year": 2025,
+      "how": "Lists tool misuse and exploitation among the main risks of agents"
+    },
+    {
+      "work": "AgentDojo",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Tests whether planted instructions make agents use their tools for an attacker"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Agent Skills overview (Claude documentation)",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI Agents Are Here. So Are the Threats.",
+      "url": "https://unit42.paloaltonetworks.com/agentic-ai-threats/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI Agent Security Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

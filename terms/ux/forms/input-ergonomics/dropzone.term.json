@@ -1,0 +1,50 @@
+{
+  "term": "Dropzone",
+  "aka": ["File drop area"],
+  "meaning": "A marked box, often with a dashed outline, where you let go of documents or pictures dragged from your computer to send them to the site.",
+  "definition": "Drop target area that accepts dragged files, usually with a button for browsing.",
+  "phrases": [
+    "dashed box that says drag your files here",
+    "let people drag photos from the desktop onto my page",
+    "box lights up when I hold a document over it in the browser",
+    "customers have 40 photos for us, picking them one by one is awful",
+    "wetransfer lets me throw files from my desktop right onto the page",
+    "i hold the document with the mouse, let go over the square and off it goes",
+    "drag files into browser box",
+    "is there a mailbox on this page where i can throw my picture in with the mouse"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Files dragged onto a comment box are attached to it."
+    },
+    {
+      "work": "Google Drive",
+      "kind": "website",
+      "year": null,
+      "how": "Files dragged from the desktop onto the window are added to the folder."
+    },
+    {
+      "work": "WeTransfer",
+      "kind": "website",
+      "year": null,
+      "how": "Files can be dragged onto the page to add them to a transfer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "File uploader, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/file-uploader/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "File drag and drop, MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API/File_drag_and_drop",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

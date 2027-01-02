@@ -1,0 +1,56 @@
+{
+  "term": "User story",
+  "aka": [],
+  "meaning": "One or two sentences on a card, in the customer's words, saying who wants what and why, kept short on purpose so the team talks about the details later.",
+  "definition": "Short, informal statement of user value, written from the user's perspective as a conversation placeholder.",
+  "phrases": [
+    "as a customer I want ... so that ... sentence",
+    "short cards describing what people want, for planning the next sprint",
+    "how to write a feature wish from the customer's point of view",
+    "developers know what to build but never why the customer wants it",
+    "little cards on a trello board that start with as a parent i want",
+    "i write who wants it and what for on an index card, then we talk",
+    "short customer wish on card",
+    "i'm a granny, i want big letters, so i can read the news"
+  ],
+  "examples": [
+    {
+      "work": "User Stories Applied",
+      "kind": "book",
+      "year": 2004,
+      "how": "Mike Cohn's guide to writing and planning with them."
+    },
+    {
+      "work": "Extreme Programming Explained",
+      "kind": "book",
+      "year": 1999,
+      "how": "Kent Beck's method plans its work with stories written by customers."
+    },
+    {
+      "work": "Jira",
+      "kind": "software",
+      "year": null,
+      "how": "Offers the story as a type of work item."
+    }
+  ],
+  "sources": [
+    {
+      "title": "handbook.gitlab.com",
+      "url": "https://handbook.gitlab.com/handbook/customer-success/professional-services-engineering/professional-services-delivery-methodology/backlog-management/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User story - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/User_story",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OWASP Abuse Case Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Abuse_Case_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

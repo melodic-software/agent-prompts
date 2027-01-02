@@ -1,0 +1,50 @@
+{
+  "term": "Edge-preserving filter",
+  "aka": ["Edge-preserving smoothing"],
+  "meaning": "Smoothing away grain and skin texture in a photo while the outlines of things stay crisp instead of going blurry.",
+  "definition": "Smoothing filter that averages similar neighbors but not across strong edges.",
+  "phrases": [
+    "remove noise without making the whole photo blurry",
+    "smooth skin but keep the eyes and lips sharp",
+    "blur that stops at the borders of objects",
+    "night photo is grainy but every fix makes the eyelashes mushy",
+    "surface blur in photoshop softens the cheeks but not the jaw line",
+    "skin looks like plastic while hair and eyes are still razor sharp",
+    "smoothing that respects outlines",
+    "ironing a shirt but keeping the creases you want, for pictures"
+  ],
+  "examples": [
+    {
+      "work": "Bilateral Filtering for Gray and Color Images",
+      "kind": "paper",
+      "year": 1998,
+      "how": "Tomasi and Manduchi present a smoothing filter that keeps edges."
+    },
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Its Surface Blur filter smooths areas and keeps edges."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cs.princeton.edu",
+      "url": "https://www.cs.princeton.edu/techreports/2007/777.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Edge-preserving smoothing",
+      "url": "https://en.wikipedia.org/wiki/Edge-preserving_smoothing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "term": "Proximity chat",
+  "aka": ["Proximity voice chat", "Prox chat", "Proximity voice"],
+  "meaning": "You only hear other players talking when their characters are near yours, and their voices fade as they walk away.",
+  "definition": "Voice chat whose volume depends on the distance between characters.",
+  "phrases": [
+    "voices get quieter when my friend walks away in the game",
+    "make players hear only those standing close to them",
+    "hearing a friend's scream cut off in Lethal Company",
+    "eight people all talking at once, could I hear just the ones beside me",
+    "Among Us mod where you whisper behind the door and only nearby folks hear",
+    "he walked around the corner and his talking got quieter and quieter",
+    "voice volume depends on distance",
+    "why can't I hear my friend any more when he runs to the castle"
+  ],
+  "examples": [
+    {
+      "work": "Lethal Company",
+      "kind": "game",
+      "year": 2023,
+      "how": "Crew members lose each other's voices as they move apart."
+    },
+    {
+      "work": "Phasmophobia",
+      "kind": "game",
+      "year": 2020,
+      "how": "Nearby teammates hear each other directly; distant ones need the radio."
+    },
+    {
+      "work": "Sea of Thieves",
+      "kind": "game",
+      "year": 2018,
+      "how": "Crews can hear and talk to strangers who are near."
+    },
+    {
+      "work": "DayZ",
+      "kind": "game",
+      "year": 2013,
+      "how": "Survivors can speak to strangers who stand near them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/de/how-to/in-game-chat-guide-developers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Proximity chat (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Proximity_chat",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/how-we-developed-the-co-op-horror-game-cursed-companions",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

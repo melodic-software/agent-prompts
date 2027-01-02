@@ -1,0 +1,31 @@
+{
+  "term": "Hanging baseline",
+  "aka": [],
+  "meaning": "The invisible line near the top of Hindi or Tibetan letters from which they seem to dangle, like washing on a clothesline.",
+  "definition": "Baseline near the top of Devanagari, Tibetan and similar scripts, from which letters hang.",
+  "phrases": [
+    "Hindi letters dangle from a line at the top",
+    "make big and small Hindi letters line up at their tops",
+    "Tibetan text beside English looks too high or too low",
+    "hindi headings should be hung up beside the english ones, not stood on a line",
+    "html canvas option for where text sits, the one meant for tibetan and hindi",
+    "a long bar runs across the sanskrit word and everything hangs down from it",
+    "top line devanagari letters align",
+    "these indian letters are like bats, they hold on from above instead of standing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Inline Layout Module Level 3",
+      "url": "https://www.w3.org/TR/css-inline-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Baseline tags - OpenType specification",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/baselinetags",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Hierarchy of controls",
+  "aka": ["hierarchy of hazard controls"],
+  "meaning": "An order for making work safer: first get rid of the danger itself, and rely on helmets and gloves only as the last choice.",
+  "definition": "Ranking of hazard controls: elimination, substitution, engineering controls, administrative controls, personal protective equipment.",
+  "phrases": [
+    "which safety measure should come first, removing the danger or wearing a helmet",
+    "choose the most effective way to make a risky scene safer",
+    "workplace safety poster with an upside-down triangle and protective gear at the bottom",
+    "boss just hands out hard hats, shouldn't he fix the dangerous machine first",
+    "ranked list from my osha course where protective gear comes dead last",
+    "chart with five colored layers, get rid of it on top, gloves at the tip",
+    "safety ranking remove replace gear last",
+    "i'm a nurse, is there an official order of steps before we rely on masks"
+  ],
+  "examples": [
+    {
+      "work": "ISO 45001",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Requires organizations to reduce workplace risks in this order of preference."
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Hierarchy of Controls",
+      "url": "https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hierarchy of hazard controls",
+      "url": "https://en.wikipedia.org/wiki/Hierarchy_of_hazard_controls",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Breakpoint",
+  "aka": [],
+  "meaning": "A mark on a line of code where the running program should pause, so that you can look at its values and go on step by step.",
+  "definition": "Intentional stopping point at which a debugger suspends execution so program state can be inspected.",
+  "phrases": [
+    "pause my program at one line and look at the values",
+    "red dot next to a line number in the code editor",
+    "stop a website script in the browser at a certain line",
+    "i need to peek at the variables halfway through without adding prints everywhere",
+    "f9 in visual studio and the program halts on that line",
+    "i clicked beside line 42 and now everything waits there with a yellow arrow",
+    "halt code at line, inspect variables",
+    "like a bookmark in my code where everything holds its breath"
+  ],
+  "examples": [
+    {
+      "work": "Chrome DevTools",
+      "kind": "software",
+      "year": null,
+      "how": "Pauses a web page's script at a chosen line."
+    },
+    {
+      "work": "GDB",
+      "kind": "software",
+      "year": null,
+      "how": "The break command sets one from the command line."
+    },
+    {
+      "work": "Visual Studio",
+      "kind": "software",
+      "year": null,
+      "how": "A click in the margin sets one, shown as a red dot."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Breakpoints, GDB manual",
+      "url": "https://sourceware.org/gdb/current/onlinedocs/gdb.html/Breakpoints.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Breakpoint, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Breakpoint",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

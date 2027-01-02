@@ -1,0 +1,31 @@
+{
+  "term": "User-valid",
+  "aka": [],
+  "meaning": "With styling alone, I want a box to get its green tick only after the person has filled it in correctly and moved on, not when the page opens.",
+  "definition": "CSS pseudo-class matching a valid field only after user interaction or attempted submission.",
+  "phrases": [
+    "green tick only after someone has filled in the box correctly",
+    "optional boxes are green before anyone typed anything",
+    "box gets a green border once I leave it with a good answer",
+    "with :valid my blank boxes all light up green at the start, i want that later",
+    "bootstrap turns good boxes green after i send, can plain css do it per box",
+    "i write my name, click the next box and the first one becomes green, no script",
+    "css green border after correct entry",
+    "gold sticker for the box once the kid got it right, only with styles"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Selectors Level 4",
+      "url": "https://www.w3.org/TR/selectors-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": ":user-valid (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/:user-valid",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

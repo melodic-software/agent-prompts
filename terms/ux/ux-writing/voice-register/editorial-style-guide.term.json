@@ -1,0 +1,56 @@
+{
+  "term": "Editorial style guide",
+  "aka": ["Style guide", "content style guide"],
+  "meaning": "A rulebook that tells everybody who writes for an organization how to spell, punctuate, capitalize and phrase things the same way.",
+  "definition": "Reference setting an organization's rules for spelling, punctuation, capitalization, word choice and voice.",
+  "phrases": [
+    "everyone on our team writes \"email\" or \"e-mail\" differently",
+    "where do newspapers write down their rules for commas and capitals",
+    "a book that settles how to write numbers, dates and titles",
+    "four authors, four ways to write percent, we need to settle on one",
+    "the fat orange book from chicago about commas and footnotes",
+    "my boss sent my text back because here we write 'okay' and not 'ok'",
+    "company rules for spelling and commas",
+    "like a uniform for soldiers, but for how we all write"
+  ],
+  "examples": [
+    {
+      "work": "The Associated Press Stylebook",
+      "kind": "book",
+      "year": 1953,
+      "how": "Settles spelling, usage and punctuation for many newsrooms."
+    },
+    {
+      "work": "The Chicago Manual of Style",
+      "kind": "book",
+      "year": 1906,
+      "how": "Gives book publishers rules for grammar, punctuation and citations."
+    },
+    {
+      "work": "Mailchimp Content Style Guide",
+      "kind": "website",
+      "year": null,
+      "how": "A company's public rules for its own writing."
+    },
+    {
+      "work": "Microsoft Writing Style Guide",
+      "kind": "website",
+      "year": null,
+      "how": "Public rules for writing about software and technology."
+    }
+  ],
+  "sources": [
+    {
+      "title": "spectrum.adobe.com",
+      "url": "https://spectrum.adobe.com/page/in-product-word-list",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Style guide - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Style_guide",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

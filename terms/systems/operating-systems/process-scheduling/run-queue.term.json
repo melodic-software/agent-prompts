@@ -1,0 +1,50 @@
+{
+  "term": "Run queue",
+  "aka": ["Ready queue"],
+  "meaning": "The system's waiting line of tasks that could start immediately and lack nothing but a free processor.",
+  "definition": "Scheduler's queue of runnable tasks, usually one per processor core.",
+  "phrases": [
+    "many tasks are ready but all processor cores are taken, where do they wait",
+    "see how many tasks are lined up for each processor core",
+    "first column of vmstat is higher than my number of cores",
+    "load average says 12 on my 4 cores, where are the other 8 sitting",
+    "sar -q prints runq-sz, is 20 a lot",
+    "top shows state r for ten programs, but i only have two cores",
+    "ready tasks waiting for free core",
+    "taxi stand full of packed passengers, no free cab, what is that in a processor"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps one for each processor core and balances tasks between them."
+    },
+    {
+      "work": "vmstat",
+      "kind": "software",
+      "year": null,
+      "how": "Its first column counts the tasks that are running or ready to run."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Effect handlers, OCaml manual",
+      "url": "https://ocaml.org/manual/5.2/effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The /proc Filesystem - The Linux Kernel documentation",
+      "url": "https://docs.kernel.org/filesystems/proc.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Run queue (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Run_queue",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

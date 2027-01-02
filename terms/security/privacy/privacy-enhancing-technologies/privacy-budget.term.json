@@ -1,0 +1,38 @@
+{
+  "term": "Privacy budget",
+  "aka": ["Privacy loss budget"],
+  "meaning": "Each answer computed from private records reveals a little about the people in them, so you set a total that may leak and stop answering once it is used up.",
+  "definition": "Cap on cumulative privacy loss, usually epsilon, that differential privacy queries spend.",
+  "phrases": [
+    "how many questions can we answer before the noisy statistics reveal someone",
+    "set a limit on total leakage from repeated queries on private data",
+    "what does epsilon limit when statistics are published with noise",
+    "analysts keep querying our patient database, when do we have to cut them off",
+    "2020 us census had a fixed amount of allowed leakage to spread over all its tables",
+    "the system says no more questions today, i have used up my share",
+    "total allowed leakage across noisy queries",
+    "like pocket money for secrets, every answer spends some until none is left"
+  ],
+  "examples": [
+    {
+      "work": "2020 United States census",
+      "kind": "event",
+      "year": 2020,
+      "how": "The published statistics were protected under a fixed total of privacy loss."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks",
+      "url": "https://arxiv.org/pdf/1802.08232",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Differential privacy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Differential_privacy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

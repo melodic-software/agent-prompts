@@ -1,0 +1,38 @@
+{
+  "term": "Scoping proximity",
+  "aka": ["proximity"],
+  "meaning": "When light and dark areas are nested inside each other, the style rule whose area starts closest to the element wins, whatever the order in the file.",
+  "definition": "Cascade criterion favoring the scoped declaration whose scoping root is fewest DOM hops away.",
+  "phrases": [
+    "light box inside a dark box gets the wrong link color",
+    "nested themes: the nearest one should win",
+    "which style wins when two areas both contain the element?",
+    "light card in a dark section, its links take the color of whichever rule comes last",
+    "mdn example with a light theme inside a dark theme inside a light one",
+    "white box in a black box in a white box, and the innermost text color is wrong",
+    "closest wrapper's style rule wins",
+    "kid obeys the nearest grown-up, not the one who spoke last, same for page colors"
+  ],
+  "examples": [
+    {
+      "work": "CSS Cascading and Inheritance Level 6",
+      "kind": "standard",
+      "year": 2021,
+      "how": "Defines it as a criterion of the cascade, before order of appearance."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Cascading and Inheritance Level 6, W3C",
+      "url": "https://www.w3.org/TR/css-cascade-6/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "@scope, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@scope",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

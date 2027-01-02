@@ -1,0 +1,38 @@
+{
+  "term": "Query expansion",
+  "aka": [],
+  "meaning": "The search quietly adds related words to what was typed, so that \"car\" also finds pages that only say \"automobile\".",
+  "definition": "Adding synonyms or related terms to a query to match documents worded differently.",
+  "phrases": [
+    "search should also try similar words that the user did not type",
+    "pages that use another word for the same thing are never found",
+    "PubMed looked for extra medical words I did not enter",
+    "our archive search misses things unless someone thinks of five related words themselves",
+    "ovid medline's explode box pulls in all the narrower topics too",
+    "i put in one word and the machine looks for six others as well",
+    "add related terms to search automatically",
+    "like asking a librarian for dogs and she also checks puppies, hounds and kennels"
+  ],
+  "examples": [
+    {
+      "work": "PubMed",
+      "kind": "website",
+      "year": null,
+      "how": "Automatically maps typed words to medical subject headings and related terms."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Query expansion",
+      "url": "https://en.wikipedia.org/wiki/Query_expansion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

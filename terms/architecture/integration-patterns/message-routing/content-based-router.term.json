@@ -1,0 +1,44 @@
+{
+  "term": "content-based router",
+  "aka": ["content-based routing"],
+  "meaning": "Something looks inside each incoming message and, depending on what it says, such as the country or product type, sends it to the one right destination.",
+  "definition": "Message router that chooses each message's destination from its content.",
+  "phrases": [
+    "send orders to a different system depending on the product inside",
+    "incoming documents should be sorted by what is written in them",
+    "foreign payments must go to another department's system than domestic ones",
+    "german orders land in the french warehouse because nobody looks at the country field",
+    "gmail rule that reads the text and picks the label, but for our programs' messages",
+    "one message goes left and another goes right depending on the country inside",
+    "look inside message, pick one destination",
+    "the mail room lady opens each letter and decides which office gets it"
+  ],
+  "examples": [
+    {
+      "work": "Enterprise Integration Patterns",
+      "kind": "book",
+      "year": 2003,
+      "how": "Shows orders sent to the inventory system that fits the item"
+    },
+    {
+      "work": "Apache Camel",
+      "kind": "software",
+      "year": null,
+      "how": "Its choice step sends messages along different routes by their content"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Choice - Apache Camel",
+      "url": "https://camel.apache.org/components/latest/eips/choice-eip.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Content-Based Router - Enterprise Integration Patterns",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/ContentBasedRouter.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

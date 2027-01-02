@@ -1,0 +1,38 @@
+{
+  "term": "Trust boundary",
+  "aka": [],
+  "meaning": "The line in a system where information passes from a side you do not control to a side you rely on, so everything crossing it must be checked.",
+  "definition": "Point where data or execution passes between components with different levels of trust.",
+  "phrases": [
+    "where exactly in my app should I check incoming data",
+    "dotted line in a system drawing between the internet and our server",
+    "which parts can I rely on and which could be lying to me",
+    "our service believed everything the partner sent, where should the checking begin",
+    "the red dashed line in microsoft's threat tool that i drag across the arrows",
+    "i mark on the drawing where data from the phone reaches our own server",
+    "line between own and foreign data",
+    "like the customs desk at the border, before it nothing counts as safe"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Threat Modeling Tool",
+      "kind": "software",
+      "year": null,
+      "how": "Diagrams mark the line between areas of different trust."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Trust boundary",
+      "url": "https://en.wikipedia.org/wiki/Trust_boundary",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Secure Code Review Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Code_Review_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

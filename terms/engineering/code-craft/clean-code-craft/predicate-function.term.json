@@ -1,0 +1,44 @@
+{
+  "term": "Predicate function",
+  "aka": ["Predicate", "Boolean-valued function"],
+  "meaning": "A small piece of code that answers a yes-or-no question about whatever you give it, such as whether a number is even.",
+  "definition": "Function returning a Boolean that tells whether its input satisfies a condition.",
+  "phrases": [
+    "little function that only answers yes or no",
+    "keep only the items in my list that pass a test",
+    "functions whose names start with is or has",
+    "i want to hand filter a small test so it throws out all the empty lines",
+    "excel's isblank and isnumber, the ones that only say true or false",
+    "i give it 7 and it says false, i give it 8 and it says true",
+    "function returning only true or false",
+    "a doorman who looks at each guest and says in or out, nothing else"
+  ],
+  "examples": [
+    {
+      "work": "Common Lisp",
+      "kind": "software",
+      "year": null,
+      "how": "Many such functions traditionally end in p, for example evenp."
+    },
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "The standard library has an interface named Predicate, used in stream filters."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Predicate, Java Platform SE 8",
+      "url": "https://docs.oracle.com/javase/8/docs/api/java/util/function/Predicate.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boolean-valued function",
+      "url": "https://en.wikipedia.org/wiki/Boolean-valued_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

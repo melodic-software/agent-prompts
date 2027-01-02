@@ -1,0 +1,38 @@
+{
+  "term": "Vertical slicing",
+  "aka": ["vertical slice", "thin vertical slice"],
+  "meaning": "Splitting work into small pieces that each give people something usable, cutting through screen, logic and data, instead of building one technical layer after another.",
+  "definition": "Splitting work into thin increments that cross all architectural layers and each deliver user value.",
+  "phrases": [
+    "we built the whole database first and have nothing to show",
+    "how to split a big feature so each part is usable",
+    "each piece of work should do something for the user by itself",
+    "three months of work and the customer still can't click on anything",
+    "cut the layer cake so every piece has sponge, cream and icing, but for software",
+    "we do one tiny feature with its button, code and table, then the next",
+    "small usable pieces through all layers",
+    "why not finish one room with floor, wires and paint before the next"
+  ],
+  "examples": [
+    {
+      "work": "User Stories Applied",
+      "kind": "book",
+      "year": 2004,
+      "how": "Compares a good story to a slice through a whole layer cake."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vertical slice",
+      "url": "https://en.wikipedia.org/wiki/Vertical_slice",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User Story Splitting: Vertical Slice vs Horizontal Slice (Visual Paradigm)",
+      "url": "https://www.visual-paradigm.com/scrum/user-story-splitting-vertical-slice-vs-horizontal-slice/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Plan-and-execute",
+  "aka": ["Plan-then-execute"],
+  "meaning": "The assistant first writes down the full list of steps, which you can look over and change, and only then starts to carry them out.",
+  "definition": "Agent pattern that separates multistep planning from execution of the plan.",
+  "phrases": [
+    "AI starts changing things before it has thought the job through",
+    "make the assistant list all its steps before doing anything",
+    "coding assistant showed me what it intended, then did it after I agreed",
+    "i want to strike out step three before the ai touches anything",
+    "claude code can write down the steps only and wait for my ok",
+    "first a numbered list appeared, then it ticked off one point after the other",
+    "ai lists steps first, then works",
+    "architect draws the house before anybody lays a brick, my ai should too"
+  ],
+  "examples": [
+    {
+      "work": "Plan-and-Solve Prompting",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Has the model devise a plan first and then carry it out."
+    },
+    {
+      "work": "Claude Code",
+      "kind": "software",
+      "year": null,
+      "how": "Its plan mode proposes a plan for approval before changing files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2505.02077",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Plan-and-Execute Agents (LangChain)",
+      "url": "https://blog.langchain.com/planning-agents/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Patterns for Securing LLM Agents against Prompt Injections",
+      "url": "https://simonwillison.net/2025/Jun/13/prompt-injection-design-patterns/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "HRTF",
+  "aka": ["head-related transfer function"],
+  "meaning": "The personal way your ears, skull and shoulders color noise from each direction, stored as data so headphones can fool you about above, below and behind.",
+  "definition": "Direction-dependent filtering of sound by head, pinnae and torso on its way to each eardrum.",
+  "phrases": [
+    "headphone setting in shooters that lets me hear above and behind",
+    "why does 3D headphone sound work for my friend but not me",
+    "measure how my own ears change sound from every direction",
+    "3d sound puts everything in front of me, maybe it was made for someone else's ears",
+    "the four-letter sound option in valorant that is only for headphones",
+    "i sit still with mics in my ears while beeps come from all around and they save it",
+    "ear and head shape data headphones",
+    "does the shape of my skull change how i hear a bee above me, asks a hat maker"
+  ],
+  "examples": [
+    {
+      "work": "Half-Life: Alyx",
+      "kind": "game",
+      "year": 2020,
+      "how": "VR shooter that places sounds around the head through headphones."
+    },
+    {
+      "work": "Valorant",
+      "kind": "game",
+      "year": 2020,
+      "how": "Offers it as an option for players with headphones."
+    },
+    {
+      "work": "Counter-Strike: Global Offensive",
+      "kind": "game",
+      "year": 2012,
+      "how": "Gained it as a headphone option after release."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Resonance Audio: Fundamental Concepts",
+      "url": "https://resonance-audio.github.io/resonance-audio/discover/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Head-related transfer function (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Head-related_transfer_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Livelock",
+  "aka": [],
+  "meaning": "Two parts of a program keep reacting to each other and stay busy, like people sidestepping the same way in a corridor, but neither ever gets its work done.",
+  "definition": "Liveness failure in which threads keep changing state in response to each other without making progress.",
+  "phrases": [
+    "threads are busy and use the processor but nothing gets finished",
+    "two tasks keep backing off for each other forever",
+    "like two people dodging the same way in a hallway, in code",
+    "both sides retry politely at the same second, again and again, and no transfer goes through",
+    "alphonse and gaston saying you first, no you first, and neither goes through the door",
+    "cpu is at hundred percent, the log scrolls like mad, but no order is ever finished",
+    "busy retrying no progress both threads",
+    "my two robot vacuums keep making way for each other and the floor stays dirty"
+  ],
+  "examples": [
+    {
+      "work": "Eliminating Receive Livelock in an Interrupt-Driven Kernel",
+      "kind": "paper",
+      "year": 1996,
+      "how": "Shows a system so busy receiving network packets that it processes none."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Common Concurrency Problems - Operating Systems: Three Easy Pieces",
+      "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Practical lock-freedom (Technical Report UCAM-CL-TR-579)",
+      "url": "https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-579.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Livelock - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Livelock",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

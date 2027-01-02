@@ -1,0 +1,31 @@
+{
+  "term": "Same-document view transition",
+  "aka": ["SPA view transition"],
+  "meaning": "In a web app that never loads a new page, the browser itself smoothly blends the old screen into the new one when its content changes.",
+  "definition": "View transition between two DOM states of one document, typically in a single-page application.",
+  "phrases": [
+    "browser blends old and new content without loading another page",
+    "animate between two screens of my single-page web app with little code",
+    "gallery website where a thumbnail grows into the detail screen without a reload",
+    "my react app swaps content with a hard cut, soften that without a library",
+    "chrome 111 brought a javascript call that crossfades my one-page app",
+    "i click a tab, the address bar loads nothing, still the content melts over",
+    "one-page site crossfade, browser built-in",
+    "same stage, no curtain, the scenery just melts into the next one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Same-document view transitions for single-page applications, Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/web-platform/view-transitions/same-document",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "View Transition API, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

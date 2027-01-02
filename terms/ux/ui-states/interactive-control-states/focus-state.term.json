@@ -1,0 +1,50 @@
+{
+  "term": "Focus state",
+  "aka": ["Focus", "Focused state"],
+  "meaning": "One field or button is the one that the keyboard will act on now, so typing goes there; an outline or blinking line usually marks it.",
+  "definition": "State of the element that currently receives keyboard input, usually shown by a focus indicator.",
+  "phrases": [
+    "which box gets the text when I start typing",
+    "outline moves from button to button when I press Tab",
+    "television menu highlights the tile my remote will open",
+    "i can't use a mouse and never see where i am on the page",
+    "playstation menu where the game i'm on is bigger and has a frame around it",
+    "there's a blinking line in the box, so my letters land there",
+    "keyboard position marker field outline",
+    "the spotlight on stage, whoever it shines on gets what i type"
+  ],
+  "examples": [
+    {
+      "work": "Apple TV",
+      "kind": "device",
+      "year": null,
+      "how": "The tile that the remote will open grows and stands out."
+    },
+    {
+      "work": "Netflix",
+      "kind": "software",
+      "year": null,
+      "how": "On televisions, a frame marks the title that the remote will open."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.4.7: Focus Visible (W3C)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Basic native form controls (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Basic_native_form_controls",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Button States: Communicate Interaction, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/button-states-communicate-interaction/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

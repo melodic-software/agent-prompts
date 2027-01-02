@@ -1,0 +1,56 @@
+{
+  "term": "Reader-writer lock",
+  "aka": ["RW lock", "Shared-exclusive lock"],
+  "meaning": "Many may look at the shared data at the same time, but whoever wants to change it must be alone: no one else looking and no one else changing.",
+  "definition": "Lock with a shared mode for many readers and an exclusive mode for one writer.",
+  "phrases": [
+    "let many threads look at once but only one change the data",
+    "reading is slow because readers block each other for no reason",
+    "settings are read by every request but changed once a day",
+    "twenty threads only look things up in my map, why must they queue",
+    "go's mutex with the extra rlock, when is it better",
+    "i take the light lock for looking and the heavy lock for changing",
+    "shared read exclusive write lock",
+    "many may look at a painting, but for restoring it the museum closes the room"
+  ],
+  "examples": [
+    {
+      "work": "C++17",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Its standard library includes a shared mutex with both modes."
+    },
+    {
+      "work": "Go",
+      "kind": "software",
+      "year": null,
+      "how": "Its standard library offers a mutex with a separate mode for readers."
+    },
+    {
+      "work": "Java SE",
+      "kind": "software",
+      "year": null,
+      "how": "Its concurrency library has a lock pair for reading and writing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is RCU? (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/RCU/whatisRCU.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Locks API (W3C)",
+      "url": "https://www.w3.org/TR/web-locks/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Readers-writer lock (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Reader-writer_lock",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

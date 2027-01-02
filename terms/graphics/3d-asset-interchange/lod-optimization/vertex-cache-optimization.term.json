@@ -1,0 +1,44 @@
+{
+  "term": "Vertex cache optimization",
+  "aka": ["post-transform cache optimization"],
+  "meaning": "Listing neighboring faces of a 3D model one after another, so the graphics chip can reuse corner points it has just calculated instead of calculating them again.",
+  "definition": "Triangle reordering that maximizes reuse of transformed vertices in the GPU's post-transform cache.",
+  "phrases": [
+    "graphics chip calculates the same corner points again and again",
+    "order my model's faces so calculated corners get reused",
+    "dense model is slow even when it looks tiny",
+    "heavy vertex shader runs three times for each corner, can it run once",
+    "nvidia's old tristrip tool put faces so that neighbors followed each other",
+    "faces that touch in the model should also be next to each other in the list",
+    "reuse computed corners, touching faces",
+    "cashier remembers the last few prices, so the same goods should come in a row"
+  ],
+  "examples": [
+    {
+      "work": "Fast Triangle Reordering for Vertex Locality and Reduced Overdraw",
+      "kind": "paper",
+      "year": 2007,
+      "how": "Presents a fast ordering method that improves reuse of corner points."
+    },
+    {
+      "work": "meshoptimizer",
+      "kind": "software",
+      "year": null,
+      "how": "Orders triangles so that the chip can reuse processed corner points."
+    }
+  ],
+  "sources": [
+    {
+      "title": "meshoptimizer",
+      "url": "https://meshoptimizer.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "meshoptimizer documentation",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

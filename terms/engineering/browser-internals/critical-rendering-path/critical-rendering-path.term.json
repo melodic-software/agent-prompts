@@ -1,0 +1,38 @@
+{
+  "term": "Critical rendering path",
+  "aka": ["CRP"],
+  "meaning": "The chain of steps from receiving a page's code to the first visible picture; I want to know which step keeps the screen white for so long.",
+  "definition": "Sequence of steps turning HTML, CSS and JavaScript into the first rendered pixels.",
+  "phrases": [
+    "screen stays white for seconds before anything appears",
+    "what does the browser do between receiving code and showing it",
+    "which files hold up the first view of my page",
+    "nothing shows for three seconds, which files have to come in first",
+    "google pagespeed says css and scripts hold up my first view, in what order",
+    "i press enter, it is blank, then text pops up, what happened in between",
+    "from html to first pixels steps",
+    "baker asks, flour to bread has fixed steps, which steps turn code into a page"
+  ],
+  "examples": [
+    {
+      "work": "Lighthouse",
+      "kind": "software",
+      "year": null,
+      "how": "Reports files that block the first display of a page."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Adding interactivity with JavaScript",
+      "url": "https://web.dev/articles/critical-rendering-path/adding-interactivity-with-javascript",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Critical rendering path - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Critical_rendering_path",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Self-managing team",
+  "aka": ["self-organizing team"],
+  "meaning": "A small group with no boss handing out tasks: the members themselves decide who does what, when and how, and answer together for the result.",
+  "definition": "Team that receives a goal but plans, assigns and checks its own work.",
+  "phrases": [
+    "nobody assigns tasks here, the group sorts it out itself",
+    "how can my group run its own work without a manager",
+    "game studio where staff pick what to work on without bosses",
+    "our supervisor left and we would like to do without a new one",
+    "buurtzorg nurses in the netherlands run their own districts",
+    "each morning we stand at the board and agree among ourselves who takes what",
+    "group divides work without supervisor",
+    "jazz bands play without a conductor, can an office do that"
+  ],
+  "examples": [
+    {
+      "work": "Reinventing Organizations",
+      "kind": "book",
+      "year": 2014,
+      "how": "Describes companies whose teams work without middle managers."
+    },
+    {
+      "work": "Valve Handbook for New Employees",
+      "kind": "book",
+      "year": 2012,
+      "how": "Tells new staff to choose their own projects."
+    },
+    {
+      "work": "Scrum Guide",
+      "kind": "standard",
+      "year": 2010,
+      "how": "Leaves it to the team how to do its work."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Feature Teams (Large-Scale Scrum)",
+      "url": "https://less.works/less/structure/feature-teams",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Self-managing team",
+      "url": "https://en.wikipedia.org/wiki/Self-managing_team",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

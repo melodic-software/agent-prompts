@@ -1,0 +1,44 @@
+{
+  "term": "Angular velocity",
+  "aka": [],
+  "meaning": "How fast something is spinning or turning, and around which line, as opposed to how fast it travels from place to place.",
+  "definition": "Vector quantity giving a body's rate of rotation and the axis it rotates about.",
+  "phrases": [
+    "how do I set how fast an object spins",
+    "my crate keeps spinning faster and faster after a hit",
+    "number for turning speed of a tumbling spaceship",
+    "how fast must my wheel go round so it doesn't slip at this car speed",
+    "beyblades, the one that whirls faster wins, how is that measured",
+    "how many times it goes round per second and around which stick",
+    "turns per second around axis",
+    "mechanic reads rpm off an engine, what do game people call that for a crate"
+  ],
+  "examples": [
+    {
+      "work": "Rocket League",
+      "kind": "game",
+      "year": 2015,
+      "how": "Cars flip and roll in the air while they fly toward the ball."
+    },
+    {
+      "work": "Kerbal Space Program",
+      "kind": "game",
+      "year": 2011,
+      "how": "A badly steered rocket tumbles until the player stops its rotation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/simulation-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Angular velocity",
+      "url": "https://en.wikipedia.org/wiki/Angular_velocity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Delay-based netcode",
+  "aka": ["input-delay netcode"],
+  "meaning": "In an online fighting game, the match waits for the other player's button presses before moving on, so a bad connection makes everything feel sluggish or stop briefly.",
+  "definition": "Fighting game netcode that delays each frame until both players' inputs have arrived.",
+  "phrases": [
+    "fighting game online feels heavy and freezes whenever the connection is bad",
+    "both players' buttons react late in online fights, even my own",
+    "fighting game stutters because it waits for my opponent's buttons",
+    "whenever my opponent lives far away both of us punch through mud",
+    "dragon ball fighterz in the early years, online became slow motion when the other had wifi",
+    "i press punch, it comes late, then the picture stands still and goes on",
+    "fighter online waits for both inputs",
+    "two people carry a wardrobe, i can only step when he has stepped, my fights feel like that"
+  ],
+  "examples": [
+    {
+      "work": "The King of Fighters XIV",
+      "kind": "game",
+      "year": 2016,
+      "how": "Online matches wait for both players' inputs, so poor connections feel slow."
+    },
+    {
+      "work": "Guilty Gear Xrd -SIGN-",
+      "kind": "game",
+      "year": 2014,
+      "how": "Online fights become sluggish when the connection between players is poor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Netcode - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Netcode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Explaining fighting game netcode (Infil)",
+      "url": "https://words.infil.net/w02-netcode.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Polling",
+  "aka": [],
+  "meaning": "A program keeps asking the same question over and over, such as “has it changed yet?”, instead of waiting to be told when something happens.",
+  "definition": "Repeatedly checking state at intervals to detect changes, instead of being notified.",
+  "phrases": [
+    "my code checks every frame whether the door is open",
+    "how can a program notice a change by asking again and again",
+    "app asks the server every few seconds if there is a new message",
+    "nothing tells my program when the file is finished, so i look every second",
+    "donkey in shrek 2 asking are we there yet all the time, but as code",
+    "my code goes is the key down, is the key down, is the key down",
+    "repeatedly check for changes in loop",
+    "i walk to the mailbox every ten minutes to see if post came, in programming"
+  ],
+  "examples": [
+    {
+      "work": "USB",
+      "kind": "standard",
+      "year": 1996,
+      "how": "The computer regularly asks each connected device whether it has new data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Open Policy Agent: Bundles",
+      "url": "https://www.openpolicyagent.org/docs/management-bundles",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Polling (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Polling_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GamepadMotionHelpers",
+      "url": "https://github.com/JibbSmart/GamepadMotionHelpers",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

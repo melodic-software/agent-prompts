@@ -1,0 +1,44 @@
+{
+  "term": "Arena allocator",
+  "aka": ["region allocator", "memory arena", "arena allocation", "region-based memory management"],
+  "meaning": "A program puts many short-lived things into one big reserved area and later throws them all away in a single step, instead of freeing each one.",
+  "definition": "Allocator that serves requests from one large block and frees all allocations together.",
+  "phrases": [
+    "free thousands of small objects at once instead of one by one",
+    "want one memory area per request that I can wipe at the end",
+    "parsing a file creates countless little pieces that all die together",
+    "i forget to free tiny things, can i just dump the lot when the job is done",
+    "apache gives each web request its own pool and clears it at the end",
+    "i write everything into one big block and set it back to empty in one go",
+    "bulk free, one region, same lifetime",
+    "like a paper tablecloth, roll up all the crumbs at once instead of picking each one"
+  ],
+  "examples": [
+    {
+      "work": "Apache HTTP Server",
+      "kind": "software",
+      "year": null,
+      "how": "Frees all memory of a request together when the request ends."
+    },
+    {
+      "work": "Protocol Buffers",
+      "kind": "software",
+      "year": null,
+      "how": "Its C++ library can place whole messages in an arena."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Region-based memory management",
+      "url": "https://en.wikipedia.org/wiki/Arena_allocator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Allocation Strategies - Part 2",
+      "url": "https://www.gingerbill.org/article/2019/02/08/memory-allocation-strategies-002/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Light dismiss",
+  "aka": [],
+  "meaning": "A small panel or menu closes by itself when you click anywhere else on the page or press Escape, without needing a close button.",
+  "definition": "Dismissal of a popover or other transient overlay by an outside click or a close request.",
+  "phrases": [
+    "menu goes away when I click somewhere else",
+    "close a small panel without adding an X button",
+    "tap beside the share menu on my phone to close it",
+    "people hunt for a way to shut my dropdown, just let any tap beside it do that",
+    "the windows start menu is gone as soon as i click the desktop",
+    "i tapped next to the little window and poof, it was away",
+    "popup closes on outside click",
+    "like a waiter who leaves as soon as you turn back to your friends"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Windows",
+      "kind": "software",
+      "year": null,
+      "how": "The Start menu closes when you click elsewhere."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The popover attribute (HTML Standard)",
+      "url": "https://html.spec.whatwg.org/multipage/popover.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The HTML Dialog element (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

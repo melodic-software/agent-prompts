@@ -1,0 +1,44 @@
+{
+  "term": "Silhouette score",
+  "aka": ["Silhouette coefficient"],
+  "meaning": "A number from minus one to one that tells how well each item sits with its own group compared with the nearest other group.",
+  "definition": "Clustering metric comparing each point's cohesion within its cluster with separation from the nearest other.",
+  "phrases": [
+    "how do I know whether my customer groups are really separate",
+    "number that helps pick how many groups to divide data into",
+    "check grouping quality when there are no correct answers to compare with",
+    "my program made five customer clubs, but some members look like they belong next door",
+    "hogwarts sorting hat, i want a mark for whether everyone sits in the right house",
+    "knife shaped bars for every group, and some of them dip below zero",
+    "do items fit their group",
+    "what was that shadow outline number for checking clusters"
+  ],
+  "examples": [
+    {
+      "work": "Silhouettes: a graphical aid to the interpretation and validation of cluster analysis",
+      "kind": "paper",
+      "year": 1987,
+      "how": "Peter Rousseeuw introduces the measure and its plot."
+    },
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "Offers the score as a ready function for judging clusterings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clustering performance evaluation, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/clustering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Silhouette (clustering)",
+      "url": "https://en.wikipedia.org/wiki/Silhouette_(clustering)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

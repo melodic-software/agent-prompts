@@ -1,0 +1,44 @@
+{
+  "term": "Matthews correlation coefficient",
+  "aka": ["MCC", "Phi coefficient"],
+  "meaning": "One number from minus one to one for a yes-or-no sorter, high only if all four counts of right and wrong are good, even when one answer is rare.",
+  "definition": "Correlation between predicted and true binary classes, from -1 to 1, using all confusion matrix cells.",
+  "phrases": [
+    "99 percent correct, but it just always says no",
+    "single fair grade for a yes/no test with few positives",
+    "rate a fraud detector on hits, misses and false alarms together",
+    "ten sick among a thousand, i want a grade that a lazy no-sayer can't win",
+    "protein structure papers grade their yes-or-no guesses with it, from minus one to one",
+    "zero means no better than a coin flip, minus one means always the opposite",
+    "balanced yes-no grade, all four counts",
+    "smoke alarm tester: beep when needed, quiet otherwise, one mark for both"
+  ],
+  "examples": [
+    {
+      "work": "GLUE",
+      "kind": "paper",
+      "year": 2018,
+      "how": "The language benchmark scores its grammatical acceptability task with it."
+    },
+    {
+      "work": "Comparison of the predicted and observed secondary structure of T4 phage lysozyme",
+      "kind": "paper",
+      "year": 1975,
+      "how": "Matthews used it to judge protein structure predictions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Metrics and scoring",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Phi coefficient - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Matthews_correlation_coefficient",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Bypass blocks",
+  "aka": [],
+  "meaning": "People without a mouse should be able to jump over the menu that is repeated on every page, instead of stepping through all its links each time.",
+  "definition": "WCAG criterion requiring a way to skip blocks of content repeated across pages.",
+  "phrases": [
+    "I press Tab forty times before I reach the article",
+    "let keyboard users get past the menu quickly",
+    "government website has to let me jump over the repeated links",
+    "without a mouse every new page makes me walk the entire menu again",
+    "wikipedia shows a hidden \"jump to content\" link when i press tab first",
+    "i press tab once and a small link offers to take me to the text",
+    "jump over repeated menu links keyboard",
+    "skip intro button like on a series, but for the top of web pages"
+  ],
+  "examples": [
+    {
+      "work": "WCAG 2.0",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Lists it as a success criterion at the lowest level, A."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.4.1: Bypass Blocks",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "UI shell header, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/UI-shell-header/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skip navigation links",
+      "url": "https://webaim.org/techniques/skipnav/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

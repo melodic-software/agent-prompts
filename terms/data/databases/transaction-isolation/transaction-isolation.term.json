@@ -1,0 +1,50 @@
+{
+  "term": "Transaction isolation",
+  "aka": ["isolation"],
+  "meaning": "How strongly the database keeps jobs that run at the same moment from seeing or disturbing each other's half-finished work.",
+  "definition": "Degree to which concurrent transactions are shielded from each other's effects, offered as isolation levels.",
+  "phrases": [
+    "two users edit at once and see each other's half-finished changes",
+    "choose how much simultaneous transactions may affect each other",
+    "database asks me to pick read committed or repeatable read",
+    "the report counted an order that was taken back a second later, can i forbid that",
+    "sql server nolock hint everybody warns about, what does it switch off",
+    "in my second window i see rows that the first window has not committed",
+    "sql levels dirty phantom nonrepeatable reads",
+    "several cooks in one kitchen: may one taste from another's unfinished pot"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Explains weak and strong levels with everyday examples."
+    },
+    {
+      "work": "A Critique of ANSI SQL Isolation Levels",
+      "kind": "paper",
+      "year": 1995,
+      "how": "Shows that the standard's definitions are ambiguous."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Lets each transaction choose its level."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Transaction Isolation",
+      "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Isolation (database systems)",
+      "url": "https://en.wikipedia.org/wiki/Isolation_(database_systems)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

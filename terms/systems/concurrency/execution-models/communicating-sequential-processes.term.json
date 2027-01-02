@@ -1,0 +1,50 @@
+{
+  "term": "Communicating sequential processes",
+  "aka": ["CSP"],
+  "meaning": "I want the theory for describing programs as independent step-by-step workers that share nothing and interact only by handing values over at agreed meeting points.",
+  "definition": "Hoare's formal model of concurrency: sequential processes that share nothing and interact through synchronous message passing.",
+  "phrases": [
+    "theory behind Go's goroutines and how they hand over values",
+    "describe independent workers that only meet to exchange values",
+    "formal notation by Tony Hoare for processes that interact",
+    "i want to prove on paper that my talking processes behave properly",
+    "occam language on the transputer chips, what idea was it built on",
+    "i write little processes with question marks for receiving and exclamation marks for sending",
+    "process algebra synchronized handover math",
+    "like relay runners who only meet to pass the baton, but as a math theory"
+  ],
+  "examples": [
+    {
+      "work": "Communicating Sequential Processes (Hoare's book)",
+      "kind": "book",
+      "year": 1985,
+      "how": "Develops the model as a mathematical theory."
+    },
+    {
+      "work": "Communicating Sequential Processes (Hoare's article)",
+      "kind": "paper",
+      "year": 1978,
+      "how": "The article that introduced the idea."
+    },
+    {
+      "work": "Go",
+      "kind": "software",
+      "year": null,
+      "how": "Its goroutines and channels are based on CSP ideas."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Effective Go",
+      "url": "https://go.dev/doc/effective_go",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Communicating sequential processes",
+      "url": "https://en.wikipedia.org/wiki/Communicating_sequential_processes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

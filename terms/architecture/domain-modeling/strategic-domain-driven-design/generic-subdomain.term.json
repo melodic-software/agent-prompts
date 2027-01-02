@@ -1,0 +1,50 @@
+{
+  "term": "Generic subdomain",
+  "aka": [],
+  "meaning": "A part of the business that is the same in every company and gives no advantage, such as invoicing or login, so it is better bought than built.",
+  "definition": "Subdomain solved the same way across businesses, giving no competitive advantage; usually bought, not built.",
+  "phrases": [
+    "should we build our own login and accounting or buy it",
+    "which parts of our software are the same at every company",
+    "our best programmers spend months on a standard billing system",
+    "why are we writing our own payroll when every firm needs the same",
+    "login from auth0 and invoices from quickbooks instead of making them ourselves",
+    "i mark the boxes on the chart that any shop on earth has, and we just buy those",
+    "standard part, buy off the shelf",
+    "a restaurant does not forge its own forks"
+  ],
+  "examples": [
+    {
+      "work": "Learning Domain-Driven Design",
+      "kind": "book",
+      "year": 2021,
+      "how": "Compares the three types of subdomains"
+    },
+    {
+      "work": "Implementing Domain-Driven Design",
+      "kind": "book",
+      "year": 2013,
+      "how": "Uses it to sort the parts of a business"
+    },
+    {
+      "work": "Domain-Driven Design",
+      "kind": "book",
+      "year": 2003,
+      "how": "Advises to separate it from the core"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Use domain analysis to model microservices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Revisiting the Basics of Domain-Driven Design",
+      "url": "https://vladikk.com/2018/01/26/revisiting-the-basics-of-ddd/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

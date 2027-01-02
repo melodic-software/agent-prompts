@@ -1,0 +1,31 @@
+{
+  "term": "Visual crowding",
+  "aka": ["Crowding"],
+  "meaning": "A letter seen from the corner of the eye is readable alone, but turns into a jumble when other letters stand close around it.",
+  "definition": "Impaired recognition of objects, mainly in peripheral vision, caused by nearby flankers.",
+  "phrases": [
+    "can't recognize an icon at the edge because neighbors are too close",
+    "side letters blur together unless I look straight at them",
+    "how much space do small labels need between them",
+    "our map labels sit so tightly that you can't make one out without staring at it",
+    "eye chart at the optician: one single letter is fine, but in a full row i fail",
+    "i look at the plus sign and the middle letter on the right turns to mush",
+    "neighboring letters garble side glance",
+    "my pupil with reading trouble does better when the letters are spread apart"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Visual crowding",
+      "url": "https://en.wikipedia.org/wiki/Visual_crowding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/perceiving-without-looking-designing-huds-for-peripheral-vision",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

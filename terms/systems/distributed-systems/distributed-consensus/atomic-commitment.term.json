@@ -1,0 +1,50 @@
+{
+  "term": "Atomic commitment",
+  "aka": ["Atomic commit"],
+  "meaning": "One change touches several databases on different machines, and all of them must either keep it or throw it away; it must never happen in just some of them.",
+  "definition": "Agreement problem in which all participants of a distributed transaction commit, or all abort.",
+  "phrases": [
+    "money left one bank database but never arrived in the other",
+    "make several databases all save or all cancel together",
+    "order was stored but the stock on the other server was not reduced",
+    "flight database said yes, hotel database said no, i want both booked or neither",
+    "like a wedding, it only counts if both say yes, but for databases",
+    "one server says done and the other says cancelled, for the same order",
+    "all or nothing across databases",
+    "swapping football cards: either we both let go or nobody does"
+  ],
+  "examples": [
+    {
+      "work": "Spanner: Google's Globally-Distributed Database",
+      "kind": "paper",
+      "year": 2012,
+      "how": "Runs two-phase commit across groups of replicas."
+    },
+    {
+      "work": "Consensus on Transaction Commit",
+      "kind": "paper",
+      "year": 2006,
+      "how": "Solves the problem with Paxos instead of a single coordinator."
+    },
+    {
+      "work": "Concurrency Control and Recovery in Database Systems",
+      "kind": "book",
+      "year": 1987,
+      "how": "Devotes a chapter to distributed recovery and commit protocols."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Two-phase commit protocol (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Two-phase_commit",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

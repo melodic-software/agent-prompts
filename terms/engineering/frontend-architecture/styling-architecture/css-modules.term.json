@@ -1,0 +1,44 @@
+{
+  "term": "CSS Modules",
+  "aka": [],
+  "meaning": "Each style file belongs to one component: the build gives its class names unique endings, so two files can both use \"title\" without affecting each other.",
+  "definition": "CSS files with locally scoped class names, which a build tool makes unique and exports.",
+  "phrases": [
+    "class names on the site end in random letters",
+    "same class name in two files breaks my page",
+    "component imports its own style file as an object",
+    "my button style from the login page messes up the buttons in the shop",
+    "create react app lets me name a file button.module.css",
+    "in the inspector the class is called title__x7f3a though i only wrote title",
+    "unique class names per component file",
+    "two kids called anna, so the build adds a surname to each, for styles"
+  ],
+  "examples": [
+    {
+      "work": "Next.js",
+      "kind": "software",
+      "year": null,
+      "how": "Treats files that end in .module.css as locally scoped styles."
+    },
+    {
+      "work": "Vite",
+      "kind": "software",
+      "year": null,
+      "how": "Supports files that end in .module.css without extra setup."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vite: Features",
+      "url": "https://vite.dev/guide/features",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Modules",
+      "url": "https://github.com/css-modules/css-modules",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

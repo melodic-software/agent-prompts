@@ -1,0 +1,38 @@
+{
+  "term": "Data quality dimension",
+  "aka": [],
+  "meaning": "One of the separate yardsticks for judging how good your records are, such as whether they are correct, complete or current, each scored by itself.",
+  "definition": "Measurable aspect of data quality, such as data accuracy, data completeness or data validity.",
+  "phrases": [
+    "what separate aspects should I score when judging our records",
+    "split 'our records are bad' into things we can actually measure",
+    "scorecard at work rates records on correctness, gaps and age separately",
+    "boss wants one grade for our records but i need separate marks for gaps and errors",
+    "like booking.com rating cleanliness, location and staff apart, but for a customer list",
+    "the course lists six words such as timely and consistent, and each gets a percentage",
+    "list of criteria for rating records",
+    "a skating judge gives several marks, which marks are there for a spreadsheet"
+  ],
+  "examples": [
+    {
+      "work": "ISO/IEC 25012",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Lists the characteristics by which data is judged."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data quality - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Data_quality",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data quality dimensions - IBM",
+      "url": "https://www.ibm.com/think/topics/data-quality-dimensions",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

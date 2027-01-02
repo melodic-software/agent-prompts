@@ -1,0 +1,56 @@
+{
+  "term": "Cyclomatic complexity",
+  "aka": ["McCabe complexity", "CCN"],
+  "meaning": "A number for how many independent routes run through a function: one plus each decision point, however deeply nested. It hints at how many tests it needs.",
+  "definition": "Code metric counting the linearly independent paths through the control-flow graph.",
+  "phrases": [
+    "count the number of different paths through my function",
+    "how many tests do I need to cover every branch here",
+    "metric from 1976 that counts ifs and loops, warning above ten",
+    "boss wants a test per route through each function, how do i count routes",
+    "flake8 error c901, eleven and the limit is ten, what is being counted",
+    "i start at one and add one for each if, while and case",
+    "count decision points in function",
+    "one plus the number of forks tells how many ways lead through my maze"
+  ],
+  "examples": [
+    {
+      "work": "A Complexity Measure (McCabe)",
+      "kind": "paper",
+      "year": 1976,
+      "how": "The paper that introduced the metric."
+    },
+    {
+      "work": "ESLint",
+      "kind": "software",
+      "year": null,
+      "how": "A built-in rule limits it for each function."
+    },
+    {
+      "work": "SonarQube",
+      "kind": "software",
+      "year": null,
+      "how": "Reports it for functions and files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cyclomatic complexity",
+      "url": "https://en.wikipedia.org/wiki/Cyclomatic_complexity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM Evals: Everything You Need to Know (Hamel Husain and Shreya Shankar)",
+      "url": "https://hamel.dev/blog/posts/evals-faq/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

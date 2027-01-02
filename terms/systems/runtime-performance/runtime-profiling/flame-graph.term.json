@@ -1,0 +1,50 @@
+{
+  "term": "Flame graph",
+  "aka": [],
+  "meaning": "A picture of stacked bars that sums up where a program spends its time: the wider a bar, the more time that function and everything it called took.",
+  "definition": "Visualization of merged stack samples; frame width shows share of samples, height stack depth.",
+  "phrases": [
+    "see at a glance which functions use the most processor time",
+    "mountain of orange and red bars where wide ones mean slow",
+    "the server is always busy and I want to know with what",
+    "i need one picture to show my boss what eats our server",
+    "the orange skyline picture brendan gregg makes from perf samples",
+    "looks like burning towers, i click the widest one and it zooms in",
+    "wide bars function time summary stacked",
+    "a city skyline where the fattest building wastes the most electricity, for programs"
+  ],
+  "examples": [
+    {
+      "work": "The Flame Graph",
+      "kind": "paper",
+      "year": 2016,
+      "how": "Brendan Gregg's article explains the picture and how to read it."
+    },
+    {
+      "work": "Systems Performance",
+      "kind": "book",
+      "year": 2013,
+      "how": "Brendan Gregg's book uses it to analyze processor use."
+    },
+    {
+      "work": "Firefox Profiler",
+      "kind": "software",
+      "year": null,
+      "how": "One tab sums up a recording as merged stacks of functions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Flame_graph",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flame Graphs",
+      "url": "https://www.brendangregg.com/flamegraphs.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

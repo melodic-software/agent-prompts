@@ -1,0 +1,50 @@
+{
+  "term": "Metric cardinality",
+  "aka": ["cardinality"],
+  "meaning": "One measurement is split by labels such as server, page and status, and I want to know how many separate lines must be stored for all the combinations.",
+  "definition": "Number of distinct time series a metric produces across its label value combinations.",
+  "phrases": [
+    "how many separate lines does one measurement create with all its labels",
+    "monitoring bill doubled after we added one label to a measurement",
+    "our monitoring server runs out of memory because of too many label combinations",
+    "before i add this label i want to work out how many series it will make",
+    "datadog charges by the number of unique tag combinations, how do i count mine",
+    "five servers times twenty pages times four statuses makes four hundred, what is this count called",
+    "number of unique label combinations",
+    "like a shoe shop where color times size times model decides how many boxes, for measurements"
+  ],
+  "examples": [
+    {
+      "work": "Grafana Cloud",
+      "kind": "software",
+      "year": null,
+      "how": "Shows which metrics and labels create the most series."
+    },
+    {
+      "work": "Prometheus",
+      "kind": "software",
+      "year": null,
+      "how": "Every combination of labels is stored as its own time series."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Instrumentation, Prometheus",
+      "url": "https://prometheus.io/docs/practices/instrumentation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Metrics SDK, OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/specs/otel/metrics/sdk/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What are cardinality spikes and why do they matter? (Grafana Labs)",
+      "url": "https://grafana.com/blog/2022/02/15/what-are-cardinality-spikes-and-why-do-they-matter/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

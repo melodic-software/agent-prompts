@@ -1,0 +1,56 @@
+{
+  "term": "Gradual typing",
+  "aka": [],
+  "meaning": "Some parts of a program state what kind of value belongs where and are checked beforehand, others stay unmarked, and both work together in one program.",
+  "definition": "Type system mixing static typing and dynamic typing in one program through optional annotations.",
+  "phrases": [
+    "add type annotations to an old script bit by bit",
+    "only check the files that already have types and ignore the rest",
+    "Python project where some functions have type hints and others have none",
+    "our javascript project is huge, we can't put types everywhere in one week",
+    "typescript lets me put any where i have no clue yet and checks the rest",
+    "i wrote : int behind one variable, left the others blank and the checker was fine",
+    "typed, untyped code side by side",
+    "renovate the house room by room while living in it, but with types"
+  ],
+  "examples": [
+    {
+      "work": "Gradual Typing for Functional Languages",
+      "kind": "paper",
+      "year": 2006,
+      "how": "Siek and Taha introduce the idea and its name."
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "Type hints are optional and can be added function by function."
+    },
+    {
+      "work": "Typed Racket",
+      "kind": "software",
+      "year": null,
+      "how": "Typed and untyped modules can use each other."
+    },
+    {
+      "work": "TypeScript",
+      "kind": "software",
+      "year": null,
+      "how": "Typed code can work with untyped values of type \"any\"."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Type system concepts, Python typing specification",
+      "url": "https://typing.python.org/en/latest/spec/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gradual typing",
+      "url": "https://en.wikipedia.org/wiki/Gradual_typing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

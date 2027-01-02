@@ -1,0 +1,44 @@
+{
+  "term": "Contract-first design",
+  "aka": ["Schema-first design", "contract-first API design", "Design-first API development"],
+  "meaning": "Two teams agree in writing on exactly what their programs will exchange before anyone builds either side, and then both build to that agreement.",
+  "definition": "API development approach in which the interface contract is written and agreed before implementation.",
+  "phrases": [
+    "frontend and backend teams keep waiting for each other, how to start together",
+    "agree on the data exchange before anyone writes code",
+    "write the service description first and generate the code from it",
+    "the app people built one thing and the server people another, and nothing fits together",
+    "channel tunnel, dug from both sides by one agreed plan, i want that for software teams",
+    "we write the file with all addresses and answers, sign it off, and only then start coding",
+    "agree interface before coding starts",
+    "measure first, then cupboards and worktop get built in two workshops, same with two programs"
+  ],
+  "examples": [
+    {
+      "work": "gRPC",
+      "kind": "software",
+      "year": null,
+      "how": "Services are usually defined in a proto file, from which code is generated."
+    },
+    {
+      "work": "Spring Web Services",
+      "kind": "software",
+      "year": null,
+      "how": "Is built around starting from the message contract, not from Java code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Why Contract First? - Spring Web Services",
+      "url": "https://docs.spring.io/spring-ws/site/reference/html/why-contract-first.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenAPI Specification (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/OpenAPI_Specification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Pixel quad",
+  "aka": ["quad", "2x2 quad"],
+  "meaning": "The block of two by two neighboring dots that a graphics card always colors together, even if a triangle touches only one of them.",
+  "definition": "Two-by-two pixel block, the smallest pixel shading unit, across which derivatives are computed.",
+  "phrases": [
+    "why do tiny triangles cost four times as much to color",
+    "graphics card always colors dots in little two by two groups",
+    "RenderDoc view that shows wasted coloring work along triangle edges",
+    "my triangles are one pixel big, but the cost looks like four pixels each",
+    "unreal's view that turns red where small triangles waste work in little blocks",
+    "zoomed in, the colored area always grows in steps of two pixels, never one",
+    "two by two pixels shaded together",
+    "like eggs sold only in packs of four, even if the recipe needs one"
+  ],
+  "examples": [
+    {
+      "work": "RenderDoc",
+      "kind": "software",
+      "year": null,
+      "how": "Has an overlay that shows overdraw per two by two block."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HLSL Shader Model 6.0 Features",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/hlsl-shader-model-6-0-features-for-direct3d-12",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chris Wallis: Optimizing triangles for a full-screen pass",
+      "url": "https://wallisc.github.io/rendering/2021/04/18/Fullscreen-Pass.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Advanced VR Rendering Performance (GDC 2016)",
+      "url": "https://media.steampowered.com/apps/valve/2016/Alex_Vlachos_Advanced_VR_Rendering_Performance_GDC2016.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "term": "Health pickup",
+  "aka": ["health pack"],
+  "meaning": "An item lying in the level, such as a first-aid box or food, that gives back lost life when you walk over it.",
+  "definition": "Level or enemy-dropped item that restores health when collected.",
+  "phrases": [
+    "white box with a red cross on the floor that heals me",
+    "my life does not come back by itself, what should players find",
+    "in old Doom you walk over little boxes to heal",
+    "my players limp around nearly dead, i want something lying around that patches them up",
+    "a roast chicken on the street fills you up again in streets of rage",
+    "i ran over a little heart and the red bar went up",
+    "floor item that restores life",
+    "nurse asking, those bandage boxes lying around in shooting games, what are they"
+  ],
+  "examples": [
+    {
+      "work": "Vampire Survivors",
+      "kind": "game",
+      "year": 2021,
+      "how": "Roast chicken found on the ground restores health."
+    },
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "Small and large medical boxes lie around the levels."
+    },
+    {
+      "work": "Half-Life",
+      "kind": "game",
+      "year": 1998,
+      "how": "Medkits in the level restore health."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2606.20014",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/design/difficulty-levels-and-why-you-should-never-use-them",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

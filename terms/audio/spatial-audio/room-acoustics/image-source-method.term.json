@@ -1,0 +1,44 @@
+{
+  "term": "Image-source method",
+  "aka": ["image-source model", "ISM", "mirror source method"],
+  "meaning": "Working out a room's exact first echoes by pretending there are mirrored copies of the speaker behind each wall and measuring straight lines from them.",
+  "definition": "Geometric acoustics method that models each specular reflection as a mirrored virtual source behind the wall.",
+  "phrases": [
+    "calculate wall echoes by mirroring the speaker behind each wall",
+    "exact first bounces in a shoebox-shaped room, computed simply",
+    "simulate a small room from mirror copies for training speech software",
+    "my ray version misses some bounces in a box room, is there an exact way",
+    "pyroomacoustics flips the room over and over, what is that trick",
+    "i fold the drawing over at the wall and draw a straight line to the twin speaker",
+    "mirrored rooms grid exact wall bounces",
+    "endless copies of me between two salon mirrors, somebody uses that to calculate echo"
+  ],
+  "examples": [
+    {
+      "work": "Image Method for Efficiently Simulating Small-Room Acoustics",
+      "kind": "paper",
+      "year": 1979,
+      "how": "Allen and Berkley introduce the computer version for rectangular rooms."
+    },
+    {
+      "work": "Pyroomacoustics",
+      "kind": "software",
+      "year": null,
+      "how": "Simulates room responses for research in Python."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pyroomacoustics: Room Simulation",
+      "url": "https://pyroomacoustics.readthedocs.io/en/pypi-release/pyroomacoustics.room.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reverberation",
+      "url": "https://en.wikipedia.org/wiki/Reverberation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

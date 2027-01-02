@@ -1,0 +1,50 @@
+{
+  "term": "Content delivery network",
+  "aka": ["CDN"],
+  "meaning": "Copies of a site's pictures, videos and downloads are kept on machines in many cities, so everyone gets them from somewhere close.",
+  "definition": "Geographically distributed network of cache servers that delivers content from locations near users.",
+  "phrases": [
+    "website is fast near our server but slow on other continents",
+    "serve game patches to millions from places near them",
+    "keep copies of our images around the world",
+    "our shop sits in frankfurt and customers in brazil wait six seconds for photos",
+    "netflix puts boxes full of films inside local internet providers",
+    "pictures on this site come from some cloudfront address",
+    "website copies in many countries",
+    "brewery with a warehouse in every town instead of trucks from one place"
+  ],
+  "examples": [
+    {
+      "work": "Cloudflare",
+      "kind": "website",
+      "year": null,
+      "how": "Caches customers' sites in data centers around the world."
+    },
+    {
+      "work": "Netflix Open Connect",
+      "kind": "device",
+      "year": null,
+      "how": "Places video servers inside or near internet providers' networks."
+    },
+    {
+      "work": "Steam",
+      "kind": "software",
+      "year": null,
+      "how": "Downloads games from content servers in many regions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Content delivery network",
+      "url": "https://en.wikipedia.org/wiki/Content_delivery_network",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CDN (MDN Glossary)",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/CDN",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

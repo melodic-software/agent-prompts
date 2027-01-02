@@ -1,0 +1,50 @@
+{
+  "term": "Round-robin load balancing",
+  "aka": ["round robin"],
+  "meaning": "Requests are dealt out to the servers in turn, like cards around a table: first, second, third, then the first again.",
+  "definition": "Load-balancing algorithm that assigns requests to servers in fixed rotation, ignoring their load.",
+  "phrases": [
+    "give each server a request in turn, then start over",
+    "simplest way to share visitors equally between three identical servers",
+    "each page refresh is answered by the next machine in line",
+    "three equal machines, no idea about load, just want it fair and dumb",
+    "nginx does this by default when i list several upstream servers",
+    "the hostname in the page footer goes a, b, c, a, b, c on reload",
+    "take turns servers equal rotation",
+    "kids on the swing: everybody once, then the first kid again, but with servers"
+  ],
+  "examples": [
+    {
+      "work": "HAProxy",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it among its balancing methods."
+    },
+    {
+      "work": "NGINX",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it unless another balancing method is chosen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NGINX: Using nginx as HTTP load balancer",
+      "url": "https://nginx.org/en/docs/http/load_balancing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Load Balancing, NGINX documentation",
+      "url": "https://docs.nginx.com/nginx/admin-guide/load-balancer/http-load-balancer/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Load balancing (computing)",
+      "url": "https://en.wikipedia.org/wiki/Load_balancing_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Multimodal diffusion transformer",
+  "aka": ["MMDiT", "MM-DiT"],
+  "meaning": "The inside design of newer picture makers, where words and picture pieces pass through the same layers, each with its own settings, and keep influencing each other in both directions.",
+  "definition": "Diffusion transformer with separate weights for text and image tokens, joined through shared attention.",
+  "phrases": [
+    "why do newer AI image makers spell words in pictures so much better",
+    "which network design lets text and image patches look at each other",
+    "what is inside Stable Diffusion 3 instead of the older network",
+    "my own image network barely hears the text, how do newer ones let both sides talk",
+    "diagram in the stable diffusion 3 paper with two lanes that meet again and again",
+    "two columns of boxes, one for words, one for the image, joined at every level",
+    "two streams, words and patches, joined",
+    "two interpreters at one table, each with own notes, both listening all the time"
+  ],
+  "examples": [
+    {
+      "work": "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Introduced the design with Stable Diffusion 3."
+    },
+    {
+      "work": "Qwen-Image",
+      "kind": "software",
+      "year": null,
+      "how": "Uses this design as its image-generating backbone."
+    },
+    {
+      "work": "Stable Diffusion 3",
+      "kind": "software",
+      "year": null,
+      "how": "Uses this network to turn noise into images."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stable Diffusion 3: Research Paper",
+      "url": "https://stability.ai/news/stable-diffusion-3-research-paper",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Diffusers welcomes Stable Diffusion 3",
+      "url": "https://huggingface.co/blog/sd3",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

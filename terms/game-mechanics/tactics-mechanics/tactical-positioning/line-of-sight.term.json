@@ -1,0 +1,51 @@
+{
+  "term": "Line of sight",
+  "aka": ["LOS"],
+  "meaning": "Whether one fighter can see another from where they stand, or whether a wall, hill or tree blocks the view.",
+  "definition": "Unobstructed view between two units, determining whether one can see the other.",
+  "phrases": [
+    "why can't I target the enemy behind that wall",
+    "I want guards to notice only what isn't hidden by walls",
+    "checking with a string whether my model sees the other one in Warhammer",
+    "my guards notice the thief through solid walls, how do i fix that",
+    "dungeons and dragons, can i cast it on someone who is around the corner",
+    "i step behind a tree and he does not see me anymore",
+    "can he see me wall between",
+    "like a land surveyor checking that one pole is visible from the other"
+  ],
+  "examples": [
+    {
+      "work": "XCOM 2",
+      "kind": "game",
+      "year": 2016,
+      "how": "Soldiers target enemies that they or their squadmates can see."
+    },
+    {
+      "work": "Frozen Synapse",
+      "kind": "game",
+      "year": 2011,
+      "how": "Soldiers shoot as soon as an enemy comes into view."
+    },
+    {
+      "work": "Warhammer 40,000",
+      "kind": "game",
+      "year": 1987,
+      "how": "Models must see their target past the terrain to shoot."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Line of sight (gaming)",
+      "url": "https://en.wikipedia.org/wiki/Line_of_sight_(gaming)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/programming/real-time-dynamic-cover-system-for-unreal-engine-4",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

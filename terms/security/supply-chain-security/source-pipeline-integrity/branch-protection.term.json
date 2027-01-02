@@ -1,0 +1,44 @@
+{
+  "term": "Branch protection",
+  "aka": [],
+  "meaning": "Nobody, not even an owner, can change the main copy of the project's code directly; every change must first be approved by someone else and pass the automatic tests.",
+  "definition": "Code host rules restricting who may change a branch and which reviews and checks must pass.",
+  "phrases": [
+    "someone pushed straight to main and broke everything, how do I forbid that",
+    "require a review and passing tests before anything lands in main",
+    "GitHub rejected my push and says I need a pull request",
+    "a trainee overwrote our official code on friday evening, it must never be possible again",
+    "wikipedia locks some pages against direct edits, we want that for our code",
+    "even as the boss i get refused when i save straight into the official version",
+    "lock official code, force approvals",
+    "newspaper editor here: nothing gets printed without sign-off and spell check, can code have that"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Repository settings let administrators require reviews and checks for a branch."
+    },
+    {
+      "work": "GitLab",
+      "kind": "website",
+      "year": null,
+      "how": "Protected branches limit who may push and merge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "About protected branches - GitHub Docs",
+      "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "par.nsf.gov",
+      "url": "https://par.nsf.gov/servlets/purl/10539256",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

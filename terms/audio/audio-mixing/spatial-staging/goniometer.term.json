@@ -1,0 +1,38 @@
+{
+  "term": "Goniometer",
+  "aka": ["vectorscope", "stereo vectorscope", "audio vectorscope"],
+  "meaning": "The studio display with a dancing tangle of glowing lines that shows how wide a recording is between left and right: upright line or broad cloud.",
+  "definition": "Stereo meter plotting left against right as a Lissajous figure, showing width, balance and phase.",
+  "phrases": [
+    "screen with a wobbling scribble that shows left and right sound",
+    "see how wide my song is between the two speakers",
+    "round glowing display with a jumping line next to the studio mixing desk",
+    "i can't hear whether my song is too narrow, is there a picture that shows it",
+    "green squiggly ball on a little screen in photos of mastering studios",
+    "the scribble stands up straight for one voice and becomes a fuzzy ball with the choir",
+    "left right scribble display",
+    "gonzo meter or something, draws the music as a glowing ball of wool"
+  ],
+  "examples": [
+    {
+      "work": "Logic Pro",
+      "kind": "software",
+      "year": null,
+      "how": "Its MultiMeter plug-in includes this moving stereo display."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Goniometer (audio) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Goniometer_(audio)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

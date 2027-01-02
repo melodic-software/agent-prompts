@@ -1,0 +1,44 @@
+{
+  "term": "Dark mode",
+  "aka": ["dark theme"],
+  "meaning": "An app or website switches to light text on a nearly black background, which is more comfortable at night or in a dim room.",
+  "definition": "Color theme with light text and icons on dark surfaces.",
+  "phrases": [
+    "app screen turned black with white writing in the evening",
+    "bright white website hurts my eyes at night, want a black version",
+    "setting in YouTube that makes the whole background black",
+    "my partner complains that my phone lights up the whole bedroom",
+    "discord is nearly black from the start, i want all my programs like that",
+    "everything on my phone is black now and the writing is white",
+    "black background white writing setting",
+    "i watch stars at night and the laptop must not blind me"
+  ],
+  "examples": [
+    {
+      "work": "macOS",
+      "kind": "software",
+      "year": null,
+      "how": "A system setting turns windows, menus and the Dock dark."
+    },
+    {
+      "work": "YouTube",
+      "kind": "website",
+      "year": null,
+      "how": "An appearance setting puts videos and comments on a dark background."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dark mode - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dark_mode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "prefers-color-scheme, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-scheme",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

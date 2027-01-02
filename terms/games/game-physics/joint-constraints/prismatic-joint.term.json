@@ -1,0 +1,50 @@
+{
+  "term": "Prismatic joint",
+  "aka": ["slider joint", "slider constraint"],
+  "meaning": "A connection that lets one part move only straight in and out along a single line, without turning, like a drawer or an elevator in its shaft.",
+  "definition": "Joint that allows only translation along one axis between two bodies, with no relative rotation.",
+  "phrases": [
+    "connect a drawer so that it only slides in and out",
+    "elevator should move up and down but never tilt",
+    "link two parts so one glides along the other, like a piston",
+    "my sliding gate twists out of its rail when pushed, it should only glide",
+    "the tool in garry's mod that makes two props glide along one line",
+    "it goes out and back like a trombone and never twists",
+    "straight line sliding connection",
+    "kitchen fitter: how do i mount a tray on rails in a physics engine"
+  ],
+  "examples": [
+    {
+      "work": "Besiege",
+      "kind": "game",
+      "year": 2015,
+      "how": "Pistons push blocks straight out and back."
+    },
+    {
+      "work": "Box2D",
+      "kind": "software",
+      "year": null,
+      "how": "One of the built-in joints, with limits and a motor."
+    },
+    {
+      "work": "PhysX",
+      "kind": "software",
+      "year": null,
+      "how": "Included as a built-in joint type."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prismatic joint (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Prismatic_joint",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

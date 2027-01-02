@@ -1,0 +1,50 @@
+{
+  "term": "Structure of arrays",
+  "aka": ["SoA", "struct of arrays"],
+  "meaning": "Storing a big collection as one list per property, all positions together, all speeds together, instead of keeping each item's properties bundled side by side.",
+  "definition": "Memory layout storing each field of many records in its own contiguous array.",
+  "phrases": [
+    "keep all positions in one list and all speeds in another",
+    "lay out thousands of particles so updating only positions is fast",
+    "bundling everything per enemy makes my game's update loop slow",
+    "100k particles, should x, y and z each get their own array",
+    "unity dots packs all positions together instead of whole objects",
+    "not a list of people but a list of names, a list of ages, a list of heights",
+    "separate list for every field",
+    "sort laundry into socks, shirts, trousers, not one pile per family member, for data"
+  ],
+  "examples": [
+    {
+      "work": "Data-Oriented Design",
+      "kind": "book",
+      "year": 2018,
+      "how": "Richard Fabian's book discusses arranging game data by use."
+    },
+    {
+      "work": "Unity Entities",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps each component type in its own array within a memory chunk."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AoS and SoA",
+      "url": "https://en.wikipedia.org/wiki/Structure_of_arrays",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ECS FAQ",
+      "url": "https://github.com/SanderMertens/ecs-faq",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

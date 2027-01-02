@@ -1,0 +1,44 @@
+{
+  "term": "Indirect lighting",
+  "aka": ["Indirect illumination", "Bounce light"],
+  "meaning": "The share of a room's light that reaches a spot only after hitting walls, floor or ceiling first, never straight from the lamp or sun.",
+  "definition": "Light reaching a surface after at least one bounce off other surfaces.",
+  "phrases": [
+    "corner without any sun is still softly lit, where from",
+    "make the area under my 3D table less black without adding lamps",
+    "lamp pointed at the ceiling that lights the entire living room",
+    "no lamp points under the sofa, yet it is not black there, but in my game it is",
+    "hidden strips behind the ceiling edge that only shine at the wall",
+    "when i open the curtains the back of the room gets brighter although no sunbeam goes there",
+    "second-hand light from walls and ceiling",
+    "my aunt wants a lamp you cannot look into, the brightness should come off the ceiling"
+  ],
+  "examples": [
+    {
+      "work": "Mirror's Edge",
+      "kind": "game",
+      "year": 2008,
+      "how": "Colored walls spread soft, tinted light over white rooms."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Godot documentation: Signed distance field global illumination (SDFGI)",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/global_illumination/using_sdfgi.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Global illumination",
+      "url": "https://en.wikipedia.org/wiki/Indirect_illumination",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Revisiting Physically Based Shading at Imageworks (slides)",
+      "url": "https://blog.selfshadow.com/publications/s2017-shading-course/imageworks/s2017_pbs_imageworks_slides_v2.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

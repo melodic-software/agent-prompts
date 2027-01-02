@@ -1,0 +1,38 @@
+{
+  "term": "Identity federation",
+  "aka": ["Federated identity", "Federation"],
+  "meaning": "Separate organizations agree to trust each other's logins, so an account from your own university or employer also opens an outside organization's website, without a new account there.",
+  "definition": "Trust arrangement in which relying parties accept authentication from another organization's identity provider.",
+  "phrases": [
+    "Why does a journal website send me to my university's login page?",
+    "Let partner companies' staff use our site with their own work accounts",
+    "Signing in to another campus's Wi-Fi with my home university account",
+    "don't want to create 300 guest accounts just because we work with a partner firm",
+    "using my own country's electronic id to log in to another eu country's government site",
+    "library website asks me to pick my institution from a list, then i log in there",
+    "organizations trusting each other's logins",
+    "like a driving licence from home that other countries just accept"
+  ],
+  "examples": [
+    {
+      "work": "SAML 2.0",
+      "kind": "standard",
+      "year": 2005,
+      "how": "Defines signed messages that carry a login from one organization to another."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST SP 800-63B",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Federated identity",
+      "url": "https://en.wikipedia.org/wiki/Federated_identity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

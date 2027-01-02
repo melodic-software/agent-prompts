@@ -1,0 +1,44 @@
+{
+  "term": "Open state",
+  "aka": ["Opened state"],
+  "meaning": "A menu, dropdown or pop-up panel is currently showing its contents on screen, rather than being tucked away behind its button.",
+  "definition": "State of a menu, disclosure, dialog or picker whose content is showing.",
+  "phrases": [
+    "style the button differently while its menu is showing",
+    "arrow should flip while the dropdown list is out",
+    "language picker in the page header is showing its list",
+    "the menu button should look different for as long as its list is hanging out",
+    "windows start button stays lit while the start menu is up",
+    "i clicked the three lines and now the list is there until i click away",
+    "dropdown currently showing menu visible",
+    "the kiosk shutter is up and you can see everything on the counter"
+  ],
+  "examples": [
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "The Start menu stays above the desktop until it is dismissed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Selectors Level 4",
+      "url": "https://www.w3.org/TR/selectors-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "react-spectrum.adobe.com",
+      "url": "https://react-spectrum.adobe.com/v3/Tooltip.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": ":open, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/:open",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

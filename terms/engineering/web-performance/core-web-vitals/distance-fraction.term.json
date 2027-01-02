@@ -1,0 +1,31 @@
+{
+  "term": "Distance fraction",
+  "aka": [],
+  "meaning": "When something on a page jumps, this number says how far it moved compared with the screen's longer side.",
+  "definition": "Layout shift score factor: greatest distance an unstable element moved, divided by the viewport's larger dimension.",
+  "phrases": [
+    "Something slid a quarter of the screen, how does that count",
+    "Work out how far a block jumped, relative to screen size",
+    "Which part of the jumpiness formula covers how far things moved",
+    "my ad pushed the article down 200 pixels, what do i divide that by",
+    "web.dev example says the box moved 25 percent of the screen height, which value",
+    "the block slid down by half my phone screen, so i write 0.5",
+    "shift length divided by screen side",
+    "i'm a mover: how far did that block slide, counted in screens"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cumulative Layout Shift (CLS) - web.dev",
+      "url": "https://web.dev/articles/cls",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LayoutShift - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/LayoutShift",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

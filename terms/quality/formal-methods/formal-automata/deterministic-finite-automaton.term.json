@@ -1,0 +1,56 @@
+{
+  "term": "Deterministic finite automaton",
+  "aka": ["DFA", "deterministic finite-state machine"],
+  "meaning": "A simple machine reads text one letter at a time, always has exactly one next place to go, and says yes or no at the end.",
+  "definition": "Finite automaton with exactly one transition per state and input symbol, accepting or rejecting words.",
+  "phrases": [
+    "diagram of circles and arrows with exactly one arrow per letter",
+    "recognize a pattern in one pass without ever backtracking",
+    "machine from computer science class that accepts or rejects a word",
+    "i need to check a serial number letter by letter with almost no memory",
+    "jflap homework where every circle needs one arrow for 0 and one for 1",
+    "i follow the arrows with my finger, never have to choose, and end in a double circle",
+    "one next state per letter, recognizer",
+    "board game without choices, each letter names the only square you can go to"
+  ],
+  "examples": [
+    {
+      "work": "Compilers: Principles, Techniques, and Tools",
+      "kind": "book",
+      "year": 1986,
+      "how": "Uses these machines to split source code into tokens."
+    },
+    {
+      "work": "Finite Automata and Their Decision Problems",
+      "kind": "paper",
+      "year": 1959,
+      "how": "Rabin and Scott's classic paper on finite machines and their variants."
+    },
+    {
+      "work": "Flex",
+      "kind": "software",
+      "year": null,
+      "how": "Generates text scanners driven by such a machine."
+    }
+  ],
+  "sources": [
+    {
+      "title": "UAX #29: Unicode Text Segmentation",
+      "url": "https://www.unicode.org/reports/tr29/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The LLVM Target-Independent Code Generator",
+      "url": "https://llvm.org/docs/CodeGenerator.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deterministic finite automaton",
+      "url": "https://en.wikipedia.org/wiki/Deterministic_finite_automaton",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Windowed mode",
+  "aka": [],
+  "meaning": "The game runs in an ordinary frame with a title bar on the desktop, so you can move it, resize it and see other programs beside it.",
+  "definition": "Display mode running the program in a bordered, movable desktop window.",
+  "phrases": [
+    "game runs in a small frame with a title bar",
+    "play in a movable frame next to my browser",
+    "Minecraft does not fill the whole monitor when it starts",
+    "i want to watch a tutorial next to the game on my only screen",
+    "old Solitaire on Windows sat in its own frame that i could drag around",
+    "i press alt enter, the game shrinks and has an x in the corner",
+    "small resizable game on desktop",
+    "game in a box that i can push aside so mum sees my homework"
+  ],
+  "examples": [
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "The computer version starts in a normal desktop window."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Demystifying Fullscreen Optimizations",
+      "url": "https://devblogs.microsoft.com/directx/demystifying-full-screen-optimizations/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crash (computing), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Crash_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

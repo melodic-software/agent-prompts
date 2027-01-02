@@ -1,0 +1,44 @@
+{
+  "term": "Path MTU Discovery",
+  "aka": ["PMTUD"],
+  "meaning": "The sender finds out by trial how big a chunk of data may be, so that it fits through every link on the way without being cut up.",
+  "definition": "Technique for finding the largest MTU usable along a whole path without fragmentation.",
+  "phrases": [
+    "small messages get through the VPN but big ones just hang",
+    "find the largest chunk size that fits the whole route",
+    "connection opens fine, then freezes as soon as a large file starts",
+    "admin blocked all icmp and now some large downloads hang",
+    "windows ping -f -l 1472, guessing lower until the complaint about splitting stops",
+    "log says frag needed and df set, next hop accepts only 1400",
+    "icmp too big message route limit",
+    "moving van sends a scout ahead to find the lowest bridge on the way"
+  ],
+  "examples": [
+    {
+      "work": "RFC 8201",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Defines the method for IPv6."
+    },
+    {
+      "work": "RFC 1191",
+      "kind": "standard",
+      "year": 1990,
+      "how": "Defines the method for IPv4."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8201: Path MTU Discovery for IP version 6",
+      "url": "https://www.rfc-editor.org/rfc/rfc8201.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Path MTU Discovery",
+      "url": "https://en.wikipedia.org/wiki/Path_MTU_Discovery",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

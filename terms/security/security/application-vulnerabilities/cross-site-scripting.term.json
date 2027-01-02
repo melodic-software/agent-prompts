@@ -1,0 +1,44 @@
+{
+  "term": "Cross-site scripting",
+  "aka": ["XSS"],
+  "meaning": "Someone types program code into a comment or link on a website, and it then runs in the browsers of other visitors as if the site had written it.",
+  "definition": "Injection vulnerability that lets attackers run script in other users' browsers under a trusted site's origin.",
+  "phrases": [
+    "a comment on my site makes a popup appear for every visitor",
+    "keep text that users post from running as code on my page",
+    "opening a profile page on a social network made me repost something",
+    "how do i show visitor text so that script tags stay harmless letters",
+    "tweetdeck in 2014, a tweet with a heart that retweeted itself in everyone's browser",
+    "i typed script alert into a text box and a little window popped up",
+    "visitor text becomes running javascript",
+    "a kid wrote a magic spell in the guest book and now the page obeys him"
+  ],
+  "examples": [
+    {
+      "work": "TweetDeck worm",
+      "kind": "event",
+      "year": 2014,
+      "how": "A tweet containing a script made viewers' accounts repost it"
+    },
+    {
+      "work": "Samy worm",
+      "kind": "event",
+      "year": 2005,
+      "how": "A script in a MySpace profile copied itself to every viewer's profile"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cross-site scripting, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cross-site_scripting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross Site Scripting, OWASP",
+      "url": "https://owasp.org/www-community/attacks/xss/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "term": "Spatial audio",
+  "aka": ["3D audio", "Positional audio"],
+  "meaning": "Through headphones or speakers, noises seem to come from certain places around you, even above or behind, so you can hear where something is.",
+  "definition": "Recording, processing and reproduction of sound so sources appear positioned in three-dimensional space.",
+  "phrases": [
+    "hear in headphones from which side the enemy is coming",
+    "sounds all around me, even above and behind",
+    "voices whisper around your head in Hellblade",
+    "want to feel inside my game, with noises above, behind and beside me",
+    "songs on apple music where the instruments stand around me",
+    "earphones in and a fly seems to circle round my head",
+    "noises placed all around listener",
+    "a cinema for the ears where things also come from the ceiling"
+  ],
+  "examples": [
+    {
+      "work": "Half-Life: Alyx",
+      "kind": "game",
+      "year": 2020,
+      "how": "Sounds stay in place around you while you turn your head."
+    },
+    {
+      "work": "Hellblade: Senua's Sacrifice",
+      "kind": "game",
+      "year": 2017,
+      "how": "Voices seem to move closely around your head in headphones."
+    },
+    {
+      "work": "PUBG: Battlegrounds",
+      "kind": "game",
+      "year": 2017,
+      "how": "Shots and footsteps tell you where other players are."
+    }
+  ],
+  "sources": [
+    {
+      "title": "valvesoftware.github.io",
+      "url": "https://valvesoftware.github.io/steam-audio/doc/unity/guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developer.android.com",
+      "url": "https://developer.android.com/media/grow/spatial-audio?hl=en",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D audio effect (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/3D_audio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

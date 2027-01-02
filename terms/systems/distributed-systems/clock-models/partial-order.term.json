@@ -1,0 +1,56 @@
+{
+  "term": "Partial order",
+  "aka": ["Partial ordering"],
+  "meaning": "An arrangement in which some pairs have a clear before and after, but for other pairs neither comes first, as with tasks that do not depend on each other.",
+  "definition": "Binary relation that orders some pairs of elements and may leave others incomparable, without cycles.",
+  "phrases": [
+    "for some events nobody can say which came first",
+    "arrange tasks where only some must come before others",
+    "two people edited at the same time, so neither edit is earlier",
+    "i have a heap of chores, some depend on each other and others do not care",
+    "the technology tree in civilization, some inventions need others first but many do not",
+    "i try to sort the list, but for some pairs there is simply no earlier or later",
+    "only some pairs comparable",
+    "socks before shoes, but the hat can go on whenever you like"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Contrasts the order of causality with one single sequence of everything."
+    },
+    {
+      "work": "Time, Clocks, and the Ordering of Events in a Distributed System",
+      "kind": "paper",
+      "year": 1978,
+      "how": "Describes the events of a distributed system in this way."
+    },
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Commits on separate branches have no before and after between them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Partially ordered set",
+      "url": "https://en.wikipedia.org/wiki/Partially_ordered_set",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Time, Clocks, and the Ordering of Events in a Distributed System",
+      "url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

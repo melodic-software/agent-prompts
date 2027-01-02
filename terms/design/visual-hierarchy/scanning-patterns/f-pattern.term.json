@@ -1,0 +1,38 @@
+{
+  "term": "F-pattern",
+  "aka": ["F-shaped pattern", "F-shaped reading pattern", "F-pattern scanning"],
+  "meaning": "People skim a wall of text by reading the top lines, then shorter bits lower down, then only glancing down the left side.",
+  "definition": "Eye-tracking scanpath on text pages: two horizontal sweeps near the top, then a left-side vertical scan.",
+  "phrases": [
+    "visitors only read the first lines and the left side",
+    "heatmap of a web page looks like a capital letter",
+    "stop people from missing text on the right of long paragraphs",
+    "nobody sees the important sentence at the far end of my long lines",
+    "nielsen's famous eye tracking pictures, red on top and red down one edge",
+    "i read the first two rows, then only the beginnings of the others",
+    "skimming top rows and left edge",
+    "my pupils read two lines, then slide down the margin, which letter does that make"
+  ],
+  "examples": [
+    {
+      "work": "F-Shaped Pattern For Reading Web Content (Jakob Nielsen)",
+      "kind": "paper",
+      "year": 2006,
+      "how": "Eye-tracking heatmaps of web pages showed the shape and made it widely known."
+    }
+  ],
+  "sources": [
+    {
+      "title": "F-pattern, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/F-pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "F-Shaped Pattern of Reading on the Web, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

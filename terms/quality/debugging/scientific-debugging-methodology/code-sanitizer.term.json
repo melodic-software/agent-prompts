@@ -1,0 +1,50 @@
+{
+  "term": "Code sanitizer",
+  "aka": ["Sanitizer", "runtime sanitizer"],
+  "meaning": "A family of build options that add hidden checks to a program, so that it reports forbidden operations while it runs, even if nothing seems wrong.",
+  "definition": "Dynamic analysis tool, typically compiler instrumentation plus runtime library, that reports a class of errors during execution.",
+  "phrases": [
+    "compiler switch that makes my program check itself while running",
+    "catch hidden mistakes in C++ that only sometimes cause trouble",
+    "our test server should build with extra checks for illegal operations",
+    "our c++ passes all tests but i don't trust it, can the compiler build in some watchdogs",
+    "xcode scheme has checkboxes for memory, thread and undefined behavior checks",
+    "i added -fsanitize and now my program complains about things while it runs",
+    "compiler runtime checks memory threads overflow",
+    "some cleaning spray for code, an option that finds the dirt while it runs"
+  ],
+  "examples": [
+    {
+      "work": "Clang",
+      "kind": "software",
+      "year": null,
+      "how": "Offers several as build options, one for each error class."
+    },
+    {
+      "work": "GCC",
+      "kind": "software",
+      "year": null,
+      "how": "Supports several of them through its build options."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MemorySanitizer, Clang documentation",
+      "url": "https://clang.llvm.org/docs/MemorySanitizer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Setting up a new project - OSS-Fuzz",
+      "url": "https://google.github.io/oss-fuzz/getting-started/new-project-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Code sanitizer, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Code_sanitizer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

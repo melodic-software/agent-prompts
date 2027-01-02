@@ -1,0 +1,38 @@
+{
+  "term": "Initial snapshot",
+  "aka": ["initial load"],
+  "meaning": "Before a feed of live changes can begin, everything already in the table is copied once as it stands at that moment, as the starting point.",
+  "definition": "Consistent one-time copy of existing rows that change data capture takes before streaming subsequent changes.",
+  "phrases": [
+    "change feed shows only new edits, where are the existing rows",
+    "copy everything once first, then keep following the changes",
+    "new search index is empty except for products edited since yesterday",
+    "connected the live feed today, but last year's customers never show up in the new system",
+    "dropbox on a new laptop first pulls everything down, afterwards just the edits",
+    "on first start it reads the complete table for an hour, then new edits trickle in",
+    "one time complete copy before streaming",
+    "new colleague hears the whole story so far, from then on only the daily news"
+  ],
+  "examples": [
+    {
+      "work": "Debezium",
+      "kind": "software",
+      "year": null,
+      "how": "By default copies existing rows on first start, then streams changes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Debezium connector for PostgreSQL - Debezium Documentation",
+      "url": "https://debezium.io/documentation/reference/stable/connectors/postgresql.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shapes",
+      "url": "https://electric-sql.com/docs/guides/shapes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

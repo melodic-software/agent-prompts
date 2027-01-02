@@ -1,0 +1,38 @@
+{
+  "term": "Physical sector size",
+  "aka": ["physical block size"],
+  "meaning": "The smallest piece that a drive can really write in one go inside, often 4096 bytes, even if it tells the computer that it works in 512-byte pieces.",
+  "definition": "Unit a drive reads and writes internally, possibly larger than its logical sector size.",
+  "phrases": [
+    "drive says 512 bytes but really works in 4096 byte pieces",
+    "which block size should I pick so writes are not slow",
+    "disk tool shows two different numbers for the same drive",
+    "want to line up my partition with the chunks the platter truly uses",
+    "second number in the fdisk output, the 4096 after the slash",
+    "hard disk label says 512e, so what is the real chunk inside",
+    "true internal write unit of disk",
+    "baker's view: the disk only bakes full trays, how many bytes fit on one tray"
+  ],
+  "examples": [
+    {
+      "work": "OpenZFS",
+      "kind": "software",
+      "year": null,
+      "how": "Its ashift property should match this size of the drives."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Linux kernel ABI: sysfs-block",
+      "url": "https://www.kernel.org/doc/Documentation/ABI/stable/sysfs-block",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Advanced Format (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Advanced_Format",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

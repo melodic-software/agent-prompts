@@ -1,0 +1,50 @@
+{
+  "term": "4:3 aspect ratio",
+  "aka": ["4:3", "1.33:1"],
+  "meaning": "The boxy shape of old tube televisions and early computer monitors: only a third wider than it is high.",
+  "definition": "Aspect ratio of 4 units by 3, standard for silent film, analog television and early monitors.",
+  "phrases": [
+    "boxy picture shape of old televisions",
+    "black bars left and right on old TV shows",
+    "how was Friends shaped when it first aired on TV",
+    "i want my clip to feel like a 90s home tape, which shape was that",
+    "zack snyder's justice league came out nearly square instead of wide",
+    "grandpa's computer runs at 1024 by 768 and the screen is squarish",
+    "squarish tube tv screen shape",
+    "i teach, and my slides from 2003 don't fill the new classroom display"
+  ],
+  "examples": [
+    {
+      "work": "Zack Snyder's Justice League",
+      "kind": "film",
+      "year": 2021,
+      "how": "The whole superhero film is shown in a tall, boxy frame."
+    },
+    {
+      "work": "Friends",
+      "kind": "series",
+      "year": 1994,
+      "how": "It was first broadcast for the boxy televisions of its time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Technical Note TN2162: Uncompressed Y'CbCr Video in QuickTime Files",
+      "url": "https://developer.apple.com/library/archive/technotes/tn2162/_index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Aspect ratio (image)",
+      "url": "https://en.wikipedia.org/wiki/Aspect_ratio_(image)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "David Bordwell's website on cinema   click for CV",
+      "url": "https://davidbordwell.net/blog/category/film-technique-widescreen/page/2",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

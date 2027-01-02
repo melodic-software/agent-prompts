@@ -1,0 +1,50 @@
+{
+  "term": "Sidechain compression",
+  "aka": ["keyed compression"],
+  "meaning": "One sound automatically pushes another down, such as a dance track where everything dips on each kick drum and swells back in between.",
+  "definition": "Compression whose gain reduction is triggered by a separate key signal, not the processed signal.",
+  "phrases": [
+    "dance music where everything seems to breathe with the kick drum",
+    "I want the bass to get out of the way of the kick",
+    "pumping synth sound like in Call on Me by Eric Prydz",
+    "bass and kick hit together and my club track turns to mush, one should make way",
+    "deadmau5 pads that shrink on each beat and swell up again",
+    "wum, wum, wum, the synth dives under every beat",
+    "kick pushes bass down automatically",
+    "yoga teacher, this dance music inhales and exhales with the drum, how do they do that"
+  ],
+  "examples": [
+    {
+      "work": "Call on Me",
+      "kind": "music",
+      "year": 2004,
+      "how": "In Eric Prydz's track, the music pumps in time with the kick."
+    },
+    {
+      "work": "One More Time",
+      "kind": "music",
+      "year": 2000,
+      "how": "Daft Punk's track is known for music that dips with the kick."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unity Manual: Audio Mixer Inspectors",
+      "url": "https://docs.unity3d.com/Manual/AudioMixerInspectors.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic range compression: side-chaining (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sidechain_compression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Bandwidth",
+  "aka": [],
+  "meaning": "The most data a connection could carry each second, like the width of a pipe, whatever amount actually arrives.",
+  "definition": "Maximum data rate of a network link or path, usually in bits per second.",
+  "phrases": [
+    "what does the megabits number in my internet plan mean",
+    "how much data could this line carry at most",
+    "four people streaming at once and the line is too small",
+    "do i need the bigger internet contract for two 4k tvs",
+    "netflix wants 15 mbps for 4k, what exactly is that number",
+    "the box says up to 1000 mbit per second",
+    "maximum data per second of line",
+    "how fat is the hose, not how soon the first drop comes out"
+  ],
+  "examples": [
+    {
+      "work": "Speedtest by Ookla",
+      "kind": "website",
+      "year": null,
+      "how": "Estimates how fast a connection can download and upload."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Guide to Integrating Forensic Techniques into Incident Response (NIST SP 800-86)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-86.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chain Replication for Supporting High Throughput and Availability (van Renesse and Schneider)",
+      "url": "https://www.cs.cornell.edu/home/rvr/papers/OSDI04.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bandwidth (computing)",
+      "url": "https://en.wikipedia.org/wiki/Bandwidth_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Wide event",
+  "aka": ["canonical log line", "wide structured event"],
+  "meaning": "One single, very detailed entry per request with dozens or hundreds of fields, such as user, version and duration, instead of many small messages scattered about.",
+  "definition": "Single richly attributed structured log record per request and service.",
+  "phrases": [
+    "one log entry per request with everything in it",
+    "twenty log lines per request, and I have to join them",
+    "find out which customers and versions have the slow requests",
+    "our logs are chatter, i'd rather have a complete record at the end of every request",
+    "stripe's blog described one fat line written at the end of each request",
+    "one json blob with user, cart size, version, cache hits and duration all together",
+    "single rich record per request",
+    "like a hospital discharge letter, everything on one sheet instead of twenty sticky notes, for requests"
+  ],
+  "examples": [
+    {
+      "work": "Observability Engineering",
+      "kind": "book",
+      "year": 2022,
+      "how": "Recommends events with many fields as the basis of observability."
+    },
+    {
+      "work": "Honeycomb",
+      "kind": "software",
+      "year": null,
+      "how": "Is built around searching events with many fields."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fast and flexible observability with canonical log lines | Stripe",
+      "url": "https://stripe.com/blog/canonical-log-lines",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Observability is a Many-Splendored Definition, charity.wtf",
+      "url": "https://charity.wtf/2020/03/03/observability-is-a-many-splendored-thing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

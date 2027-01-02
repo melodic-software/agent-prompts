@@ -1,0 +1,44 @@
+{
+  "term": "Surface relief",
+  "aka": ["relief"],
+  "meaning": "Patches, seams, straps or carved figures stand out a little from the surface behind them but stay attached to it, so they catch light and cast small shadows.",
+  "definition": "Forms raised from or sunk into a surface while remaining attached to it.",
+  "phrases": [
+    "carved figures that stick out of a wall but are still part of it",
+    "my character's jacket looks flat, the seams should stand out",
+    "raised portrait on a coin, what is that called",
+    "my belt and pockets look painted on, they should stick out a bit",
+    "parthenon riders that stand out from the wall but are not free figures",
+    "i run my finger over it and feel the letters, they are raised",
+    "raised detail attached to background",
+    "baker here, the picture rises out of the cookie but stays part of the dough"
+  ],
+  "examples": [
+    {
+      "work": "Gates of Paradise",
+      "kind": "artwork",
+      "year": 1452,
+      "how": "Ghiberti's gilded bronze panels show scenes rising from the background."
+    },
+    {
+      "work": "Trajan's Column",
+      "kind": "building",
+      "year": 113,
+      "how": "A carved band of raised scenes winds up the column."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Filter effects reference, Adobe Photoshop",
+      "url": "https://helpx.adobe.com/photoshop/using/filter-effects-reference.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Relief",
+      "url": "https://en.wikipedia.org/wiki/Relief",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

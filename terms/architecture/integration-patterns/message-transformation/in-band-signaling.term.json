@@ -1,0 +1,38 @@
+{
+  "term": "in-band signaling",
+  "aka": [],
+  "meaning": "Commands travel mixed into the same stream as the conversation or content itself, so anyone who can imitate the command inside that content can trick the system.",
+  "definition": "Signaling that sends control information in the same channel as the user data.",
+  "phrases": [
+    "whistling a tone into the phone made the network obey",
+    "keep commands and content on one shared line",
+    "text I typed was treated as a command by the system",
+    "my serial device treats certain characters in the data as an order to disconnect",
+    "typing +++ath0 in irc made other people's modems hang up",
+    "pressing phone keys during the call beeps and the machine at the bank reacts",
+    "control tones inside the voice channel",
+    "teacher dictates and pupils also write down stop talking, because it's all one voice"
+  ],
+  "examples": [
+    {
+      "work": "Pirates of Silicon Valley",
+      "kind": "film",
+      "year": 1999,
+      "how": "Young Jobs and Wozniak use a blue box to trick the phone network."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Defending Against Indirect Prompt Injection Attacks With Spotlighting",
+      "url": "https://arxiv.org/pdf/2403.14720",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "In-band signaling",
+      "url": "https://en.wikipedia.org/wiki/In-band_signaling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

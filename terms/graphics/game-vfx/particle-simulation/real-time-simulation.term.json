@@ -1,0 +1,50 @@
+{
+  "term": "Real-time simulation",
+  "aka": [],
+  "meaning": "Water, smoke or cloth is worked out live while you watch, so it answers to whatever you do and never repeats exactly.",
+  "definition": "Simulation computing physical behavior as fast as wall-clock time, so it responds to input.",
+  "phrases": [
+    "smoke that reacts when I walk through it",
+    "water calculated live instead of a recorded animation",
+    "sand and lava flow differently each time I dig",
+    "players should pour the potion themselves and see it slosh differently each time",
+    "in from dust i dump a ball of water and it finds its own way downhill",
+    "i poke the curtain and it swings back, never twice the same way",
+    "water and cloth reacting live",
+    "like a puppet player who improvises instead of a filmed show"
+  ],
+  "examples": [
+    {
+      "work": "Noita",
+      "kind": "game",
+      "year": 2019,
+      "how": "Liquids, powders, fire and gases are simulated as you play."
+    },
+    {
+      "work": "From Dust",
+      "kind": "game",
+      "year": 2011,
+      "how": "Players reshape land while water and lava flow in response."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Real-time simulation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Real-time_simulation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3, Chapter 30: Real-Time Simulation and Rendering of 3D Fluids",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-v-physics-simulation/chapter-30-real-time-simulation-and-rendering-3d-fluids",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real Time Dynamic Fracture with Volumetric Approximate Convex Decompositions",
+      "url": "https://matthias-research.github.io/pages/publications/fractureSG2013.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

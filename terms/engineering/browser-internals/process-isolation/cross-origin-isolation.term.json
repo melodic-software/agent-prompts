@@ -1,0 +1,37 @@
+{
+  "term": "Cross-origin isolation",
+  "aka": [],
+  "meaning": "My page must seal itself off from windows and files of other websites before the browser lets its background scripts share memory and use very exact clocks.",
+  "definition": "Document state, set by COOP and COEP headers, permitting SharedArrayBuffer and high-resolution timers.",
+  "phrases": [
+    "shared memory is undefined in my web page",
+    "which headers do I need for threads in the browser",
+    "images from other sites break after I added two security headers",
+    "strict headers gave me fast threads but my ads and embedded maps are gone",
+    "ffmpeg.wasm says the shared buffer is not defined until my server sends two headers",
+    "script clock only gives rounded numbers until the page is closed off from others",
+    "headers to unlock browser threads",
+    "i need a clean room for my page where only checked files may enter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Making your website cross-origin isolated using COOP and COEP",
+      "url": "https://web.dev/articles/coop-coep",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTML Standard: Import maps",
+      "url": "https://html.spec.whatwg.org/multipage/webappapis.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SharedArrayBuffer",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

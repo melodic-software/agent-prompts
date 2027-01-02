@@ -1,0 +1,44 @@
+{
+  "term": "PPO",
+  "aka": ["proximal policy optimization"],
+  "meaning": "An AI learns by trial and reward, but each update may change its behavior only a little, so that one lucky try does not ruin what it already does well.",
+  "definition": "Policy gradient algorithm that clips or penalizes updates to keep the new policy near the old.",
+  "phrases": [
+    "my game-playing AI gets better and then suddenly forgets everything",
+    "learning from rewards in small, safe steps instead of wild jumps",
+    "which method trained the bots that beat professional Dota 2 players",
+    "one weird batch of rewards wrecked my walking robot, i want a limit per update",
+    "the default trainer in unity ml-agents for game characters",
+    "my settings say clip range 0.2, what kind of training is that",
+    "clipped updates reinforcement learning",
+    "with horses i change only a little each day, do robots learn that way"
+  ],
+  "examples": [
+    {
+      "work": "Dota 2 with Large Scale Deep Reinforcement Learning",
+      "kind": "paper",
+      "year": 2019,
+      "how": "Trains the OpenAI Five bots with it through self-play."
+    },
+    {
+      "work": "Proximal Policy Optimization Algorithms",
+      "kind": "paper",
+      "year": 2017,
+      "how": "Introduces the algorithm."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Proximal policy optimization",
+      "url": "https://en.wikipedia.org/wiki/Proximal_policy_optimization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Proximal Policy Optimization, Spinning Up",
+      "url": "https://spinningup.openai.com/en/latest/algorithms/ppo.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

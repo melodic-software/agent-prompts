@@ -1,0 +1,38 @@
+{
+  "term": "Anonymous memory",
+  "aka": ["Anonymous page"],
+  "meaning": "The part of a program's working space that holds only its own scratch data and matches no file on disk, so it can only be moved out to swap space.",
+  "definition": "Memory with no backing file, such as heap and stack, zero-filled on first use.",
+  "phrases": [
+    "which part of a program's RAM does not come from any file",
+    "get a large empty block of RAM without having a file behind it",
+    "the system cannot free this RAM because there is no swap",
+    "want to know how much ram is truly my program's own data, not cached files",
+    "/proc/meminfo on linux has a line AnonPages, what is counted there",
+    "pmap shows [ anon ] beside big blocks instead of a file name",
+    "heap stack memory not file backed",
+    "scratch paper that belongs to no folder, where does it go when the desk is full"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Reports it separately from file pages in its memory statistics"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Memory management concepts overview",
+      "url": "https://www.kernel.org/doc/html/latest/admin-guide/mm/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "madvise(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/madvise.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

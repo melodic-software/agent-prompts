@@ -1,0 +1,38 @@
+{
+  "term": "Blameless postmortem",
+  "aka": ["blameless post-incident review"],
+  "meaning": "After an outage we want to write up what happened and learn from it, without punishing or shaming whoever pressed the wrong button.",
+  "definition": "Incident postmortem that assumes reasonable actions and examines systemic causes instead of culprits.",
+  "phrases": [
+    "someone broke production and now hides it, afraid of being fired",
+    "how to review an outage without pointing fingers at a person",
+    "company published an honest outage report that names no culprit",
+    "junior deleted the database, how do we talk about it without tearing him apart",
+    "plane crash reports that say what to improve and never whom to punish",
+    "the write-up says 'an engineer ran the command' and there's no name anywhere",
+    "outage review, no culprit, learn together",
+    "when a window breaks i ask my pupils what happened, not who was naughty"
+  ],
+  "examples": [
+    {
+      "work": "Site Reliability Engineering",
+      "kind": "book",
+      "year": 2016,
+      "how": "Devotes a chapter to this way of learning from failure."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PagerDuty Postmortem Guide: The Blameless Postmortem",
+      "url": "https://postmortems.pagerduty.com/culture/blameless/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Site Reliability Engineering: Postmortem Culture",
+      "url": "https://sre.google/sre-book/postmortem-culture/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

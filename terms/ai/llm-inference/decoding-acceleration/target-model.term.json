@@ -1,0 +1,50 @@
+{
+  "term": "Target model",
+  "aka": [],
+  "meaning": "The large, trusted AI whose answers you actually want, while a small fast helper guesses ahead and the large one only approves or corrects.",
+  "definition": "Full model in speculative decoding that verifies drafted tokens and determines the output.",
+  "phrases": [
+    "which of the two paired models decides the final text",
+    "the large model that checks the small helper's guesses",
+    "setting up two models in vLLM, which one is the main one",
+    "which of the pair must stay at full quality, since its words are the ones that count",
+    "google's guess-ahead paper paired a small t5 with the 11b one, what is the 11b's role",
+    "the tiny one writes in grey, the huge one turns it black or strikes it out",
+    "big checker in guess-ahead pair",
+    "the chief physician who signs what the intern wrote, in ai terms"
+  ],
+  "examples": [
+    {
+      "work": "Accelerating Large Language Model Decoding with Speculative Sampling",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Pairs a large model with a faster drafting one."
+    },
+    {
+      "work": "Fast Inference from Transformers via Speculative Decoding",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Names the large model whose output must stay unchanged."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Accelerating Large Language Model Decoding with Speculative Sampling",
+      "url": "https://arxiv.org/abs/2302.01318",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Speculative decoding, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Speculative_decoding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NVIDIA: An Introduction to Speculative Decoding",
+      "url": "https://developer.nvidia.com/blog/an-introduction-to-speculative-decoding-for-reducing-latency-in-ai-inference/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

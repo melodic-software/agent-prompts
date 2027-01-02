@@ -1,0 +1,38 @@
+{
+  "term": "Test case prioritization",
+  "aka": ["test prioritization"],
+  "meaning": "Run all the checks, but put those most likely to reveal a fault at the front, so that bad news comes within minutes.",
+  "definition": "Ordering of test cases so the most valuable, such as likeliest to fail, run first.",
+  "phrases": [
+    "the failing check always comes at the very end",
+    "get bad news sooner from a two-hour run",
+    "run the ones that failed last time first",
+    "i wait ninety minutes to learn something broke, show me that first",
+    "pytest with --ff puts yesterday's failures at the start, then does everything else",
+    "all tests still run, only the suspicious ones come at the beginning now",
+    "order tests likely failures first",
+    "put the urgent letters on top, but deliver all my tests anyway"
+  ],
+  "examples": [
+    {
+      "work": "Jest",
+      "kind": "software",
+      "year": null,
+      "how": "Tends to start with tests that failed before or take long."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Regression testing",
+      "url": "https://en.wikipedia.org/wiki/Regression_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Rise of Test Impact Analysis - Martin Fowler",
+      "url": "https://martinfowler.com/articles/rise-test-impact-analysis.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

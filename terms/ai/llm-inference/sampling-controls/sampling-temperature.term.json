@@ -1,0 +1,56 @@
+{
+  "term": "Sampling temperature",
+  "aka": ["temperature"],
+  "meaning": "The dial that makes an AI's writing predictable and safe when low, or surprising and wild when high.",
+  "definition": "Sampling parameter dividing the logits: low values sharpen the distribution, high values flatten it.",
+  "phrases": [
+    "same question gives a wildly different answer every time",
+    "make the chatbot more creative or more predictable with one number",
+    "slider from 0 to 2 beside the prompt in an AI playground",
+    "for contracts i need it boring, for poems i want it a bit drunk",
+    "old bing chat had buttons for creative, balanced and precise",
+    "at 1.8 it writes pure nonsense, at 0.1 it says nearly the same every time",
+    "ai creativity randomness dial",
+    "how hot is the robot's head, cold he is strict, hot he babbles"
+  ],
+  "examples": [
+    {
+      "work": "Google AI Studio",
+      "kind": "website",
+      "year": null,
+      "how": "Lists it among the run settings of a prompt."
+    },
+    {
+      "work": "Ollama",
+      "kind": "software",
+      "year": null,
+      "how": "Lets users set it for each local model."
+    },
+    {
+      "work": "OpenAI Playground",
+      "kind": "website",
+      "year": null,
+      "how": "Shows it as a slider next to the prompt."
+    }
+  ],
+  "sources": [
+    {
+      "title": "How to generate text, Hugging Face",
+      "url": "https://huggingface.co/blog/how-to-generate",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Recurrent Neural Network Implementation from Scratch (Dive into Deep Learning)",
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/rnn-scratch.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Thinking Machines Lab: Defeating nondeterminism in LLM inference",
+      "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

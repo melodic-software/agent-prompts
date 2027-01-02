@@ -1,0 +1,50 @@
+{
+  "term": "Navmesh",
+  "aka": ["Navigation mesh"],
+  "meaning": "An invisible simplified floor plan, made of joined flat patches, tells computer characters where they can walk, so that they stay off walls, cliffs and furniture.",
+  "definition": "Mesh of connected polygons covering walkable surfaces, used as the pathfinding graph.",
+  "phrases": [
+    "how do enemies know which parts of the floor they can walk on",
+    "blue overlay on the ground that shows where characters can go",
+    "my character refuses to walk there although the floor looks free",
+    "my zombies walk into walls and off the cliff, they know nothing about the floor",
+    "counter-strike bots need an extra file per map before they can move, what's inside",
+    "the floor is covered with flat many-sided pieces and the guards only step on those",
+    "walkable floor polygons for characters",
+    "museum robot gets a plan of where there is floor and where glass cases stand"
+  ],
+  "examples": [
+    {
+      "work": "Left 4 Dead",
+      "kind": "game",
+      "year": 2008,
+      "how": "The infected use it to find their way to the survivors."
+    },
+    {
+      "work": "Counter-Strike: Source",
+      "kind": "game",
+      "year": 2004,
+      "how": "Computer-controlled players use it to move through the maps."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Developers bake one from a level, and agents walk on it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Recast Navigation",
+      "url": "https://recastnav.com/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Navigation mesh (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Navigation_mesh",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

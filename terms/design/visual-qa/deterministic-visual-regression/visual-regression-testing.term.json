@@ -1,0 +1,56 @@
+{
+  "term": "Visual regression testing",
+  "aka": ["Screenshot testing", "VRT"],
+  "meaning": "After every change, a tool photographs the pages again and compares them with saved, approved pictures to catch anything that looks different by accident.",
+  "definition": "Automated testing that compares screenshots against baseline screenshots to catch unintended visual changes.",
+  "phrases": [
+    "get a warning when a code change accidentally alters how my pages look",
+    "compare pages with saved pictures automatically after every update",
+    "a style change broke another page and no test caught it",
+    "scared to touch the shared style file, i can't look at 300 pages myself",
+    "backstopjs, the tool that photographs my site and holds it against last week's",
+    "after each upload a robot photographs all pages and shows me the different ones",
+    "automatic page photos after code change",
+    "my dentist compares this year's x-ray with last year's, same for our website"
+  ],
+  "examples": [
+    {
+      "work": "BackstopJS",
+      "kind": "software",
+      "year": null,
+      "how": "Compares screenshots of web pages with approved references."
+    },
+    {
+      "work": "Chromatic",
+      "kind": "software",
+      "year": null,
+      "how": "Compares images of interface components after each code change."
+    },
+    {
+      "work": "Playwright",
+      "kind": "software",
+      "year": null,
+      "how": "Tests can compare a page with a saved screenshot."
+    }
+  ],
+  "sources": [
+    {
+      "title": "vitest.dev",
+      "url": "https://vitest.dev/guide/browser/visual-regression-testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "storybook.js.org",
+      "url": "https://storybook.js.org/tutorials/intro-to-storybook/vue/en/test",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "BackstopJS",
+      "url": "https://github.com/garris/BackstopJS",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

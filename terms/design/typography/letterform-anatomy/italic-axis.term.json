@@ -1,0 +1,37 @@
+{
+  "term": "Italic axis",
+  "aka": ["ital axis", "ital"],
+  "meaning": "The switch inside an adjustable lettering file that changes upright letters into their cursive-like slanted design, usually just off or on.",
+  "definition": "Registered variable font axis, tagged ital, switching from upright (0) to italic (1).",
+  "phrases": [
+    "one font file that holds both upright and cursive-style letters",
+    "which setting turns on the real slanted design, 0 or 1",
+    "adjustable font on my website ignores the slanted style",
+    "don't want to load two files for upright and cursive, how do i flip it",
+    "google fonts link ends in 0,400;1,400, does the 1 mean the cursive one",
+    "i change 0 to 1 and the a turns handwritten, there's nothing in between",
+    "font setting 0 upright 1 cursive",
+    "a light switch for cursive letters, not a dimmer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Italic design-variation axis tag - OpenType specification",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/dvaraxistag_ital",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Fonts Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Italic type",
+      "url": "https://en.wikipedia.org/wiki/Italic_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

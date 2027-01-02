@@ -1,0 +1,38 @@
+{
+  "term": "Stored XSS",
+  "aka": ["stored cross-site scripting", "persistent XSS", "Type II XSS"],
+  "meaning": "Someone hides a small program in a comment or profile; the website saves it, and it runs in the browser of everyone who later opens that page.",
+  "definition": "XSS in which the server stores malicious script and serves it to later visitors.",
+  "phrases": [
+    "a forum comment makes a popup appear for everyone who reads it",
+    "keep product reviews from running code in other visitors' browsers",
+    "Myspace profile that added itself as friend to every visitor",
+    "someone's shipping address contained a script and it ran when our support opened the order",
+    "ebay listing in 2014 that sent everyone who looked at it to a fake login",
+    "i open the guest book and each time a window pops up from an old entry",
+    "saved comment runs script every visitor",
+    "somebody left a trap in the guest book and each reader falls in, even weeks later"
+  ],
+  "examples": [
+    {
+      "work": "Samy worm",
+      "kind": "event",
+      "year": 2005,
+      "how": "A script saved in a Myspace profile copied itself to visitors' profiles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cross-site scripting, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cross-site_scripting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stored XSS",
+      "url": "https://portswigger.net/web-security/cross-site-scripting/stored",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "STFT",
+  "aka": ["short-time Fourier transform"],
+  "meaning": "Cutting a sound into many short, overlapping slices and calculating which pitches each slice contains, to see how they change over time.",
+  "definition": "Fourier transform of successive windowed segments, giving frequency content over time.",
+  "phrases": [
+    "find out which frequencies are present at each moment of a song",
+    "one frequency analysis of the whole file hides when notes happen",
+    "the calculation behind scrolling sound pictures",
+    "i want to edit a song on a grid of time and frequency, how do i get one",
+    "librosa turns my song into a table, rows are pitches and columns are moments",
+    "i run the frequency math on little pieces that hop along the file",
+    "frequency analysis slice by slice",
+    "not one long exposure but a photo of the pitches every blink"
+  ],
+  "examples": [
+    {
+      "work": "librosa",
+      "kind": "software",
+      "year": null,
+      "how": "Python library for audio analysis that offers it as a basic function."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Julius O. Smith III: Spectral Audio Signal Processing",
+      "url": "https://ccrma.stanford.edu/~jos/sasp/Short_Time_Fourier_Transform.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Short-time Fourier transform",
+      "url": "https://en.wikipedia.org/wiki/Short-time_Fourier_transform",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

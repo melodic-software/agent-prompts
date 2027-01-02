@@ -1,0 +1,38 @@
+{
+  "term": "Tangent-space normal map",
+  "aka": [],
+  "meaning": "A mostly light-blue picture that fakes small bumps through lighting, with each direction stored relative to the surface itself, so it still works when the object bends.",
+  "definition": "Normal map storing directions relative to each point's tangent frame, so it survives deformation.",
+  "phrases": [
+    "what is the purple-blue picture that comes with 3D models",
+    "fake bumps that stay right when my character bends an arm",
+    "bluish image file that adds dents and rivets to a flat wall",
+    "baked sculpt details into an image, dents must stay right when the arm moves",
+    "skyrim mod files ending in _n that look pale blue, what are they for",
+    "everything in the image is lilac with pink and green edges and my model gets dents",
+    "lilac image fake dents moving character",
+    "the brick picture is purple like grape juice but the wall looks bumpy"
+  ],
+  "examples": [
+    {
+      "work": "Doom 3",
+      "kind": "game",
+      "year": 2004,
+      "how": "Simple models show fine bumps through real-time lighting"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Normal mapping - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Normal_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Normal Mapping - LearnOpenGL",
+      "url": "https://learnopengl.com/Advanced-Lighting/Normal-Mapping",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

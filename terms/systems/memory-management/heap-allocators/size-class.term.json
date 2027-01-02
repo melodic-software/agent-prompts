@@ -1,0 +1,50 @@
+{
+  "term": "Size class",
+  "aka": ["allocation size class"],
+  "meaning": "Requests for memory are rounded up to one of a fixed set of standard amounts, like shoes sold only in certain numbers.",
+  "definition": "One of an allocator's fixed block sizes, to which small requests are rounded up.",
+  "phrases": [
+    "asked for 33 bytes but got 48, why",
+    "which standard amounts does memory get rounded up to",
+    "lots of small waste because every request is rounded up",
+    "want to choose sensible steps like 16, 32, 48 for my own allocator",
+    "go's memory source code has a table with 8, 16, 24, 32, 48 and so on",
+    "whether i ask for 17, 20 or 30 bytes, i always get a 32 byte block",
+    "fixed steps for block sizes",
+    "t-shirts only come in s, m and l, what is that for chunks of memory"
+  ],
+  "examples": [
+    {
+      "work": "Go",
+      "kind": "software",
+      "year": null,
+      "how": "The runtime rounds small objects up to fixed sizes."
+    },
+    {
+      "work": "jemalloc",
+      "kind": "software",
+      "year": null,
+      "how": "Its manual lists the block sizes that requests are rounded to."
+    },
+    {
+      "work": "TCMalloc",
+      "kind": "software",
+      "year": null,
+      "how": "Maps small requests to a fixed set of sizes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "TCMalloc: Thread-Caching Malloc design",
+      "url": "https://google.github.io/tcmalloc/design.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "jemalloc manual page",
+      "url": "https://jemalloc.net/jemalloc.3.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

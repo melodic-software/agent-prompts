@@ -1,0 +1,38 @@
+{
+  "term": "Description list",
+  "aka": ["summary list", "definition list"],
+  "meaning": "The facts about one order or person are set out in pairs: what it is on the left, such as Address, and the answer beside it.",
+  "definition": "List of term–description pairs, typically metadata about one object.",
+  "phrases": [
+    "name on the left, answer on the right, for one customer's details",
+    "show all my order details as neat pairs before I confirm",
+    "the page that lists my answers before I submit a government form",
+    "show serial number, color and weight of one machine without building a whole table",
+    "the \"get info\" window on my mac with kind, size and created down one side",
+    "on one side it says phone, next to it the number, and so on down",
+    "label and value pairs layout",
+    "like the back of my dinosaur cards, weight: 7 tons, length: 12 meters"
+  ],
+  "examples": [
+    {
+      "work": "GOV.UK",
+      "kind": "website",
+      "year": null,
+      "how": "Services list a person's answers for checking before submission."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Summary list, GOV.UK Design System",
+      "url": "https://design-system.service.gov.uk/components/summary-list/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "<dl>: The Description List element, MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dl",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

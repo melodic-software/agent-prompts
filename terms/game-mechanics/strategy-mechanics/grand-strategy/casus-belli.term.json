@@ -1,0 +1,51 @@
+{
+  "term": "Casus belli",
+  "aka": ["CB", "war justification", "justification for war"],
+  "meaning": "Before you may attack a neighboring country, you need an accepted excuse, such as an old claim to its land; attacking without one costs you dearly.",
+  "definition": "Accepted justification for war, which in strategy games legitimizes an attack and shapes permissible demands.",
+  "phrases": [
+    "why do I need an excuse before attacking my neighbor",
+    "make players pay for attacking without a good reason",
+    "Crusader Kings needs a claim before I can attack someone",
+    "i want to invade next door without everyone hating me for it",
+    "civilization 6, denouncing somebody first so that the war costs me less",
+    "the declare button is grey and says i have no right to this land",
+    "valid reason to declare war",
+    "she started it, says my daughter before every fight, kings seem to need that too"
+  ],
+  "examples": [
+    {
+      "work": "Crusader Kings III",
+      "kind": "game",
+      "year": 2020,
+      "how": "Rulers need a claim or another reason to declare war."
+    },
+    {
+      "work": "Stellaris",
+      "kind": "game",
+      "year": 2016,
+      "how": "Empires need an accepted reason before they can start most wars."
+    },
+    {
+      "work": "Europa Universalis IV",
+      "kind": "game",
+      "year": 2013,
+      "how": "Declaring war without a reason brings heavy penalties."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Casus belli",
+      "url": "https://en.wikipedia.org/wiki/Casus_belli",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Diplomacy, Europa Universalis IV Wiki",
+      "url": "https://eu4.paradoxwikis.com/Diplomacy",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

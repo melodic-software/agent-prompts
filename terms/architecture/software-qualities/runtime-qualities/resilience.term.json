@@ -1,0 +1,44 @@
+{
+  "term": "Resilience",
+  "aka": [],
+  "meaning": "When parts break or something unexpected hits, the system absorbs the blow, keeps the essentials going and returns to normal instead of collapsing.",
+  "definition": "Ability to withstand, adapt to and recover from faults, overload and attacks while maintaining acceptable service.",
+  "phrases": [
+    "one small service failed and took the whole site down with it",
+    "want our system to survive surprises and bounce back",
+    "streaming site keeps playing films even when some of its servers die",
+    "storm, hacker or dead data center, i want us limping along rather than dark",
+    "the internet finds another way when a cable at sea is cut",
+    "the recommendations are missing today but i can still buy things",
+    "survive failures, keep core running, recover",
+    "a boxer who takes a punch, wobbles and keeps fighting, but as a system"
+  ],
+  "examples": [
+    {
+      "work": "Release It!",
+      "kind": "book",
+      "year": 2007,
+      "how": "Teaches patterns that stop failures from spreading."
+    },
+    {
+      "work": "Chaos Monkey",
+      "kind": "software",
+      "year": null,
+      "how": "Netflix tool that switches off running servers to prove the service copes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gray failures (AWS whitepaper: Advanced Multi-AZ Resilience Patterns)",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/advanced-multi-az-resilience-patterns/gray-failures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High availability",
+      "url": "https://www.wikipedia.org/wiki/5_nines",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

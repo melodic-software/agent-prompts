@@ -1,0 +1,38 @@
+{
+  "term": "Additive fact",
+  "aka": ["Additive measure", "Fully additive fact"],
+  "meaning": "A number in my table that I can safely total any way I like, by day, shop, product or customer, and the sum always makes sense.",
+  "definition": "Fact that can be summed across every dimension.",
+  "phrases": [
+    "which numbers can I add up across every category without getting nonsense",
+    "I want totals that stay right by shop, month and product",
+    "sales amount sums fine everywhere, what is such a number called",
+    "some columns give rubbish when i sum them up, which kind is always fine",
+    "scrabble points add up by word, round or player, which of our figures do that",
+    "i drag the number into any pivot and the grand total is still right",
+    "number you can always sum",
+    "apples sold can be added per day or per stall, the temperature can't"
+  ],
+  "examples": [
+    {
+      "work": "The Data Warehouse Toolkit",
+      "kind": "book",
+      "year": 1996,
+      "how": "Sorts numeric measurements by whether they can be summed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fact table - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fact_table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Additive, Semi-Additive, and Non-Additive Facts - Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/additive-semi-additive-non-additive-fact/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

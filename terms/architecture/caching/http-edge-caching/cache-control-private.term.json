@@ -1,0 +1,38 @@
+{
+  "term": "Cache-Control: private",
+  "aka": ["private"],
+  "meaning": "A page made for one person may be kept by that person's own browser, but not by servers in between that would hand it to others.",
+  "definition": "Cache-Control response directive allowing storage only in a private cache, not a shared cache.",
+  "phrases": [
+    "another customer saw my account page after I had opened it",
+    "let only the visitor's own browser keep a copy of the page",
+    "keep the delivery network from storing pages of logged-in users",
+    "shopping basket page must never be handed to the next visitor by our cdn",
+    "steam at christmas 2015 showed people the account pages of others",
+    "i logged in and the page greeted me with another person's name",
+    "only end user's browser may store",
+    "postman may deliver this letter but not photocopy it for the neighbors"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9111: HTTP Caching",
+      "kind": "standard",
+      "year": 2022,
+      "how": "Defines the directive for responses meant for a single user."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9111: HTTP Caching",
+      "url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache-Control header (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

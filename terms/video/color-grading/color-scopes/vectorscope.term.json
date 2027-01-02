@@ -1,0 +1,44 @@
+{
+  "term": "Vectorscope",
+  "aka": [],
+  "meaning": "I want the round graph that shows which colors a video contains, as directions from the center, and how strong they are, as distance from the center.",
+  "definition": "Video scope plotting chrominance: hue as angle, saturation as distance from center, omitting luminance.",
+  "phrases": [
+    "circle graph that shows how strong the colors of a video are",
+    "check whether my video leans toward green with a measuring tool",
+    "round green display with a blob in old TV control rooms",
+    "is my logo really the right strength of red, my eyes are tired, need a dial",
+    "radar-looking circle in premiere's lumetri with small boxes around the edge",
+    "a fuzzy cloud in a circle that grows outward when i add more color",
+    "round color graph for video",
+    "a compass for color that points to red or blue, the tv repair man had one"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Premiere Pro",
+      "kind": "software",
+      "year": null,
+      "how": "The Lumetri Scopes panel includes it."
+    },
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "It is one of the video scopes on the Color page."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vectorscope",
+      "url": "https://en.wikipedia.org/wiki/Vectorscope",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

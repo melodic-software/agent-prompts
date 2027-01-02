@@ -1,0 +1,44 @@
+{
+  "term": "Accessibility tree",
+  "aka": ["AX tree"],
+  "meaning": "The browser's hidden second version of a page, a nested outline of buttons, headings and labels that reading-aloud software uses instead of the picture.",
+  "definition": "Browser-built tree of accessible objects, exposing each element's role, name and state to assistive technology.",
+  "phrases": [
+    "how does software for blind people know what is on the page",
+    "I want to see my page the way a screen reader gets it",
+    "browser developer tools panel listing each element with its role and label",
+    "my button looks right, but what does the blind user's software receive",
+    "playwright shows a page as an indented text list of buttons and headings",
+    "a list that says heading, link, button, text, with no pictures or colors",
+    "hidden page outline for read-aloud software",
+    "skeleton of the page that only the blind person's computer looks at"
+  ],
+  "examples": [
+    {
+      "work": "Chrome DevTools",
+      "kind": "software",
+      "year": null,
+      "how": "A panel shows the role, name and state of page elements."
+    },
+    {
+      "work": "Playwright",
+      "kind": "software",
+      "year": null,
+      "how": "Tests can find page elements by role and name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Core Accessibility API Mappings 1.2",
+      "url": "https://www.w3.org/TR/core-aam-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accessibility tree",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Accessibility_tree",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Virtual node",
+  "aka": ["vnode"],
+  "meaning": "Each real machine takes many small, scattered shares of the data instead of one big one, so that load evens out when machines join or leave.",
+  "definition": "One of many hash ring positions held by a physical node, each owning a small key range.",
+  "phrases": [
+    "one server got far more data than the others on the hash ring",
+    "new server should take a little work from every existing one",
+    "when a machine dies, its neighbor is suddenly overloaded",
+    "a strong new machine should carry more than the weak ones, in small portions",
+    "cassandra's num_tokens setting, 256 or 16 little slices per machine",
+    "on the circle each server shows up in many small spots instead of one",
+    "many small hash ranges per server",
+    "instead of one big slice, each child gets many crumbs from all over the cake"
+  ],
+  "examples": [
+    {
+      "work": "Dynamo: Amazon's Highly Available Key-value Store",
+      "kind": "paper",
+      "year": 2007,
+      "how": "Gives each machine several positions on the ring."
+    },
+    {
+      "work": "Apache Cassandra",
+      "kind": "software",
+      "year": null,
+      "how": "Each server can own many small ranges of the ring."
+    },
+    {
+      "work": "Riak KV",
+      "kind": "software",
+      "year": null,
+      "how": "Divides its ring into equal parts that the servers share."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache Cassandra documentation: Dynamo",
+      "url": "https://cassandra.apache.org/doc/latest/cassandra/architecture/dynamo.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamo: Amazon's Highly Available Key-value Store",
+      "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

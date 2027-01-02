@@ -1,0 +1,44 @@
+{
+  "term": "Glassmorphism",
+  "aka": [],
+  "meaning": "A style of see-through cards that look like a frosted shower door: colors behind shine through softly, with a thin bright rim around each card.",
+  "definition": "Interface style of translucent frosted-glass panels with backdrop blur and thin light borders.",
+  "phrases": [
+    "cards that look like a frosted shower door over colorful shapes",
+    "I want see-through milky panels with a thin light edge",
+    "Windows Vista style see-through windows in a modern app",
+    "my cards should let the colorful background through but stay readable",
+    "macos big sur panels look like milky panes floating over the wallpaper",
+    "a whitish card floats over colored balls, and they look smeared behind it",
+    "frosted transparent cards thin white outline",
+    "like the bathroom window, you see colors behind the card but no shapes"
+  ],
+  "examples": [
+    {
+      "work": "macOS Big Sur",
+      "kind": "software",
+      "year": null,
+      "how": "Translucent menus and sidebars let blurred colors show through."
+    },
+    {
+      "work": "Windows Vista",
+      "kind": "software",
+      "year": null,
+      "how": "Window frames looked like tinted, blurred glass."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Glassmorphism",
+      "url": "https://en.wikipedia.org/wiki/Glassmorphism",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nielsen Norman Group: Glassmorphism",
+      "url": "https://www.nngroup.com/articles/glassmorphism/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Render state change",
+  "aka": ["State change", "GPU state change"],
+  "meaning": "Every time the graphics chip has to switch to another material or setting between two objects, it costs time, so many small switches make the game slow.",
+  "definition": "Switching of GPU settings, such as shader, texture or blend mode, between draw calls.",
+  "phrases": [
+    "switching materials between objects slows down my game",
+    "why does sorting objects by material make drawing faster",
+    "many different materials in one scene and the processor is overloaded",
+    "profiler blames setup between objects, not the triangles themselves",
+    "unity stats window says 900 setpass calls, why is that slow",
+    "red box, blue box, red box, blue box is slower than all reds first",
+    "costly gpu switches between draws",
+    "printing press must be washed for every new ink, so print all the blue pages first"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accurately Profiling Direct3D API Calls",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d9/accurately-profiling-direct3d-api-calls",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Optimization using batching - Godot Engine",
+      "url": "https://docs.godotengine.org/en/3.5/tutorials/performance/batching.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulkan specification: Drawing commands",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/drawing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

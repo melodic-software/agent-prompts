@@ -1,0 +1,31 @@
+{
+  "term": "Process-shared futex",
+  "aka": ["Shared futex"],
+  "meaning": "Separate programs using the same piece of memory take turns through a number stored in it, and ask the system for help only when one must sleep or be woken.",
+  "definition": "Futex in shared memory on which threads of different processes wait and wake.",
+  "phrases": [
+    "two separate programs must not write to common memory at the same time",
+    "fast lock between programs, without asking the system every time",
+    "lock works between threads but not between my two programs",
+    "my mutex sits in shared memory, but the second program never wakes up",
+    "pthread mutex with pthread_process_shared, what is underneath on linux",
+    "one program changes the number in the common block and the sleeping other one gets up",
+    "wait and wake across separate programs",
+    "two households, one laundry room, one occupied sign, my two programs need that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "futex2 (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/userspace-api/futex2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "futex(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/futex.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

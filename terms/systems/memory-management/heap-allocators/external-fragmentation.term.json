@@ -1,0 +1,44 @@
+{
+  "term": "External fragmentation",
+  "aka": [],
+  "meaning": "There is enough free memory in total, but it is scattered in small gaps between used pieces, so one large request still fails.",
+  "definition": "Fragmentation in which free memory is split into gaps too small for a request.",
+  "phrases": [
+    "allocation fails although plenty of memory is still free",
+    "get one big block when the free space is all in little holes",
+    "game on a small device runs out of memory after hours of play",
+    "my allocator has 10 mb left in pieces but cannot give me 1 mb in a row",
+    "like a cinema with many single empty seats but no row for our group of six",
+    "i freed every second block and now my large request returns null",
+    "holes between used blocks too small",
+    "parking attendant: little spaces between all the cars, but the bus fits nowhere"
+  ],
+  "examples": [
+    {
+      "work": "The Art of Computer Programming, Volume 1",
+      "kind": "book",
+      "year": 1968,
+      "how": "Analyzes how free gaps build up in dynamic storage allocation."
+    },
+    {
+      "work": "Redis",
+      "kind": "software",
+      "year": null,
+      "how": "Reports a fragmentation ratio and can move data to reduce it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Memory Management Reference: glossary",
+      "url": "https://www.memorymanagement.org/glossary/e.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "External fragmentation (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/External_fragmentation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

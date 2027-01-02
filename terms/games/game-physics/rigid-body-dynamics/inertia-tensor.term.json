@@ -1,0 +1,44 @@
+{
+  "term": "Inertia tensor",
+  "aka": ["moment of inertia tensor"],
+  "meaning": "Numbers that say how hard an object is to spin in each direction: a long rod twirls easily around its length but resists being swung end over end.",
+  "definition": "Three-by-three matrix of a body's mass distribution, giving its resistance to angular acceleration about each axis.",
+  "phrases": [
+    "my long thin object spins the same way in every direction",
+    "set how hard an object is to turn about each side",
+    "thrown hammer in my game tumbles wrongly",
+    "my spear twists around like a ball when it gets hit at the tip",
+    "the wing nut that flips over and over by itself in the space station video",
+    "a pencil rolls easily between my fingers but is hard to whirl like a propeller",
+    "spin resistance per direction 3x3 numbers",
+    "baton twirler asking why it turns easily one way and sluggishly the other"
+  ],
+  "examples": [
+    {
+      "work": "MuJoCo",
+      "kind": "software",
+      "year": null,
+      "how": "Model files can state the inertia of each body."
+    },
+    {
+      "work": "PhysX",
+      "kind": "software",
+      "year": null,
+      "how": "Each dynamic body stores mass and inertia values."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PhysX: Rigid Body Dynamics",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/RigidBodyDynamics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Moment of inertia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inertia_tensor",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

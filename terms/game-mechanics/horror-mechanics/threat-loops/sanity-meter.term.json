@@ -1,0 +1,57 @@
+{
+  "term": "Sanity meter",
+  "aka": ["insanity meter", "sanity"],
+  "meaning": "Besides health, a second gauge shows how close your character is to losing their mind.",
+  "definition": "Visible or hidden stat tracking a character's mental stability, as a health bar tracks the body.",
+  "phrases": [
+    "a second bar next to health that shows the hero's mental state",
+    "track how close a character is to going mad",
+    "survival game with a brain icon that empties at night",
+    "how do players know their hero is about to lose it, apart from hearts",
+    "the van screen in phasmophobia that shows how nervous each of us is in percent",
+    "there is a brain picture in the corner going down and i don't know why",
+    "bar for madness in game",
+    "psychologist looking for the game with a thermometer for going crazy"
+  ],
+  "examples": [
+    {
+      "work": "Phasmophobia",
+      "kind": "game",
+      "year": 2020,
+      "how": "Each investigator's mental state is tracked, and low values invite attacks."
+    },
+    {
+      "work": "Call of Cthulhu",
+      "kind": "game",
+      "year": 1981,
+      "how": "Investigators lose points of mental stability when they meet horrors."
+    },
+    {
+      "work": "Don't Starve",
+      "kind": "game",
+      "year": 2012,
+      "how": "A brain gauge stands beside those for health and hunger."
+    },
+    {
+      "work": "Eternal Darkness: Sanity's Requiem",
+      "kind": "game",
+      "year": 2002,
+      "how": "A green bar falls when monsters notice the character."
+    }
+  ],
+  "sources": [
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Phasmophobia_(video_game)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamesradar.com",
+      "url": "https://gamesradar.com/check-meter-8-alternatives-video-game-life-bar",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

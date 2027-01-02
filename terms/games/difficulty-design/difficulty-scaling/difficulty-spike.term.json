@@ -1,0 +1,45 @@
+{
+  "term": "Difficulty spike",
+  "aka": [],
+  "meaning": "A game suddenly becomes much tougher than everything just before it, so many players get stuck or quit there.",
+  "definition": "Abrupt rise in challenge relative to the surrounding content.",
+  "phrases": [
+    "game was easy, then one boss suddenly became impossible",
+    "find the level where everyone suddenly gets stuck and quits",
+    "level 65 of a puzzle app is far tougher than 64",
+    "most of our players quit at exactly the same stage, what is that jump called",
+    "margit in elden ring flattened me twenty times right after the gentle beginning",
+    "i won everything on the first go, and then forty times nothing",
+    "suddenly too hard, players quit there",
+    "staircase where one step is suddenly a meter high, what's that in a game"
+  ],
+  "examples": [
+    {
+      "work": "Candy Crush Saga",
+      "kind": "game",
+      "year": 2012,
+      "how": "Some levels are far tougher than their neighbors and hold players up."
+    },
+    {
+      "work": "Ninja Gaiden",
+      "kind": "game",
+      "year": 1988,
+      "how": "The last stages are notorious for becoming drastically tougher."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/en/resources/game-economy-design-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/the-procession-of-progression-in-game-design",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

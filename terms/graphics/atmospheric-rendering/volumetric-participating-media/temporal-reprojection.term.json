@@ -1,0 +1,50 @@
+{
+  "term": "Temporal reprojection",
+  "aka": ["reprojection"],
+  "meaning": "The computer works out where each dot of the new picture was in the previous one and takes its old color from there, instead of calculating everything again.",
+  "definition": "Mapping current pixels to their positions in earlier frames, typically via motion vectors, to reuse results.",
+  "phrases": [
+    "reuse the last picture even though the camera has moved",
+    "find where this point was on screen one frame ago",
+    "noisy fog in my game should build up smoothly over frames",
+    "i have last frame's light, camera moved, how do i look up the right spot",
+    "killzone shadow fall multiplayer rebuilt half the columns from the frame before",
+    "stand still and it is clean, turn fast and the new edge is noisy",
+    "fetch old pixel color by movement",
+    "tracing yesterday's drawing, shifted a bit, instead of starting on empty paper"
+  ],
+  "examples": [
+    {
+      "work": "Inside",
+      "kind": "game",
+      "year": 2016,
+      "how": "Smooths its edges by reusing colors from earlier frames."
+    },
+    {
+      "work": "Killzone: Shadow Fall",
+      "kind": "game",
+      "year": 2013,
+      "how": "Multiplayer builds each picture partly from pixels of earlier frames."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ncbi.nlm.nih.gov",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12028196/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal anti-aliasing",
+      "url": "https://en.wikipedia.org/wiki/Temporal_anti-aliasing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal AA and the quest for the Holy Trail",
+      "url": "https://www.elopezr.com/temporal-aa-and-the-quest-for-the-holy-trail/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Bulkhead pattern",
+  "aka": ["bulkhead"],
+  "meaning": "Giving each part of a program its own separate share of workers and connections, like watertight compartments in a ship, so one slow part cannot use up everything.",
+  "definition": "Isolation pattern partitioning resources into pools so one pool's failure or overload spares the others.",
+  "phrases": [
+    "one slow partner service uses all our connections and freezes everything",
+    "give each feature its own limited pool so they cannot starve each other",
+    "like a ship whose flooded room does not sink the rest",
+    "the report page is slow and eats up every worker, so even the login hangs",
+    "hystrix gives every called service its own small set of threads",
+    "ten connections for payments, ten for mail, and when mail hangs payments still work",
+    "separate connection pools per service",
+    "a submarine has closed doors between the rooms, do programs have something like that"
+  ],
+  "examples": [
+    {
+      "work": "Release It!",
+      "kind": "book",
+      "year": 2007,
+      "how": "Michael Nygard presents it as a stability pattern for software."
+    },
+    {
+      "work": "Hystrix",
+      "kind": "software",
+      "year": null,
+      "how": "Netflix library that gave each dependency its own thread pool."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bulkhead pattern (Azure Architecture Center)",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Bulkhead_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

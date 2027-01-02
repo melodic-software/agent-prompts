@@ -1,0 +1,50 @@
+{
+  "term": "CSRF token",
+  "aka": ["anti-CSRF token", "synchronizer token"],
+  "meaning": "A hidden random value in each web form that the site checks on submission, so that orders sent from a stranger's page are refused.",
+  "definition": "Secret, unpredictable anti-forgery value that a site requires with each state-changing request to block CSRF.",
+  "phrases": [
+    "form rejected because the page was open too long and its hidden value expired",
+    "prove that a form was really sent from my own page",
+    "what is the long random hidden field in every login form",
+    "how can my server tell its own forms from fake ones on other pages",
+    "laravel says 419 page expired when i send the form",
+    "i look at the page source and the form holds an invisible box full of gibberish",
+    "secret one-time number inside form",
+    "like a cloakroom ticket the website gives me and wants back with my order"
+  ],
+  "examples": [
+    {
+      "work": "Django",
+      "kind": "software",
+      "year": null,
+      "how": "Requires a hidden value in forms that change data"
+    },
+    {
+      "work": "Ruby on Rails",
+      "kind": "software",
+      "year": null,
+      "how": "Adds a hidden value to its forms and checks it on submission"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cross-site request forgery, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cross-site_request_forgery",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross-Site Request Forgery Prevention Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to prevent CSRF vulnerabilities, PortSwigger",
+      "url": "https://portswigger.net/web-security/csrf/preventing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

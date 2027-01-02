@@ -1,0 +1,38 @@
+{
+  "term": "Private peering",
+  "aka": ["private network interconnect", "PNI"],
+  "meaning": "Two companies join their networks by a dedicated cable of their own, so their data does not cross the open internet or a shared exchange.",
+  "definition": "Settlement arrangement between exactly two networks over a dedicated physical interconnect, without a shared exchange.",
+  "phrases": [
+    "connect our network straight to the cloud provider with our own cable",
+    "two internet companies plug into each other directly in one data center",
+    "stop paying a carrier for the heavy traffic between two networks",
+    "half our traffic goes to one video company and the shared exchange port is full",
+    "netflix plugged straight into comcast in 2014 and the buffering stopped",
+    "traceroute jumps from my provider directly into google with nothing in between",
+    "dedicated cross connect between two operators",
+    "two farmers build a gate between their fields instead of using the public road"
+  ],
+  "examples": [
+    {
+      "work": "Netflix Open Connect",
+      "kind": "software",
+      "year": null,
+      "how": "Internet providers can link their networks directly to Netflix."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fastly: Shielding",
+      "url": "https://www.fastly.com/documentation/guides/concepts/shielding/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Peering",
+      "url": "https://en.wikipedia.org/wiki/Peering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

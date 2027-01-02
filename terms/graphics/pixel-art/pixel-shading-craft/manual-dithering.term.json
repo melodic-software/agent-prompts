@@ -1,0 +1,38 @@
+{
+  "term": "Manual dithering",
+  "aka": ["Hand dithering", "Dithering"],
+  "meaning": "The artist places dots of two colors in patterns by choice, denser or looser, so that few colors seem to fade into each other.",
+  "definition": "Hand-placed two-color pixel patterns that simulate intermediate shades.",
+  "phrases": [
+    "paint a soft sky fade with only four colors using dots",
+    "dotted shading placed by the artist in old computer game backgrounds",
+    "texture made of scattered dots between light and shadow",
+    "only four greens allowed, and the jump between two of them is too hard",
+    "japanese pc-98 games with skies full of fine dots",
+    "i sprinkle more dots here and fewer there until it looks like fog",
+    "hand placed dots blend few colors",
+    "as a tattoo artist i shade with dots, can i do that in a game picture too"
+  ],
+  "examples": [
+    {
+      "work": "Loom",
+      "kind": "game",
+      "year": 1990,
+      "how": "The original sixteen-color scenes blend night blues with dot patterns."
+    }
+  ],
+  "sources": [
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.wikipedia.com/wiki/Pixel_art",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Pixel Art Tutorial (Pixel Joint)",
+      "url": "https://pixeljoint.com/forum/forum_posts.asp?TID=11299",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

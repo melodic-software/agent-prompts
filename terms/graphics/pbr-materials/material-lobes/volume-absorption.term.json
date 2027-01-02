@@ -1,0 +1,44 @@
+{
+  "term": "Volume absorption",
+  "aka": ["volumetric absorption", "absorption"],
+  "meaning": "Tinted glass, juice or a gem looks pale where it is thin and deep-colored where it is thick, because light loses more color the farther it travels inside.",
+  "definition": "Wavelength-dependent loss of light inside a medium, growing with path length.",
+  "phrases": [
+    "thick parts of colored glass should look darker than thin parts",
+    "red wine looks pale at the edge but almost black in the middle",
+    "my green bottle render has the same color everywhere, looks fake",
+    "my whisky glass render is one flat brown, the bottom should be deeper",
+    "glass table top looks clear but its edge is dark green",
+    "one gummy bear is light red, a stack of them nearly black",
+    "thicker glass stronger color",
+    "why is the same juice pale in a slim glass and dark in a jug"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a shader that darkens and tints light inside a volume"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nested dielectrics - Houdini documentation",
+      "url": "https://www.sidefx.com/docs/houdini/render/nested.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenPBR Surface specification",
+      "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Volume Scattering Processes - Physically Based Rendering",
+      "url": "https://pbr-book.org/4ed/Volume_Scattering/Volume_Scattering_Processes",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

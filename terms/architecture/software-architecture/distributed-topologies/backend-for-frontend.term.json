@@ -1,0 +1,38 @@
+{
+  "term": "Backend for frontend",
+  "aka": ["BFF"],
+  "meaning": "The phone app and the website each get their own small server part that delivers exactly the data that their screens need.",
+  "definition": "Architecture pattern: a separate backend service for each frontend or client type, tailored to its needs.",
+  "phrases": [
+    "mobile app gets too much data from the server built for the website",
+    "give each app its own server part made for its screens",
+    "phone and web teams keep fighting over the same shared API",
+    "the phone screen downloads fifty fields and shows three, the website needs them all",
+    "netflix has separate server code for tv, phone and browser, each shaped to the device",
+    "our android people write their own small server thing just for their screens",
+    "separate server layer per client app",
+    "something called best friends forever where every app has its own little server"
+  ],
+  "examples": [
+    {
+      "work": "Building Microservices",
+      "kind": "book",
+      "year": 2015,
+      "how": "Discusses it among the ways to serve user interfaces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Backends for Frontends pattern",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/backends-for-frontends",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Backends For Frontends",
+      "url": "https://samnewman.io/patterns/architectural/bff/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

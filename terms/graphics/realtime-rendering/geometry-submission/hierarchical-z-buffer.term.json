@@ -1,0 +1,44 @@
+{
+  "term": "Hierarchical Z-buffer",
+  "aka": ["HZB", "Hi-Z", "hierarchical depth buffer", "depth pyramid"],
+  "meaning": "To tell quickly whether a large object is hidden, I want ever smaller copies of the distance picture, each keeping the farthest distance of every small square.",
+  "definition": "Mip chain of the depth buffer storing farthest or nearest depth, used for fast occlusion tests.",
+  "phrases": [
+    "check in one or two lookups whether a whole building is hidden",
+    "shrunken copies of the distance image that keep the farthest value",
+    "how do engines skip things behind walls so quickly",
+    "testing my boxes against every pixel of the distance image is too slow",
+    "unreal's nanite tests hidden things against a small version of last picture's distances",
+    "each smaller picture holds only the deepest value of four dots from the one before",
+    "mip chain max distance occlusion test",
+    "ask each block of seats only for its farthest chair instead of checking every one"
+  ],
+  "examples": [
+    {
+      "work": "Hierarchical Z-Buffer Visibility",
+      "kind": "paper",
+      "year": 1993,
+      "how": "Introduced the idea, by Ned Greene, Michael Kass and Gavin Miller."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it to skip hidden objects and speed up screen-space effects."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hierarchical-Z map based occlusion culling, RasterGrid",
+      "url": "https://www.rastergrid.com/blog/2010/10/hierarchical-z-map-based-occlusion-culling/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compute based Culling, Vulkan Guide",
+      "url": "https://vkguide.dev/docs/gpudriven/compute_culling/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

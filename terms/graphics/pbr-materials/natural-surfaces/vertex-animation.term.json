@@ -1,0 +1,50 @@
+{
+  "term": "Vertex animation",
+  "aka": [],
+  "meaning": "Things such as leaves, flags or fish move because the graphics card shifts the points of their surface every frame, without any skeleton inside.",
+  "definition": "Animation that displaces vertices by formula or stored data instead of skeletal bones.",
+  "phrases": [
+    "make thousands of fish wiggle without a skeleton in each one",
+    "grass and leaves sway in the wind almost for free",
+    "crowd of butterflies flaps its wings without slowing the game down",
+    "thousand flags on the castle, bones for each would kill the processor",
+    "crysis palm leaves bend and flutter without a single bone inside",
+    "plant wobbles in the game although the file has no animation in it",
+    "wind sway by moving points gpu",
+    "jellyfish that wiggles because someone pulls its skin, there is nothing inside"
+  ],
+  "examples": [
+    {
+      "work": "ABZÛ",
+      "kind": "game",
+      "year": 2016,
+      "how": "Huge schools of fish swim without skeletons."
+    },
+    {
+      "work": "Crysis",
+      "kind": "game",
+      "year": 2007,
+      "how": "Jungle plants bend in the wind by moving their surface points."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Animating thousands of fish",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/vertex_animation/animating_thousands_of_fish.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SideFX Houdini: Labs Vertex Animation Textures",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/out/labs--vertex_animation_textures-3.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Morph target animation",
+      "url": "https://en.wikipedia.org/wiki/Morph_target_animation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

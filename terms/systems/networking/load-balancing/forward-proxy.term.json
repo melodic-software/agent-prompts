@@ -1,0 +1,44 @@
+{
+  "term": "Forward proxy",
+  "aka": [],
+  "meaning": "All computers in an office or school reach the internet through one go-between that fetches pages for them, filters them, and hides who asked.",
+  "definition": "Proxy that makes requests to origin servers on behalf of clients, which are configured to use it.",
+  "phrases": [
+    "school computers go through one machine that blocks certain websites",
+    "route all staff web traffic through one machine and log it",
+    "the browser asks for an address and port before I can go online",
+    "factory pcs shouldn't go online directly but still have to fetch updates",
+    "the squid box at our school that knew every page we opened",
+    "a company login window pops up before any site opens",
+    "middleman for outgoing web traffic",
+    "i send my big brother to the shop so they don't know the comic is for me"
+  ],
+  "examples": [
+    {
+      "work": "Apache HTTP Server",
+      "kind": "software",
+      "year": null,
+      "how": "Its proxy module can act in this role."
+    },
+    {
+      "work": "Squid",
+      "kind": "software",
+      "year": null,
+      "how": "Caches and filters web traffic for the clients of a network."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache module mod_proxy",
+      "url": "https://httpd.apache.org/docs/2.4/mod/mod_proxy.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Proxy server",
+      "url": "https://en.wikipedia.org/wiki/Proxy_server",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

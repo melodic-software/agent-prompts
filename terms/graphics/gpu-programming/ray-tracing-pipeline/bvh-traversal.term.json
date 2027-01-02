@@ -1,0 +1,38 @@
+{
+  "term": "BVH traversal",
+  "aka": [],
+  "meaning": "The walk of a light ray down through a tree of nested boxes, opening the boxes it touches and skipping the rest, until the nearest triangle is found.",
+  "definition": "Walk from the root of a bounding volume hierarchy into only those child boxes a query hits.",
+  "phrases": [
+    "how does a ray find its triangle once the nested boxes exist",
+    "most of my ray time goes into visiting box after box",
+    "which order to open nested boxes in so that the search ends early",
+    "each ray opens hundreds of boxes before it finds anything, how do i visit fewer",
+    "heat picture in sebastian lague's ray tracer video that counts box checks per pixel",
+    "i start at the biggest box, check if the line goes through, then look at the two inside",
+    "ray walks down box tree nearest",
+    "opening russian dolls one after another to find where the needle went in"
+  ],
+  "examples": [
+    {
+      "work": "Understanding the Efficiency of Ray Traversal on GPUs",
+      "kind": "paper",
+      "year": 2009,
+      "how": "Aila and Laine compare ways to search the tree."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Bounding Volume Hierarchies",
+      "url": "https://www.pbr-book.org/3ed-2018/Primitives_and_Intersection_Acceleration/Bounding_Volume_Hierarchies",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bounding volume hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Bounding_volume_hierarchy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

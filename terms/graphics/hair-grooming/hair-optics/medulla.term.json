@@ -1,0 +1,38 @@
+{
+  "term": "Medulla",
+  "aka": [],
+  "meaning": "The soft, airy core in the middle of a single hair, thick in most animals and thin or missing in people.",
+  "definition": "Loose, air-filled core of a hair shaft, prominent in animal fur, often absent in humans.",
+  "phrases": [
+    "what is the dark line inside a hair under a microscope",
+    "which inner part makes animal hair look softer than human hair",
+    "center of an animal hair full of tiny air pockets",
+    "my wolf's strands need a milky inside, what is that part of a strand called",
+    "crime lab scene: this hair is not human, look at the wide channel inside",
+    "cat hair under the microscope, a row of dark bubbles in the middle",
+    "innermost layer of a hair",
+    "like the lead in a pencil, the thing in the very center of a hair"
+  ],
+  "examples": [
+    {
+      "work": "Physically-Accurate Fur Reflectance: Modeling, Measurement and Rendering",
+      "kind": "paper",
+      "year": 2015,
+      "how": "Models fur fibers with an inner core that scatters light."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scattering from Hair - Physically Based Rendering, 4th edition",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Scattering_from_Hair",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Medulla (hair) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Medulla_(hair)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

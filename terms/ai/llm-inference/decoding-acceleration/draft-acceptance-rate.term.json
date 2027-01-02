@@ -1,0 +1,44 @@
+{
+  "term": "Draft acceptance rate",
+  "aka": ["acceptance rate", "token acceptance rate"],
+  "meaning": "A small AI guesses the next words for a big one; this is the share of guesses that the big one keeps, which decides how much time is saved.",
+  "definition": "Share of draft tokens that the target model accepts during speculative decoding.",
+  "phrases": [
+    "how many guesses of the small helper does the big model keep",
+    "guessing ahead brings no speedup because most guesses are thrown away",
+    "helper model guesses well on code but badly on poems",
+    "i added a helper model and everything got slower, which number should i look at",
+    "llama.cpp log at the end says 171 accepted out of 297 generated, is that good",
+    "green words were kept, red ones crossed out, i want the percentage of green",
+    "percentage of correct ahead guesses",
+    "teacher here: what percent of the assistant's answers can the professor leave uncorrected"
+  ],
+  "examples": [
+    {
+      "work": "Fast Inference from Transformers via Speculative Decoding",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Derives the speedup from how often proposals are accepted"
+    },
+    {
+      "work": "vLLM",
+      "kind": "software",
+      "year": null,
+      "how": "Reports how many proposed tokens were kept"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Generation, Hugging Face Transformers",
+      "url": "https://huggingface.co/docs/transformers/main_classes/text_generation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NVIDIA: An Introduction to Speculative Decoding",
+      "url": "https://developer.nvidia.com/blog/an-introduction-to-speculative-decoding-for-reducing-latency-in-ai-inference/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

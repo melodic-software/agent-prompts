@@ -1,0 +1,50 @@
+{
+  "term": "Grammar of graphics",
+  "aka": ["GoG"],
+  "meaning": "Describing any graph as a combination of building blocks, such as data, shapes, axes and color rules, instead of picking from a fixed menu of graph types.",
+  "definition": "Framework describing any statistical graphic as independent components: data, transformations, scales, coordinates and geometric elements.",
+  "phrases": [
+    "build any graph from parts instead of choosing a type from a menu",
+    "what is the theory behind making plots by combining pieces",
+    "plotting library where I map columns to position and color",
+    "i'm tired of picking pie or bar, i want to say what goes where",
+    "the book that the gg in ggplot stands for",
+    "i put data, dots and a scale together like words and a plot comes out",
+    "charts from parts, like sentences",
+    "lego bricks for charts, is there a whole idea behind that"
+  ],
+  "examples": [
+    {
+      "work": "The Grammar of Graphics",
+      "kind": "book",
+      "year": 1999,
+      "how": "Leland Wilkinson sets out the theory."
+    },
+    {
+      "work": "ggplot2",
+      "kind": "software",
+      "year": null,
+      "how": "An R package that builds plots from data, mappings and layers."
+    },
+    {
+      "work": "Vega-Lite",
+      "kind": "software",
+      "year": null,
+      "how": "Charts are written as data, marks and mappings instead of chart types."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ggplot2",
+      "url": "https://ggplot2.tidyverse.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Grammar of Graphics",
+      "url": "https://en.wikipedia.org/wiki/Grammar_of_Graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

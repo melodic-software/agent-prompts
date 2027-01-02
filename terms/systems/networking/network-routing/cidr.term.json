@@ -1,0 +1,44 @@
+{
+  "term": "CIDR",
+  "aka": ["Classless Inter-Domain Routing"],
+  "meaning": "Writing a block of internet addresses as one address plus a slash and a number that says how large the block is.",
+  "definition": "IP addressing scheme that allocates and aggregates address blocks by variable-length prefixes, written like 192.0.2.0/24.",
+  "phrases": [
+    "what does the slash 24 after an address mean",
+    "write a whole range of addresses in short form",
+    "firewall rule asks for an address range with a slash",
+    "need to allow the whole office network without typing 256 addresses",
+    "aws asks for something like 10.0.0.0/16 when i create a network",
+    "smaller number behind the slash and suddenly more addresses fit",
+    "ip address slash number range",
+    "saying the whole street instead of listing every house number, for computers"
+  ],
+  "examples": [
+    {
+      "work": "Classless Inter-domain Routing (RFC 4632)",
+      "kind": "standard",
+      "year": 2006,
+      "how": "Describes the address plan and its notation."
+    },
+    {
+      "work": "Amazon VPC",
+      "kind": "software",
+      "year": null,
+      "how": "Asks for an address range in this notation for each network."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 4632: Classless Inter-domain Routing (CIDR)",
+      "url": "https://www.rfc-editor.org/rfc/rfc4632",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Classless Inter-Domain Routing",
+      "url": "https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

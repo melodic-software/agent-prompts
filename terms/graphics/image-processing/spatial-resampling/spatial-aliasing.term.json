@@ -1,0 +1,44 @@
+{
+  "term": "Spatial aliasing",
+  "aka": ["Aliasing"],
+  "meaning": "Slanted lines look like little stairs, and fine stripes turn into false patterns, because the picture has too few pixels for such detail.",
+  "definition": "Artifact of undersampling in which fine detail appears as jagged steps or false patterns.",
+  "phrases": [
+    "slanted edges in my game look like little stairs",
+    "smooth out the rough steps on diagonal lines",
+    "fine fence or shirt stripes turn into strange waves in a small picture",
+    "power lines in my game turn into broken dashes as soon as i move",
+    "ridge racer v on the playstation 2 with its saw-tooth car edges",
+    "the edge of the roof looks as if a mouse had nibbled it",
+    "blocky edges too few pixels",
+    "my lego slope has steps, and the slope in this picture has them too"
+  ],
+  "examples": [
+    {
+      "work": "Quake",
+      "kind": "game",
+      "year": 1996,
+      "how": "Edges of walls and monsters show visible steps on low-resolution screens."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Image Texture, Physically Based Rendering",
+      "url": "https://www.pbr-book.org/3ed-2018/Texture/Image_Texture",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Aliasing",
+      "url": "https://en.wikipedia.org/wiki/Aliasing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "catlikecoding.com",
+      "url": "https://catlikecoding.com/unity/tutorials/advanced-rendering/fxaa/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

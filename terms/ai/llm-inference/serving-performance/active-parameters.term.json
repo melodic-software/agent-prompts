@@ -1,0 +1,44 @@
+{
+  "term": "Active parameters",
+  "aka": ["activated parameters"],
+  "meaning": "An AI model is advertised with two sizes: a huge one for everything it stores, and a much smaller one for the part that really works on each word.",
+  "definition": "Parameters of a mixture-of-experts model used for each token: shared layers plus the routed experts.",
+  "phrases": [
+    "why does this AI list two sizes, one huge and one small",
+    "how much of a giant model really works on each word",
+    "model card says a trillion stored but only 32 billion used per word",
+    "a giant model runs surprisingly fast on my machine, which smaller number explains that",
+    "mixtral has 47 billion but runs about as quick as a 13 billion one",
+    "the download name says 235b-a22b, what does the a22b stand for",
+    "weights used per word mixture model",
+    "a firm with a thousand staff, but only thirty handle my letter, same thing in ai"
+  ],
+  "examples": [
+    {
+      "work": "Kimi K2: Open Agentic Intelligence",
+      "kind": "paper",
+      "year": 2025,
+      "how": "States 32 billion activated parameters out of one trillion in total"
+    },
+    {
+      "work": "DeepSeek-V3 Technical Report",
+      "kind": "paper",
+      "year": 2024,
+      "how": "States 671 billion parameters in total, 37 billion activated per token"
+    }
+  ],
+  "sources": [
+    {
+      "title": "huggingface.co",
+      "url": "https://huggingface.co/papers/2605.19378.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kimi K2: Open Agentic Intelligence",
+      "url": "https://arxiv.org/abs/2507.20534",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Low-key lighting",
+  "aka": ["Low-key"],
+  "meaning": "The picture is mostly dark, with deep shadows and only small bright areas, so it feels tense, secretive or dramatic.",
+  "definition": "Lighting style with a high lighting ratio, predominant dark tones and largely unfilled shadows.",
+  "phrases": [
+    "the whole scene is nearly black except for part of the face",
+    "make the room feel dangerous with lots of shadow",
+    "the look of old black and white detective films",
+    "horror hallway is too visible, the black should swallow most of the set",
+    "the godfather office at the beginning, you can hardly see his eyes",
+    "i see just a bit of cheek and one hand, the rest of the screen is murky",
+    "mostly dark, tense, few bright spots",
+    "like caravaggio paintings in the museum where people come out of the black"
+  ],
+  "examples": [
+    {
+      "work": "The Batman",
+      "kind": "film",
+      "year": 2022,
+      "how": "Figures emerge from deep darkness in rain and dim rooms."
+    },
+    {
+      "work": "The Godfather",
+      "kind": "film",
+      "year": 1972,
+      "how": "The office scenes leave eyes and corners in shadow."
+    },
+    {
+      "work": "The Third Man",
+      "kind": "film",
+      "year": 1949,
+      "how": "Night streets and sewers are cut by bright light and black shadow."
+    },
+    {
+      "work": "Double Indemnity",
+      "kind": "film",
+      "year": 1944,
+      "how": "Dark rooms are striped by light through window blinds."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mise-en-scene - Yale Film Analysis",
+      "url": "https://filmanalysis.yale.edu/mise-en-scene/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Low-key lighting (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Low-key_lighting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

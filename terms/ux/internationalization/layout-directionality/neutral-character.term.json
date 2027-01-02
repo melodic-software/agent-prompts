@@ -1,0 +1,31 @@
+{
+  "term": "Neutral character",
+  "aka": ["bidi neutral", "directionally neutral character"],
+  "meaning": "Spaces, brackets and exclamation marks belong to neither English nor Arabic, so in mixed text they take their side from the letters around them and may jump.",
+  "definition": "Character without inherent direction, such as a space, whose direction is resolved from surrounding text.",
+  "phrases": [
+    "exclamation mark jumps to the wrong end of my Arabic sentence",
+    "why do brackets flip around when Hebrew and English are mixed",
+    "keep punctuation in place after an English word in Arabic text",
+    "closing parenthesis in my urdu text lands at the front of the line",
+    "in a whatsapp chat with my cousin in cairo the dots after an english word land before it",
+    "i type a slash between an arabic and an english word and it hops around",
+    "spaces and punctuation without own direction",
+    "signs that behave like guests and follow whichever word sits beside them, hebrew or english"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unicode Bidirectional Algorithm basics (W3C)",
+      "url": "https://www.w3.org/International/articles/inline-bidi-markup/uba-basics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "UAX #9: Unicode Bidirectional Algorithm",
+      "url": "https://www.unicode.org/reports/tr9/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

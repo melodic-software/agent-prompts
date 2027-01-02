@@ -1,0 +1,44 @@
+{
+  "term": "Multi-query attention",
+  "aka": ["MQA"],
+  "meaning": "An AI design in which all the parallel readers inside a layer share a single set of notes on earlier words, which saves much memory.",
+  "definition": "Attention in which all query heads share a single key-value head.",
+  "phrases": [
+    "make AI writing faster by storing far less per word",
+    "all attention parts use the same single set of stored notes",
+    "AI design trades a little quality for a much smaller memory",
+    "reading the stored notes is my bottleneck, i'd cut them to the minimum and accept slight losses",
+    "falcon 7b and google's palm save memory this way, how does it work",
+    "the config lists many heads, but num_key_value_heads is just 1",
+    "single key value set, all heads",
+    "whole orchestra plays from one sheet of music instead of everybody having a copy"
+  ],
+  "examples": [
+    {
+      "work": "PaLM: Scaling Language Modeling with Pathways",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Uses it to make generation cheaper."
+    },
+    {
+      "work": "Fast Transformer Decoding: One Write-Head is All You Need",
+      "kind": "paper",
+      "year": 2019,
+      "how": "Introduces the idea."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+      "url": "https://arxiv.org/abs/2305.13245",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mastering LLM Techniques: Inference Optimization (NVIDIA)",
+      "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

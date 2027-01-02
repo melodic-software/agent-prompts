@@ -1,0 +1,44 @@
+{
+  "term": "Scalable video coding",
+  "aka": ["SVC"],
+  "meaning": "One video is compressed once in layers: a basic picture plus add-ons for more sharpness or smoothness, so weaker connections simply get fewer layers.",
+  "definition": "Layered coding with a base and enhancement layers, offering several resolutions, frame rates or qualities.",
+  "phrases": [
+    "Send one video and let weak phones drop the extra detail",
+    "Serve many call participants without compressing several separate copies",
+    "Group call where each person gets a different sharpness from one upload",
+    "our class has fast and slow connections, i want one upload that fits all of them",
+    "how zoom lets one camera upload serve both phones and big screens",
+    "with bad internet i get only the rough base, with good internet the extras on top",
+    "base layer plus extra detail layers",
+    "a layer cake where everyone gets the bottom and the lucky ones get cream too"
+  ],
+  "examples": [
+    {
+      "work": "AV1",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Includes layered coding in its main profile."
+    },
+    {
+      "work": "H.264/SVC",
+      "kind": "standard",
+      "year": 2007,
+      "how": "Extension that added layered coding to the widespread H.264 format."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scalable Video Coding (SVC) Extension for WebRTC",
+      "url": "https://www.w3.org/TR/webrtc-svc/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High Efficiency Video Coding (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

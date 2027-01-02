@@ -1,0 +1,38 @@
+{
+  "term": "Linear history",
+  "aka": ["linear commit history"],
+  "meaning": "The project's timeline is a tangle of splitting and rejoining lines, and I want one straight row of changes, one after another.",
+  "definition": "Commit history without merge commits, in which each commit has at most one parent.",
+  "phrases": [
+    "our project graph looks like a subway map, I want one straight line",
+    "how do I add my work without creating those joining commits",
+    "GitHub refuses my merge and says joining commits are not allowed",
+    "can't read back what happened, every second entry is just somebody joining main again",
+    "gitlab has a fast-forward only option, what does the graph look like then",
+    "colored lines beside the log weave like braids, i'd rather see beads on one string",
+    "rebase no merge commits straight log",
+    "our project's diary should go day after day with no side stories"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "A branch rule can forbid merge commits"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About protected branches - GitHub Docs",
+      "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Merge (version control)",
+      "url": "https://en.wikipedia.org/wiki/Merge_(version_control)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

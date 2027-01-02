@@ -1,0 +1,31 @@
+{
+  "term": "Resource Timing API",
+  "aka": ["Resource Timing"],
+  "meaning": "A built-in browser feature that lets a page's own code read how long each file took to arrive, split into finding the server, connecting and downloading.",
+  "definition": "Browser API giving detailed network timing entries for each resource a page loads.",
+  "phrases": [
+    "which picture or script was slow for real visitors",
+    "read the download times of every file from my own code",
+    "measure how slow the map files on my page are for visitors",
+    "one of forty files is slow for customers and i want to log which one",
+    "the bars from chrome's network tab, but as numbers in my own script",
+    "my code prints each image name with how many milliseconds it needed",
+    "javascript per file download times",
+    "a receipt for every file, when ordered, when shipped, when arrived"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Paint Timing",
+      "url": "https://www.w3.org/TR/paint-timing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resource timing - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Performance_API/Resource_timing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

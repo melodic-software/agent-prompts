@@ -1,0 +1,31 @@
+{
+  "term": "Polling rate",
+  "aka": ["Input polling rate", "report rate"],
+  "meaning": "How many times per second the computer asks the mouse or gamepad what it is doing; more often means fresher movement and less waiting.",
+  "definition": "Rate, in hertz, at which an input device's state is read or reported.",
+  "phrases": [
+    "why do gaming mice advertise 1000 hertz",
+    "make my gamepad's movements arrive sooner at the computer",
+    "pointer moves in tiny jumps on my fast gaming screen",
+    "my new mouse feels smoother at 1000 than at 125, what is that number",
+    "razer sells an 8000 hz mouse, what happens 8000 times",
+    "in the mouse software i can choose 125, 500 or 1000",
+    "mouse updates per second hertz",
+    "how often does the clicker phone home to the computer each second"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The kernel's command-line parameters",
+      "url": "https://www.kernel.org/doc/html/latest/admin-guide/kernel-parameters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "System Latency Optimization Guide, NVIDIA",
+      "url": "https://www.nvidia.com/en-us/geforce/guides/gfecnt/202010/system-latency-optimization-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

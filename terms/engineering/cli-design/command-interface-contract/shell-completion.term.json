@@ -1,0 +1,50 @@
+{
+  "term": "Shell completion",
+  "aka": ["tab completion", "command-line completion", "autocompletion"],
+  "meaning": "You type the first letters of a command or file name, press one key, and the command line fills in the rest or lists what fits.",
+  "definition": "Shell feature that finishes partly typed commands, options and filenames, or lists the candidates.",
+  "phrases": [
+    "press a key to finish a half-typed file name",
+    "let my command suggest its own options while typing",
+    "typing git che and a key fills in the rest",
+    "i keep mistyping long folder names, can the computer spell them for me",
+    "oh my zsh shows a little menu of branches when i hit tab",
+    "i hit tab twice and a bunch of possible words showed up",
+    "tab key finish word bash zsh",
+    "like the phone guessing my word while texting, but in the black window"
+  ],
+  "examples": [
+    {
+      "work": "Bash",
+      "kind": "software",
+      "year": null,
+      "how": "The Tab key finishes commands and file names."
+    },
+    {
+      "work": "fish",
+      "kind": "software",
+      "year": null,
+      "how": "Lists matching options with short descriptions."
+    },
+    {
+      "work": "Zsh",
+      "kind": "software",
+      "year": null,
+      "how": "Offers matching commands, options and files on Tab."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shell Completion, Click documentation",
+      "url": "https://click.palletsprojects.com/en/stable/shell-completion/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command-line completion",
+      "url": "https://en.wikipedia.org/wiki/Command-line_completion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

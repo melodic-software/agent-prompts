@@ -1,0 +1,44 @@
+{
+  "term": "Logical clock",
+  "aka": [],
+  "meaning": "Counting events instead of reading the time of day, so that computers whose watches disagree can still tell which event came before which.",
+  "definition": "Counter-based clock, advanced by events and messages, that orders events consistently with causality.",
+  "phrases": [
+    "timestamps from two servers show the reply before the question",
+    "order events across machines without trusting their time settings",
+    "chat messages from different servers need a sensible order",
+    "whose edit came later? the tablets' time settings are nonsense, so i cannot use them",
+    "like moves in chess, 12 comes before 13, whatever the watch on the wall says",
+    "instead of 14:05 there is only a 7, and the next thing gets an 8",
+    "counters instead of wall time",
+    "archaeologists know which layer is older without knowing the year, same for computers"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Explains how to order events without relying on the time of day."
+    },
+    {
+      "work": "Time, Clocks, and the Ordering of Events in a Distributed System",
+      "kind": "paper",
+      "year": 1978,
+      "how": "Introduces the idea with counters that travel along with messages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Logical clock",
+      "url": "https://en.wikipedia.org/wiki/Logical_clock",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Time, Clocks, and the Ordering of Events in a Distributed System",
+      "url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

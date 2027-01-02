@@ -1,0 +1,38 @@
+{
+  "term": "ROC-AUC",
+  "aka": ["AUROC", "Area under the ROC curve"],
+  "meaning": "Pick one real case and one harmless case by chance: how often does the model score the real one higher? Half is mere guessing.",
+  "definition": "Area under the ROC curve: probability that a positive case outscores a negative one.",
+  "phrases": [
+    "score where 0.5 is coin flipping and 1 is perfect sorting",
+    "compare two classifiers without choosing a cutoff first",
+    "medical paper rates a test by the area under a bowed curve",
+    "is my detector any better than guessing, whatever strictness i choose later",
+    "radar operators in world war two told planes from noise, their curve as one number",
+    "i draw one sick and one healthy person from a hat and check who scored higher",
+    "one number, bow shaped curve, classifier",
+    "my doctor friend says the test has a rock of 0.8, what is a rock"
+  ],
+  "examples": [
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "Provides it as a standard score for comparing classifiers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Classification: ROC and AUC",
+      "url": "https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Receiver operating characteristic",
+      "url": "https://en.wikipedia.org/wiki/Receiver_operating_characteristic",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

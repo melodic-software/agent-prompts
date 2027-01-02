@@ -1,0 +1,44 @@
+{
+  "term": "Ruby annotation",
+  "aka": ["ruby", "ruby text"],
+  "meaning": "Tiny characters above or beside Chinese or Japanese ones show how to pronounce them.",
+  "definition": "Small annotation beside base text giving pronunciation or meaning, chiefly in East Asian writing.",
+  "phrases": [
+    "tiny letters above Japanese characters that tell how to say them",
+    "add small pronunciation help over Chinese characters on a web page",
+    "children's manga with little characters next to the big ones",
+    "my students cannot read the kanji, i want the sound written above in small",
+    "taiwanese picture books with small bopomofo signs next to each character",
+    "two rows of writing, the tiny row tells how the big one sounds",
+    "small kana on top of kanji",
+    "like karaoke hints over the hard words in a japanese text"
+  ],
+  "examples": [
+    {
+      "work": "Naruto",
+      "kind": "comic",
+      "year": 1999,
+      "how": "The Japanese edition prints small kana beside the kanji."
+    },
+    {
+      "work": "One Piece",
+      "kind": "comic",
+      "year": 1997,
+      "how": "The Japanese edition prints small kana beside the kanji."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ruby Markup (W3C)",
+      "url": "https://www.w3.org/International/articles/ruby/markup",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Furigana",
+      "url": "https://en.wikipedia.org/wiki/Furigana",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

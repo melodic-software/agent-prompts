@@ -1,0 +1,44 @@
+{
+  "term": "Chunked prefill",
+  "aka": ["prefill chunking"],
+  "meaning": "Everyone's chat answers freeze for a moment when one person pastes in a whole book, so the server reads the book in slices between the others' next words.",
+  "definition": "Scheduling that splits the prefill of long prompts into chunks, batched with other requests' autoregressive decoding.",
+  "phrases": [
+    "all chats stutter when somebody sends a very long document",
+    "read a huge input in slices so other users keep getting words",
+    "answers of other users freeze while a long text is loaded",
+    "one colleague uploads a 300-page contract and my running reply hangs for two seconds",
+    "vllm startup option that lets long prompts be read in portions alongside ongoing replies",
+    "the long document moves ahead a bit, the others get a word, then it moves ahead again",
+    "split long prompt reading between replies",
+    "cashier scans ten items of the full cart, serves a quick customer, then scans ten more"
+  ],
+  "examples": [
+    {
+      "work": "Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Uses it so that long prompts do not stall running answers"
+    },
+    {
+      "work": "vLLM",
+      "kind": "software",
+      "year": null,
+      "how": "Mixes pieces of long prompts with running generation"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Optimization and tuning, vLLM",
+      "url": "https://docs.vllm.ai/en/latest/configuration/optimization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve - arXiv",
+      "url": "https://arxiv.org/abs/2403.02310",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

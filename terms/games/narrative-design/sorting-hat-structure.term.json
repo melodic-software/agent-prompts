@@ -1,0 +1,51 @@
+{
+  "term": "Sorting hat structure",
+  "aka": ["Sorting hat"],
+  "meaning": "The choices early in the game decide which one of a few long stories you get; after that, the story runs almost straight to its end.",
+  "definition": "Branching structure whose heavily branching opening assigns the player to one of several largely linear storylines.",
+  "phrases": [
+    "my first few choices locked me into one long storyline",
+    "interactive story with a branching start, then a few mostly straight storylines",
+    "joined a house early in Fire Emblem: Three Houses and everything after differed",
+    "can't afford full branching, so players should pick a side early and then follow it",
+    "being put in gryffindor on day one and the rest of the plot follows from that",
+    "answered some questions at the start and since then there are no real choices",
+    "early choices decide storyline, then linear",
+    "you pick your course in the first week and then you're stuck with that timetable"
+  ],
+  "examples": [
+    {
+      "work": "Fire Emblem: Three Houses",
+      "kind": "game",
+      "year": 2019,
+      "how": "The house chosen near the start shapes most of the later story."
+    },
+    {
+      "work": "Fire Emblem Fates",
+      "kind": "game",
+      "year": 2015,
+      "how": "Choosing a family after the opening chapters leads to a different campaign."
+    },
+    {
+      "work": "Katawa Shoujo",
+      "kind": "game",
+      "year": 2012,
+      "how": "Choices in the first act decide which character's story follows."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Standard Patterns in Choice-Based Games",
+      "url": "https://heterogenoustasks.wordpress.com/2015/01/26/standard-patterns-in-choice-based-games/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Storylets: You Want Them - Emily Short",
+      "url": "https://emshort.blog/2019/11/29/storylets-you-want-them/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

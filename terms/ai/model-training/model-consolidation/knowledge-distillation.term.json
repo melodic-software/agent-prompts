@@ -1,0 +1,50 @@
+{
+  "term": "Knowledge distillation",
+  "aka": ["teacher-student distillation", "model distillation"],
+  "meaning": "A small, fast AI is trained to imitate the answers of a big, slow one, so that it becomes almost as good at a fraction of the size.",
+  "definition": "Model compression method that trains a smaller student to reproduce a larger teacher's behavior.",
+  "phrases": [
+    "make a small AI learn from a big one",
+    "our AI is too slow for phones, shrink it without losing much quality",
+    "a cheap AI trained on the answers of an expensive one",
+    "gpt quality is nice, but our raspberry pi can only run something tiny",
+    "distilbert is forty percent smaller than bert and nearly as good, how was it made",
+    "i let the large model answer everything and feed that to the little one",
+    "teacher student network compression",
+    "old professor coaches a quick young assistant who then takes the calls for him"
+  ],
+  "examples": [
+    {
+      "work": "DeepSeek-R1",
+      "kind": "paper",
+      "year": 2025,
+      "how": "Smaller models are trained on reasoning examples written by the large one."
+    },
+    {
+      "work": "DistilBERT",
+      "kind": "paper",
+      "year": 2019,
+      "how": "A smaller language model learns from the larger BERT."
+    },
+    {
+      "work": "Distilling the Knowledge in a Neural Network",
+      "kind": "paper",
+      "year": 2015,
+      "how": "The paper that made the name widely known."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Open-vocabulary Object Detection via Vision and Language Knowledge Distillation",
+      "url": "https://arxiv.org/abs/2104.13921",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Knowledge distillation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Knowledge_distillation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

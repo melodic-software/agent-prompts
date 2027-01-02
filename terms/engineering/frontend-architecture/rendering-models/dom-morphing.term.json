@@ -1,0 +1,44 @@
+{
+  "term": "DOM morphing",
+  "aka": ["morphing", "DOM morph"],
+  "meaning": "A page receives a fresh copy of itself and changes only the parts that differ, so typed text, scroll position and the blinking cursor stay where they were.",
+  "definition": "DOM update that patches the existing tree toward new HTML, preserving matching nodes.",
+  "phrases": [
+    "my text box loses its cursor whenever the page section refreshes",
+    "update the page from new markup without wiping what people typed",
+    "live dashboard refreshes but open menus should stay open",
+    "video on the page starts over whenever the server sends a new version of that block",
+    "turbo 8 refreshes a page without jumping back to the top",
+    "page got new numbers but my cursor kept blinking in the same place",
+    "compare new html, patch only differences",
+    "renovate while people still live in the house, only swap the broken tiles, for html"
+  ],
+  "examples": [
+    {
+      "work": "Phoenix LiveView",
+      "kind": "software",
+      "year": null,
+      "how": "Patches the live page with markup changes sent by the server."
+    },
+    {
+      "work": "Turbo",
+      "kind": "software",
+      "year": null,
+      "how": "Can refresh a page by changing only the elements that differ."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Turbo Handbook: Smooth page refreshes with morphing",
+      "url": "https://turbo.hotwired.dev/handbook/page_refreshes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Idiomorph",
+      "url": "https://github.com/bigskysoftware/idiomorph",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

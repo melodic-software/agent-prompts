@@ -1,0 +1,51 @@
+{
+  "term": "Capture point",
+  "aka": ["control point"],
+  "meaning": "A marked area on the map slowly becomes your team's while you stand in it, and opponents standing there stop or reverse that.",
+  "definition": "Map objective that a team captures by occupying it, earning score, spawns or progress.",
+  "phrases": [
+    "stand in the circle until it turns our color",
+    "I want teams to fight over marked places on the map",
+    "the areas with letters that fill up in Battlefield",
+    "i need a spot players have to stay inside together until their side owns it",
+    "tf2 places on the floor that go from red to blue when my team stays on them",
+    "i stood on a glowing patch and the ring around the letter slowly went blue",
+    "stay on spot, team takes it",
+    "loitering at a flag until it is ours, like guarding a free parking space"
+  ],
+  "examples": [
+    {
+      "work": "Overwatch",
+      "kind": "game",
+      "year": 2016,
+      "how": "Teams stand on an objective to take it over."
+    },
+    {
+      "work": "Team Fortress 2",
+      "kind": "game",
+      "year": 2007,
+      "how": "Teams take over round platforms by standing on them."
+    },
+    {
+      "work": "Battlefield 1942",
+      "kind": "game",
+      "year": 2002,
+      "how": "Teams take over flag positions, where they can then respawn."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Control point (gaming)",
+      "url": "https://en.wikipedia.org/wiki/Control_Points_(gaming)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "King of the Hill, Official Team Fortress Wiki",
+      "url": "https://wiki.teamfortress.com/wiki/King_of_the_Hill",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

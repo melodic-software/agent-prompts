@@ -1,0 +1,50 @@
+{
+  "term": "Meshlet culling",
+  "aka": ["cluster culling"],
+  "meaning": "A detailed 3D object is split into many small patches of its surface, and the graphics chip skips each patch that is outside the view, hidden or turned away.",
+  "definition": "Visibility culling per meshlet, rejecting off-screen, occluded or back-facing clusters before their triangles are processed.",
+  "phrases": [
+    "skip only the hidden chunks of a huge 3D model, not the whole model",
+    "half my statue is behind a wall but still costs full drawing time",
+    "test small groups of triangles for visibility before drawing in my engine",
+    "camera sits next to a huge ship and the card still works through the whole hull",
+    "alan wake 2 throws away unseen bits of each tree rather than whole trees",
+    "i froze the view, flew around, and the statue had holes wherever the camera could not see",
+    "drop unseen patches of one model",
+    "paint only the roof tiles you can see from the street, not the entire roof"
+  ],
+  "examples": [
+    {
+      "work": "Alan Wake 2",
+      "kind": "game",
+      "year": 2023,
+      "how": "Draws dense scenes as small triangle clusters and skips the unseen ones."
+    },
+    {
+      "work": "Assassin's Creed Unity",
+      "kind": "game",
+      "year": 2014,
+      "how": "Draws huge crowds and buildings with clusters tested on the graphics chip."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Its Nanite geometry system tests clusters of triangles for visibility."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Turing Mesh Shaders, NVIDIA",
+      "url": "https://developer.nvidia.com/blog/introduction-turing-mesh-shaders/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "meshoptimizer documentation",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

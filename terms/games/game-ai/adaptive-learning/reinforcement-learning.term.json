@@ -1,0 +1,57 @@
+{
+  "term": "Reinforcement learning",
+  "aka": ["RL"],
+  "meaning": "A program learns by trial and error: it acts, gets points or penalties, and gradually does more of what paid off.",
+  "definition": "Machine learning in which an agent learns from rewards to maximize cumulative return.",
+  "phrases": [
+    "computer teaches itself a game by playing it millions of times",
+    "train a robot with rewards instead of examples",
+    "creature learns from petting and slapping in Black & White",
+    "nobody can write down the right moves for my walking robot, it must find out by falling",
+    "deepmind's atari breakout player that learned only from the score",
+    "it bumps into walls at first, and after thousands of tries it walks to the goal",
+    "learning from points and punishment",
+    "dog trainer, can i give a computer treats too"
+  ],
+  "examples": [
+    {
+      "work": "AlphaGo",
+      "kind": "film",
+      "year": 2017,
+      "how": "Documentary about a Go program that improved by playing against itself."
+    },
+    {
+      "work": "Human-level control through deep reinforcement learning",
+      "kind": "paper",
+      "year": 2015,
+      "how": "One program learns dozens of Atari games from pixels and score."
+    },
+    {
+      "work": "Black & White",
+      "kind": "game",
+      "year": 2001,
+      "how": "The player's pet creature learns habits from stroking and slapping."
+    },
+    {
+      "work": "Creatures",
+      "kind": "game",
+      "year": 1996,
+      "how": "Small beings with simple brains learn from rewards and punishment."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reinforcement learning",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Key Concepts in RL",
+      "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

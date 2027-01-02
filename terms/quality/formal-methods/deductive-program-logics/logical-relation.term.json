@@ -1,0 +1,44 @@
+{
+  "term": "Logical relation",
+  "aka": [],
+  "meaning": "To prove something about all programs, you define step by step for each kind of value when two programs count as alike: functions do if alike inputs give alike results.",
+  "definition": "Type-indexed family of relations on programs, used to prove properties of well-typed terms.",
+  "phrases": [
+    "simple induction fails when I try to prove that every typed program ends",
+    "proof method that defines a property separately for each type",
+    "show that two implementations of the same module cannot be told apart",
+    "my induction gets stuck at function application, i need a stronger statement for each type",
+    "tait's trick for showing that every typed lambda term stops",
+    "the paper defines a set for bool, then one for arrows from the smaller sets, and on",
+    "type by type definition of alikeness",
+    "two cooks are equal if equal ingredients give equal dishes, and so on up, as a proof"
+  ],
+  "examples": [
+    {
+      "work": "Types and Programming Languages",
+      "kind": "book",
+      "year": 2002,
+      "how": "Uses the method to prove that typed programs terminate."
+    },
+    {
+      "work": "Types, Abstraction and Parametric Polymorphism",
+      "kind": "paper",
+      "year": 1983,
+      "how": "Reynolds relates different implementations of the same abstract type."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Parametricity, Philip Wadler",
+      "url": "https://homepages.inf.ed.ac.uk/wadler/topics/parametricity.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Logical relations",
+      "url": "https://en.wikipedia.org/wiki/Logical_relations",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

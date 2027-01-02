@@ -1,0 +1,50 @@
+{
+  "term": "Goodhart's law",
+  "aka": [],
+  "meaning": "As soon as people are rewarded for hitting a certain number, they find ways to push the number up, and it stops telling you how things are really going.",
+  "definition": "Adage that a measure ceases to be a good measure once it becomes a target.",
+  "phrases": [
+    "our support score went up but customers are angrier than before",
+    "how do I set targets without people gaming the number",
+    "teachers only teach what is on the exam, name for that",
+    "we paid per bug fixed and suddenly there were a lot more bugs",
+    "the wire, where police fix the crime numbers instead of the crime",
+    "everybody here works for the score now and not for the customer",
+    "target ruins the measurement",
+    "mum pays me per book, so i only read very thin ones"
+  ],
+  "examples": [
+    {
+      "work": "Trustworthy Online Controlled Experiments",
+      "kind": "book",
+      "year": 2020,
+      "how": "Discusses the law when choosing metrics for online tests."
+    },
+    {
+      "work": "The Tyranny of Metrics",
+      "kind": "book",
+      "year": 2018,
+      "how": "Shows how fixation on measured performance backfires in schools, medicine and policing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Goodhart's law",
+      "url": "https://en.wikipedia.org/wiki/Goodhart's_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Goodhart's Law Isn't as Useful as You Might Think",
+      "url": "https://commoncog.com/goodharts-law-not-useful/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CNCF Platform Engineering Maturity Model",
+      "url": "https://tag-app-delivery.cncf.io/whitepapers/platform-eng-maturity-model/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

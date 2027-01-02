@@ -1,0 +1,44 @@
+{
+  "term": "Time per output token",
+  "aka": ["TPOT"],
+  "meaning": "Once an AI has begun answering, the average time it needs for each further piece of text.",
+  "definition": "Average generation time per output token, excluding the time to first token.",
+  "phrases": [
+    "the answer starts quickly but then types painfully slowly",
+    "measure how fast a chatbot writes after the first word",
+    "benchmark report lists average milliseconds for each further word piece",
+    "people read about five words a second, does our server write that quickly once it has started",
+    "mlperf's llama 2 test allows 200 milliseconds for every further piece",
+    "i subtract the first wait from the whole duration and divide by the remaining pieces",
+    "average generation milliseconds per word",
+    "a typist's speed, not counting how long she reads before she begins, but for ai"
+  ],
+  "examples": [
+    {
+      "work": "DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Uses it as one of two limits for acceptable service."
+    },
+    {
+      "work": "vLLM",
+      "kind": "software",
+      "year": null,
+      "how": "Its serving benchmark reports it alongside other latency figures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Metrics, NVIDIA NIM LLM benchmarking",
+      "url": "https://docs.nvidia.com/nim/benchmarking/llm/latest/metrics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM inference performance engineering: best practices, Databricks",
+      "url": "https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

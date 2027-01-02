@@ -1,0 +1,50 @@
+{
+  "term": "Message topic",
+  "aka": ["topic", "pub/sub topic"],
+  "meaning": "A named subject to which programs send announcements; everyone who signed up for that subject gets a copy, and the sender need not know who they are.",
+  "definition": "Named publish-subscribe channel that delivers each published message to every subscription.",
+  "phrases": [
+    "one announcement should reach every program that signed up for it",
+    "send news by subject without knowing who is listening",
+    "new order should inform billing, warehouse and email at the same time",
+    "where do i publish stock changes so any team can subscribe later on",
+    "mqtt address like home/kitchen/temperature that my devices listen to, what is that",
+    "i typed a name like orders in kafka and messages started landing there",
+    "named channel programs subscribe to",
+    "like a radio station for computers, you tune in to the one about weather"
+  ],
+  "examples": [
+    {
+      "work": "MQTT 3.1.1",
+      "kind": "standard",
+      "year": 2014,
+      "how": "Devices publish and subscribe to topic names."
+    },
+    {
+      "work": "Amazon SNS",
+      "kind": "software",
+      "year": null,
+      "how": "Sends each message of a topic to all its subscribers."
+    },
+    {
+      "work": "Apache Kafka",
+      "kind": "software",
+      "year": null,
+      "how": "Stores its records in named topics."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is Pub/Sub Messaging? (AWS)",
+      "url": "https://aws.amazon.com/what-is/pub-sub-messaging/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Publish-Subscribe Channel - Enterprise Integration Patterns",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/PublishSubscribeChannel.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

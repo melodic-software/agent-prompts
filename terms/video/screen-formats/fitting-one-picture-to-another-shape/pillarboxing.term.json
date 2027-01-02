@@ -1,0 +1,50 @@
+{
+  "term": "Pillarboxing",
+  "aka": ["Pillarbox"],
+  "meaning": "Black bars at the left and right of the picture, so that an old, nearly square show appears whole on a wide TV.",
+  "definition": "Fitting a narrower picture onto a wider screen uncropped, with bars at left and right.",
+  "phrases": [
+    "black bars left and right when I watch old shows",
+    "show an old TV series on a wide screen without stretching faces",
+    "upright phone clip on TV has empty strips at both sides",
+    "my boxy home movies should keep their proportions, empty sides are fine",
+    "old simpsons episodes sit in the middle with dark columns beside them",
+    "two dark columns next to the program, did i set up my television wrong",
+    "dark columns beside square picture",
+    "my daughter says the show is standing between two black doors"
+  ],
+  "examples": [
+    {
+      "work": "Zack Snyder's Justice League",
+      "kind": "film",
+      "year": 2021,
+      "how": "Its nearly square picture leaves bars at the sides of wide televisions."
+    },
+    {
+      "work": "The Lighthouse",
+      "kind": "film",
+      "year": 2019,
+      "how": "A nearly square picture leaves wide bars at both sides."
+    },
+    {
+      "work": "The Artist",
+      "kind": "film",
+      "year": 2011,
+      "how": "Uses the old, nearly square shape of silent-era films."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Multiple resolutions - Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/multiple_resolutions.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pillarbox",
+      "url": "https://en.wikipedia.org/wiki/Pillarbox",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

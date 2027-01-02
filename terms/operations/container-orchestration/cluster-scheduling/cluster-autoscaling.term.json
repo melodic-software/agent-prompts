@@ -1,0 +1,50 @@
+{
+  "term": "Cluster autoscaling",
+  "aka": ["node autoscaling"],
+  "meaning": "When new apps find no room on any machine, the system rents another machine by itself, and gives machines back when they are hardly used.",
+  "definition": "Automatic addition, resizing and removal of cluster nodes to match pod demand.",
+  "phrases": [
+    "apps are waiting because all servers are full, add a server automatically",
+    "stop paying for rented servers that stand almost empty at night",
+    "whole machines should come and go with demand, not just app copies",
+    "pods stay pending at peak time until someone on the team adds a node by hand",
+    "google gke adds nodes to my pool on its own when pods don't fit",
+    "i deploy something big and two minutes later a new node shows up in the list",
+    "automatic node count, pending pods trigger",
+    "hotel opens another floor when all rooms are taken and closes it in the off season"
+  ],
+  "examples": [
+    {
+      "work": "Google Kubernetes Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Resizes groups of nodes according to what the workloads request."
+    },
+    {
+      "work": "Karpenter",
+      "kind": "software",
+      "year": null,
+      "how": "Starts nodes that suit waiting pods and removes unneeded ones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Node Autoscaling",
+      "url": "https://kubernetes.io/docs/concepts/cluster-administration/node-autoscaling/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cost Optimization: Networking, Amazon EKS Best Practices",
+      "url": "https://docs.aws.amazon.com/eks/latest/best-practices/cost-opt-networking.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "github.com",
+      "url": "https://github.com/kubernetes/autoscaler/blob/master/cluster-autoscaler/FAQ.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

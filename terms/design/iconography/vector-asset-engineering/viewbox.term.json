@@ -1,0 +1,44 @@
+{
+  "term": "viewBox",
+  "aka": ["SVG viewBox"],
+  "meaning": "Four numbers in a web drawing file that say which part of its coordinate space is shown and stretched to fit the display size.",
+  "definition": "SVG attribute setting min-x, min-y, width and height of the user-space region mapped to the viewport.",
+  "phrases": [
+    "my SVG is cut off instead of scaling with its box",
+    "make a web drawing scale to any width",
+    "what do the numbers 0 0 24 24 in symbol code mean",
+    "i made my drawing wider and half of it disappeared, which numbers do i change",
+    "bootstrap's symbol code always has 0 0 16 16 at the top, why",
+    "i changed the third number and the picture suddenly got smaller",
+    "four numbers top of svg code",
+    "like a window frame i slide over a big map, written as numbers"
+  ],
+  "examples": [
+    {
+      "work": "SVG 1.0",
+      "kind": "standard",
+      "year": 2001,
+      "how": "Defines this attribute for scaling drawings."
+    },
+    {
+      "work": "Feather",
+      "kind": "software",
+      "year": null,
+      "how": "All icons share the same 24 by 24 coordinate space."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scalable Vector Graphics (SVG) 2: Coordinate Systems",
+      "url": "https://www.w3.org/TR/SVG2/coords.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "viewBox - SVG - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/viewBox",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

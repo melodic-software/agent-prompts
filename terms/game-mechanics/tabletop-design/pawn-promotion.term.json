@@ -1,0 +1,51 @@
+{
+  "term": "Pawn promotion",
+  "aka": ["promotion"],
+  "meaning": "In chess, the weakest piece that reaches the far edge of the board is swapped for a stronger one, usually a queen.",
+  "definition": "Chess rule turning a pawn on the last rank into a queen, rook, bishop or knight.",
+  "phrases": [
+    "my smallest chess piece reached the other side, what now",
+    "can I have two queens in chess",
+    "why does everyone rush to stop that little piece late on",
+    "do i have to take a queen or can i ask for a knight instead",
+    "on chess.com a little window pops up when my pawn gets to the last row",
+    "he pushed his little one to my edge and put a queen there",
+    "pawn reaches last row becomes queen",
+    "the small guy walks all the way and then he turns into a lady"
+  ],
+  "examples": [
+    {
+      "work": "Clubhouse Games: 51 Worldwide Classics",
+      "kind": "game",
+      "year": 2020,
+      "how": "The collection includes chess with its usual rules"
+    },
+    {
+      "work": "Chess.com",
+      "kind": "website",
+      "year": null,
+      "how": "Players choose the new piece when a pawn reaches the end"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FIDE Laws of Chess",
+      "url": "https://handbook.fide.com/chapter/E012023",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tools for Mathematical Ludology",
+      "url": "https://arxiv.org/pdf/1912.03295",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Promotion (chess)",
+      "url": "https://en.wikipedia.org/wiki/Pawn_promotion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

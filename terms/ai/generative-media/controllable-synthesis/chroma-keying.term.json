@@ -1,0 +1,50 @@
+{
+  "term": "Chroma keying",
+  "aka": ["Chroma key"],
+  "meaning": "A person is filmed in front of a single bright, evenly colored wall, and software removes everything of that color, so any other background can appear behind them.",
+  "definition": "Keying that makes a chosen backdrop color transparent, so the subject composites over another background.",
+  "phrases": [
+    "weather presenter stands in front of a map that is not there",
+    "replace the plain colored wall behind me with another place",
+    "actors filmed before a big bright backdrop that later becomes a city",
+    "hung a green bedsheet behind me, now how do i get a beach there",
+    "avengers behind the scenes, everybody fights in front of a giant blue sheet",
+    "my green t-shirt vanished in the video and you could see palm trees through me",
+    "remove solid color background video",
+    "make the green go away so it looks like i'm flying in space"
+  ],
+  "examples": [
+    {
+      "work": "300",
+      "kind": "film",
+      "year": 2006,
+      "how": "Actors were filmed mostly before colored screens, with digital backgrounds."
+    },
+    {
+      "work": "Sin City",
+      "kind": "film",
+      "year": 2005,
+      "how": "Actors were filmed before a green backdrop with digital sets added."
+    },
+    {
+      "work": "OBS Studio",
+      "kind": "software",
+      "year": null,
+      "how": "A filter makes a colored backdrop transparent in live video."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alpha transparency in Chrome video",
+      "url": "https://developer.chrome.com/blog/alpha-transparency-in-chrome-video",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chroma key (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chroma_key",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

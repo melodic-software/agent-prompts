@@ -1,0 +1,38 @@
+{
+  "term": "Canonical data model",
+  "aka": ["CDM", "canonical schema"],
+  "meaning": "Every system describes a customer differently; instead of converting between each pair, all convert to and from one shared, neutral description that belongs to none of them.",
+  "definition": "Application-independent data format to and from which each application translates its own.",
+  "phrases": [
+    "ten systems with ten formats and a converter for every pair",
+    "one common format that all our applications translate to and from",
+    "every department's software stores the same customer in another way",
+    "adding one more program means writing nine new converters, there must be a better way",
+    "like fhir in hospitals, one agreed patient description that everybody converts to",
+    "our programs all translate into a middle form that none of them uses itself",
+    "neutral shared format between all applications",
+    "everyone at the meeting speaks a different language, so all translate into english"
+  ],
+  "examples": [
+    {
+      "work": "Enterprise Integration Patterns",
+      "kind": "book",
+      "year": 2003,
+      "how": "Describes a common format to limit translations between applications"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Canonical model - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Canonical_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Canonical Data Model - Enterprise Integration Patterns",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/CanonicalDataModel.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

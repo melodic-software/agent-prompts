@@ -1,0 +1,50 @@
+{
+  "term": "Release notes",
+  "aka": [],
+  "meaning": "A short text that comes with a new version of a program and tells its users what is new, what was fixed and what to watch out for.",
+  "definition": "Document accompanying a software release that summarizes new features, fixes and known issues.",
+  "phrases": [
+    "what is new in the update I just installed",
+    "tell customers what changed in this version, in words they understand",
+    "the 'What's New' text shown with an app update",
+    "users ask after each update what we did, need something to send them",
+    "minecraft posts a long list of new blocks and fixed bugs with each version",
+    "little window after updating, hello, here's what we improved",
+    "version news for users, fixes included",
+    "leaflet at the bakery says the bread has a new recipe, we need one for our app"
+  ],
+  "examples": [
+    {
+      "work": "Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "Each version has a public page with its changes"
+    },
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Projects publish notes with each release and can generate them"
+    },
+    {
+      "work": "Visual Studio Code",
+      "kind": "software",
+      "year": null,
+      "how": "Shows a page of highlights after an update"
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.nvidia.com",
+      "url": "https://docs.nvidia.com/aicr/v1.3.0/contributor-guide/upgrade-transition-records.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Release notes - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Release_notes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

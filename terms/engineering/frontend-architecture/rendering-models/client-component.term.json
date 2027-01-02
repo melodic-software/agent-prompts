@@ -1,0 +1,38 @@
+{
+  "term": "Client component",
+  "aka": [],
+  "meaning": "A piece of a web page whose code goes to the browser, so it can react to clicks and remember things, unlike pieces that run only on the server.",
+  "definition": "Component in a React Server Components app whose code ships to the browser for interactivity.",
+  "phrases": [
+    "my button's click handler fails until I mark the file",
+    "which parts of the page need code in the browser",
+    "Next.js error about useState needing a \"use client\" line",
+    "my counter button needs a memory but the framework draws everything on the server",
+    "next.js docs use a like button as the part that must run in the browser",
+    "i put two words in quotes at the top of the file, then clicks worked",
+    "react interactive part runs in browser",
+    "which react bits sit at the guest's table and which stay in the kitchen"
+  ],
+  "examples": [
+    {
+      "work": "Next.js",
+      "kind": "software",
+      "year": null,
+      "how": "Its App Router uses them for the interactive parts of a page."
+    }
+  ],
+  "sources": [
+    {
+      "title": "'use client', React",
+      "url": "https://react.dev/reference/rsc/use-client",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Server and Client Components, Next.js",
+      "url": "https://nextjs.org/docs/app/getting-started/server-and-client-components",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Encryption at rest",
+  "aka": ["Data-at-rest encryption"],
+  "meaning": "Stored data on disks, databases and backups is kept scrambled, so a stolen drive or laptop reveals nothing without the key.",
+  "definition": "Encryption of stored data, protecting it if storage media or files are stolen.",
+  "phrases": [
+    "laptop was stolen, can the thief read my files from the disk",
+    "auditor asks whether our database and backups are stored encrypted",
+    "protect data on a hard drive that gets lost or thrown away",
+    "backup tapes fell off a courier van, could anybody read them",
+    "filevault on a mac and bitlocker on windows, what is the general idea called",
+    "windows wants a 48 digit recovery key before it opens my drive",
+    "scramble stored files database disk",
+    "my tablet got lost on the bus, is everything on it just scribble for the finder"
+  ],
+  "examples": [
+    {
+      "work": "BitLocker",
+      "kind": "software",
+      "year": null,
+      "how": "Encrypts whole drives on Windows computers."
+    },
+    {
+      "work": "FileVault",
+      "kind": "software",
+      "year": null,
+      "how": "Encrypts the startup disk of a Mac."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Azure Data Encryption at rest",
+      "url": "https://learn.microsoft.com/en-us/azure/security/fundamentals/encryption-atrest",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cloud saving, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cloud_saving",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -10,6 +10,7 @@ import type {
   ListsChoice,
   PromptChoice,
   StageChoice,
+  TermChoice,
   TermsChoice,
 } from "./copyChoice.ts";
 import { isValueMissing } from "./copyChoice.ts";
@@ -374,8 +375,13 @@ function buildDocument({ manifest }: CopyLibrary, { path }: DocumentChoice): Bui
   return { text: doc?.content ?? "", parts: [{ kind: "document", title: doc?.title ?? path }] };
 }
 
+const buildTerm = ({ name }: TermChoice): BuiltCopy => ({
+  text: name,
+  parts: [{ kind: "term", name }],
+});
+
 function exists(library: CopyLibrary, choice: CopyChoice): boolean {
-  if (choice.kind === "document" || choice.kind === "stage") return true;
+  if (choice.kind === "document" || choice.kind === "stage" || choice.kind === "term") return true;
   if (choice.kind === "terms") return library.vocabs.some(({ slug }) => slug === choice.slug);
   const lists = "slugs" in choice ? choice.slugs : (choice.lists ?? []);
   if (resolveVocabDocs(library.vocabs, lists).length < new Set(lists).size) return false;
@@ -397,6 +403,7 @@ export function buildCopy(library: CopyLibrary, choice: CopyChoice): BuiltCopy |
     if (choice.kind === "terms") return buildTerms(library, choice);
     if (choice.kind === "stage") return buildStage(library, choice);
     if (choice.kind === "assignment") return buildAssignment(library, choice);
+    if (choice.kind === "term") return buildTerm(choice);
     return buildDocument(library, choice);
   };
   const built = build();

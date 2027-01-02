@@ -1,0 +1,31 @@
+{
+  "term": "Accessible description",
+  "aka": [],
+  "meaning": "The extra hint that reading-aloud software speaks after the label of a field or button, such as \"at least eight characters\".",
+  "definition": "Supplementary string, announced after accessible name and role, that further explains an element to assistive technology users.",
+  "phrases": [
+    "screen reader should also read the hint text under the password field",
+    "I want blind users to hear the help text after the label",
+    "blind user never hears the small print below a form field",
+    "blind customers hear \"password\" but not that it needs a number and a symbol",
+    "voiceover on my iphone says the button, pauses, and then adds a hint",
+    "i hear the field, then a short wait, then one more sentence",
+    "extra spoken hint after field label",
+    "the p.s. that the talking computer adds once it has read out the title"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accessible Name and Description Computation 1.2",
+      "url": "https://www.w3.org/TR/accname-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accessible description",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Accessible_description",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

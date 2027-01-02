@@ -1,0 +1,44 @@
+{
+  "term": "Chip",
+  "aka": ["tag", "pill"],
+  "meaning": "A small rounded label with a word or two, such as a topic or chosen filter, that I can sometimes tap or remove with a little x.",
+  "definition": "Compact element representing one input, attribute, filter or action.",
+  "phrases": [
+    "small rounded words above the results with an x to remove them",
+    "show chosen filters as little rounded labels people can take away",
+    "YouTube has a row of rounded topic words above the videos",
+    "i want to show each recipe's topics, vegan, quick, spicy, as tiny rounded words",
+    "spotify has small ovals on top that say music, podcasts, audiobooks",
+    "short word in an oval, sometimes with a cross at the end",
+    "small oval with topic word",
+    "those little lozenges with words on them, not the throat kind"
+  ],
+  "examples": [
+    {
+      "work": "Gmail",
+      "kind": "software",
+      "year": null,
+      "how": "Recipients of a message appear as small rounded labels."
+    },
+    {
+      "work": "YouTube",
+      "kind": "software",
+      "year": null,
+      "how": "Rounded topic labels above the videos narrow the selection."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chip, Material UI",
+      "url": "https://mui.com/material-ui/react-chip/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chip, Android Developers",
+      "url": "https://developer.android.com/develop/ui/compose/components/chip",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

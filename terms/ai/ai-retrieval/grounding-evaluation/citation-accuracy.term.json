@@ -1,0 +1,31 @@
+{
+  "term": "Citation accuracy",
+  "aka": ["citation correctness"],
+  "meaning": "How often the references in an assistant's reply point to a real source that truly says what the sentence claims.",
+  "definition": "Citation metric: whether each reference exists, is the right one and supports its statement.",
+  "phrases": [
+    "the linked page does not say what the AI claims",
+    "measure how often my bot's footnotes are right",
+    "AI search engine linked a news article that never mentions the quoted fact",
+    "i checked ten of its references and four were wrong, is that a lot",
+    "columbia test where ai search engines named the wrong news article more than half the time",
+    "i click the blue links, some are dead and some are about another topic",
+    "how many references are correct",
+    "professor looks up a student's footnotes and counts the bad ones, for chatbots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How we built our multi-agent research system (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Correctness is not Faithfulness in RAG Attributions",
+      "url": "https://arxiv.org/abs/2412.18004",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Concretization function",
+  "aka": [],
+  "meaning": "The step that takes a simplified description used by a code checker, such as \"between 2 and 5\", and returns all real values it stands for: 2, 3, 4, 5.",
+  "definition": "Monotone function mapping an abstract domain element to the set of all concrete values it represents.",
+  "phrases": [
+    "what gives back all real numbers that a summary stands for",
+    "define exactly what the checker's label positive means in real values",
+    "Greek letter gamma arrow from simplified facts to actual values",
+    "the checker says even, which actual numbers does it mean by that, formally",
+    "lecture had alpha going up, what was the greek one going back down",
+    "i write 1 to 4 and it unfolds into 1, 2, 3, 4",
+    "from label back to real numbers",
+    "the letter says main street 2 to 8, which doors exactly does that mean"
+  ],
+  "examples": [
+    {
+      "work": "Principles of Program Analysis",
+      "kind": "book",
+      "year": 1999,
+      "how": "Gives the meaning of simplified values in terms of real ones."
+    },
+    {
+      "work": "Abstract Interpretation: A Unified Lattice Model (Cousot and Cousot)",
+      "kind": "paper",
+      "year": 1977,
+      "how": "One of the two mappings between exact and simplified values."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Abstract interpretation",
+      "url": "https://en.wikipedia.org/wiki/Abstract_interpretation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

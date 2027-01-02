@@ -1,0 +1,44 @@
+{
+  "term": "Counterfactual",
+  "aka": [],
+  "meaning": "What would have happened if we had not done it: the imagined other version of events that we compare the real one with.",
+  "definition": "Unobservable outcome that would have occurred under a different treatment or action, estimated for causal comparison.",
+  "phrases": [
+    "How many would have bought anyway, without our discount?",
+    "Like It's a Wonderful Life: the same town had he never lived",
+    "Sales rose after the launch, but what if we had not launched?",
+    "i took an aspirin, but maybe the headache would have gone by itself",
+    "sliding doors, the film where she catches the train in one story and misses it in another",
+    "i picture the same day again, only without the thing we did",
+    "the road not taken, for comparison",
+    "historian asking what if the archduke had not been shot"
+  ],
+  "examples": [
+    {
+      "work": "Sliding Doors",
+      "kind": "film",
+      "year": 1998,
+      "how": "Shows two versions of a life, depending on catching a train"
+    },
+    {
+      "work": "It's a Wonderful Life",
+      "kind": "film",
+      "year": 1946,
+      "how": "A man sees his town as if he had never been born"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Methodology, CausalML",
+      "url": "https://causalml.readthedocs.io/en/latest/methodology.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Impact evaluation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Impact_evaluation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

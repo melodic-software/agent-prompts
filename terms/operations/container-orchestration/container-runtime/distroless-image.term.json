@@ -1,0 +1,38 @@
+{
+  "term": "Distroless image",
+  "aka": ["distroless container image", "distroless"],
+  "meaning": "The package for my app should hold only the app and the files that it needs to run, with no command line, installer or other system tools.",
+  "definition": "Minimal container image with only the application and runtime dependencies, no shell or package manager.",
+  "phrases": [
+    "ship my app without a shell or installer that attackers could use",
+    "security scan finds hundreds of problems in system tools my app never uses",
+    "I cannot open a command line inside the app package, nothing is there",
+    "scanner reports cves in bash, apt and perl that my java service never touches",
+    "google base images on gcr.io that have no bash in them",
+    "docker exec with sh fails, yet java and its certificates are in there",
+    "runtime only base, no package manager",
+    "lunch box with just the sandwich, no knife, no bread board, no toaster"
+  ],
+  "examples": [
+    {
+      "work": "Distroless",
+      "kind": "software",
+      "year": null,
+      "how": "Google's project publishes such base images for several languages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ephemeral Containers",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/ephemeral-containers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distroless Container Images",
+      "url": "https://github.com/GoogleContainerTools/distroless",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Webhook endpoint verification",
+  "aka": ["Webhook validation handshake", "Endpoint validation"],
+  "meaning": "Before a service sends automatic messages to an address you entered, it sends a test code there, and the address must answer correctly to prove it agrees.",
+  "definition": "Handshake proving that a webhook URL's owner has opted in, before events are delivered.",
+  "phrases": [
+    "service refuses to save my receiving address until it echoes a code",
+    "stop people from pointing our automatic messages at a stranger's server",
+    "Slack sends my server a challenge value, what should it answer",
+    "typed in my server's address and now it says it could not be confirmed",
+    "facebook sends hub.challenge when i register my address, what does it want",
+    "before anything works i have to send back the random text they sent me",
+    "echo random code to confirm receiver",
+    "newsletter makes me click a link to prove the mailbox is mine, servers do that too?"
+  ],
+  "examples": [
+    {
+      "work": "Azure Event Grid",
+      "kind": "software",
+      "year": null,
+      "how": "Validates a webhook address before it delivers events there."
+    },
+    {
+      "work": "Slack Events API",
+      "kind": "software",
+      "year": null,
+      "how": "Sends a challenge value that the app must return."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Azure Event Grid: Webhook event delivery",
+      "url": "https://learn.microsoft.com/en-us/azure/event-grid/webhook-event-delivery",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Standard Webhooks specification",
+      "url": "https://github.com/standard-webhooks/standard-webhooks/blob/main/spec/standard-webhooks.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Text spacing",
+  "aka": ["WCAG text spacing"],
+  "meaning": "Readers can widen the gaps between letters, words, lines and paragraphs to read more easily, and the page must not cut off or overlap anything.",
+  "definition": "Line, paragraph, letter and word spacing, which users must be able to increase without loss of content.",
+  "phrases": [
+    "reading is easier for me with wider gaps between letters and lines",
+    "words overlap after I push the lines further apart with a browser tool",
+    "page breaks when my dyslexia extension spreads the letters",
+    "letters swim together for my dyslexic son unless there is more air in the print",
+    "on my kindle i can set the rows looser, can readers do that on my site",
+    "i pulled the rows apart and now the button words hang over the edge",
+    "more air around words and rows",
+    "typesetter here, the reader wants a looser setting and then the web page falls to pieces"
+  ],
+  "examples": [
+    {
+      "work": "WCAG 2.1",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Introduced a rule that pages must survive wider gaps in text."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 1.4.12: Text Spacing",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Xbox Accessibility Guideline 101: Text display",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/101",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Closest-hit shader",
+  "aka": [],
+  "meaning": "A small program that runs once for the nearest surface that a traced line of light reaches, and usually works out the color there.",
+  "definition": "Ray tracing shader run once for the nearest accepted hit, typically to shade it.",
+  "phrases": [
+    "where do I calculate the color after a traced ray found its surface",
+    "run my material code only for the first thing the light ray reaches",
+    "traced ray finds the object but my picture shows no material",
+    "my ray knows it struck the wall, now i want to work out the wall's color",
+    "the piece in microsoft's first raytracing sample that paints the triangle red, green and blue",
+    "several things lie along the line, but only the front one gets to pick the color",
+    "color program for first thing struck",
+    "when the laser pointer lands on something, who decides what the dot looks like"
+  ],
+  "examples": [
+    {
+      "work": "DirectX Raytracing",
+      "kind": "software",
+      "year": null,
+      "how": "One of the shader kinds that a hit group can contain."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DirectX Raytracing (DXR) Functional Spec",
+      "url": "https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pipelines (Vulkan Specification)",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/pipelines.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The RTX Shader Binding Table Three Ways",
+      "url": "https://www.willusher.io/graphics/2019/11/20/the-sbt-three-ways/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

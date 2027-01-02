@@ -1,0 +1,44 @@
+{
+  "term": "Covering index",
+  "aka": [],
+  "meaning": "The lookup list already holds every field that my request needs, so the system never has to open the table itself.",
+  "definition": "Index containing every column a query needs, permitting an index-only scan.",
+  "phrases": [
+    "found the rows quickly but fetching the rest of each row is slow",
+    "answer a frequent query from the sorted list alone",
+    "what does INCLUDE do when I add extra fields in SQL Server",
+    "query only needs email and status, can i put status into the index too",
+    "sql server's missing index hint suggests some included columns, what kind is that",
+    "after adding one more column to the index, the key lookup vanished from my plan",
+    "index containing all queried columns",
+    "telephone list that also shows the birthday, so i never have to pull the person's file"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft SQL Server",
+      "kind": "software",
+      "year": null,
+      "how": "Lets indexes carry included nonkey columns."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Supports extra columns through INCLUDE."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Index-only scans and covering indexes (PostgreSQL documentation)",
+      "url": "https://www.postgresql.org/docs/current/indexes-index-only-scans.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Use The Index, Luke: Index-Only Scan",
+      "url": "https://use-the-index-luke.com/sql/clustering/index-only-scan-covering-index",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

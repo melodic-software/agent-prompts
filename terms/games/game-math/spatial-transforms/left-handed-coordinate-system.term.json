@@ -1,0 +1,44 @@
+{
+  "term": "Left-handed coordinate system",
+  "aka": ["Left-handed system"],
+  "meaning": "The 3D direction layout in which, with x to the right and y up, the third direction points away from you into the screen.",
+  "definition": "Coordinate system whose x, y and z axes follow the left hand's thumb, index and middle fingers.",
+  "phrases": [
+    "z grows away from me into the screen, what is that called",
+    "imported model is mirrored because the other program's depth axis is flipped",
+    "thumb, index and middle finger show the axes in Unity, which hand",
+    "i need depth to count up the further something is into the monitor",
+    "the directx way, where far things have bigger depth numbers",
+    "x goes right, y goes up, and things with a bigger z are further off",
+    "depth positive away from viewer",
+    "thumb right, pointer up, middle finger away from me, only one of my hands can"
+  ],
+  "examples": [
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Scenes use x to the right, y up and z forward."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Worlds use a left-handed layout with z pointing up."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Coordinate Systems (Direct3D 9)",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d9/coordinate-systems",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cartesian coordinate system",
+      "url": "https://en.wikipedia.org/wiki/Cartesian_coordinate_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

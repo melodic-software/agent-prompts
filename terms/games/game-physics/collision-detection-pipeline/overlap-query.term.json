@@ -1,0 +1,50 @@
+{
+  "term": "Overlap query",
+  "aka": ["overlap test"],
+  "meaning": "Asking the game world which things are inside a given area right now, such as everyone within the circle of an explosion.",
+  "definition": "Scene query reporting which colliders intersect a given shape at one position and instant.",
+  "phrases": [
+    "find everyone inside the blast circle of a grenade",
+    "check whether a spot is free before placing a building",
+    "list all enemies within five meters of the player",
+    "my healing totem must know which friends stand close enough at this moment",
+    "starcraft psi storm, how does the game pick the units under the cloud",
+    "i draw an unseen ring and get back a list of who is in it",
+    "what is in this zone now",
+    "like dropping a hula hoop on the lawn and counting the ants in it"
+  ],
+  "examples": [
+    {
+      "work": "Box2D",
+      "kind": "software",
+      "year": null,
+      "how": "The world can be asked for shapes in an area."
+    },
+    {
+      "work": "PhysX",
+      "kind": "software",
+      "year": null,
+      "how": "Offers this beside raycasts and sweeps."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Functions return all colliders in a sphere, box or capsule."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PhysX: Scene Queries",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/SceneQueries.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

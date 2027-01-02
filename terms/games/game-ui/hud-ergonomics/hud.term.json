@@ -1,0 +1,50 @@
+{
+  "term": "HUD",
+  "aka": ["Heads-up display"],
+  "meaning": "Health, ammunition, score and a small map lie on top of the picture while I play, as if printed on glass in front of the world.",
+  "definition": "Interface overlay presenting status information over the game view during play.",
+  "phrases": [
+    "all the bars and numbers around the edges of a game's screen",
+    "show players their status without stopping the action",
+    "icons and counters that stay on screen while running around in Fortnite",
+    "players need to see points, bullets and life all at once while running",
+    "iron man's helmet view with numbers floating in front of his eyes",
+    "all the stuff drawn around the picture, hearts here, coins there",
+    "on-screen game info display",
+    "fighter pilots get numbers projected on the windshield, what is that in games"
+  ],
+  "examples": [
+    {
+      "work": "Fortnite",
+      "kind": "game",
+      "year": 2017,
+      "how": "Health, map, weapons and materials surround the picture during play."
+    },
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "A strip at the bottom shows ammunition, health, armor and a face."
+    },
+    {
+      "work": "Halo: Combat Evolved",
+      "kind": "game",
+      "year": 2001,
+      "how": "Shield, ammunition and motion tracker appear as if in the helmet visor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Comfort - Mixed Reality",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/comfort",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HUD (video games)",
+      "url": "https://en.wikipedia.org/wiki/HUD_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

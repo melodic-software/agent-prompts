@@ -1,0 +1,38 @@
+{
+  "term": "Fixed table layout",
+  "aka": ["table-layout: fixed"],
+  "meaning": "Columns of a big list of rows keep the widths I set, whatever the cells contain, instead of jumping around when longer text loads.",
+  "definition": "CSS table layout algorithm that sizes columns from declared widths or the first row.",
+  "phrases": [
+    "columns keep changing width when new rows load",
+    "make every column keep the width I gave it",
+    "long email address in an admin list pushes the other columns aside",
+    "my price list wobbles every time a product with a long name comes in",
+    "excel leaves my columns as wide as i dragged them and hides the text that is too long",
+    "long entries end in dots but the columns stand still",
+    "table columns stay set width",
+    "pigeonholes at the post office never get wider, however thick the letter"
+  ],
+  "examples": [
+    {
+      "work": "Cascading Style Sheets, level 2",
+      "kind": "standard",
+      "year": 1998,
+      "how": "Describes this method of sizing table columns beside the automatic one."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tables, CSS 2 specification",
+      "url": "https://www.w3.org/TR/CSS2/tables.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "table-layout, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/table-layout",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

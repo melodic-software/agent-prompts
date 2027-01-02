@@ -1,0 +1,38 @@
+{
+  "term": "Low-Latency HLS",
+  "aka": ["LL-HLS"],
+  "meaning": "Live internet video in this widely used delivery method normally lags about half a minute; a newer version cuts that to seconds.",
+  "definition": "HTTP Live Streaming extension using partial segments to cut live latency to a few seconds.",
+  "phrases": [
+    "Neighbors cheer the goal long before my iPhone shows it",
+    "Get Apple's live web video down to a few seconds behind",
+    "Live auction app where viewers bid too late because the picture lags",
+    "safari viewers of our live quiz answer too late because the video trails behind",
+    "the faster m3u8 streaming that apple showed at its developer conference in 2019",
+    "on my ipad the live show runs half a minute after the tv",
+    "m3u8 live stream, short delay, iphone",
+    "our football stream is yesterday's news on iphones, can apple's way be made quick"
+  ],
+  "examples": [
+    {
+      "work": "hls.js",
+      "kind": "software",
+      "year": null,
+      "how": "This open source web player supports the low-latency mode."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HTTP Live Streaming (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/HTTP_Live_Streaming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "hls.js",
+      "url": "https://github.com/video-dev/hls.js",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

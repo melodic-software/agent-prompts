@@ -1,0 +1,44 @@
+{
+  "term": "Denoising",
+  "aka": [],
+  "meaning": "A step after rendering that removes the speckles and grain from an unfinished picture and guesses the clean image, so there is no need to wait for more light rays.",
+  "definition": "Reconstruction filtering that removes Monte Carlo noise from renders, often with neural networks and auxiliary buffers.",
+  "phrases": [
+    "remove the grainy speckles from my render without waiting hours",
+    "clean up a 3D picture that stopped too early",
+    "fine texture turned smeary after the grain was removed",
+    "i can only afford a few minutes per frame and it looks like sandpaper",
+    "blender checkbox that turns my rough preview smooth in a second",
+    "the picture was full of pepper, one click and it was smooth like wax",
+    "smooth away pepper after rendering",
+    "my phone cleans up night photos by itself, is there that for 3d pictures"
+  ],
+  "examples": [
+    {
+      "work": "Quake II RTX",
+      "kind": "game",
+      "year": 2019,
+      "how": "Cleans its sparsely sampled path-traced light in real time."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "The Cycles renderer can clean the finished image or the preview."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blender Manual: Sampling",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/sampling.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intel Open Image Denoise",
+      "url": "https://www.openimagedenoise.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

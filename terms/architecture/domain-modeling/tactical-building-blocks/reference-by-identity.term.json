@@ -1,0 +1,44 @@
+{
+  "term": "Reference by identity",
+  "aka": ["Reference by ID", "Reference other aggregates by identity"],
+  "meaning": "One cluster of business data points to another only by storing its number or key, rather than holding a direct link to the whole thing in memory.",
+  "definition": "Aggregate design rule that one DDD aggregate refers to another only by its root's identifier.",
+  "phrases": [
+    "loading one order drags the customer and half the database along",
+    "should my order hold the whole customer or only its key",
+    "saving a backlog item accidentally changes the product it belongs to",
+    "everything in my program is tied together, how do i cut those ties",
+    "a library slip has just the call number on it, not the whole book",
+    "i put customerid in my order class instead of the customer, is that right",
+    "store only id, not the object",
+    "in our filing cabinet we write 'see folder 212' instead of stapling the other file in"
+  ],
+  "examples": [
+    {
+      "work": "Implementing Domain-Driven Design",
+      "kind": "book",
+      "year": 2013,
+      "how": "Vaughn Vernon states it as a rule of thumb for aggregates."
+    },
+    {
+      "work": "Effective Aggregate Design",
+      "kind": "paper",
+      "year": 2011,
+      "how": "Vaughn Vernon explains it with a Scrum product and its backlog items."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Use tactical DDD to design microservices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/model/tactical-ddd",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Effective Aggregate Design Part II",
+      "url": "https://www.dddcommunity.org/wp-content/uploads/files/pdf_articles/Vernon_2011_2.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

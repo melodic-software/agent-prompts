@@ -1,0 +1,38 @@
+{
+  "term": "Dimensional modeling",
+  "aka": ["Kimball dimensional modeling"],
+  "meaning": "A way to design reporting data around what the business measures, with the numbers in one place and the who, what, where and when around them.",
+  "definition": "Analytical design method that organizes data into facts and dimensions.",
+  "phrases": [
+    "how to arrange tables so business people can build reports themselves",
+    "our reporting database copies the app's tables and nobody understands it",
+    "design method with numbers in the center and descriptions around them",
+    "managers want to click together their own reports, but the tables are a maze",
+    "the data warehouse toolkit book that begins with a grocery store",
+    "my drawing looks like a star, amounts in the middle, shop and day outside",
+    "design database for reports, not apps",
+    "a reporter would build tables from what happened, then who, where and when"
+  ],
+  "examples": [
+    {
+      "work": "The Data Warehouse Toolkit",
+      "kind": "book",
+      "year": 1996,
+      "how": "Ralph Kimball's standard textbook on the method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dimensional modeling – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dimensional_modeling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dimensional Modeling Techniques – Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

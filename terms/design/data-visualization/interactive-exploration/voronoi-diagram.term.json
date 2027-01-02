@@ -1,0 +1,38 @@
+{
+  "term": "Voronoi diagram",
+  "aka": ["Voronoi tessellation", "Voronoi partition", "Dirichlet tessellation"],
+  "meaning": "A map split into cells around scattered points, so that each cell holds everything closer to its own point than to any other; it looks like giraffe skin.",
+  "definition": "Partition of a plane into cells, each containing the points closest to one seed.",
+  "phrases": [
+    "pattern like cracked mud or giraffe skin made from random dots",
+    "split a map into areas by which town is nearest",
+    "pick the closest data point wherever the mouse is on a crowded chart",
+    "window should break into believable glass pieces, starting from scattered dots",
+    "blender texture that looks like cells or reptile scales",
+    "i drop dots on paper and draw borders exactly halfway between neighbors",
+    "random cells pattern by nearest dot",
+    "every cat owns the ground closest to its own house, draw the borders"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "It has a texture that builds cells around scattered points."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Voronoi diagram",
+      "url": "https://en.wikipedia.org/wiki/Voronoi_diagram",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inigo Quilez: smooth minimum",
+      "url": "https://iquilezles.org/articles/smin/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

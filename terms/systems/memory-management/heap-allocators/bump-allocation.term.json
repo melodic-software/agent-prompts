@@ -1,0 +1,44 @@
+{
+  "term": "Bump allocation",
+  "aka": ["bump-pointer allocation", "linear allocation", "bump allocator"],
+  "meaning": "Each new item is placed directly behind the last one by simply moving a marker forward, with no search for a fitting gap.",
+  "definition": "Allocation by advancing a pointer through a free region by each request's size.",
+  "phrases": [
+    "fastest way to hand out memory by just moving one marker",
+    "place new objects directly one after another without searching for a gap",
+    "why is creating objects in Java almost as cheap as an addition",
+    "i only need to hand out memory quickly and never give single bits back",
+    "v8 puts new javascript objects one behind the other by adding to a pointer",
+    "next free address plus size, done, that's the whole function",
+    "pointer plus size, no free list",
+    "like parking cars in a row, each new one simply goes behind the last"
+  ],
+  "examples": [
+    {
+      "work": "bumpalo",
+      "kind": "software",
+      "year": null,
+      "how": "A Rust library that offers fast allocation into a growing area."
+    },
+    {
+      "work": "OpenJDK",
+      "kind": "software",
+      "year": null,
+      "how": "Java threads place new objects this way in their own buffers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "bumpalo documentation",
+      "url": "https://docs.rs/bumpalo/latest/bumpalo/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Region-based memory management (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Region-based_memory_management",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

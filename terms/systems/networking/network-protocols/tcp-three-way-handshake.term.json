@@ -1,0 +1,44 @@
+{
+  "term": "TCP three-way handshake",
+  "aka": ["TCP handshake", "three-way handshake"],
+  "meaning": "Before any data flows, two computers greet each other: one asks, the other agrees and asks back, and the first confirms. Only then does the conversation start.",
+  "definition": "SYN, SYN-ACK and ACK exchange that establishes a TCP connection.",
+  "phrases": [
+    "what do two computers say to each other before sending data",
+    "every new connection costs one extra trip before anything arrives",
+    "first messages in a network capture go SYN, SYN-ACK, ACK",
+    "port scanner only knocks and leaves, which greeting does it break off",
+    "nerd joke where both keep confirming that they are ready to hear the joke",
+    "three tiny messages go back and forth before my page request leaves",
+    "syn ack connection setup steps",
+    "hello can you hear me, yes can you hear me, yes, then we talk"
+  ],
+  "examples": [
+    {
+      "work": "RFC 793",
+      "kind": "standard",
+      "year": 1981,
+      "how": "Describes the three opening messages of TCP."
+    },
+    {
+      "work": "Wireshark",
+      "kind": "software",
+      "year": null,
+      "how": "Shows the three opening segments of captured connections."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9293: Transmission Control Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

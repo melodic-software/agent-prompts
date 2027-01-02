@@ -1,0 +1,63 @@
+{
+  "term": "Wall jump",
+  "aka": ["wall kick", "wall jumping"],
+  "meaning": "In the air beside a vertical surface, the character pushes off it with their feet, up and away, and can go back and forth between two to climb.",
+  "definition": "Jump pushed off a wall while airborne, propelling the character up and away.",
+  "phrases": [
+    "kick off the side of a shaft to get higher",
+    "let the hero climb between two buildings by leaping back and forth",
+    "Mega Man X getting up a shaft without a ladder",
+    "hero fell in a narrow pit without a ladder, how does he get out again",
+    "ryu in ninja gaiden hopping from one side to the other to get up",
+    "i leap at the side, press again and he bounces off the other way",
+    "kick off side climb narrow shaft",
+    "like jackie chan going up between two houses with his feet"
+  ],
+  "examples": [
+    {
+      "work": "Celeste",
+      "kind": "game",
+      "year": 2018,
+      "how": "Madeline pushes off walls to climb and to cross gaps."
+    },
+    {
+      "work": "Super Meat Boy",
+      "kind": "game",
+      "year": 2010,
+      "how": "Meat Boy bounces between walls past saw blades."
+    },
+    {
+      "work": "Super Mario 64",
+      "kind": "game",
+      "year": 1996,
+      "how": "Mario kicks off a wall right after he hits it."
+    },
+    {
+      "work": "Mega Man X",
+      "kind": "game",
+      "year": 1993,
+      "how": "X climbs shafts by kicking off their walls."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wall jump",
+      "url": "https://en.wikipedia.org/wiki/Wall_jump",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Jump to content",
+      "url": "https://en.wiktionary.org/wiki/Appendix:Glossary_of_fighting_games",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/game-design-deep-dive-the-digging-mechanic-in-i-steamworld-dig-i-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

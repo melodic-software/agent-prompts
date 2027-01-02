@@ -1,0 +1,44 @@
+{
+  "term": "Progressive video",
+  "aka": ["Progressive scan"],
+  "meaning": "Every picture of the video is complete, with all its lines drawn from the same moment, so fast movement shows no comb-like edges.",
+  "definition": "Video in which every frame contains all its lines, not alternating fields.",
+  "phrases": [
+    "Moving people have comb edges, I want whole pictures instead",
+    "Record complete pictures instead of alternating odd and even lines",
+    "What the small p after 1080 on my TV box means",
+    "i film my kid's football and want no striped outlines, which camera mode",
+    "attack of the clones was shot in 24p, what does the p say",
+    "when i pause, the runner is one clean picture with no stripes",
+    "all lines at once, no stripes",
+    "paint the entire fence in one go, not every second board first"
+  ],
+  "examples": [
+    {
+      "work": "Blu-ray Disc",
+      "kind": "device",
+      "year": null,
+      "how": "Films are usually stored as whole pictures at film speed."
+    },
+    {
+      "work": "YouTube",
+      "kind": "website",
+      "year": null,
+      "how": "Quality labels such as 1080p refer to it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Technical Note TN2162: Uncompressed Y'CbCr Video in QuickTime Files",
+      "url": "https://developer.apple.com/library/archive/technotes/tn2162/_index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Progressive scan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Progressive_scan",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

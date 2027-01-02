@@ -1,0 +1,44 @@
+{
+  "term": "Specialization constant",
+  "aka": ["function constant", "pipeline-overridable constant"],
+  "meaning": "I want to ship one already translated graphics program with a few open values, and fill them in at loading so that the driver removes unused parts.",
+  "definition": "Shader constant whose value is set at pipeline creation, letting the driver optimize around it.",
+  "phrases": [
+    "set the sample count when loading an effect, without recompiling its source",
+    "too many compiled versions of the same effect",
+    "fixed settings chosen at startup in Vulkan or Metal",
+    "one compiled file, but on weak phones i want 4 light samples and on pcs 16",
+    "the constant_id line in a vulkan shader that my c++ code fills in later",
+    "i leave a blank in the finished binary and the number goes in when the program loads",
+    "fill shader value at pipeline creation",
+    "pre-printed form with two gaps that the office fills in before copying it"
+  ],
+  "examples": [
+    {
+      "work": "Vulkan",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Lets applications set shader constants when they create a pipeline."
+    },
+    {
+      "work": "Metal",
+      "kind": "software",
+      "year": null,
+      "how": "Offers this under the name function constants."
+    }
+  ],
+  "sources": [
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://www.w3.org/TR/WGSL/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulkan Samples: Specialization constants",
+      "url": "https://docs.vulkan.org/samples/latest/samples/performance/specialization_constants/README.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

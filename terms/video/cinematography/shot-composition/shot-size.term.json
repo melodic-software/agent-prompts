@@ -1,0 +1,38 @@
+{
+  "term": "Shot size",
+  "aka": ["shot scale", "field size"],
+  "meaning": "How much of a person fills the picture, from a tiny figure in a landscape to just the eyes.",
+  "definition": "Scale of how large the subject appears in frame, usually gauged against the human body.",
+  "phrases": [
+    "names for whole body, waist up and just the face in a film",
+    "how much of the actor should be visible in this storyboard panel",
+    "western duel that jumps from tiny figures to just their eyes",
+    "my cameraman asks how close, i just say closer, closer, need proper steps",
+    "film class poster with one figure and lines at knee, belt, chest and chin",
+    "sometimes i see his shoes, sometimes just his nose, same man",
+    "scale from whole body to face",
+    "tailor, i know bust, waist and knee length, what do film people measure"
+  ],
+  "examples": [
+    {
+      "work": "The Good, the Bad and the Ugly",
+      "kind": "film",
+      "year": 1966,
+      "how": "The final standoff moves from small distant figures to eyes alone."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Edit Blindness: The Relationship Between Attention and Global Change Blindness in Dynamic Scenes",
+      "url": "https://doi.org/10.16910/jemr.2.2.6",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shot (filmmaking) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shot_(filmmaking)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

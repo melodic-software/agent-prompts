@@ -1,0 +1,44 @@
+{
+  "term": "Presentation delay",
+  "aka": ["INP presentation delay"],
+  "meaning": "Your click has been handled and the code is done, but it still takes a moment until the changed picture shows up on screen.",
+  "definition": "Last part of interaction latency: from event handlers finishing until the next frame is presented.",
+  "phrases": [
+    "click code finishes fast but the screen changes late",
+    "shorten the wait between finished code and the visible change",
+    "huge table takes ages to redraw after I tick a filter",
+    "my handler takes 5 ms, yet the checkbox tick shows up 300 ms later",
+    "the last of the three parts in chrome's click delay breakdown is the big one",
+    "the console already says done, but on screen the old list is still standing there",
+    "layout and paint lag after click",
+    "the cook has finished but the waiter takes forever to bring the plate"
+  ],
+  "examples": [
+    {
+      "work": "Chrome DevTools",
+      "kind": "software",
+      "year": null,
+      "how": "Shows it as the last part of a recorded interaction."
+    },
+    {
+      "work": "web-vitals",
+      "kind": "software",
+      "year": null,
+      "how": "Can report it as one of the parts of a slow interaction."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Optimize Interaction to Next Paint",
+      "url": "https://web.dev/articles/optimize-inp",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event Timing API - W3C",
+      "url": "https://www.w3.org/TR/event-timing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

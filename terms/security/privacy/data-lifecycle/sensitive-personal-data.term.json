@@ -1,0 +1,38 @@
+{
+  "term": "Sensitive personal data",
+  "aka": ["Special category data", "Sensitive personal information"],
+  "meaning": "Facts about a person that could bring discrimination or serious harm if exposed, such as illness, religion, sexuality, ethnic origin or fingerprints, and therefore get stricter rules.",
+  "definition": "Personal data with stricter legal protection, such as health, biometric, belief or ethnic origin data.",
+  "phrases": [
+    "facts like health, religion and sexuality that need stricter protection",
+    "may our form ask employees about illness or union membership",
+    "period tracking app knows things that could really hurt me if leaked",
+    "hr wants to note who is pregnant or ill, is that extra dangerous",
+    "grindr passed its users' hiv status on to other companies",
+    "the form asks for my religion and i feel uneasy writing it down",
+    "health religion ethnicity fingerprints stricter rules",
+    "things about me that could get me bullied if the wrong people knew"
+  ],
+  "examples": [
+    {
+      "work": "General Data Protection Regulation",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Article 9 restricts the use of special categories of data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "California Privacy Protection Agency: Frequently asked questions",
+      "url": "https://cppa.ca.gov/faq.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sensitive personal data (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sensitive_personal_data",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

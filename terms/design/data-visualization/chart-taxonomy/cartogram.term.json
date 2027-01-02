@@ -1,0 +1,44 @@
+{
+  "term": "Cartogram",
+  "aka": ["value-by-area map"],
+  "meaning": "A map with swollen and shrunken countries: each one is as big as its number, such as how many people live there, and not as its land.",
+  "definition": "Thematic map that resizes regions in proportion to a value, such as population, instead of land area.",
+  "phrases": [
+    "map where countries are blown up or shrunk by population",
+    "election map where big empty areas do not dominate",
+    "world map that looks distorted, with India huge and Canada thin",
+    "on a normal map greenland beats bangladesh, i want people to count, not land",
+    "worldmapper website with those bloated and starved looking countries",
+    "i recognise the world but everything is bent, japan is fat and australia nearly gone",
+    "map areas resized by population",
+    "as if someone pumped air into the countries where more people live"
+  ],
+  "examples": [
+    {
+      "work": "The Rectangular Statistical Cartogram",
+      "kind": "paper",
+      "year": 1934,
+      "how": "Erwin Raisz draws regions as rectangles sized by statistics."
+    },
+    {
+      "work": "Worldmapper",
+      "kind": "website",
+      "year": null,
+      "how": "Collects world maps whose countries are resized by many topics."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cartogram",
+      "url": "https://en.wikipedia.org/wiki/Cartogram",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visual Vocabulary, Financial Times",
+      "url": "https://github.com/Financial-Times/chart-doctor/tree/main/visual-vocabulary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

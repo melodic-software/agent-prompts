@@ -1,0 +1,69 @@
+{
+  "term": "Hidden information",
+  "aka": ["secret information", "private information"],
+  "meaning": "Something that one side knows and the others do not, such as the cards in your hand or who the traitor is.",
+  "definition": "Game state concealed from one or more players, such as hands, secret roles or unseen units.",
+  "phrases": [
+    "we each hold cards that the others are not allowed to see",
+    "want players to bluff and guess what others are holding",
+    "somebody at the table is secretly the traitor",
+    "everyone knows everything at our table, so there is no bluffing",
+    "among us, one of us is the bad guy and only he knows",
+    "i hold my cards close so my brother cannot peek",
+    "things only one player knows",
+    "i know what the birthday present is and you do not, but as a game"
+  ],
+  "examples": [
+    {
+      "work": "Among Us",
+      "kind": "game",
+      "year": 2018,
+      "how": "Only the impostors know who the impostors are."
+    },
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "Your opponent sees only the backs of your cards."
+    },
+    {
+      "work": "Battleship",
+      "kind": "game",
+      "year": 1967,
+      "how": "Each player places ships that the opponent cannot see."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Evergreen Eggs & Ham",
+      "url": "https://magic.wizards.com/en/news/making-magic/evergreen-eggs-ham-2015-06-08",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "topical media & game development",
+      "url": "https://www.few.vu.nl/~eliens/media/pattern-imperfectinformation.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "4.6. Information¶",
+      "url": "https://computerscience.chemeketa.edu/cis125greader/GamesAsSystems/Information.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Perfect information",
+      "url": "https://en.wikipedia.org/wiki/Perfect_information",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The More You Know: Making Decisions Interesting in Games",
+      "url": "https://www.gamedeveloper.com/design/the-more-you-know-making-decisions-interesting-in-games",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

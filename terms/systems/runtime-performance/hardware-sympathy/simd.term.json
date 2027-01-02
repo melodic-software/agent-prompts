@@ -1,0 +1,44 @@
+{
+  "term": "SIMD",
+  "aka": ["single instruction, multiple data"],
+  "meaning": "The ability of a processor to carry out the same calculation on a whole row of numbers at once with a single command, instead of one number after another.",
+  "definition": "Parallel processing in which one instruction operates on multiple data elements simultaneously.",
+  "phrases": [
+    "processor adds eight numbers at once with one command",
+    "chip feature that does the same math on many values together",
+    "why video decoding needs special processor commands for many pixels at once",
+    "brightening a million pixels one by one is too slow for my processor",
+    "mmx sticker on pentium computers from the nineties, what was that for",
+    "a wide register holds eight floats and a single add does them all",
+    "one command, many numbers at once",
+    "a rubber stamp with eight heads instead of one, but for sums in a computer"
+  ],
+  "examples": [
+    {
+      "work": "Parsing Gigabytes of JSON per Second",
+      "kind": "paper",
+      "year": 2019,
+      "how": "Describes reading JSON text many bytes at a time with these instructions."
+    },
+    {
+      "work": "FFmpeg",
+      "kind": "software",
+      "year": null,
+      "how": "Uses such instructions in hand-written code for video and audio."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

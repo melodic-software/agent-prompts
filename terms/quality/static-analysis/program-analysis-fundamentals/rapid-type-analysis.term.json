@@ -1,0 +1,44 @@
+{
+  "term": "Rapid type analysis",
+  "aka": ["RTA"],
+  "meaning": "A quick estimate of which methods a call could land in, counting only classes the program actually creates objects of somewhere.",
+  "definition": "Call graph construction that resolves virtual calls only to classes instantiated in reachable code.",
+  "phrases": [
+    "tool thinks my call may hit classes that are never created",
+    "want to drop unused methods from an object-oriented program quickly",
+    "cheap way to list possible targets of an overridden method call",
+    "call graph is way too big because it includes subclasses nobody ever constructs",
+    "bacon and sweeney's c++ paper, only count classes that get a new somewhere",
+    "we list every new in the program first and then cross out the other overrides",
+    "call targets from instantiated classes only",
+    "only count actors who were really hired, not everyone in the casting book, for method calls"
+  ],
+  "examples": [
+    {
+      "work": "Fast Static Analysis of C++ Virtual Function Calls",
+      "kind": "paper",
+      "year": 1996,
+      "how": "Bacon and Sweeney compare it with other ways to resolve calls."
+    },
+    {
+      "work": "Go tools",
+      "kind": "software",
+      "year": null,
+      "how": "The Go project offers a package that builds call graphs this way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Package rta, Go Packages",
+      "url": "https://pkg.go.dev/golang.org/x/tools/go/callgraph/rta",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

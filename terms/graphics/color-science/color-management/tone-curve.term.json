@@ -1,0 +1,38 @@
+{
+  "term": "Tone curve",
+  "aka": [],
+  "meaning": "A line on a graph that says how dark or bright each input brightness comes out; bending it into an S gives a punchier picture.",
+  "definition": "Curve mapping input to output brightness, which sets an image's contrast and tonality.",
+  "phrases": [
+    "photo looks flat, darken shadows and lift highlights with one line",
+    "control how scene brightness becomes screen brightness",
+    "the diagonal line you drag in a photo editor",
+    "foggy landscape needs more punch but the blacks must stay",
+    "snapseed tool with a slanted line and dots you pull up or down",
+    "i pull the middle up and everything gets lighter, but black stays black",
+    "s-shaped line contrast graph",
+    "like the equalizer on my stereo but for darks and lights"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop Lightroom",
+      "kind": "software",
+      "year": null,
+      "how": "Has a panel in which users shape it for a photo."
+    }
+  ],
+  "sources": [
+    {
+      "title": "darktable user manual: tone curve",
+      "url": "https://docs.darktable.org/usermanual/4.0/en/module-reference/processing-modules/tone-curve/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local tone mapping, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Local_tone_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

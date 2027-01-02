@@ -1,0 +1,31 @@
+{
+  "term": "Tabular figures",
+  "aka": ["tabular numerals", "tabular numbers", "monospaced figures", "Tabular digits"],
+  "meaning": "Digits that all take up the same width, so columns of numbers line up and a running counter does not wobble sideways.",
+  "definition": "Figures sharing one advance width, so numbers align in columns.",
+  "phrases": [
+    "numbers in a column do not line up",
+    "countdown timer jitters sideways as the digits change",
+    "make prices in a list stand exactly below each other",
+    "stopwatch in my app shakes, the seconds push everything around",
+    "digits like on an airport flap board, each in its own slot",
+    "when 1 changes to 8 the whole number hops to the side",
+    "equal width digits for tables",
+    "bookkeeper: hundreds don't sit under hundreds although all sums have five digits"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Registered features: 'tnum', Tabular Figures",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monospaced font (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Monospaced_font",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

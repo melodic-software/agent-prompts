@@ -1,0 +1,31 @@
+{
+  "term": "EPSS",
+  "aka": ["Exploit Prediction Scoring System"],
+  "meaning": "A daily updated percentage that estimates how likely a known software hole is to be used by real attackers within the next month.",
+  "definition": "FIRST model estimating the probability that a published CVE will be exploited within 30 days.",
+  "phrases": [
+    "Thousands of known holes, which ones will hackers probably really use",
+    "I want to patch first what attackers are likely to use soon",
+    "Our scanner shows a percent chance of attack beside each hole",
+    "we can only fix ten holes this week, which ones are likely to be attacked soon",
+    "the number from first.org that changes each day and says 0.94 for popular holes",
+    "i see 9.8 for how bad a hole is and beside it 3 percent for something else",
+    "chance hole gets attacked next month",
+    "like a weather forecast, 80 percent chance that burglars use this window soon"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Exploit Prediction Scoring System (EPSS)",
+      "url": "https://www.first.org/epss/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Exploit_Prediction_Scoring_System",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

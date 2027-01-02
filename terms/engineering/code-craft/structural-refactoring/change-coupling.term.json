@@ -1,0 +1,38 @@
+{
+  "term": "Change coupling",
+  "aka": ["Logical coupling", "Evolutionary coupling", "Co-change"],
+  "meaning": "The project's history shows that certain files are nearly always edited together, although nothing in the code visibly links them.",
+  "definition": "Implicit coupling, mined from version history, between files or modules that tend to change together.",
+  "phrases": [
+    "every time I edit this file I must edit that one too",
+    "find hidden links between files from our version history",
+    "two files in separate folders keep appearing in the same commits",
+    "i forgot the second file again, git should warn me they belong together",
+    "codescene draws lines between files that get committed together",
+    "whenever i touch the form, the export file is in the commit too",
+    "files committed together git history",
+    "two neighbors who always leave the house at the same time, suspicious"
+  ],
+  "examples": [
+    {
+      "work": "Your Code as a Crime Scene",
+      "kind": "book",
+      "year": 2015,
+      "how": "Finds files that change together by mining version history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hotspots - CodeScene documentation",
+      "url": "https://codescene.io/docs/guides/technical/hotspots.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Change coupling",
+      "url": "https://en.wikipedia.org/wiki/Change_coupling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

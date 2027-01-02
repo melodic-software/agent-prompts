@@ -1,0 +1,44 @@
+{
+  "term": "Shadow root",
+  "aka": [],
+  "meaning": "I need the topmost node of a page component's private inside, the handle through which my code adds or finds the parts hidden in there.",
+  "definition": "Root node of a shadow tree, attached to a shadow host.",
+  "phrases": [
+    "querySelector finds nothing inside a web component",
+    "get hold of the hidden parts of a custom element from my code",
+    "developer tools show a gray line with open under my custom tag",
+    "my automated browser test cannot reach the button in a vendor's custom tag",
+    "selenium 4 can step into an element's private part, what does it hand me",
+    "after calling attachshadow i write innerhtml on some object, what is it",
+    "open or closed mode component insides",
+    "the front door to the secret rooms of a web page part"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Its developer tools show this node beneath elements that have one."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Declarative Shadow DOM (web.dev)",
+      "url": "https://web.dev/articles/declarative-shadow-dom",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using shadow DOM, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_shadow_DOM",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shadow DOM",
+      "url": "https://en.wikipedia.org/wiki/Shadow_DOM",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

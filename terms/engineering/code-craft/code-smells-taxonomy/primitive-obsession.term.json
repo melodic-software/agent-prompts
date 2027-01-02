@@ -1,0 +1,38 @@
+{
+  "term": "Primitive obsession",
+  "aka": [],
+  "meaning": "Money, phone numbers and dates are all kept as plain numbers or text instead of types of their own, so nothing stops you from mixing them up.",
+  "definition": "Code smell of using primitive types for domain concepts that deserve their own types.",
+  "phrases": [
+    "I added dollars to euros because both were just numbers",
+    "how to stop passing a phone number where an email belongs",
+    "our booking code keeps dates, prices and codes all as text",
+    "i passed a user id where an order id belongs and the compiler said nothing",
+    "nasa lost a mars probe over pounds and newtons, both just numbers",
+    "all my variables are string or int, even the email and the price",
+    "string int instead of own types",
+    "everything in the kitchen is in the same unlabeled white jar"
+  ],
+  "examples": [
+    {
+      "work": "Refactoring",
+      "kind": "book",
+      "year": 1999,
+      "how": "Lists it among the signs that code needs restructuring."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Primitive Obsession (Refactoring.Guru)",
+      "url": "https://refactoring.guru/smells/primitive-obsession",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using strongly-typed entity IDs to avoid primitive obsession",
+      "url": "https://andrewlock.net/using-strongly-typed-entity-ids-to-avoid-primitive-obsession-part-1/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

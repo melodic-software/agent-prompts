@@ -1,0 +1,50 @@
+{
+  "term": "Split-horizon DNS",
+  "aka": ["split DNS", "split-view DNS", "split-brain DNS"],
+  "meaning": "The same website name leads to an internal address inside the office and to a public one, or to nothing, from outside.",
+  "definition": "DNS configuration that answers the same query differently by source, typically internal versus external.",
+  "phrases": [
+    "same name should open the internal server at work, public one outside",
+    "company address works in the office but not at home",
+    "staff and customers type one name but reach different machines",
+    "intranet name must not be visible or answered for people outside the company",
+    "nextcloud app works on mobile data but fails on home wifi with the same name",
+    "nslookup at my desk says 10.0.0.5, at home it gives another number",
+    "different name answers inside outside",
+    "ask for the boss: staff get his room number, strangers get the front desk"
+  ],
+  "examples": [
+    {
+      "work": "Amazon Route 53",
+      "kind": "software",
+      "year": null,
+      "how": "Allows a private and a public zone for the same name."
+    },
+    {
+      "work": "BIND",
+      "kind": "software",
+      "year": null,
+      "how": "Its views give different answers to different groups of clients."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9499: DNS Terminology",
+      "url": "https://www.rfc-editor.org/rfc/rfc9499",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "kubernetes.io",
+      "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Split-horizon DNS",
+      "url": "https://en.wikipedia.org/wiki/Split-horizon_DNS",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

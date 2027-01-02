@@ -1,0 +1,56 @@
+{
+  "term": "Stop-the-world pause",
+  "aka": ["STW pause", "GC pause"],
+  "meaning": "The whole program freezes for a moment because automatic memory cleanup needs everything to hold still, then continues as if nothing had happened.",
+  "definition": "Pause in which all application threads halt so the garbage collector can work safely.",
+  "phrases": [
+    "my game freezes briefly every few seconds while memory gets cleaned",
+    "make the short freezes of our Java server shorter",
+    "Minecraft stutters regularly although the frame rate is high",
+    "our api answers in 5 ms, but now and then everybody waits a whole second",
+    "like red light green light in squid game, all threads freeze at once",
+    "everything in my java app stands still for a moment and then just goes on",
+    "all threads frozen during cleanup",
+    "shop closes for ten minutes to mop the floor, then everyone goes on shopping"
+  ],
+  "examples": [
+    {
+      "work": "Minecraft: Java Edition",
+      "kind": "game",
+      "year": 2009,
+      "how": "Cleanup of Java memory can cause short, recurring stutters."
+    },
+    {
+      "work": "Go",
+      "kind": "software",
+      "year": null,
+      "how": "Its collector mostly runs alongside the program, with brief full stops."
+    },
+    {
+      "work": "Java HotSpot VM",
+      "kind": "software",
+      "year": null,
+      "how": "Its garbage collection log reports how long each pause lasted."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Guide to the Go Garbage Collector",
+      "url": "https://go.dev/doc/gc-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PEP 703 - Making the Global Interpreter Lock Optional in CPython",
+      "url": "https://peps.python.org/pep-0703/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shenandoah GC - OpenJDK Wiki",
+      "url": "https://wiki.openjdk.org/display/shenandoah/Main",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

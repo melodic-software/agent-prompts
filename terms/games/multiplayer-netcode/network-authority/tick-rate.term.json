@@ -1,0 +1,50 @@
+{
+  "term": "Tick rate",
+  "aka": ["server tick rate"],
+  "meaning": "How many times a second the machine that runs an online match recalculates the world; shooter players argue that 128 feels fairer than 64.",
+  "definition": "Number of fixed simulation steps per second, usually on the server, given in hertz.",
+  "phrases": [
+    "what do 64 and 128 mean for online shooter servers",
+    "how often should the server calculate the game world each second",
+    "shots feel more accurate on some servers than on others",
+    "bullets go through people on our server, should it think more often per second",
+    "minecraft server falls below 20 and the animals move in slow motion",
+    "i type a command and it says the world is worked out 30 times a second",
+    "server simulation steps per second hertz",
+    "does the big game computer have a heartbeat and how fast does it beat"
+  ],
+  "examples": [
+    {
+      "work": "Valorant",
+      "kind": "game",
+      "year": 2020,
+      "how": "Its makers promoted fast 128-tick servers as important for fair duels."
+    },
+    {
+      "work": "Counter-Strike: Global Offensive",
+      "kind": "game",
+      "year": 2012,
+      "how": "Players long debated official 64-tick servers against 128-tick ones elsewhere."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Netcode - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Netcode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pcgamer.com",
+      "url": "https://www.pcgamer.com/netcode-explained/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "forums.unrealengine.com",
+      "url": "https://forums.unrealengine.com/t/should-i-drop-gamenetworkmanager-clientnetsendmovedeltatime-to-match-my-servers-framerate/2675045",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

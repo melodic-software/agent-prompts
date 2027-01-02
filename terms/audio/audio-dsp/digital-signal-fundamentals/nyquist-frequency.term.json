@@ -1,0 +1,38 @@
+{
+  "term": "Nyquist frequency",
+  "aka": ["folding frequency"],
+  "meaning": "The highest pitch that a digital recording can hold: exactly half the number of measurements taken per second. Anything higher comes back as a false, lower tone.",
+  "definition": "Half the sample rate, the upper frequency limit of a sampled signal.",
+  "phrases": [
+    "why does my CD-quality file contain nothing above about 22 kHz",
+    "highest tone I can store with 48,000 measurements per second",
+    "rising synth note suddenly goes down again at the very top",
+    "my synth's top notes come out as wrong low ones, where exactly is the limit",
+    "wagon wheels in old westerns seem to roll backwards, at which pitch does sound do that",
+    "the analyzer picture simply ends at 24 in my 48 khz project",
+    "half the khz setting, pitch ceiling",
+    "i record bats with 96,000 readings a second, how high a squeak still fits"
+  ],
+  "examples": [
+    {
+      "work": "Compact Disc",
+      "kind": "device",
+      "year": null,
+      "how": "Sampling 44,100 times per second sets its limit at 22,050 hertz."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nyquist frequency - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nyquist_frequency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

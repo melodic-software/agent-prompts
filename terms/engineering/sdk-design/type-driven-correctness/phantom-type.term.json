@@ -1,0 +1,44 @@
+{
+  "term": "Phantom type",
+  "aka": [],
+  "meaning": "Put an invisible label on a value, such as meters or feet, that only the compiler sees and that stores nothing when the program runs.",
+  "definition": "Generic type with a type parameter absent from stored data, serving as compile-time label.",
+  "phrases": [
+    "someone added feet to meters and the compiler said nothing",
+    "tag a value as checked or unchecked without storing the tag",
+    "type parameter that is never used in the fields",
+    "checked and unchecked forms have the same fields, the compiler alone should keep them apart",
+    "the mars orbiter lost over pounds and newtons, could a compile time label have stopped that",
+    "door<open> and door<closed> have the same insides, but walk_through takes only one",
+    "compile-only tag, no runtime trace",
+    "invisible ink on the ticket, only the inspector's lamp shows it, later it is gone"
+  ],
+  "examples": [
+    {
+      "work": "Haskell",
+      "kind": "software",
+      "year": null,
+      "how": "Data types may declare parameters that no constructor uses."
+    },
+    {
+      "work": "Rust",
+      "kind": "software",
+      "year": null,
+      "how": "PhantomData marks type parameters that the fields do not use."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phantom type parameters, Rust By Example",
+      "url": "https://doc.rust-lang.org/rust-by-example/generics/phantom.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Phantom type, HaskellWiki",
+      "url": "https://wiki.haskell.org/Phantom_type",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

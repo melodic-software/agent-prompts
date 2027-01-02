@@ -1,0 +1,38 @@
+{
+  "term": "ISO sensitivity",
+  "aka": ["ISO", "ISO speed"],
+  "meaning": "The camera number, such as 100 or 6400, that you raise in dim places for a brighter picture, at the price of more visible grain.",
+  "definition": "Standardized rating of film or sensor response to light; doubling it halves the exposure needed.",
+  "phrases": [
+    "what does the number 100 to 6400 on my camera do",
+    "indoor pictures without flash are bright but full of speckles",
+    "which film box number should I buy for a concert",
+    "my daughter's school play is so dark and i can't use flash",
+    "the sony a7s that can film by moonlight, which setting do they crank up",
+    "when i turn this number up the picture gets brighter but also crumbly",
+    "number brighter dark room more grain",
+    "like turning up a weak radio station, more hiss, but for pictures"
+  ],
+  "examples": [
+    {
+      "work": "ISO 12232",
+      "kind": "standard",
+      "year": 1998,
+      "how": "Defines how speed ratings of digital cameras are determined."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physical light and camera units - Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/physical_light_and_camera_units.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ISO sensitivity - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ISO_sensitivity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

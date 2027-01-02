@@ -1,0 +1,44 @@
+{
+  "term": "Asset registry",
+  "aka": ["asset database", "resource database"],
+  "meaning": "The game editor keeps its own searchable index of every file in the project, so it can list, find and filter them without opening each one.",
+  "definition": "Engine index of all assets' metadata and dependencies, queryable without loading them.",
+  "phrases": [
+    "how does the editor find all weapons without opening every file",
+    "script that lists every texture in the project with its type",
+    "editor spends minutes discovering files when I first open the project",
+    "need a quick search over everything in our project by type without loading it all",
+    "unreal content browser filters materials instantly, where does it keep that information",
+    "i type half a name in the editor and all matching files show up at once",
+    "project file index editor query tags",
+    "librarian asking, who keeps the card catalog of all the files in a game editor"
+  ],
+  "examples": [
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "The Asset Database tracks the files in a project."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "The Asset Registry supplies the editor's Content Browser with asset information."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Asset Registry in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/asset-registry-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AssetDatabase.AssetPathToGUID - Unity Scripting API",
+      "url": "https://docs.unity3d.com/ScriptReference/AssetDatabase.AssetPathToGUID.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

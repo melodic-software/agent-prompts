@@ -1,0 +1,44 @@
+{
+  "term": "STUN",
+  "aka": ["Session Traversal Utilities for NAT"],
+  "meaning": "A device behind a home router asks a helper on the internet which public address and port it appears to come from, so others can try to reach it directly.",
+  "definition": "Protocol by which an endpoint behind a NAT learns its public IP address and port.",
+  "phrases": [
+    "my app needs to find its own public address from behind a router",
+    "let two players at home connect directly without any port forwarding",
+    "video call setup asks an outside server what my address looks like",
+    "my softphone registers with 192.168 and nobody can send me sound",
+    "google's free helper on port 19302 that every webrtc demo uses",
+    "the voip app wants a server name just to find out who i am from outside",
+    "discover external address port udp",
+    "ask a stranger across the street what house number is on my door"
+  ],
+  "examples": [
+    {
+      "work": "RFC 8489",
+      "kind": "standard",
+      "year": 2020,
+      "how": "The current specification of the protocol."
+    },
+    {
+      "work": "WebRTC",
+      "kind": "software",
+      "year": null,
+      "how": "Browsers use it to find public addresses for calls."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8489: Session Traversal Utilities for NAT (STUN)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8489.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "STUN",
+      "url": "https://en.wikipedia.org/wiki/STUN",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

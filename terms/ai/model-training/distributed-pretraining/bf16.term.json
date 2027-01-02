@@ -1,0 +1,50 @@
+{
+  "term": "BF16",
+  "aka": ["bfloat16", "brain floating point"],
+  "meaning": "A way to store numbers in half the usual space that still covers hugely large and tiny values, but keeps only about three correct digits; popular for teaching AI.",
+  "definition": "16-bit floating-point format with float32's 8 exponent bits, hence its dynamic range, but lower precision.",
+  "phrases": [
+    "half-size numbers overflow to infinity while my model learns",
+    "store numbers in two bytes but keep the full range of sizes",
+    "which half-size number setting to pick for fine-tuning on a recent graphics card",
+    "fp16 gives me nan losses, is there a two-byte type with bigger range",
+    "google made a short number type for its tpus with the exponent of normal floats",
+    "my pictures came out black until i changed the half-size number type",
+    "sixteen bits eight for exponent",
+    "kitchen scale that weighs both a feather and a ship, but only roughly"
+  ],
+  "examples": [
+    {
+      "work": "Google Cloud TPU",
+      "kind": "device",
+      "year": null,
+      "how": "Google's AI chips use this number format for matrix math."
+    },
+    {
+      "work": "NVIDIA A100",
+      "kind": "device",
+      "year": null,
+      "how": "Data center graphics processor that supports the format in hardware."
+    },
+    {
+      "work": "PyTorch",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a data type for tensors and automatic mixed precision."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Improve your model's performance with bfloat16 - Google Cloud",
+      "url": "https://cloud.google.com/tpu/docs/bfloat16",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bfloat16 floating-point format - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bfloat16",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

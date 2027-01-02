@@ -1,0 +1,44 @@
+{
+  "term": "Instruction selection",
+  "aka": ["ISel"],
+  "meaning": "For each abstract operation in a program, the build tool picks which real commands of this processor carry it out, sometimes one clever command covering several operations.",
+  "definition": "Backend stage mapping intermediate representation operations to target machine instructions.",
+  "phrases": [
+    "my multiply and add became one single processor command",
+    "how does a compiler choose between several processor commands for the same operation",
+    "adding support for a new processor to an existing compiler",
+    "my compiler turns x * 8 + y into three steps though lea can do it alone",
+    "llvm's .td files tell it which arm command fits which operation",
+    "for my plus it took lea and not add, why",
+    "map operations to cpu commands",
+    "a translator picks the fitting word from a foreign dictionary, only the foreigner is a chip"
+  ],
+  "examples": [
+    {
+      "work": "GCC",
+      "kind": "software",
+      "year": null,
+      "how": "Uses machine descriptions with patterns for each supported processor."
+    },
+    {
+      "work": "LLVM",
+      "kind": "software",
+      "year": null,
+      "how": "Matches operation graphs against instruction patterns described for each processor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The LLVM Target-Independent Code Generator",
+      "url": "https://llvm.org/docs/CodeGenerator.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Instruction selection",
+      "url": "https://en.wikipedia.org/wiki/Instruction_selection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

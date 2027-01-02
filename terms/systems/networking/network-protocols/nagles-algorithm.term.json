@@ -1,0 +1,44 @@
+{
+  "term": "Nagle's algorithm",
+  "aka": [],
+  "meaning": "The computer holds back tiny bits of outgoing data until earlier data is confirmed or a full load has collected, which saves traffic but can make typing feel sluggish.",
+  "definition": "TCP algorithm that coalesces small writes while previously sent data remains unacknowledged.",
+  "phrases": [
+    "small messages are sent with a strange delay of tens of milliseconds",
+    "stop my program from waiting to collect tiny writes",
+    "keystrokes in a remote terminal arrive in clumps",
+    "my robot arm gets each little command about 40 ms late over tcp",
+    "world of warcraft option optimize network for speed, what does it switch off",
+    "sending one byte at a time, the second one always waits for a reply first",
+    "tcp_nodelay what does it disable",
+    "bus that won't leave with one passenger unless the last bus has come back"
+  ],
+  "examples": [
+    {
+      "work": "RFC 1122",
+      "kind": "standard",
+      "year": 1989,
+      "how": "Asks hosts to support it and to let programs switch it off."
+    },
+    {
+      "work": "curl",
+      "kind": "software",
+      "year": null,
+      "how": "Switches it off by default so that small requests leave at once."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nagle's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Nagle's_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "tcp(7): Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/tcp.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Cost allocation",
+  "aka": ["cloud cost allocation"],
+  "meaning": "Splitting one big bill for rented servers among the teams, products or customers that caused it, including a fair share of what everybody uses.",
+  "definition": "FinOps assignment of direct and shared cloud costs to responsible teams, products or customers.",
+  "phrases": [
+    "one giant server bill and nobody knows which team caused it",
+    "divide the hosting bill fairly between our departments",
+    "finance asks how much of the invoice belongs to each product",
+    "five teams share one database, who should carry how much of the price",
+    "kubecost breaks down what every team used in our shared cluster",
+    "i have one invoice and a spreadsheet with eight teams and need to fill the cells",
+    "share out server expenses fairly",
+    "flatmates splitting the electricity when one of them mines bitcoin"
+  ],
+  "examples": [
+    {
+      "work": "Cloud FinOps",
+      "kind": "book",
+      "year": 2019,
+      "how": "Treats it as a foundation for making teams responsible for spending."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Allocate Azure costs",
+      "url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/allocate-costs",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Allocation, FinOps Framework",
+      "url": "https://www.finops.org/framework/capabilities/allocation/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Axis locking",
+  "aka": [],
+  "meaning": "Forbidding an object to slide or turn in certain directions, so that a character never tips over or an object stays on a flat plane.",
+  "definition": "Rigid body setting that locks chosen translational or rotational degrees of freedom and leaves the others free.",
+  "phrases": [
+    "stop my player from falling over when it bumps into things",
+    "keep 3D objects moving only left, right, up and down",
+    "side-scrolling game where pieces drift toward the camera",
+    "my guy keeps toppling like a bowling pin, how do i keep him upright for good",
+    "those freeze position and freeze rotation tick boxes in unity, general word for it",
+    "the barrel may roll left and right but must never wander toward the back of the screen",
+    "freeze rotation of player body",
+    "like a train that cannot leave its rails or lean over, switch off some directions for a thing"
+  ],
+  "examples": [
+    {
+      "work": "Godot",
+      "kind": "software",
+      "year": null,
+      "how": "Physics bodies can be locked on each axis."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Rigid bodies have settings that freeze position or rotation per axis."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Set multiple locked axis in Physics",
+      "url": "https://forums.unrealengine.com/t/set-multiple-locked-axis-in-physics/304767",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Is there any way to replicate cylindrical constaint without the limit on movement and only apply the rotation?",
+      "url": "https://devforum.roblox.com/t/how-to-lock-the-rotation-to-one-axis/1499341",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

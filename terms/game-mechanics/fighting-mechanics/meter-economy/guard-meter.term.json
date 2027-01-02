@@ -1,0 +1,45 @@
+{
+  "term": "Guard meter",
+  "aka": ["Guard gauge", "block meter"],
+  "meaning": "A bar that shrinks each time you block a hit and refills when you stop, so you can see how much more blocking you can take.",
+  "definition": "Gauge of remaining blocking capacity, drained by blocked hits and usually refilled over time.",
+  "phrases": [
+    "a bar under my health goes down whenever I block",
+    "show players how much longer they can keep blocking",
+    "what is the bar that drops when blocking in Street Fighter Alpha 3",
+    "how do i see that my shield is nearly used up before it gives out",
+    "king of fighters xiii little bar that empties as i block",
+    "each time he hits my arms a small bar gets shorter, then it fills again",
+    "shield strength bar while blocking",
+    "like a phone battery for blocking, how much is left"
+  ],
+  "examples": [
+    {
+      "work": "Super Smash Bros. Ultimate",
+      "kind": "game",
+      "year": 2018,
+      "how": "The shield bubble shrinks with use and regrows, acting as the gauge itself."
+    },
+    {
+      "work": "Street Fighter Alpha 3",
+      "kind": "game",
+      "year": 1998,
+      "how": "A separate gauge drops with each block until the guard breaks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jump to content",
+      "url": "https://en.wiktionary.org/wiki/Appendix:Glossary_of_fighting_games",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - SuperCombo Wiki",
+      "url": "https://wiki.supercombo.gg/w/Glossary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

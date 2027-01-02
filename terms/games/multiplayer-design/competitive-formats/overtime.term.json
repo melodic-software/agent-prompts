@@ -1,0 +1,57 @@
+{
+  "term": "Overtime",
+  "aka": ["OT", "extra time"],
+  "meaning": "The clock has run out but the score is level, so play goes on for another period until there is a winner.",
+  "definition": "Additional play after regulation time to break a tie or settle a contested objective.",
+  "phrases": [
+    "clock hit zero but the match kept going because we were tied",
+    "what happens when the score is equal at the end",
+    "basketball adds five more minutes after a draw",
+    "it's a draw, nobody wants a draw, how do we get a winner",
+    "Rocket League clock at zero, still playing, next goal wins",
+    "the clock counts up now instead of down and everyone is shouting",
+    "tied at end, additional period",
+    "why can't we go home yet, mum, the whistle went and both have two goals"
+  ],
+  "examples": [
+    {
+      "work": "Clash Royale",
+      "kind": "game",
+      "year": 2016,
+      "how": "Tied battles continue for an added period."
+    },
+    {
+      "work": "Overwatch",
+      "kind": "game",
+      "year": 2016,
+      "how": "The round continues while attackers still contest the objective."
+    },
+    {
+      "work": "Rocket League",
+      "kind": "game",
+      "year": 2015,
+      "how": "Tied matches continue until someone scores."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1806.01114.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Overtime (sports)",
+      "url": "https://en.wikipedia.org/wiki/Overtime_(sports)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sponsored By",
+      "url": "https://gamedeveloper.com/design/overwatch-s-overtime",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

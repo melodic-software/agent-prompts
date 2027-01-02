@@ -1,0 +1,38 @@
+{
+  "term": "Data Vault",
+  "aka": ["Data Vault modeling"],
+  "meaning": "A company-wide data store that keeps identifiers, relationships and changing details in three separate kinds of tables, so new sources can be added without rebuilding anything.",
+  "definition": "Data warehouse modeling method separating business keys, relationships and history into hubs, links and satellites.",
+  "phrases": [
+    "design where adding a new source never breaks the existing tables",
+    "keep every change from every system, with where it came from",
+    "bank must trace each figure back to the source and load date",
+    "we buy a company every year and each time our whole warehouse falls apart",
+    "wikipedia never overwrites, it keeps each edit and its author, for all company systems",
+    "one table for the ids, one for who belongs together, one for details",
+    "expandable company storage, nothing ever overwritten",
+    "filing cellar where you add another shelf and never move the old ones"
+  ],
+  "examples": [
+    {
+      "work": "Building a Scalable Data Warehouse with Data Vault 2.0",
+      "kind": "book",
+      "year": 2015,
+      "how": "Textbook on the method, co-written by its inventor Dan Linstedt."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bridge tables – AutomateDV documentation",
+      "url": "https://automate-dv.readthedocs.io/en/latest/tutorial/tut_bridges/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data vault modeling - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Data_vault_modeling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

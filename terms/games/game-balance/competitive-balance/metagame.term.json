@@ -1,0 +1,51 @@
+{
+  "term": "Metagame",
+  "aka": ["meta"],
+  "meaning": "What most players currently consider the best way to win, so you choose your own deck or character with everybody else's likely choice in mind.",
+  "definition": "Prevailing strategies and choices beyond individual matches, and how players prepare to counter them.",
+  "phrases": [
+    "everyone online plays the same few decks right now, what is that called",
+    "choose my team based on what opponents are likely to bring",
+    "League of Legends players say a champion fits what is popular at present",
+    "my fun deck only loses, what are people playing at the moment",
+    "before a magic tournament i guess what half the room brings and pack cards against it",
+    "every opponent i meet this month has the same three heroes",
+    "currently popular winning decks",
+    "as a trader i ask what the others will buy next, gamers do that with heroes"
+  ],
+  "examples": [
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "Players choose decks according to which decks are currently common."
+    },
+    {
+      "work": "League of Legends",
+      "kind": "game",
+      "year": 2009,
+      "how": "Favored champions and team roles shift with updates and new discoveries."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Tournament players build decks to beat the decks they expect."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Metagame, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Metagame",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Aggro",
+      "url": "https://mtg.wiki/page/Aggro",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

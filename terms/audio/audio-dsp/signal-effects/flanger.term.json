@@ -1,0 +1,56 @@
+{
+  "term": "Flanger",
+  "aka": ["flanging"],
+  "meaning": "A guitar or drum sound gets a hollow, metallic whoosh that slowly sweeps up and down, like a jet plane passing overhead.",
+  "definition": "Modulation effect mixing a signal with a short, swept delay, producing a moving comb filter.",
+  "phrases": [
+    "Drums in an old song suddenly swoosh like a passing jet plane",
+    "Give my guitar a slow metallic sweep like a plane taking off",
+    "Sixties song Itchycoo Park has whooshing drums, what effect is that?",
+    "my riff is boring, i want that spaceship whoosh that goes hollow and back",
+    "the galloping guitar in heart's barracuda has a metallic swirl on it",
+    "i scratch muted strings and hear a tube sweeping up and down",
+    "metallic jet swoosh guitar pedal",
+    "my guitar sounds like a rocket flying through a drainpipe"
+  ],
+  "examples": [
+    {
+      "work": "Unchained",
+      "kind": "music",
+      "year": 1981,
+      "how": "Van Halen's main guitar riff has the sweeping sound on parts."
+    },
+    {
+      "work": "Barracuda",
+      "kind": "music",
+      "year": 1977,
+      "how": "Heart's galloping guitar riff carries the metallic sweep."
+    },
+    {
+      "work": "Itchycoo Park",
+      "kind": "music",
+      "year": 1967,
+      "how": "Small Faces' drum breaks whoosh through the effect."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flanging",
+      "url": "https://en.wikipedia.org/wiki/Flanging",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

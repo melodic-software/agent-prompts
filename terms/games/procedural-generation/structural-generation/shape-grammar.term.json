@@ -1,0 +1,44 @@
+{
+  "term": "Shape grammar",
+  "aka": [],
+  "meaning": "A design method in which drawn figures are replaced step by step by other figures according to fixed replacement rules, producing many designs in one style.",
+  "definition": "Production system whose rules rewrite geometric shapes, generating families of related designs.",
+  "phrases": [
+    "rules that swap one drawn figure for another to make designs",
+    "generate many buildings in the same architectural style",
+    "how new floor plans in the style of Palladio are generated",
+    "i want endless ornaments that clearly belong together, made from a few drawing replacements",
+    "architecture seminar where we made new frank lloyd wright prairie houses by swapping figures step by step",
+    "i start with a square, exchange it for a square plus a triangle, and go on",
+    "drawing replacement steps for new designs",
+    "quilter here, can i write down steps that turn one patch figure into a whole pattern family"
+  ],
+  "examples": [
+    {
+      "work": "Shape Grammars and the Generative Specification of Painting and Sculpture",
+      "kind": "paper",
+      "year": 1972,
+      "how": "Stiny and Gips introduce the method."
+    },
+    {
+      "work": "ArcGIS CityEngine",
+      "kind": "software",
+      "year": null,
+      "how": "Written rules turn building plots into detailed buildings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2311.10129v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shape grammar",
+      "url": "https://en.wikipedia.org/wiki/Shape_grammar",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

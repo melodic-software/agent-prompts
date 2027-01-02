@@ -1,0 +1,44 @@
+{
+  "term": "Color contrast",
+  "aka": [],
+  "meaning": "How clearly two colors differ when they meet, for example lettering and its background, so that one is easy to see against the other.",
+  "definition": "Perceived difference between two colors; for text accessibility, measured as a luminance ratio.",
+  "phrases": [
+    "light gray text on white is hard to read",
+    "make the path stand out from the ground around it",
+    "website I can't read on my phone in bright sunlight",
+    "my grandma says she can't make out the menu writing on our site",
+    "white movie subtitles over a snow scene that nobody can read",
+    "the letters almost disappear into the background, i have to squint",
+    "text and background too similar",
+    "i make road signs, which two paints can drivers tell apart from far away"
+  ],
+  "examples": [
+    {
+      "work": "Web Content Accessibility Guidelines 2.0",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Sets minimum contrast ratios between text and its background."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Language selector, U.S. Web Design System",
+      "url": "https://designsystem.digital.gov/components/language-selector/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color contrast",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Perceivable/Color_contrast",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Warm and cool colors - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Warm_and_cool_colors",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

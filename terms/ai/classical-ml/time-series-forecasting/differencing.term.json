@@ -1,0 +1,31 @@
+{
+  "term": "Differencing",
+  "aka": [],
+  "meaning": "Replacing each value in a series over time with how much it changed since the previous one, so that a steady climb disappears before forecasting.",
+  "definition": "Time series transformation subtracting earlier values from later ones to remove trend or seasonality.",
+  "phrases": [
+    "sales keep climbing, how do I remove the climb before forecasting",
+    "turn daily totals into day-to-day changes",
+    "stock chart shows prices, but the analysis uses the change from yesterday",
+    "my curve only goes up and the forecasting tool refuses it, what do i subtract",
+    "covid charts with new cases per day instead of the running total",
+    "i take each row minus the one above it and the line goes flat",
+    "subtract previous value, remove trend",
+    "not what the scale says, only what i gained since last week, for my data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Stationarity and differencing, Forecasting: Principles and Practice",
+      "url": "https://otexts.com/fpp3/stationarity.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Autoregressive integrated moving average",
+      "url": "https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

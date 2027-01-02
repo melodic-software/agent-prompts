@@ -1,0 +1,50 @@
+{
+  "term": "Run seed",
+  "aka": ["seed", "game seed"],
+  "meaning": "A short code of letters or numbers from which the game builds all its random levels and items; enter the same code and you get the same ones again.",
+  "definition": "Initial value of a run's random number generator, reproducing its levels, items and events.",
+  "phrases": [
+    "enter a code to get exactly the same random dungeon as my friend",
+    "I had an amazing random layout and want to play it again",
+    "streamer shared a string of letters for a Balatro game",
+    "players report bugs in random levels and i can't get the same level back",
+    "binding of isaac, the eight letters in the pause menu that i can share",
+    "there is a weird string like 7k2p on the pause page, what is it for",
+    "letters that recreate same random dungeon",
+    "knitting pattern number: type it in and the very same sweater comes out"
+  ],
+  "examples": [
+    {
+      "work": "Balatro",
+      "kind": "game",
+      "year": 2024,
+      "how": "A code fixes the cards, shops and jokers that appear."
+    },
+    {
+      "work": "Slay the Spire",
+      "kind": "game",
+      "year": 2017,
+      "how": "A code fixes the map, rewards and encounters of a climb."
+    },
+    {
+      "work": "The Binding of Isaac: Rebirth",
+      "kind": "game",
+      "year": 2014,
+      "how": "A short code recreates the same floors and items."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Map seed",
+      "url": "https://en.wikipedia.org/wiki/Map_seed",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dungeon Crawl Stone Soup options guide",
+      "url": "https://raw.githubusercontent.com/crawl/crawl/master/crawl-ref/docs/options_guide.txt",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

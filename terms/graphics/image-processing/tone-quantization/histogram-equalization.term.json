@@ -1,0 +1,50 @@
+{
+  "term": "Histogram equalization",
+  "aka": [],
+  "meaning": "A hazy, flat gray picture is automatically stretched so that all brightness levels are used about equally often, which reveals hidden detail everywhere but can look harsh.",
+  "definition": "Contrast enhancement that remaps intensities so that the histogram becomes approximately uniform.",
+  "phrases": [
+    "foggy gray X-ray, bring out the hidden detail automatically",
+    "spread crowded gray tones over the whole brightness range",
+    "automatic contrast made my photo harsh and grainy",
+    "foggy harbor shot uses only a few grays, spread them out without any sliders",
+    "photoshop has a one click equalize, what does that do",
+    "the bar chart was one narrow hump and afterwards it covers the whole width",
+    "auto spread brightness values whole image",
+    "everybody squeezed in one end of the bus, please use all the seats, for gray tones"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "The Equalize command spreads brightness values evenly."
+    },
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "equalizeHist applies it to gray images."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Histograms - 2: Histogram Equalization - OpenCV",
+      "url": "https://docs.opencv.org/4.x/d5/daf/tutorial_py_histogram_equalization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Histogram equalization - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Histogram_equalization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

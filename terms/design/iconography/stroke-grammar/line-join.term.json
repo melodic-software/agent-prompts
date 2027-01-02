@@ -1,0 +1,44 @@
+{
+  "term": "Line join",
+  "aka": ["stroke join", "corner join", "stroke-linejoin"],
+  "meaning": "The shape of the corner where a thick stroke changes direction: a sharp point, a rounded bend, or a tip cut off flat.",
+  "definition": "Stroke style setting the shape of corners where segments meet: miter, round or bevel.",
+  "phrases": [
+    "long spikes stick out where my outline bends sharply",
+    "make the bends of a thick outline round, not pointed",
+    "zigzag stroke in my drawing program suddenly loses its sharp tips",
+    "corners of my thick letter border poke out like thorns",
+    "those three little corner buttons in the illustrator stroke panel, what do they do",
+    "where my two fat lines meet there is a notch missing on the outside",
+    "thick line corners pointy or round",
+    "like a picture frame corner but for drawn lines, should it be sharp or softened"
+  ],
+  "examples": [
+    {
+      "work": "Scalable Vector Graphics",
+      "kind": "standard",
+      "year": 2001,
+      "how": "Defines pointed, round and cut-off corners for strokes."
+    },
+    {
+      "work": "Adobe Illustrator",
+      "kind": "software",
+      "year": null,
+      "how": "The stroke panel offers three shapes for corners."
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C: SVG 2, Painting",
+      "url": "https://www.w3.org/TR/SVG2/painting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "stroke-linejoin - SVG - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/stroke-linejoin",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

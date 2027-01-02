@@ -1,0 +1,50 @@
+{
+  "term": "QA testing",
+  "aka": ["quality assurance testing", "game testing"],
+  "meaning": "People play a game systematically, try unusual things and write down every fault they find, so that it can be repaired before release.",
+  "definition": "Systematic testing of a game by testers to find, reproduce and report bugs.",
+  "phrases": [
+    "who checks a game for faults before it comes out",
+    "job where you play unfinished games and write down what breaks",
+    "our game has many faults, how do studios find them before release",
+    "our players find all the faults for us, we need somebody to look earlier",
+    "what rachel and dana do all day in mythic quest",
+    "i run into every wall a hundred times and write down what goes wrong",
+    "people hunting faults before launch",
+    "food taster for the king, but with video games"
+  ],
+  "examples": [
+    {
+      "work": "Mythic Quest",
+      "kind": "series",
+      "year": 2020,
+      "how": "Two of the characters test the studio's game for a living."
+    },
+    {
+      "work": "Grandma's Boy",
+      "kind": "film",
+      "year": 2006,
+      "how": "The main character works as a game tester."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2311.16645.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game testing",
+      "url": "https://en.wikipedia.org/wiki/Game_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dev.to",
+      "url": "https://dev.to/natasha_ramzan/bug-reporting-and-documentation-in-game-testing-4g97",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

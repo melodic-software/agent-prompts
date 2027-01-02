@@ -1,0 +1,38 @@
+{
+  "term": "Bare module specifier",
+  "aka": ["bare import"],
+  "meaning": "Code loads a library by its name alone, with no slash, folder or web address, so a browser does not know where to find the file.",
+  "definition": "Module specifier that is neither relative path nor URL, typically a package name.",
+  "phrases": [
+    "browser says it can't resolve the library name I imported",
+    "load a package in the browser by name without bundling",
+    "import works in Node but fails in a plain web page",
+    "script in my html can't find lodash unless i write out the whole web address",
+    "vite rewrites import from 'vue' into a real path so chrome can load it",
+    "red text says relative references must start with either / or ./ or ../",
+    "import name without path or slash",
+    "only the first name on the envelope and the browser can't deliver, for js imports"
+  ],
+  "examples": [
+    {
+      "work": "Node.js",
+      "kind": "software",
+      "year": null,
+      "how": "Finds packages that are imported by name in the node_modules folders."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HTML Standard: Import maps",
+      "url": "https://html.spec.whatwg.org/multipage/webappapis.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Node.js: ECMAScript modules",
+      "url": "https://nodejs.org/api/esm.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

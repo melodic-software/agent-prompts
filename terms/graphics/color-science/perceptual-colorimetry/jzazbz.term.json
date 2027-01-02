@@ -1,0 +1,44 @@
+{
+  "term": "Jzazbz",
+  "aka": ["Jzazbz color space"],
+  "meaning": "Writing colors, from dim to extremely bright, as one lightness and two color numbers, so that equal steps look equally big and blues do not drift to purple.",
+  "definition": "Perceptually uniform color space from 2017 for HDR and wide color gamut, with lightness and two opponent axes.",
+  "phrases": [
+    "blue turns purple when I desaturate very bright HDR colors",
+    "measure how different two HDR colors look to people",
+    "color model in CSS for HDR gradients that keep their hue",
+    "cobalt lamp fades through violet when i wash it out, values go to thousands of nits",
+    "the strange mask channels with a small z in darktable",
+    "three letters, each with a tiny z behind it, a color formula i found",
+    "even color steps, extreme brightness",
+    "looks like someone fell asleep on the z key, a recipe for very bright colors"
+  ],
+  "examples": [
+    {
+      "work": "Perceptually uniform color space for image signals including high dynamic range and wide gamut",
+      "kind": "paper",
+      "year": 2017,
+      "how": "The paper by Safdar and colleagues that introduced the space."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color HDR Module Level 1",
+      "url": "https://www.w3.org/TR/css-color-hdr-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color appearance model",
+      "url": "https://en.wikipedia.org/wiki/Color_appearance_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A perceptual color space for image processing",
+      "url": "https://bottosson.github.io/posts/oklab/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

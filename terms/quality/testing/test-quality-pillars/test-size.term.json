@@ -1,0 +1,50 @@
+{
+  "term": "Test size",
+  "aka": [],
+  "meaning": "Sorting checks into small, medium and large by what they may use while running: one process, one machine, or several machines and the network.",
+  "definition": "Test classification by resources allowed, such as processes, machines, network and time.",
+  "phrases": [
+    "which checks may use the network and which must stay in memory",
+    "classify checks by time and machines used, not by code covered",
+    "Google labels its checks small, medium and large",
+    "some tests hog the network and several machines, rules for what each may use",
+    "bazel setting with small, medium, large and enormous for each test",
+    "mine may not open a file, otherwise it moves one category up",
+    "small medium large tests resource limits",
+    "parcels are s, m or l by the room they take, tests like that"
+  ],
+  "examples": [
+    {
+      "work": "Software Engineering at Google",
+      "kind": "book",
+      "year": 2020,
+      "how": "Defines small, medium and large tests by their resources"
+    },
+    {
+      "work": "How Google Tests Software",
+      "kind": "book",
+      "year": 2012,
+      "how": "Describes small, medium and large tests"
+    },
+    {
+      "work": "Bazel",
+      "kind": "software",
+      "year": null,
+      "how": "Test rules declare a size that sets default limits"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Command-Line Reference",
+      "url": "https://bazel.build/reference/command-line-reference",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Testing Overview - Software Engineering at Google",
+      "url": "https://abseil.io/resources/swe-book/html/ch11.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

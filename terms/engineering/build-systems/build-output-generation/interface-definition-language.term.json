@@ -1,0 +1,44 @@
+{
+  "term": "Interface definition language",
+  "aka": ["IDL", "interface description language"],
+  "meaning": "You describe a service's functions and data types once in a neutral notation, and tools turn that into matching code for programs written in different programming languages.",
+  "definition": "Programming-language-independent language for specifying a component's operations and data types.",
+  "phrases": [
+    "describe functions once and get matching code in Java and Python",
+    "two programs in different languages need to agree on their calls",
+    "what is the special file that lists a service's functions and types",
+    "one team writes go, the other swift, and both type the same classes by hand",
+    "the .thrift file from facebook that spits out code for many languages",
+    "i write a short file, run a tool, and classes appear for each language",
+    "one contract file, generated stubs",
+    "pianist and violinist play from the same sheet, what sheet do programs share"
+  ],
+  "examples": [
+    {
+      "work": "Android",
+      "kind": "software",
+      "year": null,
+      "how": "Apps define calls between processes in AIDL files."
+    },
+    {
+      "work": "Protocol Buffers",
+      "kind": "software",
+      "year": null,
+      "how": "Its .proto files define messages and gRPC services."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interface description language (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Interface_Definition_Language",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

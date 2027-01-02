@@ -1,0 +1,31 @@
+{
+  "term": "View progress timeline",
+  "aka": ["ViewTimeline", "view()"],
+  "meaning": "An animation follows one item's trip across the visible screen: it begins as the item comes in at the bottom and ends as it leaves at the top.",
+  "definition": "Scroll-driven animation timeline that tracks an element's passage through its scroll container's visible area.",
+  "phrases": [
+    "picture fades in and out depending on where it is on screen",
+    "link each photo's zoom to its own way across the window",
+    "cards that grow toward the middle of the screen as I scroll",
+    "each photo in my gallery should be faint at the edges, strong in the center",
+    "apple watch list where entries shrink toward the rim as they pass",
+    "the tile is small when it peeks in below, biggest halfway, small again above",
+    "css effect per item crossing window",
+    "every picture should act like the sun, rise, stand high at noon, set"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Scroll-driven Animations, W3C",
+      "url": "https://www.w3.org/TR/scroll-animations-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ViewTimeline, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/ViewTimeline",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

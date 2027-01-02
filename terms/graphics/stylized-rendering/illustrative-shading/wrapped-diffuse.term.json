@@ -1,0 +1,31 @@
+{
+  "term": "Wrapped diffuse",
+  "aka": ["wrap lighting", "wrapped diffuse lighting", "wrap shading"],
+  "meaning": "Light on a 3D object reaches past the point where the surface turns away from the lamp, so the dark side begins later and more softly.",
+  "definition": "Diffuse lighting modification that lets light wrap past the terminator, softening the falloff.",
+  "phrases": [
+    "shade on my character starts too abruptly and looks harsh",
+    "let the lamp light creep around a round shape",
+    "cheap way to make skin or leaves look soft",
+    "half of my character's face is pitch black although the lamp is right beside it",
+    "people in the first half-life never go fully black on their far side",
+    "the bright part goes further around the ball than it does in real life",
+    "light reaches around, softer dark side",
+    "photographer: a big soft box does this for a cheek, what does it in 3d"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Surface Shader lighting examples",
+      "url": "https://docs.unity3d.com/Manual/SL-SurfaceShaderLightingExamples.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems, Chapter 16: Real-Time Approximations to Subsurface Scattering",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-iii-materials/chapter-16-real-time-approximations-subsurface-scattering",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

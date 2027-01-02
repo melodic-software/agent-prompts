@@ -1,0 +1,38 @@
+{
+  "term": "Display cutout",
+  "aka": ["Screen cutout"],
+  "meaning": "The black gap or hole at the edge of a phone's screen where the front camera sits, and which can hide part of an app.",
+  "definition": "Display region occupied by a front camera or sensors, which layouts must avoid.",
+  "phrases": [
+    "The camera hole covers the score in my phone game",
+    "I want my app to keep clear of the front camera",
+    "The black bar at the top of the iPhone X screen",
+    "full screen video has a bite taken out of it on my new phone",
+    "iphone 14 pro has that black pill they call dynamic island",
+    "a black drop hangs into the picture at the top center",
+    "camera hole in phone screen",
+    "somebody punched a hole in dad's phone and the clock moved aside"
+  ],
+  "examples": [
+    {
+      "work": "iPhone X",
+      "kind": "device",
+      "year": null,
+      "how": "A black bar at the top of the screen holds camera and sensors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Display cutouts (Android Developers)",
+      "url": "https://developer.android.com/develop/ui/views/layout/display-cutout",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Aspect ratio (image)",
+      "url": "https://en.wikipedia.org/wiki/Aspect_ratio_(image)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

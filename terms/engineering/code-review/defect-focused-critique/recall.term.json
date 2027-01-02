@@ -1,0 +1,38 @@
+{
+  "term": "Recall",
+  "aka": ["True positive rate", "Sensitivity", "TPR"],
+  "meaning": "Of all the real cases out there, which share did the system find? Low means that many slipped through unnoticed.",
+  "definition": "Share of actual positives that are correctly identified.",
+  "phrases": [
+    "how many of the actual fraud cases did we catch",
+    "medical test misses ill people, which number shows that",
+    "search tool leaves out documents that it should have found",
+    "three of ten tumors were overlooked, how do i put that in a figure",
+    "google photos shows twenty dog pictures when i search, but i have sixty",
+    "there were 40 cats in the photos and it spotted just 25",
+    "share of real cases found",
+    "easter egg hunt, we hid 30 and the kids brought back 22"
+  ],
+  "examples": [
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "Its classification report lists it for every class."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Classification: Accuracy, recall, precision, and related metrics",
+      "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Precision and recall",
+      "url": "https://en.wikipedia.org/wiki/Precision_and_recall",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

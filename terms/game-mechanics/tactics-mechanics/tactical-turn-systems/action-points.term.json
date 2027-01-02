@@ -1,0 +1,56 @@
+{
+  "term": "Action points",
+  "aka": ["AP"],
+  "meaning": "Each turn a character gets a small budget of units to spend freely on walking, shooting, reloading or using items; when it is used up, the turn is over.",
+  "definition": "Per-turn resource budget that a unit spends on movement, attacks and other actions.",
+  "phrases": [
+    "every step and every shot uses up part of my turn's budget",
+    "let players split a turn freely between walking and attacking",
+    "number in Fallout combat that limits how much I can do per turn",
+    "one move and one shot is too stiff, let players mix it as they like",
+    "divinity original sin 2, those green balls at the bottom that run out",
+    "i had five left, walked three and had two for a stab",
+    "turn budget walking shooting reloading",
+    "like pocket money for every turn, i can buy steps or punches with it"
+  ],
+  "examples": [
+    {
+      "work": "Gears Tactics",
+      "kind": "game",
+      "year": 2020,
+      "how": "Each soldier spends points on moves, shots and skills."
+    },
+    {
+      "work": "Divinity: Original Sin 2",
+      "kind": "game",
+      "year": 2016,
+      "how": "Moving, attacking and casting draw on one pool."
+    },
+    {
+      "work": "Jagged Alliance 2",
+      "kind": "game",
+      "year": 1999,
+      "how": "Mercenaries pay for stance changes, aiming and steps."
+    },
+    {
+      "work": "Fallout",
+      "kind": "game",
+      "year": 1997,
+      "how": "Steps, shots and inventory use cost points in combat."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary of video game terms (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/the-mechanics-of-halfway",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

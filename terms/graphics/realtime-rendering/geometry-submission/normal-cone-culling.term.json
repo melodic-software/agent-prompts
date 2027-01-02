@@ -1,0 +1,38 @@
+{
+  "term": "Normal cone culling",
+  "aka": ["cone culling", "cluster backface culling"],
+  "meaning": "A small patch of a 3D surface is skipped in one quick test when the whole patch faces away, because the spread of its directions is stored with it.",
+  "definition": "Meshlet culling that rejects a cluster when its normal cone shows all triangles face away.",
+  "phrases": [
+    "skip a whole group of triangles when all of them point away",
+    "the back of my dense model still costs time, triangle by triangle",
+    "one direction and angle per patch to tell if its front is visible",
+    "half the patches of my planet face away, i want to reject each one with a single check",
+    "meshoptimizer hands me an axis and a cutoff for every triangle bundle, what for",
+    "each patch has one average arrow and a width, and if it looks away it is gone",
+    "reject backfacing triangle patch at once",
+    "if the whole choir has its back to you, you need not check each singer's face"
+  ],
+  "examples": [
+    {
+      "work": "meshoptimizer",
+      "kind": "software",
+      "year": null,
+      "how": "Calculates a cone for each triangle cluster for this test."
+    }
+  ],
+  "sources": [
+    {
+      "title": "meshoptimizer",
+      "url": "https://meshoptimizer.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "meshoptimizer documentation",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

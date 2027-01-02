@@ -1,0 +1,44 @@
+{
+  "term": "Abstract lattice",
+  "aka": ["Lattice"],
+  "meaning": "The layered diagram of everything a code checker may know about a value, from \"impossible\" at the bottom to \"anything\" on top, where any two entries have a combined one.",
+  "definition": "Partially ordered set of abstract values in which elements have joins and meets, over which an analysis computes.",
+  "phrases": [
+    "diamond diagram with top and bottom in a compiler lecture",
+    "order facts about a variable from most exact to knows nothing",
+    "what structure lets a code checker merge two facts safely",
+    "one branch says plus, the other says zero, how do i find what they have in common",
+    "lecture slide with minus, zero and plus in the middle row and a big t above",
+    "i draw dots in rows with lines going up, and any two dots meet somewhere higher",
+    "ordered facts join meet top",
+    "family tree where any two cousins share one closest ancestor, for facts about code"
+  ],
+  "examples": [
+    {
+      "work": "Principles of Program Analysis",
+      "kind": "book",
+      "year": 1999,
+      "how": "Explains the ordered structures behind program analyses."
+    },
+    {
+      "work": "Abstract Interpretation: A Unified Lattice Model (Cousot and Cousot)",
+      "kind": "paper",
+      "year": 1977,
+      "how": "Uses ordered structures as the common model of analyses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data flow analysis: an informal introduction (Clang documentation)",
+      "url": "https://clang.llvm.org/docs/DataFlowAnalysisIntro.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lattice (order)",
+      "url": "https://en.wikipedia.org/wiki/Lattice_(order)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Progress indicator",
+  "aka": [],
+  "meaning": "Any sign on screen that tells you the computer is still working on something and, if possible, how long it will take.",
+  "definition": "Any element showing that an operation is underway and, where known, how far along.",
+  "phrases": [
+    "the app gives no sign whether it is still working or frozen",
+    "let people know that loading takes a while and is still going on",
+    "what are all those loading signs on websites called in general",
+    "users press send five times because nothing tells them it's already under way",
+    "windows hourglass, mac beach ball, all those things that say please wait",
+    "something turns or fills or blinks, so i know it hasn't died",
+    "show app is busy",
+    "like the light on my washing machine that tells me it's still running"
+  ],
+  "examples": [
+    {
+      "work": "iOS",
+      "kind": "software",
+      "year": null,
+      "how": "Turning wheels and filling bars show that something is loading or installing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Progress_indicator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Progress Indicators Make a Slow System Less Insufferable (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/progress-indicators/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

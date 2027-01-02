@@ -1,0 +1,50 @@
+{
+  "term": "Sidebar",
+  "aka": ["Side navigation"],
+  "meaning": "A tall column along the left or right edge of an app that stays there and lists its main areas, folders or channels to jump to.",
+  "definition": "Persistent side region of a window, typically for navigating sections or collections.",
+  "phrases": [
+    "column on the left listing all my folders and channels",
+    "where to put fifteen app sections so they stay visible on desktop",
+    "chat app with the list of channels down the left edge",
+    "too many sections for a row of links on top, i need room down the edge",
+    "slack, the purple part where all the channels are",
+    "i click names on the far left and the big middle part changes",
+    "left column app navigation always there",
+    "like the tabs on a ring binder, but standing beside my emails all the time"
+  ],
+  "examples": [
+    {
+      "work": "Finder",
+      "kind": "software",
+      "year": null,
+      "how": "Favorite folders and drives are listed at the left of the window."
+    },
+    {
+      "work": "Slack",
+      "kind": "software",
+      "year": null,
+      "how": "Channels and direct messages are listed beside the conversation."
+    },
+    {
+      "work": "Spotify",
+      "kind": "software",
+      "year": null,
+      "how": "The desktop app lists the user's library at the side."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mixxx User Manual: Library",
+      "url": "https://manual.mixxx.org/2.4/en/chapters/library.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sidebar (computing)",
+      "url": "https://en.wikipedia.org/wiki/Sidebar_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

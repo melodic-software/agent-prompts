@@ -1,0 +1,44 @@
+{
+  "term": "Conventional Commits",
+  "aka": [],
+  "meaning": "Every note that describes a saved code change starts with a fixed label such as \"fix:\" or \"feat:\", so tools can derive version numbers and release notes.",
+  "definition": "Commit message specification using type, optional scope, description and breaking-change marker.",
+  "phrases": [
+    "our change notes say only \"stuff\" and \"more fixes\", we need a format",
+    "write the release notes automatically from our change descriptions",
+    "what do \"feat:\" and \"chore:\" mean in a GitHub project's history",
+    "version number should jump by itself depending on whether i fixed or added something",
+    "angular project history where each line starts with fix(core): or docs:",
+    "a robot rejected my message because it began with the wrong word",
+    "commit message prefix rules feat fix",
+    "our office mails must begin with urgent: or info:, programmers seem to do that too"
+  ],
+  "examples": [
+    {
+      "work": "Angular",
+      "kind": "software",
+      "year": null,
+      "how": "Its commit message guidelines inspired the convention"
+    },
+    {
+      "work": "commitlint",
+      "kind": "software",
+      "year": null,
+      "how": "Checks commit messages against the convention"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Conventional Commits 1.0.0",
+      "url": "https://www.conventionalcommits.org/en/v1.0.0/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Conventional_Commits",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

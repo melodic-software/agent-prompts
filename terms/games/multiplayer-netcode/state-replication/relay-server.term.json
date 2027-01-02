@@ -1,0 +1,44 @@
+{
+  "term": "Relay server",
+  "aka": ["relay"],
+  "meaning": "When two devices cannot reach each other directly, a machine in the middle that both can reach passes their data back and forth.",
+  "definition": "Publicly reachable intermediary that forwards traffic between endpoints that cannot or should not connect directly.",
+  "phrases": [
+    "two players can't connect directly, so pass everything through a middleman",
+    "video call works at home but not behind the office firewall",
+    "hide players' home addresses from each other in online matches",
+    "my remote desktop app can't get to the office pc without a stop in between",
+    "syncthing crawls because my two pcs only meet through somebody's public machine",
+    "the app says connected indirectly and everything is slower than usual",
+    "forwarding middle machine both sides reach",
+    "two kids are not allowed to talk, so the third passes their notes"
+  ],
+  "examples": [
+    {
+      "work": "Steam Datagram Relay",
+      "kind": "software",
+      "year": null,
+      "how": "Carries game traffic through Valve's network and hides players' addresses."
+    },
+    {
+      "work": "Tailscale",
+      "kind": "software",
+      "year": null,
+      "how": "Falls back to its own forwarding servers when devices cannot connect directly."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8656: Traversal Using Relays around NAT (TURN)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8656.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Traversal Using Relays around NAT",
+      "url": "https://en.wikipedia.org/wiki/Traversal_Using_Relays_around_NAT",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Empty-space skipping",
+  "aka": ["empty-space leaping"],
+  "meaning": "Rays through fog, medical scans or block worlds jump over regions that contain nothing, instead of stopping at every tiny step along the way.",
+  "definition": "Ray marching optimization that uses precomputed occupancy data to leap over regions with no content.",
+  "phrases": [
+    "my ray spends most of its steps in thin air",
+    "speed up showing a CT scan that is mostly air around the body",
+    "make rays jump over large gaps in a block world",
+    "my volume renderer spends its time sampling nothing at all between camera and cloud",
+    "the clouds in horizon zero dawn are marched with big steps until something is there",
+    "it gets really slow when there is mostly air in the picture, which makes no sense to me",
+    "ray march leap over nothing",
+    "on a long drive i don't stop at each kilometer of desert, only when a town comes up"
+  ],
+  "examples": [
+    {
+      "work": "Acceleration Techniques for GPU-based Volume Rendering",
+      "kind": "paper",
+      "year": 2003,
+      "how": "Krüger and Westermann bring the idea to graphics cards."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Volume rendering",
+      "url": "https://en.wikipedia.org/wiki/Volume_rendering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems: Volume Rendering Techniques",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-39-volume-rendering-techniques",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

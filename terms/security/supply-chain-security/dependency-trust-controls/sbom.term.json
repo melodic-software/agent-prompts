@@ -1,0 +1,44 @@
+{
+  "term": "SBOM",
+  "aka": ["Software bill of materials"],
+  "meaning": "We want something like the ingredients label on food, but for a program: every part inside, who made it, which version, in a file that computers can read.",
+  "definition": "Machine-readable inventory of software components, with versions, suppliers and dependency relationships.",
+  "phrases": [
+    "list of every component inside the software we bought",
+    "a library has a serious hole, which of our products contain it",
+    "customer demands an ingredients list for our application",
+    "next log4j, i want to see in a minute which products have it",
+    "us agencies ask vendors for a parts list with the software they buy",
+    "a long file of library names, makers and version numbers came with the program",
+    "complete parts list for software",
+    "my son has allergies and food has small print, does an app have that"
+  ],
+  "examples": [
+    {
+      "work": "Cyber Resilience Act",
+      "kind": "standard",
+      "year": 2024,
+      "how": "This EU law requires manufacturers to draw one up for their digital products."
+    },
+    {
+      "work": "The Minimum Elements for a Software Bill of Materials",
+      "kind": "paper",
+      "year": 2021,
+      "how": "United States government report that says what such a list must contain."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CISA: Software Bill of Materials (SBOM)",
+      "url": "https://www.cisa.gov/sbom",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Software bill of materials",
+      "url": "https://en.wikipedia.org/wiki/Software_bill_of_materials",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

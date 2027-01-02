@@ -1,0 +1,44 @@
+{
+  "term": "User control and freedom",
+  "aka": [],
+  "meaning": "People click something by accident or change their mind, and there is always a clear way to go back, cancel or undo without being trapped.",
+  "definition": "Nielsen's usability heuristic providing emergency exits, such as undo and cancel, from unwanted states.",
+  "phrases": [
+    "trapped in a pop-up with no way to close or go back",
+    "let people back out of anything they started by accident",
+    "email app gives me a few seconds to take back a message",
+    "halfway through the booking i thought better of it and can't return",
+    "like ctrl+z in word, i can always reverse and nobody locks me in",
+    "oops, wrong button, now i look for the arrow or a cancel",
+    "undo, cancel, go back anytime",
+    "kid: you can't stop the minigame once you clicked it, that's mean"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "A list of past steps lets people return to earlier states."
+    },
+    {
+      "work": "Gmail",
+      "kind": "website",
+      "year": null,
+      "how": "A sent message can be taken back for a few seconds."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Usability",
+      "url": "https://en.wikipedia.org/wiki/Usability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "10 Usability Heuristics for User Interface Design - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

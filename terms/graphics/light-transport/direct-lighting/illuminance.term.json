@@ -1,0 +1,44 @@
+{
+  "term": "Illuminance",
+  "aka": [],
+  "meaning": "How much light lands on a desk, floor or wall, as human eyes judge it, no matter how bright the lamp itself looks.",
+  "definition": "Photometric quantity for luminous flux arriving per unit area, measured in lux.",
+  "phrases": [
+    "is there enough light on my desk for reading",
+    "measure how much light reaches the floor of an office",
+    "what the number in lux on a light meter means",
+    "students complain the classroom is too dim, what do i measure on the tables",
+    "the number my phone's meter app shows when i lay it flat on the desk",
+    "i put the little white dome on the kitchen counter and it says 300",
+    "brightness arriving at workplace rule 500",
+    "how much glow actually gets to my plants on the shelf, not what the bulb makes"
+  ],
+  "examples": [
+    {
+      "work": "Light meter",
+      "kind": "device",
+      "year": null,
+      "how": "Handheld meters show the light falling on a spot in lux."
+    }
+  ],
+  "sources": [
+    {
+      "title": "google.github.io",
+      "url": "https://google.github.io/filament/main/filament.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physical Light Units - Unity HDRP",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Physical-Light-Units.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Illuminance",
+      "url": "https://en.wikipedia.org/wiki/Illuminance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

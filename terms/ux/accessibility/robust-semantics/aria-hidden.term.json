@@ -1,0 +1,44 @@
+{
+  "term": "aria-hidden",
+  "aka": [],
+  "meaning": "A switch in a page's code that makes reading-aloud software skip something, such as an ornamental icon, while it stays visible on screen.",
+  "definition": "ARIA attribute that removes an element and its descendants from the accessibility tree without visual change.",
+  "phrases": [
+    "stop the screen reader from reading my decorative icons",
+    "I want something visible on the page but silent for blind users",
+    "keyboard lands on a button but the screen reader says nothing",
+    "the voice says \"star star star star star\" before each review",
+    "font awesome icons come with a bit of code that keeps them silent",
+    "i can see the little arrow, but my blind colleague never hears about it",
+    "visible but not read aloud",
+    "invisibility cloak that works on the talking computer but not on eyes"
+  ],
+  "examples": [
+    {
+      "work": "Font Awesome",
+      "kind": "software",
+      "year": null,
+      "how": "Adds the attribute to decorative icons."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Using ARIA",
+      "url": "https://www.w3.org/TR/using-aria/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bootstrap 3: Wells",
+      "url": "https://getbootstrap.com/docs/3.4/components/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aria-hidden",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-hidden",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

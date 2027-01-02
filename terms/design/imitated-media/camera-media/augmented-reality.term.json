@@ -1,0 +1,56 @@
+{
+  "term": "Augmented reality",
+  "aka": ["AR"],
+  "meaning": "I see my real room or street, live, with digital things placed into it as if they were really there.",
+  "definition": "Overlay of registered virtual content on a live view of the real world.",
+  "phrases": [
+    "see how a new sofa would look in my own living room",
+    "phone game that puts creatures on the real street",
+    "arrows drawn over the real road through my phone camera",
+    "let customers see how a tattoo would look on their own arm through the camera",
+    "snapchat puts dog ears on my face while i film myself",
+    "i hold up my tablet and a dinosaur is standing in our garden",
+    "digital stuff mixed into camera view",
+    "mechanic wants arrows on the actual engine showing which bolt comes next"
+  ],
+  "examples": [
+    {
+      "work": "Minecraft Earth",
+      "kind": "game",
+      "year": 2019,
+      "how": "Block buildings appeared on real tables and sidewalks through the phone."
+    },
+    {
+      "work": "Pokémon GO",
+      "kind": "game",
+      "year": 2016,
+      "how": "Creatures can be shown in the phone's live camera view."
+    },
+    {
+      "work": "IKEA Place",
+      "kind": "software",
+      "year": null,
+      "how": "People placed virtual furniture in their own rooms."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is mixed reality?",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/discover/mixed-reality",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Learning-Based Human Pose Estimation: A Survey",
+      "url": "https://ar5iv.labs.arxiv.org/html/2012.13392",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Augmented reality",
+      "url": "https://en.wikipedia.org/wiki/Augmented_reality",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Protected environment",
+  "aka": [],
+  "meaning": "A new version cannot reach the live system by itself: the automation pauses there until certain people approve, and only then does it get the passwords for that system.",
+  "definition": "Deployment environment guarded by rules such as required approvers, wait timers or allowed branches.",
+  "phrases": [
+    "release stops and waits until a named person clicks approve",
+    "only two people should be able to put a version live",
+    "automatic release shows waiting for review before it touches the live site",
+    "an intern's merge went straight to customers, somebody should have to say yes first",
+    "gitlab shows a play button for production that only maintainers may press",
+    "the last step has a clock on it and says two people were asked to confirm",
+    "approve before production deploy secrets",
+    "bank vault opens only when the manager turns his key, i want that for our website"
+  ],
+  "examples": [
+    {
+      "work": "GitHub Actions",
+      "kind": "software",
+      "year": null,
+      "how": "Deployments to an environment can wait for required reviewers."
+    },
+    {
+      "work": "GitLab CI/CD",
+      "kind": "software",
+      "year": null,
+      "how": "Only chosen people or groups may deploy to such an environment."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Protected environments (GitLab Docs)",
+      "url": "https://docs.gitlab.com/ci/environments/protected_environments/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Managing environments for deployment (GitHub Docs)",
+      "url": "https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-deployments/managing-environments-for-deployment",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

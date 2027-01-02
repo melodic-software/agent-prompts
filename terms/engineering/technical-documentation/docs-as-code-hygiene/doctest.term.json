@@ -1,0 +1,50 @@
+{
+  "term": "Doctest",
+  "aka": ["Documentation test"],
+  "meaning": "The small usage samples written in a function's description are run automatically, and their real output is compared with the output shown there.",
+  "definition": "Usage example in documentation that a tool runs as a test, comparing actual with documented output.",
+  "phrases": [
+    "automatically check that code samples in comments still work",
+    "copied the sample from the docs and got a different result",
+    "Python prompt lines in a docstring that run as checks",
+    "readme samples are wrong again, can the computer try them for me",
+    "rust runs the snippets in my function descriptions with cargo test",
+    "three little arrows, a line of python, the answer below, and it gets checked",
+    "run sample snippets inside descriptions",
+    "i redo the solved problems printed in the math book to see if they're right, automate that"
+  ],
+  "examples": [
+    {
+      "work": "Elixir",
+      "kind": "software",
+      "year": null,
+      "how": "Its test framework can run the examples in module documentation."
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "Its standard library includes a module that runs examples from docstrings."
+    },
+    {
+      "work": "Rust",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation tool runs code examples in comments as tests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "doctest, Python documentation",
+      "url": "https://docs.python.org/3/library/doctest.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Documentation tests, The rustdoc book",
+      "url": "https://doc.rust-lang.org/rustdoc/write-documentation/documentation-tests.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Stop sequence",
+  "aka": ["stop string"],
+  "meaning": "A chosen piece of text that makes an AI quit writing the moment it produces it.",
+  "definition": "String specified in a request that ends generation when the model produces it.",
+  "phrases": [
+    "the model answers and then invents the next user question too",
+    "end the generated text as soon as a certain marker appears",
+    "field in an AI playground for words that end the output",
+    "i only want one line, but the model keeps going after the line break",
+    "like saying over on a walkie-talkie, and then that side goes silent",
+    "i enter ### in a box and the text always ends right there",
+    "marker text that ends generation",
+    "safe word for a chatterbox robot, when it comes up he shuts his mouth"
+  ],
+  "examples": [
+    {
+      "work": "Claude API",
+      "kind": "software",
+      "year": null,
+      "how": "Accepts custom strings that end the response and reports which one matched."
+    },
+    {
+      "work": "OpenAI Playground",
+      "kind": "website",
+      "year": null,
+      "how": "Has offered a field for strings that end the output."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Generation, Hugging Face Transformers",
+      "url": "https://huggingface.co/docs/transformers/main_classes/text_generation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google Cloud: Content generation parameters",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/multimodal/content-generation-parameters",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

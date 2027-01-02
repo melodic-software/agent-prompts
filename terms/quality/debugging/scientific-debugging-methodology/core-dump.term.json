@@ -1,0 +1,44 @@
+{
+  "term": "Core dump",
+  "aka": ["crash dump", "memory dump"],
+  "meaning": "When a program dies, the system saves a file with everything it held in memory at that moment, so that someone can examine it later.",
+  "definition": "Recorded image of a process's memory and processor state, typically at a crash, for later debugger analysis.",
+  "phrases": [
+    "file with the whole memory of a program when it died",
+    "program died overnight on the server, can I still see why",
+    "huge file named core appeared in my Linux folder",
+    "make linux keep everything that was in memory whenever our service dies",
+    "terminal says segmentation fault and something was dumped, where is that file",
+    "i open the dead program's file in gdb and see its last values",
+    "full memory image of dead process",
+    "the black box of a plane, but for a program that fell over"
+  ],
+  "examples": [
+    {
+      "work": "GDB",
+      "kind": "software",
+      "year": null,
+      "how": "Opens one to show where the program stopped."
+    },
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Can write one when a program is ended by certain signals."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Core dump, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Core_dump",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "core(5), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man5/core.5.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

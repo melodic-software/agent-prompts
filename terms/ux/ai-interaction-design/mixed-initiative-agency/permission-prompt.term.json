@@ -1,0 +1,56 @@
+{
+  "term": "Permission prompt",
+  "aka": ["Permission request"],
+  "meaning": "A small window that stops and asks whether a program may do something sensitive, such as use your camera or run a command, with choices to allow or refuse.",
+  "definition": "Dialog requesting user authorization before a protected or risky action proceeds.",
+  "phrases": [
+    "popup asking whether the app may use my camera",
+    "I want the AI to ask before it runs a command",
+    "phone asks allow once, while using, or never for my location",
+    "some game wants to listen to my microphone, can i say no",
+    "iphone box asking if the app may track me across other companies' apps",
+    "a little box came up with allow and don't allow, which one do i press",
+    "allow or deny box microphone",
+    "like a child asking mum may i before opening the cookie jar"
+  ],
+  "examples": [
+    {
+      "work": "Android",
+      "kind": "software",
+      "year": null,
+      "how": "Apps ask at the moment they need camera or location."
+    },
+    {
+      "work": "Claude Code",
+      "kind": "software",
+      "year": null,
+      "how": "Asks before running commands that are not yet allowed."
+    },
+    {
+      "work": "iOS",
+      "kind": "software",
+      "year": null,
+      "how": "Apps must ask before using camera, microphone or location."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Configure permissions",
+      "url": "https://code.claude.com/docs/en/permissions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beyond permission prompts: making Claude Code more secure and autonomous",
+      "url": "https://www.anthropic.com/engineering/claude-code-sandboxing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3 Design Considerations for Effective Mobile-App Permission Requests",
+      "url": "https://www.nngroup.com/articles/permission-requests/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

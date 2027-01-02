@@ -1,0 +1,50 @@
+{
+  "term": "DPS",
+  "aka": ["damage per second"],
+  "meaning": "How much harm an attacker does on average in each tick of the clock, so that a slow heavy hammer and a fast light dagger can be compared.",
+  "definition": "Average damage dealt per second; also shorthand for the damage-dealer role.",
+  "phrases": [
+    "compare a slow strong axe with a fast weak dagger",
+    "which weapon kills a big boss fastest over a long fight",
+    "the group says my damage is too low for the raid",
+    "is the quick pistol better than the big rifle if i just keep firing",
+    "the meter in world of warcraft raids that ranks everybody by their output",
+    "hit the training dummy for a minute and divided the total by sixty",
+    "average weapon output each second",
+    "litres a minute from a tap, but for swords"
+  ],
+  "examples": [
+    {
+      "work": "Diablo III",
+      "kind": "game",
+      "year": 2012,
+      "how": "Weapons show their average damage over time for easy comparison."
+    },
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Weapon descriptions show it, and groups look for players in that role."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary of video game terms (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "escapistmagazine.com",
+      "url": "https://www.escapistmagazine.com/?p=52535",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bleeding (Path of Exile Wiki)",
+      "url": "https://www.poewiki.net/wiki/Bleeding",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

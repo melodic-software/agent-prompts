@@ -1,0 +1,31 @@
+{
+  "term": "VPAT",
+  "aka": ["Voluntary Product Accessibility Template"],
+  "meaning": "A standard blank form that software sellers fill in to tell buyers, point by point, how well disabled people can use their product.",
+  "definition": "ITI template that vendors complete to report a product's conformance to accessibility standards.",
+  "phrases": [
+    "government customer wants a form about how usable our software is for blind people",
+    "which blank document do vendors fill in about disabled users",
+    "the university asks for this paperwork before it buys our app",
+    "we lost a deal because no paper showed that blind staff can work with our tool",
+    "microsoft publishes a long table per product with supports and partially supports, what is that",
+    "table with a row for each rule and next to it a remark from the maker",
+    "vendor sheet about disabled users",
+    "like the nutrition table on a cereal box, but for how software treats disabled people"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "VPAT",
+      "url": "https://www.itic.org/policy/accessibility/vpat",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Voluntary Product Accessibility Template",
+      "url": "https://en.wikipedia.org/wiki/Voluntary_Product_Accessibility_Template",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Limit surface",
+  "aka": [],
+  "meaning": "The perfectly smooth final shape that a coarse model approaches when it is split and rounded again and again without end.",
+  "definition": "Smooth surface that a subdivision surface converges to after infinitely many refinement steps.",
+  "phrases": [
+    "what shape do I get if I keep smoothing a model forever",
+    "calculate the final smooth shape directly instead of splitting many times",
+    "smoothed model shrinks away from its corner points, where does it stop",
+    "each smoothing step moves my shape a little, i want the final one right away",
+    "pixar's opensubdiv can jump straight to the perfectly round end result",
+    "after five rounds of smoothing i can hardly see any change",
+    "end result of endless smoothing",
+    "blocky shape that gets closer and closer to something but never arrives, maths homework"
+  ],
+  "examples": [
+    {
+      "work": "OpenSubdiv",
+      "kind": "software",
+      "year": null,
+      "how": "Library that evaluates the final smooth surface directly."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Subdivision Surface Modifier - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/subdivision_surface.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subdivision surface",
+      "url": "https://en.wikipedia.org/wiki/Subdivision_surface",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

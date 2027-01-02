@@ -1,0 +1,44 @@
+{
+  "term": "Resource hint",
+  "aka": [],
+  "meaning": "A small note in a page that tells the browser which other servers or files it will probably need soon, so it can get a head start.",
+  "definition": "Link element or header telling the browser of connections or resources likely needed soon.",
+  "phrases": [
+    "first contact with the font server wastes time on every visit",
+    "tell the browser early which other sites it will need",
+    "page waits before it even starts talking to the video server",
+    "the browser wastes time finding out which servers my page talks to",
+    "wordpress puts a dns-prefetch line for s.w.org in my page head, what is that",
+    "i write small link lines at the top so the browser can prepare",
+    "link rel tips for the browser",
+    "whisper to the driver where we go next so he can warm up the engine"
+  ],
+  "examples": [
+    {
+      "work": "Google Fonts",
+      "kind": "website",
+      "year": null,
+      "how": "Its embed code asks the browser to connect to the font servers early."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assist the browser with resource hints - web.dev",
+      "url": "https://web.dev/learn/performance/resource-hints",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Code Splitting - webpack",
+      "url": "https://webpack.js.org/guides/code-splitting/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using dns-prefetch - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/dns-prefetch",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

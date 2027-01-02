@@ -1,0 +1,44 @@
+{
+  "term": "Push protection",
+  "aka": ["Secret push protection"],
+  "meaning": "When I try to upload code that contains a password or access key, the upload should be refused on the spot, before the key ever reaches the shared server.",
+  "definition": "Secret scanning at push time that blocks commits containing detected credentials from reaching the repository.",
+  "phrases": [
+    "stop developers from uploading passwords to our shared code",
+    "upload of my code got rejected because it found an API key",
+    "GitHub refused my push and said it contains a token",
+    "i nearly published my amazon key with my homework, something should stop me",
+    "github blocked me and asked whether the token is only used in tests",
+    "the upload is refused and i see the very line with my key",
+    "block key upload before it lands",
+    "beep at the door before i walk out with my diary, for passwords in code"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Refuses uploads in which it recognizes a supported key or token."
+    },
+    {
+      "work": "GitLab",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a server-side check that rejects uploads containing recognized keys."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GitHub Docs: About push protection",
+      "url": "https://docs.github.com/en/code-security/secret-scanning/introduction/about-push-protection",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Published on: October 15, 2026",
+      "url": "https://about.gitlab.com/blog/secrets-manager-ga/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

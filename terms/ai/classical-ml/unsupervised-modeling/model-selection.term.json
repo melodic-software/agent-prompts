@@ -1,0 +1,44 @@
+{
+  "term": "Model selection",
+  "aka": [],
+  "meaning": "I have several candidate formulas or learning programs for the same data and need a fair way to choose the one to keep, without just taking the most complicated.",
+  "definition": "Choice among candidate models by estimated generalization or by fit penalized for complexity.",
+  "phrases": [
+    "which of my five candidates should I keep",
+    "is the extra complexity worth the slightly better fit",
+    "how many groups should I assume in my customer data",
+    "straight line, wiggly curve or neural net, i cannot decide which one to use in the end",
+    "on kaggle i made twenty attempts and may hand in only two, how do i choose",
+    "i wrote down a score for every recipe i tried, now which row wins",
+    "pick best algorithm for data",
+    "which of my number machines do i bet on, like choosing a horse before the race"
+  ],
+  "examples": [
+    {
+      "work": "A New Look at the Statistical Model Identification",
+      "kind": "paper",
+      "year": 1974,
+      "how": "Akaike proposed his criterion to choose between models."
+    },
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "Has a module with tools to compare and choose models."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nested versus non-nested cross-validation - scikit-learn",
+      "url": "https://scikit-learn.org/stable/auto_examples/model_selection/plot_nested_cross_validation_iris.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Model selection - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Model_selection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

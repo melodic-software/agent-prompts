@@ -1,0 +1,56 @@
+{
+  "term": "Non-diegetic UI",
+  "aka": ["Non-diegetic HUD", "Non-diegetic interface"],
+  "meaning": "Bars, scores and icons lie on top of the picture only for you; the characters in the story cannot see them and do not know them.",
+  "definition": "Interface outside both the fiction and the 3D game space, seen only by the player.",
+  "phrases": [
+    "score and health shown on screen that the hero cannot see",
+    "what do you call displays that are only for the player",
+    "difference between ammo in the corner and ammo shown on the gun",
+    "writing an essay, need the word for info that only the person playing sees",
+    "all those buttons and bars in world of warcraft that no orc knows about",
+    "mario has no idea that his coins are being counted up there",
+    "game info outside story world",
+    "like the translated text above the opera stage, the singers act as if it isn't there"
+  ],
+  "examples": [
+    {
+      "work": "Overwatch",
+      "kind": "game",
+      "year": 2016,
+      "how": "Health and abilities are shown on the screen, outside the story."
+    },
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Action bars and portraits frame the view of the world."
+    },
+    {
+      "work": "Super Mario Bros.",
+      "kind": "game",
+      "year": 1985,
+      "how": "Score, coins and time stand at the top of the screen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/blog/video-game-ui-ux-basics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bydlinski 2015 gapaot Thesis",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2015/bydlinski-2015-gapaot/bydlinski-2015-gapaot-Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game UI Discoveries: What Players Want",
+      "url": "https://www.gamedeveloper.com/design/game-ui-discoveries-what-players-want",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

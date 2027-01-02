@@ -1,0 +1,50 @@
+{
+  "term": "Game viewport",
+  "aka": ["Viewport", "View window"],
+  "meaning": "The part of the screen in which the world itself is drawn, whether it fills everything or sits as a small window between borders, buttons and portraits.",
+  "definition": "Screen rectangle into which a camera's image of the scene is rendered.",
+  "phrases": [
+    "old dungeon game with a small picture surrounded by stone borders and buttons",
+    "draw the world in only one part of the screen",
+    "each player gets a quarter of the television",
+    "my menus cover the landscape, i want the landscape to get its own area",
+    "in old doom you could shrink the picture until it had a thick border",
+    "the world shows in a little square and the rest is menus and faces",
+    "screen area where world gets drawn",
+    "the glass of the aquarium, not the frame or the table around it"
+  ],
+  "examples": [
+    {
+      "work": "GoldenEye 007",
+      "kind": "game",
+      "year": 1997,
+      "how": "Up to four players each get their own part of the screen."
+    },
+    {
+      "work": "Ultima Underworld",
+      "kind": "game",
+      "year": 1992,
+      "how": "The dungeon appears in a window framed by controls."
+    },
+    {
+      "work": "Dungeon Master",
+      "kind": "game",
+      "year": 1987,
+      "how": "The dungeon is a picture beside portraits and controls."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cameras (Phaser documentation)",
+      "url": "https://docs.phaser.io/phaser/concepts/cameras",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Viewport",
+      "url": "https://en.wikipedia.org/wiki/Viewport",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

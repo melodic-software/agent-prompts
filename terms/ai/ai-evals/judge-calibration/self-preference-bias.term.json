@@ -1,0 +1,44 @@
+{
+  "term": "Self-preference bias",
+  "aka": ["self-enhancement bias"],
+  "meaning": "When an AI that marks answers gives higher marks to text that it, or a close relative of it, wrote itself.",
+  "definition": "LLM judge bias favoring its own outputs or those of its model family.",
+  "phrases": [
+    "ChatGPT seems to rate its own answers higher than others",
+    "which AI should do the marking so it does not favor itself",
+    "the same model writes and grades our texts, is that a problem",
+    "i let gpt compare gpt and claude and it keeps choosing gpt",
+    "like eurovision, where you can't vote for your own country for good reason",
+    "i asked the bot which text is better and it picked the one it had written",
+    "model favors own writing when scoring",
+    "never let the baker judge his own bread, does that go for robots too"
+  ],
+  "examples": [
+    {
+      "work": "LLM Evaluators Recognize and Favor Their Own Generations",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Links the preference of models for their own text to self-recognition."
+    },
+    {
+      "work": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Names it as a possible bias of model judges."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Self-Preference Bias in LLM-as-a-Judge",
+      "url": "https://arxiv.org/abs/2410.21819",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM-as-a-Judge (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/LLM-as-a-Judge",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

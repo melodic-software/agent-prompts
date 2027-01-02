@@ -1,0 +1,38 @@
+{
+  "term": "Incident status update",
+  "aka": ["status update", "incident update"],
+  "meaning": "During an outage, a short message that says what is broken, what we know, what we are doing, and when you will hear more.",
+  "definition": "Message during an incident stating impact, findings, actions and next update time.",
+  "phrases": [
+    "what to write to customers while we are still fixing the problem",
+    "users complain they hear nothing during the outage",
+    "game servers are down and the studio posts short news every half hour",
+    "boss wants two sentences right now about the outage, what goes in them",
+    "train loudspeaker: signal failure, we're on it, more news at ten past",
+    "i read: cause found, repair is under way, next message at 15:30",
+    "short outage message, known so far",
+    "pilot tells us why we're circling and when he'll speak again, but for websites"
+  ],
+  "examples": [
+    {
+      "work": "Atlassian Statuspage",
+      "kind": "software",
+      "year": null,
+      "how": "Companies publish short notices here while an outage runs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Computer Security Incident Handling Guide (NIST SP 800-61 Rev. 2)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r2.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PagerDuty Incident Response: Internal Liaison",
+      "url": "https://response.pagerduty.com/training/internal_liaison/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

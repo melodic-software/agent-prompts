@@ -1,0 +1,44 @@
+{
+  "term": "Darken blend mode",
+  "aka": ["Darken"],
+  "meaning": "Laying one picture over another so that, at each point, only the lower value of the two stays; white areas on top disappear.",
+  "definition": "Blend mode that keeps the darker value of the two layers in each color channel.",
+  "phrases": [
+    "put a black ink scan on paper texture so the white vanishes",
+    "which layer setting keeps the dimmer of two pictures at every pixel",
+    "combine night sky photos but remove the bright plane trails",
+    "stack two shots and keep whichever spot is blacker, without mixing them",
+    "the photoshop layer option right above multiply in the list",
+    "my top layer only shows up where it is dimmer than what lies below",
+    "layers keep minimum of both",
+    "two stained photocopies on top of each other, the dirtier bit wins, they don't add up"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Lists Darken among the blend modes for layers and brushes."
+    },
+    {
+      "work": "CSS",
+      "kind": "software",
+      "year": null,
+      "how": "Web pages can use darken as a blending value for overlapping elements."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Compositing and Blending Level 1",
+      "url": "https://www.w3.org/TR/compositing-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "blend-mode",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/blend-mode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

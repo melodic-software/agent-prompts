@@ -1,0 +1,44 @@
+{
+  "term": "Ease-in-out",
+  "aka": ["Ease in and out"],
+  "meaning": "A movement starts gently, is fastest in the middle and slows down again before it stops, like a train between two stations.",
+  "definition": "Easing function that accelerates from rest, then decelerates to a stop.",
+  "phrases": [
+    "thing glides from one spot to another with soft start and stop",
+    "make a box move across the screen without looking mechanical",
+    "slider picture that begins gently and also stops gently",
+    "the camera pan in my video jerks at the beginning and at the end",
+    "powerpoint motion path with both smooth start and smooth end turned up",
+    "ball goes from left to right, calm, quick, calm",
+    "slow fast slow movement",
+    "a good elevator sets off softly, runs, arrives softly, my boxes should too"
+  ],
+  "examples": [
+    {
+      "work": "After Effects",
+      "kind": "software",
+      "year": null,
+      "how": "Its Easy Ease command softens both sides of a keyframe"
+    },
+    {
+      "work": "Figma",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a named curve for prototype animations"
+    }
+  ],
+  "sources": [
+    {
+      "title": "web.dev: The basics of easing",
+      "url": "https://web.dev/articles/the-basics-of-easing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDN: easing-function",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

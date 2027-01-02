@@ -1,0 +1,44 @@
+{
+  "term": "FORCE_COLOR",
+  "aka": ["FORCE_COLOR convention"],
+  "meaning": "One setting that makes command line tools keep their red, green and yellow text even when the output goes to a file or build log.",
+  "definition": "Environment variable asking command-line tools to emit color even when TTY detection finds no terminal.",
+  "phrases": [
+    "colors vanish when I send the output to another command",
+    "want red and green test results in my online build log",
+    "GitHub Actions log is all gray but my own screen shows colors",
+    "saved build report turns gray, but i want the errors to stay red",
+    "jest shows green ticks on my screen but plain ones in gitlab, make it keep them",
+    "piped it into less and the red and green were gone, i want them back",
+    "keep colored text in log files",
+    "print shop apprentice, always use the colored ink even if nobody seems to be looking"
+  ],
+  "examples": [
+    {
+      "work": "Chalk",
+      "kind": "software",
+      "year": null,
+      "how": "Reads it to switch colored text on."
+    },
+    {
+      "work": "Node.js",
+      "kind": "software",
+      "year": null,
+      "how": "Reads it to decide whether to print colored output."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FORCE_COLOR",
+      "url": "https://force-color.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command-line API, Node.js",
+      "url": "https://nodejs.org/api/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

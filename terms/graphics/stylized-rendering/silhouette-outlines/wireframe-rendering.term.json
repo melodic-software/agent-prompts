@@ -1,0 +1,50 @@
+{
+  "term": "Wireframe rendering",
+  "aka": ["wireframe"],
+  "meaning": "A 3D object appears only as thin lines along its edges, like a cage of wire, so you can see straight through it.",
+  "definition": "Rendering of a 3D model as its edges only, without filled faces.",
+  "phrases": [
+    "see-through 3D object made only of lines",
+    "show just the mesh lines of my model without surfaces",
+    "green line tanks and mountains in the arcade game Battlezone",
+    "i need to see how many triangles my model has and what is behind them",
+    "the death star trench plans with glowing lines in the first star wars film",
+    "everything turned into a net of thin lines and i can see the back side",
+    "only edges no filled faces 3d",
+    "chicken wire figure before the papier mache goes on, but on screen"
+  ],
+  "examples": [
+    {
+      "work": "Battlezone",
+      "kind": "game",
+      "year": 1980,
+      "how": "Tanks and mountains appear as glowing lines on black."
+    },
+    {
+      "work": "Star Wars",
+      "kind": "film",
+      "year": 1977,
+      "how": "The Death Star briefing shows its trench as computer-drawn lines."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Can show models as bare edge lines while people work on them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blender Manual: Mesh Structure",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/structure.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wireframe rendering",
+      "url": "https://en.wikipedia.org/wiki/Wireframe_rendering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

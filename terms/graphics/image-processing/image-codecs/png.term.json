@@ -1,0 +1,44 @@
+{
+  "term": "PNG",
+  "aka": ["Portable Network Graphics"],
+  "meaning": "The common picture file that keeps every dot exact and allows a see-through background, good for logos and screenshots, but large for photos.",
+  "definition": "Raster image file format with lossless compression and optional full alpha channel.",
+  "phrases": [
+    "save a logo with no white box behind it",
+    "screenshot text gets smudgy when saved, which file type stays exact",
+    "picture file for the web with see-through parts",
+    "need a picture type that keeps my pixel drawing exactly as i drew it",
+    "the file type windows makes when i grab something with the snipping tool",
+    "i saved the sticker and you can see the table through its empty parts",
+    "exact picture file clear background",
+    "my daughter says send the sticker as a ping so the edges stay clean"
+  ],
+  "examples": [
+    {
+      "work": "PNG Specification",
+      "kind": "standard",
+      "year": 1996,
+      "how": "Published by the W3C as a free replacement for GIF."
+    },
+    {
+      "work": "Windows Snipping Tool",
+      "kind": "software",
+      "year": null,
+      "how": "Saves screenshots in this format."
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C: Portable Network Graphics (PNG) Specification",
+      "url": "https://www.w3.org/TR/png-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PNG",
+      "url": "https://en.wikipedia.org/wiki/PNG",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

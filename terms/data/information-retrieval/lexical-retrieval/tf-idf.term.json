@@ -1,0 +1,50 @@
+{
+  "term": "TF-IDF",
+  "aka": ["term frequency-inverse document frequency"],
+  "meaning": "A word counts most for a page when it appears there often but in few other pages, so 'the' counts little and 'volcano' counts a lot.",
+  "definition": "Term weight multiplying term frequency by inverse document frequency.",
+  "phrases": [
+    "find the words that are typical of one document",
+    "simple formula that gives rare words more weight than common ones",
+    "which words make this chapter different from the other chapters",
+    "want the keywords of each article picked automatically, without 'said' and 'year'",
+    "scikit-learn's text vectorizer that is not the plain counting one",
+    "count how often it's in here, then mark it down if it's everywhere else too",
+    "word importance by rarity",
+    "detective: everybody in town wears jeans, only one has a purple hat, so note the hat"
+  ],
+  "examples": [
+    {
+      "work": "Introduction to Information Retrieval",
+      "kind": "book",
+      "year": 2008,
+      "how": "Explains the weight and its use in scoring documents."
+    },
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "Turns a collection of texts into weighted word tables."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Feature extraction",
+      "url": "https://scikit-learn.org/stable/modules/feature_extraction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "tf-idf - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tf-idf",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

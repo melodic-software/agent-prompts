@@ -1,0 +1,44 @@
+{
+  "term": "Shared-memory multithreading",
+  "aka": ["Shared-memory threads", "Shared-memory concurrency"],
+  "meaning": "Several workers inside one program run at the same time and all use the same data directly, without sending each other copies, so they must coordinate who touches what.",
+  "definition": "Concurrency model in which threads read and write shared memory, coordinating through locks or atomic operations.",
+  "phrases": [
+    "several workers in one program all use the same data directly",
+    "use all processor cores on one big image without copying it",
+    "parallel workers in one process overwrite each other's variables",
+    "one core is at full load, seven idle, how do they all work on my array",
+    "openmp line above a for loop and suddenly all cores help on the same array",
+    "i start four threads and each one fills its quarter of the same picture",
+    "threads same array no copies",
+    "four painters on one canvas, each must watch the others' brushes, in a program"
+  ],
+  "examples": [
+    {
+      "work": "OpenMP",
+      "kind": "standard",
+      "year": 1997,
+      "how": "Spreads loops over threads that work on the same arrays."
+    },
+    {
+      "work": "Java SE",
+      "kind": "software",
+      "year": null,
+      "how": "Its threads share objects on one common heap."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shared-State Concurrency - The Rust Programming Language",
+      "url": "https://doc.rust-lang.org/book/ch16-03-shared-state.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

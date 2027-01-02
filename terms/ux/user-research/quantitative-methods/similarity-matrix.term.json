@@ -1,0 +1,38 @@
+{
+  "term": "Similarity matrix",
+  "aka": [],
+  "meaning": "A grid that shows, for every two items, what share of participants put them in the same pile, with dark cells for frequent pairs.",
+  "definition": "Item-by-item matrix of pairwise similarity; in card sorting, how often participants grouped each pair.",
+  "phrases": [
+    "fifty people grouped our menu items, how do I see agreement",
+    "table showing how often two cards were put together",
+    "triangle of percentages with dark blue clusters in my sorting results",
+    "i have the card piles from thirty people and need one picture of what belongs together",
+    "the blue triangle in optimal workshop after my card sort, what am i looking at",
+    "little squares with numbers, 87 where socks and shoes meet, 3 where socks and milk meet",
+    "card pairs percentage grid",
+    "reminds me of the mileage table in a road atlas, but it's about which words people piled together"
+  ],
+  "examples": [
+    {
+      "work": "Optimal Workshop",
+      "kind": "software",
+      "year": null,
+      "how": "Shows card sorting results as a shaded grid of item pairs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Similarity matrix",
+      "url": "https://en.wikipedia.org/wiki/Similarity_matrix",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Card Sorting: Uncover Users' Mental Models - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/card-sorting-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

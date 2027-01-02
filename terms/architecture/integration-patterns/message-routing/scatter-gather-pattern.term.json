@@ -1,0 +1,44 @@
+{
+  "term": "scatter-gather pattern",
+  "aka": [],
+  "meaning": "One question goes out to several parties at the same time, and their replies are collected and combined into a single answer, such as the cheapest offer.",
+  "definition": "Messaging pattern that sends a request to several recipients and aggregates their replies.",
+  "phrases": [
+    "ask five suppliers at once and pick the best price",
+    "combine replies from many servers into one result without waiting forever",
+    "flight comparison site asks many airlines and shows one list",
+    "one search box should ask all our branch databases simultaneously and show one list",
+    "like lendingtree, one form and several banks make you an offer",
+    "i type once, ten shops load side by side, then one sorted table appears",
+    "ask many at once, merge answers",
+    "mother asks the whole family chat who can babysit and takes the best reply"
+  ],
+  "examples": [
+    {
+      "work": "Enterprise Integration Patterns",
+      "kind": "book",
+      "year": 2003,
+      "how": "Describes it with the example of requesting quotes from several vendors."
+    },
+    {
+      "work": "Elasticsearch",
+      "kind": "software",
+      "year": null,
+      "how": "Sends a search to several shards and merges their results."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MongoDB Manual: Routing with mongos",
+      "url": "https://www.mongodb.com/docs/manual/core/sharded-cluster-query-router/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scatter-Gather",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/BroadcastAggregate.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

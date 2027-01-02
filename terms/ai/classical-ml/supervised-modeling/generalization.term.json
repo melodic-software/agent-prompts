@@ -1,0 +1,44 @@
+{
+  "term": "Generalization",
+  "aka": ["Model generalization"],
+  "meaning": "Whether a learning program has grasped the pattern well enough to handle cases it never saw, instead of only repeating its practice examples.",
+  "definition": "Ability of a trained model to perform well on previously unseen data.",
+  "phrases": [
+    "does it really understand, or does it just remember the examples",
+    "want it to work on photos that it has never seen before",
+    "like a student who solves new exercises, not only those from class",
+    "it nails the practice questions and stumbles over anything new",
+    "openai's coinrun game with fresh levels to see if the player still copes",
+    "i show it a chair it has never met and it still says chair",
+    "copes with unseen examples",
+    "my dog only sits in the kitchen, not in the park, is my program like that"
+  ],
+  "examples": [
+    {
+      "work": "Do ImageNet Classifiers Generalize to ImageNet?",
+      "kind": "paper",
+      "year": 2019,
+      "how": "Tests image classifiers on newly collected photos and finds lower accuracy."
+    },
+    {
+      "work": "Understanding deep learning requires rethinking generalization",
+      "kind": "paper",
+      "year": 2016,
+      "how": "Asks why large networks do well on new data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Machine Learning Basics - Deep Learning",
+      "url": "https://www.deeplearningbook.org/contents/ml.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gradient boosting",
+      "url": "https://en.wikipedia.org/wiki/Gradient_boosting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

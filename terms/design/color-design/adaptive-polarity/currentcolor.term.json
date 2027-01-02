@@ -1,0 +1,44 @@
+{
+  "term": "currentColor",
+  "aka": [],
+  "meaning": "On a web page, icons, borders and lines automatically take whatever color the text around them has, so changing the text color once changes them all.",
+  "definition": "CSS keyword resolving to the element's color property value, reusable by other properties.",
+  "phrases": [
+    "my icon changes color together with the link text when I hover",
+    "make an SVG icon automatically match the text next to it",
+    "button border follows its label color without being set in the stylesheet",
+    "i have to set the svg fill separately for every link state, so annoying",
+    "bootstrap icons that take over the button's lettering color on their own",
+    "i made the words red and the little arrow next to them became red too",
+    "svg fill same as text",
+    "chameleon icon that copies the letters it sits beside"
+  ],
+  "examples": [
+    {
+      "work": "Bootstrap Icons",
+      "kind": "software",
+      "year": null,
+      "how": "Its SVG icons are filled with the color of the surrounding text."
+    },
+    {
+      "work": "Feather",
+      "kind": "software",
+      "year": null,
+      "how": "Its line icons draw their strokes in the surrounding text color."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "<color> - CSS | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/color_value",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

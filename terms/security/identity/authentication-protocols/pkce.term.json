@@ -1,0 +1,38 @@
+{
+  "term": "PKCE",
+  "aka": ["Proof Key for Code Exchange"],
+  "meaning": "An app that starts a login keeps a fresh secret and sends only its fingerprint ahead, so that someone who intercepts the returned one-time code cannot use it.",
+  "definition": "Authorization code flow extension binding the code to the requesting client through a one-time code verifier.",
+  "phrases": [
+    "What are code_verifier and code_challenge in this login request?",
+    "Protect a phone app's login when it cannot hide a fixed secret",
+    "Another app on the phone could catch the code returned after login",
+    "someone could grab the code from the redirect and use it before our app does",
+    "spotify's developer docs tell me to hash a random string before the login",
+    "i make a random string, send its sha256 first and the original string later",
+    "hash random string before login redirect",
+    "pixie something, the extra step for logins in phone apps"
+  ],
+  "examples": [
+    {
+      "work": "RFC 7636: Proof Key for Code Exchange",
+      "kind": "standard",
+      "year": 2015,
+      "how": "Defines the method for apps on users' devices."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 7636: Proof Key for Code Exchange by OAuth Public Clients",
+      "url": "https://www.rfc-editor.org/rfc/rfc7636.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OAuth 2.0 PKCE",
+      "url": "https://oauth.net/2/pkce/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

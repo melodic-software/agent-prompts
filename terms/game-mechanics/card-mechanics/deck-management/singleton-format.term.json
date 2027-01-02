@@ -1,0 +1,50 @@
+{
+  "term": "Singleton format",
+  "aka": ["singleton", "highlander"],
+  "meaning": "A way of playing where a deck may contain only one copy of every card, apart from the basic ones.",
+  "definition": "Format restricting decks to one copy of each card, usually excepting basic resource cards.",
+  "phrases": [
+    "deck rules that forbid having the same card twice",
+    "want every game to feel different by banning duplicate cards",
+    "why can my Commander deck only have one of each card",
+    "i only own one of every good card, is there a way to play where that is enough",
+    "marvel snap decks have twelve cards and never the same one twice",
+    "a hundred cards in the deck and every one is different",
+    "no doubles allowed in deck",
+    "noah's ark rules for decks, but just one of each animal may come aboard"
+  ],
+  "examples": [
+    {
+      "work": "Marvel Snap",
+      "kind": "game",
+      "year": 2022,
+      "how": "A deck has twelve cards, all of them different."
+    },
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "Some cards reward decks that contain no duplicates."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "The Commander format allows one copy of each card except basic lands."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Booster draft",
+      "url": "https://en.wikipedia.org/wiki/Booster_draft",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Singleton",
+      "url": "https://mtg.wiki/page/Singleton",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

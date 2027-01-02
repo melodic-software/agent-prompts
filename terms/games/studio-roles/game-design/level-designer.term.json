@@ -1,0 +1,50 @@
+{
+  "term": "Level designer",
+  "aka": [],
+  "meaning": "The person who decides where the walls, paths, enemies and hiding spots go in each stage of a game, so that moving through it is clear, fair and exciting.",
+  "definition": "Game designer who builds levels, arranging space, obstacles, enemies and goals, iterating from playtests.",
+  "phrases": [
+    "who decides where enemies and doors go in a game map",
+    "our maps are confusing and we need someone to plan them",
+    "the job you try yourself when building stages in Super Mario Maker",
+    "players get lost in our second map and walk right past the key",
+    "who came up with the layout of dust2 in counter-strike",
+    "i build with grey blocks, put a guard here and a ladder there, then try it",
+    "plans maps, obstacles and enemy spots",
+    "somebody who lays out minigolf courses with tricky corners, but on a console"
+  ],
+  "examples": [
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "John Romero and Sandy Petersen built most of its maps."
+    },
+    {
+      "work": "Super Mario Maker",
+      "kind": "game",
+      "year": 2015,
+      "how": "Players build their own stages and share them for others to play."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Level design",
+      "url": "https://en.wikipedia.org/wiki/Level_designer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skyrim's Modular Approach to Level Design",
+      "url": "https://www.gamedeveloper.com/design/skyrim-s-modular-approach-to-level-design",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+      "url": "https://dev.to/feed/nickkeepkind",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

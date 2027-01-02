@@ -1,0 +1,38 @@
+{
+  "term": "Closed card sorting",
+  "aka": ["closed card sort"],
+  "meaning": "You already have the menu headings and ask people to put each topic under the heading where they would expect it.",
+  "definition": "Card sorting in which participants sort cards into categories predefined by the researcher.",
+  "phrases": [
+    "check whether our existing menu categories make sense to visitors",
+    "give people fixed groups and see where they put each item",
+    "participants must use our category names, they cannot make their own",
+    "the menu names are decided, do people know which one hides the opening hours",
+    "the harry potter hat, four houses exist already and every website topic must go into one",
+    "the boxes are labeled, i just drop each slip into the one that fits",
+    "put items under given headings",
+    "postman: the pigeonholes have names already, which web page would you put where"
+  ],
+  "examples": [
+    {
+      "work": "OptimalSort",
+      "kind": "software",
+      "year": null,
+      "how": "Lets researchers set the categories before participants sort."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Card sorting - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Card_sorting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Polyhierarchies Improve Findability for Ambiguous IA Categories",
+      "url": "https://www.nngroup.com/articles/polyhierarchy/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

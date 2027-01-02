@@ -1,0 +1,45 @@
+{
+  "term": "Simulator sickness",
+  "aka": [],
+  "meaning": "After ten minutes of a first-person game I feel queasy and dizzy, although I am sitting still and only the picture moves.",
+  "definition": "Motion sickness induced by visual motion in games, VR or simulators without matching physical motion.",
+  "phrases": [
+    "first-person games make me feel sick after a few minutes",
+    "stop getting nauseous from a shaky game camera",
+    "dizzy in a virtual reality headset while my body sits still",
+    "i have to lie down after playing, even though i only sat on the couch",
+    "the boat ride in half-life 2 makes me want to throw up",
+    "sweating, headache, stomach turning, and the headset comes off after five minutes",
+    "queasy from moving picture while sitting",
+    "pilot trainee gets ill in the practice cockpit but never in the real plane"
+  ],
+  "examples": [
+    {
+      "work": "Half-Life: Alyx",
+      "kind": "game",
+      "year": 2020,
+      "how": "Offers teleport movement for players who feel sick when gliding."
+    },
+    {
+      "work": "Mirror's Edge",
+      "kind": "game",
+      "year": 2008,
+      "how": "A small dot in the screen center helps against queasiness."
+    }
+  ],
+  "sources": [
+    {
+      "title": "export.arxiv.org",
+      "url": "https://export.arxiv.org/pdf/2504.01906",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Simulator sickness",
+      "url": "https://en.wikipedia.org/wiki/Simulator_sickness",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

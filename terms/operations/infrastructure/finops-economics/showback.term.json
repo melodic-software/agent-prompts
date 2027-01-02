@@ -1,0 +1,38 @@
+{
+  "term": "Showback",
+  "aka": ["IT showback"],
+  "meaning": "Each department gets a monthly report of the cloud costs it caused, so it becomes aware of them, but no money is taken from its budget.",
+  "definition": "Reporting IT costs to the consuming departments without charging their budgets.",
+  "phrases": [
+    "show teams what they spend on cloud without billing them",
+    "monthly cost report per team, for information only",
+    "make developers aware of cloud costs before we charge departments",
+    "nobody here knows their test environment costs 3000 a month, i want them to see it",
+    "like the energy letter that tells you how much you used, but for cloud spending",
+    "i got an email with my team's cloud spending, do we have to pay that now",
+    "department cloud spending statement, no invoice",
+    "parents show the kids what hot showers cost without cutting their pocket money"
+  ],
+  "examples": [
+    {
+      "work": "Cloud FinOps",
+      "kind": "book",
+      "year": 2019,
+      "how": "Compares reporting costs to teams with charging them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: IT chargeback and showback",
+      "url": "https://en.wikipedia.org/wiki/IT_chargeback_and_showback",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FinOps Foundation: Invoicing and Chargeback",
+      "url": "https://www.finops.org/framework/capabilities/invoicing-chargeback/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

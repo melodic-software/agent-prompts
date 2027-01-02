@@ -1,0 +1,50 @@
+{
+  "term": "Cohen's kappa",
+  "aka": ["Cohen's κ"],
+  "meaning": "A number that tells how well two judges agree when sorting the same items, after subtracting the matches they would get by pure luck.",
+  "definition": "Chance-corrected statistic of agreement between two raters on categorical ratings.",
+  "phrases": [
+    "two reviewers agree 90 percent, but is that just luck",
+    "measure whether my AI judge labels like the human expert",
+    "two doctors sort the same X-rays, how consistent are they",
+    "me and my colleague tagged the same 200 mails, one figure for how alike we tagged",
+    "that table where 0.61 to 0.80 is called substantial, for two people coding interviews",
+    "spss prints 0.7 for the pair of us and i don't know if that's good",
+    "two raters agreement minus chance",
+    "two referees call the same fouls, are they any good or just flipping coins"
+  ],
+  "examples": [
+    {
+      "work": "A Coefficient of Agreement for Nominal Scales",
+      "kind": "paper",
+      "year": 1960,
+      "how": "Jacob Cohen's article that introduced the measure."
+    },
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "Includes a ready-made function that calculates it from two lists of labels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods",
+      "url": "https://arxiv.org/html/2412.05579",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Guidelines for developing, translating, and validating a questionnaire in perioperative and pain medicine",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5463570/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cohen's kappa",
+      "url": "https://en.wikipedia.org/wiki/Cohen's_kappa",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

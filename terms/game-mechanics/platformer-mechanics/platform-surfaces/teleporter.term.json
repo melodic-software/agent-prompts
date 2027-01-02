@@ -1,0 +1,50 @@
+{
+  "term": "Teleporter",
+  "aka": [],
+  "meaning": "You step onto a glowing pad or into a booth and are instantly somewhere else on the map, without crossing the space between.",
+  "definition": "Object or spot that instantly moves whoever enters it to another position.",
+  "phrases": [
+    "pad that instantly moves the player to another part of the map",
+    "walking back across my huge level is boring, how to link two places",
+    "glowing floor plates in old shooters that put you in another room",
+    "sick of running across the station each time, i want to pop over there",
+    "spinning plate the engineer builds in team fortress 2 that puts you at the front",
+    "i step on a blue disc, it hums, and i'm in another room",
+    "glowing plate instant travel",
+    "an elevator without the ride, you get in and you're already there"
+  ],
+  "examples": [
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "Marked floor pads send the player to another part of the level."
+    },
+    {
+      "work": "Team Fortress 2",
+      "kind": "game",
+      "year": 2007,
+      "how": "Engineers build an entrance and an exit that carry teammates to the front."
+    },
+    {
+      "work": "Quake III Arena",
+      "kind": "game",
+      "year": 1999,
+      "how": "Some arenas contain gateways that instantly move players elsewhere."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Warp (video games)",
+      "url": "https://en.wikipedia.org/wiki/Warp_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.Wikipedia.com/wiki/Warp_(gaming)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Text color",
+  "aka": ["ink color", "foreground color"],
+  "meaning": "The color of the letters themselves, as opposed to the background behind them.",
+  "definition": "Foreground color of text, usually defined in emphasis levels.",
+  "phrases": [
+    "gray letters on this website are too pale to read",
+    "pure black letters on white feel harsh, what should I use",
+    "Word button with an A and a colored bar underneath",
+    "my essay is suddenly red in word, how do i get black again",
+    "msn messenger, where everyone wrote in pink or blue letters",
+    "i want the words blue but the page should stay white",
+    "change letters not background color",
+    "how do i change the ink in my computer letter, asks grandpa"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "A toolbar button changes the color of the selected letters."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 1.4.3: Contrast (Minimum) - W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "color - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/color",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ANSI escape code",
+      "url": "https://en.wikipedia.org/wiki/ANSI_escape_code",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

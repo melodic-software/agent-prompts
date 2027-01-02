@@ -1,0 +1,37 @@
+{
+  "term": "Script attribution",
+  "aka": ["LoAF script attribution"],
+  "meaning": "When the screen stutters, the browser's report names which code file and function caused the slow picture update and how long it ran, so you know whom to blame.",
+  "definition": "Long animation frame data identifying contributing scripts, with source, function, invoker and duration.",
+  "phrases": [
+    "find out which code made the page freeze for visitors",
+    "name the file and function behind each slow screen update",
+    "is the ad code or my own code stuttering the page",
+    "need proof for the ad vendor that their code causes the stutter",
+    "chrome's slow frame report has a part with source url, function name and duration",
+    "i see the lag and next to it the js file that did it",
+    "which function caused slow frame",
+    "fingerprints at the crime scene, who made my page hang"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Long Animation Frames API - Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/web-platform/long-animation-frames",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Avoid large, complex layouts and layout thrashing",
+      "url": "https://web.dev/articles/avoid-large-complex-layouts-and-layout-thrashing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Long animation frame timing - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Performance_API/Long_animation_frame_timing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

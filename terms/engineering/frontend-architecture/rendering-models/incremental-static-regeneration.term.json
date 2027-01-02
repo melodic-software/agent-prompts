@@ -1,0 +1,44 @@
+{
+  "term": "Incremental static regeneration",
+  "aka": ["ISR"],
+  "meaning": "Ready-made pages are stored and served instantly, and each is quietly remade on its own when it gets old, without building the entire site again.",
+  "definition": "Static site generation that regenerates individual pages after deployment, by interval or on demand.",
+  "phrases": [
+    "changing one product price forces a rebuild of ten thousand pages",
+    "keep prebuilt pages fast but refresh them every few minutes",
+    "prebuilt news page shows old text until someone visits twice",
+    "fifty thousand shop pages, renew only the old ones without a full deploy",
+    "next.js setting where you write revalidate 60 and the finished page renews itself",
+    "i changed a text in the cms and a minute later the finished page swapped by itself",
+    "static pages renewed one by one after expiry",
+    "baker swaps each old loaf for a fresh one instead of rebaking the whole shelf"
+  ],
+  "examples": [
+    {
+      "work": "Next.js",
+      "kind": "software",
+      "year": null,
+      "how": "Made the method known and offers it per page."
+    },
+    {
+      "work": "Nuxt",
+      "kind": "software",
+      "year": null,
+      "how": "Supports it through route rules on suitable hosts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Next.js: Incremental Static Regeneration",
+      "url": "https://nextjs.org/docs/app/guides/incremental-static-regeneration",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vercel: Incremental Static Regeneration",
+      "url": "https://vercel.com/docs/incremental-static-regeneration",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Neutral palette",
+  "aka": ["neutral scale"],
+  "meaning": "The ordered set of grays, from almost white to almost black, that an app uses for its backgrounds, lines and text.",
+  "definition": "Graded scale of grays or tinted grays for backgrounds, borders and text.",
+  "phrases": [
+    "my app uses twenty random grays and looks inconsistent",
+    "which grays do I need for backgrounds, dividers and writing",
+    "the quiet grays behind the one bright button in most apps",
+    "every developer invents his own gray, i need one agreed row of them",
+    "apple's list for iphone apps from systemgray to systemgray6",
+    "the page is nearly white, the lines light gray, the writing almost black",
+    "set of grays for interface",
+    "one paint fan with all the off-whites and grays, but for an app"
+  ],
+  "examples": [
+    {
+      "work": "Radix Colors",
+      "kind": "software",
+      "year": null,
+      "how": "Offers several gray scales with steps for backgrounds, borders and text."
+    },
+    {
+      "work": "Tailwind CSS",
+      "kind": "software",
+      "year": null,
+      "how": "Offers several ranges of grays, from cool to warm."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Composing a color palette - Radix Colors",
+      "url": "https://www.radix-ui.com/colors/docs/palette-composition/composing-a-palette",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dark theme - Material Components for Android",
+      "url": "https://github.com/material-components/material-components-android/blob/master/docs/theming/Dark.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

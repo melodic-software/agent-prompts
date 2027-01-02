@@ -1,0 +1,38 @@
+{
+  "term": "Prototype pollution",
+  "aka": [],
+  "meaning": "Crafted data sent to a JavaScript program changes the shared template behind all its objects, so suddenly every object has a property nobody gave it, such as being administrator.",
+  "definition": "JavaScript vulnerability in which attacker input modifies a shared object prototype, affecting every inheriting object.",
+  "phrases": [
+    "every object in my JavaScript suddenly has an extra property",
+    "merge settings sent by a user without changing all other objects",
+    "request with double underscores and proto made everyone an administrator",
+    "after deep merging a request body all our users count as admin in node",
+    "the lodash update in 2019 because defaultsdeep could change every object",
+    "i make a new empty object in node and it already has isadmin in it",
+    "javascript base object changed by input",
+    "someone dented the cookie cutter and now every cookie has the same dent, in javascript"
+  ],
+  "examples": [
+    {
+      "work": "jQuery",
+      "kind": "software",
+      "year": null,
+      "how": "Its deep copy function once let crafted data change the shared prototype."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prototype pollution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Prototype_pollution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prototype pollution (PortSwigger)",
+      "url": "https://portswigger.net/web-security/prototype-pollution",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

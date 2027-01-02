@@ -1,0 +1,38 @@
+{
+  "term": "Spike testing",
+  "aka": ["spike test"],
+  "meaning": "You send a sudden flood of visitors within seconds, as when a celebrity shares a link, then let it drop again to see whether the site copes and recovers.",
+  "definition": "Load test applying a sudden, extreme surge and drop in load to check survival and recovery.",
+  "phrases": [
+    "site went down the moment our ad ran on television",
+    "test what happens when thousands show up within seconds",
+    "concert tickets go on sale and everybody clicks at once",
+    "our newsletter goes out at nine and at 9:01 the site is dead",
+    "reddit hug of death, how do i practice that",
+    "visitors in my test jump from 10 to 5000 in a second and straight back",
+    "sudden crowd then gone website",
+    "school bell rings and everyone storms the snack bar, can our web shop take that"
+  ],
+  "examples": [
+    {
+      "work": "k6",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation describes this type of test with an example."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spike testing, Grafana k6",
+      "url": "https://grafana.com/docs/k6/latest/testing-guides/test-types/spike-testing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software performance testing",
+      "url": "https://en.wikipedia.org/wiki/Software_performance_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

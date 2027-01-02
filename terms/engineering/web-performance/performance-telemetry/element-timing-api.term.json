@@ -1,0 +1,31 @@
+{
+  "term": "Element Timing API",
+  "aka": ["Element Timing"],
+  "meaning": "I mark one particular picture or piece of text on my page, and the browser tells my script the exact moment visitors first saw it.",
+  "definition": "Browser API reporting when developer-marked images or text blocks are rendered.",
+  "phrases": [
+    "how do I know when my main headline actually showed up on screen",
+    "get the browser to report when one chosen picture became visible",
+    "shop page: measure when the product photo appears for real visitors",
+    "google's number picks the wrong thing, i want the time for my own headline",
+    "finish line camera at the olympics, but for the one banner i choose",
+    "i add a label to my picture tag and the browser gives me milliseconds",
+    "when did this one picture appear",
+    "i ring one particular bird and note when it shows up, in a browser"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Custom metrics - web.dev",
+      "url": "https://web.dev/articles/custom-metrics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PerformanceElementTiming - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/PerformanceElementTiming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Protocol layering",
+  "aka": ["network layering"],
+  "meaning": "The work of moving data is split into stacked levels, each with its own job, so one can be replaced without touching the others.",
+  "definition": "Organization of communication protocols into layers, each using the one below and serving the one above.",
+  "phrases": [
+    "why can the same website work over Wi-Fi and over cable",
+    "each level wraps the message in its own envelope",
+    "split the communication code into stacked parts that don't know each other",
+    "want to swap the radio part of my device without rewriting the whole messaging code",
+    "textbook story with two philosophers, their translators and their secretaries",
+    "my capture tool folds open ethernet, then ip, then tcp, like russian dolls",
+    "each level serves the one above",
+    "letter in envelope in mailbag in truck, nobody needs to know the others' work, but networks"
+  ],
+  "examples": [
+    {
+      "work": "RFC 1122",
+      "kind": "standard",
+      "year": 1989,
+      "how": "Describes the layers of internet hosts."
+    },
+    {
+      "work": "Wireshark",
+      "kind": "software",
+      "year": null,
+      "how": "Shows each captured packet broken down by layer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 793: Transmission Control Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc793.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Communication protocol",
+      "url": "https://en.wikipedia.org/wiki/Communication_protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

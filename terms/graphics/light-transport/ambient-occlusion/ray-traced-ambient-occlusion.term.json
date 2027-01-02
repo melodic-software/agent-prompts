@@ -1,0 +1,44 @@
+{
+  "term": "Ray-traced ambient occlusion",
+  "aka": ["RTAO"],
+  "meaning": "Corners and creases darken softly in a game because the computer sends short test lines from each point to feel for nearby objects, even ones outside the picture.",
+  "definition": "Ambient occlusion computed by tracing short rays from surface points into scene geometry.",
+  "phrases": [
+    "soft dark corners vanish when the object beside them leaves the screen",
+    "darken creases accurately under furniture, also from objects out of view",
+    "which Cyberpunk 2077 setting makes corners darker using the graphics card's rays",
+    "dark edges under the car flicker out when half of it leaves the view, want it proper",
+    "the only ray option in battlefield 2042 at launch, soft dark under everything",
+    "i switch it on and shelves really stand on the floor, also at the screen edge",
+    "accurate corner darkening with rtx card",
+    "reach out from the corner with many short sticks and feel how close the walls are"
+  ],
+  "examples": [
+    {
+      "work": "Hogwarts Legacy",
+      "kind": "game",
+      "year": 2023,
+      "how": "Offers it as a graphics option."
+    },
+    {
+      "work": "Cyberpunk 2077",
+      "kind": "game",
+      "year": 2020,
+      "how": "Uses it as part of its ray-traced lighting."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity HDRP: Ray-Traced Ambient Occlusion",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Ray-Traced-Ambient-Occlusion.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ambient occlusion",
+      "url": "https://en.wikipedia.org/wiki/Ray-traced_ambient_occlusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

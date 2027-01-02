@@ -1,0 +1,44 @@
+{
+  "term": "Quadric error metrics",
+  "aka": ["QEM", "quadric error metrics decimation"],
+  "meaning": "Software thins out a 3D model automatically: it scores how far each possible removal would shift the surface from the original and makes the least harmful ones first.",
+  "definition": "Mesh simplification cost: squared distances from a merged vertex to the original surrounding planes.",
+  "phrases": [
+    "software removes small triangles but keeps the shape almost the same",
+    "reduce a heavy 3D scan automatically without ruining its outline",
+    "how does the program decide which points of a model to remove",
+    "photo scan has ten million faces, cut it to fifty thousand but keep the nose",
+    "how does the decimate slider in blender know where detail is not needed",
+    "i halve the triangle count and flat areas get sparse but edges stay",
+    "collapse edges with smallest error",
+    "sculptor shaving off clay where nobody notices, each cut has a price, cheapest first"
+  ],
+  "examples": [
+    {
+      "work": "Surface Simplification Using Quadric Error Metrics",
+      "kind": "paper",
+      "year": 1997,
+      "how": "Michael Garland and Paul Heckbert introduce the method."
+    },
+    {
+      "work": "MeshLab",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a filter that simplifies models by this error measure."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CGAL: Triangulated Surface Mesh Simplification",
+      "url": "https://doc.cgal.org/latest/Surface_mesh_simplification/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Surface Simplification Using Quadric Error Metrics",
+      "url": "https://www.cs.cmu.edu/~garland/Papers/quadrics.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

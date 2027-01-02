@@ -1,0 +1,38 @@
+{
+  "term": "PerformanceObserver",
+  "aka": ["Performance Observer API"],
+  "meaning": "Your code signs up once and is then called automatically whenever the browser has recorded a new speed measurement, instead of asking again and again.",
+  "definition": "Browser object that calls a callback when performance entries of subscribed types are recorded.",
+  "phrases": [
+    "get called whenever the browser records a new timing entry",
+    "stop checking the list of timings every second",
+    "receive measurements that were taken before my script loaded",
+    "my loop that polls for new measurements wastes time, i want a callback",
+    "google's web-vitals library gets its values pushed to it, which browser object does that",
+    "i hand over a function and it runs by itself whenever a file was timed",
+    "callback for new timing entries",
+    "subscribe to the browser's stopwatch like to a newsletter"
+  ],
+  "examples": [
+    {
+      "work": "web-vitals",
+      "kind": "software",
+      "year": null,
+      "how": "Receives its measurements from the browser through this interface."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Performance Timeline",
+      "url": "https://www.w3.org/TR/performance-timeline/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PerformanceObserver - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/PerformanceObserver",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

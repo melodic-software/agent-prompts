@@ -1,0 +1,44 @@
+{
+  "term": "Customer-supplier development",
+  "aka": ["Customer-supplier"],
+  "meaning": "One team depends on another team's system, and the other team agrees to put its wishes into their plans and not to break what it uses.",
+  "definition": "Context mapping pattern in which the upstream team plans for the downstream team's needs.",
+  "phrases": [
+    "The team we depend on keeps changing things without asking us",
+    "How can our needs get into the other team's planning?",
+    "Reporting team needs new fields from the sales system team every month",
+    "we need a field from the billing team and want a fixed seat in their planning",
+    "at my last job the platform team took our requests into every sprint",
+    "we write a test for what we need, and the other team runs it before releasing",
+    "downstream team gets say in priorities",
+    "the restaurant tells the farmer what it needs next season, and he plants it"
+  ],
+  "examples": [
+    {
+      "work": "Learning Domain-Driven Design",
+      "kind": "book",
+      "year": 2021,
+      "how": "Compares it with other relationships between teams."
+    },
+    {
+      "work": "Domain-Driven Design",
+      "kind": "book",
+      "year": 2003,
+      "how": "Describes it among the relationships between models."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domain-Driven Design Reference",
+      "url": "https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context Mapping (DDD Crew)",
+      "url": "https://github.com/ddd-crew/context-mapping",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

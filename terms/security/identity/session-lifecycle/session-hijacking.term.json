@@ -1,0 +1,44 @@
+{
+  "term": "Session hijacking",
+  "aka": ["Session hijacking attack"],
+  "meaning": "Someone steals the small piece of data that keeps you logged in and takes over your open visit, without needing your password or code.",
+  "definition": "Attack taking over an authenticated session by stealing or guessing its session identifier.",
+  "phrases": [
+    "Hacker got into my account although I use a password and a code",
+    "Protect logged-in users when their browser's stored login data is copied",
+    "A video creator lost a channel after malware copied browser login data",
+    "somebody is in my email, no new login, and my password never changed",
+    "firesheep, click a stranger's facebook in the cafe and you're signed in as them",
+    "pasted a friend's cookie into my browser and i was him, no password asked",
+    "stolen login cookie account takeover",
+    "left my taxi running and someone else drove off in it, but with my facebook"
+  ],
+  "examples": [
+    {
+      "work": "Linus Tech Tips channel hack",
+      "kind": "event",
+      "year": 2023,
+      "how": "Malware stole browser session data and attackers took over the YouTube channels"
+    },
+    {
+      "work": "Firesheep",
+      "kind": "software",
+      "year": null,
+      "how": "Browser add-on that showed the attack on open Wi-Fi"
+    }
+  ],
+  "sources": [
+    {
+      "title": "HTTP cookie",
+      "url": "https://en.wikipedia.org/wiki/HTTP_cookie",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Session hijacking attack",
+      "url": "https://owasp.org/www-community/attacks/Session_hijacking_attack",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

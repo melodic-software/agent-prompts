@@ -1,0 +1,44 @@
+{
+  "term": "TCP/IP model",
+  "aka": ["Internet protocol suite"],
+  "meaning": "The four-level picture of how the internet works: the local link at the bottom, then addressing between networks, then delivery between programs, and the apps on top.",
+  "definition": "Four-layer model of internet protocols: link, internet, transport and application.",
+  "phrases": [
+    "simple picture of the levels the internet is built from",
+    "which level does my network problem belong to, cable, address or app",
+    "networking class shows four levels instead of seven",
+    "explain to the new trainee how the internet is built, short version without seven floors",
+    "cisco netacad lesson compares two charts, i need the shorter one",
+    "picture with link, internet, transport and application stacked up",
+    "rfc 1122 four layers",
+    "house with four floors: cable cellar, post office, delivery desk, apps upstairs"
+  ],
+  "examples": [
+    {
+      "work": "TCP/IP Illustrated, Volume 1",
+      "kind": "book",
+      "year": 1994,
+      "how": "Explains the Internet's protocols layer by layer."
+    },
+    {
+      "work": "RFC 1122",
+      "kind": "standard",
+      "year": 1989,
+      "how": "Describes the layers that Internet hosts must implement."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 1122: Requirements for Internet Hosts",
+      "url": "https://www.rfc-editor.org/rfc/rfc1122.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Internet protocol suite",
+      "url": "https://en.wikipedia.org/wiki/Internet_protocol_suite",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

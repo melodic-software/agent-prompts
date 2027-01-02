@@ -1,0 +1,38 @@
+{
+  "term": "Target pseudo-class",
+  "aka": [":target"],
+  "meaning": "You click a footnote number or a link to a section, the page jumps there, and exactly that spot lights up so you can find it.",
+  "definition": "Pseudo-class matching the element identified by the URL fragment.",
+  "phrases": [
+    "footnote lights up after I click its number",
+    "highlight the section that a link jumps to",
+    "Wikipedia jumps to the source and colors it",
+    "readers jump into the middle of my page and don't know which paragraph was meant",
+    "wikipedia, press the little arrow at a source and its number up in the text gets colored",
+    "the page hopped down and the right line was yellow",
+    "css highlight anchor after jump",
+    "someone opens the thick book at the right page and has already marked the line for me"
+  ],
+  "examples": [
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Highlights the footnote after a click on its number."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Selectors Level 4",
+      "url": "https://www.w3.org/TR/selectors-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": ":target, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/:target",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

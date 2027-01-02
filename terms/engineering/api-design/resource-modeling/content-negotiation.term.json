@@ -1,0 +1,50 @@
+{
+  "term": "Content negotiation",
+  "aka": ["HTTP content negotiation", "conneg"],
+  "meaning": "The same web address gives different visitors different forms of the same thing, such as another language or picture type, depending on what their program says it can handle.",
+  "definition": "HTTP mechanism for selecting, at one URI, the representation best matching client preferences, such as language or encoding.",
+  "phrases": [
+    "same link shows German to me and English to my friend",
+    "send newer picture types only to browsers that can open them",
+    "one address that returns either JSON or XML, whichever the caller prefers",
+    "i want one address for our page that gives french people french and others english",
+    "the same doi.org link gives me the article page or citation data, depending on what i ask for",
+    "i changed the accept line in my request and got xml instead of a web page",
+    "same link, different format per visitor",
+    "the guest says which languages he reads, and the web server hands over the fitting leaflet"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9110: HTTP Semantics",
+      "kind": "standard",
+      "year": 2022,
+      "how": "Defines the request headers and the kinds of negotiation."
+    },
+    {
+      "work": "Apache HTTP Server",
+      "kind": "software",
+      "year": null,
+      "how": "Can choose between stored language and format variants of a page."
+    },
+    {
+      "work": "GitHub REST API",
+      "kind": "software",
+      "year": null,
+      "how": "Returns different forms of content depending on the requested media type."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Content negotiation - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Content_negotiation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Content negotiation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Content_negotiation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

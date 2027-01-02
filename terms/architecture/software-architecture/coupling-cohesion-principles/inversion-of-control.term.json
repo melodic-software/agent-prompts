@@ -1,0 +1,50 @@
+{
+  "term": "Inversion of control",
+  "aka": ["IoC", "Hollywood principle"],
+  "meaning": "You do not write the main flow; you hand over small pieces of code, and the ready-made program decides when to run them.",
+  "definition": "Design principle: a framework owns the control flow and calls custom code, not the reverse.",
+  "phrases": [
+    "my code never calls anything, the engine calls my update function",
+    "who decides when my function runs if I never call it",
+    "I only fill in some functions and the rest runs itself",
+    "where is the main loop, i only see my functions and never who starts them",
+    "wordpress hooks, i hand in a function and it gets run when a post is saved",
+    "i wrote a function for the button click and something else fires it",
+    "framework runs my code when needed",
+    "actor told do not ring us, we will ring you, but in programming"
+  ],
+  "examples": [
+    {
+      "work": "Design Patterns",
+      "kind": "book",
+      "year": 1994,
+      "how": "Describes how frameworks call the code that you write."
+    },
+    {
+      "work": "Spring Framework",
+      "kind": "software",
+      "year": null,
+      "how": "Its container creates and connects the objects of an application."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "The engine calls functions such as Start and Update in your scripts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Inversion of control - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Inversion_of_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "InversionOfControl - Martin Fowler",
+      "url": "https://martinfowler.com/bliki/InversionOfControl.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "GC safepoint",
+  "aka": [],
+  "meaning": "A spot in running code where work can halt with all links to data known, so memory cleanup can safely begin.",
+  "definition": "Code point where all references are known, so a thread can be stopped for garbage collection.",
+  "phrases": [
+    "threads have to reach a certain spot before the Java cleanup can start",
+    "all threads freeze although the cleanup itself is short",
+    "where in compiled code can the runtime stop a thread without losing pointers",
+    "writing a virtual machine, where may i halt threads so that all links are known",
+    "like trains that can only be held at stations, but for java threads",
+    "my java profiler only ever shows certain lines, as if threads stop just there",
+    "allowed stopping places for threads",
+    "bus driver: where may a running program be halted so that no passenger gets lost"
+  ],
+  "examples": [
+    {
+      "work": "Go",
+      "kind": "software",
+      "year": null,
+      "how": "The runtime stops goroutines at points where their pointers are known."
+    },
+    {
+      "work": "Java HotSpot VM",
+      "kind": "software",
+      "year": null,
+      "how": "Stops threads at such points for collections and other internal work."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HotSpot Glossary of Terms",
+      "url": "https://openjdk.org/groups/hotspot/docs/HotSpotGlossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLVM Language Reference Manual",
+      "url": "https://llvm.org/docs/LangRef.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JVM Anatomy Quark #22: Safepoint Polls",
+      "url": "https://shipilev.net/jvm/anatomy-quarks/22-safepoint-polls/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

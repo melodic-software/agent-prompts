@@ -1,0 +1,38 @@
+{
+  "term": "Camera calibration",
+  "aka": [],
+  "meaning": "Photographing a checkerboard from several angles to work out exactly how a lens bends the picture and how it turns real space into an image.",
+  "definition": "Estimation of camera intrinsics and lens distortion, often extrinsics too, so software reproduces its view.",
+  "phrases": [
+    "why do filmmakers hold a checkerboard in front of the lens",
+    "straight walls look curved in my footage and I need exact lens values",
+    "my robot misjudges distances from its video picture",
+    "my phone app measures tables wrong because the lens bends straight lines",
+    "the opencv tutorial with the black and white chess pattern printed on paper",
+    "i tilt a chessboard, take twenty pictures of it, and get a table of numbers",
+    "find lens distortion with chess pattern",
+    "eye test for a camera so it knows how crooked it sees"
+  ],
+  "examples": [
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "This vision library has ready-made functions that use pictures of a checkerboard."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Camera Calibration, OpenCV documentation",
+      "url": "https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Camera resectioning",
+      "url": "https://en.wikipedia.org/wiki/Camera_resectioning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

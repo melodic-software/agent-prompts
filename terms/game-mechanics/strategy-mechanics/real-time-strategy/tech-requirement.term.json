@@ -1,0 +1,50 @@
+{
+  "term": "Tech requirement",
+  "aka": ["technology prerequisite"],
+  "meaning": "A button for a unit or building stays gray until I have put up another particular building first.",
+  "definition": "Prerequisite building or technology that locks a unit, building or upgrade until owned.",
+  "phrases": [
+    "why is this unit grayed out until I build something else",
+    "lock strong units behind a certain building",
+    "StarCraft cannot build the factory before the barracks",
+    "i have the money but the game won't let me train knights, what house is missing",
+    "red alert 2, apocalypse tank only after the battle lab stands",
+    "button is dark and the hint says needs stable",
+    "building must exist before unit unlocks",
+    "no oven, no cake, i need the right house before i get the right soldier"
+  ],
+  "examples": [
+    {
+      "work": "StarCraft II",
+      "kind": "game",
+      "year": 2010,
+      "how": "Advanced units and buildings need certain earlier buildings."
+    },
+    {
+      "work": "Age of Empires II",
+      "kind": "game",
+      "year": 1999,
+      "how": "Some buildings become available only after others stand."
+    },
+    {
+      "work": "StarCraft",
+      "kind": "game",
+      "year": 1998,
+      "how": "Each race unlocks units by putting up certain buildings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Definition of Technology",
+      "url": "https://trac.wildfiregames.com/wiki/XML.Tech.Design",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Create a Solid Technology Tree for Strategy Games",
+      "url": "https://gamedevacademy.org/technology-tree-unity-tutorial/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

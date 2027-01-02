@@ -1,0 +1,31 @@
+{
+  "term": "LDAP injection",
+  "aka": [],
+  "meaning": "Typing symbols like a star or brackets into a staff search or login box changes the lookup in the company's directory of people, revealing everyone or skipping the password.",
+  "definition": "Injection attack that alters an LDAP query through unescaped filter characters in user input.",
+  "phrases": [
+    "typing a star in the staff search box lists every employee",
+    "stop special characters from changing our company directory lookup",
+    "got into the company login with brackets and a star as username",
+    "staff login asks active directory and brackets in the name let someone in",
+    "hack the box puzzle where an asterisk at login revealed company accounts piece by piece",
+    "i typed *)(uid=* as my name and was logged in as the first person",
+    "special characters trick company people directory",
+    "at reception i asked for mister star and got the whole phone list"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LDAP injection (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/LDAP_injection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LDAP Injection (OWASP)",
+      "url": "https://owasp.org/www-community/attacks/LDAP_Injection",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

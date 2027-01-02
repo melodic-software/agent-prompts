@@ -1,0 +1,38 @@
+{
+  "term": "Gate hysteresis",
+  "aka": ["noise gate hysteresis", "hysteresis"],
+  "meaning": "An automatic mute that cuts background noise chatters on and off; the cure is to let it open at one volume and close only at a clearly lower one.",
+  "definition": "Difference between a noise gate's opening threshold and its lower closing threshold, preventing chatter.",
+  "phrases": [
+    "automatic mute flutters on and off while a note dies away",
+    "stop the noise remover from stuttering at the ends of words",
+    "different volume for opening and closing my guitar's silence pedal",
+    "my tom microphone opens and shuts ten times while the drum rings out",
+    "obs mute filter has two numbers, one to open and a lower one to close, why",
+    "the end of my guitar note goes brrrt like a machine gun",
+    "separate open and close levels",
+    "heating engineer, my thermostat goes on at 19 and off at 21, does a microphone mute do that"
+  ],
+  "examples": [
+    {
+      "work": "Logic Pro",
+      "kind": "software",
+      "year": null,
+      "how": "Its noise gate has a control for the gap between opening and closing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Noise gate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Noise_gate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

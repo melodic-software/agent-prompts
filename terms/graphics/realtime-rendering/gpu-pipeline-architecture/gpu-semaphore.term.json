@@ -1,0 +1,38 @@
+{
+  "term": "GPU semaphore",
+  "aka": ["semaphore"],
+  "meaning": "A signal that makes one line of work on the graphics chip wait for another, such as showing a picture only after it is drawn, without involving the processor.",
+  "definition": "Synchronization object that orders GPU queue work: one submission signals it and another waits.",
+  "phrases": [
+    "make the screen wait until the picture is completely drawn",
+    "one job queue on the graphics card must wait for another",
+    "half-finished pictures appear because showing starts before drawing ends",
+    "the window shows my picture before it is completely painted, the card itself should wait",
+    "image available and render finished, the two signals in the vulkan triangle tutorial",
+    "i give it to one submit to switch on and to the next one to wait for",
+    "signal between gpu queues, no cpu",
+    "railway person: a signal between two tracks that the trains obey without calling the station master"
+  ],
+  "examples": [
+    {
+      "work": "Vulkan",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Uses semaphores to order queue work and presentation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vulkan Specification: Synchronization and Cache Control",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/synchronization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Yet another blog explaining Vulkan synchronization",
+      "url": "https://themaister.net/blog/2019/08/14/yet-another-blog-explaining-vulkan-synchronization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

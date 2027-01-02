@@ -1,0 +1,44 @@
+{
+  "term": "ReSTIR GI",
+  "aka": [],
+  "meaning": "Light that has bounced off walls looks clean in a game with one followed path per pixel, because pixels share their best bounce points with neighbors and past frames.",
+  "definition": "ReSTIR applied to indirect lighting, reusing path vertices among pixels and frames.",
+  "phrases": [
+    "bounced light in my room is full of speckles at one ray per pixel",
+    "share good bounce points between pixels to light a room from one window",
+    "reuse for indirect light what already works for thousands of lamps",
+    "sun hits one patch of floor and the rest of the room is crawling speckles",
+    "light spilling through a portal onto the far walls in the ray traced portal, without grain",
+    "the ceiling gets a soft tint from the carpet and it hardly flickers, one ray each",
+    "share bounced light finds between pixels",
+    "neighbors tip each other off which wall throws the most glow into their corner"
+  ],
+  "examples": [
+    {
+      "work": "Portal with RTX",
+      "kind": "game",
+      "year": 2022,
+      "how": "Uses it for the light that bounces through the test chambers."
+    },
+    {
+      "work": "ReSTIR GI: Path Resampling for Real-Time Path Tracing",
+      "kind": "paper",
+      "year": 2021,
+      "how": "Introduced the method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ReSTIR",
+      "url": "https://en.wikipedia.org/wiki/ReSTIR",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RTXDI",
+      "url": "https://github.com/NVIDIA-RTX/RTXDI",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Inline validation",
+  "aka": ["Inline form validation", "Real-time inline validation"],
+  "meaning": "While I am still filling in the form, each box tells me at once whether my answer is okay, with a green tick or a warning.",
+  "definition": "Validation that displays each field's result beside it during form completion, before submission.",
+  "phrases": [
+    "green tick appears beside each box as I go through the form",
+    "want to tell people about mistakes before they reach the send button",
+    "choosing a username and it says already taken while I am still there",
+    "folks fix ten mistakes at the end, i'd rather let them know on the way",
+    "github tells me the repository name is available while i fill in the page",
+    "a little check mark pops up next to my name, then next to my email",
+    "check each box while filling in",
+    "driving instructor says good or wrong after every turn and not at the end, for forms"
+  ],
+  "examples": [
+    {
+      "work": "Web Form Design: Filling in the Blanks",
+      "kind": "book",
+      "year": 2008,
+      "how": "Has a chapter on giving feedback during form filling."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Inline Validation in Web Forms",
+      "url": "https://alistapart.com/article/inline-validation-in-web-forms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Usability Testing of Inline Form Validation (Baymard Institute)",
+      "url": "https://baymard.com/blog/inline-form-validation",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "10 Design Guidelines for Reporting Errors in Forms",
+      "url": "https://www.nngroup.com/articles/errors-forms-design-guidelines/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Canonical equivalence",
+  "aka": [],
+  "meaning": "Two strings look identical, such as é typed as one character or as e plus an accent, and the standard says to treat them as the same.",
+  "definition": "Unicode equivalence between code point sequences representing the same abstract character, with identical appearance and behavior.",
+  "phrases": [
+    "two identical looking words with accents do not match in my code",
+    "make é saved in two different ways count as the same letter",
+    "accented file name is not found after copying from a Mac",
+    "our database has the same surname twice and nobody can see a difference",
+    "git calls my file with the umlaut both new and deleted though i changed nothing",
+    "i search the page for café and get nothing although i see it right there",
+    "same looking letters, different codes inside",
+    "two twins in the same clothes, and the computer insists they are strangers"
+  ],
+  "examples": [
+    {
+      "work": "The Unicode Standard",
+      "kind": "standard",
+      "year": 1991,
+      "how": "Defines which character sequences count as the same text"
+    },
+    {
+      "work": "Swift",
+      "kind": "software",
+      "year": null,
+      "how": "Compares strings by this rule, not by their stored codes"
+    }
+  ],
+  "sources": [
+    {
+      "title": "UAX #15: Unicode Normalization Forms",
+      "url": "https://www.unicode.org/reports/tr15/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unicode equivalence",
+      "url": "https://en.wikipedia.org/wiki/Unicode_equivalence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

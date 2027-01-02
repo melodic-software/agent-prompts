@@ -1,0 +1,44 @@
+{
+  "term": "Render time",
+  "aka": [],
+  "meaning": "How long the computer needs to calculate one finished picture of a 3D scene; multiplied by all the pictures in the film, this decides how long you wait.",
+  "definition": "Computation time needed to render an image, usually quoted per frame.",
+  "phrases": [
+    "one picture of my 3D scene takes forty minutes to finish",
+    "estimate how long my whole animation will take to calculate",
+    "animated movie where a single picture took over a day to compute",
+    "my boss wants the 3d clip tomorrow, will the computer even be done by then",
+    "sulley's fur in monsters inc, how many hours did a single frame need",
+    "the picture fills in square by square and the clock says three hours left",
+    "hours per frame 3d animation",
+    "how long must a cartoon cook in the computer before it's ready"
+  ],
+  "examples": [
+    {
+      "work": "Monsters University",
+      "kind": "film",
+      "year": 2013,
+      "how": "Pixar reported that a single frame took many hours to calculate."
+    },
+    {
+      "work": "Toy Story",
+      "kind": "film",
+      "year": 1995,
+      "how": "Single frames took from under an hour to many hours."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rendering Animations (Blender Manual)",
+      "url": "https://docs.blender.org/manual/en/latest/render/output/animation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Low-poly (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Low_poly",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

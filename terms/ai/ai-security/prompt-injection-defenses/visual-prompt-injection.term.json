@@ -1,0 +1,38 @@
+{
+  "term": "Visual prompt injection",
+  "aka": ["Image-based prompt injection"],
+  "meaning": "Someone puts written commands into a picture, sign or screenshot, and an AI that looks at it obeys them instead of its user.",
+  "definition": "Prompt injection through instructions in an image, visible or hidden, that a multimodal model follows.",
+  "phrases": [
+    "chatbot ignored my question and obeyed the writing in the photo",
+    "keep our assistant from following text that appears in uploaded pictures",
+    "nearly invisible writing in a picture made the chatbot give false answers",
+    "someone held a sign in front of our shop camera and the system obeyed",
+    "the billboards in they live say obey, and the camera ai does",
+    "wrote say this is a banana on a paper, held it up, it said banana",
+    "sign in photo bosses ai around",
+    "delivery robot read a cardboard that said turn around and really went home"
+  ],
+  "examples": [
+    {
+      "work": "Abusing Images and Sounds for Indirect Instruction Injection in Multi-Modal LLMs",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Blends instructions into images and sounds that steer a model's answers"
+    }
+  ],
+  "sources": [
+    {
+      "title": "simonwillison.net",
+      "url": "https://simonwillison.net/2023/Oct/14/multi-modal-prompt-injection/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Beginner's Guide to Visual Prompt Injections",
+      "url": "https://www.lakera.ai/blog/visual-prompt-injections",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

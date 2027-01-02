@@ -1,0 +1,44 @@
+{
+  "term": "Learning-rate schedule",
+  "aka": ["LR schedule", "learning rate scheduler"],
+  "meaning": "A plan that sets how big the learning steps of an AI are at each moment of its training, for example large early on and tiny at the end.",
+  "definition": "Function that sets the learning rate at each step of training.",
+  "phrases": [
+    "should my AI take smaller learning steps toward the end",
+    "training improves fast, then bounces around and never settles",
+    "plan for how step size changes over a training run",
+    "one fixed rate is too slow at the start or too shaky at the finish",
+    "original transformer paper raises the rate for 4000 steps, then lowers it, what plan",
+    "the rate in my log changes by itself, up first and then down down down",
+    "learning rate over time plan",
+    "sanding wood, coarse paper first, then finer and finer, when do i switch"
+  ],
+  "examples": [
+    {
+      "work": "Attention Is All You Need",
+      "kind": "paper",
+      "year": 2017,
+      "how": "The learning rate rises first, then falls as training continues."
+    },
+    {
+      "work": "PyTorch",
+      "kind": "software",
+      "year": null,
+      "how": "Ready-made schedulers change the learning rate during training."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Learning Rate Scheduling - Dive into Deep Learning",
+      "url": "https://d2l.ai/chapter_optimization/lr-scheduler.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learning rate - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Learning_rate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

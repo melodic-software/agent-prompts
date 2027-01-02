@@ -1,0 +1,50 @@
+{
+  "term": "Likert scale",
+  "aka": [],
+  "meaning": "A survey lists statements and you mark how much you agree with each, from strongly disagree to strongly agree, usually in five or seven steps.",
+  "definition": "Attitude scale that combines ratings of agreement with several statements into one score.",
+  "phrases": [
+    "survey with five circles from strongly disagree to strongly agree",
+    "measure how strongly people feel about something instead of yes or no",
+    "course feedback form at university with statements to agree with",
+    "yes or no is too crude, i want to see how much staff agree with each sentence",
+    "the 16personalities test, i enjoy parties, bubbles from agree to disagree",
+    "row of five bubbles, totally true for me on one end, not at all on the other",
+    "agree disagree statements, five steps",
+    "a volume knob for opinions under each sentence, from no way to oh yes"
+  ],
+  "examples": [
+    {
+      "work": "SUS: A 'Quick and Dirty' Usability Scale",
+      "kind": "paper",
+      "year": 1996,
+      "how": "Ten statements about a system are rated from strong disagreement to agreement."
+    },
+    {
+      "work": "A Technique for the Measurement of Attitudes",
+      "kind": "paper",
+      "year": 1932,
+      "how": "Rensis Likert introduces this way of measuring attitudes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "projekter.aau.dk",
+      "url": "https://projekter.aau.dk/projekter/files/307231164/P10_Thesis_1_.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/html/2504.17331v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Likert scale - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Likert_scale",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

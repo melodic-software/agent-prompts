@@ -1,0 +1,50 @@
+{
+  "term": "Circuit breaker",
+  "aka": ["Circuit breaker pattern"],
+  "meaning": "After several failed calls to another service, the program stops calling it for a while and fails at once, then tries a single call to see if it has recovered.",
+  "definition": "Stability pattern that stops calls to a failing dependency for a time after failures cross a threshold.",
+  "phrases": [
+    "stop calling a broken service for a while instead of waiting every time",
+    "app hangs because it keeps asking a partner service that is down",
+    "like the fuse box at home, but for calls between programs",
+    "the payment partner is down and all our pages wait thirty seconds for nothing",
+    "resilience4j has the states open, closed and half open",
+    "after five errors it says unavailable immediately, and a minute later it tries once more",
+    "pause calls after repeated errors",
+    "my friend never picks up, so i stop phoning for an hour and then try once"
+  ],
+  "examples": [
+    {
+      "work": "Release It!",
+      "kind": "book",
+      "year": 2007,
+      "how": "Michael Nygard's book that made it popular in software."
+    },
+    {
+      "work": "Hystrix",
+      "kind": "software",
+      "year": null,
+      "how": "Netflix library that cut off calls to failing dependencies."
+    },
+    {
+      "work": "Resilience4j",
+      "kind": "software",
+      "year": null,
+      "how": "Java library that offers it as a ready-made module."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Circuit Breaker pattern (Azure Architecture Center)",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Circuit breaker (Martin Fowler)",
+      "url": "https://martinfowler.com/bliki/CircuitBreaker.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Zero configuration",
+  "aka": ["zero-config"],
+  "meaning": "I install the tool and it simply works. I do not have to write a settings file or answer questions before the first use.",
+  "definition": "Property of tools that work without configuration files, relying on detection and sensible defaults.",
+  "phrases": [
+    "build tool that works without writing a settings file first",
+    "I spend hours on setup files before writing any real code",
+    "tool figures out my project by itself and just runs",
+    "i just want to bundle my page, not read forty pages about options first",
+    "parcel says just point it at your html file and it builds",
+    "i installed it, started it, and it already worked, no questions asked",
+    "works right away, no settings file",
+    "a lamp i plug in and it shines, why aren't programming tools like that"
+  ],
+  "examples": [
+    {
+      "work": "Parcel",
+      "kind": "software",
+      "year": null,
+      "how": "Bundles a web project without requiring a configuration file."
+    },
+    {
+      "work": "Prettier",
+      "kind": "software",
+      "year": null,
+      "how": "Formats code without any settings file."
+    },
+    {
+      "work": "Vercel",
+      "kind": "website",
+      "year": null,
+      "how": "Detects many web frameworks and chooses build settings for them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Parcel",
+      "url": "https://parceljs.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "github.com",
+      "url": "https://github.com/CarlosEduJs/upone",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "RK4",
+  "aka": ["fourth-order Runge-Kutta", "classical Runge-Kutta method"],
+  "meaning": "A careful way to work out the next position of something moving: look at the change at four moments within each time step and average them.",
+  "definition": "Fourth-order numerical integration method that advances one time step by a weighted average of four slopes.",
+  "phrases": [
+    "simulated planet slowly spirals away from its orbit",
+    "more exact way to step motion forward than one simple guess",
+    "average four slopes in each time step",
+    "my satellite drifts off after a few laps, tiny ticks are too slow, need better guesses",
+    "the numerical methods class recipe with k1, k2, k3 and k4",
+    "peek at the start, twice in the middle, once at the end, then take the mix",
+    "four samples weighted mix per tick",
+    "two german names and a four, for moving planets on a computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Runge-Kutta methods (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/RK4",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Integration Basics (Gaffer On Games)",
+      "url": "https://gafferongames.com/post/integration_basics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

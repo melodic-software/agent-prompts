@@ -1,0 +1,37 @@
+{
+  "term": "Additive blending",
+  "aka": ["additive blend mode", "linear dodge"],
+  "meaning": "Glowing things such as fire, sparks and lasers get brighter where they overlap, up to white, and the black parts of their pictures vanish.",
+  "definition": "Blend mode that adds source color to destination color, so results only brighten.",
+  "phrases": [
+    "overlapping sparks get brighter and turn white in the middle",
+    "make the black background of my fire picture disappear without a mask",
+    "laser beams in a space shooter glow brighter where they cross",
+    "my magic spell looks like dull paint instead of real light",
+    "the neon shapes in geometry wars turn white where lots of them meet",
+    "where two colored spotlights meet on my screen it gets lighter",
+    "glow overlap brighten black invisible",
+    "mixing red and green paint gives brown, but i want yellow like with lamps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blend modes (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Blend_modes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Toon Water Shader",
+      "url": "https://roystan.net/articles/toon-water/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color math - SNESdev Wiki",
+      "url": "https://snes.nesdev.org/wiki/Color_math",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

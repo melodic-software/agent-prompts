@@ -1,0 +1,31 @@
+{
+  "term": "Idle session timeout",
+  "aka": ["Idle timeout", "Inactivity timeout"],
+  "meaning": "You leave a website open without touching it, and after some minutes of doing nothing it logs you out; any click would have restarted the countdown.",
+  "definition": "Session timeout ending a session after a period without activity; each request resets it.",
+  "phrases": [
+    "Bank website logged me out while I was making coffee",
+    "Log people out automatically after fifteen minutes without any activity",
+    "Warning box asks whether I'm still there before signing me out",
+    "nurses walk away from the shared computer and leave patient files open, sign them off",
+    "like my phone's screen lock, but a website that closes when i stop touching it",
+    "clicking around resets the countdown, sitting still gets me kicked off the page",
+    "auto logout when nobody touches anything",
+    "the website fell asleep because i stopped playing with it and then it forgot me"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "NIST SP 800-63B",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Session Management Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

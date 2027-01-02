@@ -1,0 +1,44 @@
+{
+  "term": "Skipped test",
+  "aka": ["Ignored test", "Disabled test"],
+  "meaning": "An automatic check that is still in the code but has been switched off, so it does not run and reports neither success nor failure.",
+  "definition": "Test kept in the suite but marked so the test runner does not execute it.",
+  "phrases": [
+    "turn off one failing check for now without deleting it",
+    "report says 120 passed and 3 not run, what are those",
+    "someone silenced a broken check and everyone forgot it",
+    "partner's server is down this week, switch that one test off and on again",
+    "jest trick, write xit instead of it and the test sits out",
+    "yellow dot beside the test instead of green or red, it never ran",
+    "test turned off not run",
+    "still in the squad but on the bench, a test like that"
+  ],
+  "examples": [
+    {
+      "work": "JUnit",
+      "kind": "software",
+      "year": null,
+      "how": "Lets developers mark a test so that it does not run."
+    },
+    {
+      "work": "pytest",
+      "kind": "software",
+      "year": null,
+      "how": "Lists tests that were not run separately in its summary."
+    }
+  ],
+  "sources": [
+    {
+      "title": "pytest: How to use skip and xfail",
+      "url": "https://docs.pytest.org/en/stable/how-to/skipping.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JUnit 4: Ignoring tests",
+      "url": "https://github.com/junit-team/junit4/wiki/Ignoring-tests",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

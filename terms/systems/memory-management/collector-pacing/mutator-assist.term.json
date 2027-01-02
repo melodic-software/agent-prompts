@@ -1,0 +1,38 @@
+{
+  "term": "Mutator assist",
+  "aka": ["GC assist", "allocation assist"],
+  "meaning": "While cleanup runs in the background, any part of the program that requests lots of new memory must first do a share of the cleaning itself, so cleanup keeps up.",
+  "definition": "Marking work a thread must perform, proportional to its allocation, during concurrent garbage collection.",
+  "phrases": [
+    "threads that create lots of objects are made to help clean up",
+    "want background memory cleanup to finish before memory runs out",
+    "my Go service responds slower during cleanup although it never fully stops",
+    "threads that create objects like crazy should pay for it by helping the cleaner",
+    "go trace shows my request handler doing marking work in the middle of a request",
+    "i only create objects, yet my function suddenly spends its time cleaning up",
+    "allocating threads must help collector",
+    "whoever dirties many plates at the party has to wash some before getting another"
+  ],
+  "examples": [
+    {
+      "work": "Go",
+      "kind": "software",
+      "year": null,
+      "how": "Goroutines that allocate during a collection are charged with marking work."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Go runtime source: mgcpacer.go",
+      "url": "https://go.dev/src/runtime/mgcpacer.go",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GC Pacer Redesign (Go design document)",
+      "url": "https://go.googlesource.com/proposal/+/master/design/44167-gc-pacer-redesign.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

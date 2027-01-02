@@ -1,0 +1,38 @@
+{
+  "term": "Memory retrieval",
+  "aka": [],
+  "meaning": "From everything the assistant has saved about earlier talks and work, it picks out the few pieces that matter for the question right now.",
+  "definition": "Agent memory operation that selects relevant stored memories and loads them into context.",
+  "phrases": [
+    "AI saved my notes but never brings up the right one",
+    "find the saved note that fits by meaning, not by the same words",
+    "assistant recalled a fact about my dog when I asked about travel",
+    "it has stored a thousand things about us but pulls out the wrong one",
+    "chatgpt brought up my knee injury when i asked for a workout plan",
+    "i only asked about dinner and it dug out that i'm allergic to nuts",
+    "find right saved note for question",
+    "librarian fetches the three right cards from a huge box of ai notes"
+  ],
+  "examples": [
+    {
+      "work": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Characters recall memories by how recent, important and relevant they are."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "url": "https://arxiv.org/html/2304.03442",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context engineering for agents (LangChain)",
+      "url": "https://blog.langchain.com/context-engineering-for-agents/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

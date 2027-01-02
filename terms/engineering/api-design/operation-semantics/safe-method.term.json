@@ -1,0 +1,38 @@
+{
+  "term": "Safe method",
+  "aka": ["Safe HTTP method"],
+  "meaning": "A kind of web request that only looks something up and is not meant to change anything, so browsers and search engines may send it freely.",
+  "definition": "HTTP method with read-only semantics, such as GET or HEAD; the client requests no state change.",
+  "phrases": [
+    "a search engine visited our links and deleted records",
+    "which web requests may be sent without changing any data",
+    "links preloaded by the browser should not trigger purchases",
+    "may i put the delete action behind a normal link or is that dangerous",
+    "outlook scans the links in my mail and the sign-up is confirmed without a click",
+    "typing an address and pressing enter should only show me something, never order anything",
+    "get and head, look only",
+    "museum guard: looking is always fine, touching is not, which web calls only look"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9110: HTTP Semantics",
+      "kind": "standard",
+      "year": 2022,
+      "how": "Defines GET, HEAD, OPTIONS and TRACE as safe."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9110: HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDN Glossary: Safe (HTTP Methods)",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Safe/HTTP",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

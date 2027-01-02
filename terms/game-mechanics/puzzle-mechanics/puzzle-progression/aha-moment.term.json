@@ -1,0 +1,56 @@
+{
+  "term": "Aha moment",
+  "aka": ["Eureka moment", "Eureka effect"],
+  "meaning": "After being stuck for a while, the answer suddenly clicks, all at once, and it feels obvious and wonderful.",
+  "definition": "Sudden insight into a previously incomprehensible problem, typically felt as pleasure and certainty.",
+  "phrases": [
+    "that feeling when the solution suddenly clicks",
+    "make my puzzles feel clever when players finally get it",
+    "stuck for an hour in Portal, then suddenly saw the answer",
+    "players solve my riddles but shrug, i want them to shout with joy",
+    "baba is you, when i saw that the rules themselves can be pushed",
+    "i stared at it forever and then bam, of course, it was so simple",
+    "sudden insight after being stuck",
+    "like archimedes jumping out of the bath because he finally got it"
+  ],
+  "examples": [
+    {
+      "work": "Baba Is You",
+      "kind": "game",
+      "year": 2019,
+      "how": "Levels look impossible until the player rethinks what a rule can do."
+    },
+    {
+      "work": "The Witness",
+      "kind": "game",
+      "year": 2016,
+      "how": "Players work out the meaning of panel symbols without any text."
+    },
+    {
+      "work": "Portal",
+      "kind": "game",
+      "year": 2007,
+      "how": "Players suddenly see how a fall can become a long jump."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eureka effect",
+      "url": "https://en.wikipedia.org/wiki/Eureka_effect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Chemistry of Game Design (Game Developer)",
+      "url": "https://www.gamedeveloper.com/design/the-chemistry-of-game-design",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dev.to",
+      "url": "https://dev.to/nickkeepkind/the-design-of-trust-or-how-a-game-designer-manipulates--mnp",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Hanging punctuation",
+  "aka": [],
+  "meaning": "Quote marks, hyphens and periods stick out slightly past the edge of the column, so the letters themselves line up straight.",
+  "definition": "Placement of punctuation outside the text block so the letters form a straight edge.",
+  "phrases": [
+    "opening quote makes the first line look pushed in",
+    "get a clean left edge when a line starts with a quote mark",
+    "pull quote on a poster where the quote marks sit outside the text",
+    "customer quote on my homepage looks crooked because its first mark shoves the words over",
+    "safari can do it in css: speech mark sits outside the paragraph",
+    "the quote mark floats in the margin and the first letters line up below each other",
+    "quote marks outside text block",
+    "commas and quotes should wait outside the door while the words sit inside"
+  ],
+  "examples": [
+    {
+      "work": "Gutenberg Bible",
+      "kind": "book",
+      "year": 1455,
+      "how": "Hyphens at line ends stand outside the columns."
+    },
+    {
+      "work": "Adobe InDesign",
+      "kind": "software",
+      "year": null,
+      "how": "Its optical margin option moves punctuation beyond the text edge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Text Module Level 3",
+      "url": "https://www.w3.org/TR/css-text-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hanging punctuation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hanging_punctuation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "hanging-punctuation - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/hanging-punctuation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

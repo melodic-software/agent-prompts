@@ -1,0 +1,38 @@
+{
+  "term": "Channel packing",
+  "aka": [],
+  "meaning": "Hiding several black-and-white pictures in the red, green and blue of a single image, to save memory; opened normally, it shows strange colors.",
+  "definition": "Texturing practice storing unrelated grayscale maps or values in separate channels of one image or vertex color.",
+  "phrases": [
+    "texture file looks like weird red, green and yellow splotches",
+    "store shine, metal and shadow pictures in a single file",
+    "reduce the number of images each game material loads",
+    "my game eats too much memory because every material loads four separate grey images",
+    "unity mask file with a different grey image tucked into each color",
+    "i switch off red and green in photoshop and a totally different grey picture shows up",
+    "several grey images inside one",
+    "three secret messages printed over each other in different inks, but for game pictures"
+  ],
+  "examples": [
+    {
+      "work": "glTF 2.0",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Roughness sits in green and metalness in blue of one texture."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ChannelPacking",
+      "url": "https://wiki.polycount.com/wiki/ChannelPacking",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

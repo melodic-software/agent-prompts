@@ -1,0 +1,50 @@
+{
+  "term": "Focal point",
+  "aka": ["Visual focal point", "Center of interest", "Point of emphasis", "point of focus"],
+  "meaning": "The spot in a picture where the eye lands first and keeps returning, because it stands out from everything else.",
+  "definition": "Area of a composition that most strongly attracts the eye, usually the main subject.",
+  "phrases": [
+    "where does the eye go first in this picture",
+    "nobody notices the main thing in my poster",
+    "in Journey I always look at the glowing mountain",
+    "people pick up my flyer and don't know where to look",
+    "the castle at the end of the street in disneyland, you can't stop looking",
+    "my eyes jump to the lady's face, wander off, and come back to it",
+    "most eye-catching spot in picture",
+    "i do living rooms, and every room needs one star, like the fireplace"
+  ],
+  "examples": [
+    {
+      "work": "Journey",
+      "kind": "game",
+      "year": 2012,
+      "how": "A distant mountain with a light on top draws the gaze and the traveler."
+    },
+    {
+      "work": "The Last Supper (Leonardo da Vinci)",
+      "kind": "artwork",
+      "year": 1498,
+      "how": "The lines of the room lead to the head of Christ."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ribbons, Windows design guidelines",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/uxguide/cmd-ribbons",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Composition (visual arts)",
+      "url": "https://en.wikipedia.org/wiki/Composition_(visual_arts)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Principles: Dominance, Focal Points And Hierarchy",
+      "url": "https://www.smashingmagazine.com/2015/02/design-principles-dominance-focal-points-hierarchy/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

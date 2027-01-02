@@ -1,0 +1,44 @@
+{
+  "term": "Alloy specification language",
+  "aka": ["Alloy"],
+  "meaning": "I want to sketch a design as things and the links between them, state rules, and have a tool draw small example worlds that break them.",
+  "definition": "Declarative relational modeling language whose Alloy Analyzer checks designs within bounded scopes for instances and counterexamples.",
+  "phrases": [
+    "tool that draws boxes and arrows showing how my design rules fail",
+    "check a data model for impossible or missing links before coding",
+    "small modeling language where everything is a relation",
+    "my model of users, groups and rights has a hole somewhere, show me a tiny case",
+    "daniel jackson's book with the address book example and the little graphs",
+    "i write sig and fact, press execute, and get bubbles joined by arrows",
+    "mit object model checker, small worlds",
+    "named like mixed metal, but it checks software designs"
+  ],
+  "examples": [
+    {
+      "work": "Software Abstractions",
+      "kind": "book",
+      "year": 2006,
+      "how": "Daniel Jackson's book introduces the language and its way of modeling."
+    },
+    {
+      "work": "Alloy Analyzer",
+      "kind": "software",
+      "year": null,
+      "how": "Searches models for instances and displays them as graphs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alloy",
+      "url": "https://alloytools.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Alloy (specification language)",
+      "url": "https://en.wikipedia.org/wiki/Alloy_(specification_language)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

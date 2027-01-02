@@ -1,0 +1,50 @@
+{
+  "term": "Disabled state",
+  "aka": ["Disabled"],
+  "meaning": "A button is visible but grayed out, and nothing happens when you click it, because something else must be done first.",
+  "definition": "State of a visible control that is unavailable for interaction, usually dimmed.",
+  "phrases": [
+    "button is grayed out and will not click",
+    "stop people from sending the form before it is complete",
+    "menu entry for paste is pale when nothing was copied",
+    "customers write that the send button is broken, but they just forgot a field",
+    "duolingo check button stays gray until i have picked an answer",
+    "i click and click on the pale button and nothing happens",
+    "gray button not clickable yet",
+    "the button is dead, like a hotel lift without the key card"
+  ],
+  "examples": [
+    {
+      "work": "Civilization VI",
+      "kind": "game",
+      "year": 2016,
+      "how": "Actions that a unit cannot take at the moment appear grayed out."
+    },
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "Commands that do not apply at the moment are grayed out."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Developing a Keyboard Interface (W3C ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTML inert global attribute - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/inert",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Frustrating Design Patterns: Disabled Buttons",
+      "url": "https://www.smashingmagazine.com/2021/08/frustrating-design-patterns-disabled-buttons/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Delta compression",
+  "aka": ["Delta encoding"],
+  "meaning": "Instead of sending the whole game state or file again each time, only what changed since the last version the other side already has is sent.",
+  "definition": "Compression that sends only differences from a baseline the receiver already holds.",
+  "phrases": [
+    "our game sends the whole world every tick and uses too much data",
+    "send only the changes since the last update, not everything",
+    "how do shooters update dozens of players without flooding my connection",
+    "players on phones burn through their data because we repeat positions that never moved",
+    "how quake 3 kept its updates so tiny on a modem",
+    "update was only 50 mb although the game is 80 gb",
+    "send only differences since last version",
+    "tell grandma just the news since my last call, not my whole life again"
+  ],
+  "examples": [
+    {
+      "work": "Compression Dictionary Transport (RFC 9842)",
+      "kind": "standard",
+      "year": 2025,
+      "how": "Lets a browser reuse an old file as dictionary for its new version."
+    },
+    {
+      "work": "Quake III Arena",
+      "kind": "game",
+      "year": 1999,
+      "how": "The server sends each player the changes since the last confirmed snapshot."
+    },
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Packfiles store many objects as differences from similar objects."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Delta encoding",
+      "url": "https://en.wikipedia.org/wiki/Delta_encoding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Snapshot Compression",
+      "url": "https://gafferongames.com/post/snapshot_compression/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

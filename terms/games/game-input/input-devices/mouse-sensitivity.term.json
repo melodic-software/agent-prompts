@@ -1,0 +1,44 @@
+{
+  "term": "Mouse sensitivity",
+  "aka": ["mouse sens"],
+  "meaning": "The setting that decides how far the pointer or view moves for every centimeter you push the mouse across the desk.",
+  "definition": "Multiplier scaling mouse movement into pointer or camera movement.",
+  "phrases": [
+    "pointer flies across the screen when I barely move my hand",
+    "I run out of desk before I can turn around",
+    "which setting do Valorant players use for big arm movements",
+    "i have to lift and put down my mouse five times to cross the screen",
+    "counter-strike professionals set this number very low, what does it do",
+    "i push a finger's width and the arrow shoots to the other side",
+    "mouse too fast or slow setting",
+    "grandma's arrow runs away from her, please make it calmer"
+  ],
+  "examples": [
+    {
+      "work": "Counter-Strike 2",
+      "kind": "game",
+      "year": 2023,
+      "how": "Players tune how far the view turns for each hand movement."
+    },
+    {
+      "work": "Valorant",
+      "kind": "game",
+      "year": 2020,
+      "how": "Players tune how far the view turns for each hand movement."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Computer mouse",
+      "url": "https://en.wikipedia.org/wiki/Computer_mouse",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JoyShockMapper, GitHub",
+      "url": "https://github.com/JibbSmart/JoyShockMapper",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

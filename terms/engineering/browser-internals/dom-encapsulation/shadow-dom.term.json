@@ -1,0 +1,38 @@
+{
+  "term": "Shadow DOM",
+  "aka": [],
+  "meaning": "I want a ready-made page component whose inner parts are hidden and separate, so the page's styles cannot break it and its own styles do not leak out.",
+  "definition": "Encapsulation mechanism attaching a hidden, style-scoped DOM subtree to an element.",
+  "phrases": [
+    "my widget looks broken on other people's websites because their CSS changes it",
+    "keep a component's styles from affecting the rest of the page",
+    "where are the play button and slider of a video element in the code",
+    "our chat bubble must look the same on every customer's site",
+    "reddit's new layout hides its inner tags from my user styles, which technique",
+    "bootstrap made the buttons in my widget ugly and i want to fence them off",
+    "isolated private html inside element",
+    "dollhouse with its own wallpaper: painting the big house must not change it, on websites"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Built-in video controls live in a hidden tree inside the element."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Using shadow DOM, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_shadow_DOM",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shadow DOM",
+      "url": "https://en.wikipedia.org/wiki/Shadow_DOM",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

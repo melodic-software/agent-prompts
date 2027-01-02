@@ -1,0 +1,50 @@
+{
+  "term": "OKLCH",
+  "aka": ["Oklch color space"],
+  "meaning": "A way to pick web colors with three dials, lightness, color strength and hue angle, where turning the hue hardly changes how light the color looks.",
+  "definition": "Cylindrical form of Oklab expressing color as lightness, chroma and hue angle.",
+  "phrases": [
+    "yellow button looks much lighter than blue one at the same HSL lightness",
+    "make a palette where every hue looks equally light",
+    "new CSS color function with lightness, chroma and hue",
+    "turning my blue button orange keeps making the white text unreadable",
+    "tailwind 4 has replaced all its colors with strange brackets and three numbers",
+    "i turn only the last number and get pink, green, blue, all just as light",
+    "design system palette, equal lightness dials",
+    "tailor here, ten thread colors for my website, none lighter than the others"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Understands colors written this way in web pages."
+    },
+    {
+      "work": "Tailwind CSS",
+      "kind": "software",
+      "year": null,
+      "how": "Defines its default color palette with it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Oklab color space",
+      "url": "https://en.wikipedia.org/wiki/Oklab_color_space",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "<color> - CSS | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/color_value",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

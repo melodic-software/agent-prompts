@@ -1,0 +1,44 @@
+{
+  "term": "Affordance",
+  "aka": [],
+  "meaning": "What an object lets a particular person do with it: a chair can be sat on, a low wall can be climbed by an adult but not a toddler.",
+  "definition": "Action possibility arising from the relation between an object's properties and a person's abilities.",
+  "phrases": [
+    "the crates look climbable but my character cannot get on them",
+    "make it obvious from its shape what you can do with an object",
+    "a door handle that makes you want to pull it",
+    "students sit on our low wall although we never built it as a bench",
+    "zelda breath of the wild, where almost any cliff lets you climb it",
+    "i see a tree stump in the woods and simply know i can sit there",
+    "possible actions between person and object",
+    "a box is a table for me, a cave for the cat and a car for my son"
+  ],
+  "examples": [
+    {
+      "work": "The Design of Everyday Things",
+      "kind": "book",
+      "year": 1988,
+      "how": "Norman explains doors, handles and switches by the actions they offer."
+    },
+    {
+      "work": "The Ecological Approach to Visual Perception",
+      "kind": "book",
+      "year": 1979,
+      "how": "Gibson sets out the idea for animals and their surroundings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Affordance",
+      "url": "https://en.wikipedia.org/wiki/Affordance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Affordances, Interaction Design Foundation",
+      "url": "https://www.interaction-design.org/literature/topics/affordances",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

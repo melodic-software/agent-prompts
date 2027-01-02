@@ -1,0 +1,44 @@
+{
+  "term": "TTFB",
+  "aka": ["Time to First Byte"],
+  "meaning": "After you open a link, the screen stays blank while you wait for the website's computer to send the very first bit of its answer.",
+  "definition": "Time from the start of a navigation or request until the first response byte arrives.",
+  "phrases": [
+    "blank wait before anything of the page starts to arrive",
+    "make my server begin to answer sooner",
+    "blog takes two seconds before the browser receives anything",
+    "cheap hosting, every click hangs before anything at all comes back",
+    "the waiting for server response bar in chrome's network tab is super long",
+    "i press enter and the tab just spins, white, no text, nothing comes",
+    "server reply wait too long",
+    "i ring the doorbell and count the seconds until somebody says hello"
+  ],
+  "examples": [
+    {
+      "work": "PageSpeed Insights",
+      "kind": "website",
+      "year": null,
+      "how": "Shows it for real visits when enough data exists."
+    },
+    {
+      "work": "WebPageTest",
+      "kind": "website",
+      "year": null,
+      "how": "Reports it for every tested page."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Time to First Byte (TTFB) - web.dev",
+      "url": "https://web.dev/articles/ttfb",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Time to first byte - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Time_to_first_byte",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

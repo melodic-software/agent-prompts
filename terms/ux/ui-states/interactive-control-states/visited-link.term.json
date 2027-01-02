@@ -1,0 +1,44 @@
+{
+  "term": "Visited link",
+  "aka": ["Visited state", ":visited"],
+  "meaning": "On a web page, the blue underlined words that you have already clicked turn purple, so you can tell where you have been.",
+  "definition": "Link whose URL is in browser history, typically styled in another color.",
+  "phrases": [
+    "blue words turned purple after I clicked them",
+    "show people which pages they have already opened",
+    "Google search result changed color after I opened it",
+    "there's a long list of sources on my page, readers should see which ones they know already",
+    "wikipedia words that change from blue to violet after i've been there",
+    "this result is violet, so i was there yesterday",
+    "purple words already clicked",
+    "like footprints in the snow, i can see which doors i've been through"
+  ],
+  "examples": [
+    {
+      "work": "Google Search",
+      "kind": "website",
+      "year": null,
+      "how": "Shows results that have been opened before in purple."
+    },
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Shows links to articles already opened in another color."
+    }
+  ],
+  "sources": [
+    {
+      "title": ":visited, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/:visited",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Change the Color of Visited Links, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/change-the-color-of-visited-links/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

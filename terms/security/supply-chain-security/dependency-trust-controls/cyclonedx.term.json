@@ -1,0 +1,50 @@
+{
+  "term": "CycloneDX",
+  "aka": [],
+  "meaning": "The OWASP community's standard file format for a machine-readable ingredient list of a product's software parts, their known weaknesses and relations; the main alternative comes from the Linux Foundation.",
+  "definition": "OWASP bill of materials (BOM) standard for components, services, vulnerabilities and their relationships.",
+  "phrases": [
+    "customer wants our ingredient list in the OWASP format, which one is that",
+    "which file format lists all libraries in our app for security tools",
+    "bom.json file with components, versions and purl entries",
+    "scanner wants a parts list upload, which format do web security people use",
+    "dependency-track only accepts one kind of parts list file, which one is it",
+    "the file starts with bomformat and specversion and then lists all our libraries",
+    "owasp json parts list standard",
+    "that tornado-sounding file type that says what an app is made of"
+  ],
+  "examples": [
+    {
+      "work": "ECMA-424",
+      "kind": "standard",
+      "year": 2024,
+      "how": "Ecma International published the format as a standard under this number."
+    },
+    {
+      "work": "OWASP Dependency-Track",
+      "kind": "software",
+      "year": null,
+      "how": "Imports these component lists and watches them for known vulnerabilities."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CycloneDX specification overview",
+      "url": "https://cyclonedx.org/specification/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OWASP: Component Analysis",
+      "url": "https://owasp.org/www-community/Component_Analysis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenVEX specification",
+      "url": "https://github.com/openvex/spec",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

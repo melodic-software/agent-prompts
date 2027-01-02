@@ -1,0 +1,31 @@
+{
+  "term": "Contributing factor",
+  "aka": [],
+  "meaning": "An outage rarely has one single reason. I want the word for each of the several conditions that together made it happen or made it worse.",
+  "definition": "One of several conditions that jointly caused, prolonged or worsened an incident.",
+  "phrases": [
+    "several small things went wrong together and caused the outage",
+    "what to call one of many reasons behind a failure",
+    "air crash report lists fatigue and bad weather besides the main reason",
+    "boss wants one reason for the crash, but there were five that only hurt together",
+    "titanic: iceberg, too fast, too few lifeboats, what do you call each of those",
+    "the report has a list: tired staff, old software, missing alarm",
+    "partly to blame for the failure",
+    "smoking didn't give him the heart attack alone but it helped, same with our outage"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PagerDuty Postmortem Guide: The Blameless Postmortem",
+      "url": "https://postmortems.pagerduty.com/culture/blameless/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Postmortem Culture, The Site Reliability Workbook",
+      "url": "https://sre.google/workbook/postmortem-culture/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "term": "Allowed lateness",
+  "aka": ["Grace period"],
+  "meaning": "After a time period's result is already out, I want it kept open a fixed while longer, so that stragglers still correct the result instead of being thrown away.",
+  "definition": "Period after the watermark passes a window's end during which late data still updates its result.",
+  "phrases": [
+    "how long should we still accept events that show up after the hour closed",
+    "stragglers are dropped although they come only two minutes after the result",
+    "phones were offline and their data arrives after the total was sent",
+    "people ride through tunnels, their clicks come in late, and the finished hour should still be fixed",
+    "like mail-in ballots that still count when they arrive three days after election day",
+    "the total for two o'clock changed again at five past three",
+    "accept delayed events after result",
+    "homework is due friday, but i take it till monday and correct the grade"
+  ],
+  "examples": [
+    {
+      "work": "Streaming Systems",
+      "kind": "book",
+      "year": 2018,
+      "how": "Explains it as the limit on how long windows are kept."
+    },
+    {
+      "work": "Apache Beam",
+      "kind": "software",
+      "year": null,
+      "how": "Lets a pipeline set how long stragglers still count."
+    },
+    {
+      "work": "Apache Flink",
+      "kind": "software",
+      "year": null,
+      "how": "Lets a window accept stragglers for a chosen time."
+    },
+    {
+      "work": "Kafka Streams",
+      "kind": "software",
+      "year": null,
+      "how": "Calls it the grace period of a window."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache Beam Programming Guide",
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Join Event Streams with ksqlDB",
+      "url": "https://docs.ksqldb.io/en/latest/developer-guide/joins/join-streams-and-tables/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kafka Streams Concepts (Confluent)",
+      "url": "https://docs.confluent.io/platform/current/streams/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

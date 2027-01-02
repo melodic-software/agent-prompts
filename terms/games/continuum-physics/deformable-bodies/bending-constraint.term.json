@@ -1,0 +1,38 @@
+{
+  "term": "Bending constraint",
+  "aka": ["bend constraint"],
+  "meaning": "A rule inside simulated fabric that keeps neighboring patches from folding too sharply against each other, so the fabric resists creasing.",
+  "definition": "Solver constraint holding the dihedral angle between adjacent triangles of cloth or soft bodies near rest.",
+  "phrases": [
+    "my simulated fabric folds completely flat like a wet tissue",
+    "stop cloth triangles from folding sharply along their shared edge",
+    "cape crumples into tiny creases instead of wide folds",
+    "flag in my verlet cloth collapses into a thin line, distance links are not enough",
+    "obi cloth for unity has a tick box that stops my curtain folding like paper",
+    "two triangles of my towel close like a book, they should push open again",
+    "cloth rule fold limit neighbor triangles",
+    "door hinge with a spring between every two patches of a digital blanket"
+  ],
+  "examples": [
+    {
+      "work": "Position Based Dynamics",
+      "kind": "paper",
+      "year": 2007,
+      "how": "Describes cloth with stretching and bending constraints."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vellum Constraints - Houdini documentation",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/vellumconstraints.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Dynamics",
+      "url": "https://matthias-research.github.io/pages/publications/posBasedDyn.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

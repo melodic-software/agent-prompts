@@ -1,0 +1,50 @@
+{
+  "term": "TTK",
+  "aka": ["time to kill"],
+  "meaning": "In some shooters I drop almost instantly when someone fires at me, in others I have seconds to react. I want a word for that length.",
+  "definition": "Time needed to kill a full-health opponent, usually counted from the first hit.",
+  "phrases": [
+    "how long it takes for one player to take another down",
+    "I die before I can react, in other shooters fights last longer",
+    "number to compare how fast different guns defeat a full-health enemy",
+    "fights in my game should last long enough to turn around and shoot back",
+    "in counter-strike i'm gone at once, in apex i can shoot at someone forever",
+    "i hear two shots and i'm already looking at the death screen",
+    "seconds until full health player dies",
+    "boxing coach here, how long does a guy last once the hits land, but with guns"
+  ],
+  "examples": [
+    {
+      "work": "Counter-Strike 2",
+      "kind": "game",
+      "year": 2023,
+      "how": "A few well-placed rifle hits end a duel very quickly."
+    },
+    {
+      "work": "Apex Legends",
+      "kind": "game",
+      "year": 2019,
+      "how": "Shields and high health make duels long enough to react."
+    },
+    {
+      "work": "Halo: Combat Evolved",
+      "kind": "game",
+      "year": 2001,
+      "how": "Shields lengthen fights, so players can respond after the first hit."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Crowd control (video games)",
+      "url": "https://en.wikipedia.org/wiki/Crowd_control_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Peeking into VALORANT's Netcode, Riot Games Technology",
+      "url": "https://technology.riotgames.com/news/peeking-valorants-netcode",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Atomic reference counting",
+  "aka": ["atomic refcounting"],
+  "meaning": "Each shared object keeps a tally of its users, and the tally stays correct even when several parts of the program change it at the same instant.",
+  "definition": "Reference counting with atomic count updates, making shared ownership thread-safe.",
+  "phrases": [
+    "share one object between threads and free it after the last one finishes",
+    "user tally of a shared object goes wrong when two threads change it",
+    "Rust will not let me send Rc to another thread",
+    "two threads let go of the same object and it got freed twice",
+    "copying a c++ shared_ptr is slow because the count is safe across threads",
+    "i print an object's number of owners and even with threads it comes out right",
+    "thread-safe owner count shared pointer",
+    "like two doormen with clickers at two doors who never miscount a guest"
+  ],
+  "examples": [
+    {
+      "work": "Rust",
+      "kind": "software",
+      "year": null,
+      "how": "Its Arc type shares a value between threads this way."
+    },
+    {
+      "work": "Swift",
+      "kind": "software",
+      "year": null,
+      "how": "Counts references to class instances with atomic operations by default."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shared-State Concurrency - The Rust Programming Language",
+      "url": "https://doc.rust-lang.org/book/ch16-03-shared-state.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PEP 703 - Making the Global Interpreter Lock Optional in CPython",
+      "url": "https://peps.python.org/pep-0703/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Catastrophic backtracking",
+  "aka": ["exponential backtracking"],
+  "meaning": "A text search pattern that usually answers instantly hangs for ages on one almost-matching piece of text, because it tries every possible way to split it up.",
+  "definition": "Exponential-time behavior of backtracking regex engines on ambiguous nested or overlapping quantifiers.",
+  "phrases": [
+    "regex works on short text but hangs forever on one longer line",
+    "rewrite a search pattern so that it cannot freeze the program",
+    "a website went down because one text pattern used all the processor time",
+    "my email check pattern freezes the page for some addresses with many a's",
+    "stack overflow was down in 2016 because of a post with thousands of spaces",
+    "each extra letter makes my pattern search take twice as long",
+    "nested plus regex never finishes",
+    "like trying every way to cut a sausage before saying no, but with text search"
+  ],
+  "examples": [
+    {
+      "work": "Cloudflare outage of July 2019",
+      "kind": "event",
+      "year": 2019,
+      "how": "A firewall pattern exhausted the processors and took many websites down."
+    },
+    {
+      "work": "Stack Overflow outage of July 2016",
+      "kind": "event",
+      "year": 2016,
+      "how": "A whitespace-trimming pattern choked on one post and stopped the site."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Catastrophic Backtracking, Regular-Expressions.info",
+      "url": "https://www.regular-expressions.info/catastrophic.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ReDoS (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/ReDoS",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

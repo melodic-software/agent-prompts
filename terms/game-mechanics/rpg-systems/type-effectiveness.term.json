@@ -1,0 +1,45 @@
+{
+  "term": "Type effectiveness",
+  "aka": ["Type matchup"],
+  "meaning": "An attack does far more or far less harm depending on its element and the kind of creature it hits, like water on fire.",
+  "definition": "Damage multiplier between an attack's type and a target's type: boosted, normal, reduced or none.",
+  "phrases": [
+    "why did my fire attack barely hurt the water monster",
+    "which attack does double against this creature",
+    "message said super effective in a Pokémon battle",
+    "my strongest move tickled the rock guy, a weak splash flattened him",
+    "why does pikachu's thunder do nothing at all to onix",
+    "text said not very effective after i hit him",
+    "attack element versus creature kind",
+    "firefighter here, of course you don't throw burning stuff at a burning monster"
+  ],
+  "examples": [
+    {
+      "work": "Palworld",
+      "kind": "game",
+      "year": 2024,
+      "how": "Creature elements are strong or weak against each other."
+    },
+    {
+      "work": "Pokémon Red and Blue",
+      "kind": "game",
+      "year": 1996,
+      "how": "Attacks can be super effective, not very effective or have no effect."
+    }
+  ],
+  "sources": [
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ssbwiki.com",
+      "url": "https://www.ssbwiki.com/KB",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

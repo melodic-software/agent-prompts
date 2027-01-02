@@ -1,0 +1,44 @@
+{
+  "term": "Huge page",
+  "aka": ["Large page", "Superpage"],
+  "meaning": "Memory is handed out in far bigger blocks than the usual small ones, so a program with giant data needs fewer entries to track where everything is.",
+  "definition": "Memory page far larger than the base page, such as 2 MiB or 1 GiB on x86.",
+  "phrases": [
+    "database with lots of memory wastes time looking up where data sits",
+    "want memory given out in 2 MB blocks instead of 4 KB",
+    "database setup guide says to reserve big memory blocks beforehand",
+    "virtual machine with 256 gb spends ages finding addresses, coarser units of memory would help",
+    "java switch from minecraft server guides that makes memory come in 2 mb portions",
+    "normally memory comes in bits of 4096 bytes, here one bit is 2 megabytes",
+    "bigger than normal memory units",
+    "warehouse man: store ram on pallets instead of in shoe boxes, shorter list"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Offers them through a reserved pool or automatically."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Can place its shared memory in them through a server setting."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HugeTLB Pages (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/admin-guide/mm/hugetlbpage.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Page (computer memory) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Page_(computer_memory)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

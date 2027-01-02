@@ -1,0 +1,44 @@
+{
+  "term": "Connascence of name",
+  "aka": ["CoN"],
+  "meaning": "Renaming something in one place breaks every other place that still calls it by the old word.",
+  "definition": "Static connascence: components must agree on the name of an entity.",
+  "phrases": [
+    "I renamed a function and now ten files are broken",
+    "which link between two pieces of code is the most harmless",
+    "editor changes every use when I rename a method, what link is that",
+    "changed a column title and every report that asks for the old one went blank",
+    "like when twitter became x and old mentions made no sense, but with a function",
+    "error says undefined function because i spelled it differently in the other file",
+    "same word must match everywhere",
+    "my dog got a new name and no longer comes when my sister calls, like my variables"
+  ],
+  "examples": [
+    {
+      "work": "Fundamentals of Software Architecture",
+      "kind": "book",
+      "year": 2020,
+      "how": "Lists it among the static kinds, as the preferred one."
+    },
+    {
+      "work": "What Every Programmer Should Know About Object-Oriented Design",
+      "kind": "book",
+      "year": 1995,
+      "how": "Describes it among the kinds that are visible in code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Connascence",
+      "url": "https://en.wikipedia.org/wiki/Connascence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Connascence of Name",
+      "url": "https://connascence.io/name.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

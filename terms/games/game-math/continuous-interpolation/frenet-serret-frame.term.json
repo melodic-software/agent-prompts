@@ -1,0 +1,31 @@
+{
+  "term": "Frenet-Serret frame",
+  "aka": ["Frenet frame", "TNB frame"],
+  "meaning": "Three arrows at right angles that travel along a curve: one points forward, one toward the inside of the bend, and one sideways to both.",
+  "definition": "Moving orthonormal basis along a curve: tangent, normal and binormal.",
+  "phrases": [
+    "three arrows riding along a curve, one always pointing into the bend",
+    "turn an object along a path using only the path's own bending",
+    "my tube suddenly flips over where the path changes its bend",
+    "i need to know which way is inside in every bend of my pipe",
+    "like sitting in a roller coaster, arrows for ahead, into the bend, and across",
+    "at each dot of the wire i draw three little sticks, and they turn with it",
+    "moving arrow trio along a curve",
+    "bee flies a loop, one arrow ahead, one into the turn, one left over"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "3.3 Arc Length and Curvature, Calculus Volume 3",
+      "url": "https://openstax.org/books/calculus-volume-3/pages/3-3-arc-length-and-curvature",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Frenet-Serret formulas",
+      "url": "https://en.wikipedia.org/wiki/Frenet-Serret_frame",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

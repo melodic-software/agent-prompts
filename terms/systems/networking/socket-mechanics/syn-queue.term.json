@@ -1,0 +1,38 @@
+{
+  "term": "SYN queue",
+  "aka": ["SYN backlog", "incomplete connection queue"],
+  "meaning": "The waiting list where a server keeps callers who have said hello but not yet confirmed its reply. Attackers fill it with fake hellos so real callers are turned away.",
+  "definition": "Kernel queue of half-open TCP connections awaiting the client's final ACK.",
+  "phrases": [
+    "server refuses new visitors while thousands of half-finished connections wait",
+    "where are connection attempts kept before the last step of the greeting",
+    "attack with fake connection requests fills up the list on my server",
+    "netstat shows thousands in syn_recv and nobody gets in",
+    "linux log says possible flooding on port 80, sending cookies",
+    "server got my hello, answered, and never heard back, where does it note that",
+    "half open connections table limit",
+    "prank callers ring and hang up until the receptionist's notepad is full"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "The kernel tracks unfinished handshakes for each listening socket."
+    }
+  ],
+  "sources": [
+    {
+      "title": "tcp(7): Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/tcp.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SYN packet handling in the wild, Cloudflare",
+      "url": "https://blog.cloudflare.com/syn-packet-handling-in-the-wild/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

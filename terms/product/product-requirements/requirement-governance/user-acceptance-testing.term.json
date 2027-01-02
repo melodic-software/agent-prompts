@@ -1,0 +1,31 @@
+{
+  "term": "User acceptance testing",
+  "aka": ["UAT"],
+  "meaning": "Before launch, the people who will really use the software try it with their own tasks and decide whether it is good enough to accept.",
+  "definition": "Final testing by intended users or the client to decide whether to accept the system.",
+  "phrases": [
+    "let the real customers try it before we go live",
+    "who signs off that the new system fits our daily work",
+    "our office was asked to try the new payroll system before launch",
+    "developers say it's ready, but the nurses who'll use it haven't tried it yet",
+    "like walking through the new flat before you take the keys, for software",
+    "they sat me in front of the new program and asked if it's okay",
+    "customer tries before sign-off",
+    "the office ladies get to try the program first and say yes or no"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft uses a scream test to silence its unused servers",
+      "url": "https://www.microsoft.com/insidetrack/blog/microsoft-uses-a-scream-test-to-silence-its-unused-servers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User acceptance testing - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/User_acceptance_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

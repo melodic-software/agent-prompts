@@ -1,0 +1,50 @@
+{
+  "term": "Leader election",
+  "aka": [],
+  "meaning": "Equal computers pick exactly one of themselves to be in charge, and pick a new one when it disappears.",
+  "definition": "Process by which nodes choose one coordinator among themselves and replace it when it fails.",
+  "phrases": [
+    "how do identical servers decide which one is in charge",
+    "main server died and another should take over by itself",
+    "cluster was read-only for seconds while it chose a new main server",
+    "five equal copies run, exactly one should do the planning, and they should sort that out",
+    "kafka picks another controller by itself when the old one goes away",
+    "node 2 became candidate, got 3 votes, and now everyone listens to it",
+    "servers vote new main one",
+    "our captain is sick and the team quickly picks another, but with machines"
+  ],
+  "examples": [
+    {
+      "work": "In Search of an Understandable Consensus Algorithm",
+      "kind": "paper",
+      "year": 2014,
+      "how": "Servers vote after random waiting times."
+    },
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Redundant controllers choose one active instance."
+    },
+    {
+      "work": "MongoDB",
+      "kind": "software",
+      "year": null,
+      "how": "A replica set votes for a new primary when the old one fails."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Leader election in distributed systems",
+      "url": "https://aws.amazon.com/builders-library/leader-election-in-distributed-systems/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Leader election",
+      "url": "https://en.wikipedia.org/wiki/Leader_election",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

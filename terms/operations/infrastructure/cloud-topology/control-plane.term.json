@@ -1,0 +1,38 @@
+{
+  "term": "Control plane",
+  "aka": [],
+  "meaning": "The part of a large computer system that decides and manages, such as what runs where, while other parts do the actual work for users.",
+  "definition": "System layer that holds desired state and makes management decisions, configuring the data plane.",
+  "phrases": [
+    "cannot create new servers, yet the running ones work fine",
+    "which part decides where each program runs",
+    "the cluster's managing machines are down but the website still answers",
+    "how many boss machines does a cluster need so decisions go on if one dies",
+    "in kubernetes the api server, scheduler and etcd together, what is that half called",
+    "i talk to one machine and it tells all the others what to do",
+    "deciding part of distributed system",
+    "the air traffic tower, not the planes, what is that in computers"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Its managing components schedule containers and watch over the cluster."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Taints and Tolerations",
+      "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Control plane",
+      "url": "https://en.wikipedia.org/wiki/Control_plane",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

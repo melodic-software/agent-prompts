@@ -1,0 +1,44 @@
+{
+  "term": "Last known position",
+  "aka": ["LKP", "last known location"],
+  "meaning": "You slip away from the guards, and they rush to the spot where they saw you last, not to where you are now.",
+  "definition": "Stored location where an NPC last perceived its target, used once sight is lost.",
+  "phrases": [
+    "guards run to where they saw me before I hid",
+    "make enemies lose track of the player instead of always knowing",
+    "ghostly outline shows where the guards think I am",
+    "my guards should search where the player vanished, not read minds",
+    "splinter cell conviction draws a white copy of me where they think i stand",
+    "i crawled away behind the bins and they were shooting at the empty corner",
+    "search where player disappeared",
+    "hide and seek, my sister looks behind the curtain i left long ago"
+  ],
+  "examples": [
+    {
+      "work": "Assassin's Creed Unity",
+      "kind": "game",
+      "year": 2014,
+      "how": "A silhouette marks where guards last saw the player."
+    },
+    {
+      "work": "Tom Clancy's Splinter Cell: Conviction",
+      "kind": "game",
+      "year": 2010,
+      "how": "A ghostly silhouette marks where enemies believe the player is."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tom Clancy's Splinter Cell: Conviction - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tom_Clancy%27s_Splinter_Cell:_Conviction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/examining-the-essential-building-blocks-of-stealth-play",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

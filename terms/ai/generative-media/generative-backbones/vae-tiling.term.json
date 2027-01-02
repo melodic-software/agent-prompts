@@ -1,0 +1,38 @@
+{
+  "term": "VAE tiling",
+  "aka": ["Tiled VAE"],
+  "meaning": "The last stage, which turns the image AI's compressed result into a visible picture, is done in overlapping patches, so that large pictures do not exhaust the graphics card's memory.",
+  "definition": "Encoding or decoding with a variational autoencoder in overlapping, blended tiles to reduce memory use.",
+  "phrases": [
+    "image AI finishes all steps, then crashes out of memory at the end",
+    "make the final unpacking of large pictures need less graphics memory",
+    "slight color patches in squares after I switched on low-memory unpacking",
+    "the steps run fine, then at one hundred percent my graphics card gives up",
+    "comfyui says it ran out of memory at the end and retries in pieces",
+    "the bar is full, and only then it gets finished in little squares",
+    "last decoding step in small squares",
+    "kitchen too small for the huge tablecloth, so i unfold it bit by bit"
+  ],
+  "examples": [
+    {
+      "work": "ComfyUI",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a step that decodes large pictures in tiles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reduce memory usage - Diffusers",
+      "url": "https://huggingface.co/docs/diffusers/optimization/memory",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tiled Diffusion & VAE extension",
+      "url": "https://github.com/pkuliyi2015/multidiffusion-upscaler-for-automatic1111",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

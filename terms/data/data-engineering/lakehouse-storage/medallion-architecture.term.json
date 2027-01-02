@@ -1,0 +1,44 @@
+{
+  "term": "Medallion architecture",
+  "aka": ["Multi-hop architecture"],
+  "meaning": "I want company data to improve in three named stages: an untouched original copy, then a cleaned version, then polished tables ready for reports.",
+  "definition": "Layered data design pattern that progressively improves data quality through bronze, silver and gold layers.",
+  "phrases": [
+    "how to organize data into raw, cleaned and report-ready stages",
+    "our reports read messy raw files and nobody knows which copy is clean",
+    "bronze silver gold folders in our company data platform, what is that called",
+    "our lake is a swamp, i need simple steps from dirty to tidy to finished",
+    "databricks diagram where tables climb from third place to first place",
+    "there are three folders here and the tables get nicer from each one to the next",
+    "three tier raw clean finished tables",
+    "sounds like a necklace or an olympic prize, a way to sort company data by cleanness"
+  ],
+  "examples": [
+    {
+      "work": "Databricks",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation recommends bronze, silver and gold layers."
+    },
+    {
+      "work": "Microsoft Fabric",
+      "kind": "software",
+      "year": null,
+      "how": "Its guidance describes the same three layers for a lakehouse."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Medallion lakehouse architecture",
+      "url": "https://learn.microsoft.com/en-us/azure/databricks/lakehouse/medallion",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Databricks: What is the medallion lakehouse architecture?",
+      "url": "https://docs.databricks.com/aws/en/lakehouse/medallion",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

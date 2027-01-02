@@ -1,0 +1,51 @@
+{
+  "term": "Hauling",
+  "aka": ["item hauling"],
+  "meaning": "Goods lie on the ground where they were made or dropped until a settler walks over, picks them up and carries them to storage.",
+  "definition": "Colony-sim job in which workers carry loose items to storage or building sites.",
+  "phrases": [
+    "my settlers leave everything lying around instead of putting it away",
+    "make workers carry loose stuff to the storeroom",
+    "RimWorld colonists drop things and nobody brings them to the warehouse",
+    "the harvest is rotting in the field because no one brings it in",
+    "dwarf fortress, stones all over the tunnels and nobody takes them to the pile",
+    "a little man lifts a log, crosses the map and drops it in the shed",
+    "carry stuff to stockpile chore",
+    "mum says toys belong in the box, who does that job in my colony"
+  ],
+  "examples": [
+    {
+      "work": "Oxygen Not Included",
+      "kind": "game",
+      "year": 2017,
+      "how": "Workers carry loose debris to storage bins."
+    },
+    {
+      "work": "RimWorld",
+      "kind": "game",
+      "year": 2013,
+      "how": "Colonists and some trained animals carry items to stockpiles."
+    },
+    {
+      "work": "Dwarf Fortress",
+      "kind": "game",
+      "year": 2006,
+      "how": "Dwarves carry goods from workshops to stockpiles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Work - RimWorld Wiki",
+      "url": "https://rimworldwiki.com/wiki/Work",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hauling - Dwarf Fortress Wiki",
+      "url": "https://dwarffortresswiki.org/index.php/Hauling",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

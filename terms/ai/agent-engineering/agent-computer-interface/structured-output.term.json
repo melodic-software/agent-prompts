@@ -1,0 +1,50 @@
+{
+  "term": "Structured output",
+  "aka": [],
+  "meaning": "An AI answers not in free prose but in a fixed form with exact fields, such as name, date and amount, which a program can read directly.",
+  "definition": "Model response constrained to a predefined format, usually a JSON Schema, for software to parse.",
+  "phrases": [
+    "my program breaks because the AI adds chatty text around the data",
+    "make the AI always answer with the same fields",
+    "read name, date and total from invoice photos straight into a table",
+    "i need clean json back every time, no 'sure, here you go' in front",
+    "like filling in the customs form on the plane instead of writing a letter",
+    "the bot replies with curly brackets and labels like price: instead of sentences",
+    "ai reply json set fields",
+    "bookkeeper here, the robot should fill in my columns and not tell me a story"
+  ],
+  "examples": [
+    {
+      "work": "OpenAI API",
+      "kind": "software",
+      "year": null,
+      "how": "Lets developers supply a JSON schema that the answer must follow."
+    },
+    {
+      "work": "Pydantic AI",
+      "kind": "software",
+      "year": null,
+      "how": "Checks model answers against Python types."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Structured outputs (Claude documentation)",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Workflows and agents (LangGraph documentation)",
+      "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Low-level Guidance, llguidance (project documentation)",
+      "url": "https://github.com/guidance-ai/llguidance",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

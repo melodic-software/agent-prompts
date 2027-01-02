@@ -1,0 +1,31 @@
+{
+  "term": "Update the rendering",
+  "aka": [],
+  "meaning": "Between jobs, when a new picture is due, the browser runs fixed steps: resizing, scrolling, animation code, then arranging and drawing.",
+  "definition": "Event loop steps producing a frame: resize, scroll, animation and observer callbacks, then rendering.",
+  "phrases": [
+    "in what order do scroll events, animation callbacks and layout run",
+    "why does my change appear only after the script has finished",
+    "official steps a browser follows before showing each new frame",
+    "is my resizeobserver code called before or after the browser does layout",
+    "jake archibald's talk in the loop: the detour with style, layout and paint",
+    "i make the box red and then blue in one function and never see red",
+    "event loop frame steps order",
+    "checklist before every curtain: size, scroll, moves, costumes, set, but inside a browser"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: Import maps",
+      "url": "https://html.spec.whatwg.org/multipage/webappapis.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Paint Timing",
+      "url": "https://www.w3.org/TR/paint-timing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

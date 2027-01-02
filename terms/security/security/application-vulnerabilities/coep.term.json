@@ -1,0 +1,50 @@
+{
+  "term": "COEP",
+  "aka": ["Cross-Origin-Embedder-Policy"],
+  "meaning": "A web page tells the browser to load only those pictures, scripts and frames from other sites that have explicitly agreed to be included in it.",
+  "definition": "HTTP response header requiring cross-origin subresources to opt in through CORS or CORP; enables cross-origin isolation.",
+  "phrases": [
+    "images from another site stopped loading after we added one response setting",
+    "page needs fast shared memory but the browser demands that embedded files opt in",
+    "browser game with threads fails until the server sends two special settings",
+    "sharedarraybuffer is undefined until i send some header about embedding, which one",
+    "ffmpeg wasm in the browser needs two headers, i mean the one about embedded files",
+    "youtube embeds and ads went blank after we switched our page to isolated mode",
+    "only embed resources that opted in",
+    "class photo only with kids whose parents signed yes, but for pictures on a page"
+  ],
+  "examples": [
+    {
+      "work": "Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "Requires it before pages may share memory between threads."
+    },
+    {
+      "work": "Godot",
+      "kind": "software",
+      "year": null,
+      "how": "Web exports that use threads need this header from the server."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Making your website cross-origin isolated using COOP and COEP",
+      "url": "https://web.dev/articles/coop-coep",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross-Origin-Embedder-Policy, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Embedder-Policy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Security Response Headers Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

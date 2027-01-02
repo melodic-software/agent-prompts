@@ -1,0 +1,51 @@
+{
+  "term": "Logic gate",
+  "aka": [],
+  "meaning": "I want the single small part that takes one or two on-or-off signals and gives one back by a fixed rule, such as only when both are on.",
+  "definition": "Elementary digital circuit that applies a Boolean function to one or more binary inputs.",
+  "phrases": [
+    "part that gives a signal only when both inputs are on",
+    "what turns an on signal into an off signal",
+    "puzzle game where you start with one tiny part and end with a computer",
+    "alarm must ring if either the door or the window is open, which part does that",
+    "minecraft, torch on a block that goes dark when the lever is pulled",
+    "d-shaped symbol in the drawing, two lines go in and one comes out",
+    "and or not tiny chip part",
+    "ice cream only if i tidied up and ate my peas, is there a part like that"
+  ],
+  "examples": [
+    {
+      "work": "Turing Complete",
+      "kind": "game",
+      "year": 2021,
+      "how": "Puzzles build a working computer up from the simplest parts."
+    },
+    {
+      "work": "Oxygen Not Included",
+      "kind": "game",
+      "year": 2017,
+      "how": "Players place AND, OR and NOT gates on automation wires."
+    },
+    {
+      "work": "LittleBigPlanet 2",
+      "kind": "game",
+      "year": 2011,
+      "how": "Level creators wire gates to sensors and moving parts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Logic gate",
+      "url": "https://en.wikipedia.org/wiki/Logic_gate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "minecraft.wiki",
+      "url": "https://minecraft.wiki/w/Redstone_circuits/Logic",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

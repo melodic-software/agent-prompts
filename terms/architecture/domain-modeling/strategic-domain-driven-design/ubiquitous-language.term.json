@@ -1,0 +1,50 @@
+{
+  "term": "Ubiquitous language",
+  "aka": [],
+  "meaning": "Developers and business people agree on the same precise words for everything and use them in conversation, documents and code alike, so nothing has to be translated.",
+  "definition": "Shared vocabulary of developers and domain experts, used in speech and code within a bounded context.",
+  "phrases": [
+    "developers say user, sales says client, nobody understands each other",
+    "same words in meetings, documents and class names",
+    "insurance experts read our code names and do not recognize anything",
+    "we built the wrong thing because 'account' meant something else to the bank people",
+    "pilots and air traffic control all use the same words, we need that too",
+    "renamed my class because the warehouse staff call it a pallet, not a container",
+    "one vocabulary for coders and customers",
+    "the boss, the computer guy and the paper should all say the same word"
+  ],
+  "examples": [
+    {
+      "work": "Implementing Domain-Driven Design",
+      "kind": "book",
+      "year": 2013,
+      "how": "Treats it as a pillar, valid within one bounded context."
+    },
+    {
+      "work": "Domain-Driven Design",
+      "kind": "book",
+      "year": 2003,
+      "how": "Eric Evans introduces it and uses it throughout."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Use domain analysis to model microservices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ubiquitous Language (Martin Fowler)",
+      "url": "https://martinfowler.com/bliki/UbiquitousLanguage.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain-Driven Design Reference",
+      "url": "https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

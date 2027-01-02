@@ -1,0 +1,62 @@
+{
+  "term": "Twin-stick shooter",
+  "aka": ["dual-stick shooter"],
+  "meaning": "Seen from above, you run one way with your left thumb while firing in any other direction with your right, usually surrounded by swarms of enemies.",
+  "definition": "Shooter, usually top-down, using one stick to move and another to aim.",
+  "phrases": [
+    "left thumb moves, right thumb fires in any direction",
+    "I want to run away from swarms while shooting backward at them",
+    "what kind of game is Geometry Wars",
+    "bought a gamepad and want pure chaos where both of my thumbs have a job",
+    "robotron at the arcade, with one joystick for each hand",
+    "i look down on my tiny man, one thumb walks him, the other sprays bullets",
+    "top down two joysticks swarm arena",
+    "patting my head and rubbing my belly, but with zombies around me"
+  ],
+  "examples": [
+    {
+      "work": "Enter the Gungeon",
+      "kind": "game",
+      "year": 2016,
+      "how": "Aim freely while rolling through rooms full of bullets."
+    },
+    {
+      "work": "Helldivers",
+      "kind": "game",
+      "year": 2015,
+      "how": "Squads seen from above move and aim independently."
+    },
+    {
+      "work": "Geometry Wars: Retro Evolved",
+      "kind": "game",
+      "year": 2005,
+      "how": "A small ship fires in all directions at neon shapes."
+    },
+    {
+      "work": "Robotron: 2084",
+      "kind": "game",
+      "year": 1982,
+      "how": "An arcade cabinet with two joysticks, for moving and firing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Twin-stick shooter",
+      "url": "https://en.wikipedia.org/wiki/Twin-stick_shooter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Doing Thumbstick Dead Zones Right",
+      "url": "https://www.gamedeveloper.com/disciplines/doing-thumbstick-dead-zones-right",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JoyShockMapper, GitHub",
+      "url": "https://github.com/JibbSmart/JoyShockMapper",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

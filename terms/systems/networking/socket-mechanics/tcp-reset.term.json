@@ -1,0 +1,44 @@
+{
+  "term": "TCP reset",
+  "aka": ["RST", "TCP RST"],
+  "meaning": "One computer slams the phone down: a connection ends instantly, without goodbye, unread data is thrown away, and the program on the other side gets an error.",
+  "definition": "TCP segment with the RST flag set, which aborts or refuses a connection.",
+  "phrases": [
+    "error says connection was reset by peer",
+    "download breaks off suddenly because the other side hung up hard",
+    "trying a port where nothing listens gets refused immediately",
+    "killed the server process and all clients get an error immediately instead of a clean end",
+    "comcast cut off bittorrent in 2007 with forged hang up messages",
+    "econnreset pops up in my node log out of nowhere",
+    "abrupt close flag discards data",
+    "boss slams the phone mid sentence, the machine version"
+  ],
+  "examples": [
+    {
+      "work": "RFC 793",
+      "kind": "standard",
+      "year": 1981,
+      "how": "Defines when a reset must be sent."
+    },
+    {
+      "work": "Wireshark",
+      "kind": "software",
+      "year": null,
+      "how": "Marks segments that carry the RST flag."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9293: Transmission Control Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TCP reset attack",
+      "url": "https://en.wikipedia.org/wiki/TCP_reset_attack",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

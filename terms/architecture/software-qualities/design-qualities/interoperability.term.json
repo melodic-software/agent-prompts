@@ -1,0 +1,50 @@
+{
+  "term": "Interoperability",
+  "aka": [],
+  "meaning": "Products from different makers can exchange information and actually make use of what they receive, without special converters for every pair.",
+  "definition": "Compatibility subcharacteristic: ability of systems to exchange information and use what was exchanged.",
+  "phrases": [
+    "hospital systems cannot read each other's patient records",
+    "smart lamps from different brands should work with one app",
+    "send a message from one provider to users of another",
+    "our police, fire and ambulance computers can't pass each other the same report",
+    "people on mastodon and threads can follow each other although different companies run them",
+    "i export from one program and the other one knows right away which number is the price",
+    "different vendors, exchange data, common format",
+    "two people from different countries who both learned esperanto, but they're machines"
+  ],
+  "examples": [
+    {
+      "work": "Matter",
+      "kind": "standard",
+      "year": 2022,
+      "how": "Lets smart home devices of different brands work together"
+    },
+    {
+      "work": "HL7 FHIR",
+      "kind": "standard",
+      "year": 2014,
+      "how": "Defines how health care systems exchange patient data"
+    },
+    {
+      "work": "Email",
+      "kind": "software",
+      "year": null,
+      "how": "Providers exchange messages through shared protocols"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Interoperability – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Interoperability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ISO/IEC 25010 (ISO 25000 portal)",
+      "url": "https://iso25000.com/index.php/en/iso-25000-standards/iso-25010",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

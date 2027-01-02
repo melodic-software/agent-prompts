@@ -1,0 +1,38 @@
+{
+  "term": "Replace conditional with polymorphism",
+  "aka": [],
+  "meaning": "The same long if-else chain asks what type something is, over and over. I want each type to carry its own version of the behavior, so the asking disappears.",
+  "definition": "Refactoring that moves each branch of a type-based conditional into an overriding method on a subclass.",
+  "phrases": [
+    "same switch on type copied in five places",
+    "let each kind of object decide for itself what to do",
+    "adding a new enemy type means editing every if-else chain",
+    "get rid of a giant if-else about animals by giving each animal its own function",
+    "in minecraft each mob acts its own way, how to program that without endless ifs",
+    "i moved each case of my big switch into its own class and deleted the switch",
+    "classes instead of long if chain",
+    "boss shouldn't ask everybody's job, each worker just knows what to do, in code"
+  ],
+  "examples": [
+    {
+      "work": "Refactoring",
+      "kind": "book",
+      "year": 1999,
+      "how": "Catalog entry with worked example and step-by-step mechanics."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Code refactoring (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Code_refactoring",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Replace Conditional with Polymorphism",
+      "url": "https://refactoring.com/catalog/replaceConditionalWithPolymorphism.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

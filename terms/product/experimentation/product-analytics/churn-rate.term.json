@@ -1,0 +1,31 @@
+{
+  "term": "Churn rate",
+  "aka": ["churn", "attrition rate"],
+  "meaning": "The percentage of customers you lose in a month or a year, like water leaking out of a bucket.",
+  "definition": "Share of customers or recurring revenue lost during a period.",
+  "phrases": [
+    "what percent of our subscribers quit every month",
+    "new customers keep coming but the total does not grow",
+    "gym wants to know how many members it loses per year",
+    "we win a hundred clients a month and have no idea how many go",
+    "news says netflix loses around two percent of its members monthly",
+    "i divide the people who quit in may by everybody we had on may 1",
+    "share of subscribers lost per month",
+    "out of all the kids in the soccer club, how many stop each season"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Churn rate",
+      "url": "https://en.wikipedia.org/wiki/Churn_rate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SaaS Quick Ratio - ChartMogul",
+      "url": "https://chartmogul.com/saas-metrics/quick-ratio/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

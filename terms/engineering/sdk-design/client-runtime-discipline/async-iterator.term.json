@@ -1,0 +1,44 @@
+{
+  "term": "Async iterator",
+  "aka": ["Asynchronous iterator"],
+  "meaning": "You loop over items that arrive over time, such as pages from a server, and the loop waits for each one without freezing the rest of the program.",
+  "definition": "Iterator whose next operation returns an awaitable for the following item.",
+  "phrases": [
+    "loop over results that arrive one at a time from the network",
+    "fetch the next page only when my loop needs it",
+    "what does for await do in JavaScript",
+    "i download page after page and my loop is a mess of waiting and callbacks",
+    "read a chatgpt reply in my code piece by piece while it is still being written",
+    "my loop goes round whenever a new chat message comes in, and the window still reacts",
+    "loop that waits for each item",
+    "at running sushi i grab the next plate when it comes and keep chatting, as a loop"
+  ],
+  "examples": [
+    {
+      "work": "ECMAScript 2018",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Adds asynchronous iteration to the JavaScript language."
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "The async for statement loops over asynchronous iterators."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PEP 492",
+      "url": "https://peps.python.org/pep-0492/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AsyncIterator - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/AsyncIterator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Data-centric AI",
+  "aka": ["data-centric machine learning"],
+  "meaning": "Instead of tinkering with the program, you make an AI better by improving the examples it learns from: fixing wrong answers and adding the cases it gets wrong.",
+  "definition": "Approach to AI development that holds the model largely fixed and systematically improves the data.",
+  "phrases": [
+    "changing the network no longer helps, many of my examples are mislabeled",
+    "improve results by cleaning the examples instead of changing the program",
+    "factory camera misses rare scratches, should I collect more scratch photos",
+    "tried five architectures, all stuck at 87 percent, maybe the labels are the problem",
+    "andrew ng says stop tuning code and fix your examples, what does he call it",
+    "i keep the code frozen and only correct wrong tags, and accuracy climbs",
+    "better examples over better models",
+    "better flour instead of a fancier oven, is there a name for that with computers"
+  ],
+  "examples": [
+    {
+      "work": "Introduction to Data-Centric AI",
+      "kind": "website",
+      "year": null,
+      "how": "MIT course on finding and fixing problems in machine learning data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Data-Centric AI - MIT",
+      "url": "https://dcai.csail.mit.edu/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data-centric AI - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Data-centric_AI",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

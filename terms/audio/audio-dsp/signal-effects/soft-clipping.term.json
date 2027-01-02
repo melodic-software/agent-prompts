@@ -1,0 +1,38 @@
+{
+  "term": "Soft clipping",
+  "aka": [],
+  "meaning": "Gently rounding off the tops of a sound wave that gets too loud, instead of slicing them flat, so that it gets warm and slightly gritty rather than harsh.",
+  "definition": "Clipping with a gradual transfer curve that rounds peaks instead of flattening them.",
+  "phrases": [
+    "make my drums louder with warm grit instead of harsh crackle",
+    "rounded wave tops instead of flat ones when the level is too high",
+    "why does a tube amp break up so smoothly",
+    "my drum spikes stick out, i want them shaved with a gentle curve",
+    "ibanez tube screamer is smooth, boss ds-1 is harsh, what differs at the wave tops",
+    "i push the level too far and it gets fat and fuzzy, not crackly",
+    "gentle warm overload, rounded peaks",
+    "sand the corners instead of sawing them off, but on a sound that is too loud"
+  ],
+  "examples": [
+    {
+      "work": "Ibanez Tube Screamer",
+      "kind": "device",
+      "year": null,
+      "how": "Guitar pedal whose diodes round the peaks for a smooth overdrive."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Limiter",
+      "url": "https://en.wikipedia.org/wiki/Limiter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

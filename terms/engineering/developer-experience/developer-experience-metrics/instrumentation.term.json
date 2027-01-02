@@ -1,0 +1,44 @@
+{
+  "term": "Instrumentation",
+  "aka": [],
+  "meaning": "Adding code or probes to a program so that it reports what it does, how long that takes and what fails.",
+  "definition": "Adding code or agents to software so that it emits telemetry.",
+  "phrases": [
+    "make my own program report how long each step takes",
+    "add measuring points to the code so we can see what it does",
+    "our old billing service runs blind and gives us no data at all",
+    "nobody can tell what our program does at night because it reports nothing",
+    "new relic wants me to put its agent into my app so that it shows up",
+    "i write little timer start and stop lines around each function",
+    "put sensors into software code",
+    "mechanic's view: this software is an engine without sensors, how do i fit some"
+  ],
+  "examples": [
+    {
+      "work": "OpenTelemetry",
+      "kind": "software",
+      "year": null,
+      "how": "Offers libraries and agents that make programs report data."
+    },
+    {
+      "work": "Prometheus",
+      "kind": "software",
+      "year": null,
+      "how": "Client libraries let developers add measurements to their own code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Instrumentation (computer programming), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Instrumentation_(computer_programming)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dora.dev",
+      "url": "https://dora.dev/capabilities/monitoring-and-observability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "CSP channel",
+  "aka": ["Channel"],
+  "meaning": "I want a typed pipe inside my program through which one running task hands values to another, so that they need not share variables.",
+  "definition": "Synchronization and communication primitive through which concurrent tasks send and receive values.",
+  "phrases": [
+    "pipe between two goroutines to hand over results",
+    "pass values between tasks without a shared variable and a lock",
+    "the arrow operator in Go sends a value into what",
+    "how does one goroutine give its answer to another without a global",
+    "go proverb says share memory by communicating, with which thing do you do that",
+    "i write ch and a little arrow and the number comes out in the other function",
+    "goroutine tube send receive values",
+    "the air tube at the bank drive-through, but between two parts of my code"
+  ],
+  "examples": [
+    {
+      "work": "Go",
+      "kind": "software",
+      "year": null,
+      "how": "Channels are a built-in type of the language."
+    },
+    {
+      "work": "Rust",
+      "kind": "software",
+      "year": null,
+      "how": "Its standard library has channels for sending values between threads."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Go Concurrency Patterns: Pipelines and cancellation",
+      "url": "https://go.dev/blog/pipelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Channel (programming)",
+      "url": "https://en.wikipedia.org/wiki/Channel_(programming)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

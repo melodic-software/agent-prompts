@@ -1,0 +1,51 @@
+{
+  "term": "Turn-based tactics",
+  "aka": ["TBT", "turn-based tactical game"],
+  "meaning": "You lead a handful of soldiers through a single battle, one side moving after the other, and everything hangs on cover, position and chances to hit.",
+  "definition": "Strategy game of small-scale, turn-based battles with a given squad, decided by positioning and abilities.",
+  "phrases": [
+    "command a few soldiers behind cover, with a percent chance to hit",
+    "I want small battles to think through, without building a base army",
+    "what kind of fights does XCOM have",
+    "i want one tight fight to puzzle over, without an empire or a long story",
+    "into the breach, three robots on a tiny board against giant bugs",
+    "it says 95 percent, i fire, i miss, and now it's their go",
+    "squad cover hit chance alternating moves",
+    "planning a bank robbery on paper, where each one takes a step in order"
+  ],
+  "examples": [
+    {
+      "work": "Into the Breach",
+      "kind": "game",
+      "year": 2018,
+      "how": "Three machines fight enemies whose next attacks are shown."
+    },
+    {
+      "work": "XCOM: Enemy Unknown",
+      "kind": "game",
+      "year": 2012,
+      "how": "A squad moves between cover, with a hit chance for each shot."
+    },
+    {
+      "work": "UFO: Enemy Unknown",
+      "kind": "game",
+      "year": 1994,
+      "how": "Soldiers spend time units to hunt aliens in the dark."
+    }
+  ],
+  "sources": [
+    {
+      "title": "store.steampowered.com",
+      "url": "https://store.steampowered.com/app/4083460/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Turn-based tactics - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Turn-based_tactics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

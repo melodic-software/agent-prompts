@@ -1,0 +1,56 @@
+{
+  "term": "Consistent hashing",
+  "aka": [],
+  "meaning": "Spreading data over servers so that adding or removing one server moves only a small share of it, instead of reshuffling nearly everything.",
+  "definition": "Partitioning scheme that hashes keys and nodes onto a ring, so membership changes remap few keys.",
+  "phrases": [
+    "added one cache server and almost every item moved",
+    "spread keys over servers so that few move when one joins",
+    "ring picture with servers and keys placed around a circle",
+    "our cache is empty every time we add a machine because all keys change place",
+    "last.fm wrote a memcached library so that adding servers did not empty the cache",
+    "dots on a circle, and each item walks clockwise to the next server",
+    "add server move few keys",
+    "a new teacher comes and only a few kids change class, not the entire school"
+  ],
+  "examples": [
+    {
+      "work": "Dynamo: Amazon's Highly Available Key-value Store",
+      "kind": "paper",
+      "year": 2007,
+      "how": "Partitions data this way, with virtual nodes."
+    },
+    {
+      "work": "Consistent Hashing and Random Trees",
+      "kind": "paper",
+      "year": 1997,
+      "how": "Introduces the technique for web caches."
+    },
+    {
+      "work": "Apache Cassandra",
+      "kind": "software",
+      "year": null,
+      "how": "Places data on a ring of tokens owned by the servers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ar5iv.labs.arxiv.org",
+      "url": "https://ar5iv.labs.arxiv.org/html/2006.08067",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "par.nsf.gov",
+      "url": "https://par.nsf.gov/servlets/purl/10297716",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Consistent hashing (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Consistent_hashing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

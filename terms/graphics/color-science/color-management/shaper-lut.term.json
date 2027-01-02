@@ -1,0 +1,38 @@
+{
+  "term": "Shaper LUT",
+  "aka": ["Shaper"],
+  "meaning": "A small first table that redistributes brightness, so that the big color table after it has enough entries in the shadows and covers very bright values.",
+  "definition": "1D LUT that reshapes input values before a 3D LUT, distributing its grid points efficiently.",
+  "phrases": [
+    "dark areas show stripes after applying a color table to bright-range footage",
+    "prepare very bright values before they go into a color cube",
+    "the extra one-dimensional table at the start of a color cube file",
+    "my color cube only accepts zero to one, but the fire goes to 50",
+    "cube file in resolve with both lut_1d_size and lut_3d_size in it",
+    "without the little pre-table the dark corners go blocky, with it they are fine",
+    "1d before 3d table, squeeze range",
+    "like folding a big poster so it fits the envelope, for brightness tables"
+  ],
+  "examples": [
+    {
+      "work": "OpenColorIO",
+      "kind": "software",
+      "year": null,
+      "how": "Can include one when it bakes a color transform into a table."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Baking LUTs (OpenColorIO documentation)",
+      "url": "https://opencolorio.readthedocs.io/en/latest/tutorials/baking_luts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Lookup Tables to Accelerate Color Transformations - GPU Gems 2, NVIDIA",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-iii-high-quality-rendering/chapter-24-using-lookup-tables-accelerate-color",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

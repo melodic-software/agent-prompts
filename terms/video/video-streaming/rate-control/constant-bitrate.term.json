@@ -1,0 +1,44 @@
+{
+  "term": "Constant bitrate",
+  "aka": ["CBR"],
+  "meaning": "Every second of a video or sound file gets the same amount of data, whether the scene is a still wall or an explosion, so the sending load stays predictable.",
+  "definition": "Rate control mode holding bitrate steady regardless of content complexity.",
+  "phrases": [
+    "keep my live stream's upload at the same speed all the time",
+    "still scenes use as much data as action scenes in my file",
+    "which data rate mode should I choose in OBS for Twitch",
+    "my upload line is tight and peaks in wild scenes throw viewers off",
+    "old mp3s that were 128 from the first second to the last",
+    "the kilobit number never changes, even when the screen is black",
+    "fixed kbps throughout whole file",
+    "same scoop of soup for every plate, hungry or not, but with video data"
+  ],
+  "examples": [
+    {
+      "work": "OBS Studio",
+      "kind": "software",
+      "year": null,
+      "how": "Offered as a rate control mode for streaming."
+    },
+    {
+      "work": "Twitch",
+      "kind": "website",
+      "year": null,
+      "how": "Streamers are advised to send at a steady data rate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Constant bitrate",
+      "url": "https://en.wikipedia.org/wiki/Constant_bitrate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding Rate Control Modes",
+      "url": "https://slhck.info/video/2017/03/01/rate-control.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

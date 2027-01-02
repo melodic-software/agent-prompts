@@ -1,0 +1,44 @@
+{
+  "term": "prefers-color-scheme",
+  "aka": ["Color scheme preference"],
+  "meaning": "A website turns dark or light by itself, because it can ask which of the two looks the visitor has chosen for the whole device.",
+  "definition": "CSS media feature reporting whether the user prefers a light or dark color scheme.",
+  "phrases": [
+    "website should go dark automatically when my phone is in dark mode",
+    "find out in CSS whether the visitor wants a light or dark look",
+    "page switched to dark at sunset without my touching it",
+    "my white site blinds people at night, follow what they picked in windows",
+    "github has a sync with system choice for its look, how do they know",
+    "i flip the iphone to black and the website flips with it",
+    "css follow system dark setting",
+    "does the web page know that my laptop is set to the night look"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Its appearance setting can follow the system's light or dark choice."
+    },
+    {
+      "work": "MDN Web Docs",
+      "kind": "website",
+      "year": null,
+      "how": "Its theme setting offers to follow the operating system."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Media Queries Level 5, W3C",
+      "url": "https://www.w3.org/TR/mediaqueries-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "prefers-color-scheme, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-scheme",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

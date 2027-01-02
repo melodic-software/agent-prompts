@@ -1,0 +1,44 @@
+{
+  "term": "Time-travel debugging",
+  "aka": ["TTD", "reverse debugging"],
+  "meaning": "Going backward through a program's run, step by step, from the moment it failed to the point where a value first went wrong.",
+  "definition": "Debugging over a recorded execution that can be stepped both forward and backward.",
+  "phrases": [
+    "I stepped one line too far, can the debugger go back",
+    "want to run my program backward from the failure to its cause",
+    "value is already wrong when it stops, who changed it earlier",
+    "by the time it stops, the value has long been spoiled, i need to rewind",
+    "like the rewind button in braid, but for my code",
+    "i press step back and the variable gets its old value again",
+    "step backward through program execution",
+    "play the football match in reverse to see who lost the ball, but with code"
+  ],
+  "examples": [
+    {
+      "work": "GDB",
+      "kind": "software",
+      "year": null,
+      "how": "Has commands for stepping and continuing in reverse."
+    },
+    {
+      "work": "WinDbg",
+      "kind": "software",
+      "year": null,
+      "how": "Steps backward through recorded traces of Windows programs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Time Travel Debugging overview, Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debuggercmds/time-travel-debugging-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Time travel debugging, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Time_travel_debugging",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

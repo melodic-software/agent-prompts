@@ -1,0 +1,44 @@
+{
+  "term": "Drill-down",
+  "aka": ["drilling down"],
+  "meaning": "You click a total and see the parts it is made of, then click a part and see its parts, going deeper each time.",
+  "definition": "Interactive navigation from summary data into progressively more detailed levels of a hierarchy.",
+  "phrases": [
+    "click the yearly total to see months, then days",
+    "find out which store is behind the bad sales number",
+    "game screen where clicking a city's income shows every single source",
+    "costs jumped, i need to open the sum and see what's in it",
+    "in Google Analytics i click a country, then a region, then a city",
+    "i click on a bar and it opens into smaller bars, and those open again",
+    "click sum, see its parts",
+    "like russian dolls, i open one number and there are smaller numbers in it"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Power BI",
+      "kind": "software",
+      "year": null,
+      "how": "Charts with a hierarchy can open a value into its parts."
+    },
+    {
+      "work": "Tableau",
+      "kind": "software",
+      "year": null,
+      "how": "A hierarchy lets readers open a year into quarters and months."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Best practices for profiling game performance, Unity",
+      "url": "https://unity.com/how-to/best-practices-for-profiling-game-performance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rich Screen Reader Experiences for Accessible Data Visualization - MIT Visualization Group",
+      "url": "https://vis.csail.mit.edu/pubs/rich-screen-reader-vis-experiences/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Brotli",
+  "aka": ["br"],
+  "meaning": "Google's method for shrinking web text files before sending, usually smaller than the older common one, partly because it knows frequent web words in advance.",
+  "definition": "Lossless compression format from Google combining LZ77, Huffman coding and a static dictionary.",
+  "phrases": [
+    "Which newer method shrinks site files better than gzip",
+    "Make my style and code files as small as possible for sending",
+    "Which squeeze method do web font files use inside",
+    "my host lets me tick a second squeezer besides gzip, is it better",
+    "chrome accepts gzip, deflate and something with two letters, what is the last one",
+    "one server setting and my script went from 90 to 75 kilobytes, gzip couldn't",
+    "google's successor to gzip",
+    "that swiss bread roll thing that shrinks web pages"
+  ],
+  "examples": [
+    {
+      "work": "WOFF 2.0",
+      "kind": "standard",
+      "year": 2018,
+      "how": "The web font format compresses its font data with it."
+    },
+    {
+      "work": "RFC 7932",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Specifies the compressed data format."
+    },
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Accepts pages and files compressed with it over secure connections."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 7932: Brotli Compressed Data Format",
+      "url": "https://www.rfc-editor.org/rfc/rfc7932",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Brotli - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Brotli",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

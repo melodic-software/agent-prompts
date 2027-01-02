@@ -1,0 +1,44 @@
+{
+  "term": "GNU long option",
+  "aka": ["long flag"],
+  "meaning": "Settings for a command are typed as whole words after two small strokes, so you can read what they mean instead of guessing single letters.",
+  "definition": "Option spelled as a word after two hyphens, often paired with a short option.",
+  "phrases": [
+    "command settings as readable words instead of cryptic single letters",
+    "nobody understands the letters in my old backup script",
+    "two minus signs before a word in a Linux command",
+    "i wrote -r -a -z half a year ago and cannot remember what any of it means",
+    "git commit takes --message instead of -m, what are those spelled out ones called",
+    "i type two dashes, then a word like verbose, then enter",
+    "spelled out settings with two dashes",
+    "call people by full name, not by initials, but when telling linux what to do"
+  ],
+  "examples": [
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Offers word options beside one-letter ones in many commands."
+    },
+    {
+      "work": "GNU Core Utilities",
+      "kind": "software",
+      "year": null,
+      "how": "Offer readable word options beside many one-letter ones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Command-line_interface",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "getopt(1)",
+      "url": "https://man7.org/linux/man-pages/man1/getopt.1.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

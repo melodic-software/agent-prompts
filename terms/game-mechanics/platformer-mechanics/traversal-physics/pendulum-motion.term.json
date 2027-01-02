@@ -1,0 +1,50 @@
+{
+  "term": "Pendulum motion",
+  "aka": [],
+  "meaning": "Hanging from a fixed point, something swings back and forth: fastest at the lowest spot, slowest at the two ends.",
+  "definition": "Oscillation of a mass suspended from a pivot by a rod or rope, driven by gravity.",
+  "phrases": [
+    "hero on a rope should swing like a real weight",
+    "swing back and forth, fastest at the bottom, like a clock",
+    "when to let go of the rope to fly farthest",
+    "my wrecking ball goes at the same speed all the way across, looks fake",
+    "the big ball on a long wire in the science museum that goes to and fro all day",
+    "quick through the middle, stops for a blink at the side, comes back",
+    "weight on string goes to and fro",
+    "playground seat on chains, nobody pushes, why does it come back"
+  ],
+  "examples": [
+    {
+      "work": "Marvel's Spider-Man",
+      "kind": "game",
+      "year": 2018,
+      "how": "Web swinging dives, speeds up and rises in arcs."
+    },
+    {
+      "work": "Spider-Man 2",
+      "kind": "game",
+      "year": 2004,
+      "how": "Webs attach to buildings and the hero swings from them."
+    },
+    {
+      "work": "Foucault's pendulum at the Panthéon",
+      "kind": "event",
+      "year": 1851,
+      "how": "A long swinging weight showed that the Earth turns."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dl.digra.org",
+      "url": "https://dl.digra.org/index.php/dl/article/download/2861/2845/2904",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Physics Classroom: Pendulum Motion",
+      "url": "https://www.physicsclassroom.com/class/waves/Lesson-0/Pendulum-Motion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "IPv6",
+  "aka": ["Internet Protocol version 6"],
+  "meaning": "The newer way of numbering machines online, with very long addresses of digits and letters between colons, made because the old short numbers ran out.",
+  "definition": "Successor to IPv4, an Internet Protocol version with 128-bit addresses.",
+  "phrases": [
+    "very long internet address with letters and colons",
+    "give every device its own public address without running out",
+    "phone shows an address like 2001:db8::1 in network settings",
+    "provider shares one old address among many homes, how do i get my own from the new kind",
+    "t-mobile phones in the us only get the new long kind of address",
+    "what is my address site shows letters a to f and double colons",
+    "128 bit hexadecimal internet address",
+    "computer phone number as long as a serial key, with letters in it"
+  ],
+  "examples": [
+    {
+      "work": "RFC 8200",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Current specification of this version of the Internet Protocol."
+    },
+    {
+      "work": "World IPv6 Launch",
+      "kind": "event",
+      "year": 2012,
+      "how": "Large websites and providers turned it on permanently."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8200: Internet Protocol, Version 6 (IPv6) Specification",
+      "url": "https://www.rfc-editor.org/rfc/rfc8200",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IPv6",
+      "url": "https://en.wikipedia.org/wiki/IPv6",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

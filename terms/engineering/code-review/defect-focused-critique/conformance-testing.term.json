@@ -1,0 +1,50 @@
+{
+  "term": "Conformance testing",
+  "aka": ["Compliance testing"],
+  "meaning": "A product is examined against every demand of a published rulebook, so that it can officially claim to follow it and work with others that do.",
+  "definition": "Testing of whether a product meets the requirements of a standard, specification or regulation.",
+  "phrases": [
+    "prove that our device really follows the official specification",
+    "which official tests must I pass to use the logo",
+    "two browsers show the same page differently although the rules are public",
+    "we say we support usb, who decides whether that's true",
+    "acid3 page that gives browsers points out of 100",
+    "there's an official list with 300 points and my program must pass each",
+    "product versus official standard check",
+    "i make toys and a man goes through the norm line by line with my teddy"
+  ],
+  "examples": [
+    {
+      "work": "Vulkan",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Makers must pass a conformance test suite to claim support."
+    },
+    {
+      "work": "Acid3",
+      "kind": "website",
+      "year": null,
+      "how": "Public test page that scored how well browsers followed web standards."
+    },
+    {
+      "work": "Test262",
+      "kind": "software",
+      "year": null,
+      "how": "Official test suite for implementations of the JavaScript language standard."
+    }
+  ],
+  "sources": [
+    {
+      "title": "UAX #9: Unicode Bidirectional Algorithm",
+      "url": "https://www.unicode.org/reports/tr9/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conformance testing",
+      "url": "https://en.wikipedia.org/wiki/Conformance_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

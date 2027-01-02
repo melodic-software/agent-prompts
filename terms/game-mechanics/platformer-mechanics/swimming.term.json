@@ -1,0 +1,57 @@
+{
+  "term": "Swimming",
+  "aka": [],
+  "meaning": "In water, the character moves differently: slower, up and down as well as sideways, and often with a limited supply of air.",
+  "definition": "Water movement state with its own controls and physics, often with an air limit.",
+  "phrases": [
+    "character floats and runs out of breath in the lake level",
+    "make movement feel different once the player enters water",
+    "water levels in old Mario games where you tap to rise",
+    "my hero walks along the bottom of the lake as if it were land, looks wrong",
+    "mario paddling down to the sunken ship in jolly roger bay",
+    "i'm in the blue stuff, everything is slow and bubbles come out",
+    "diving controls up down air limit",
+    "splash splash, he does the frog arms and comes up again"
+  ],
+  "examples": [
+    {
+      "work": "Subnautica",
+      "kind": "game",
+      "year": 2014,
+      "how": "The player explores an alien ocean and watches the oxygen."
+    },
+    {
+      "work": "Super Mario 64",
+      "kind": "game",
+      "year": 1996,
+      "how": "Mario dives in three dimensions, and air runs out."
+    },
+    {
+      "work": "Ecco the Dolphin",
+      "kind": "game",
+      "year": 1992,
+      "how": "A dolphin explores the sea and must surface to breathe."
+    },
+    {
+      "work": "Super Mario Bros.",
+      "kind": "game",
+      "year": 1985,
+      "how": "Each tap lifts Mario a little in water levels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "System Reference Document 5.1",
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mariowiki.com",
+      "url": "https://www.mariowiki.com/Swim",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

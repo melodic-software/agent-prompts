@@ -1,0 +1,50 @@
+{
+  "term": "Reference resolution",
+  "aka": ["Virtual resolution", "Base resolution", "Design resolution"],
+  "meaning": "You design all menus for one chosen screen size, and the game enlarges or shrinks them from there for every other screen.",
+  "definition": "Resolution an interface or game is authored for, from which other screen resolutions are scaled.",
+  "phrases": [
+    "my buttons are tiny on a 4K monitor and huge on a laptop",
+    "which screen size should I design my game menus for",
+    "keep pixel art sharp and the same size on every monitor",
+    "do i have to draw my menus again for every phone",
+    "the unity canvas setting where you type 1920 by 1080 and it adapts",
+    "i draw everything for full hd and on my small laptop it just shrinks",
+    "base screen size menu design",
+    "like a sewing pattern in one size that gets enlarged for everybody else"
+  ],
+  "examples": [
+    {
+      "work": "Celeste",
+      "kind": "game",
+      "year": 2018,
+      "how": "Its pixel art is drawn small and enlarged to the screen."
+    },
+    {
+      "work": "Godot Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Projects set a base window size that is stretched to the screen."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Its interface system scales layouts from a size that developers choose."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Canvas Scaler - Unity UI",
+      "url": "https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/script-CanvasScaler.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multiple resolutions - Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/multiple_resolutions.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

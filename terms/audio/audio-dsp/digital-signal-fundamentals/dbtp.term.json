@@ -1,0 +1,50 @@
+{
+  "term": "dBTP",
+  "aka": ["decibels true peak"],
+  "meaning": "The unit for the very highest points of the finished sound wave, including those between the stored points; streaming services often ask that it stay below minus one.",
+  "definition": "Unit of true peak level, in decibels relative to digital full scale.",
+  "phrases": [
+    "what does a maximum of minus one mean in streaming delivery specs",
+    "meter shows plus 0.4 although my file never goes over zero",
+    "unit for the ceiling in my mastering limiter",
+    "my master was rejected because its highest point has to stay under minus 1 of something",
+    "spotify's tips for artists say keep the top below minus 1, minus 1 what",
+    "two letters behind the minus 1.0 in the ceiling box that i don't know",
+    "unit for real wave maximum, streaming",
+    "my tv delivery sheet limits the highest points to minus two, in which unit"
+  ],
+  "examples": [
+    {
+      "work": "EBU R 128",
+      "kind": "standard",
+      "year": 2010,
+      "how": "European broadcast recommendation that states its maximum peak in this unit."
+    },
+    {
+      "work": "ITU-R BS.1770",
+      "kind": "standard",
+      "year": 2006,
+      "how": "Describes how true peak level is measured."
+    },
+    {
+      "work": "Youlean Loudness Meter",
+      "kind": "software",
+      "year": null,
+      "how": "Shows the true peak beside the loudness of a track."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EBU Recommendation R 128",
+      "url": "https://tech.ebu.ch/docs/r/r128.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dBFS - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/DBFS",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

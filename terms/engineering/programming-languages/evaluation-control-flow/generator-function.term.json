@@ -1,0 +1,50 @@
+{
+  "term": "Generator function",
+  "aka": ["Generator"],
+  "meaning": "A function hands out one result, pauses there, and continues from the same spot when I ask for the next one, instead of building the whole list first.",
+  "definition": "Function that yields a sequence of values lazily, suspending after each and retaining state.",
+  "phrases": [
+    "return values one at a time instead of a huge list",
+    "function that remembers where it stopped between calls",
+    "what does \"yield\" do in Python",
+    "reading a 20 gigabyte log into a list kills my memory, i want line after line",
+    "javascript function with a little star behind the word, i call next for each value",
+    "i say next and get 1, next and get 2, and it just sits there in between",
+    "function pausing between handed out values",
+    "a pez dispenser, one candy for each push and never the whole pack at once"
+  ],
+  "examples": [
+    {
+      "work": "C++",
+      "kind": "software",
+      "year": null,
+      "how": "Methods with \"yield return\" hand out elements one by one."
+    },
+    {
+      "work": "JavaScript",
+      "kind": "software",
+      "year": null,
+      "how": "Functions marked with an asterisk can pause at \"yield\"."
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "A function that contains \"yield\" produces its values on demand."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Python documentation",
+      "url": "https://docs.python.org/3/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "function*, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function*",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

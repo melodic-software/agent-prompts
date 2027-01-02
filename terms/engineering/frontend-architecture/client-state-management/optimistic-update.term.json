@@ -1,0 +1,56 @@
+{
+  "term": "Optimistic update",
+  "aka": ["optimistic UI", "optimistic mutation", "Optimistic UI update"],
+  "meaning": "An app shows the result of your tap right away, as if it had already been saved, while the request to the server is still on its way.",
+  "definition": "UI update applied before server confirmation, rolled back if the request fails.",
+  "phrases": [
+    "make the like button react instantly without waiting for the server",
+    "new comment should appear in the list before saving has finished",
+    "my chat message appears at once, marked as still sending",
+    "every checkbox waits a whole second for the backend, i want it to feel immediate",
+    "instagram heart fills the instant i tap it, even with bad reception",
+    "i add a todo and it's there at once, a bit gray, then turns normal",
+    "show change before server confirms",
+    "the waiter says it's done before the kitchen has even heard the order"
+  ],
+  "examples": [
+    {
+      "work": "Linear",
+      "kind": "software",
+      "year": null,
+      "how": "Issue changes appear locally first and then sync to the server."
+    },
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "The useOptimistic hook exists for this purpose."
+    },
+    {
+      "work": "TanStack Query",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation has a guide for this pattern."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Optimistic Updates, TanStack Query",
+      "url": "https://tanstack.com/query/latest/docs/framework/react/guides/optimistic-updates",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Svelte: $derived",
+      "url": "https://svelte.dev/docs/svelte/$derived",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local-first software: You own your data, in spite of the cloud",
+      "url": "https://www.inkandswitch.com/essay/local-first/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

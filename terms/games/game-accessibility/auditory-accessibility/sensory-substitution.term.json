@@ -1,0 +1,50 @@
+{
+  "term": "Sensory substitution",
+  "aka": [],
+  "meaning": "Information normally taken in by one sense is delivered through another, such as pictures felt as vibrations on the skin or sounds shown as light.",
+  "definition": "Conveying information normally received by one sense through another, such as touch for vision.",
+  "phrases": [
+    "Can a deaf player feel footsteps through the controller instead?",
+    "Device that lets blind people see with their tongue or skin",
+    "Turn warning sounds into vibration or something visible",
+    "i am deaf and want to notice the doorbell and the music some other way",
+    "fortnite can draw footsteps as symbols in a ring, so you see what others hear",
+    "the vest buzzes on my back whenever there is a loud noise",
+    "hear images, feel music",
+    "can my blind friend see with his tummy if a machine tickles it"
+  ],
+  "examples": [
+    {
+      "work": "Fortnite",
+      "kind": "game",
+      "year": 2017,
+      "how": "An option shows nearby sounds such as footsteps as visual markers."
+    },
+    {
+      "work": "Vision Substitution by Tactile Image Projection",
+      "kind": "paper",
+      "year": 1969,
+      "how": "Blind people perceived camera images through vibrating points on their backs."
+    },
+    {
+      "work": "BrainPort",
+      "kind": "device",
+      "year": null,
+      "how": "Passes camera images to the tongue as patterns of gentle stimulation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2109.01202",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sensory substitution",
+      "url": "https://en.wikipedia.org/wiki/Sensory_substitution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

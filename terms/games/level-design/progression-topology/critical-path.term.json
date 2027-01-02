@@ -1,0 +1,44 @@
+{
+  "term": "Critical path",
+  "aka": ["Golden path", "critpath"],
+  "meaning": "The route that you must take to finish a level, without any detours to secrets or extras. Everything else beside it is voluntary.",
+  "definition": "Shortest intended route through a level, including everything required to finish it.",
+  "phrases": [
+    "Which way through the level is required and what is extra?",
+    "Make sure every player can get from start to end",
+    "I want to finish God of War without any side areas",
+    "how long does my level take if somebody skips everything optional",
+    "dead space, the blue line on the floor to where you must go",
+    "i just follow what you have to do and ignore all side rooms",
+    "must do route only, no extras",
+    "like the ikea floor arrows, the way everybody has to go, in a game level"
+  ],
+  "examples": [
+    {
+      "work": "God of War",
+      "kind": "game",
+      "year": 2018,
+      "how": "A main story route runs past many voluntary side areas."
+    },
+    {
+      "work": "Half-Life 2",
+      "kind": "game",
+      "year": 2004,
+      "how": "One main route leads through the game, with small supply detours."
+    }
+  ],
+  "sources": [
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/design/difficulty-levels-and-why-you-should-never-use-them",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Layout, The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/layout",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

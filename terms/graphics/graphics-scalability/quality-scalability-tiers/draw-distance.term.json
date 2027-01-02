@@ -1,0 +1,50 @@
+{
+  "term": "Draw distance",
+  "aka": ["view distance", "render distance"],
+  "meaning": "How far into the landscape a game still shows things; beyond that, hills and buildings are missing or hidden in haze.",
+  "definition": "Maximum distance from the camera at which the world or an object class is rendered.",
+  "phrases": [
+    "buildings suddenly appear on the horizon as I drive",
+    "setting for how far into the landscape I can see",
+    "why does Silent Hill hide the street in fog",
+    "my pc is weak, can i make the world end sooner",
+    "minecraft slider that says how many chunks away i can see",
+    "the hill in front of me is there, but behind it just nothing",
+    "far scenery visibility range setting",
+    "sailor asks from how many miles off a coast shows up in a game"
+  ],
+  "examples": [
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "A setting decides how many chunks around the player are shown."
+    },
+    {
+      "work": "Silent Hill",
+      "kind": "game",
+      "year": 1999,
+      "how": "Thick fog hides how little of the town is drawn."
+    },
+    {
+      "work": "Turok: Dinosaur Hunter",
+      "kind": "game",
+      "year": 1997,
+      "how": "Dense fog covers the near limit of the jungle."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Decal Renderer Feature (Unity URP)",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@14.0/manual/renderer-feature-decal.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Draw distance",
+      "url": "https://en.wikipedia.org/wiki/Draw_distance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

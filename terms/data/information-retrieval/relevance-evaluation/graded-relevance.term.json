@@ -1,0 +1,44 @@
+{
+  "term": "Graded relevance",
+  "aka": [],
+  "meaning": "When people judge how well each search result fits, they can say perfect, good, fair or bad instead of only yes or no.",
+  "definition": "Relevance judgment scale with several levels, from not relevant to perfectly relevant.",
+  "phrases": [
+    "yes or no is too crude for judging whether a result fits",
+    "score search results from zero to three by how useful they are",
+    "our raters disagree because some results are only partly helpful",
+    "some hits answer half the question, our yes-no scoring throws that away",
+    "google's raters have a scale from fails to meet up to fully meets",
+    "i give each result zero to three stars, depending on how much it helped",
+    "several levels of usefulness per hit",
+    "like school marks for search results, not just passed or failed"
+  ],
+  "examples": [
+    {
+      "work": "TREC Deep Learning Track",
+      "kind": "event",
+      "year": 2019,
+      "how": "Its judges rated passages on a scale of four levels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Metrics and scoring",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Discounted cumulative gain",
+      "url": "https://en.wikipedia.org/wiki/Discounted_cumulative_gain",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

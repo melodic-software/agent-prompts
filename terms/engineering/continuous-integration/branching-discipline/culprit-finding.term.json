@@ -1,0 +1,38 @@
+{
+  "term": "Culprit finding",
+  "aka": [],
+  "meaning": "Tests passed this morning and fail now, and a machine should work out which one of the many code changes in between is to blame.",
+  "definition": "Search, usually automated, for the change that broke a test or build.",
+  "phrases": [
+    "tests broke somewhere in the last fifty changes, which one did it",
+    "automatically point to the change that caused the failure",
+    "whose change broke last night's run at our company",
+    "everything got slower since monday, forty people committed, i need the one who did it",
+    "git bisect asks good or bad until it names one, is there a robot for that",
+    "a bot wrote under my change that it broke the tests and was taken out again",
+    "which commit broke tests automatic search",
+    "detective wanted, who of us left the gate open last night, in the code i mean"
+  ],
+  "examples": [
+    {
+      "work": "Software Engineering at Google",
+      "kind": "book",
+      "year": 2020,
+      "how": "Explains how Google isolates the change behind a failing test"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Test encyclopedia (Bazel)",
+      "url": "https://bazel.build/reference/test-encyclopedia",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Engineering at Google: Continuous Integration",
+      "url": "https://abseil.io/resources/swe-book/html/ch23.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

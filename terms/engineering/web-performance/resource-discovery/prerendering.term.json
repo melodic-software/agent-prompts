@@ -1,0 +1,38 @@
+{
+  "term": "Prerendering",
+  "aka": ["Full prerender", "Prerender"],
+  "meaning": "The browser guesses which page you will open next, loads and draws it completely in the background, and shows it instantly when you click.",
+  "definition": "Loading and rendering a likely next page in the background, then activating it on navigation.",
+  "phrases": [
+    "next page is there instantly the moment I click",
+    "build the whole next page invisibly before the visitor clicks",
+    "page opens immediately when I press enter in the address bar",
+    "i want the checkout page fully ready behind the scenes before the customer gets there",
+    "chrome setting that loads and draws pages before i visit them",
+    "no spinner, no white flash, the next article simply stands there",
+    "hidden full page load before click",
+    "the next stage set is already built behind the curtain while this scene is still playing"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Can build a probable page in advance while you type its address."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prerender pages in Chrome - Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/web-platform/prerender-pages",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prerender - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Prerender",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

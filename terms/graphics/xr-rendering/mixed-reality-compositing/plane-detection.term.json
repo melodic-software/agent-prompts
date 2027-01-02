@@ -1,0 +1,51 @@
+{
+  "term": "Plane detection",
+  "aka": ["surface detection", "plane finding"],
+  "meaning": "I move my phone around, and it finds the flat tabletop or floor in the camera view, so that I can set a virtual object down on it.",
+  "definition": "Detection of flat real-world surfaces, with pose and extent, from camera or depth data.",
+  "phrases": [
+    "app asks me to move my phone slowly to find the floor",
+    "put a virtual sofa on my real floor",
+    "board game that sits on my real table through the phone",
+    "my digital vase hovers in the air because the phone never found the desk",
+    "ikea place makes me sweep the phone across the carpet before the chair lands",
+    "white dots and a patterned patch spread over my carpet on the phone screen",
+    "find even spot through camera",
+    "mason with a spirit level asks if a phone can spot an even surface"
+  ],
+  "examples": [
+    {
+      "work": "Angry Birds AR: Isle of Pigs",
+      "kind": "game",
+      "year": 2019,
+      "how": "Places its towers on a real floor or table."
+    },
+    {
+      "work": "Minecraft Earth",
+      "kind": "game",
+      "year": 2019,
+      "how": "Players set small block worlds down on real surfaces."
+    },
+    {
+      "work": "IKEA Place",
+      "kind": "software",
+      "year": null,
+      "how": "Finds the floor so that virtual furniture can stand on it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Plane detection - AR Foundation",
+      "url": "https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@6.0/manual/features/plane-detection.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spatial mapping",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/spatial-mapping",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

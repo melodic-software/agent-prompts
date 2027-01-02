@@ -1,0 +1,50 @@
+{
+  "term": "Verticality",
+  "aka": [],
+  "meaning": "A game place uses height well: you climb, drop, look down on others and fight or explore on several floors instead of on one flat plane.",
+  "definition": "Use of height, through floors, ledges and drops, to shape movement, sightlines and combat.",
+  "phrases": [
+    "my level feels flat, like everything happens on one floor",
+    "fights on rooftops, balconies and streets at the same time",
+    "how to use height so that players look and move up and down",
+    "everyone runs in circles on the ground, nobody is ever over or under you",
+    "titanfall, running along walls and fighting on roofs and in the houses below",
+    "i'm on the balcony, one guy is in the cellar, another on the crane",
+    "upstairs downstairs roofs cellars gameplay",
+    "my kid says his game is a climbing frame and mine only a sandbox"
+  ],
+  "examples": [
+    {
+      "work": "The Legend of Zelda: Tears of the Kingdom",
+      "kind": "game",
+      "year": 2023,
+      "how": "Exploration spans sky islands, the surface and a deep underground."
+    },
+    {
+      "work": "Titanfall",
+      "kind": "game",
+      "year": 2014,
+      "how": "Pilots run along walls and jump between rooftops and streets."
+    },
+    {
+      "work": "Assassin's Creed",
+      "kind": "game",
+      "year": 2007,
+      "how": "Players climb buildings and cross cities over the rooftops."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dev.epicgames.com",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/designer-01-project-setup-and-level-blockout-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Verticality, The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/layout/flow/verticality",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

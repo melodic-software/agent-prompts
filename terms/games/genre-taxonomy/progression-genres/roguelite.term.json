@@ -1,0 +1,63 @@
+{
+  "term": "Roguelite",
+  "aka": ["rogue-lite"],
+  "meaning": "When you die you start over in newly shuffled levels, but you keep some upgrades or unlocks, so later attempts get easier or more varied.",
+  "definition": "Game borrowing roguelike randomness and permadeath but loosening other rules, often adding meta-progression.",
+  "phrases": [
+    "game where dying restarts everything but I keep some upgrades",
+    "I want short random attempts that still make lasting progress",
+    "escaping the underworld again and again, stronger each time",
+    "losing everything when i die is too harsh, a bit of it should stay",
+    "rogue legacy, where my child takes over and spends my gold on the castle",
+    "i died, woke up at the camp, bought more health and went in again",
+    "random runs permanent upgrades after death",
+    "groundhog day, only i wake up a little stronger each morning"
+  ],
+  "examples": [
+    {
+      "work": "Hades",
+      "kind": "game",
+      "year": 2018,
+      "how": "Each escape attempt ends in death, yet upgrades and story continue."
+    },
+    {
+      "work": "Dead Cells",
+      "kind": "game",
+      "year": 2017,
+      "how": "Cells brought to safety unlock new equipment for later runs."
+    },
+    {
+      "work": "Rogue Legacy",
+      "kind": "game",
+      "year": 2013,
+      "how": "Gold from a dead hero buys upgrades for the heirs."
+    },
+    {
+      "work": "The Binding of Isaac",
+      "kind": "game",
+      "year": 2011,
+      "how": "Random rooms and items each run, with new items unlocked over time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/blog/ares-interactive-live-service-games",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Roguelike",
+      "url": "https://en.wikipedia.org/wiki/Roguelike",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.wikipedia.com/wiki/Roguelike",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

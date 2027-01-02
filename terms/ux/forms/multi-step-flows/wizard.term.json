@@ -1,0 +1,50 @@
+{
+  "term": "Wizard",
+  "aka": ["Multi-step form", "Form wizard", "Step-by-step form"],
+  "meaning": "A program leads me through a complicated setup one screen after another, in a fixed order, with Back and Next buttons until Finish.",
+  "definition": "Sequence of screens guiding users step by step through a complex task, often branching on answers.",
+  "phrases": [
+    "screens with Back, Next and Finish that lead me through",
+    "split a complicated setup into easy steps in order",
+    "installing a program on Windows, clicking Next again and again",
+    "new users are lost in our settings, take them by the hand step by step",
+    "turbotax walks me through my taxes screen by screen",
+    "step 2 of 5 is written at the top, i can only go forward or back",
+    "step by step setup with next",
+    "that thing with the pointy hat in computer programs that sets stuff up for you"
+  ],
+  "examples": [
+    {
+      "work": "InstallShield",
+      "kind": "software",
+      "year": null,
+      "how": "Creates installers that guide people through setup screen by screen."
+    },
+    {
+      "work": "TurboTax",
+      "kind": "software",
+      "year": null,
+      "how": "Leads people through a tax return with a series of questions."
+    },
+    {
+      "work": "Windows 95",
+      "kind": "software",
+      "year": null,
+      "how": "Guided people through tasks such as adding a printer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wizard (software) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wizard_(software)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wizards: Definition and Design Recommendations (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/wizards/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

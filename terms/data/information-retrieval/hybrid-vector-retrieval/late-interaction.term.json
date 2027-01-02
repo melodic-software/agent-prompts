@@ -1,0 +1,44 @@
+{
+  "term": "Late interaction",
+  "aka": [],
+  "meaning": "Comparing a question with a text word by word at the last moment: each question word finds its best partner in meaning, although the text was prepared beforehand.",
+  "definition": "Retrieval model that encodes query and document separately and compares their token vectors at search time.",
+  "phrases": [
+    "one summary of meaning for a whole paragraph loses the small details",
+    "match every question word to its closest word in texts processed earlier",
+    "document search needs finer comparison without the slow reading of each pair",
+    "one vector per paragraph misses the model number, and reading every pair is too slow",
+    "colbert keeps a vector for every word and compares them only at the end",
+    "for every word of my question it takes the best matching word, then adds those up",
+    "maxsim over word vectors",
+    "question and text prepare alone and meet only at the end, word against word"
+  ],
+  "examples": [
+    {
+      "work": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+      "kind": "paper",
+      "year": 2020,
+      "how": "Introduced the method under this name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ColPali (Hugging Face)",
+      "url": "https://huggingface.co/blog/manu/colpali",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "release notes",
+      "url": "https://docs.nvidia.com/nemo/automodel/v0.5/whats-new/release-notes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+      "url": "https://arxiv.org/abs/2004.12832",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

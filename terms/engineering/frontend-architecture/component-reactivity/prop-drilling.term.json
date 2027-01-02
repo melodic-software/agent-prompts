@@ -1,0 +1,44 @@
+{
+  "term": "Prop drilling",
+  "aka": [],
+  "meaning": "A value is handed down through many layers of screen building blocks that do not need it, only so that one deep inside can use it.",
+  "definition": "Passing props through intermediate components that only forward them to a deeper one.",
+  "phrases": [
+    "passing the same value through five components that never use it",
+    "how to get the user name deep down without handing it through everything",
+    "renaming one value means editing every component in between",
+    "i hand the theme color from parent to child to grandchild just for one button",
+    "react docs show a tree where one value trickles through every box before context fixes it",
+    "my component takes a user value, doesn't use it, and just hands it to the next",
+    "passing props through middle components",
+    "a note in class that ten kids pass on though only the last one may read it"
+  ],
+  "examples": [
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation names the problem and offers context as a remedy."
+    },
+    {
+      "work": "Vue.js",
+      "kind": "software",
+      "year": null,
+      "how": "Its guide presents provide and inject as the remedy."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Passing Data Deeply with Context, React",
+      "url": "https://react.dev/learn/passing-data-deeply-with-context",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prop Drilling, Kent C. Dodds",
+      "url": "https://kentcdodds.com/blog/prop-drilling",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

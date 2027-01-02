@@ -1,0 +1,51 @@
+{
+  "term": "Tile-matching game",
+  "aka": ["Tile matching", "tile-matching video game", "Tile-matching puzzle"],
+  "meaning": "A puzzle where pieces disappear when you bring enough of the same color or kind together, whether you swap, drop or shoot them into place.",
+  "definition": "Puzzle game of manipulating tiles so that those meeting a matching criterion clear.",
+  "phrases": [
+    "puzzle where same-colored pieces vanish when they touch",
+    "general name for games like Candy Crush and Puyo Puyo together",
+    "I want a relaxing puzzle about clearing groups of identical pieces",
+    "i want to clear a board of colorful bits while listening to a podcast",
+    "everything from dr. mario to bejeweled where equal colors vanish",
+    "four reds came together, popped, and all the stuff above slid down",
+    "same color pieces pop clear board",
+    "grandma's candy, jewel and bubble games, what do they all have in common"
+  ],
+  "examples": [
+    {
+      "work": "Candy Crush Saga",
+      "kind": "game",
+      "year": 2012,
+      "how": "Swapped candies vanish in lines of three or more."
+    },
+    {
+      "work": "Puyo Puyo",
+      "kind": "game",
+      "year": 1991,
+      "how": "Falling blobs vanish when four of one color touch."
+    },
+    {
+      "work": "Columns",
+      "kind": "game",
+      "year": 1990,
+      "how": "Falling stacks of jewels vanish when three align."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tile-matching video game - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tile-matching_video_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.wikipedia.com/wiki/Card_game_video_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

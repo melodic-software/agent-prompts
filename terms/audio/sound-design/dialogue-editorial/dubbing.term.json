@@ -1,0 +1,44 @@
+{
+  "term": "Dubbing",
+  "aka": ["language dubbing", "foreign-language dubbing"],
+  "meaning": "The actors on screen speak another language than the one we hear, because other performers have recorded their lines again to match the lips.",
+  "definition": "Post-production replacement of dialogue, usually with another language, synchronized to picture.",
+  "phrases": [
+    "the actor's mouth doesn't match the words I'm hearing",
+    "want to watch this foreign show without reading subtitles",
+    "put my video's speech into Spanish with new voice actors",
+    "my kids can't read yet, the japanese cartoon must speak our language",
+    "squid game in english, the faces speak korean but i hear americans",
+    "his mouth moves three times but i hear one word",
+    "foreign film with replaced voices",
+    "in germany bruce willis speaks perfect german, did he learn that"
+  ],
+  "examples": [
+    {
+      "work": "Squid Game",
+      "kind": "series",
+      "year": 2021,
+      "how": "Many viewers outside Korea heard it with voices in their own language."
+    },
+    {
+      "work": "The Good, the Bad and the Ugly",
+      "kind": "film",
+      "year": 1966,
+      "how": "Actors of several languages were given matching voices after the shoot."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Neural Style-Preserving Visual Dubbing",
+      "url": "https://arxiv.org/abs/1909.02518",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dubbing - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dubbing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

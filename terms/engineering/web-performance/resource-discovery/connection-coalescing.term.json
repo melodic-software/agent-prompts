@@ -1,0 +1,38 @@
+{
+  "term": "Connection coalescing",
+  "aka": ["HTTP/2 connection coalescing"],
+  "meaning": "The browser notices that two different website names lead to the same server and uses the line it already has open for both.",
+  "definition": "HTTP/2 or HTTP/3 reuse of one connection for multiple origins covered by the same server certificate.",
+  "phrases": [
+    "images from another subdomain load over the already open line",
+    "avoid a second setup when two hostnames share a server and certificate",
+    "request for one website name arrives on the line of another",
+    "is spreading files over several subdomains pointless if the browser merges them anyway",
+    "cloudflare and firefox trial where cdnjs files came over the page's own line",
+    "network tab shows the same connection id for two different site names",
+    "two hostnames one browser connection",
+    "two letters for different flats in one house, the postman climbs the stairs once"
+  ],
+  "examples": [
+    {
+      "work": "Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "Reuses HTTP/2 connections across hostnames that one certificate covers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HTTP/2 connection coalescing",
+      "url": "https://daniel.haxx.se/blog/2016/08/18/http2-connection-coalescing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Connection coalescing experiments (Cloudflare)",
+      "url": "https://blog.cloudflare.com/connection-coalescing-experiments/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

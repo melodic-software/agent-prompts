@@ -1,0 +1,38 @@
+{
+  "term": "Fixed positioning",
+  "aka": ["position: fixed"],
+  "meaning": "A bar or button stays at exactly the same spot on the screen the whole time, while the page moves along underneath it.",
+  "definition": "CSS positioning relative to the viewport, so the box stays put during scrolling.",
+  "phrases": [
+    "The chat button stays in the corner however far I scroll",
+    "I want the menu bar always visible at the top edge",
+    "A cookie notice sits at the bottom while the page moves",
+    "i want a back-to-top arrow that never leaves the corner",
+    "gmail's compose button on the phone hovers lower right while the mails slide by",
+    "i roll the page and the bar at the top does not move along",
+    "button always same screen spot",
+    "like a fly on the train window while the fields rush past"
+  ],
+  "examples": [
+    {
+      "work": "Bootstrap",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a navigation bar that stays at the window edge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Positioned Layout Module Level 3",
+      "url": "https://www.w3.org/TR/css-position-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "position",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/position",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

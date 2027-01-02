@@ -1,0 +1,56 @@
+{
+  "term": "Git hook",
+  "aka": [],
+  "meaning": "A small program of yours that the version history tool starts by itself at certain moments, such as before recording a change or before sending it to others.",
+  "definition": "Script Git runs automatically at a repository event, such as commit or push.",
+  "phrases": [
+    "run my own script automatically every time I record or send a change",
+    "where do I put a script that checks the message of each change",
+    "a hidden folder in my repository has sample scripts ending in .sample",
+    "i forget to reinstall the packages after pulling, could git start that itself",
+    "husky starts scripts in my javascript project when i push, what is it built on",
+    "i put a file called post-merge into the hidden git folder and now it runs itself",
+    "start own script on git push",
+    "tripwire that wakes my little program whenever somebody sends in their version"
+  ],
+  "examples": [
+    {
+      "work": "Pro Git",
+      "kind": "book",
+      "year": 2009,
+      "how": "Explains scripts that run on the developer's computer or the server."
+    },
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Creates sample scripts in the hooks folder of a new repository."
+    },
+    {
+      "work": "Husky",
+      "kind": "software",
+      "year": null,
+      "how": "Helps JavaScript projects share such scripts with the whole team."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Git hooks - Pro Git",
+      "url": "https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software regression",
+      "url": "https://en.wikipedia.org/wiki/Software_regression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "thoughtworks.com",
+      "url": "https://www.thoughtworks.com/en-cn/insights/blog/pre-commit-don-t-git-hooked",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

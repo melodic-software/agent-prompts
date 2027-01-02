@@ -1,0 +1,44 @@
+{
+  "term": "Required review",
+  "aka": ["Required approval", "Required reviewer approval"],
+  "meaning": "A rule that locks the main version of the code until at least one other person has looked at the change and said yes.",
+  "definition": "Branch protection rule or policy blocking merge until specified reviewers, or enough of them, approve.",
+  "phrases": [
+    "stop people from putting code in without anyone else looking at it",
+    "cannot add my own code until a colleague agrees",
+    "GitHub blocks my change because nobody has approved it yet",
+    "an intern put something straight into the live version, how do i make that impossible",
+    "like the two launch keys at the start of wargames, nobody can release code alone",
+    "merge button stays gray and says at least one approval is needed",
+    "mandatory approval before merging",
+    "at our bank two people sign each transfer, i want that lock for our code"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Protected branches can demand approving reviews before merging."
+    },
+    {
+      "work": "GitLab",
+      "kind": "website",
+      "year": null,
+      "how": "Approval rules set who must approve a merge request."
+    }
+  ],
+  "sources": [
+    {
+      "title": "About protected branches - GitHub Docs",
+      "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "par.nsf.gov",
+      "url": "https://par.nsf.gov/servlets/purl/10539256",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

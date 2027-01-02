@@ -1,0 +1,44 @@
+{
+  "term": "Pyramid of Pain",
+  "aka": [],
+  "meaning": "A triangle-shaped picture ranking the traces hackers leave by how much it bothers them when defenders block each kind, from easily swapped file fingerprints to their hard-to-change habits.",
+  "definition": "David Bianco's model ranking indicator types by the cost to adversaries when defenders deny them.",
+  "phrases": [
+    "triangle diagram with file hashes at the bottom and hacker habits on top",
+    "which clues should we detect so attackers cannot simply switch to new ones",
+    "blocked their address and the next day they used another one",
+    "we keep blocking ip addresses and it doesn't bother the hackers, what would really hurt them",
+    "looks like the food chart from school, but about how annoying things are for hackers",
+    "slide with colored layers labelled trivial, easy, simple, annoying, challenging, tough",
+    "hacker clues ranked easy to tough",
+    "where do i hit a thief so it costs him most, his gloves, his van or his habits"
+  ],
+  "examples": [
+    {
+      "work": "The Pyramid of Pain",
+      "kind": "paper",
+      "year": 2013,
+      "how": "David Bianco's blog post introduced the model."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Threat model (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Threat_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Pyramid of Pain (David Bianco)",
+      "url": "https://detect-respond.blogspot.com/2013/03/the-pyramid-of-pain.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Awesome Detection Engineering",
+      "url": "https://github.com/infosecB/awesome-detection-engineering",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

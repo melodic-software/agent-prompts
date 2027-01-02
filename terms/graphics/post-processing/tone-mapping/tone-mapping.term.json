@@ -1,0 +1,44 @@
+{
+  "term": "Tone mapping",
+  "aka": ["tonemapping", "tone reproduction"],
+  "meaning": "A scene has far brighter and darker light than a screen can show, so a curve squeezes it into the screen's range without bright parts turning flat white.",
+  "definition": "Compression of high-dynamic-range scene luminance into a display's narrower range, usually with a tone curve.",
+  "phrases": [
+    "bright areas in my render are just flat white",
+    "fit sunlight and shadow into what a normal screen can show",
+    "colors look washed out after switching the render's brightness curve",
+    "my sun lamp turns the wall into a white blob, whatever its color",
+    "blender setting called filmic that stops sunny renders from burning out",
+    "the sun should look very bright but i still want color in it",
+    "squeeze huge brightness range into monitor",
+    "sound engineers have a compressor for loud and quiet, what does that for brightness"
+  ],
+  "examples": [
+    {
+      "work": "Uncharted 2: Among Thieves",
+      "kind": "game",
+      "year": 2009,
+      "how": "Its film-like brightness curve became a model for other games."
+    },
+    {
+      "work": "Half-Life 2: Lost Coast",
+      "kind": "game",
+      "year": 2005,
+      "how": "A playable showcase of high dynamic range lighting."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tone mapping, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tone_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HDR, LearnOpenGL",
+      "url": "https://learnopengl.com/Advanced-Lighting/HDR",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

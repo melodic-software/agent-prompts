@@ -1,0 +1,56 @@
+{
+  "term": "Soft body",
+  "aka": ["deformable body"],
+  "meaning": "A simulated object that squashes, jiggles and bulges when touched, like jelly, flesh or a rubber ball, instead of staying hard like a stone.",
+  "definition": "Deformable simulated object that changes shape under force, unlike a rigid body.",
+  "phrases": [
+    "jelly cube that wobbles and squashes when it lands",
+    "make a character's belly jiggle with real physics",
+    "game where you play as a ball of tar that squeezes through gaps",
+    "my slime enemy moves like a brick, i want it to wobble",
+    "cars in beamng crumple and bend for real when i crash them",
+    "i poke it, it dents in, and then it wiggles until it calms down",
+    "wobbly squishy bouncy object physics",
+    "pastry chef wants a pudding that trembles when the plate is set down"
+  ],
+  "examples": [
+    {
+      "work": "JellyCar Worlds",
+      "kind": "game",
+      "year": 2022,
+      "how": "Players drive a squishy car over squishy terrain."
+    },
+    {
+      "work": "LocoRoco",
+      "kind": "game",
+      "year": 2006,
+      "how": "Jelly-like creatures roll, squash, split and merge."
+    },
+    {
+      "work": "Gish",
+      "kind": "game",
+      "year": 2004,
+      "how": "The player is a ball of tar that squeezes and sticks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Soft Bodies - PhysX documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.1.0/docs/SoftBodies.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Soft-body dynamics - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Soft-body_dynamics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/programming/deep-dive-the-soft-body-physics-of-jelly-car-explained",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Consumer group",
+  "aka": [],
+  "meaning": "Several copies of a program share one name, and a stream of records is split among them, so each record is read by just one copy.",
+  "definition": "Named set of consumers that share a message topic's partitions and track committed offsets.",
+  "phrases": [
+    "start three copies of my reader without each record being handled three times",
+    "split one busy stream of records over several copies of a program",
+    "billing and statistics should each read all orders, at their own pace",
+    "one reader is too slow for the event stream, i want helpers under the same name",
+    "kafka asks for a shared name when i start several copies of my reader",
+    "i start a second copy with the same name and now each sees only half the records",
+    "readers sharing stream under one name",
+    "book club where each reads other chapters, but together they cover the whole book"
+  ],
+  "examples": [
+    {
+      "work": "Kafka: The Definitive Guide",
+      "kind": "book",
+      "year": 2017,
+      "how": "Explains how consumers in a group divide partitions."
+    },
+    {
+      "work": "Apache Kafka",
+      "kind": "software",
+      "year": null,
+      "how": "Consumers with the same group name share the partitions of a topic."
+    },
+    {
+      "work": "Redis Streams",
+      "kind": "software",
+      "year": null,
+      "how": "Offers groups of consumers that share the entries of a stream."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kafka Consumer Design (Confluent)",
+      "url": "https://docs.confluent.io/kafka/design/consumer-design.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Features and terminology in Azure Event Hubs",
+      "url": "https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-features",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "KIP-54: Sticky Partition Assignment Strategy",
+      "url": "https://cwiki.apache.org/confluence/display/KAFKA/KIP-54+-+Sticky+Partition+Assignment+Strategy",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

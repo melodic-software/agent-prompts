@@ -1,0 +1,44 @@
+{
+  "term": "Bounding volume hierarchy",
+  "aka": ["BVH"],
+  "meaning": "Objects are wrapped in simple boxes, those boxes in bigger boxes, and so on, like nested parcels, so that a search can skip everything inside a box that it misses.",
+  "definition": "Tree of nested bounding volumes whose leaves hold primitives, letting queries skip whole subtrees.",
+  "phrases": [
+    "nested boxes around objects so that I can skip most of the tests",
+    "find quickly which triangle a ray hits among millions",
+    "checking every object against every other one makes my physics slow",
+    "testing each ray against all my triangles takes minutes, i need to rule out most of them",
+    "the tree of boxes blender's cycles uses to find out what a ray touches",
+    "colored wire boxes inside bigger wire boxes all around my 3d model",
+    "nested boxes tree skip misses",
+    "mover here: cartons inside crates inside containers, and i only open the right container"
+  ],
+  "examples": [
+    {
+      "work": "Physically Based Rendering",
+      "kind": "book",
+      "year": 2004,
+      "how": "The textbook explains the structure together with working code."
+    },
+    {
+      "work": "Box2D",
+      "kind": "software",
+      "year": null,
+      "how": "Its collision detection keeps moving objects in such a tree."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Bounding Volume Hierarchies",
+      "url": "https://www.pbr-book.org/3ed-2018/Primitives_and_Intersection_Acceleration/Bounding_Volume_Hierarchies",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bounding volume hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Bounding_volume_hierarchy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

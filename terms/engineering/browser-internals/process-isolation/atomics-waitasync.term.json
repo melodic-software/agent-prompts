@@ -1,0 +1,38 @@
+{
+  "term": "Atomics.waitAsync",
+  "aka": [],
+  "meaning": "My page should wait for a change in memory shared with a background script, yet keep reacting to clicks and scrolling in the meantime.",
+  "definition": "Non-blocking Atomics wait on a shared memory location, returning a promise for the outcome.",
+  "phrases": [
+    "wait for a shared value on the main page without freezing it",
+    "get a promise when a worker changes shared memory",
+    "blocking wait throws an error outside of a worker",
+    "the page itself must learn when the helper changed the shared numbers, without hanging",
+    "chrome has a version of the shared memory sleep that hands back a promise",
+    "i can still click around while my code waits for the helper's shared number",
+    "await shared memory change without blocking",
+    "at the dentist i read until they call me, can my page wait for shared memory so"
+  ],
+  "examples": [
+    {
+      "work": "ECMAScript 2024",
+      "kind": "standard",
+      "year": 2024,
+      "how": "The edition added this non-blocking way of waiting to the language."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ECMAScript Language Specification: Structured Data",
+      "url": "https://tc39.es/ecma262/multipage/structured-data.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atomics.waitAsync() - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Atomics/waitAsync",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

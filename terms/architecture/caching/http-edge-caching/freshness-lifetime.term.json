@@ -1,0 +1,44 @@
+{
+  "term": "Freshness lifetime",
+  "aka": [],
+  "meaning": "The length of time during which a saved copy of a web page counts as good enough to show without asking the server again.",
+  "definition": "Period after a response's generation during which it is fresh and reusable without cache revalidation.",
+  "phrases": [
+    "how long may a browser show its saved copy without asking",
+    "who decides when a saved web page counts as too old",
+    "pictures on my site are fetched again too soon",
+    "page sends no time limit and the browser still keeps it for days, how is that computed",
+    "chrome loads it from disk without calling the site, how many minutes is that allowed",
+    "pictures appear instantly until tomorrow, then the browser starts asking again",
+    "period a saved response stays good",
+    "best before date minus baking date, but for a web page"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9111: HTTP Caching",
+      "kind": "standard",
+      "year": 2022,
+      "how": "Defines how caches calculate it and compare it with the age."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9111: HTTP Caching",
+      "url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fetch Standard, WHATWG",
+      "url": "https://fetch.spec.whatwg.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache-Control header (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

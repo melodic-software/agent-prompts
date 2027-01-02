@@ -1,0 +1,50 @@
+{
+  "term": "Figure-ground organization",
+  "aka": ["Figure–ground separation", "Figure-ground", "Figure-ground segregation"],
+  "meaning": "We see a picture as a thing in front and the space behind it, and sometimes the two swap places.",
+  "definition": "Perceptual segmentation of a scene into a shaped figure and a ground continuing behind it.",
+  "phrases": [
+    "is it a vase or two faces, and why does it flip",
+    "make the subject stand apart clearly from what is behind it",
+    "hidden arrow in the white space of a delivery company logo",
+    "the white letters and the gaps between them keep fighting for attention",
+    "old batman logo where some people see a mouth with teeth instead of a bat",
+    "first i saw black shapes, then i blinked and the white parts were the picture",
+    "object and empty space swapping roles",
+    "cookie cutter question: is the star the dough, or the hole left in the dough"
+  ],
+  "examples": [
+    {
+      "work": "FedEx logo",
+      "kind": "artwork",
+      "year": 1994,
+      "how": "The background between two letters forms an arrow."
+    },
+    {
+      "work": "Sky and Water I (M. C. Escher)",
+      "kind": "artwork",
+      "year": 1938,
+      "how": "Birds and fish take turns as object and background."
+    },
+    {
+      "work": "Rubin's vase (Edgar Rubin)",
+      "kind": "artwork",
+      "year": 1915,
+      "how": "The same outline shows a vase or two facing profiles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Century of Gestalt Psychology in Visual Perception I, Psychological Bulletin",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3482144/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Figure–ground (perception), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Figure-ground_(perception)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

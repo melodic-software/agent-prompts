@@ -1,0 +1,44 @@
+{
+  "term": "3D Gaussian splatting",
+  "aka": ["3DGS", "Gaussian splatting"],
+  "meaning": "A real place, rebuilt from photos as millions of soft, see-through colored blobs, that you can fly through smoothly and that looks almost like a photograph.",
+  "definition": "Radiance field representation rendering a captured scene as millions of translucent, colored 3D Gaussians instead of triangles.",
+  "phrases": [
+    "scanned room looks real but dissolves into fuzzy colored blobs up close",
+    "turn my phone video into a photoreal scene I can fly through live",
+    "how Superman's parents were filmed as a moving 3D recording",
+    "model from my photos has holes in hair and leaves, i want something that looks real",
+    "the scaniverse app turned my garden into a fuzzy floating copy i can walk around",
+    "when i go too near, the wall turns into smears like soft confetti",
+    "photos into fuzzy walkable scene",
+    "pointillism painting, but in space and made from holiday pictures"
+  ],
+  "examples": [
+    {
+      "work": "Superman",
+      "kind": "film",
+      "year": 1978,
+      "how": "Kryptonian parents appear as a recorded hologram made from moving splats."
+    },
+    {
+      "work": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Introduced the method and showed captured scenes drawn in real time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/html/2507.14624v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D Gaussian splatting",
+      "url": "https://en.wikipedia.org/wiki/3D_Gaussian_splatting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

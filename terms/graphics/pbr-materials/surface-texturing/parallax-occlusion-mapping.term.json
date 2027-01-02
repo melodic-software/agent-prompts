@@ -1,0 +1,44 @@
+{
+  "term": "Parallax occlusion mapping",
+  "aka": ["POM"],
+  "meaning": "Cobbles on a really flat floor hide each other and the gaps behind them as you move, because the computer traces your line of sight into a height picture.",
+  "definition": "Parallax mapping that ray marches a height map so relief self-occludes correctly.",
+  "phrases": [
+    "flat ground where stones really cover the gaps behind them",
+    "deep bricks on a flat wall show stair steps at low angles",
+    "trace the view into a height image so bumps hide each other",
+    "the cheap depth trick smears, i want stones that cover the gap behind them",
+    "the rocky ground in the first crysis that looked built but was flat",
+    "deep stone wall from afar, thin slices like stacked paper at a low angle",
+    "flat cobbles with believable gaps",
+    "front ridge hides the valley behind it, but on a flat cobble picture"
+  ],
+  "examples": [
+    {
+      "work": "Crysis",
+      "kind": "game",
+      "year": 2007,
+      "how": "Rocky ground seems deep although its surface is flat."
+    },
+    {
+      "work": "Dynamic Parallax Occlusion Mapping with Approximate Soft Shadows",
+      "kind": "paper",
+      "year": 2006,
+      "how": "Describes the technique for real-time graphics."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Parallax occlusion mapping (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Parallax_occlusion_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Parallax Mapping",
+      "url": "https://learnopengl.com/Advanced-Lighting/Parallax-Mapping",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

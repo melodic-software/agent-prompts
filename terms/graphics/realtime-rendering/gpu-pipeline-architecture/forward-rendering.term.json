@@ -1,0 +1,44 @@
+{
+  "term": "Forward rendering",
+  "aka": ["forward shading"],
+  "meaning": "Each object gets its final color, with all its lights, at the moment it is painted, instead of storing surface data first and adding the lights afterward.",
+  "definition": "Rendering path that shades each object as it is rasterized, writing final color directly.",
+  "phrases": [
+    "color and light each object fully while it is being painted",
+    "which drawing method suits headsets and clean edge smoothing",
+    "many lamps make each object slower to paint",
+    "simple mobile game with one sun and clean msaa, which way to light it",
+    "unreal's other renderer for vr, the one robo recall used",
+    "i loop over all lamps inside the object's shader and output the color at once",
+    "one pass lighting no gbuffer msaa",
+    "like a painter who finishes each figure completely, light and all, before the next"
+  ],
+  "examples": [
+    {
+      "work": "Half-Life: Alyx",
+      "kind": "game",
+      "year": 2020,
+      "how": "Lights objects as they are drawn, with MSAA for headsets."
+    },
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "Lights most surfaces directly, with lights sorted into clusters."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LearnOpenGL: Deferred shading",
+      "url": "https://learnopengl.com/Advanced-Lighting/Deferred-Shading",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2D Lighting Techniques",
+      "url": "https://www.slembcke.net/blog/2DLightingTechniques/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

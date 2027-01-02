@@ -1,0 +1,44 @@
+{
+  "term": "Exposure sheet",
+  "aka": ["X-sheet", "dope sheet", "timesheet"],
+  "meaning": "A long paper table with one row for every picture of a cartoon; it says which drawing, mouth shape, sound and camera move belong to each moment.",
+  "definition": "Frame-by-frame chart of a scene's action, dialogue, drawing levels and camera instructions.",
+  "phrases": [
+    "table that tells which cartoon drawing is shown at which moment",
+    "plan how long each drawing stays and match it to dialogue",
+    "long sheets with columns and numbers on an old animator's desk",
+    "the camera person needs written instructions for which drawing to shoot when",
+    "toon boom has a view like a tall spreadsheet where time runs downwards",
+    "time goes down the page and the words are cut into single sounds in one column",
+    "tall form listing drawings and sounds",
+    "is there an orchestra score for cartoons, with voice, picture and camera side by side"
+  ],
+  "examples": [
+    {
+      "work": "The Animator's Survival Kit",
+      "kind": "book",
+      "year": 2001,
+      "how": "Explains how animators plan scenes on these sheets."
+    },
+    {
+      "work": "OpenToonz",
+      "kind": "software",
+      "year": null,
+      "how": "Arranges drawings in a table with one row per frame."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Exposure sheet",
+      "url": "https://en.wikipedia.org/wiki/Exposure_sheet",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://wikipedia.com/wiki/2D_Animation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

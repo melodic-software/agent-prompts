@@ -1,0 +1,44 @@
+{
+  "term": "Vorticity",
+  "aka": [],
+  "meaning": "A value for each point of a flow telling how strongly the fluid turns on the spot there, so you can find where it churns.",
+  "definition": "Local rotation of a flow, mathematically the curl of velocity.",
+  "phrases": [
+    "measure how much the water spins at each point",
+    "spawn foam only where the simulated flow is churning",
+    "would a tiny paddle wheel turn at this spot in the stream",
+    "i want to color my water by how hard it whirls in each place",
+    "tv weather map with red spots where the air up high is turning most",
+    "i drop a cork in the stream and it turns around itself while drifting",
+    "local spin strength in fluid",
+    "which part of the river would make me the dizziest"
+  ],
+  "examples": [
+    {
+      "work": "Vorticity",
+      "kind": "film",
+      "year": 1961,
+      "how": "Ascher Shapiro's teaching film shows local spin with floating markers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "projekter.aau.dk",
+      "url": "https://projekter.aau.dk/projekter/files/76946426/Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vorticity",
+      "url": "https://en.wikipedia.org/wiki/Vorticity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Fluids",
+      "url": "https://mmacklin.com/pbf_sig_preprint.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

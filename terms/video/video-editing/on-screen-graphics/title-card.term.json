@@ -1,0 +1,50 @@
+{
+  "term": "Title card",
+  "aka": ["intertitle"],
+  "meaning": "The screen shows only written words on a plain background, between two pieces of action, such as spoken lines in a silent movie or \"Three weeks later\".",
+  "definition": "Full-frame text inserted between shots to give dialogue, chapter, time or place.",
+  "phrases": [
+    "silent movies show the spoken words on a black screen",
+    "put a full screen saying three weeks later between two scenes",
+    "sitcom shows white words on black before each new scene",
+    "audience got lost, i want a black page that says one year later",
+    "kill bill stops for a page that says chapter one",
+    "the movie stops, i have to read something, then it goes on",
+    "words on plain screen between scenes",
+    "grandma's old films without talking, where you had to read in between"
+  ],
+  "examples": [
+    {
+      "work": "The Artist",
+      "kind": "film",
+      "year": 2011,
+      "how": "This modern silent film shows dialogue as written screens."
+    },
+    {
+      "work": "Frasier",
+      "kind": "series",
+      "year": 1993,
+      "how": "White words on black introduce many scenes."
+    },
+    {
+      "work": "Nosferatu",
+      "kind": "film",
+      "year": 1922,
+      "how": "Dialogue and story text appear on full screens."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Edit Blindness: The Relationship Between Attention and Global Change Blindness in Dynamic Scenes",
+      "url": "https://doi.org/10.16910/jemr.2.2.6",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intertitle",
+      "url": "https://en.wikipedia.org/wiki/Intertitle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

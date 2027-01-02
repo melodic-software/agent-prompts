@@ -1,0 +1,56 @@
+{
+  "term": "Paxos",
+  "aka": ["Paxos algorithm"],
+  "meaning": "A famous, notoriously hard to understand method by which computers vote in two rounds with numbered proposals, so that they settle on one value although some fail.",
+  "definition": "Family of crash-tolerant distributed consensus protocols using proposal numbers and majority quorums.",
+  "phrases": [
+    "which classic voting method for servers is named after a Greek island",
+    "get several unreliable computers to settle on exactly one value",
+    "what does Google's Chubby lock service use to keep servers in agreement",
+    "my servers keep disagreeing about one setting and i need a proven vote for it",
+    "leslie lamport's tale of lawmakers who keep wandering out of the chamber",
+    "i read about proposers, acceptors and learners and understood nothing",
+    "prepare, promise, accept, numbered ballots",
+    "is it called paxus or praxis, that hard server voting thing"
+  ],
+  "examples": [
+    {
+      "work": "Spanner: Google's Globally-Distributed Database",
+      "kind": "paper",
+      "year": 2012,
+      "how": "Google's database uses it to keep copies in step."
+    },
+    {
+      "work": "The Chubby Lock Service for Loosely-Coupled Distributed Systems",
+      "kind": "paper",
+      "year": 2006,
+      "how": "Google's lock service relies on it for agreement."
+    },
+    {
+      "work": "Paxos Made Simple",
+      "kind": "paper",
+      "year": 2001,
+      "how": "Leslie Lamport explains his method again in plain English."
+    },
+    {
+      "work": "The Part-Time Parliament",
+      "kind": "paper",
+      "year": 1998,
+      "how": "Tells the method as a story about a Greek island's parliament."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Paxos (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Paxos Made Simple",
+      "url": "https://lamport.azurewebsites.net/pubs/paxos-simple.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

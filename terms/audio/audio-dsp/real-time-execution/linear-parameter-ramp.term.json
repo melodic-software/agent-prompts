@@ -1,0 +1,32 @@
+{
+  "term": "Linear parameter ramp",
+  "aka": ["linear smoothing", "linear ramp", "linear parameter smoothing"],
+  "meaning": "After a knob is turned, the value moves to its new setting in equal small steps over a fixed short time, so volume changes do not crackle.",
+  "definition": "Parameter smoothing that moves a value to its target in a straight line over a set time.",
+  "phrases": [
+    "Volume slider crackles in my app, move it evenly to the new value",
+    "Let a setting reach its target in exactly 20 milliseconds, at constant speed",
+    "Web audio game: fade sound in a straight line, without clicks",
+    "my mute button pops, the level should go down evenly within ten milliseconds",
+    "pure data's line object walks to a new number in a set time",
+    "i add the same little bit to the volume each sample until it gets there",
+    "equal steps to new volume",
+    "an escalator for the volume: same speed all the way up, then it stops"
+  ],
+  "examples": [
+    {
+      "work": "Web Audio API",
+      "kind": "standard",
+      "year": 2021,
+      "how": "Lets a control move in a straight line to a value over time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.rs",
+      "url": "https://docs.rs/aetherdsp-core/0.1.3/src/aether_core/param.rs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

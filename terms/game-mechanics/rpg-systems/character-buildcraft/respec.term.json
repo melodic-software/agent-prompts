@@ -1,0 +1,57 @@
+{
+  "term": "Respec",
+  "aka": ["respecialization", "skill reset", "talent reset"],
+  "meaning": "You regret how you built your hero, take back the upgrades you already bought, and hand them out again in another way.",
+  "definition": "Reset of spent skill or attribute points so they can be allocated differently.",
+  "phrases": [
+    "I picked the wrong upgrades, can I undo them without starting over",
+    "let players change their hero's build without a new character",
+    "Elden Ring how to redo my stats",
+    "my hero is a mess after 40 hours and i don't want to begin again",
+    "baldur's gate 3 skeleton in camp lets me redo everything about my bard",
+    "pressed a button and all my points came back to spend anew",
+    "get points back choose again",
+    "can i un-learn archery and take swords, like changing my major halfway"
+  ],
+  "examples": [
+    {
+      "work": "Elden Ring",
+      "kind": "game",
+      "year": 2022,
+      "how": "A certain character lets you redo your attributes for a rare item."
+    },
+    {
+      "work": "Baldur's Gate 3",
+      "kind": "game",
+      "year": 2020,
+      "how": "A camp character resets your class and levels for gold."
+    },
+    {
+      "work": "Path of Exile",
+      "kind": "game",
+      "year": 2013,
+      "how": "Single passive points can be taken back at a price."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary of video game terms (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/design/equipped-skills-the-growing-trend-in-rpg-game-development",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "code.tutsplus.com",
+      "url": "https://code.tutsplus.com/lets-spec-into-talent-trees-a-primer-for-game-designers--gamedev-6691a",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

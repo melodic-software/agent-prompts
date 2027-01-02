@@ -1,0 +1,38 @@
+{
+  "term": "Splice system call",
+  "aka": ["splice"],
+  "meaning": "A Linux request that moves data between a file or connection and a one-way channel inside the system, without passing it through the program.",
+  "definition": "Linux system call that moves data between a pipe and a file descriptor without user space copies.",
+  "phrases": [
+    "forward data from one connection to another without loading it into my program",
+    "my proxy server wastes processor time just copying bytes around",
+    "move file contents into a pipe on Linux without read and write",
+    "my tcp relay on linux only passes bytes on, they should never reach my program",
+    "haproxy has a switch for this to forward traffic on linux with less processor load",
+    "i join socket to pipe and pipe to the other socket, top shows almost no load",
+    "linux socket to pipe without copying",
+    "plumber: join two lines behind the wall, no linux data through my kitchen"
+  ],
+  "examples": [
+    {
+      "work": "HAProxy",
+      "kind": "software",
+      "year": null,
+      "how": "Can forward traffic between connections on Linux this way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "splice(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/splice.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "splice (system call) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Splice_(system_call)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "First rule of ARIA",
+  "aka": ["first rule of ARIA use"],
+  "meaning": "The advice to web developers to use the ready-made button, link or checkbox of the web language instead of building a fake one and adding labels for screen readers.",
+  "definition": "ARIA guidance to prefer a native HTML element over repurposing another with ARIA.",
+  "phrases": [
+    "should I use a real button or a div with a role",
+    "stop our developers from rebuilding checkboxes that browsers already have",
+    "code review comment says to use the built-in HTML element instead",
+    "coworker builds clickable boxes with lots of extra attributes, what speaks against it",
+    "advice that goes with \"no aria is better than bad aria\"",
+    "swapped my fake checkbox for the browser's own and deleted the extra code",
+    "use real html button not div",
+    "do not carve your own screws when the shop sells them, but web buttons"
+  ],
+  "examples": [
+    {
+      "work": "Using ARIA",
+      "kind": "website",
+      "year": null,
+      "how": "This W3C document states the rules for using ARIA in HTML."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Using ARIA",
+      "url": "https://www.w3.org/TR/using-aria/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aria-pressed, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-pressed",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

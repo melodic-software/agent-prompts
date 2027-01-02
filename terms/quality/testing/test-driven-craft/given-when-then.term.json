@@ -1,0 +1,44 @@
+{
+  "term": "Given-When-Then",
+  "aka": ["GWT"],
+  "meaning": "Describe the wanted behavior as a small example in three parts: the starting situation, what somebody does, and what should happen as a result.",
+  "definition": "Behavior specification template: given a context, when an event occurs, then an outcome follows.",
+  "phrases": [
+    "write an example so that customers and programmers both understand what should happen",
+    "three-part sentence pattern for describing what a feature should do",
+    "feature file with sentences about a cash machine and an account balance",
+    "business people and developers misunderstand each other, need a simple way to phrase examples",
+    "cucumber tutorial that asks is it friday yet, written in plain sentences",
+    "first how things are, then what the person does, then what comes out",
+    "setup action outcome sentence template",
+    "can i write what the app should do like a joke, man walks into a bar"
+  ],
+  "examples": [
+    {
+      "work": "The Cucumber Book",
+      "kind": "book",
+      "year": 2012,
+      "how": "Teaches teams to write examples in this pattern."
+    },
+    {
+      "work": "Cucumber",
+      "kind": "software",
+      "year": null,
+      "how": "Runs examples written in this pattern as automatic tests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Given-When-Then",
+      "url": "https://en.wikipedia.org/wiki/Given-When-Then",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GivenWhenThen, Martin Fowler",
+      "url": "https://martinfowler.com/bliki/GivenWhenThen.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Context window",
+  "aka": ["Context length"],
+  "meaning": "In a long chat, the AI no longer knows what was said at the start, because it can only take in a limited amount of text at once.",
+  "definition": "Maximum number of tokens a model can attend to at once, prompt and generated output combined.",
+  "phrases": [
+    "chatbot forgot what I told it at the beginning",
+    "how much text can I paste in before it is too long",
+    "AI says my document is too long to read",
+    "after two hours of role-play it no longer knows my character's name",
+    "gemini boasts room for a million tokens, what does that number limit",
+    "i see a notice that this conversation is too long and i must start a fresh one",
+    "ai maximum text length limit",
+    "how big is the robot's desk, how many pages fit on it before some fall off"
+  ],
+  "examples": [
+    {
+      "work": "ChatGPT",
+      "kind": "website",
+      "year": null,
+      "how": "Very long conversations exceed what the model can see"
+    },
+    {
+      "work": "Claude",
+      "kind": "software",
+      "year": null,
+      "how": "Long conversations can reach the limit of what fits"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Claude Docs: Context windows",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Context window",
+      "url": "https://en.wikipedia.org/wiki/Context_window",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Full-bleed layout",
+  "aka": ["full bleed"],
+  "meaning": "A picture or color band runs right to the left and right edges of the screen or paper, with no border, while the text stays in a narrower column.",
+  "definition": "Layout in which selected elements extend past the text measure to the page or screen edges.",
+  "phrases": [
+    "photo goes all the way to the edges with no border",
+    "make one image wider than the article text, edge to edge",
+    "online magazine story where pictures fill the whole window width",
+    "there is an annoying white margin around my banner and i want it gone",
+    "national geographic pages where the photo fills the sheet to its very end",
+    "picture starts where the screen starts and ends where the screen ends",
+    "picture without any margin",
+    "print shop wants three extra millimeters because my photo touches the edge of the paper"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bleed (printing)",
+      "url": "https://en.wikipedia.org/wiki/Bleed_(printing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Full-Bleed Layout Using CSS Grid, Josh W. Comeau",
+      "url": "https://www.joshwcomeau.com/css/full-bleed/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

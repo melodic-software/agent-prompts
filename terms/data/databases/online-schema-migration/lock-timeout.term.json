@@ -1,0 +1,44 @@
+{
+  "term": "Lock timeout",
+  "aka": ["lock wait timeout"],
+  "meaning": "A limit on how long a change may wait for data that someone else is holding. When time is up, it gives up with an error.",
+  "definition": "Limit on how long a statement may wait for a lock before failing with an error.",
+  "phrases": [
+    "my update hangs forever because someone else has the row open",
+    "make a table change give up after two seconds instead of blocking everyone",
+    "MySQL error saying I waited too long and should restart the transaction",
+    "deployment script should back off if it can't get hold of the table quickly",
+    "python with sqlite quits after five seconds saying database is locked",
+    "mysql update dies after exactly 50 seconds with error 1205",
+    "maximum wait for blocked row",
+    "i knock on the bathroom door for two minutes, then go to the neighbors"
+  ],
+  "examples": [
+    {
+      "work": "MySQL",
+      "kind": "software",
+      "year": null,
+      "how": "Its InnoDB engine ends overlong waits for a row with an error."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Has a setting that limits each wait for a lock."
+    }
+  ],
+  "sources": [
+    {
+      "title": "InnoDB error handling, MySQL reference manual",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/innodb-error-handling.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Client connection defaults, PostgreSQL documentation",
+      "url": "https://www.postgresql.org/docs/current/runtime-config-client.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

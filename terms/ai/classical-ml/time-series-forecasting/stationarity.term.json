@@ -1,0 +1,31 @@
+{
+  "term": "Stationarity",
+  "aka": [],
+  "meaning": "The numbers over time keep wobbling around the same level with the same spread, so that any stretch looks statistically like any other.",
+  "definition": "Property of a time series whose statistical properties, such as mean and variance, are time-invariant.",
+  "phrases": [
+    "does my data behave the same way throughout the whole period",
+    "forecasting guide says average and spread must not change over time",
+    "my series keeps climbing and the classic forecasting model fails",
+    "what i learned from last year no longer fits because the level keeps drifting",
+    "bitcoin price never returns to a fixed level, but its daily changes do, what is that",
+    "i cut the line into pieces and every piece looks alike",
+    "same average and spread throughout time",
+    "nurse sees a resting pulse line that just trembles around one height all night"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ARIMA models, Forecasting: Principles and Practice",
+      "url": "https://otexts.com/fpp3/arima.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stationary process",
+      "url": "https://en.wikipedia.org/wiki/Stationary_process",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

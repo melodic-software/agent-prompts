@@ -1,0 +1,38 @@
+{
+  "term": "Memory mapping",
+  "aka": ["mmap"],
+  "meaning": "A program asks the system for a new range of addresses and says what should stand behind it: a file, a device, or simply fresh empty space.",
+  "definition": "Association of a virtual address range with a file, device or anonymous memory; also that range.",
+  "phrases": [
+    "want a large range of addresses directly from the system, without malloc",
+    "list of address ranges of my program shows libraries and empty areas",
+    "how do shared libraries get into the address range of a program",
+    "my own allocator needs fresh space from the system, where do i ask for it",
+    "raspberry pi tutorial pulls /dev/mem into my program so i can switch the pins",
+    "pmap prints lines with libc, stack and anon, how did they get there",
+    "assign address range to file or device",
+    "surveyor: program gets a plot of addresses, then says what should stand on it"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "The file /proc/PID/maps lists all mappings of a process."
+    }
+  ],
+  "sources": [
+    {
+      "title": "mmap(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/mmap.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mmap (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mmap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

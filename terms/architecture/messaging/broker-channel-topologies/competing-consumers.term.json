@@ -1,0 +1,44 @@
+{
+  "term": "Competing consumers",
+  "aka": ["competing consumers pattern"],
+  "meaning": "Several identical workers take jobs from one shared waiting line, and each job goes to whichever worker is free, so the pile shrinks faster.",
+  "definition": "Messaging pattern in which multiple consumers on one channel each process different messages concurrently.",
+  "phrases": [
+    "jobs pile up because a single worker handles them one by one",
+    "add more workers so the backlog clears faster",
+    "thousands of uploaded photos need resizing by several servers at once",
+    "one worker needs all night for the video conversions, can five share the list",
+    "like the airport with one snake line and many check-in counters, but for servers",
+    "i start the same worker program twice and each takes about half of the jobs",
+    "several workers share one job list",
+    "three elves at one pile of wish lists, each grabs the next letter when done"
+  ],
+  "examples": [
+    {
+      "work": "Enterprise Integration Patterns",
+      "kind": "book",
+      "year": 2003,
+      "how": "Describes it as a named pattern for processing messages in parallel."
+    },
+    {
+      "work": "RabbitMQ",
+      "kind": "software",
+      "year": null,
+      "how": "Several consumers on one queue share its messages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Competing Consumers pattern (Azure Architecture Center)",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Competing Consumers (Enterprise Integration Patterns)",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/CompetingConsumers.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "DNSSEC",
+  "aka": ["Domain Name System Security Extensions", "DNS Security Extensions"],
+  "meaning": "Answers to website name lookups carry digital signatures, so a computer can tell a genuine address from a forged one that leads to a fake site.",
+  "definition": "DNS extensions that digitally sign records, providing origin authentication and data integrity.",
+  "phrases": [
+    "someone forged the lookup answer and sent visitors to a fake site",
+    "prove that the address returned for my domain is really from me",
+    "my domain registrar offers to sign my domain, what is that",
+    "bank wants proof that nobody can swap our site's address for a scammer's",
+    "ceremony where people with keys meet in a vault to sign the internet's root",
+    "site won't open and the tester says bogus signature on the domain",
+    "signed domain records against forgery",
+    "wax seal on the page of the address book so nobody can change a line"
+  ],
+  "examples": [
+    {
+      "work": "Signing of the DNS root zone",
+      "kind": "event",
+      "year": 2010,
+      "how": "The top of the name system was signed, giving validators one trust anchor."
+    },
+    {
+      "work": "RFC 4033",
+      "kind": "standard",
+      "year": 2005,
+      "how": "Introduces the security extensions and their requirements."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9364: DNS Security Extensions (DNSSEC)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9364.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain Name System Security Extensions",
+      "url": "https://en.wikipedia.org/wiki/DNSSEC",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

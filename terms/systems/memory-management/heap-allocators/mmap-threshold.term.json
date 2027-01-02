@@ -1,0 +1,44 @@
+{
+  "term": "Mmap threshold",
+  "aka": [],
+  "meaning": "The size limit above which a request for memory is no longer served from the program's own stock but gets a fresh, separate region directly from the operating system.",
+  "definition": "Request size above which the allocator uses a separate mmap mapping instead of the heap.",
+  "phrases": [
+    "from what size does a memory request go straight to the system",
+    "want big blocks returned to the system as soon as I free them",
+    "on Linux, buffers above about 128 kilobytes suddenly behave differently",
+    "a freed 100 kb block stays in my process, a freed 200 kb block goes back at once",
+    "glibc setting that decides when malloc asks linux for a separate region",
+    "strace shows one system call for each big malloc but none for the small ones",
+    "malloc size limit separate system region",
+    "from how many guests on does the restaurant make you rent your own hall, for memory"
+  ],
+  "examples": [
+    {
+      "work": "GNU C Library",
+      "kind": "software",
+      "year": null,
+      "how": "Its malloc has this limit as a setting and adjusts it while running."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MallocInternals (glibc wiki)",
+      "url": "https://sourceware.org/glibc/wiki/MallocInternals",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mallopt(3), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man3/mallopt.3.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Double free (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Double_free",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

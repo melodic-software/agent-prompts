@@ -1,0 +1,62 @@
+{
+  "term": "Asynchronous replication",
+  "aka": ["async replication"],
+  "meaning": "The main server says \"saved\" at once and sends the change to its copies afterward, so saving is fast, but a crash can lose the last few changes.",
+  "definition": "Data replication in which the primary acknowledges a write before replicas have received it.",
+  "phrases": [
+    "main database died and the last few seconds of orders are missing",
+    "save quickly without waiting for the backup server far away",
+    "backup database in another region is always slightly behind",
+    "saving takes forever because the program waits for the second data center",
+    "mysql copies normally trail a bit and can miss the newest rows after a crash",
+    "it said saved, then the machine burned, and the copy did not have my row",
+    "confirm first copy later database",
+    "i hand over the letter and leave at once, the secretary makes the photocopies later"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Compares it with synchronous replication in the chapter on replication."
+    },
+    {
+      "work": "MySQL",
+      "kind": "software",
+      "year": null,
+      "how": "Its built-in replication is asynchronous by default."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Streaming replication to standby servers is asynchronous by default."
+    },
+    {
+      "work": "Redis",
+      "kind": "software",
+      "year": null,
+      "how": "Replicas receive writes after the client has its answer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Consistency levels in Azure Cosmos DB (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Redis replication",
+      "url": "https://redis.io/docs/latest/operate/oss_and_stack/management/replication/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Asynchronous replication (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Asynchronous_replication",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Port conflict",
+  "aka": ["port collision"],
+  "meaning": "A program refuses to start because another program on the same computer already occupies the numbered door it wants to listen on.",
+  "definition": "Bind failure that occurs when two processes try to use the same address, port and protocol.",
+  "phrases": [
+    "error says address already in use when I start my server",
+    "tests fail only when two of them run at the same time",
+    "local website won't start because something else took 8080",
+    "i want two minecraft servers on one pc, the second one crashes at start",
+    "xampp apache won't start because skype sits on 80",
+    "red text eaddrinuse 3000 when i run npm start",
+    "which program is using 8080",
+    "two shops want the same house number, the second can't open, on my computer"
+  ],
+  "examples": [
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "Refuses to publish a container on a host port that is already in use."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Testcontainers for Java: Networking",
+      "url": "https://java.testcontainers.org/features/networking/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Port_(computer_networking)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Referential integrity",
+  "aka": [],
+  "meaning": "Nothing may point to something that does not exist: an order always belongs to a real customer, and deleting the customer must not leave the order orphaned.",
+  "definition": "Data integrity rule that every foreign key value references an existing row or is null.",
+  "phrases": [
+    "orders point to customers that no longer exist",
+    "prevent deleting a customer who still has orders",
+    "error says I cannot delete this row because others refer to it",
+    "how do i stop comments from staying behind when their article is gone",
+    "checkbox on the relationship line in microsoft access, with cascade delete under it",
+    "insert fails because customer 99 isn't in the other table",
+    "foreign keys, no orphan rows",
+    "catalog card pointing to a shelf that was torn down, must never happen in our library"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Access",
+      "kind": "software",
+      "year": null,
+      "how": "A relationship between tables has an option to enforce it."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Foreign key constraints reject references to missing rows."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hibernate ORM User Guide",
+      "url": "https://docs.jboss.org/hibernate/orm/current/userguide/html_single/Hibernate_User_Guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PostgreSQL documentation: Row Security Policies",
+      "url": "https://www.postgresql.org/docs/current/ddl-rowsecurity.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Referential integrity",
+      "url": "https://en.wikipedia.org/wiki/Referential_integrity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

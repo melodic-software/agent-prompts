@@ -1,0 +1,50 @@
+{
+  "term": "Commit message",
+  "aka": ["Commit description", "Commit log message"],
+  "meaning": "The short note a programmer writes when saving a step of work to the project's shared record, saying what was altered and why.",
+  "definition": "Text recorded with a commit: a summary line and an optional body explaining the change.",
+  "phrases": [
+    "what should I write in the note when I save to Git",
+    "the project's log only says fix, fix, update, and nobody understands it",
+    "find out why a colleague altered this line two years ago",
+    "git won't let me save until i type something in that box, what goes there",
+    "xkcd comic where the git notes get sillier the longer the project drags on",
+    "i want to save my step and an empty editor opens waiting for text",
+    "note when saving code step",
+    "label on the jam jar saying what's inside, but for a saved piece of code"
+  ],
+  "examples": [
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Asks for a text with every commit and stores it in the log."
+    },
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Its guidelines ask contributors to describe the problem and the reason for the patch."
+    }
+  ],
+  "sources": [
+    {
+      "title": "git-commit, Git documentation",
+      "url": "https://git-scm.com/docs/git-commit",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conventional Commits 1.0.0",
+      "url": "https://www.conventionalcommits.org/en/v1.0.0/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "par.nsf.gov",
+      "url": "https://par.nsf.gov/servlets/purl/10539256",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

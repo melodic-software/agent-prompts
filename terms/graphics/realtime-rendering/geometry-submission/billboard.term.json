@@ -1,0 +1,44 @@
+{
+  "term": "Billboard",
+  "aka": ["Billboarding", "camera-facing quad"],
+  "meaning": "A flat picture in a 3D world that keeps turning to face you, so trees, enemies or sparks look solid until you circle them.",
+  "definition": "Textured quad that is reoriented to face the camera.",
+  "phrases": [
+    "enemies in an old shooter always face me when I walk around",
+    "distant trees seem to turn with me as I move",
+    "show a flat picture in 3D that never appears edge-on",
+    "cheap bushes that don't look paper thin when i walk past them",
+    "barrels and lamps in the first doom look the same from every side",
+    "the health bar over the enemy's head always turns toward me",
+    "flat sprite always turned toward camera",
+    "like a paper sunflower that always turns to whoever is looking at it"
+  ],
+  "examples": [
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "Monsters and items are flat pictures that face the player"
+    },
+    {
+      "work": "Mario Kart 64",
+      "kind": "game",
+      "year": 1996,
+      "how": "The racers are flat pictures in a 3D world"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Particle System Renderer module - Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/PartSysRendererModule.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2.5D",
+      "url": "https://en.wikipedia.org/wiki/2.5D",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Concurrent think-aloud",
+  "aka": ["CTA"],
+  "meaning": "People say everything that goes through their minds while they are using the product, so the observer hears their confusion the moment it happens.",
+  "definition": "Think-aloud protocol in which participants verbalize their thoughts during the task, not afterward.",
+  "phrases": [
+    "have testers talk nonstop about what they're thinking as they click",
+    "hear what users are thinking during the task, not afterward",
+    "player narrates every thought during a playtest, what is the method called",
+    "i see people hesitate in the test but have no idea what goes on in their heads",
+    "bob ross talking through every brush stroke while he paints, but for software testers",
+    "they asked me to say everything in my head while i look for shoes in the shop",
+    "talk while using testing method",
+    "babble like a football commentator about your own clicking"
+  ],
+  "examples": [
+    {
+      "work": "Don't Make Me Think",
+      "kind": "book",
+      "year": 2000,
+      "how": "Recommends simple tests in which people say what they are thinking."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1204.2138",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Think aloud protocol",
+      "url": "https://en.wikipedia.org/wiki/Think_aloud_protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

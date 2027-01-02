@@ -1,0 +1,38 @@
+{
+  "term": "Polymorphic allocator",
+  "aka": [],
+  "meaning": "A list in a program can be given its source of memory while the program runs, without becoming a different type that no longer fits the rest of the code.",
+  "definition": "C++ allocator that delegates to a memory resource chosen at run time, keeping one container type.",
+  "phrases": [
+    "choose where a list gets its memory while the program is running",
+    "want containers with different memory sources to share one C++ type",
+    "std::vector with my own memory source no longer fits my function's parameter",
+    "swap the memory source of my c++ vector at runtime without making everything a template",
+    "c++17 added vectors that take a memory resource as a constructor argument",
+    "i hand my c++ list a buffer when i create it, and its type stays the same",
+    "runtime chosen memory source c++ containers",
+    "one plug for every socket, so that a list can draw memory from anywhere"
+  ],
+  "examples": [
+    {
+      "work": "C++17",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Adds std::pmr with polymorphic_allocator and ready-made memory resources."
+    }
+  ],
+  "sources": [
+    {
+      "title": "N3916: Polymorphic Memory Resources",
+      "url": "https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3916.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "std::pmr::polymorphic_allocator",
+      "url": "https://en.cppreference.com/w/cpp/memory/polymorphic_allocator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

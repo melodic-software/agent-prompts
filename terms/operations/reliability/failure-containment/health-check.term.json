@@ -1,0 +1,44 @@
+{
+  "term": "Health check",
+  "aka": [],
+  "meaning": "Every few seconds the system asks each server 'are you still okay?' and sends no more visitors to those that do not answer properly.",
+  "definition": "Periodic probe determining whether a server or process can handle work.",
+  "phrases": [
+    "ask each server regularly whether it is still working",
+    "stop sending visitors to a server that has crashed",
+    "small web address that only replies OK, what is it for",
+    "one dead machine still gets visitors and every fifth page load fails",
+    "docker prints unhealthy next to my container, who decides that",
+    "log file is full of tiny requests from our load balancer, one every ten seconds",
+    "ping servers, remove dead ones",
+    "nurse walks past each bed and asks if you are all right, but for computers"
+  ],
+  "examples": [
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "An image can define a command that tests its container."
+    },
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Probes containers and restarts those that stop responding."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Health checks for Application Load Balancer target groups (AWS)",
+      "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/target-group-health-checks.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Health Checks (NGINX documentation)",
+      "url": "https://docs.nginx.com/nginx/admin-guide/load-balancer/http-health-check/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

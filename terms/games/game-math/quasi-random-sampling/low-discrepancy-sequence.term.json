@@ -1,0 +1,44 @@
+{
+  "term": "Low-discrepancy sequence",
+  "aka": ["Quasi-random sequence"],
+  "meaning": "A list of points that look scattered but fill an area evenly, with no clumps or big holes, however many of them you take.",
+  "definition": "Deterministic point sequence that covers space more evenly than random samples at every length.",
+  "phrases": [
+    "random spawn points clump together and leave empty areas",
+    "scatter samples evenly without making a visible grid",
+    "less noise in ray traced pictures with the same number of samples",
+    "my random trees stand in bunches with bald patches, and adding more does not help",
+    "like sunflower seeds, however many there are, the disc is filled evenly",
+    "each new dot lands in one of the biggest gaps left so far",
+    "evenly spread fake random points",
+    "farmer, soil samples all over the field, not in rows but no corner missed"
+  ],
+  "examples": [
+    {
+      "work": "Physically Based Rendering",
+      "kind": "book",
+      "year": 2004,
+      "how": "Explains such point series for sampling in ray tracing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Low-discrepancy sequence",
+      "url": "https://en.wikipedia.org/wiki/Low-discrepancy_sequence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interleaved Gradient Noise: A Different Kind of Low Discrepancy Sequence",
+      "url": "https://blog.demofox.org/2022/01/01/interleaved-gradient-noise-a-different-kind-of-low-discrepancy-sequence/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Learning Tuning Playbook",
+      "url": "https://github.com/google-research/tuning_playbook",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

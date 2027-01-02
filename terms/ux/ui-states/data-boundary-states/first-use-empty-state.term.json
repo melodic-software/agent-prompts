@@ -1,0 +1,31 @@
+{
+  "term": "First-use empty state",
+  "aka": ["First-run empty state", "First-time use empty state"],
+  "meaning": "Right after signing up, a new user sees no content of their own yet, only a welcome, an explanation and a button for creating something.",
+  "definition": "Empty state for a new user with no content yet, guiding the first action.",
+  "phrases": [
+    "new users see nothing and do not know how to begin",
+    "what should the app show right after sign-up",
+    "notes app invites me to write my very first note",
+    "people register and leave right away because there is nothing to do yet",
+    "brand-new instagram account, no pictures, only a welcome and people to follow",
+    "i just made an account and it says hello, make your first list",
+    "new account no content welcome",
+    "moving into a flat with bare rooms and a note saying start here"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Empty states (Carbon Design System)",
+      "url": "https://carbondesignsystem.com/patterns/empty-states-pattern/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why your user interface is awkward: you're ignoring the UI Stack, Scott Hurff",
+      "url": "https://www.scotthurff.com/posts/why-your-user-interface-is-awkward-youre-ignoring-the-ui-stack/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

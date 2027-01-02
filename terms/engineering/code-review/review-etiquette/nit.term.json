@@ -1,0 +1,44 @@
+{
+  "term": "Nit",
+  "aka": ["Nitpick"],
+  "meaning": "A short word put before a remark on someone's code to say: this is a tiny matter of polish, and you may ignore it.",
+  "definition": "Prefix or label marking a review comment as a minor, non-blocking point of polish.",
+  "phrases": [
+    "little word before a comment on my code that means it is not important",
+    "how to mark a remark on code as tiny and optional",
+    "colleague at work put three letters and a colon before his remark",
+    "i want to mention a misplaced comma without making it sound like a big problem",
+    "google engineers put a short word and colon before tiny remarks on code",
+    "the remark starts with three letters, then says maybe rename this, up to you",
+    "prefix for tiny optional code remark",
+    "is it about lice eggs, my reviewer wrote that before a remark on a space"
+  ],
+  "examples": [
+    {
+      "work": "Conventional Comments",
+      "kind": "website",
+      "year": null,
+      "how": "Lists \"nitpick\" among its labels for review comments."
+    },
+    {
+      "work": "Google Engineering Practices Documentation",
+      "kind": "website",
+      "year": null,
+      "how": "Advises reviewers to put this label before minor points."
+    }
+  ],
+  "sources": [
+    {
+      "title": "How to write code review comments, Google Engineering Practices",
+      "url": "https://google.github.io/eng-practices/review/reviewer/comments.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conventional Comments",
+      "url": "https://conventionalcomments.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

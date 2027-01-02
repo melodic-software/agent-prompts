@@ -1,0 +1,38 @@
+{
+  "term": "Supersampling",
+  "aka": ["SSAA", "supersampling anti-aliasing"],
+  "meaning": "The picture is calculated at a much larger size than the screen needs and then shrunk, so slanted edges and fine detail look smooth, but the computer works far harder.",
+  "definition": "Anti-aliasing that shades several samples per output pixel and averages them.",
+  "phrases": [
+    "edges look perfect but my frame rate drops to a quarter",
+    "draw the game bigger than my screen, then shrink it",
+    "cleanest possible edges for a still image from a 3D scene",
+    "have power to spare, want to burn it on the cleanest image possible",
+    "ps4 pro looked nicer even on my old full hd tv, because it shrank a bigger image",
+    "set the scale to 200 percent, wires look perfect, fans go wild",
+    "render bigger then downscale",
+    "draw the logo huge and photocopy it smaller, the wobbly lines vanish"
+  ],
+  "examples": [
+    {
+      "work": "PlayStation 4 Pro",
+      "kind": "device",
+      "year": null,
+      "how": "Some games render above HD and shrink the result for HD televisions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Supersampling",
+      "url": "https://en.wikipedia.org/wiki/Supersampling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "catlikecoding.com",
+      "url": "https://catlikecoding.com/unity/tutorials/advanced-rendering/fxaa/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

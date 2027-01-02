@@ -1,0 +1,44 @@
+{
+  "term": "Identify input purpose",
+  "aka": ["input purpose", "WCAG 1.3.5", "SC 1.3.5"],
+  "meaning": "Form boxes about you, such as name, email or address, tell the browser in code what belongs there, so it can fill them in or show familiar symbols.",
+  "definition": "WCAG criterion requiring input fields collecting user information to expose their purpose programmatically.",
+  "phrases": [
+    "browser does not offer my saved address in this form",
+    "mark the phone and email boxes so they can be filled automatically",
+    "hard to remember my postcode every time I order online",
+    "customers quit our signup because they must type their email by hand on the phone",
+    "chrome suggests my street in other shops but not in mine",
+    "i click the name box and no suggestion with my own name drops down",
+    "label phone box for autofill",
+    "mum forgets her own zip code, can the website let her browser know what goes where"
+  ],
+  "examples": [
+    {
+      "work": "WCAG 2.1",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Requires fields about the user to state their purpose in code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 1.3.5: Identify Input Purpose",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/identify-input-purpose.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Addresses (GOV.UK Design System)",
+      "url": "https://design-system.service.gov.uk/patterns/addresses/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTML attribute: autocomplete",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/autocomplete",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

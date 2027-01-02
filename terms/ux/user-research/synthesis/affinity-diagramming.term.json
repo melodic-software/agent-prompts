@@ -1,0 +1,44 @@
+{
+  "term": "Affinity diagramming",
+  "aka": ["affinity mapping", "affinity clustering", "KJ method"],
+  "meaning": "After many interviews, a team writes each remark on a sticky note and moves the notes around on a wall until similar ones sit together and groups emerge.",
+  "definition": "Synthesis method that clusters individual observation notes into named themes by similarity.",
+  "phrases": [
+    "hundreds of sticky notes from interviews, how do we find the patterns",
+    "want to group loose observations together as a team on a wall",
+    "that workshop where everyone silently sorts notes into piles and names the piles",
+    "twenty interviews done, a mountain of quotes, and our team sees no order in it",
+    "the detective wall in crime shows, but we shuffle paper notes until themes show",
+    "we all stand at the whiteboard and move yellow papers next to ones that sound alike",
+    "cluster sticky notes into themes",
+    "tipping out the button jar and pushing similar ones together, only with things customers said"
+  ],
+  "examples": [
+    {
+      "work": "Contextual Design",
+      "kind": "book",
+      "year": 1998,
+      "how": "Teams build a wall of grouped notes from their customer interviews."
+    },
+    {
+      "work": "Miro",
+      "kind": "software",
+      "year": null,
+      "how": "Teams group digital sticky notes on a shared board."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Affinity diagram (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Affinity_diagram",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Affinity Diagramming (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/affinity-diagram/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

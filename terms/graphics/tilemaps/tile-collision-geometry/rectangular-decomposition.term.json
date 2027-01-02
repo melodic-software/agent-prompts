@@ -1,0 +1,31 @@
+{
+  "term": "Rectangular decomposition",
+  "aka": ["rectangle decomposition", "rectangular partition"],
+  "meaning": "You want to cut a blocky area, such as the solid cells of a level, into as few upright boxes as possible, without gaps or overlaps.",
+  "definition": "Partition of a rectilinear polygon into non-overlapping rectangles that cover it exactly.",
+  "phrases": [
+    "hundreds of small wall squares, merge them into a few big boxes",
+    "cut a blocky floor plan into as few boxes as possible",
+    "player snags on seams between solid cells in my level",
+    "my tool only understands plain boxes, so split this building outline with steps",
+    "how to slice the l and t pieces from tetris into the fewest straight boxes",
+    "i colored squares on graph paper and want to cover them with few big frames",
+    "merge grid cells into large boxes",
+    "l-shaped kitchen, how few square-cornered rugs cover it without one lying on another"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Polygon partition",
+      "url": "https://en.wikipedia.org/wiki/Polygon_partition",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "rectangle-decomposition",
+      "url": "https://github.com/mikolalysenko/rectangle-decomposition",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

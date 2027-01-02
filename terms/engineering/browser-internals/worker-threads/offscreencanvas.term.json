@@ -1,0 +1,37 @@
+{
+  "term": "OffscreenCanvas",
+  "aka": [],
+  "meaning": "A drawing surface for web graphics that is not tied to the visible page, so a background helper can draw on it while the page stays responsive.",
+  "definition": "Canvas decoupled from the DOM, usable for rendering in a web worker.",
+  "phrases": [
+    "my web chart freezes the buttons while it draws",
+    "draw browser graphics in a background thread",
+    "browser game stutters whenever the page itself is busy",
+    "my snow animation stands still every time the page loads new data",
+    "three.js example where the 3d scene keeps turning although the page is blocked",
+    "i draw a picture in code that nobody sees, without holding up my buttons",
+    "canvas drawing in worker",
+    "can a painter in the back room make the picture while my web shop stays open"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: The canvas element",
+      "url": "https://html.spec.whatwg.org/multipage/canvas.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU",
+      "url": "https://www.w3.org/TR/webgpu/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OffscreenCanvas - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

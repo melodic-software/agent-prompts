@@ -1,0 +1,44 @@
+{
+  "term": "Policy as code",
+  "aka": ["PaC"],
+  "meaning": "Company rules such as \"no storage open to the public\" are written in files that a computer checks automatically before every change, instead of sitting in a document people forget.",
+  "definition": "Expressing security, compliance or cost policies as versioned, testable code that is enforced automatically.",
+  "phrases": [
+    "automatically block a cloud change that breaks our security rules",
+    "turn our compliance document into checks that run on every change",
+    "keep company rules in git and test them like a program",
+    "security wants to approve every change by hand, can a program say no instead",
+    "open policy agent and hashicorp sentinel, what are they for",
+    "my pull request went red: storage must be encrypted, rule 12",
+    "company rules as automatic tests",
+    "as a lawyer i'd love laws that check themselves before anyone signs"
+  ],
+  "examples": [
+    {
+      "work": "HashiCorp Sentinel",
+      "kind": "software",
+      "year": null,
+      "how": "Checks planned infrastructure changes against written rules before they are applied."
+    },
+    {
+      "work": "Open Policy Agent",
+      "kind": "software",
+      "year": null,
+      "how": "Evaluates rules written in the language Rego and returns decisions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HashiCorp Sentinel: Policy as Code",
+      "url": "https://developer.hashicorp.com/sentinel/docs/concepts/policy-as-code",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Open Policy Agent documentation",
+      "url": "https://www.openpolicyagent.org/docs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

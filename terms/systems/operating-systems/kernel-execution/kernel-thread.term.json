@@ -1,0 +1,44 @@
+{
+  "term": "Kernel thread",
+  "aka": ["kthread"],
+  "meaning": "A background worker that belongs to the system's core itself and not to any program, for example to write changed data to disk or free memory.",
+  "definition": "Thread the kernel creates for background work, running only kernel code with no user address space.",
+  "phrases": [
+    "process list shows names in square brackets that I never started",
+    "want the system's core to do chores in the background",
+    "kworker uses a lot of processor time, which program is that",
+    "ksoftirqd eats a core and i cannot kill it, even as root",
+    "kswapd0 in the list on my raspberry pi, virus or normal",
+    "ps lists entries with zero memory and no program file behind them",
+    "system's own background worker",
+    "are there little workers in linux who belong to the house, not to a program"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Process lists show them in square brackets, such as kworker and kswapd."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reducing OS jitter due to per-CPU kthreads (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/admin-guide/kernel-per-CPU-kthreads.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "io_uring_setup(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/io_uring_setup.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Submission Queue Polling (Lord of the io_uring)",
+      "url": "https://unixism.net/loti/tutorial/sq_poll.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

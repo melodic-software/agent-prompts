@@ -1,0 +1,44 @@
+{
+  "term": "Sidecar proxy",
+  "aka": ["service mesh sidecar"],
+  "meaning": "A small companion program sits beside each copy of an application; everything it sends or receives passes through this companion, which encrypts and checks it.",
+  "definition": "Proxy deployed beside each application instance, intercepting all its network traffic.",
+  "phrases": [
+    "Every copy of our service has a second program handling its network traffic",
+    "Add encryption to an old program through a helper beside it",
+    "Memory use doubled because a network helper runs next to every copy",
+    "our twenty year old service can't do tls, put something in front of it in the pod",
+    "linkerd adds a tiny rust process to each pod that all calls go through",
+    "i have one container in my yaml but a second called istio-proxy is running too",
+    "per pod traffic handler, envoy",
+    "bodyguard walks next to me everywhere and opens all my mail first"
+  ],
+  "examples": [
+    {
+      "work": "Istio",
+      "kind": "software",
+      "year": null,
+      "how": "Its sidecar mode places an Envoy proxy beside each workload."
+    },
+    {
+      "work": "Linkerd",
+      "kind": "software",
+      "year": null,
+      "how": "Runs a small proxy of its own beside each pod."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Istio: Architecture",
+      "url": "https://istio.io/latest/docs/ops/deployment/architecture/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Sidecar_proxy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

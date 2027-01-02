@@ -1,0 +1,44 @@
+{
+  "term": "Target size",
+  "aka": ["hit target size", "touch target size"],
+  "meaning": "How big the area is that reacts when a finger or mouse presses a button or link, which decides how easily people hit it.",
+  "definition": "Dimensions of the region that responds to pointer input, possibly larger than the visible control.",
+  "phrases": [
+    "buttons are so tiny that I keep pressing the wrong one",
+    "how big should a button be for thumbs",
+    "the little x on a phone ad is almost impossible to hit",
+    "our older customers need three tries to hit the tiny arrow",
+    "windows 8 had those giant tiles, easy to poke, how large should mine be",
+    "my fat thumb covers three icons at once",
+    "clickable spot too small for fingers",
+    "i'm a darts player, the bullseye in this app is far too tiny"
+  ],
+  "examples": [
+    {
+      "work": "WCAG 2.2",
+      "kind": "standard",
+      "year": 2023,
+      "how": "Sets a smallest acceptable area for things people press."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.5.8: Target Size (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Button, GitLab Pajamas Design System",
+      "url": "https://design.gitlab.com/components/button/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "<button>: The Button element, MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/button",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Pager",
+  "aka": [],
+  "meaning": "Long text in a command window stops after one screenful. You scroll or search through it with keys, then press a key such as q to leave.",
+  "definition": "Program that shows long text in a terminal one screen at a time, with scrolling.",
+  "phrases": [
+    "text stopped at a colon and I must press q",
+    "read long command results one screen at a time",
+    "stuck in a scrolling view after running git log",
+    "a huge log flies past and i only catch the last lines",
+    "the thing that opens when you type man ls on a mac",
+    "there is (END) at the bottom and typing does nothing",
+    "less more scroll output space bar",
+    "the black window turned into a book and i can't close it"
+  ],
+  "examples": [
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Opens long logs in a scrollable view."
+    },
+    {
+      "work": "less",
+      "kind": "software",
+      "year": null,
+      "how": "Shows text by the screen, with scrolling and search."
+    },
+    {
+      "work": "man",
+      "kind": "software",
+      "year": null,
+      "how": "Shows manual pages one screen at a time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Terminal pager",
+      "url": "https://en.wikipedia.org/wiki/Terminal_pager",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "environ(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/environ.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

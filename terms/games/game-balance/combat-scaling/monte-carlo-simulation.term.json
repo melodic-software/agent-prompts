@@ -1,0 +1,44 @@
+{
+  "term": "Monte Carlo simulation",
+  "aka": ["Monte Carlo method"],
+  "meaning": "Letting a computer play through a chancy situation thousands of times with random outcomes, then counting how often each result occurs.",
+  "definition": "Estimation of an outcome by repeated random sampling of a model and aggregating the results.",
+  "phrases": [
+    "run my battle ten thousand times to see who wins how often",
+    "too complicated to calculate the odds, can I just try it repeatedly",
+    "test loot drop luck in an RPG before release",
+    "cannot work out by hand how often my board game ends in a draw",
+    "the fivethirtyeight election forecast that played out the vote 40,000 times",
+    "i let the computer roll and roll and keep a tally of what comes out",
+    "many random runs, count outcomes",
+    "project boss, try my schedule a thousand times with random delays, when do we finish"
+  ],
+  "examples": [
+    {
+      "work": "The Monte Carlo Method",
+      "kind": "paper",
+      "year": 1949,
+      "how": "Metropolis and Ulam introduced the method under this name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Large-Scale Validation and Analysis of Interleaved Search Evaluation",
+      "url": "https://www.cs.cornell.edu/people/tj/publications/chapelle_etal_12a.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mean time to meaningless: MTTDL, Markov models, and storage system reliability",
+      "url": "https://www.usenix.org/legacy/event/hotstorage10/tech/full_papers/Greenan.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Monte Carlo method",
+      "url": "https://en.wikipedia.org/wiki/Monte_Carlo_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

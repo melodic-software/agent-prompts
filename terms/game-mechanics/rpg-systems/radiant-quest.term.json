@@ -1,0 +1,45 @@
+{
+  "term": "Radiant quest",
+  "aka": [],
+  "meaning": "The game keeps making up simple new jobs by filling a fixed pattern with a different place, target and reward, so they never run out.",
+  "definition": "Repeatable quest generated from templates, named for the Radiant system in Skyrim.",
+  "phrases": [
+    "the thieves keep sending me on the same kind of job elsewhere",
+    "I want endless jobs that the game fills in by itself",
+    "another settlement needs your help in Fallout 4",
+    "does this guild ever run out of errands or is it the same job forever",
+    "skyrim companions tell me to beat up someone in yet another town",
+    "same man, same words, only the name of the cave is different",
+    "endless auto made small jobs",
+    "like a form letter: fill in place, thing and prize, and there is your job"
+  ],
+  "examples": [
+    {
+      "work": "Fallout 4",
+      "kind": "game",
+      "year": 2015,
+      "how": "Allies keep sending the player to help yet another settlement."
+    },
+    {
+      "work": "The Elder Scrolls V: Skyrim",
+      "kind": "game",
+      "year": 2011,
+      "how": "Guilds hand out endless jobs in varying places."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cs.cornell.edu",
+      "url": "https://www.cs.cornell.edu/courses/cs5152/2026sp/lectures/lecture14/slides-14.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "projekter.aau.dk",
+      "url": "https://projekter.aau.dk/projekter/files/307231164/P10_Thesis_1_.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

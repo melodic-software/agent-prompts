@@ -1,0 +1,44 @@
+{
+  "term": "Fountain",
+  "aka": ["Fountain markup", "Fountain format"],
+  "meaning": "A way to write a movie script in any simple text editor, with a few typing habits that programs turn into properly laid-out pages.",
+  "definition": "Open plain-text markup syntax for writing formatted screenplays.",
+  "phrases": [
+    "write a screenplay in a plain text file without special software",
+    "my script is trapped in one program and I want to open it anywhere",
+    "something like Markdown but for movie scripts",
+    "i don't want to pay for final draft, can i just type into notepad",
+    "highland by john august turns my typed text into a proper movie script",
+    "i type a name in capitals and it gets centered by itself",
+    "typing rules for movie scripts",
+    "the script format named after the water thing in the park"
+  ],
+  "examples": [
+    {
+      "work": "Highland",
+      "kind": "software",
+      "year": null,
+      "how": "A screenwriting app that reads and writes plain-text scripts."
+    },
+    {
+      "work": "Slugline",
+      "kind": "software",
+      "year": null,
+      "how": "A screenwriting app built around plain-text scripts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fountain syntax",
+      "url": "https://fountain.io/syntax/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fountain format",
+      "url": "https://en.wikipedia.org/wiki/Fountain_format",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

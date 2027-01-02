@@ -1,0 +1,50 @@
+{
+  "term": "Pivot point",
+  "aka": ["pivot", "object origin"],
+  "meaning": "The spot around which an object turns and grows, and from which its place is measured. If it sits wrong, a door spins around its middle instead of its hinges.",
+  "definition": "Reference point of an object or sprite that positions it and centers its rotation and scaling.",
+  "phrases": [
+    "my door spins around its center instead of its hinges",
+    "make the object sit on the ground instead of sinking in halfway",
+    "2D game character jumps around between animation frames",
+    "my wheel wobbles around its rim when it should turn around the axle",
+    "blender's small orange dot sits far from my chair, so it swings when i turn it",
+    "i turn the lid and it flies in a big circle around nothing",
+    "where an object turns around",
+    "the nail that holds the clock hand, but in a game"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Objects turn and scale around a point that the user can choose."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Each sprite has an adjustable point for its placement and rotation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "View, Android API reference",
+      "url": "https://developer.android.com/reference/android/view/View",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Roto, Nuke documentation",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/draw_nodes/roto.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

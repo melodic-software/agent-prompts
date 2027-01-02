@@ -1,0 +1,44 @@
+{
+  "term": "Just-noticeable difference",
+  "aka": ["JND", "Difference threshold", "Difference limen"],
+  "meaning": "The smallest change in brightness, size, weight or loudness that people can tell apart; anything smaller looks or sounds the same to them.",
+  "definition": "Smallest stimulus difference reliably detected, typically half the time; grows with baseline intensity.",
+  "phrases": [
+    "I changed the gray slightly and nobody can tell",
+    "how much bigger must a heading be before people see it",
+    "turning the volume up one step sounds exactly the same",
+    "we want to shrink the chocolate bar without any customer catching on",
+    "the eye doctor asks 'better one or better two' and i see no change",
+    "i lift both bags and can't say which one is heavier",
+    "tiniest change a person can notice",
+    "cook asking: how much more salt until the guests taste it"
+  ],
+  "examples": [
+    {
+      "work": "Elemente der Psychophysik",
+      "kind": "book",
+      "year": 1860,
+      "how": "Gustav Fechner builds a science of sensation on barely noticeable differences."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spence: Crossmodal correspondences, a tutorial review",
+      "url": "https://link.springer.com/article/10.3758/s13414-010-0073-7",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Just-noticeable difference",
+      "url": "https://en.wikipedia.org/wiki/Just-noticeable_difference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "escapistmagazine.com",
+      "url": "https://escapistmagazine.com/?p=47240",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

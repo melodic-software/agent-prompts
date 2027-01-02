@@ -1,0 +1,50 @@
+{
+  "term": "Histogram",
+  "aka": [],
+  "meaning": "Touching bars that show how often values fall into each range, such as how many people are aged 0 to 9, 10 to 19, and so on.",
+  "definition": "Chart of a numeric distribution using adjacent bars for the frequency within each bin.",
+  "phrases": [
+    "bars that show how many people fall in each age range",
+    "see whether my measurements bunch up or spread out",
+    "puzzle game screen comparing my score with everyone else’s in bars",
+    "how many customers wait under 5 minutes, 5 to 10, 10 to 15, as columns",
+    "the little mountain on my Canon's screen for how many dark and bright pixels there are",
+    "columns stand close together without gaps, tallest in the middle",
+    "columns counting values per range",
+    "how many pupils got 50 to 60 points, 60 to 70, as blocks side by side"
+  ],
+  "examples": [
+    {
+      "work": "Opus Magnum",
+      "kind": "game",
+      "year": 2017,
+      "how": "After a puzzle, bars show how your solution compares with those of others."
+    },
+    {
+      "work": "SpaceChem",
+      "kind": "game",
+      "year": 2011,
+      "how": "Results compare your solution with those of other players in bars."
+    },
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "A panel shows how many pixels have each brightness."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Histogram",
+      "url": "https://en.wikipedia.org/wiki/Histogram",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems: Volume Rendering Techniques",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-39-volume-rendering-techniques",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

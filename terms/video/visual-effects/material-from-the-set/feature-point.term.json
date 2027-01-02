@@ -1,0 +1,44 @@
+{
+  "term": "Feature point",
+  "aka": ["tracked feature", "tracking feature"],
+  "meaning": "A small, sharp, high-contrast detail in the footage, such as a corner or speck, that software can recognize again in every frame to work out movement.",
+  "definition": "Small distinctive image detail, such as a corner, reliably detectable and trackable across frames.",
+  "phrases": [
+    "what are the little crosses software puts on corners in my video",
+    "which details should I pick so the software can follow my shot",
+    "blank wall gives the software nothing to follow when solving the camera",
+    "why did they stick tape crosses on the plain wall, what does the software look for",
+    "white dots that appear on the carpet when an android ar app scans my room",
+    "tiny green crosses hang on window corners and turn red when they get lost",
+    "recognizable corner or speck in frame",
+    "freckles the computer remembers, so it knows how the picture has moved"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its motion tracking detects such details and follows them through a clip."
+    },
+    {
+      "work": "SynthEyes",
+      "kind": "software",
+      "year": null,
+      "how": "Finds and follows many image details to solve camera movement."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenCV: Optical Flow",
+      "url": "https://docs.opencv.org/4.x/d4/dee/tutorial_optical_flow.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tracking and stabilizing motion, Adobe After Effects",
+      "url": "https://helpx.adobe.com/after-effects/using/tracking-stabilizing-motion-cs5.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

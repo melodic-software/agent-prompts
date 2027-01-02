@@ -1,0 +1,38 @@
+{
+  "term": "Contextual retrieval",
+  "aka": [],
+  "meaning": "Before storing text snippets for search, a model writes a short note onto each one saying which document and topic it came from.",
+  "definition": "Preprocessing that prepends document-specific context to chunks before embedding and BM25 indexing.",
+  "phrases": [
+    "snippets make no sense once cut out of their document",
+    "add a short explanation to every snippet before making it searchable",
+    "search over company filings returns \"revenue grew 3%\" without saying whose",
+    "found paragraphs start with however and nobody can tell which report they belong to",
+    "museum label beside a broken pot, where it was found and what it was part of",
+    "now every bit of text begins with this is from the 2022 rental contract, part three",
+    "ai writes origin note on snippets",
+    "mum writes name and class into every piece of clothing before the school trip"
+  ],
+  "examples": [
+    {
+      "work": "Introducing Contextual Retrieval",
+      "kind": "website",
+      "year": null,
+      "how": "Anthropic's article that presents and names the method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Introducing Contextual Retrieval (Anthropic)",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chunking Strategies for LLM Applications (Pinecone)",
+      "url": "https://www.pinecone.io/learn/chunking-strategies/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Deuteranopia",
+  "aka": ["green-blindness"],
+  "meaning": "Someone's eyes completely lack working green-sensing cells, so reds and greens look like similar yellowish browns, yet red does not look darker than usual.",
+  "definition": "Red-green dichromacy in which the M cones, sensitive to medium wavelengths, are missing or nonfunctional.",
+  "phrases": [
+    "my eyes have no working green cells at all",
+    "see how a person without green cells sees my design",
+    "a setting in my game names the type that lacks green cells",
+    "my test says i have only red and blue sensors and nothing for green",
+    "iphone color filters list green/red beside red/green, who is the first one for",
+    "grass and tomatoes are both sort of mustard, but red is not dark",
+    "no green cones red still bright",
+    "my painting helper mixes olive for red, his green sensors are all gone"
+  ],
+  "examples": [
+    {
+      "work": "Chrome DevTools",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as one of the vision deficiencies to emulate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color blindness",
+      "url": "https://en.wikipedia.org/wiki/Color_blindness",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

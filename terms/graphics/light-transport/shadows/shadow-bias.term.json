@@ -1,0 +1,31 @@
+{
+  "term": "Shadow bias",
+  "aka": ["Depth bias"],
+  "meaning": "A tiny offset added when testing whether a spot is lit, so that surfaces stop darkening themselves in stripes; too much makes things seem to float.",
+  "definition": "Depth offset in the shadow test that prevents surfaces from falsely shadowing themselves.",
+  "phrases": [
+    "which setting removes stripes from sunlit floors",
+    "small distance offset so a surface does not darken itself",
+    "the crate's shadow no longer touches the crate in my engine",
+    "one value too low gives stripes, too high and feet float, what is this number",
+    "the small number in old eevee lamps that i nudge until the stripes go",
+    "i type 0.05 and the floor is clean, i type 1 and the shadow slides off",
+    "shadow stripes offset setting value",
+    "in joinery i leave a hair's gap so nothing rubs, is there that for shadows"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Common Techniques to Improve Shadow Depth Maps",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/dxtecharts/common-techniques-to-improve-shadow-depth-maps",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Shadow Mapping",
+      "url": "https://learnopengl.com/Advanced-Lighting/Shadows/Shadow-Mapping",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

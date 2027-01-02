@@ -1,0 +1,57 @@
+{
+  "term": "Skill tree",
+  "aka": ["talent tree"],
+  "meaning": "A chart of abilities that branches like roots or twigs: picking one opens the next ones, so you choose which path your hero follows.",
+  "definition": "Branching progression chart of abilities in which earlier picks unlock later ones.",
+  "phrases": [
+    "chart where each upgrade unlocks the next ones",
+    "let players choose their own path through the abilities",
+    "star constellations in Skyrim where I pick upgrades",
+    "i want to plan ahead what my hero learns so i reach the best power early",
+    "three columns of upgrades per character in borderlands 2, spend five points to go deeper",
+    "lines connect little icons and the lower ones stay locked until i buy the top one",
+    "branching upgrade map for hero",
+    "it looks like grandpa's family chart, only with sword moves instead of uncles"
+  ],
+  "examples": [
+    {
+      "work": "Path of Exile",
+      "kind": "game",
+      "year": 2013,
+      "how": "A huge web of passive bonuses shared by all classes."
+    },
+    {
+      "work": "The Elder Scrolls V: Skyrim",
+      "kind": "game",
+      "year": 2011,
+      "how": "Perks are arranged as star constellations, one for each skill."
+    },
+    {
+      "work": "Diablo II",
+      "kind": "game",
+      "year": 2000,
+      "how": "Each class has three branching pages of abilities."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Skill tree",
+      "url": "https://en.wikipedia.org/wiki/Skill_tree",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/upgrades-equipment-and-skill-trees",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skyrim:Lycanthropy - UESP",
+      "url": "https://en.uesp.net/wiki/Skyrim:Lycanthropy",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

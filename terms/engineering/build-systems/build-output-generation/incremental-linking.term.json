@@ -1,0 +1,38 @@
+{
+  "term": "Incremental linking",
+  "aka": ["incremental link"],
+  "meaning": "After a tiny code change, the last step of making the program patches the existing finished file in place, instead of putting it together again from all its pieces.",
+  "definition": "Linking that patches the previous output instead of relinking everything from scratch.",
+  "phrases": [
+    "Changed one line, but joining everything into the exe takes a minute every time",
+    "Update only the changed parts inside the finished program file",
+    "Visual Studio debug exe is bigger than release and has padding inside",
+    "two gigabyte game exe is put together from scratch after each small edit",
+    "visual studio leaves an .ilk file beside my debug exe",
+    "warning lnk4075 says it ignores /incremental because of another setting",
+    "patch exe in place after edit",
+    "swap one page in the ring binder instead of binding the book anew, for programs"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Visual C++",
+      "kind": "software",
+      "year": null,
+      "how": "Its linker can patch the previous program file during development builds."
+    }
+  ],
+  "sources": [
+    {
+      "title": "/INCREMENTAL (Link Incrementally)",
+      "url": "https://learn.microsoft.com/en-us/cpp/build/reference/incremental-link-incrementally",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skyframe",
+      "url": "https://bazel.build/reference/skyframe",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

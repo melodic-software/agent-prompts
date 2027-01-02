@@ -1,0 +1,50 @@
+{
+  "term": "Fixed seed",
+  "aka": ["fixed random seed"],
+  "meaning": "The game's chance events always start from the same number, so levels, treasure and enemies come out identical in every run.",
+  "definition": "Random number generator seed held constant, so every run produces the same pseudorandom sequence.",
+  "phrases": [
+    "random levels make my checks fail only sometimes, want the same level each time",
+    "how do I get the same dungeon again to study a fault",
+    "everybody should play the identical random run and compare scores",
+    "my comparison pictures differ every time because trees are scattered by chance, make it stop",
+    "typing one number for a minecraft world so the hills always come out equal",
+    "i enter 1234 at the start and all dice fall just like yesterday",
+    "random but same every time",
+    "magician's prepared deck: looks shuffled, always in the same order"
+  ],
+  "examples": [
+    {
+      "work": "Balatro",
+      "kind": "game",
+      "year": 2024,
+      "how": "Players can enter a seed to repeat the same run."
+    },
+    {
+      "work": "Slay the Spire",
+      "kind": "game",
+      "year": 2017,
+      "how": "Players can enter a seed to repeat the same run."
+    },
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "The same seed creates the same world again."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Godot: random number generation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/math/random_number_generation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/design/seeded-exploration-of-wang-tiled-environments",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

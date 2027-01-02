@@ -1,0 +1,50 @@
+{
+  "term": "Spectral repair",
+  "aka": [],
+  "meaning": "Removing a cough or phone ring from a recording by painting it out on a picture of the sound, while the voice around it stays.",
+  "definition": "Audio restoration that selects unwanted sound on a spectrogram and attenuates it or resynthesizes the gap.",
+  "phrases": [
+    "a phone rings during my best take, can I erase only that",
+    "remove a cough from a concert recording without cutting the music",
+    "program where you see the noise as a picture and brush it away",
+    "a chair squeaked during the wedding vows, it has to go but the words must stay",
+    "izotope rx, you draw around a siren in the colorful picture and it's gone",
+    "i see an orange blob where the dog barked and lasso it",
+    "erase bark from recording visually",
+    "is there a photoshop healing brush for a beep in an interview"
+  ],
+  "examples": [
+    {
+      "work": "iZotope RX",
+      "kind": "software",
+      "year": null,
+      "how": "Its editor shows a spectrogram on which noises can be selected and repaired."
+    },
+    {
+      "work": "Steinberg SpectraLayers",
+      "kind": "software",
+      "year": null,
+      "how": "Sounds are selected and edited directly on a spectrogram."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spectral Selection, Audacity Manual",
+      "url": "https://manual.audacityteam.org/man/spectral_selection.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "iZotope RX: Mouth De-click",
+      "url": "https://www.izotope.com/en/products/rx/features/mouth-de-click.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Noise reduction",
+      "url": "https://en.wikipedia.org/wiki/Noise_reduction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

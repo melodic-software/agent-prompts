@@ -1,0 +1,44 @@
+{
+  "term": "Safe memory reclamation",
+  "aka": ["SMR"],
+  "meaning": "Something was removed from a shared structure, but others may still be looking at it unannounced; this decides when its space can finally be reused without a crash.",
+  "definition": "Techniques that free nodes removed from lock-free data structures only once no thread can access them.",
+  "phrases": [
+    "when can I delete a node that another thread might still be reading",
+    "crash because one thread freed an item another was still using",
+    "removing items from a list without locks in a language without garbage collection",
+    "i unlinked the node, but how do i know nobody still stands on it",
+    "facebook's folly has several ways to put off deleting shared nodes, what is the umbrella word",
+    "i call free and a second later another thread dies reading that address",
+    "delete removed node while others read",
+    "how does the demolition crew know the last tenant is out if nobody signs out"
+  ],
+  "examples": [
+    {
+      "work": "Hazard Pointers: Safe Memory Reclamation for Lock-Free Objects",
+      "kind": "paper",
+      "year": 2004,
+      "how": "Maged Michael's paper presents a well-known method for it."
+    },
+    {
+      "work": "FreeBSD",
+      "kind": "software",
+      "year": null,
+      "how": "Its kernel has a facility of this name for lock-free data structures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compare-and-swap",
+      "url": "https://en.wikipedia.org/wiki/Compare-and-swap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

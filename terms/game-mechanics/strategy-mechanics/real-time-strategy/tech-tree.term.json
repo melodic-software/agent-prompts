@@ -1,0 +1,57 @@
+{
+  "term": "Tech tree",
+  "aka": ["technology tree", "research tree"],
+  "meaning": "A branching chart of inventions: each one I research opens the way to the next, and to new units and buildings.",
+  "definition": "Branching diagram of research in which earlier technologies unlock later ones.",
+  "phrases": [
+    "chart where pottery leads to writing and writing leads to more",
+    "let players choose which invention to unlock next",
+    "Civilization screen with all discoveries connected by lines",
+    "i'd like to see the whole path to tanks before i choose what to study",
+    "age of empires 2, big poster from the box with all units and upgrades on it",
+    "boxes with pictures joined by lines, i click one and the next ones light up",
+    "diagram of inventions unlocking others",
+    "like a family chart, but for wheels, steam engines and rockets"
+  ],
+  "examples": [
+    {
+      "work": "Civilization VI",
+      "kind": "game",
+      "year": 2016,
+      "how": "Separate trees for science and culture unlock units, buildings and policies."
+    },
+    {
+      "work": "Age of Empires II",
+      "kind": "game",
+      "year": 1999,
+      "how": "A chart shows each civilization's units, buildings and technologies."
+    },
+    {
+      "work": "Civilization",
+      "kind": "game",
+      "year": 1991,
+      "how": "Discoveries build on each other from ancient times to space flight."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Technology tree",
+      "url": "https://en.wikipedia.org/wiki/Technology_tree",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.wikipedia.com/wiki/Tech_tree",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Old World Designer Notes #6: Citizens and Specialists",
+      "url": "https://www.designer-notes.com/2021/08/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

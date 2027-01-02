@@ -1,0 +1,31 @@
+{
+  "term": "Loudness target",
+  "aka": ["target loudness", "target level"],
+  "meaning": "The average volume that a streaming service or TV station asks for, and that you aim at when you finish your recording.",
+  "definition": "Integrated loudness value that a broadcaster, platform or standard requires of finished programs.",
+  "phrases": [
+    "how loud should my podcast be before I upload it",
+    "which average volume does a streaming service want for songs",
+    "TV station sent a sheet with the volume my film must have",
+    "i never know when my track is loud enough to stop",
+    "apple podcasts asks for around minus 16, what do the others want",
+    "i turn it up until the reading says minus 14 and then export",
+    "recommended average volume for upload",
+    "my recipe says which oven temperature, where does it say how loud an episode goes out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "EBU Recommendation R 128",
+      "url": "https://tech.ebu.ch/docs/r/r128.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "EBU R 128",
+      "url": "https://en.wikipedia.org/wiki/EBU_R_128",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

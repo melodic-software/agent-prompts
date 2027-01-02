@@ -1,0 +1,44 @@
+{
+  "term": "Expert parallelism",
+  "aka": ["EP"],
+  "meaning": "An AI made of many specialist parts is too big for one graphics card, so the specialists are spread over several cards and words travel to the right card.",
+  "definition": "Model parallelism that places the experts of a mixture-of-experts model on different devices.",
+  "phrases": [
+    "spread the specialist parts of one model over many graphics cards",
+    "some cards overloaded because popular specialists sit on them",
+    "words must travel between cards to reach their specialist",
+    "a mixture model is too large for a single gpu, how do i divide it sensibly among eight",
+    "deepseek published a load balancer that copies busy specialists to other gpus",
+    "card 3 is overloaded and card 5 is bored, because most words want to go to 3",
+    "moe split across several gpus",
+    "hospital with each doctor in another building, and patients get shuttled to the right one"
+  ],
+  "examples": [
+    {
+      "work": "SGLang",
+      "kind": "software",
+      "year": null,
+      "how": "Can spread experts over many GPUs"
+    },
+    {
+      "work": "vLLM",
+      "kind": "software",
+      "year": null,
+      "how": "Can spread experts over several GPUs"
+    }
+  ],
+  "sources": [
+    {
+      "title": "vLLM: Expert Parallel Deployment",
+      "url": "https://docs.vllm.ai/en/latest/serving/expert_parallel_deployment.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Language Model Evaluation Harness",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

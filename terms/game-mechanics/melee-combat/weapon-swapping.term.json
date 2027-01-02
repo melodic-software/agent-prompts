@@ -1,0 +1,51 @@
+{
+  "term": "Weapon swapping",
+  "aka": ["weapon swap"],
+  "meaning": "You carry several weapons and change which one you use during a fight, to suit each enemy or keep the attack going.",
+  "definition": "Changing between carried weapons, often mid-combat without opening a menu.",
+  "phrases": [
+    "change from sword to bow quickly while fighting",
+    "I want players to use everything they carry, not one favorite",
+    "going through all the guns fast in Doom Eternal",
+    "shotgun empty, rocket too slow, how do i flip between everything without a menu",
+    "call of duty tells you pulling the pistol is faster than reloading",
+    "i scroll the wheel and he puts the bow away and takes out the axe",
+    "change guns during fight quickly",
+    "like a golfer taking another club out of the bag for each shot"
+  ],
+  "examples": [
+    {
+      "work": "Doom Eternal",
+      "kind": "game",
+      "year": 2020,
+      "how": "Players change guns constantly to match each demon."
+    },
+    {
+      "work": "Devil May Cry 5",
+      "kind": "game",
+      "year": 2019,
+      "how": "Dante changes between several weapons in the middle of combos."
+    },
+    {
+      "work": "Guild Wars 2",
+      "kind": "game",
+      "year": 2012,
+      "how": "Changing between two weapon sets also changes the available skills."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Emergent gameplay",
+      "url": "https://en.wikipedia.org/wiki/Emergent_gameplay",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/weapon-switching---quality-or-quantity-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

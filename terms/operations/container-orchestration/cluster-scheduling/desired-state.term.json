@@ -1,0 +1,50 @@
+{
+  "term": "Desired state",
+  "aka": ["declarative desired state"],
+  "meaning": "What a system is supposed to look like, such as three copies of version two, as opposed to what is really running at this moment.",
+  "definition": "Declared target condition that controllers continuously reconcile the system toward.",
+  "phrases": [
+    "I only want to declare the result, not the steps to get there",
+    "I delete a copy of the app and it comes back by itself",
+    "file that says how many copies should run, system keeps it that way",
+    "i'd rather write down how it should look than click through twenty steps each time",
+    "the spec part of a kubernetes yaml, as opposed to the status part",
+    "i wrote replicas: 3 in a file and the platform treats it as an order",
+    "declared target, not reality",
+    "thermostat is set to 21, no matter how cold the room is"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Objects describe it in their specification, and controllers pursue it."
+    },
+    {
+      "work": "Terraform",
+      "kind": "software",
+      "year": null,
+      "how": "Configuration files describe it, and a plan shows the differences."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kubernetes: Controllers",
+      "url": "https://kubernetes.io/docs/concepts/architecture/controller/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenGitOps",
+      "url": "https://opengitops.dev/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Kubernetes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

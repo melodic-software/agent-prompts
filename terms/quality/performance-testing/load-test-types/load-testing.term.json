@@ -1,0 +1,50 @@
+{
+  "term": "Load testing",
+  "aka": ["load test"],
+  "meaning": "Trying out, before the big day, whether a website or game server stays quick and free of errors with as many people as you expect.",
+  "definition": "Performance test under expected normal and peak load, measuring response times, throughput and errors.",
+  "phrases": [
+    "will our shop survive the number of customers we expect on Black Friday",
+    "simulate thousands of users on my website before launch",
+    "why did Diablo IV invite everyone to play one weekend before release",
+    "registration opens monday for 3000 students, will the website hold",
+    "healthcare.gov crashed at launch, how do you check that beforehand",
+    "program pretends to be hundreds of people on my page while i watch the times",
+    "expected crowd rehearsal for website",
+    "we do a fire drill with all guests, is there one for our booking page"
+  ],
+  "examples": [
+    {
+      "work": "Diablo IV Server Slam",
+      "kind": "event",
+      "year": 2023,
+      "how": "Players were invited to put the servers under load before launch."
+    },
+    {
+      "work": "Apache JMeter",
+      "kind": "software",
+      "year": null,
+      "how": "Simulates many users of a website or service."
+    },
+    {
+      "work": "Locust",
+      "kind": "software",
+      "year": null,
+      "how": "Simulates crowds of users described in Python code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/da-dk/azure/well-architected/performance-efficiency/performance-test",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Load testing",
+      "url": "https://en.wikipedia.org/wiki/Load_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

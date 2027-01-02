@@ -1,0 +1,31 @@
+{
+  "term": "Storage quota",
+  "aka": ["Origin storage quota", "Storage limit"],
+  "meaning": "Each website may keep only so much data on your device; once it reaches that allowance, the browser refuses to save more.",
+  "definition": "Maximum data the browser lets one origin store on a device.",
+  "phrases": [
+    "website says there is no space left to save my offline files",
+    "how much data can my web app keep in the browser",
+    "saving fails in a browser game after many large downloads",
+    "quotaexceedederror when my app stores one more video for offline watching",
+    "localstorage is full at about five megabytes, who sets that",
+    "i kept adding pictures to a note site and one day it was full",
+    "maximum megabytes website browser data",
+    "luggage allowance on a plane, but for what a website packs onto my laptop"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Storage Standard",
+      "url": "https://storage.spec.whatwg.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Storage quotas and eviction criteria",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

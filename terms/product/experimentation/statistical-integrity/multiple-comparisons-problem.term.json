@@ -1,0 +1,38 @@
+{
+  "term": "Multiple comparisons problem",
+  "aka": ["multiple testing problem", "multiplicity"],
+  "meaning": "If you check twenty things at once, one will probably look like a real discovery by pure luck, so the more you look at, the more false finds you get.",
+  "definition": "Inflation of the chance of at least one false positive as more hypothesis tests are run.",
+  "phrases": [
+    "checked 20 numbers and one looked like a win, is it real",
+    "why do I find false results when I check many things",
+    "xkcd comic where only green jelly beans cause acne",
+    "our report has 60 charts, and every week a few look like a sensation",
+    "paul the octopus got the world cup right, but how many other animals guessed",
+    "i looked at everything, found one star in the table, next time it was gone",
+    "enough tries, something hits by luck",
+    "if the whole school flips coins, some kid gets ten heads and feels magic"
+  ],
+  "examples": [
+    {
+      "work": "xkcd: Significant",
+      "kind": "comic",
+      "year": 2011,
+      "how": "Scientists test jelly beans color by color until one seems to cause acne."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification",
+      "url": "https://arxiv.org/pdf/2107.07511",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multiple comparisons problem",
+      "url": "https://en.wikipedia.org/wiki/Multiple_comparisons_problem",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

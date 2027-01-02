@@ -1,0 +1,50 @@
+{
+  "term": "Block coalescing",
+  "aka": ["coalescing", "free-block coalescing"],
+  "meaning": "When a piece of memory is returned, it is joined with free neighbors into one larger free piece, so bigger requests fit again.",
+  "definition": "Allocator step that merges adjacent free blocks into one larger free block.",
+  "phrases": [
+    "join neighboring free pieces of memory into one big piece",
+    "enough memory is free, but only in small adjacent scraps",
+    "writing my own malloc, and large requests fail after many frees",
+    "my heap is full of crumbs, how do i glue neighbors back together",
+    "malloc lab from the cmu systems class, merging after free",
+    "i free a, then b right after it, and want one space the size of both",
+    "merge adjacent free chunks",
+    "like taking out the wall between two empty rooms to make one big hall"
+  ],
+  "examples": [
+    {
+      "work": "GNU C Library",
+      "kind": "software",
+      "year": null,
+      "how": "Its malloc merges neighboring free chunks."
+    },
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Its page allocator merges free neighbors into larger blocks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physical Page Allocation",
+      "url": "https://www.kernel.org/doc/gorman/html/understand/understand009.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coalescing (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Coalescing_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: Glossary D",
+      "url": "https://www.memorymanagement.org/glossary/d.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

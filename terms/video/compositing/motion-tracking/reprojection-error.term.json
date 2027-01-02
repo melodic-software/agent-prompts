@@ -1,0 +1,44 @@
+{
+  "term": "Reprojection error",
+  "aka": ["solve error"],
+  "meaning": "The number, in pixels, that says how far points land from where they were really seen in the footage, once the filming camera's path has been worked out.",
+  "definition": "Image distance between an observed point and its projection from the estimated camera and 3D position.",
+  "phrases": [
+    "what does the pixel number after calculating the camera movement mean",
+    "get the number lower so my 3D object stays on the floor",
+    "calibrating a camera with a checkerboard gives a score, is it good",
+    "camera calculation finished with 2.7 and everything swims, which figure is good enough",
+    "blender says 0.3 px after working out the camera, tutorials want it under 0.5",
+    "after the calculation some dots sit a bit beside the corner they belong to",
+    "camera fit quality number in pixels",
+    "archer asks how far the arrows land beside the mark on average, with recomputed camera dots"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Shows an average solve error in pixels after solving camera motion."
+    },
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "Camera calibration returns it as a measure of fit."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2611.27822",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reprojection error, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reprojection_error",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

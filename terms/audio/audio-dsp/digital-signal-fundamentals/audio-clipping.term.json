@@ -1,0 +1,50 @@
+{
+  "term": "Audio clipping",
+  "aka": ["clipping", "signal clipping"],
+  "meaning": "Sound that is too loud for the equipment turns harsh and crackly, because the tops of the wave are chopped off flat.",
+  "definition": "Distortion from a signal exceeding the maximum level of a device or format, flattening its peaks.",
+  "phrases": [
+    "my voice recording crackles whenever I shout",
+    "why are the tops of my sound wave cut off flat",
+    "loud parts of a song sound harsh and distorted on the album",
+    "my podcast has an ugly rasp whenever someone laughs",
+    "the loud parts on metallica's death magnetic sound broken",
+    "the little light goes red and the sound gets scratchy",
+    "too loud distorted flat wave",
+    "the singer bumps her head on the ceiling of the microphone"
+  ],
+  "examples": [
+    {
+      "work": "Death Magnetic",
+      "kind": "music",
+      "year": 2008,
+      "how": "Metallica album criticized for audible distortion from its very loud mastering."
+    },
+    {
+      "work": "Audacity",
+      "kind": "software",
+      "year": null,
+      "how": "Can mark the places in a recording where this happened."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Clipping (audio) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Clipping_(audio)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

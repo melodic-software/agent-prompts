@@ -1,0 +1,38 @@
+{
+  "term": "linear-phase filter",
+  "aka": [],
+  "meaning": "An equalizer that changes tone but holds back all pitches by exactly the same time, so the wave keeps its shape, at the price of a longer wait.",
+  "definition": "Filter with constant group delay, so all frequencies are delayed equally.",
+  "phrases": [
+    "Change the tone without shifting some pitches in time against others",
+    "My two drum microphones sound thin together after equalizing only one",
+    "Mastering equalizer mode that adds a long delay but keeps waves aligned",
+    "i split my song into bands, add them up again and it should come back unchanged",
+    "the mode in fabfilter pro-q that makes everything lag a lot",
+    "i switch the eq to the slow mode and the drawn wave keeps its shape",
+    "eq keeps wave shape, long lag",
+    "everybody in the parade is late by the same amount so the formation holds, for tones"
+  ],
+  "examples": [
+    {
+      "work": "FabFilter Pro-Q",
+      "kind": "software",
+      "year": null,
+      "how": "Equalizer plug-in that offers this as a processing mode."
+    }
+  ],
+  "sources": [
+    {
+      "title": "De-hum - iZotope RX 9 documentation",
+      "url": "https://s3.amazonaws.com/izotopedownloads/docs/rx9/en/de-hum/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Linear phase",
+      "url": "https://en.wikipedia.org/wiki/Linear_phase",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

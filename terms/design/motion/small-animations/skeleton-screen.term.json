@@ -1,0 +1,44 @@
+{
+  "term": "Skeleton screen",
+  "aka": ["Skeleton loader", "Skeleton", "Skeleton UI"],
+  "meaning": "Gray boxes and bars stand where pictures and lines of text will soon appear, often with a band of light sweeping across.",
+  "definition": "Loading placeholder that mimics the page layout with plain shapes until content arrives.",
+  "phrases": [
+    "gray boxes before the real pictures and text show up",
+    "show the rough shape of the page while it loads",
+    "LinkedIn shows gray bars before the posts appear",
+    "waiting feels long on our page, maybe gray shapes would make it seem shorter",
+    "youtube with gray rectangles and circles before the video pictures come",
+    "first i see gray stripes that shimmer, then the real words come",
+    "gray shapes shimmer loading page",
+    "the bones of the page before it gets its skin"
+  ],
+  "examples": [
+    {
+      "work": "LinkedIn",
+      "kind": "website",
+      "year": null,
+      "how": "Shows gray shapes in place of posts while the feed loads."
+    },
+    {
+      "work": "YouTube",
+      "kind": "website",
+      "year": null,
+      "how": "Shows gray shapes in place of videos while the page loads."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Skeleton Screens 101, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/skeleton-screens/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accessible notifications with ARIA live regions",
+      "url": "https://www.sarasoueidan.com/blog/accessible-notifications-with-aria-live-regions-part-1/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

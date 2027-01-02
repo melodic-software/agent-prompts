@@ -1,0 +1,44 @@
+{
+  "term": "Geometry clipmap",
+  "aka": ["terrain clipmap", "geometry clipmapping"],
+  "meaning": "I want endless land drawn with square rings of mesh that move along with the viewer, fine near the feet and each farther ring twice as coarse.",
+  "definition": "Terrain LOD structure of nested, viewer-centered regular grids with successively coarser spacing, displaced by heightmaps.",
+  "phrases": [
+    "ground mesh looks like square rings around the player, coarser farther out",
+    "draw a huge landscape smoothly without cutting it into separate tiles",
+    "wireframe of an open world shows nested grids that follow the camera",
+    "terrain without chunk borders that just follows my plane and thins out far away",
+    "microsoft research demo that flew over the whole united states in real time",
+    "tiny squares around my feet, then bigger ones, then huge ones, like a target",
+    "nested grid rings terrain follows viewer",
+    "like square ripples that stay centered on me wherever i walk"
+  ],
+  "examples": [
+    {
+      "work": "Geometry Clipmaps: Terrain Rendering Using Nested Regular Grids",
+      "kind": "paper",
+      "year": 2004,
+      "how": "Introduced the technique, by Frank Losasso and Hugues Hoppe."
+    },
+    {
+      "work": "Terrain3D",
+      "kind": "software",
+      "year": null,
+      "how": "This terrain plugin for Godot draws land with nested grids around the camera."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Geometry clipmaps, Hugues Hoppe",
+      "url": "https://hhoppe.com/proj/geomclipmap/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 2: Terrain Rendering Using GPU-Based Geometry Clipmaps",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-i-geometric-complexity/chapter-2-terrain-rendering-using-gpu-based-geometry",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

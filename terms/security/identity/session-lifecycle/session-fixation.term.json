@@ -1,0 +1,44 @@
+{
+  "term": "Session fixation",
+  "aka": ["Session fixation attack"],
+  "meaning": "An attacker gets you to log in with a visit number that they chose beforehand, so afterwards the same number lets them into your account.",
+  "definition": "Attack planting a known session identifier that the victim then authenticates, giving the attacker access.",
+  "phrases": [
+    "Attacker sends a link with a preset visit number, then waits for login",
+    "The visitor number stays the same before and after login, is that dangerous?",
+    "Someone got into my account after I logged in through their link",
+    "pentester got in using a session id he'd set before i even signed in",
+    "old php sites with phpsessid in the link, someone sends you theirs and waits",
+    "link had ?sid=12345 at the end, i logged in, and a stranger was in too",
+    "attacker picks session id before login",
+    "crook gives you a locker he has the spare key for and waits"
+  ],
+  "examples": [
+    {
+      "work": "Session Fixation Vulnerability in Web-based Applications",
+      "kind": "paper",
+      "year": 2002,
+      "how": "Early paper that describes the attack and its remedies"
+    },
+    {
+      "work": "OWASP Web Security Testing Guide",
+      "kind": "website",
+      "year": null,
+      "how": "Includes a test for this weakness"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Session fixation",
+      "url": "https://en.wikipedia.org/wiki/Session_fixation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Session fixation",
+      "url": "https://owasp.org/www-community/attacks/Session_fixation",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

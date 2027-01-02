@@ -1,0 +1,44 @@
+{
+  "term": "FIFO scheduling",
+  "aka": ["SCHED_FIFO", "First-in, first-out scheduling"],
+  "meaning": "Among equally urgent jobs, the one that came first keeps the processor until it is done, waits or something more urgent arrives; there are no timed turns.",
+  "definition": "Scheduling policy that runs tasks in arrival order without time slices, per priority level in real-time systems.",
+  "phrases": [
+    "first job in line keeps the processor until it is finished",
+    "urgent task must not be interrupted by others of equal rank",
+    "one runaway real-time audio program freezes the whole Linux machine",
+    "my sensor task on linux gets cut off by a time slice, how to avoid that",
+    "chrt -f on linux, the mode where an equal task never pushes mine aside",
+    "three jobs at the same level, the second begins only when the first is done",
+    "arrival order, no time slices, processor",
+    "like at my butcher's, whoever came first is served until finished, can a processor do that"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a real-time policy for tasks with fixed priority."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NO_HZ: Reducing Scheduling-Clock Ticks (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/timers/no_hz.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sched(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/sched.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scheduling (computing) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Scheduling_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

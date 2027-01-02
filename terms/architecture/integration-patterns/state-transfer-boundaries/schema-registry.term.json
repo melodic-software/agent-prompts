@@ -1,0 +1,50 @@
+{
+  "term": "Schema registry",
+  "aka": [],
+  "meaning": "A shared, central collection of the agreed layouts for messages, where programs look up which fields a message has, and where changes that would break readers are refused.",
+  "definition": "Service that stores versioned message schemas and enforces compatibility between versions.",
+  "phrases": [
+    "someone renamed a field and all receiving programs broke",
+    "one place that lists what every message must look like",
+    "Kafka messages are unreadable without knowing their fields",
+    "team a changed price from number to text and nobody stopped them",
+    "confluent has a server where every avro layout gets an id, what is it for",
+    "my message starts with an id and i must look up the fields somewhere",
+    "central catalog of event formats compatibility",
+    "one drawer with the official blank forms so every office fills in the same one"
+  ],
+  "examples": [
+    {
+      "work": "Apicurio Registry",
+      "kind": "software",
+      "year": null,
+      "how": "Open source registry for schemas and API descriptions."
+    },
+    {
+      "work": "AWS Glue",
+      "kind": "software",
+      "year": null,
+      "how": "Includes a registry for the schemas of data streams."
+    },
+    {
+      "work": "Confluent Schema Registry",
+      "kind": "software",
+      "year": null,
+      "how": "Stores Avro, Protobuf and JSON schemas for Kafka topics."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Schema Registry - Confluent Documentation",
+      "url": "https://docs.confluent.io/platform/current/schema-registry/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Azure Schema Registry in Event Hubs",
+      "url": "https://learn.microsoft.com/en-us/azure/event-hubs/schema-registry-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

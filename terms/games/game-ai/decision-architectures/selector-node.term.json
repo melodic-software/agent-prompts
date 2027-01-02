@@ -1,0 +1,44 @@
+{
+  "term": "Selector node",
+  "aka": ["selector", "fallback node"],
+  "meaning": "In a character's branching decision chart, the point that tries its options in order of importance and stays with the first one that works.",
+  "definition": "Behavior tree node that tries children in order until one succeeds or is running.",
+  "phrases": [
+    "enemy should try attacking, else take cover, else just patrol",
+    "which point in a decision chart tries options until one works",
+    "character needs a backup plan when its first action is impossible",
+    "when the door is locked my guard gives up instead of trying the window",
+    "unreal engine box that goes left to right until something succeeds",
+    "first box red, second box red, third one green, and it stops there",
+    "fallback order for enemy actions",
+    "i ring one babysitter after another until somebody says yes, can monsters do that"
+  ],
+  "examples": [
+    {
+      "work": "Halo 2",
+      "kind": "game",
+      "year": 2004,
+      "how": "Its enemies choose behaviors from a tree, often by priority."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Its behavior tree editor offers this node as a basic building block."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Composites (py_trees documentation)",
+      "url": "https://py-trees.readthedocs.io/en/devel/composites.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Behavior tree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Behavior_tree_(artificial_intelligence,_robotics_and_control)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

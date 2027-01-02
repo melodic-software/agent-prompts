@@ -1,0 +1,50 @@
+{
+  "term": "Schema migration",
+  "aka": [],
+  "meaning": "Change the structure of a live database, such as adding a column, through small numbered scripts, so that every copy of it goes through the same changes in order.",
+  "definition": "Versioned, ordered change to a database schema, typically scripted and applied once per environment.",
+  "phrases": [
+    "add a column on every server in the same controlled way",
+    "keep table structure in step with the program version",
+    "framework created a folder with numbered files that change my tables",
+    "my colleague's local database lacks the new column, how do we stay in sync",
+    "flyway files called v1__ and v2__ that run one after another",
+    "typed manage.py migrate because the page complained about a missing column",
+    "versioned alter table scripts, rollback",
+    "list of numbered alterations, and every copy of the house gets them one by one"
+  ],
+  "examples": [
+    {
+      "work": "Django",
+      "kind": "software",
+      "year": null,
+      "how": "Generates migration files from changes to the models."
+    },
+    {
+      "work": "Flyway",
+      "kind": "software",
+      "year": null,
+      "how": "Runs versioned scripts in order and records them in a history table."
+    },
+    {
+      "work": "Ruby on Rails",
+      "kind": "software",
+      "year": null,
+      "how": "Migration files describe changes to the tables step by step."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Schema migration",
+      "url": "https://en.wikipedia.org/wiki/Schema_migration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "smashingmagazine.com",
+      "url": "https://smashingmagazine.com/2026/05/architecture-local-first-web-development/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

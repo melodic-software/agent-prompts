@@ -1,0 +1,50 @@
+{
+  "term": "Loading screen",
+  "aka": [],
+  "meaning": "A picture with a filling bar or turning symbol that you look at while the game gets the next area ready.",
+  "definition": "Screen displayed while a game loads data, often with artwork, a progress indicator or tips.",
+  "phrases": [
+    "picture with a bar that fills before the level starts",
+    "what to show while the next area is being prepared",
+    "I stare at artwork and a spinning icon after every door",
+    "black pause between areas makes people think our game has crashed, show them what",
+    "skyrim shows me some object in the fog every time i enter a house",
+    "walked through the gate, now a painting and a circle going round, 80 percent",
+    "waiting picture, progress bar, next level",
+    "what's the picture called while stagehands behind the game curtain change the scene"
+  ],
+  "examples": [
+    {
+      "work": "Grand Theft Auto V",
+      "kind": "game",
+      "year": 2013,
+      "how": "Illustrated characters appear while the city loads."
+    },
+    {
+      "work": "Resident Evil",
+      "kind": "game",
+      "year": 1996,
+      "how": "A door opens slowly in the dark between two rooms."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Xbox Accessibility Guideline 106: Screen narration",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/106",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Background loading, Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/io/background_loading.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Loading screen",
+      "url": "https://en.wikipedia.org/wiki/Loading_screen",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

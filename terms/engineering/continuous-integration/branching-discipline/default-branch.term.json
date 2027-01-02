@@ -1,0 +1,44 @@
+{
+  "term": "Default branch",
+  "aka": [],
+  "meaning": "When I open or download a project, one line of its history is shown first, and new work is merged into it unless I choose otherwise.",
+  "definition": "Repository's primary branch, checked out on clone and the default target for merge requests.",
+  "phrases": [
+    "which version of the code do I get when I download a project",
+    "change which line of work opens first in my repository",
+    "GitHub project used to open on master and now opens on main",
+    "everyone's pull requests aim at the wrong place because the repo points at develop",
+    "gitlab setting for which line of work visitors land on first",
+    "i cloned the project and i'm already standing on something called main",
+    "repository first shown line main setting",
+    "house with many doors, which one is the front door, for a code project"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Repository pages open on this branch, and pull requests target it at first"
+    },
+    {
+      "work": "GitLab",
+      "kind": "software",
+      "year": null,
+      "how": "Each project has one such branch, which its settings can change"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About branches, GitHub Docs",
+      "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Merge trains, GitLab documentation",
+      "url": "https://docs.gitlab.com/ci/pipelines/merge_trains/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

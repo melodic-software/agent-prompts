@@ -1,0 +1,62 @@
+{
+  "term": "Hardware ray tracing",
+  "aka": ["hardware-accelerated ray tracing"],
+  "meaning": "Graphics cards with special circuits that follow light paths through a scene, so games can show real reflections and soft shadows at playable speed.",
+  "definition": "Ray tracing with dedicated GPU units for ray-box and ray-triangle intersection tests.",
+  "phrases": [
+    "which graphics card feature makes real reflections in games fast",
+    "game refuses to start because my card lacks circuits for light paths",
+    "real mirror images and soft shadows without the game crawling",
+    "do i have to buy a new card to get proper mirrors and light in games",
+    "the switch that makes water and glass look real in minecraft on an rtx card",
+    "when i turn this on puddles show what is behind me, but old cards can't do it",
+    "card with light path circuits",
+    "car buyer's question, but for pcs: which engine do i need for the shiny reflections option"
+  ],
+  "examples": [
+    {
+      "work": "Indiana Jones and the Great Circle",
+      "kind": "game",
+      "year": 2024,
+      "how": "Requires a graphics card with ray tracing support."
+    },
+    {
+      "work": "Control",
+      "kind": "game",
+      "year": 2019,
+      "how": "Offers ray-traced reflections on glass and polished floors."
+    },
+    {
+      "work": "Quake II RTX",
+      "kind": "game",
+      "year": 2019,
+      "how": "Renders the classic shooter with path-traced light."
+    },
+    {
+      "work": "Battlefield V",
+      "kind": "game",
+      "year": 2018,
+      "how": "Offers ray-traced reflections on water, metal and glass."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lumen Technical Details in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-technical-details-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Ray-tracing hardware",
+      "url": "https://en.wikipedia.org/wiki/Ray-tracing_hardware",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improve Shader Performance and In-Game Frame Rates with Shader Execution Reordering",
+      "url": "https://developer.nvidia.com/blog/improve-shader-performance-and-in-game-frame-rates-with-shader-execution-reordering/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

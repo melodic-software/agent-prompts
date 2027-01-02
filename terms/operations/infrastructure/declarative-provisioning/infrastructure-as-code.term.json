@@ -1,0 +1,56 @@
+{
+  "term": "Infrastructure as code",
+  "aka": ["IaC"],
+  "meaning": "Servers, networks and databases are described in text files, kept with version history and reviewed, and a tool builds everything from them instead of someone clicking.",
+  "definition": "Provisioning and managing infrastructure through version-controlled, machine-readable definition files instead of manual configuration.",
+  "phrases": [
+    "create all our servers from text files instead of clicking in a console",
+    "rebuild our whole cloud setup in another region from scratch",
+    "see who changed the firewall and when, as with program source",
+    "the one colleague who clicked it all together has quit and nobody can rebuild it",
+    "terraform, pulumi and cloudformation, what are they all an example of",
+    "i changed a number in a file, sent it for review, and got a bigger database",
+    "server setup kept in git",
+    "like sheet music for our data center, anyone can play it again elsewhere"
+  ],
+  "examples": [
+    {
+      "work": "Infrastructure as Code",
+      "kind": "book",
+      "year": 2016,
+      "how": "Kief Morris explains principles and patterns of the practice."
+    },
+    {
+      "work": "AWS CloudFormation",
+      "kind": "software",
+      "year": null,
+      "how": "Creates AWS services together from a template file."
+    },
+    {
+      "work": "Pulumi",
+      "kind": "software",
+      "year": null,
+      "how": "Describes cloud infrastructure in general programming languages."
+    },
+    {
+      "work": "Terraform",
+      "kind": "software",
+      "year": null,
+      "how": "Builds infrastructure of many providers from configuration files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Infrastructure as code",
+      "url": "https://en.wikipedia.org/wiki/Infrastructure_as_code",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CNCF Glossary: Infrastructure as code",
+      "url": "https://glossary.cncf.io/infrastructure-as-code/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

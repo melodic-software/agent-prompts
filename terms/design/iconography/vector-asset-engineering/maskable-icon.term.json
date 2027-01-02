@@ -1,0 +1,31 @@
+{
+  "term": "Maskable icon",
+  "aka": ["maskable app icon"],
+  "meaning": "A square picture for an installable website, with a full background and the important part near the middle, so phones can crop it to a circle or other outline.",
+  "definition": "Web app icon with full-bleed artwork that the platform can mask to any shape.",
+  "phrases": [
+    "my web app has an ugly white circle around its home screen picture",
+    "let Android crop my web app picture without cutting off the logo",
+    "which home screen image does an installed website need in its manifest",
+    "my website can be installed but android puts its logo on a tiny white plate",
+    "chrome's lighthouse report complains that my web app's picture can't be cropped",
+    "i added the site to my home screen and the logo floats small in a white ring",
+    "web app picture android can crop",
+    "like rolling the dough bigger than the tray, but for my web app's picture"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Web Application Manifest",
+      "url": "https://www.w3.org/TR/appmanifest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adaptive icon support in PWAs with maskable icons",
+      "url": "https://web.dev/articles/maskable-icon",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Bi-encoder",
+  "aka": ["Two-tower model", "dual encoder", "Two-tower architecture"],
+  "meaning": "An AI model turns the question and each text into lists of numbers separately, so all texts can be prepared beforehand and only the question is processed when someone searches.",
+  "definition": "Neural model that embeds query and document separately, then scores the pair by comparing their vectors.",
+  "phrases": [
+    "model reads question and document separately, then compares two lists of numbers",
+    "prepare all my documents beforehand so searching by meaning is fast",
+    "recommendation system with one network for users and another for items",
+    "reading each article together with the question takes forever, can i process articles the night before",
+    "sentence transformers like all-minilm, each text goes in alone and gets its own numbers",
+    "i feed in the question alone, then the text alone, and multiply the two outputs",
+    "encode query and document separately",
+    "like a dating site where everyone fills in a form alone and the forms get compared"
+  ],
+  "examples": [
+    {
+      "work": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "kind": "paper",
+      "year": 2020,
+      "how": "Uses separate encoders for questions and passages."
+    },
+    {
+      "work": "Sentence-BERT",
+      "kind": "paper",
+      "year": 2019,
+      "how": "Encodes each sentence separately so that sentence vectors can be compared."
+    },
+    {
+      "work": "Sentence Transformers",
+      "kind": "software",
+      "year": null,
+      "how": "Python library for training and using such models."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Retrieve and re-rank, Sentence Transformers documentation",
+      "url": "https://www.sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Poly-encoders: Architectures and Pre-training Strategies for Fast and Accurate Multi-sentence Scoring",
+      "url": "https://arxiv.org/abs/1905.01969",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rerankers and Two-Stage Retrieval - Pinecone",
+      "url": "https://www.pinecone.io/learn/series/rag/rerankers/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

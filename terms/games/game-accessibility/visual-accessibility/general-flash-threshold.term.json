@@ -1,0 +1,44 @@
+{
+  "term": "General flash threshold",
+  "aka": [],
+  "meaning": "The safety limit for quick jumps between light and dark of any color: too many per second over too much of the screen can cause seizures.",
+  "definition": "Safety limit on luminance flashes by frequency, intensity and area, separate from the red flash threshold.",
+  "phrases": [
+    "black and white strobe effect, how many per second are safe",
+    "check whether lightning in my video switches bright and dark too often",
+    "superhero film with strobe lights had a seizure warning at the cinema",
+    "our concert clip flickers white and black, how much of the picture may do that",
+    "rise of skywalker had long bursts of white lightning, how do you measure too much",
+    "the scene goes bright, dark, bright, dark really fast and it hurts, is there a number",
+    "bright dark flicker maximum, whole screen",
+    "i film school discos, how fast may the white lamp go on and off"
+  ],
+  "examples": [
+    {
+      "work": "Incredibles 2",
+      "kind": "film",
+      "year": 2018,
+      "how": "Scenes with strobing light led cinemas to post seizure warnings."
+    },
+    {
+      "work": "WCAG 2.0",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Defines this limit separately from the one for red flashes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Information and communication technology: Revised 508 Standards",
+      "url": "https://www.access-board.gov/ict/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

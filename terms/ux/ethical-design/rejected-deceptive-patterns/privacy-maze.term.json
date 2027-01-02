@@ -1,0 +1,38 @@
+{
+  "term": "Privacy maze",
+  "aka": [],
+  "meaning": "You want to stop a service from using your data, but the settings for it are scattered over many pages, and you get lost.",
+  "definition": "Deceptive pattern scattering privacy information or controls across so many layers that users give up.",
+  "phrases": [
+    "cannot find where to turn off data sharing in all these menus",
+    "put all data settings together in one easy place",
+    "social network sends me from page to page to limit tracking",
+    "i gave up stopping them from collecting my data, there were too many pages",
+    "facebook once had its data settings spread over nearly twenty screens",
+    "i click settings, account, partners, preferences, and i'm back where i began",
+    "scattered settings to stop tracking",
+    "ikea without exit signs, but i only want them to stop watching me"
+  ],
+  "examples": [
+    {
+      "work": "EDPB Guidelines 03/2022",
+      "kind": "standard",
+      "year": 2022,
+      "how": "European data protection authorities describe it for social media."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EDPB Guidelines 03/2022 on deceptive design patterns in social media platform interfaces",
+      "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_03-2022_guidelines_on_deceptive_design_patterns_in_social_media_platform_interfaces_v2_en_0.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An Ontology of Dark Patterns Knowledge (Gray et al.)",
+      "url": "https://arxiv.org/pdf/2309.09640",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

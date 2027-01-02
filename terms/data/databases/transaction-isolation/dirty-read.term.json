@@ -1,0 +1,50 @@
+{
+  "term": "Dirty read",
+  "aka": ["uncommitted dependency"],
+  "meaning": "You see a change that someone else has not finished yet; then they cancel it, and you have acted on a value that officially never existed.",
+  "definition": "Anomaly in which a transaction reads data written by a concurrent, uncommitted transaction.",
+  "phrases": [
+    "my report showed an amount that was cancelled a moment later",
+    "stop people from seeing changes that aren't final yet",
+    "the stock page showed an item whose booking was never completed",
+    "shipping started on an order that got rolled back, it was visible too early",
+    "google docs shows my sentence before i've decided to keep it, same thing with bank data",
+    "i saw 500 in one window, then the other window typed rollback and it was gone",
+    "saw value before commit, then rollback",
+    "newspaper printed a quote from a draft that was withdrawn, but with records in a computer"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Explains it as one of the anomalies that read committed prevents."
+    },
+    {
+      "work": "Microsoft SQL Server",
+      "kind": "software",
+      "year": null,
+      "how": "Allows it under the read uncommitted level and the NOLOCK hint."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Transaction locking and row versioning guide",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PostgreSQL documentation: Transaction Isolation",
+      "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Critique of ANSI SQL Isolation Levels",
+      "url": "https://arxiv.org/pdf/cs/0701157",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

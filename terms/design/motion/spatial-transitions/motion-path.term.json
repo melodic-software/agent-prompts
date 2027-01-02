@@ -1,0 +1,44 @@
+{
+  "term": "Motion path",
+  "aka": [],
+  "meaning": "An invisible track, often curved, that an object on the screen follows from one place to another, like a toy train on rails.",
+  "definition": "Usually invisible line or curve along which an animated object travels.",
+  "phrases": [
+    "move a picture along a curve instead of in a straight line",
+    "little plane should fly along a route on my map",
+    "make an object follow a line I drew in my slides",
+    "my bee flies dead straight to the flower, it should take a loop",
+    "galaga bugs that swoop in along the same loops every time",
+    "the leaf drifts down in an s shape instead of dropping",
+    "object travels along drawn curve",
+    "bus driver here: how do i give a picture a fixed route with bends"
+  ],
+  "examples": [
+    {
+      "work": "Adobe After Effects",
+      "kind": "software",
+      "year": null,
+      "how": "Shows the course of a moving layer as an editable line."
+    },
+    {
+      "work": "Microsoft PowerPoint",
+      "kind": "software",
+      "year": null,
+      "how": "Lets an object on a slide travel along a drawn line."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Choreography, Carbon Design System",
+      "url": "https://carbondesignsystem.com/elements/motion/choreography/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS motion path, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_motion_path",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

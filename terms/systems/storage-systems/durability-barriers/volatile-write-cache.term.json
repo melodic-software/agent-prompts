@@ -1,0 +1,44 @@
+{
+  "term": "Volatile write cache",
+  "aka": ["VWC"],
+  "meaning": "Fast memory inside a drive holds incoming data and reports it as saved, but loses it if the power fails before it reaches the permanent part.",
+  "definition": "Drive or controller cache that acknowledges writes before they are durable and loses contents on power loss.",
+  "phrases": [
+    "drive said the data was saved, but it vanished after power loss",
+    "is it safe to turn off my disk's built-in buffer",
+    "database lost confirmed orders when the server lost power",
+    "I need 'saved' to mean saved, the drive's own memory keeps tricking me",
+    "Windows disk option that warns of data loss without a separate power supply",
+    "copying claims to be finished in a second, pull the plug and the file is missing",
+    "drive buffer lost on blackout",
+    "waiter nods but keeps my order only in his head, then he faints, with disks"
+  ],
+  "examples": [
+    {
+      "work": "hdparm",
+      "kind": "software",
+      "year": null,
+      "how": "A Linux tool that can switch a drive's write cache off."
+    },
+    {
+      "work": "Windows Device Manager",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a setting for write caching on a disk."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Explicit volatile write back cache control, Linux kernel documentation",
+      "url": "https://docs.kernel.org/block/writeback_cache_control.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Force Unit Access",
+      "url": "https://en.wikipedia.org/wiki/Force_Unit_Access",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

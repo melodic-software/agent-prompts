@@ -1,0 +1,44 @@
+{
+  "term": "Blend shape",
+  "aka": ["Morph target", "Shape key"],
+  "meaning": "A second sculpted version of the same 3D face, such as one smiling, toward which a slider gradually moves the surface; several can be mixed.",
+  "definition": "Stored vertex deformation of a mesh, applied by weight to the base shape.",
+  "phrases": [
+    "slider that turns a neutral 3D face into a smile",
+    "mix half a smile with raised eyebrows on a 3D head",
+    "character creator where sliders change the nose and cheeks",
+    "bones are no good for my character's cheeks, i would rather sculpt each smile",
+    "animoji on the iphone, my eyebrow goes up and the fox's too",
+    "i pull the bar and the mouth corners go up, halfway is half a smile",
+    "sliders between sculpted faces",
+    "potter makes two clay heads, sad and glad, and wants to stop anywhere in the middle"
+  ],
+  "examples": [
+    {
+      "work": "The Lord of the Rings: The Two Towers",
+      "kind": "film",
+      "year": 2002,
+      "how": "Gollum's expressions were mixed from many sculpted versions of his face."
+    },
+    {
+      "work": "Apple Memoji",
+      "kind": "software",
+      "year": null,
+      "how": "A cartoon head copies the user's expressions, one facial movement at a time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "glTF 2.0 Specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Morph target animation",
+      "url": "https://en.wikipedia.org/wiki/Morph_target_animation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

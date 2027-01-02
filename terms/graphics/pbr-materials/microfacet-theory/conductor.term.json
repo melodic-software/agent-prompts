@@ -1,0 +1,31 @@
+{
+  "term": "Conductor",
+  "aka": ["metal"],
+  "meaning": "The class of materials, such as gold, copper and steel, that have no matte color of their own: all their color sits in the mirror-like reflection.",
+  "definition": "Material with complex index of refraction: tinted specular reflection and no diffuse reflection.",
+  "phrases": [
+    "why does gold only show color in its reflections",
+    "make a surface look like real copper instead of brown plastic",
+    "which group do steel, silver and brass belong to in 3D materials",
+    "my bronze statue has a painted brown under the shine, real bronze does not",
+    "c-3po from star wars has no yellow paint, he mirrors everything in yellow",
+    "in an empty black room my silver spoon turns completely black too",
+    "gold silver copper surface type",
+    "spoons and coins and swords, what are they called all together on the computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conductor BRDF, Physically Based Rendering, 4th edition",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Conductor_BRDF",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

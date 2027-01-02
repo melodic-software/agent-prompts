@@ -1,0 +1,63 @@
+{
+  "term": "Third-person camera",
+  "aka": ["third-person view", "TPV", "third-person perspective"],
+  "meaning": "You watch your own character from outside, usually from behind, instead of looking through their eyes.",
+  "definition": "Camera outside the player character, usually behind, showing its body and surroundings.",
+  "phrases": [
+    "I want to see my own hero while I play",
+    "game where the view floats behind the character, not in their head",
+    "seeing Lara Croft from behind while she runs and climbs",
+    "i paid for a cool outfit and want to see it while running around",
+    "fortnite, where i always look at the back of my own guy",
+    "i can see my feet and my hair because i float behind myself",
+    "see own character from outside",
+    "a novel told about him instead of by him, but as a game"
+  ],
+  "examples": [
+    {
+      "work": "Elden Ring",
+      "kind": "game",
+      "year": 2022,
+      "how": "Players see their warrior from behind while exploring and fighting."
+    },
+    {
+      "work": "Genshin Impact",
+      "kind": "game",
+      "year": 2020,
+      "how": "Players see their hero from outside and swing the view around."
+    },
+    {
+      "work": "Tomb Raider",
+      "kind": "game",
+      "year": 1996,
+      "how": "The view follows Lara Croft from behind."
+    },
+    {
+      "work": "Super Mario 64",
+      "kind": "game",
+      "year": 1996,
+      "how": "The view follows Mario from outside through 3D worlds."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Third-person camera with spring arm (Godot documentation)",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/spring_arm.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "par.nsf.gov",
+      "url": "https://par.nsf.gov/servlets/purl/10564902",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Virtual camera system",
+      "url": "https://en.wikipedia.org/wiki/Virtual_camera_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

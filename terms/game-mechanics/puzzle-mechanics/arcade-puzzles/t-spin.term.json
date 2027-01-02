@@ -1,0 +1,50 @@
+{
+  "term": "T-spin",
+  "aka": [],
+  "meaning": "In a falling-block game, turning the piece with three squares in a row and one bump into a covered slot at the last moment, for extra points.",
+  "definition": "Tetris maneuver rotating the T tetromino into a tight slot as it locks, earning bonus points.",
+  "phrases": [
+    "how do people twist the purple piece under an overhang",
+    "the purple block went into a slot it couldn't fall into",
+    "falling block game pros clear two rows but send huge attacks",
+    "how do i leave a gap where the purple one can be twisted in later",
+    "tetris 99, people flip the purple piece in and i get buried",
+    "the one with the bump turned into the hole and the game cheered",
+    "purple piece, twist in, bonus rows",
+    "the little pyramid brick goes round like a key in a lock, how do i learn that"
+  ],
+  "examples": [
+    {
+      "work": "Tetris 99",
+      "kind": "game",
+      "year": 2019,
+      "how": "T-spins send extra garbage to rival players."
+    },
+    {
+      "work": "Tetris Effect",
+      "kind": "game",
+      "year": 2018,
+      "how": "Recognizes and rewards T-spins."
+    },
+    {
+      "work": "Puyo Puyo Tetris",
+      "kind": "game",
+      "year": 2014,
+      "how": "T-spins strengthen attacks on the Tetris side."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tetris, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tetris",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "T-Spin, TetrisWiki",
+      "url": "https://tetris.wiki/T-Spin",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

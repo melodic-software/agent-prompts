@@ -1,0 +1,44 @@
+{
+  "term": "MaterialX",
+  "aka": [],
+  "meaning": "An open file format that describes how a surface looks, so that it can move from one 3D program to another without being built again.",
+  "definition": "Open standard exchanging materials and look development between tools as node graphs.",
+  "phrases": [
+    "move a surface look between 3D programs without rebuilding it",
+    "open file type for sharing surface node graphs between studios",
+    "same car paint must look alike in Maya and Houdini",
+    "our studio uses two renderers and every surface has to be rebuilt by hand",
+    "came from lucasfilm around the force awakens, a file for passing on surface looks",
+    "downloaded surface came as an xml text with node names, what opens it",
+    "portable look file between renderers",
+    "like pdf in my print shop, the same in every program, but for surfaces"
+  ],
+  "examples": [
+    {
+      "work": "Star Wars: The Force Awakens",
+      "kind": "film",
+      "year": 2015,
+      "how": "Its effects studio used the format to share looks between programs."
+    },
+    {
+      "work": "Houdini",
+      "kind": "software",
+      "year": null,
+      "how": "Artists can build materials from the standard's nodes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MaterialX",
+      "url": "https://materialx.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenPBR Surface specification",
+      "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

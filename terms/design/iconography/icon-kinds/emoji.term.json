@@ -1,0 +1,44 @@
+{
+  "term": "Emoji",
+  "aka": [],
+  "meaning": "The little colored faces, hearts and animals that you type into a message like letters, and that look different on another phone.",
+  "definition": "Pictographic text character encoded in Unicode and drawn differently by each platform.",
+  "phrases": [
+    "tiny yellow faces people put in their text messages",
+    "the smiley I sent looks different on my friend's phone",
+    "add a small laughing face or heart to my chat message",
+    "my message sounded angry, what can i add so they know i'm joking",
+    "the crying laughing face everyone uses on whatsapp",
+    "i pressed a key on my phone and got hundreds of faces, cats and food",
+    "small faces and hearts for texting",
+    "grandpa asks how i get those yellow heads into my letters"
+  ],
+  "examples": [
+    {
+      "work": "The Emoji Movie",
+      "kind": "film",
+      "year": 2017,
+      "how": "The characters are emoji that live inside a phone."
+    },
+    {
+      "work": "WhatsApp",
+      "kind": "software",
+      "year": null,
+      "how": "People insert them in messages and react with them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unicode Technical Standard 51: Unicode Emoji",
+      "url": "https://www.unicode.org/reports/tr51/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Emoji, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Emoji",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

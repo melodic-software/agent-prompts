@@ -1,0 +1,56 @@
+{
+  "term": "Interesting decision",
+  "aka": ["interesting choice"],
+  "meaning": "You have several good options and none is plainly best, so you weigh what you gain against what you give up.",
+  "definition": "Sid Meier's term for a choice among viable options with tradeoffs, dependent on situation and playstyle.",
+  "phrases": [
+    "I sat there torn between two upgrades, both were good",
+    "players always pick the same option, how do I make them think",
+    "Civilization: settle a new city now or build soldiers first",
+    "everyone in my card game takes the gold every time, i want them to hesitate",
+    "what the man behind civilization said a good game is a series of",
+    "i stare at my hand for a minute because every card would be useful right now",
+    "tempting alternatives no obvious winner",
+    "two job offers, better pay or closer to home, i want that feeling in a game"
+  ],
+  "examples": [
+    {
+      "work": "Slay the Spire",
+      "kind": "game",
+      "year": 2017,
+      "how": "After most fights you choose one card or none."
+    },
+    {
+      "work": "FTL: Faster Than Light",
+      "kind": "game",
+      "year": 2012,
+      "how": "Scarce scrap forces you to choose between upgrades and repairs."
+    },
+    {
+      "work": "Sid Meier's Civilization",
+      "kind": "game",
+      "year": 1991,
+      "how": "Each turn weighs expansion, research and defense."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GDC 2012: Sid Meier on how to see games as sets of interesting decisions",
+      "url": "https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Level 3: Transitive Mechanics and Cost Curves (Game Balance Concepts)",
+      "url": "https://gamebalanceconcepts.wordpress.com/2010/07/21/level-3-transitive-mechanics-and-cost-curves/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+      "url": "https://dev.to/feed/nickkeepkind",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

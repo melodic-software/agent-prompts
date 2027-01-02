@@ -1,0 +1,38 @@
+{
+  "term": "Stream-aligned team",
+  "aka": [],
+  "meaning": "One small permanent group looks after one product area from the idea to daily operation. It delivers by itself, without handing work to other departments and waiting.",
+  "definition": "Team Topologies team type aligned to one flow of work, owning it end to end.",
+  "phrases": [
+    "every feature waits for three other departments, how should we organize people",
+    "one group that builds, releases and runs its own part of the product",
+    "which kind of group owns checkout from first idea to support",
+    "our designers, coders and operators sit in separate departments and tickets bounce for months",
+    "amazon's two-pizza groups that build their own thing and also run it",
+    "six of us do everything for the search page, from sketch to fixing it at night",
+    "end to end ownership, no handoffs, squad",
+    "one crew that cooks, serves and cleans its own food truck, what is that in software companies"
+  ],
+  "examples": [
+    {
+      "work": "Team Topologies",
+      "kind": "book",
+      "year": 2019,
+      "how": "Defines it as the main one of four team types."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Key concepts",
+      "url": "https://teamtopologies.com/key-concepts",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Team Topologies",
+      "url": "https://martinfowler.com/bliki/TeamTopologies.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

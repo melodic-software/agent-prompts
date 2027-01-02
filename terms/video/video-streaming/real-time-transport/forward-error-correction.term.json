@@ -1,0 +1,38 @@
+{
+  "term": "Forward error correction",
+  "aka": ["FEC"],
+  "meaning": "The sender adds spare data in advance, so the receiver can work out missing pieces of a call or broadcast itself, without asking for them again.",
+  "definition": "Error control that sends redundant data so receivers repair losses without retransmission.",
+  "phrases": [
+    "repair lost bits of a video call without waiting for a resend",
+    "want live video to survive a bad connection with no extra delay",
+    "satellite TV keeps a clean picture although some of the signal is lost",
+    "our radio link has no way back to ask for lost packets, and some always go missing",
+    "qr code still scans with a coffee stain on it, i want that for a stream",
+    "line loses five percent but the picture has no gap at all",
+    "redundant packets repair losses",
+    "send the sum along so a missing number can be worked out, but for live video"
+  ],
+  "examples": [
+    {
+      "work": "RFC 8854: WebRTC Forward Error Correction Requirements",
+      "kind": "standard",
+      "year": 2021,
+      "how": "Says how browsers should protect calls with extra repair data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8854: WebRTC Forward Error Correction Requirements",
+      "url": "https://www.rfc-editor.org/rfc/rfc8854",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward error correction - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Forward_error_correction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

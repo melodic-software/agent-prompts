@@ -1,0 +1,50 @@
+{
+  "term": "Image-to-video generation",
+  "aka": ["Image-to-video", "I2V"],
+  "meaning": "Bringing a still photo or drawing to life: AI makes a short clip that begins with exactly that picture and continues with movement.",
+  "definition": "Video generation conditioned on a still image, typically used as the first frame, often with a prompt.",
+  "phrases": [
+    "make my old family photo move",
+    "turn a finished drawing into a short moving clip with AI",
+    "first frame is my picture, then the camera flies into it",
+    "one good product shot, and i need five seconds of movement for instagram",
+    "the living portraits in harry potter, but with my own photos",
+    "i upload a beach photo and suddenly the waves roll",
+    "photo comes alive, short movie",
+    "make my painted horse wake up and trot away"
+  ],
+  "examples": [
+    {
+      "work": "The Frost",
+      "kind": "film",
+      "year": 2023,
+      "how": "Short film made by animating AI-generated still pictures."
+    },
+    {
+      "work": "Runway",
+      "kind": "software",
+      "year": null,
+      "how": "Animates an uploaded picture into a short clip."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is Image-to-Video?",
+      "url": "https://huggingface.co/tasks/image-to-video",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MotionCanvas: Cinematic Shot Design with Controllable Image-to-Video Generation",
+      "url": "https://arxiv.org/pdf/2502.04299",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wan2.1",
+      "url": "https://github.com/Wan-Video/Wan2.1",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

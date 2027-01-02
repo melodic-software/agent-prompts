@@ -1,0 +1,45 @@
+{
+  "term": "Soil type",
+  "aka": [],
+  "meaning": "Ground comes in different kinds, such as sandy, clayey or loamy, and each feels different, holds water differently and grows different plants.",
+  "definition": "Soil class with shared properties, such as sandy, clay or loam.",
+  "phrases": [
+    "ground that turns sticky when wet versus ground that just crumbles",
+    "tell what sort of dirt I have in my garden",
+    "brown patches on the RimWorld map where plants grow faster",
+    "water runs straight through my beds and i don't know what i'm dealing with",
+    "garden show where they roll wet dirt into a sausage to see what it is",
+    "this bit feels like flour, that bit like sand, and that one sticks to my boots",
+    "sand clay loam garden ground",
+    "one kind is good for castles, one for pots, and one for carrots"
+  ],
+  "examples": [
+    {
+      "work": "Farthest Frontier",
+      "kind": "game",
+      "year": 2022,
+      "how": "Fields have a mix of sand and clay that suits crops differently."
+    },
+    {
+      "work": "RimWorld",
+      "kind": "game",
+      "year": 2013,
+      "how": "Rich soil, normal soil, gravel and sand differ in fertility."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Soil type",
+      "url": "https://en.wikipedia.org/wiki/Soil_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Making maps with noise functions",
+      "url": "https://www.redblobgames.com/maps/terrain-from-noise/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

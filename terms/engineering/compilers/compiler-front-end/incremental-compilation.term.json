@@ -1,0 +1,50 @@
+{
+  "term": "Incremental compilation",
+  "aka": [],
+  "meaning": "The program that translates my source code remembers its work from last time and translates only the functions or parts touched by my edit, not the whole file or package.",
+  "definition": "Compilation that saves intermediate results and recompiles only what an edit affects.",
+  "phrases": [
+    "Rust build is faster the second time, what does the compiler keep",
+    "translate only the changed functions of a big source file again",
+    "what is the large incremental folder in my Rust target directory",
+    "a single crate takes 90 seconds to compile even for a one-word edit",
+    "typescript writes a .tsbuildinfo file so the next check is quicker",
+    "same big file, one function edited, and the compiler is done much sooner",
+    "compiler remembers previous work per function",
+    "translator redoes only the sentence i changed in my letter, for source code"
+  ],
+  "examples": [
+    {
+      "work": "Kotlin",
+      "kind": "software",
+      "year": null,
+      "how": "Its compiler can recompile only files affected by a change."
+    },
+    {
+      "work": "Rust compiler",
+      "kind": "software",
+      "year": null,
+      "how": "Saves query results and reuses them in later runs."
+    },
+    {
+      "work": "TypeScript",
+      "kind": "software",
+      "year": null,
+      "how": "Can store information about the last compilation for the next one."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Incremental compilation in detail",
+      "url": "https://rustc-dev-guide.rust-lang.org/queries/incremental-compilation-in-detail.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incremental compilation",
+      "url": "https://en.wikipedia.org/wiki/Incremental_compilation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

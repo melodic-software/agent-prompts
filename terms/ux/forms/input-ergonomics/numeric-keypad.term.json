@@ -1,0 +1,44 @@
+{
+  "term": "Numeric keypad",
+  "aka": ["Number pad", "Numeric keyboard"],
+  "meaning": "A block of keys with only the digits, laid out in rows of three, for entering a phone number, PIN or sums quickly.",
+  "definition": "Compact grid of digit keys, physical or on screen.",
+  "phrases": [
+    "only digits come up instead of letters when I enter my PIN",
+    "let people type a code on a phone with big digit keys",
+    "the block of digit keys at the right of my computer keyboard",
+    "nobody wants to hunt for tiny digits above the letters when entering a code",
+    "cash machine keys under the screen where i enter my secret number",
+    "1 2 3 on top, 0 at the bottom, and no letters anywhere",
+    "only digits keyboard phone pin",
+    "i'm a bookkeeper and do sums blind with my right hand, my laptop lacks those keys"
+  ],
+  "examples": [
+    {
+      "work": "IBM PC",
+      "kind": "device",
+      "year": null,
+      "how": "Its keyboard had a block of digit keys at the right."
+    },
+    {
+      "work": "iPhone",
+      "kind": "device",
+      "year": null,
+      "how": "The phone app shows a grid of digits for dialing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Text input (GOV.UK Design System)",
+      "url": "https://design-system.service.gov.uk/components/text-input/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Numeric keypad (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Numeric_keypad",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

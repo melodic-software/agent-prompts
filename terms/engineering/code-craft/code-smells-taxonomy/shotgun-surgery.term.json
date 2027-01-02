@@ -1,0 +1,38 @@
+{
+  "term": "Shotgun surgery",
+  "aka": [],
+  "meaning": "One small change, like adding a currency, forces me to make lots of little edits in many different files, and I always miss one.",
+  "definition": "Code smell in which one change requires many small edits across many classes.",
+  "phrases": [
+    "one tiny change means editing fifteen files",
+    "keep related code together so a change touches one place",
+    "adding a field to our web shop breaks things everywhere",
+    "just adding a phone number meant touching the form, the export, the mails and more",
+    "like whack-a-mole, i change one little rule and chase it through the whole program",
+    "i search the project for each spot to edit and always miss the last one",
+    "single change scattered over many files",
+    "doctor needs twenty tiny cuts all over the body for one splinter, in our software"
+  ],
+  "examples": [
+    {
+      "work": "Refactoring",
+      "kind": "book",
+      "year": 1999,
+      "how": "Describes it in the chapter on bad smells in code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shotgun surgery",
+      "url": "https://en.wikipedia.org/wiki/Shotgun_surgery",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shotgun Surgery",
+      "url": "https://refactoring.guru/smells/shotgun-surgery",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

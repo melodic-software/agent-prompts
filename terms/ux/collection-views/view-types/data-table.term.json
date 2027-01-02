@@ -1,0 +1,38 @@
+{
+  "term": "Data table",
+  "aka": ["table"],
+  "meaning": "Facts about many things stand in rows and columns under headings, one line per thing, so I can look down a column and compare.",
+  "definition": "Static tabular structure of rows and columns with headers, typically one record per row.",
+  "phrases": [
+    "show facts in rows and columns so people can compare them",
+    "compare prices and weights of twenty phones on one page",
+    "what is the layout of a train schedule with headings called",
+    "visitors get lost in my paragraphs of numbers, how should i lay the facts out",
+    "football league standings, one team per line, points and goals under headings",
+    "i run my finger down the prices and spot the cheapest",
+    "rows and columns with headings",
+    "multiplication chart from school, but with customers and their orders in it"
+  ],
+  "examples": [
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Many articles list facts in rows and columns under headings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Table Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/table/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data Tables: Four Major User Tasks",
+      "url": "https://www.nngroup.com/articles/data-tables/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

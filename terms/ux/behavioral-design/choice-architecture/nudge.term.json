@@ -1,0 +1,44 @@
+{
+  "term": "Nudge",
+  "aka": ["Nudging"],
+  "meaning": "A small change in how choices are presented gently steers people to one of them, without forbidding anything or changing the price much.",
+  "definition": "Choice architecture change that predictably steers behavior without forbidding options or significantly changing incentives.",
+  "phrases": [
+    "cafeteria put fruit at eye level and people took more",
+    "steer people to the better option without forcing them",
+    "painted fly in the airport urinal",
+    "want fewer people to waste food without banning or charging anything",
+    "piano stairs in stockholm that got people off the escalator",
+    "smaller plates at the buffet and suddenly i eat less, nobody told me to",
+    "gentle push, freedom stays",
+    "you don't drag the sheep, you only stand a little to the left"
+  ],
+  "examples": [
+    {
+      "work": "Nudge",
+      "kind": "book",
+      "year": 2008,
+      "how": "Made the idea popular with examples such as cafeterias and pension plans."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EDPB Guidelines 03/2022 on deceptive design patterns in social media platform interfaces",
+      "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_03-2022_guidelines_on_deceptive_design_patterns_in_social_media_platform_interfaces_v2_en_0.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Digital Market Manipulation, The George Washington Law Review",
+      "url": "https://www.gwlr.org/wp-content/uploads/2014/10/Calo_82_41.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nudge theory - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nudge_theory",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

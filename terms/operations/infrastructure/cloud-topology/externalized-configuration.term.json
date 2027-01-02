@@ -1,0 +1,44 @@
+{
+  "term": "Externalized configuration",
+  "aka": [],
+  "meaning": "Keeping addresses, passwords and switches out of the program itself, so that the same build runs on a test machine and for real customers.",
+  "definition": "Configuration pattern: environment-specific settings supplied from outside the build at startup or run time.",
+  "phrases": [
+    "we rebuild the app just to point it at another database",
+    "same program for test and live, only the settings should differ",
+    "a password is written directly in the source code",
+    "our api key ended up on github because it was typed into the code",
+    "heroku has that page of config vars, the program itself stays the same everywhere",
+    "i have a .env file with the database address and the code only reads it",
+    "settings kept apart from the code",
+    "same tv everywhere, only the plug and the language get set at home, for server programs"
+  ],
+  "examples": [
+    {
+      "work": "Spring Boot",
+      "kind": "software",
+      "year": null,
+      "how": "Reads settings from files, environment variables and command-line arguments."
+    },
+    {
+      "work": "The Twelve-Factor App",
+      "kind": "website",
+      "year": null,
+      "how": "Its third factor asks for config in the environment."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Externalized Configuration - Spring Boot",
+      "url": "https://docs.spring.io/spring-boot/reference/features/external-config.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pattern: Externalized configuration",
+      "url": "https://microservices.io/patterns/externalized-configuration.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

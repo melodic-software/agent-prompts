@@ -1,0 +1,50 @@
+{
+  "term": "Input context",
+  "aka": ["input mapping context", "action set", "action map"],
+  "meaning": "The same buttons do different things on foot, in a car and in a menu, because the game swaps the whole set as the situation changes.",
+  "definition": "Named set of input actions and bindings, enabled as a unit for one gameplay situation.",
+  "phrases": [
+    "same button jumps on foot but brakes in the car",
+    "switch all controls at once when the player opens a menu",
+    "how does GTA V change what the buttons do in a plane",
+    "i ran out of buttons, so driving and swimming need their own sets",
+    "in red dead redemption 2 a button does something else once i sit on a horse",
+    "when i get into the boat, the hints at the bottom show other buttons",
+    "separate controls for swimming, driving, menus",
+    "why does x jump at first and honk when i sit in the tractor"
+  ],
+  "examples": [
+    {
+      "work": "Grand Theft Auto V",
+      "kind": "game",
+      "year": 2013,
+      "how": "Buttons change their function between walking, driving and flying."
+    },
+    {
+      "work": "Steam Input",
+      "kind": "software",
+      "year": null,
+      "how": "Games define sets of actions for situations such as menus and driving."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Mapping contexts can be added and removed while the game runs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Enhanced Input in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Steamworks Documentation: Steam Input concepts",
+      "url": "https://partner.steamgames.com/doc/features/steam_controller/concepts",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

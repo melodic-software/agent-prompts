@@ -1,0 +1,50 @@
+{
+  "term": "Heightmap",
+  "aka": ["heightfield"],
+  "meaning": "A gray picture in which bright means high and dark means low, used to shape a landscape or to add bumps to a surface.",
+  "definition": "Raster storing one height per point, used to displace terrain or bump surfaces.",
+  "phrases": [
+    "turn a black and white image into mountains",
+    "why can't I make caves with a grayscale terrain image",
+    "import real mountains as a gray image into Cities: Skylines",
+    "i want to make a landscape by painting in photoshop",
+    "simcity 4 let me load a gray picture and it became my region",
+    "i paint a white blob and a hill appears there",
+    "grayscale picture into terrain",
+    "a moon photo for the 3d printer, bright parts come out tall"
+  ],
+  "examples": [
+    {
+      "work": "Cities: Skylines",
+      "kind": "game",
+      "year": 2015,
+      "how": "Its map editor can import a gray image as terrain."
+    },
+    {
+      "work": "Comanche: Maximum Overkill",
+      "kind": "game",
+      "year": 1992,
+      "how": "Draws its hills and valleys from a grid of heights."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/en/blog/video-game-terrain-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Heightmap, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Heightmap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Parallax Mapping",
+      "url": "https://learnopengl.com/Advanced-Lighting/Parallax-Mapping",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

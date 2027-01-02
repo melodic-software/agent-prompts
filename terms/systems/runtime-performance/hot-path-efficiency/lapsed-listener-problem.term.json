@@ -1,0 +1,38 @@
+{
+  "term": "Lapsed listener problem",
+  "aka": ["lapsed listener"],
+  "meaning": "An object signed up for notifications and never signed off, so the sender still holds on to it and it is never removed from memory.",
+  "definition": "Memory leak in the observer pattern: a listener never unregisters, so the subject keeps it alive.",
+  "phrases": [
+    "closed windows stay in memory because they still receive events",
+    "memory grows each time I open and close the same screen",
+    "removed page elements still react because their event handler was never detached",
+    "old screens pile up because i forgot to unsubscribe them when they were closed",
+    "unity scene was reloaded and the destroyed player still gets the score event",
+    "i wrote += for an event but never -=, and the object never goes away",
+    "forgot to remove event handler memory",
+    "i quit the gym but never told them, so they still keep my file and send letters"
+  ],
+  "examples": [
+    {
+      "work": "Game Programming Patterns",
+      "kind": "book",
+      "year": 2014,
+      "how": "The Observer chapter warns of it with a game's status screen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lapsed listener problem (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lapsed_listener_problem",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Programming Patterns: Observer",
+      "url": "https://gameprogrammingpatterns.com/observer.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

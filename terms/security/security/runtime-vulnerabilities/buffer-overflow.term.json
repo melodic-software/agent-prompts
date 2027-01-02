@@ -1,0 +1,50 @@
+{
+  "term": "Buffer overflow",
+  "aka": ["buffer overrun"],
+  "meaning": "A program writes more data into a reserved piece of memory than fits, and the rest spills into the neighboring memory, causing crashes or giving an intruder control.",
+  "definition": "Memory safety error in which a write exceeds a buffer's bounds and overwrites adjacent memory.",
+  "phrases": [
+    "program crashes when I enter a very long name",
+    "keep long input from overwriting whatever lies next to it in memory",
+    "old internet worm that spread by sending too much text to a server",
+    "scanner says my c code copies text without checking whether there is room",
+    "twilight hack on the wii, the zelda horse with a far too long name",
+    "i typed aaaaaaaa many times and it said segmentation fault",
+    "strcpy too long input crash",
+    "pouring two liters into a one liter jug and the table gets wet, but in a computer"
+  ],
+  "examples": [
+    {
+      "work": "SQL Slammer",
+      "kind": "event",
+      "year": 2003,
+      "how": "The worm spread by overrunning memory in a database server."
+    },
+    {
+      "work": "Smashing the Stack for Fun and Profit",
+      "kind": "paper",
+      "year": 1996,
+      "how": "Classic tutorial that explains the attack step by step."
+    },
+    {
+      "work": "Morris worm",
+      "kind": "event",
+      "year": 1988,
+      "how": "Used one in a network service to spread."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CWE-120: Classic Buffer Overflow",
+      "url": "https://cwe.mitre.org/data/definitions/120.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Buffer overflow, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buffer_overflow",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

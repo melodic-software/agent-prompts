@@ -1,0 +1,50 @@
+{
+  "term": "Nested loop join",
+  "aka": [],
+  "meaning": "The simplest way to match two lists: take each row of the first and look through the second for partners, again and again. Fine for few rows, slow for many.",
+  "definition": "Join algorithm that searches the inner input for matches once per row of the outer input.",
+  "phrases": [
+    "matching two big tables compares every row with every other row",
+    "fastest way to match a handful of rows against an indexed table",
+    "query plan shows the inner side being repeated a million times",
+    "join was fine in testing with fifty rows, in production it never finishes",
+    "same as a for loop inside a for loop in python, but for combining tables",
+    "for each customer it goes into orders once more, i can see it in the plan",
+    "each row against every row join",
+    "for each wedding guest i read the whole gift list from the top once more"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft SQL Server",
+      "kind": "software",
+      "year": null,
+      "how": "Shows it as \"Nested Loops\" in execution plans."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Shows it as \"Nested Loop\" in query plans."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Oracle: Query Optimizer Concepts",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/tgsql/query-optimizer-concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using EXPLAIN (PostgreSQL documentation)",
+      "url": "https://www.postgresql.org/docs/current/using-explain.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nested loop join",
+      "url": "https://en.wikipedia.org/wiki/Nested_loop_join",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

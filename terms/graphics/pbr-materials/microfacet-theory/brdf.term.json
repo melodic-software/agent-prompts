@@ -1,0 +1,44 @@
+{
+  "term": "BRDF",
+  "aka": ["bidirectional reflectance distribution function"],
+  "meaning": "A rule for a solid, non-see-through surface: for light from any one direction, how much bounces off toward any other direction. It makes chalk, satin and mirrors look different.",
+  "definition": "Function giving the ratio of reflected radiance to incident irradiance for each pair of directions.",
+  "phrases": [
+    "formula for how a surface bounces light toward the viewer",
+    "describe by math why chalk and polished steel look different",
+    "what the lab measures when it scans how a paint sample shines",
+    "writing a ray tracer, how much light leaves a solid wall each way",
+    "the one with many sliders disney wrote after wreck-it ralph, for everything except glass",
+    "f with a small r and two directions, bounced light only",
+    "light in, light bounced out, function",
+    "billiard balls leave the cushion predictably, what describes that for light on walls"
+  ],
+  "examples": [
+    {
+      "work": "A Data-Driven Reflectance Model",
+      "kind": "paper",
+      "year": 2003,
+      "how": "Builds a model from measurements of many real materials."
+    },
+    {
+      "work": "Geometrical Considerations and Nomenclature for Reflectance",
+      "kind": "paper",
+      "year": 1977,
+      "how": "Defines the quantity and its name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Surface Reflection, Physically Based Rendering, 4th edition",
+      "url": "https://pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Surface_Reflection",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bidirectional reflectance distribution function (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

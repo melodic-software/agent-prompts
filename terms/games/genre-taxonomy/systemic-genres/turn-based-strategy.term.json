@@ -1,0 +1,57 @@
+{
+  "term": "Turn-based strategy",
+  "aka": ["TBS"],
+  "meaning": "You run armies, cities or a whole country, and can think as long as you like, because each side waits while the other makes all its moves.",
+  "definition": "Strategy game with alternating turns, usually managing armies, territory and resources.",
+  "phrases": [
+    "war or empire game where I can take my time to think",
+    "I want to command armies without rushing, like a board game",
+    "what kind of game is Advance Wars",
+    "i'm a slow thinker and get crushed when everything happens at once",
+    "civilization, just one more round and suddenly it's 3 am",
+    "i move my army, found a town, press end, and then the others go",
+    "empire hexes alternate moves conquer",
+    "like risk, but against the computer and with more than dice"
+  ],
+  "examples": [
+    {
+      "work": "Sid Meier's Civilization VI",
+      "kind": "game",
+      "year": 2016,
+      "how": "Cities, research and armies advance turn by turn."
+    },
+    {
+      "work": "Advance Wars",
+      "kind": "game",
+      "year": 2001,
+      "how": "Armies take turns capturing cities and producing tanks."
+    },
+    {
+      "work": "Heroes of Might and Magic III",
+      "kind": "game",
+      "year": 1999,
+      "how": "Heroes explore in turns, and armies fight on a hex field."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aalborg University Copenhagen",
+      "url": "https://projekter.aau.dk/projekter/files/260122451/Adaptive_Tutorials_for_Complex_Mechanics_in_Video_Games.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Turn-based strategy - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Turn-based_strategy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Level 9: Intransitive Mechanics (Game Balance Concepts)",
+      "url": "https://gamebalanceconcepts.wordpress.com/2010/09/01/level-9-intransitive-mechanics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

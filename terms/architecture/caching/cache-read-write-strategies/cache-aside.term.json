@@ -1,0 +1,44 @@
+{
+  "term": "Cache-aside",
+  "aka": ["cache-aside pattern", "look-aside cache", "lazy loading"],
+  "meaning": "The app first looks in its quick store; if the item is missing, the app itself fetches it from the database and puts a copy there for next time.",
+  "definition": "Caching pattern where the application reads the cache first and, on a miss, loads and stores data.",
+  "phrases": [
+    "my code checks fast memory first, then the database, then saves a copy",
+    "only store data in fast memory once somebody actually asks for it",
+    "product page is slow on the first visit and quick afterwards",
+    "redis just sits there empty, who is supposed to put the database rows in",
+    "microsoft's azure pattern page with three numbered steps between app, fast store and database",
+    "if found return it, else query, save and return, i write this everywhere",
+    "app fills redis after a miss",
+    "i look in the fridge, else i walk to the shop myself and restock the fridge"
+  ],
+  "examples": [
+    {
+      "work": "Scaling Memcache at Facebook",
+      "kind": "paper",
+      "year": 2013,
+      "how": "Describes web servers that fill memcache themselves after a miss."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cache-Aside pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Redis: Cache invalidation",
+      "url": "https://redis.io/glossary/cache-invalidation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Metastable Failures in Distributed Systems (HotOS 2021)",
+      "url": "https://sigops.org/s/conferences/hotos/2021/papers/hotos21-s11-bronson.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Feed pattern",
+  "aka": ["ARIA feed", "feed"],
+  "meaning": "New posts keep being added as I read down, and someone using a screen reader can still jump from post to post and know where they are.",
+  "definition": "WAI-ARIA pattern for a dynamically loading list of articles that screen readers can navigate.",
+  "phrases": [
+    "make an endless list of posts usable with a screen reader",
+    "blind users get lost when more posts load by themselves",
+    "jump from article to article by keyboard while more keep loading",
+    "our news page keeps growing and a blind reader can't tell where one post ends",
+    "facebook's endless posts, but so that a screen reader can hop between them",
+    "i press page down and the voice reads me the next post with its title",
+    "accessible endless posts for blind users",
+    "grandma can't see, a voice should say next story, next story, while the page grows"
+  ],
+  "examples": [
+    {
+      "work": "WAI-ARIA 1.1",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Defines the role for scrollable lists of articles that grow."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Feed Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/feed/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WAI-ARIA Roles",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Infinite Scrolling: When to Use It, When to Avoid It",
+      "url": "https://www.nngroup.com/articles/infinite-scrolling-tips/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Text balancing",
+  "aka": ["balanced text wrapping", "text-wrap: balance", "balanced line breaks"],
+  "meaning": "A headline of two or three lines is split so that all lines are about equally long, instead of leaving one lonely word below.",
+  "definition": "Line breaking that evens out line lengths, chiefly in headings and short blocks.",
+  "phrases": [
+    "headline leaves one lonely word on the second line",
+    "make all lines of a title about the same length",
+    "centered heading on a website looks lopsided",
+    "my title leaves only the word you on row two, can the browser split it fairly",
+    "newspaper people split headlines into equal halves, can css do it",
+    "first row of the heading is full, the second has just a crumb",
+    "heading rows equal width css",
+    "share the chocolate fairly: both rows of my title get the same amount"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS text-wrap: balance",
+      "url": "https://developer.chrome.com/docs/css-ui/css-text-wrap-balance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "text-wrap",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/text-wrap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

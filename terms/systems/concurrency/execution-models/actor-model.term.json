@@ -1,0 +1,56 @@
+{
+  "term": "Actor model",
+  "aka": ["Actor-based concurrency"],
+  "meaning": "I want a program built from many small independent workers that share nothing, each with its own private data and mailbox, handling one letter at a time.",
+  "definition": "Concurrency model in which actors keep private state and communicate only by asynchronous message passing.",
+  "phrases": [
+    "objects that only talk by sending messages to each other's mailbox",
+    "avoid locks by giving every game player its own isolated worker",
+    "how Erlang phone systems run millions of tiny isolated processes",
+    "my game server has a thousand players and i am drowning in locks",
+    "whatsapp handled millions of chats on few servers with tiny separate workers, what design is that",
+    "my object has an inbox, works through it one by one and answers",
+    "isolated objects inbox no locks",
+    "like an office where nobody shares a desk and everybody has a letter tray"
+  ],
+  "examples": [
+    {
+      "work": "Akka",
+      "kind": "software",
+      "year": null,
+      "how": "Provides actors for programs in Java and Scala."
+    },
+    {
+      "work": "Erlang",
+      "kind": "software",
+      "year": null,
+      "how": "Its lightweight processes share nothing and exchange messages."
+    },
+    {
+      "work": "Microsoft Orleans",
+      "kind": "software",
+      "year": null,
+      "how": "Offers virtual actors, called grains, for cloud services."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Actor model",
+      "url": "https://en.wikipedia.org/wiki/Actor_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event Queue, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/event-queue.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

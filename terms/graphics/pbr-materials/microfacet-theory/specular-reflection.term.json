@@ -1,0 +1,44 @@
+{
+  "term": "Specular reflection",
+  "aka": ["specular"],
+  "meaning": "Light that bounces off a polished surface in one direction, as from a mirror or calm lake, so the bright image moves when you move.",
+  "definition": "Mirror-like reflection in which the angle of reflection equals the angle of incidence.",
+  "phrases": [
+    "bright spot on the apple moves when I move my head",
+    "calm lake shows the mountains upside down",
+    "light bouncing off polished metal at the same angle it came in",
+    "can't photograph a painting behind glass without the lamp showing up in it",
+    "salt flats in bolivia after rain, where you walk on the sky",
+    "i can see my face in a spoon but not in a sheet of paper",
+    "mirrored image on smooth surface",
+    "does light leave a shiny table the way a pool ball leaves the cushion"
+  ],
+  "examples": [
+    {
+      "work": "Cloud Gate",
+      "kind": "artwork",
+      "year": 2006,
+      "how": "The polished steel sculpture mirrors Chicago's skyline and visitors"
+    },
+    {
+      "work": "Las Meninas",
+      "kind": "artwork",
+      "year": 1656,
+      "how": "A mirror on the back wall shows the king and queen"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Specular reflection",
+      "url": "https://en.wikipedia.org/wiki/Specular_reflection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Basic Lighting, LearnOpenGL",
+      "url": "https://learnopengl.com/Lighting/Basic-Lighting",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

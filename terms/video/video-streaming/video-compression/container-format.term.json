@@ -1,0 +1,50 @@
+{
+  "term": "Container format",
+  "aka": ["Media container", "Video container", "Wrapper format"],
+  "meaning": "The kind of file, such as MP4 or MKV, that holds picture, sound and subtitles together like a box, without determining how the picture itself is compressed.",
+  "definition": "File format that multiplexes video, audio, subtitle streams and timing, independent of their codecs.",
+  "phrases": [
+    "my MP4 plays on one device but shows no picture on another",
+    "put several languages and subtitles into a single film file",
+    "change MKV to MP4 without losing any quality",
+    "tv says file type not supported although the picture inside should work",
+    "vlc opens mkv, mov and avi, what are those endings actually",
+    "i renamed .mkv to .mp4 and now it won't play",
+    "mkv mp4 mov avi difference",
+    "is mp4 the parcel or the thing in the parcel"
+  ],
+  "examples": [
+    {
+      "work": "Matroska",
+      "kind": "software",
+      "year": null,
+      "how": "The open format behind MKV files with many tracks."
+    },
+    {
+      "work": "VLC media player",
+      "kind": "software",
+      "year": null,
+      "how": "Opens many such file types and plays the tracks inside."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg formats documentation",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Media container formats",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Containers",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Container format",
+      "url": "https://en.wikipedia.org/wiki/Container_format",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Check answers page",
+  "aka": ["Check your answers", "Review page", "Review answers page"],
+  "meaning": "Right before I send a long form, one last screen lists everything I entered, with a link beside each line to change it.",
+  "definition": "Summary page before submission listing all answers, each with a link to change it.",
+  "phrases": [
+    "last screen lists everything I entered with change links beside each line",
+    "want people to catch their mistakes before they send the application",
+    "applying for a passport online and it showed a summary before sending",
+    "customers send applications with wrong birth dates, let them look it all over first",
+    "gov.uk shows me everything once more before i accept and send",
+    "i am at the end and see all my stuff again with the word change",
+    "review all entries before final send",
+    "like the waiter reading my whole order back before he goes to the kitchen"
+  ],
+  "examples": [
+    {
+      "work": "GOV.UK Design System",
+      "kind": "website",
+      "year": null,
+      "how": "Documents the pattern for government services."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Check answers",
+      "url": "https://design-system.service.gov.uk/patterns/check-answers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Backstage Software Templates",
+      "url": "https://backstage.io/docs/features/software-templates/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

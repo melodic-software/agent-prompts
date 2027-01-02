@@ -1,0 +1,44 @@
+{
+  "term": "Linear model",
+  "aka": [],
+  "meaning": "I want the simplest kind of predictor: multiply each input by a fixed number, add everything up, and read off the answer.",
+  "definition": "Model predicting from a weighted sum of inputs plus an intercept.",
+  "phrases": [
+    "predict a price as so much per square meter plus so much per room",
+    "simplest predictor where I can read off what each input contributes",
+    "just a weighted sum of the columns plus a starting value",
+    "a predictor i can explain to the mayor on one sheet, so many points per room",
+    "the y = 3x + 5 that excel prints next to a trendline",
+    "i multiply, i add, done, and it draws a straight line through the dots",
+    "straight line predictor, multiply and add",
+    "taxi fare: fixed start plus so much per kilometer, is that already a predictor"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Excel",
+      "kind": "software",
+      "year": null,
+      "how": "The LINEST function fits one to the cells of a sheet."
+    },
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "The library has a whole module of such models."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Linear Models",
+      "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lasso (statistics)",
+      "url": "https://en.wikipedia.org/wiki/Lasso_(statistics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

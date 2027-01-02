@@ -1,0 +1,50 @@
+{
+  "term": "Packet loss",
+  "aka": [],
+  "meaning": "Some of the data sent over the connection never arrives, so voices on calls drop out and characters in online games jump or ignore commands.",
+  "definition": "Failure of transmitted packets to reach their destination, usually measured as a percentage.",
+  "phrases": [
+    "voice on the call keeps cutting out for a moment",
+    "shots in my online game do not register though my ping is low",
+    "some data never arrives over my Wi-Fi",
+    "my teammates sound like robots and words are missing although the wifi bars are full",
+    "fortnite net debug stats shows a percentage with up and down arrows",
+    "ping window says request timed out every few lines, the rest look normal",
+    "missing packets percentage internet test",
+    "postman swears he threw in ten letters, only eight are in my box"
+  ],
+  "examples": [
+    {
+      "work": "Valorant",
+      "kind": "game",
+      "year": 2020,
+      "how": "Can show players a statistic or graph of it."
+    },
+    {
+      "work": "Rocket League",
+      "kind": "game",
+      "year": 2015,
+      "how": "Shows warning icons when the connection has such trouble."
+    },
+    {
+      "work": "Zoom",
+      "kind": "software",
+      "year": null,
+      "how": "Its statistics page lists it for audio and video."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 7680: A One-Way Loss Metric for IP Performance Metrics (IPPM)",
+      "url": "https://www.rfc-editor.org/rfc/rfc7680",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Packet loss",
+      "url": "https://en.wikipedia.org/wiki/Packet_loss",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

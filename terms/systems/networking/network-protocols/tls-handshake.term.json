@@ -1,0 +1,44 @@
+{
+  "term": "TLS handshake",
+  "aka": ["SSL handshake"],
+  "meaning": "Before a secure page loads, browser and website introduce themselves: the site shows its identity papers, and both agree on secret keys that nobody listening can work out.",
+  "definition": "TLS exchange that negotiates parameters, authenticates the server and establishes session keys.",
+  "phrases": [
+    "what happens before the padlock appears in the browser",
+    "connection fails with an error about certificates or no common cipher",
+    "how do two strangers agree on a secret key over an open line",
+    "old java program can't get past the first second with the new https server",
+    "cloudflare error 525 when my site should open",
+    "capture shows client hello, server hello, then only scrambled stuff",
+    "https connection setup key exchange certificate",
+    "two spies show badges and agree on a code word before talking"
+  ],
+  "examples": [
+    {
+      "work": "RFC 8446",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Specifies the exchange for TLS 1.3."
+    },
+    {
+      "work": "Wireshark",
+      "kind": "software",
+      "year": null,
+      "how": "Shows messages such as Client Hello in captures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8446: TLS Protocol Version 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transport Layer Security",
+      "url": "https://en.wikipedia.org/wiki/Transport_Layer_Security",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

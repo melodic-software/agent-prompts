@@ -1,0 +1,37 @@
+{
+  "term": "Moiré pattern",
+  "aka": ["moiré", "Moire"],
+  "meaning": "Wavy or rippling stripes that are not really there appear when two fine regular patterns overlap, such as a striped shirt filmed by a camera.",
+  "definition": "False large-scale interference pattern produced when two fine periodic patterns overlap.",
+  "phrases": [
+    "strange wavy lines on a striped shirt in my video",
+    "rainbow ripples when I photograph a computer screen",
+    "two layers of net curtain make big moving waves",
+    "news anchor's jacket crawls with rainbow lines on camera",
+    "canon 5d mark ii video where roof tiles shimmer in colored waves",
+    "two combs on top of each other and big dark waves wander across",
+    "rippling lines from fine fabric",
+    "one fence behind another makes stripes that move when i drive by"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Temporal Super Resolution, Unreal Engine documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/temporal-super-resolution-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Moiré pattern - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Moir%C3%A9_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ImageMagick Examples - Resampling Filters",
+      "url": "https://usage.imagemagick.org/filter/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Reproducible build",
+  "aka": ["Deterministic build", "bit-for-bit reproducible build"],
+  "meaning": "Anyone who makes the program again from the same source code gets exactly the same file, down to the last byte, so they can check that nobody tampered with it.",
+  "definition": "Build yielding bit-for-bit identical output from the same source, build environment and instructions.",
+  "phrases": [
+    "Same code built twice gives two files with different checksums",
+    "Prove that the download really was made from the published source code",
+    "How can people check that the Tor Browser download was not tampered with",
+    "how do i know the app in the store matches the code on github with nothing hidden added",
+    "f-droid checks that its own compile equals the developer's apk",
+    "compiled the same thing on two pcs, compared them in a hex editor, some bytes differ",
+    "identical binary from same source",
+    "two bakers, one recipe, and the cakes must match down to the last crumb"
+  ],
+  "examples": [
+    {
+      "work": "Bitcoin Core",
+      "kind": "software",
+      "year": null,
+      "how": "Several contributors build each release and sign matching checksums."
+    },
+    {
+      "work": "Debian",
+      "kind": "software",
+      "year": null,
+      "how": "Tests its packages by building them twice and comparing the results."
+    },
+    {
+      "work": "Tor Browser",
+      "kind": "software",
+      "year": null,
+      "how": "Its releases can be rebuilt and compared by independent people."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reproducible Builds: Definitions",
+      "url": "https://reproducible-builds.org/docs/definition/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reproducible builds",
+      "url": "https://en.wikipedia.org/wiki/Reproducible_builds",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Minimal Version Selection",
+      "url": "https://research.swtch.com/vgo-mvs",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

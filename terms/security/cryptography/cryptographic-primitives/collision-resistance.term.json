@@ -1,0 +1,44 @@
+{
+  "term": "Collision resistance",
+  "aka": [],
+  "meaning": "It should be practically impossible for anyone to find two different files of their own choice that produce the same short fingerprint.",
+  "definition": "Hash function property: finding any two distinct inputs with the same digest is computationally infeasible.",
+  "phrases": [
+    "two different PDF files with the same SHA-1 checksum, how can that happen",
+    "why is MD5 considered broken for signing files",
+    "be sure nobody can prepare two documents with an identical fingerprint",
+    "someone lets me sign a harmless contract and later swaps in its evil twin",
+    "flame malware faked a microsoft certificate with md5 twins, which guarantee had failed",
+    "i made two different pictures and the checker gives both the same code",
+    "same checksum for two files impossible",
+    "could two cheating kids ever arrange to have the same fingerprint"
+  ],
+  "examples": [
+    {
+      "work": "The First Collision for Full SHA-1",
+      "kind": "paper",
+      "year": 2017,
+      "how": "Presents two different PDF files with the same SHA-1 hash."
+    },
+    {
+      "work": "Flame",
+      "kind": "event",
+      "year": 2012,
+      "how": "Malware that abused an MD5 weakness to forge a Microsoft certificate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Collision resistance (NIST glossary)",
+      "url": "https://csrc.nist.gov/glossary/term/collision_resistance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Collision resistance",
+      "url": "https://en.wikipedia.org/wiki/Collision_resistance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

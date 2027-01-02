@@ -1,0 +1,50 @@
+{
+  "term": "Common subexpression elimination",
+  "aka": ["CSE"],
+  "meaning": "The compiler notices that the same calculation appears twice with unchanged inputs, does it once, and uses the saved result the second time.",
+  "definition": "Optimization replacing a repeated expression, whose operands are unchanged, with the previously computed value.",
+  "phrases": [
+    "compiler calculates a*b once although I wrote it twice",
+    "avoid computing the same formula again within one function",
+    "should I store a repeated calculation myself or will the compiler",
+    "i use width * height three times in one line, is that slow",
+    "compiler explorer shows a single imul for my two x*y",
+    "i typed the formula two times but the machine works it out a single time",
+    "reuse repeated calculation automatically compiler",
+    "lazy pupil copies the answer from the line above because the sum is identical"
+  ],
+  "examples": [
+    {
+      "work": "GCC",
+      "kind": "software",
+      "year": null,
+      "how": "Removes repeated calculations within and across blocks."
+    },
+    {
+      "work": "LLVM",
+      "kind": "software",
+      "year": null,
+      "how": "Has an early pass that removes simple repeated calculations."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Options That Control Optimization (GCC)",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Every Computer Scientist Should Know About Floating-Point Arithmetic",
+      "url": "https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Common subexpression elimination",
+      "url": "https://en.wikipedia.org/wiki/Common_subexpression_elimination",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

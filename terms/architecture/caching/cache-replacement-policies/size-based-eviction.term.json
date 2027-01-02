@@ -1,0 +1,44 @@
+{
+  "term": "Size-based eviction",
+  "aka": [],
+  "meaning": "The quick store throws things out because it holds too many items or takes up too much memory, not because they have become too old.",
+  "definition": "Eviction triggered when a cache exceeds its capacity limit in entry count or memory.",
+  "phrases": [
+    "program's saved results keep growing until memory runs out",
+    "keep at most ten thousand saved results and drop the rest automatically",
+    "image app fills the phone because downloaded pictures are never removed",
+    "my app gets killed on small phones because it keeps too many thumbnails around",
+    "redis maxmemory setting, what is it called when it drops keys because it is full",
+    "i put in one more entry and another one disappeared although it was brand new",
+    "delete entries when storage is full",
+    "fridge is full so something has to go, even if it has not gone bad"
+  ],
+  "examples": [
+    {
+      "work": "Caffeine",
+      "kind": "software",
+      "year": null,
+      "how": "Evicts entries when a maximum size is exceeded."
+    },
+    {
+      "work": "Guava",
+      "kind": "software",
+      "year": null,
+      "how": "Its cache accepts a maximum number of entries."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Next.js: Self-hosting",
+      "url": "https://nextjs.org/docs/app/guides/self-hosting",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Caches Explained (Guava wiki)",
+      "url": "https://github.com/google/guava/wiki/CachesExplained",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

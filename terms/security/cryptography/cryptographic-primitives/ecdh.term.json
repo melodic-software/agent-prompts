@@ -1,0 +1,56 @@
+{
+  "term": "ECDH",
+  "aka": ["Elliptic-curve Diffie-Hellman"],
+  "meaning": "Two parties agree on a shared secret in public, using points on a special mathematical curve, which allows much shorter keys than the original method with huge numbers.",
+  "definition": "Diffie-Hellman over elliptic-curve groups, giving comparable security with much shorter keys.",
+  "phrases": [
+    "agree on a shared key using curve points instead of very large numbers",
+    "what does X25519 do when my browser connects to a website",
+    "smaller keys for setting up a shared secret on a small device",
+    "our sensor is too weak for 3072 bit numbers when it sets up a secret with the server",
+    "bluetooth 4.2 pairing, where phone and headset find a secret with p-256 points",
+    "i multiply my private number with the other side's point and we both get the same thing",
+    "shared secret from two curve points",
+    "two people hop along a bent line and land on the same secret spot"
+  ],
+  "examples": [
+    {
+      "work": "TLS 1.3 (RFC 8446)",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Offers it for agreeing on the keys of a connection."
+    },
+    {
+      "work": "Signal",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it with Curve25519 to set up message keys."
+    },
+    {
+      "work": "WireGuard",
+      "kind": "software",
+      "year": null,
+      "how": "Uses Curve25519 to agree on connection keys."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hybrid key exchange in TLS 1.3",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-tls-hybrid-design/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Elliptic-curve Diffie-Hellman",
+      "url": "https://en.wikipedia.org/wiki/Elliptic-curve_Diffie-Hellman",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

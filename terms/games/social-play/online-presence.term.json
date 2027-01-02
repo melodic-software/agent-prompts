@@ -1,0 +1,51 @@
+{
+  "term": "Online presence",
+  "aka": ["Presence", "Online status"],
+  "meaning": "A small sign next to a friend's name that shows whether they are there right now, away, busy or gone.",
+  "definition": "Status information showing contacts whether a user is connected and available.",
+  "phrases": [
+    "the green dot that shows my friend is there right now",
+    "how can I see who is available before I send an invite",
+    "I want to look invisible to my friends on Steam",
+    "i keep inviting people who are not even there",
+    "the yellow moon in discord when someone has been idle for a while",
+    "her name was gray all day and just turned bright",
+    "available away busy offline sign",
+    "a light in the window tells me grandma is home, i want that for my contacts"
+  ],
+  "examples": [
+    {
+      "work": "RFC 6121 (XMPP)",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Defines how contacts exchange availability in instant messaging"
+    },
+    {
+      "work": "Discord",
+      "kind": "software",
+      "year": null,
+      "how": "Colored marks show whether contacts are online, idle or busy"
+    },
+    {
+      "work": "Steam",
+      "kind": "software",
+      "year": null,
+      "how": "The friends list shows who is online, away or playing"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tales from the Dark Side: Privacy Dark Strategies and Privacy Dark Patterns",
+      "url": "https://petsymposium.org/popets/2016/popets-2016-0038.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Presence information (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Presence_information",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

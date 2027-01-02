@@ -1,0 +1,44 @@
+{
+  "term": "Incident commander",
+  "aka": ["IC"],
+  "meaning": "In an emergency one person must be in charge: they make the decisions and hand out tasks, but do not do the repairs themselves.",
+  "definition": "Responder in overall charge of an incident, coordinating, deciding and delegating.",
+  "phrases": [
+    "ten people on the outage call and nobody decides anything",
+    "who leads the response while the others do the repairs",
+    "fire chief in a white helmet directs all crews at the scene",
+    "too many cooks when the site breaks, i want one person to decide",
+    "gene kranz in apollo 13, runs the room but touches no switch himself",
+    "she doesn't type any commands, she only asks, decides and gives out jobs",
+    "boss of the outage response",
+    "who is the conductor in an emergency, the one without an instrument"
+  ],
+  "examples": [
+    {
+      "work": "The Site Reliability Workbook",
+      "kind": "book",
+      "year": 2018,
+      "how": "Shows the role at work in real outage case studies."
+    },
+    {
+      "work": "PagerDuty Incident Response",
+      "kind": "website",
+      "year": null,
+      "how": "Public guide with training material for this role."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Incident commander (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Incident_commander",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incident Response, The Site Reliability Workbook",
+      "url": "https://sre.google/workbook/incident-response/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Elevation",
+  "aka": ["Surface elevation"],
+  "meaning": "How high a card, menu or window seems to float above the rest of the screen, shown by a softer, larger shadow or, on dark screens, a lighter shade.",
+  "definition": "Perceived distance between a surface and the one behind it, conveyed by shadow or shade.",
+  "phrases": [
+    "the card seems to hover above the page because of its soft shadow",
+    "make a pop-up menu look closer to me than the page beneath",
+    "round button in an Android app that seems to float over the list",
+    "users can't tell that the dialog lies on top, everything looks flat",
+    "google's material design looks like sheets of paper lying on each other, what sets their height",
+    "when i drag the card its shadow grows as if i had lifted it",
+    "shadow height above the surface",
+    "mommy, why does the little window stick out of the glass like a sticker"
+  ],
+  "examples": [
+    {
+      "work": "Fluent Design System",
+      "kind": "website",
+      "year": null,
+      "how": "Uses shadows and layers to show which surfaces lie higher."
+    },
+    {
+      "work": "Material Design",
+      "kind": "website",
+      "year": null,
+      "how": "Treats interface surfaces as sheets at different heights."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Elevation",
+      "url": "https://atlassian.design/foundations/elevation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Elevation, Fluent 2 Design System",
+      "url": "https://fluent2.microsoft.design/elevation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Schlick's approximation",
+  "aka": ["Fresnel-Schlick approximation", "Schlick Fresnel"],
+  "meaning": "A short formula that quickly estimates how much more a surface reflects when you look along it at a shallow angle than when you look straight at it.",
+  "definition": "Cheap approximation of the Fresnel factor from F0 and the incidence angle.",
+  "phrases": [
+    "cheap formula for stronger reflections at shallow angles",
+    "one minus cosine to the fifth power in shader code",
+    "quick way to make a lake mirror more toward the horizon",
+    "exact reflection formula with the square roots is too slow for my phone game",
+    "power of five line in ray tracing in one weekend for the glass ball",
+    "added one line with a 5 in it, my glass ball got bright borders",
+    "shortcut for mirror edges, power five",
+    "rule of thumb instead of exact optics, how a window mirrors at a slant"
+  ],
+  "examples": [
+    {
+      "work": "Real Shading in Unreal Engine 4",
+      "kind": "paper",
+      "year": 2013,
+      "how": "Uses a variant of it for game materials"
+    },
+    {
+      "work": "An Inexpensive BRDF Model for Physically-based Rendering",
+      "kind": "paper",
+      "year": 1994,
+      "how": "Christophe Schlick introduces the formula"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenPBR Surface specification",
+      "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Schlick's approximation",
+      "url": "https://en.wikipedia.org/wiki/Schlick's_approximation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: PBR Theory",
+      "url": "https://learnopengl.com/PBR/Theory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Spring stiffness",
+  "aka": ["Stiffness", "Spring constant", "Tension"],
+  "meaning": "The setting for how hard an imaginary coil pulls something to its place: a high number makes it snap there, a low number makes it drift.",
+  "definition": "Spring parameter setting pull toward the target; higher values give faster, snappier movement.",
+  "phrases": [
+    "which number makes the elastic movement snappier",
+    "my panel drifts slowly to its place, make it snap",
+    "the setting beside damping and mass in an app animation tool",
+    "the bounce is fine but it gets there too lazily, which knob is that",
+    "gran turismo lets me make the suspension hard or soft, my pop-up needs that too",
+    "i turn the number from 100 to 500 and the box whips over",
+    "how strongly rubber band pulls",
+    "thick or thin rubber on a slingshot, which setting is that in code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Animate movement using spring physics, Android Developers",
+      "url": "https://developer.android.com/develop/ui/views/animations/spring-animation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "motion.dev",
+      "url": "https://motion.dev/docs/vue-transitions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spring-It-On: The Game Developer's Spring-Roll-Call",
+      "url": "https://theorangeduck.com/page/spring-roll-call",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

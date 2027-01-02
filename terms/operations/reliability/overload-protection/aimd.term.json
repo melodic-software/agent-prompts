@@ -1,0 +1,44 @@
+{
+  "term": "AIMD",
+  "aka": ["additive increase/multiplicative decrease"],
+  "meaning": "A sender raises its speed little by little while all goes well, then cuts it in half at the first sign of trouble.",
+  "definition": "Feedback control rule that increases a rate or window additively and decreases it multiplicatively on congestion.",
+  "phrases": [
+    "why does my download speed graph look like a sawtooth",
+    "go faster in small steps but back off sharply on failure",
+    "rule for automatically finding how many requests a service can take",
+    "how should my client find the fastest safe request rate without being told",
+    "from networking class, plus one each round and half when something goes wrong",
+    "speed climbs slowly, drops by half, climbs again",
+    "add a bit, halve on loss",
+    "one notch hotter each batch, and half the heat as soon as the cookies burn"
+  ],
+  "examples": [
+    {
+      "work": "Analysis of the Increase and Decrease Algorithms for Congestion Avoidance in Computer Networks",
+      "kind": "paper",
+      "year": 1989,
+      "how": "Chiu and Jain show why this rule converges to fairness."
+    },
+    {
+      "work": "Congestion Avoidance and Control",
+      "kind": "paper",
+      "year": 1988,
+      "how": "Jacobson describes this behavior for TCP."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9002: QUIC Loss Detection and Congestion Control",
+      "url": "https://www.rfc-editor.org/rfc/rfc9002",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Additive increase/multiplicative decrease",
+      "url": "https://en.wikipedia.org/wiki/Additive_increase%2Fmultiplicative_decrease",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

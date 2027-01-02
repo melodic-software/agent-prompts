@@ -1,0 +1,44 @@
+{
+  "term": "Depth from stereo",
+  "aka": ["Stereo depth estimation"],
+  "meaning": "Working out how far away things are from two pictures taken side by side: near things shift a lot between them, distant ones hardly.",
+  "definition": "Depth estimation that matches points across two camera views and converts stereo disparity into distance.",
+  "phrases": [
+    "measure distance with two ordinary cameras next to each other",
+    "get a distance map from a left and a right photo",
+    "how does a robot with two camera eyes know how far the wall is",
+    "my robot bumps into chairs, can two cheap webcams tell it the distance",
+    "subaru eyesight has two cameras by the mirror to see how far the next car is",
+    "i close one eye, then the other, and my finger jumps but the house does not",
+    "two camera disparity distance",
+    "how do our two eyes judge how far the ball is, but done by a computer"
+  ],
+  "examples": [
+    {
+      "work": "Intel RealSense D435",
+      "kind": "device",
+      "year": null,
+      "how": "Calculates depth from two infrared cameras, helped by a projected pattern."
+    },
+    {
+      "work": "Perseverance rover",
+      "kind": "device",
+      "year": null,
+      "how": "Uses pairs of navigation cameras to map the terrain ahead."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Computer stereo vision",
+      "url": "https://en.wikipedia.org/wiki/Depth_from_stereo",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Depth from Stereo",
+      "url": "https://github.com/IntelRealSense/librealsense/blob/master/doc/depth-from-stereo.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

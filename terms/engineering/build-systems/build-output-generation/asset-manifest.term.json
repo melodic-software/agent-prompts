@@ -1,0 +1,44 @@
+{
+  "term": "Asset manifest",
+  "aka": ["build manifest", "bundle manifest"],
+  "meaning": "A generated list that tells a web server which final, oddly named file belongs to each original script, style or image, so pages link to the right one.",
+  "definition": "Build output mapping source files or entry points to their fingerprinted output filenames.",
+  "phrases": [
+    "my server template needs to know the final hashed name of the script",
+    "JSON file that maps original file names to the built ones",
+    "what is the manifest.json that Vite writes for a backend",
+    "my php template links app.js but the real file is called app.3f9a.js",
+    "laravel's @vite line finds the right script, which file does it read",
+    "json file with main.js on the left and main.8c2d.js on the right",
+    "json list original to hashed filenames",
+    "phone book for renamed website files: look up the old name, find the new one"
+  ],
+  "examples": [
+    {
+      "work": "Ruby on Rails",
+      "kind": "software",
+      "year": null,
+      "how": "Asset compilation writes a manifest of digested file names."
+    },
+    {
+      "work": "Vite",
+      "kind": "software",
+      "year": null,
+      "how": "Can write a manifest so that a separate backend finds built files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Backend Integration - Vite",
+      "url": "https://vite.dev/guide/backend-integration",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Micro Frontends, Martin Fowler",
+      "url": "https://martinfowler.com/articles/micro-frontends.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

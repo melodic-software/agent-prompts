@@ -1,0 +1,38 @@
+{
+  "term": "Spatial partitioning",
+  "aka": ["space partitioning"],
+  "meaning": "The world is divided into regions, so a question like “what is near me?” checks only a few regions instead of every object in the game.",
+  "definition": "Dividing space into regions that index objects by position, so queries skip distant ones.",
+  "phrases": [
+    "game gets slow because every object is compared with every other",
+    "find all enemies near the player without going through the whole list",
+    "organize thousands of objects by where they are",
+    "my swarm is fine with 100 fish and dies with 5000 because all look at all",
+    "how does minecraft know which mobs are near me without asking all of them",
+    "i ask each of my 3000 objects how far away it is and it gets slow",
+    "divide world to find nearby objects",
+    "post codes for things in a game, so you only search in the right district"
+  ],
+  "examples": [
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "Each level is divided in advance into a tree of small areas."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spatial Partition - Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/spatial-partition.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Frustum Culling",
+      "url": "https://learnopengl.com/Guest-Articles/2021/Scene/Frustum-Culling",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

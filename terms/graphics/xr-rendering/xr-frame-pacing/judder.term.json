@@ -1,0 +1,31 @@
+{
+  "term": "Judder",
+  "aka": [],
+  "meaning": "When I turn my head in a headset or the camera pans, things shake, stutter or smear instead of gliding past smoothly.",
+  "definition": "Uneven, stuttering or doubled motion from missed, repeated or overheld frames during eye tracking of movement.",
+  "phrases": [
+    "World in my headset trembles when I turn my head",
+    "Get rid of stuttering edges during slow sideways camera moves",
+    "Film in the cinema stutters whenever the camera sweeps across a landscape",
+    "my camera pan over the city looks jerky at 24 pictures a second",
+    "the hobbit looked silky at 48, why do normal movies jerk in sideways shots",
+    "tree trunks jump from place to place when the shot slides past them",
+    "jerky pans, uneven motion",
+    "riding a cart over cobblestones, but only my eyes feel it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Comfort - Mixed Reality",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/comfort",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video quality - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Video_quality",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

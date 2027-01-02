@@ -1,0 +1,56 @@
+{
+  "term": "Save state",
+  "aka": [],
+  "meaning": "I want to freeze the exact moment of an old console game, anywhere, even in midair, and return to precisely that point as often as I like.",
+  "definition": "Snapshot of a game's or emulator's complete runtime state, reloadable to resume that exact moment.",
+  "phrases": [
+    "save anywhere in an old game, even in the middle of a jump",
+    "go back to the exact moment before the boss hit me",
+    "retro console feature that stores the game at any second",
+    "these old nintendo games are brutal, i want to retry just this one jump",
+    "the snes mini keeps four frozen moments for each game",
+    "mario hangs in the air exactly where i stopped last night",
+    "freeze exact moment old console emulator",
+    "put my game boy game in the freezer mid-jump and thaw it tomorrow"
+  ],
+  "examples": [
+    {
+      "work": "Nintendo Switch Online",
+      "kind": "software",
+      "year": null,
+      "how": "Its classic games can be stored at any moment with suspend points."
+    },
+    {
+      "work": "RetroArch",
+      "kind": "software",
+      "year": null,
+      "how": "Stores and loads the exact moment of an emulated game."
+    },
+    {
+      "work": "Super NES Classic Edition",
+      "kind": "device",
+      "year": null,
+      "how": "Suspend points keep the exact moment of a built-in game."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Saved game (section on save states), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Save_state",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tool-assisted speedrun",
+      "url": "https://wikipedia.com/wiki/Rerecord",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - TASVideos",
+      "url": "https://tasvideos.org/Glossary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

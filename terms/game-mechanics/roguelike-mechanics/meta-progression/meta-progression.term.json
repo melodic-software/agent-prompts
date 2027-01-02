@@ -1,0 +1,57 @@
+{
+  "term": "Meta-progression",
+  "aka": ["persistent progression", "permanent progression"],
+  "meaning": "Each attempt starts over, yet across many attempts you gain lasting things such as new characters, starting strength and options.",
+  "definition": "Permanent progression across runs: unlocks, upgrades or story advances that survive each reset.",
+  "phrases": [
+    "I die and restart but slowly get stronger over many tries",
+    "make players feel progress even when they lose every time",
+    "new characters and gear open up between attempts",
+    "friends quit my game because ten lost tries leave them with nothing",
+    "rogue legacy, where the family castle grows from one dead heir to the next",
+    "i keep losing, but each time there is more to pick from at the beginning",
+    "lasting growth across many failed tries",
+    "i'm a coach: each race starts at zero, but the legs stay fitter"
+  ],
+  "examples": [
+    {
+      "work": "Vampire Survivors",
+      "kind": "game",
+      "year": 2021,
+      "how": "Runs unlock characters, weapons and lasting power-ups."
+    },
+    {
+      "work": "Hades",
+      "kind": "game",
+      "year": 2018,
+      "how": "Upgrades and relationships continue after every escape attempt."
+    },
+    {
+      "work": "Dead Cells",
+      "kind": "game",
+      "year": 2017,
+      "how": "Blueprints and lasting abilities remain after death."
+    },
+    {
+      "work": "Rogue Legacy",
+      "kind": "game",
+      "year": 2013,
+      "how": "Each heir profits from an ever larger family castle."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cs.cornell.edu",
+      "url": "https://www.cs.cornell.edu/courses/cs5152/2026sp/lectures/lecture14/slides-14.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Slay the Spire",
+      "url": "https://en.wikipedia.org/wiki/Slay_the_Spire",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

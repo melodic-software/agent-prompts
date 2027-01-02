@@ -1,0 +1,38 @@
+{
+  "term": "Degrees of freedom",
+  "aka": ["DOF"],
+  "meaning": "The number of separate ways a thing can move or turn: a door has one, a puck sliding and spinning on a table has three.",
+  "definition": "Number of independent parameters of motion; a rigid body in 3D has six.",
+  "phrases": [
+    "count the separate ways an object can slide and turn",
+    "stop my crate from tipping over but still let it slide",
+    "why can some headsets track leaning and others only head turning",
+    "my robot arm cannot reach behind the box, does it need another joint",
+    "like descent, where the ship can move and turn in every possible way",
+    "i push the drawer and it only goes in and out, nothing else",
+    "how many ways something moves",
+    "physiotherapist, a knee mostly just bends but a shoulder goes every way, how to count that"
+  ],
+  "examples": [
+    {
+      "work": "Meta Quest",
+      "kind": "device",
+      "year": null,
+      "how": "Tracks both the turning and the moving of the head."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Degrees of freedom",
+      "url": "https://developers.google.com/vr/discover/degrees-of-freedom",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Degrees of freedom (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Degrees_of_freedom_(mechanics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

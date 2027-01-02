@@ -1,0 +1,50 @@
+{
+  "term": "Target visibility",
+  "aka": ["build visibility", "visibility"],
+  "meaning": "In a large shared code base, each part states which other parts are allowed to build on it, and the build rejects everyone else.",
+  "definition": "Build rule listing which packages may depend on a given target.",
+  "phrases": [
+    "stop other teams from depending on our internal module",
+    "build error says my package may not use that one",
+    "limit who can depend on a library in a Bazel repository",
+    "another department started using our unfinished code and now we cannot change it",
+    "that line with __subpackages__ in bazel BUILD files",
+    "added a library to my list and the build said it is not for me",
+    "allowed users list for build module",
+    "guest list at the door of our code, other departments stay outside"
+  ],
+  "examples": [
+    {
+      "work": "Bazel",
+      "kind": "software",
+      "year": null,
+      "how": "Targets have a visibility attribute that the build enforces."
+    },
+    {
+      "work": "Buck2",
+      "kind": "software",
+      "year": null,
+      "how": "Targets list the patterns of targets that may depend on them."
+    },
+    {
+      "work": "Pants",
+      "kind": "software",
+      "year": null,
+      "how": "Supports rules on which targets may depend on others."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bazel: Visibility",
+      "url": "https://bazel.build/concepts/visibility",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Engineering at Google, chapter 18: Build Systems and Build Philosophy",
+      "url": "https://abseil.io/resources/swe-book/html/ch18.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

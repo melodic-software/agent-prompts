@@ -1,0 +1,44 @@
+{
+  "term": "Parenting",
+  "aka": ["Transform parenting"],
+  "meaning": "You want to attach one object to another, so that it moves, turns and grows along with it, like a sword in a hand or a hat on a head.",
+  "definition": "Child-parent link making an object's transform relative to another, so it follows that object.",
+  "phrases": [
+    "make the sword stay in the character's hand when the arm moves",
+    "attach wheels to a car so everything moves together",
+    "when I move the table in my 3D scene, the cups stay behind",
+    "my hero picks up a lantern and it hangs in the air behind him",
+    "dragging one thing onto another in unity's hierarchy list so they move as one",
+    "when i turn the big thing, the small thing on top should turn too",
+    "attach object to another, moves together",
+    "how do i glue the rider to the horse so he doesn't stay behind"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Objects can be attached to a parent object and follow it."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Dragging an object onto another in the hierarchy attaches it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Transforms - Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/class-Transform.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parenting Objects - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/scene_layout/object/editing/parent.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

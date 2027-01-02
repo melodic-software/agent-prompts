@@ -1,0 +1,50 @@
+{
+  "term": "Ownership model",
+  "aka": ["Ownership"],
+  "meaning": "The agreed plan in a codebase for which part is responsible for each object, and so who must clean it up and who only looks at it.",
+  "definition": "Rules assigning responsibility for each resource, including its release and the transfer of responsibility.",
+  "phrases": [
+    "nobody knows which part of the code should free this object",
+    "decide who is responsible for cleaning up each resource",
+    "unique or shared pointer, who keeps the object alive",
+    "two parts of the engine delete the same texture or nobody does, we need an agreement",
+    "in qt the parent widget deletes its children, how do i plan that for my code",
+    "the library gave me a pointer, do i have to delete it or not",
+    "who cleans up which object",
+    "shared flat, a list of who washes which pot and who may only cook with it"
+  ],
+  "examples": [
+    {
+      "work": "C++ Core Guidelines",
+      "kind": "website",
+      "year": null,
+      "how": "Advises showing ownership through smart pointers, not raw pointers."
+    },
+    {
+      "work": "Rust",
+      "kind": "software",
+      "year": null,
+      "how": "Every value has one owner, and is dropped when the owner goes away."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Is Ownership?, The Rust Programming Language",
+      "url": "https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Checker Framework Manual",
+      "url": "https://checkerframework.org/manual/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

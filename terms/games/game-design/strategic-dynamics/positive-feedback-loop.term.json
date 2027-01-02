@@ -1,0 +1,56 @@
+{
+  "term": "Positive feedback loop",
+  "aka": ["reinforcing loop", "reinforcing feedback loop"],
+  "meaning": "Whoever gets a little ahead gets the means to pull further ahead, so small leads grow by themselves and the end is soon decided.",
+  "definition": "Feedback loop that reinforces its own cause, compounding leads or losses.",
+  "phrases": [
+    "the rich player keeps getting richer and we all just wait",
+    "one early kill and the whole match is lost",
+    "success makes the next success easier, how to keep it in check",
+    "after ten minutes my match is decided and the rest is just waiting",
+    "monopoly: hotels bring rent, rent buys more hotels, the others go broke",
+    "i win a bit, get stronger, win more, get even stronger, nobody can stop me",
+    "leader gets stronger, keeps winning",
+    "a microphone too near the speaker howls louder and louder, my game does that with gold"
+  ],
+  "examples": [
+    {
+      "work": "League of Legends",
+      "kind": "game",
+      "year": 2009,
+      "how": "Gold from kills buys items that make further kills easier."
+    },
+    {
+      "work": "Catan",
+      "kind": "game",
+      "year": 1995,
+      "how": "More settlements yield more resources for building further settlements."
+    },
+    {
+      "work": "Civilization",
+      "kind": "game",
+      "year": 1991,
+      "how": "More cities produce more, which allows even more cities."
+    },
+    {
+      "work": "Monopoly",
+      "kind": "game",
+      "year": 1935,
+      "how": "Rent pays for houses, which bring in higher rent."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Positive feedback",
+      "url": "https://en.wikipedia.org/wiki/Positive_feedback",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.wikipedia.com/wiki/Nerfed",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

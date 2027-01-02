@@ -1,0 +1,44 @@
+{
+  "term": "Aggregator pattern",
+  "aka": ["aggregator", "message aggregator"],
+  "meaning": "Several separate replies or parts that belong together arrive at different times; something should hold them until enough are there, then pass on one combined result.",
+  "definition": "Stateful filter that collects correlated messages until complete, then publishes one combined message.",
+  "phrases": [
+    "partial answers arrive one by one and I need a single result",
+    "collect all supplier quotes, then send on only the best one",
+    "order items handled separately must become one order again",
+    "three warehouses report back separately and the customer should get only one mail",
+    "apache camel step that gathers messages with the same key until five are there",
+    "parts come in bit by bit and then one complete message goes out",
+    "collect related messages, output one",
+    "waiter waits in the kitchen until all plates for table four are ready"
+  ],
+  "examples": [
+    {
+      "work": "Enterprise Integration Patterns",
+      "kind": "book",
+      "year": 2003,
+      "how": "Describes it as a stateful pattern for routing messages"
+    },
+    {
+      "work": "Apache Camel",
+      "kind": "software",
+      "year": null,
+      "how": "Its aggregate step combines related messages into one"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aggregate - Apache Camel",
+      "url": "https://camel.apache.org/components/latest/eips/aggregate-eip.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Aggregator - Enterprise Integration Patterns",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/Aggregator.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

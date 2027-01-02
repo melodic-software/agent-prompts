@@ -1,0 +1,44 @@
+{
+  "term": "Quadratic Bézier curve",
+  "aka": ["Quadratic Bezier"],
+  "meaning": "You want a simple smooth bend between two points, shaped by pulling on just one extra point that the line leans toward but does not touch.",
+  "definition": "Bézier curve of degree two, defined by two endpoints and one intermediate control point.",
+  "phrases": [
+    "draw a smooth arc from A to B with a single handle",
+    "make a thrown item fly in an arc using three points",
+    "letter outlines made of bends with only one handle each",
+    "tail of my speech bubble should bend slightly, with as little math as possible",
+    "the letter q in an svg path, the bend with one extra pair of coordinates",
+    "i pull one dot in the middle and the straight line leans over to it",
+    "three points curve, middle one pulls",
+    "string art on two rows of nails, the straight threads together look like a bend"
+  ],
+  "examples": [
+    {
+      "work": "SVG",
+      "kind": "standard",
+      "year": 2001,
+      "how": "Path data has commands for curves with one control point."
+    },
+    {
+      "work": "TrueType",
+      "kind": "standard",
+      "year": 1991,
+      "how": "Letter outlines consist of straight lines and these curves."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cg.tuwien.ac.at",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2016/JAHRMANN-2016-IGR/JAHRMANN-2016-IGR-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bézier curve",
+      "url": "https://en.wikipedia.org/wiki/Cubic_B%C3%A9zier_curve",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "W-TinyLFU",
+  "aka": ["Window TinyLFU"],
+  "meaning": "Newcomers first enter a small waiting area where recent use counts; to reach the large main area, they must have been requested more often than an item there.",
+  "definition": "Cache policy combining a small LRU admission window with a TinyLFU-filtered segmented LRU main area.",
+  "phrases": [
+    "popularity counting throws out brand-new items before they get a chance",
+    "which method copes with both sudden bursts and lasting favorites",
+    "how does the Java library Caffeine choose what to throw out",
+    "fresh trending posts never stay long enough to prove themselves because old hits block the door",
+    "caffeine for spring boot keeps about one percent as an entry area, what is that design",
+    "new item sits in a small front part first and only then competes for the big part",
+    "small recent area, big frequent area",
+    "newcomers train in a trial group and must beat a regular to join my football squad"
+  ],
+  "examples": [
+    {
+      "work": "TinyLFU: A Highly Efficient Cache Admission Policy",
+      "kind": "paper",
+      "year": 2015,
+      "how": "Introduces the variant with a window."
+    },
+    {
+      "work": "Caffeine",
+      "kind": "software",
+      "year": null,
+      "how": "This Java cache library uses it to choose entries for eviction."
+    }
+  ],
+  "sources": [
+    {
+      "title": "TinyLFU: A Highly Efficient Cache Admission Policy (arXiv)",
+      "url": "https://arxiv.org/abs/1512.00727",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Efficiency (Caffeine wiki)",
+      "url": "https://github.com/ben-manes/caffeine/wiki/Efficiency",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

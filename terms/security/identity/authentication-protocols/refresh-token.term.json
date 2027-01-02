@@ -1,0 +1,44 @@
+{
+  "term": "Refresh token",
+  "aka": [],
+  "meaning": "A long-lasting secret that an app keeps after you sign in, used only to fetch a new short-lasting pass whenever the old one runs out.",
+  "definition": "Credential a client presents to the authorization server to obtain new access tokens.",
+  "phrases": [
+    "Why does this app keep me signed in for months without my password?",
+    "Get a new access pass without asking the user to sign in again",
+    "My music app still works weeks after I signed in once",
+    "our app logs people out every hour, store something longer lasting to get new passes",
+    "wrote a spotify script, one token dies after an hour, what's the other one for",
+    "login reply has two tokens, one expires in 3600 and the other has no date",
+    "long-lasting second token after login",
+    "season card you show at the booth to get today's day ticket"
+  ],
+  "examples": [
+    {
+      "work": "The OAuth 2.0 Authorization Framework (RFC 6749)",
+      "kind": "standard",
+      "year": 2012,
+      "how": "Defines the token and the request that exchanges it"
+    },
+    {
+      "work": "Auth0",
+      "kind": "software",
+      "year": null,
+      "how": "Can issue them to apps that need long sign-ins"
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 6749: The OAuth 2.0 Authorization Framework",
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OAuth 2.0 Refresh Tokens",
+      "url": "https://oauth.net/2/refresh-tokens/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

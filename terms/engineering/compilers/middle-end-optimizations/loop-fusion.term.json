@@ -1,0 +1,44 @@
+{
+  "term": "Loop fusion",
+  "aka": ["Loop jamming"],
+  "meaning": "Two neighboring repeats that walk through the same items are merged into one, so every item is visited once and both jobs are done on that visit.",
+  "definition": "Loop transformation merging adjacent loops over the same iteration range into one.",
+  "phrases": [
+    "my code goes through the same big list twice in a row",
+    "combine two passes over the same array into one",
+    "image program runs brighten and then contrast separately over all pixels",
+    "i run over the same million rows for the sum and again for the maximum",
+    "numpy makes a pass for each plus sign, numexpr does it all in one",
+    "two for loops with identical counters right below each other, can they be one",
+    "join adjacent loops same range",
+    "the postman takes letters and parcels on one walk, my program goes down the street twice"
+  ],
+  "examples": [
+    {
+      "work": "Halide",
+      "kind": "software",
+      "year": null,
+      "how": "Lets programmers merge the loops of image processing stages."
+    },
+    {
+      "work": "LLVM",
+      "kind": "software",
+      "year": null,
+      "how": "Contains a pass that merges neighboring loops."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LLVM's Analysis and Transform Passes",
+      "url": "https://llvm.org/docs/Passes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Loop fission and fusion (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Loop_fusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

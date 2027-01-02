@@ -1,0 +1,50 @@
+{
+  "term": "Reroll",
+  "aka": [],
+  "meaning": "After a bad throw of the dice, you are allowed to pick some or all of them up and throw again, hoping for a better result.",
+  "definition": "Rule allowing dice to be rolled again to replace a result, freely or at a cost.",
+  "phrases": [
+    "I threw badly and want a second chance with the same dice",
+    "how can my board game make unlucky throws less painful",
+    "Yahtzee lets you throw the dice you don't like again",
+    "that throw was awful, is there a rule that lets me take it back once",
+    "dungeons and dragons halflings may throw a one again",
+    "i gave up a token, picked up the die and had another go",
+    "throw dice again second try",
+    "in golf my uncle takes a mulligan, we want that for dice"
+  ],
+  "examples": [
+    {
+      "work": "King of Tokyo",
+      "kind": "game",
+      "year": 2011,
+      "how": "Players may throw any of their dice again, up to twice per turn"
+    },
+    {
+      "work": "Warhammer 40,000",
+      "kind": "game",
+      "year": 1987,
+      "how": "Special abilities let players throw failed dice again"
+    },
+    {
+      "work": "Yahtzee",
+      "kind": "game",
+      "year": 1956,
+      "how": "Up to two further throws per turn to improve a combination"
+    }
+  ],
+  "sources": [
+    {
+      "title": "System Reference Document 5.1",
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Magic: The Gathering Comprehensive Rules, hyperlinked",
+      "url": "https://yawgatog.com/resources/magic-rules/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Feature extraction",
+  "aka": [],
+  "meaning": "Boiling a raw recording, picture or text down to a short list of telling numbers, so that a program works with those instead of every sample or dot.",
+  "definition": "Derivation of a compact set of informative features from raw data such as images, audio or text.",
+  "phrases": [
+    "turn hours of video into a small table of numbers first",
+    "get loudness, pitch and tempo out of a song as numbers",
+    "photo app finds corners and edges before matching two pictures",
+    "vibration recordings take gigabytes, i need about ten telling numbers per minute",
+    "shazam boils a noisy recording down to a few loud peaks before looking it up",
+    "a picture goes in, a list of 512 numbers comes out, i compare the lists",
+    "raw sound or image to few numbers",
+    "like a police sketch: nose, eyes, scar, not the entire film of the man"
+  ],
+  "examples": [
+    {
+      "work": "librosa",
+      "kind": "software",
+      "year": null,
+      "how": "Computes tempo, pitch and timbre values from audio files."
+    },
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "Finds and describes key points in images."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Feature extraction",
+      "url": "https://scikit-learn.org/stable/modules/feature_extraction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/html/2512.04496v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

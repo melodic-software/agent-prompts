@@ -1,0 +1,44 @@
+{
+  "term": "Screen magnifier",
+  "aka": ["Screen magnification"],
+  "meaning": "Software that enlarges part of the display like a looking glass and follows the mouse or typing, for people who see poorly.",
+  "definition": "Assistive software that enlarges screen content, following the pointer, text cursor or focus.",
+  "phrases": [
+    "Make everything on my computer bigger around the mouse",
+    "My grandmother needs a looking glass for her laptop",
+    "The text in the game menu is too small for my eyes",
+    "i hold a glass lens in front of the monitor, any program for that",
+    "windows key and plus blows up a piece of the desktop that moves with my pointer",
+    "i see a quarter of the desktop, but huge, and it slides along with the arrow",
+    "zoom program for poor eyesight",
+    "i'm a stamp collector, i want my loupe on the laptop"
+  ],
+  "examples": [
+    {
+      "work": "Windows Magnifier",
+      "kind": "software",
+      "year": null,
+      "how": "Built into Windows; enlarges all or part of the display."
+    },
+    {
+      "work": "ZoomText",
+      "kind": "software",
+      "year": null,
+      "how": "Enlarges the display and can read text aloud."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tools and techniques",
+      "url": "https://www.w3.org/WAI/people-use-web/tools-techniques/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Screen magnifier",
+      "url": "https://en.wikipedia.org/wiki/Screen_magnifier",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

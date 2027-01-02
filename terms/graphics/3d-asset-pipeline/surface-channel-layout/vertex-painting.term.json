@@ -1,0 +1,44 @@
+{
+  "term": "Vertex painting",
+  "aka": ["vertex paint"],
+  "meaning": "I want to brush color or dirt straight onto the corner points of a model in the editor, for example to blend moss into stone, without painting an image.",
+  "definition": "Brushing values directly onto mesh vertices, as visible color or as masks for blending materials.",
+  "phrases": [
+    "brush moss onto a stone wall directly in the game editor",
+    "blend between two ground materials by brushing on the model",
+    "level artist adds puddles and dirt to copies of one wall",
+    "my brick wall repeats and i want to dab grime on by hand",
+    "unreal engine has a brush mode for putting snow on rocks",
+    "i drag a round brush over the floor model and wet spots appear",
+    "brush grime onto placed wall pieces",
+    "makeup brush for houses, a little dust here, a little rust there"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Has a mode for brushing color onto a model's points"
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Its mesh paint tools brush blends onto objects placed in a level"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vertex painting",
+      "url": "https://en.wikipedia.org/wiki/Vertex_painting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sébastien Lagarde: Water drop 2b, Dynamic rain and its effects",
+      "url": "https://seblagarde.wordpress.com/2013/01/03/water-drop-2b-dynamic-rain-and-its-effects/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

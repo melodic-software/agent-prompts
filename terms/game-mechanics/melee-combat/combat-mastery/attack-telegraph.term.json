@@ -1,0 +1,51 @@
+{
+  "term": "Attack telegraph",
+  "aka": ["Telegraph", "Telegraphing", "tell", "attack tell"],
+  "meaning": "A visible or audible sign just before an enemy strikes, such as a raised arm, a glint or a shout, so that you have time to react.",
+  "definition": "Readable cue, such as pose, flash or sound, warning of an incoming attack.",
+  "phrases": [
+    "how do I know when the enemy is about to swing",
+    "I want players to see a big hit coming in time to dodge",
+    "boxers in Punch-Out!! twitch or flash right before they punch",
+    "testers say the boss hits come out of nowhere and feel unfair",
+    "hornet in hollow knight yells something before she dashes at you",
+    "the monster's weapon flashes and half a second later it smacks me",
+    "enemy warning sign before hit",
+    "the bad guy always does a little thing first and then he bonks you"
+  ],
+  "examples": [
+    {
+      "work": "Elden Ring",
+      "kind": "game",
+      "year": 2022,
+      "how": "Bosses raise weapons in distinct poses before each strike."
+    },
+    {
+      "work": "Cuphead",
+      "kind": "game",
+      "year": 2017,
+      "how": "Bosses change pose or expression before each new attack."
+    },
+    {
+      "work": "Punch-Out!!",
+      "kind": "game",
+      "year": 1987,
+      "how": "Boxers twitch, flash or pose before they throw a punch."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dl.digra.org",
+      "url": "https://dl.digra.org/index.php/dl/article/download/2805/2789/2848",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Enemy Attacks and Telegraphing",
+      "url": "https://www.gamedeveloper.com/design/enemy-attacks-and-telegraphing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

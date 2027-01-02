@@ -1,0 +1,38 @@
+{
+  "term": "Bubble context",
+  "aka": [],
+  "meaning": "A small team starts a clean new design inside an old messy system; a translator shields it while it still uses the old system's data directly.",
+  "definition": "Small bounded context for new development that reaches legacy data through an anti-corruption layer.",
+  "phrases": [
+    "Our old system is a mess, but we cannot rewrite it all",
+    "I want a small clean area for new features within legacy code",
+    "Small team must add complicated rules to an old insurance system",
+    "i am not allowed to touch the old program, but my new piece should be tidy",
+    "eric evans paper on legacy, the cheap first strategy that still borrows the old database",
+    "we build a tidy corner, and whenever it needs something it asks the old system",
+    "small clean model, still legacy data",
+    "a clean tent in a dusty barn that still runs on the barn's electricity"
+  ],
+  "examples": [
+    {
+      "work": "Getting Started with DDD When Surrounded by Legacy Systems",
+      "kind": "paper",
+      "year": 2013,
+      "how": "Presents it as the first step for a small team."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Getting Started with DDD When Surrounded by Legacy Systems (Eric Evans)",
+      "url": "https://www.domainlanguage.com/wp-content/uploads/2016/04/GettingStartedWithDDDWhenSurroundedByLegacySystemsV1.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bounded Context (Martin Fowler)",
+      "url": "https://martinfowler.com/bliki/BoundedContext.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

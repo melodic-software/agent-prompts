@@ -1,0 +1,38 @@
+{
+  "term": "Speculation Rules API",
+  "aka": ["Speculation rules"],
+  "meaning": "A list in the page telling the browser which links a visitor will likely open next, so it can fetch or fully build those pages beforehand.",
+  "definition": "Browser API declaring, as JSON rules, which likely next pages to prefetch or prerender.",
+  "phrases": [
+    "make the next page open instantly when someone clicks",
+    "tell the browser which links to get ready in advance",
+    "shop visitors wait every time they open a product from the list",
+    "want product pages ready before people tap them, without a javascript library",
+    "how does google search have the first result loaded before i tap it",
+    "i paste a json block in my html with the links that should be loaded beforehand",
+    "json in script tag, prefetch pages",
+    "give the hotel porter a list of likely rooms so he can heat them already"
+  ],
+  "examples": [
+    {
+      "work": "WordPress",
+      "kind": "software",
+      "year": null,
+      "how": "Prepares linked pages in advance in browsers that support it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prerender pages in Chrome - Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/web-platform/prerender-pages",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Speculation Rules API - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Speculation_Rules_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

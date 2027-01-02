@@ -1,0 +1,50 @@
+{
+  "term": "Deprecation warning",
+  "aka": ["deprecation notice"],
+  "meaning": "You run a program and it still does its job, but it prints a message that an option or function you used is outdated and will disappear.",
+  "definition": "Diagnostic message emitted when code or users invoke a deprecated feature.",
+  "phrases": [
+    "yellow message in the terminal says this option will be removed soon",
+    "print a notice when someone uses the old command option",
+    "installing a package with npm shows messages about outdated packages",
+    "my script fills the screen with notices about old options, can i hide them",
+    "python tells me a function will be gone in version 3.14, but the result is still right",
+    "it prints in yellow that what i typed is old-fashioned, then carries on normally",
+    "program message option soon removed",
+    "my computer grumbles that i talk to it in the old way, but it still obeys"
+  ],
+  "examples": [
+    {
+      "work": "npm",
+      "kind": "software",
+      "year": null,
+      "how": "Warns when an installed package has been marked as outdated by its author."
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "Has a warning category of its own for outdated features."
+    },
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "Warns in the browser console about outdated functions during development."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Warning: Helpful Warnings Ahead - Kubernetes Blog",
+      "url": "https://kubernetes.io/blog/2020/09/03/warnings/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "warnings: Warning control - Python documentation",
+      "url": "https://docs.python.org/3/library/warnings.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

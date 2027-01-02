@@ -1,0 +1,44 @@
+{
+  "term": "Helmholtz reciprocity",
+  "aka": ["BRDF reciprocity", "reciprocity"],
+  "meaning": "If you swap the places of the lamp and the eye, the surface sends the same share of light along the path in reverse.",
+  "definition": "Optics principle: swapping incident and outgoing directions leaves a BRDF's value unchanged.",
+  "phrases": [
+    "does light reflect the same if lamp and camera trade places",
+    "why can a renderer follow light backward from the camera",
+    "if I see you in the mirror, can you see me",
+    "may i trace from the eye to the lamp and still get the right brightness",
+    "truck sticker, if you can't see my mirrors i can't see you, is that physics",
+    "i switched torch and camera around and the spot was just as bright",
+    "reverse the ray, equal result",
+    "a good sending path in radio is a good receiving path, same for light"
+  ],
+  "examples": [
+    {
+      "work": "Physically Based Rendering: From Theory to Implementation",
+      "kind": "book",
+      "year": 2004,
+      "how": "The textbook names it as a property of physically based reflection."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Helmholtz reciprocity (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Helmholtz_reciprocity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Revisiting Physically Based Shading at Imageworks (slides)",
+      "url": "https://blog.selfshadow.com/publications/s2017-shading-course/imageworks/s2017_pbs_imageworks_slides_v2.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Probability Theory for Physically Based Rendering: Part 2",
+      "url": "https://jacco.ompf2.com/2019/12/13/probability-theory-for-physically-based-rendering-part-2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

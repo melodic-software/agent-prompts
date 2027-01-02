@@ -1,0 +1,50 @@
+{
+  "term": "Retopology",
+  "aka": ["Retopo"],
+  "meaning": "Drawing a new, clean and much lighter wire grid over a messy, very detailed 3D sculpture, so it keeps its shape but can move and run smoothly.",
+  "definition": "Rebuilding a model's surface as a cleaner, lighter mesh whose edge flow follows its form and deformation.",
+  "phrases": [
+    "my sculpted monster has millions of faces and cannot be animated",
+    "turn a messy 3D scan into a clean model for a game",
+    "the AI gave me a 3D model with a chaotic wire grid",
+    "my sculpt is finished but far too messy to move, do i redo the surface",
+    "maya tool for clicking new squares over my old sculpt",
+    "i lay fresh squares over the lumpy head, one after another",
+    "new clean grid over sculpt",
+    "neat new cover on a lumpy old armchair, but for a 3d creature"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "New faces can snap onto a detailed model while they are drawn."
+    },
+    {
+      "work": "TopoGun",
+      "kind": "software",
+      "year": null,
+      "how": "A program made for drawing clean meshes over detailed models."
+    },
+    {
+      "work": "ZBrush",
+      "kind": "software",
+      "year": null,
+      "how": "Can rebuild a sculpt automatically with cleaner, fewer faces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blender Manual: Retopology",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/retopology.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Retopology",
+      "url": "https://en.wikipedia.org/wiki/Retopology",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

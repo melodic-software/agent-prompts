@@ -1,0 +1,38 @@
+{
+  "term": "Four golden signals",
+  "aka": ["golden signals"],
+  "meaning": "If I can watch only a few numbers of an online service: how slow it is, how much demand it gets, how often it fails and how full it is.",
+  "definition": "Google SRE monitoring set for user-facing systems: latency, traffic, errors and saturation.",
+  "phrases": [
+    "which few numbers should I watch first for my web service",
+    "our status screen has a hundred charts and nobody knows which ones matter",
+    "starting on-call for a website, what are the basic things to measure",
+    "what are the minimum charts before we go live, including how close we are to full",
+    "google's site reliability book has a short list of things to always watch",
+    "my first dashboard has a row for slow, one for busy, one for broken, one for full",
+    "latency traffic errors saturation",
+    "nurse checks pulse, temperature, breathing and pressure, what is the same for a website"
+  ],
+  "examples": [
+    {
+      "work": "Site Reliability Engineering",
+      "kind": "book",
+      "year": 2016,
+      "how": "Google's book names the four in its chapter on monitoring."
+    }
+  ],
+  "sources": [
+    {
+      "title": "grafana.com",
+      "url": "https://grafana.com/blog/the-red-method-how-to-instrument-your-services/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monitoring Distributed Systems - Google SRE Book",
+      "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

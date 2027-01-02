@@ -1,0 +1,44 @@
+{
+  "term": "Strength reduction",
+  "aka": [],
+  "meaning": "An expensive calculation is swapped for a cheaper one with the same result, such as adding 8 each time around instead of multiplying.",
+  "definition": "Optimization replacing costly operations with equivalent cheaper ones, such as induction-variable multiplications with additions.",
+  "phrases": [
+    "build turned my multiplication by eight into a bit shift",
+    "replace multiplying by the counter with simply adding each round",
+    "avoid slow division in a loop without changing the result",
+    "working out row times width for every pixel is slow, can it become a running total",
+    "old dos graphics trick (y<<8)+(y<<6) instead of times 320, done by the compiler for me",
+    "i wrote divide by ten but the assembly has a weird huge number and a shift",
+    "replace multiply with add or shift",
+    "i do the seven times table by just adding seven again, can a computer be that lazy"
+  ],
+  "examples": [
+    {
+      "work": "Compilers: Principles, Techniques, and Tools",
+      "kind": "book",
+      "year": 1986,
+      "how": "Explains it with variables that change steadily in a loop."
+    },
+    {
+      "work": "LLVM",
+      "kind": "software",
+      "year": null,
+      "how": "Has a loop strength reduction pass for address calculations."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Options That Control Optimization (GCC)",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Strength reduction",
+      "url": "https://en.wikipedia.org/wiki/Strength_reduction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

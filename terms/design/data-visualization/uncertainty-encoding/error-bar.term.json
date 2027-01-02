@@ -1,0 +1,38 @@
+{
+  "term": "Error bar",
+  "aka": [],
+  "meaning": "A thin line with short end caps, sticking out above and below a point or column, that shows how far off the value might be.",
+  "definition": "Line through a plotted value showing its uncertainty or variability, such as a confidence interval.",
+  "phrases": [
+    "small I-shaped lines on top of the columns in a science graph",
+    "show that my measured average could be a bit higher or lower",
+    "whiskers on graphs in a biology paper, what do they mean",
+    "how do i mark on each column that the measured value is not that sure",
+    "excel adds little T shapes to my columns when i pick standard deviation",
+    "there is a thin stick with a little hat on each column",
+    "plus minus sticks on columns",
+    "my plants grew 20 centimeters, give or take 3, how do i draw that"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Excel",
+      "kind": "software",
+      "year": null,
+      "how": "Can add them to the values of a chart."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Error bar - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Error_bar",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visualizing uncertainty, Fundamentals of Data Visualization",
+      "url": "https://clauswilke.com/dataviz/visualizing-uncertainty.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

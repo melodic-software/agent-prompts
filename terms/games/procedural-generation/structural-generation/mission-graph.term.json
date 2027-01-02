@@ -1,0 +1,38 @@
+{
+  "term": "Mission graph",
+  "aka": ["Mission structure"],
+  "meaning": "A diagram of what the player must do and in which order, such as get the key, open the door, beat the boss, without saying where anything is.",
+  "definition": "Graph of a level's tasks and their dependencies, independent of spatial layout.",
+  "phrases": [
+    "plan the order of tasks in a dungeon before drawing the map",
+    "diagram with keys, locks and boss as dots joined by arrows",
+    "separate what the player has to do from where the rooms are",
+    "i know what the hero has to do but not yet which rooms there are",
+    "mark brown's boss keys videos with those zelda lock and key diagrams",
+    "circles say find lamp, light cave, fight spider, with arrows between",
+    "task order diagram keys locks boss",
+    "the recipe steps of the adventure, without a floor plan"
+  ],
+  "examples": [
+    {
+      "work": "Adventures in Level Design",
+      "kind": "paper",
+      "year": 2010,
+      "how": "Joris Dormans generates missions as graphs, then builds spaces for them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Procedural Content Generation in Games, Chapter 5: Grammars and L-systems",
+      "url": "https://pcgbook.com/wp-content/uploads/chapter05.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lock and Key Dungeons",
+      "url": "https://www.boristhebrave.com/2021/02/27/lock-and-key-dungeons/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

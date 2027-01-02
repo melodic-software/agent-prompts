@@ -1,0 +1,44 @@
+{
+  "term": "Deep link",
+  "aka": ["Deep linking"],
+  "meaning": "Tapping a link in a message opens exactly the right product or video inside a site or app, instead of dropping you at its start page.",
+  "definition": "Link to specific content within a website or app, bypassing its home page or start screen.",
+  "phrases": [
+    "link should open the exact item, not the home screen",
+    "send customers from an email straight to one screen in our app",
+    "tapped a shared song and the music app opened right at it",
+    "friends tap the product i shared and end up on the app's home screen",
+    "a tiktok somebody sends me opens at exactly that video in the app",
+    "i click in the newsletter and land right on the shoe, not the front page",
+    "link opens specific screen inside app",
+    "the taxi should stop at my flat door, not somewhere in the city, same for links"
+  ],
+  "examples": [
+    {
+      "work": "Spotify",
+      "kind": "software",
+      "year": null,
+      "how": "A shared song link can open that song in the app."
+    },
+    {
+      "work": "YouTube",
+      "kind": "website",
+      "year": null,
+      "how": "A shared link can start a video at a chosen moment."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deep Linking in the World Wide Web, W3C Technical Architecture Group",
+      "url": "https://www.w3.org/2001/tag/doc/deeplinking.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep linking, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Deep_linking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "QuickCheck",
+  "aka": [],
+  "meaning": "The original Haskell tool that tests functions by feeding them random inputs and checking rules you state, later copied in many other programming languages.",
+  "definition": "Haskell library for property-based testing, which inspired ports in many other languages.",
+  "phrases": [
+    "which Haskell library started testing with random inputs and stated rules",
+    "I want the classic tool that checks my Haskell functions with random data",
+    "the tool by Koen Claessen and John Hughes from a functional programming course",
+    "i'm learning haskell and want something that tries my reverse function on made-up lists",
+    "hypothesis for python was inspired by an older haskell one, what was it",
+    "i typed a rule in ghci and it said ok, passed 100 tests",
+    "haskell random test library, the original",
+    "haskell thing with a name like speedy test, tries your laws by itself"
+  ],
+  "examples": [
+    {
+      "work": "QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs",
+      "kind": "paper",
+      "year": 2000,
+      "how": "Claessen and Hughes present the library and its design."
+    }
+  ],
+  "sources": [
+    {
+      "title": "QuickCheck - Hackage",
+      "url": "https://hackage.haskell.org/package/QuickCheck",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "QuickCheck - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/QuickCheck",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

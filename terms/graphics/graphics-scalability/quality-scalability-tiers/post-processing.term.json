@@ -1,0 +1,50 @@
+{
+  "term": "Post-processing",
+  "aka": ["post effects"],
+  "meaning": "Changes made to the whole finished picture of a 3D scene just before it is shown, such as glow, color mood, grain or blur.",
+  "definition": "Rendering stage that applies image-space effects to the rendered frame before display.",
+  "phrases": [
+    "add glow, grain and color mood over the whole game image",
+    "which settings turn off blur, glow and grain in a game",
+    "change the look of the screen after the scene is drawn",
+    "my 3d scene looks plain and computer-like, i want a film mood over everything",
+    "reshade presets that make an old game look like cinema",
+    "the scene is done, then comes one last layer with glow and dark corners",
+    "final screen filters glow grain blur",
+    "the sauce a cook pours on at the end, for a game picture"
+  ],
+  "examples": [
+    {
+      "work": "Return of the Obra Dinn",
+      "kind": "game",
+      "year": 2018,
+      "how": "Turns its 3D scenes into dotted two-color images."
+    },
+    {
+      "work": "Limbo",
+      "kind": "game",
+      "year": 2010,
+      "how": "Grain, blur and dark edges give it an old-film mood."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Custom post-processing, Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/custom_postprocessing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "catlikecoding.com",
+      "url": "https://catlikecoding.com/unity/tutorials/custom-srp/post-processing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Bloom",
+      "url": "https://learnopengl.com/Advanced-Lighting/Bloom",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

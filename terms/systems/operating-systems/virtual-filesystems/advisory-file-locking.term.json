@@ -1,0 +1,50 @@
+{
+  "term": "Advisory file locking",
+  "aka": ["Advisory locking", "Advisory lock"],
+  "meaning": "A do-not-disturb sign on a file that works only if every program chooses to check it; a program that ignores the sign can still read or write.",
+  "definition": "File locking that the kernel records but does not enforce on processes that never request the lock.",
+  "phrases": [
+    "another program wrote to my file although I had reserved it",
+    "have my own programs politely take turns on one shared file",
+    "two scheduled jobs must not run together, and both agree to check first",
+    "i locked the file on linux and my editor still saved over it",
+    "apt says it can't get the lock because another process holds it, how does that work",
+    "i ask whether the file is taken, and if nobody says so, i go ahead",
+    "file lock only cooperating programs respect",
+    "like a towel on the pool chair, works only if the other guests respect it"
+  ],
+  "examples": [
+    {
+      "work": "POSIX",
+      "kind": "standard",
+      "year": 1988,
+      "how": "Defines record locks that bind only programs that ask for them"
+    },
+    {
+      "work": "SQLite",
+      "kind": "software",
+      "year": null,
+      "how": "Uses such locks on Unix to coordinate processes sharing one database file"
+    },
+    {
+      "work": "util-linux",
+      "kind": "software",
+      "year": null,
+      "how": "Its flock command lets shell scripts take a lock before running"
+    }
+  ],
+  "sources": [
+    {
+      "title": "flock(2)",
+      "url": "https://man7.org/linux/man-pages/man2/flock.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "File locking - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/File_locking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Network interference",
+  "aka": ["interference"],
+  "meaning": "People in a test influence each other, for example by chatting or sharing the same drivers, so those without the new feature are affected too, and the comparison is off.",
+  "definition": "Violation of the no-interference assumption: a unit's outcome depends on the variants assigned to connected units.",
+  "phrases": [
+    "users without the new feature act differently because friends have it",
+    "how to test a chat feature when friends talk across groups",
+    "ride-hailing test where both halves compete for the same drivers",
+    "half our users got free calls, but they call the other half too",
+    "facebook can't test a messaging change on just me, my friends notice it too",
+    "i don't have the new stickers, but my buddy sends them and i chat more",
+    "test users affecting each other",
+    "one class gets the answers, then they all share at lunch, how to grade that"
+  ],
+  "examples": [
+    {
+      "work": "Trustworthy Online Controlled Experiments",
+      "kind": "book",
+      "year": 2020,
+      "how": "Has a chapter on leakage and interference between variants."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Design and analysis of experiments in networks: Reducing bias from interference",
+      "url": "https://arxiv.org/abs/1404.7530",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spillover (experiment)",
+      "url": "https://en.wikipedia.org/wiki/Spillover_(experiment)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

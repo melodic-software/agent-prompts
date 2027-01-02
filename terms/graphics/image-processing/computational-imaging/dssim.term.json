@@ -1,0 +1,38 @@
+{
+  "term": "DSSIM",
+  "aka": ["Structural dissimilarity"],
+  "meaning": "A number for how different two versions of a picture look in their patterns: zero means identical, and it grows as the copy gets worse.",
+  "definition": "Image dissimilarity measure derived from SSIM, where zero means identical images.",
+  "phrases": [
+    "score how much worse my compressed image looks, where zero is perfect",
+    "compare two image files by visible structure, not pixel by pixel",
+    "the similarity score is upside down, I want a distance instead",
+    "my build should fail when a screenshot drifts too far from the reference, zero being no change",
+    "command line tool by the pngquant author that says how far a copy is off",
+    "i get 0 for the same picture and 0.02 for the squeezed one",
+    "image difference score zero identical",
+    "golf scoring for photo copies, lower is better and it looks at shapes, not dots"
+  ],
+  "examples": [
+    {
+      "work": "dssim",
+      "kind": "software",
+      "year": null,
+      "how": "Kornel Lesiński's command-line tool compares images and prints the distance."
+    }
+  ],
+  "sources": [
+    {
+      "title": "WaterSplatting: Fast Underwater 3D Scene Reconstruction Using Gaussian Splatting",
+      "url": "https://arxiv.org/pdf/2408.08206",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Structural_similarity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

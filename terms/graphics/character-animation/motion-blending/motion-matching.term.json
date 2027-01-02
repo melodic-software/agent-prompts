@@ -1,0 +1,44 @@
+{
+  "term": "Motion matching",
+  "aka": [],
+  "meaning": "Many times a second, the game searches a large library of recorded movement for the moment that best fits the character's pose and where the player wants to go.",
+  "definition": "Animation technique that repeatedly searches a motion database for the frame best matching pose and trajectory.",
+  "phrases": [
+    "game picks the best bit of recorded movement many times a second",
+    "lifelike running and turning without drawing hundreds of arrows between moves",
+    "how do people in The Last of Us Part II move so fluidly",
+    "my web of transitions is out of hand, let the game pick the next snippet",
+    "for honor's knights turn and step as if the right recording was always at hand",
+    "i jerk the stick around and he finds a fitting step from hours of footage",
+    "search recordings for best next step",
+    "like a dj who always finds the record that fits the beat, but for legs"
+  ],
+  "examples": [
+    {
+      "work": "The Last of Us Part II",
+      "kind": "game",
+      "year": 2020,
+      "how": "Used for the fluid movement of characters on foot."
+    },
+    {
+      "work": "For Honor",
+      "kind": "game",
+      "year": 2017,
+      "how": "Its developers made this technique widely known in games."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/html/2407.18946",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learned Motion Matching",
+      "url": "https://theorangeduck.com/page/learned-motion-matching",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

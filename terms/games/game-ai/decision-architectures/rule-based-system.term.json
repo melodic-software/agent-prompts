@@ -1,0 +1,44 @@
+{
+  "term": "Rule-based system",
+  "aka": ["rule-based AI", "production system"],
+  "meaning": "The computer character decides by a written list of if-this-then-that statements: whichever condition is true right now triggers its action.",
+  "definition": "Program that matches facts against if-then rules and executes actions of matching rules.",
+  "phrases": [
+    "make an enemy decide with a simple list of if-then statements",
+    "computer opponent's scripts are full of conditions and actions, what is that",
+    "want computer decisions I can read, edit and explain line by line",
+    "i want to tweak my opponent by editing plain lines, no black box",
+    "age of empires 2 lets fans write the computer player as plain text conditions",
+    "if hungry then eat, if wolf then run, a whole page of that",
+    "long list of if then lines",
+    "the babysitter gets a note, if he cries do this, can a robot have one"
+  ],
+  "examples": [
+    {
+      "work": "Final Fantasy XII",
+      "kind": "game",
+      "year": 2006,
+      "how": "Players order condition-and-action rules for each party member."
+    },
+    {
+      "work": "Age of Empires II: The Age of Kings",
+      "kind": "game",
+      "year": 1999,
+      "how": "Computer opponents run on scripts made of condition-and-action rules."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cognitive Architectures for Language Agents",
+      "url": "https://arxiv.org/html/2309.02427",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rule-based system (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rule-based_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

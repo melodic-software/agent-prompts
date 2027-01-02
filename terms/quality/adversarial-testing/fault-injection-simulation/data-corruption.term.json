@@ -1,0 +1,31 @@
+{
+  "term": "Data corruption",
+  "aka": [],
+  "meaning": "A file or message has been damaged while it was saved, copied or sent: it will not open, or it contains garbage.",
+  "definition": "Unintended alteration of data during writing, reading, storage, transmission or processing.",
+  "phrases": [
+    "document opens with strange characters and garbage",
+    "video stutters with colored blocks after copying it from a USB stick",
+    "game says my save file is damaged and cannot be loaded",
+    "pulled the usb stick out too early and now my thesis won't open",
+    "missingno in pokemon red, after that my hall of fame was scrambled",
+    "it says the archive is broken and cannot be unpacked",
+    "damaged file unreadable after copying",
+    "half of my letter is little squares and question marks, did the computer get sick"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data corruption",
+      "url": "https://en.wikipedia.org/wiki/Data_corruption",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Site Reliability Engineering: Data Integrity",
+      "url": "https://sre.google/sre-book/data-integrity/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

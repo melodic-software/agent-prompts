@@ -1,0 +1,38 @@
+{
+  "term": "Inferred member",
+  "aka": ["Inferred dimension member", "Placeholder dimension row"],
+  "meaning": "A sale arrives for a customer we do not know yet. I want to create a nearly empty customer row now and fill in the details when they arrive.",
+  "definition": "Placeholder dimension row created for a member referenced by facts before its attributes arrive.",
+  "phrases": [
+    "sale refers to a product that is not in our product list yet",
+    "load the order now and add the customer's details later",
+    "report shows an unknown customer whose name appears a day later",
+    "loading stops because the product is missing, can we put in a stand-in",
+    "whatsapp shows only a phone number until i save the name, same for customers",
+    "it says customer 991, name unknown, and the next day the name is there",
+    "dummy customer row, completed later",
+    "put a tag saying guest on the chair until we know who is coming"
+  ],
+  "examples": [
+    {
+      "work": "SQL Server Integration Services",
+      "kind": "software",
+      "year": null,
+      "how": "Its wizard for changing dimensions supports such placeholder rows."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slowly Changing Dimension Transformation – Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/sql/integration-services/data-flow/transformations/slowly-changing-dimension-transformation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Late Arriving Dimensions - Kimball Group",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/late-arriving-dimension/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Numbering system",
+  "aka": ["numeral system"],
+  "meaning": "The signs for zero to nine look different in another language, although they stand for the same amounts: ٣ or ३ instead of 3.",
+  "definition": "Set of digits and rules for writing numbers, such as Latin, Arabic-Indic or Devanagari.",
+  "phrases": [
+    "the digits on this Arabic page look nothing like ours",
+    "let users choose Hindi digits instead of 0 to 9",
+    "clock face in Egypt with unfamiliar signs for the hours",
+    "our egyptian users want prices with their own signs for one, two, three",
+    "banknotes from nepal have number signs i cannot read",
+    "keypad on a borrowed phone from iran has curly shapes instead of 1 2 3",
+    "number shapes in other alphabets",
+    "do children in india draw a four differently than we do"
+  ],
+  "examples": [
+    {
+      "work": "Apple Watch",
+      "kind": "device",
+      "year": null,
+      "how": "Some watch faces offer hour numerals of other scripts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "UTS #35 Part 3: Numbers",
+      "url": "https://www.unicode.org/reports/tr35/tr35-numbers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intl.Locale.prototype.numberingSystem (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Locale/numberingSystem",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Numeral_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

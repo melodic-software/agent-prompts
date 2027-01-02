@@ -1,0 +1,44 @@
+{
+  "term": "Global secondary index",
+  "aka": ["term-partitioned index", "global index", "GSI"],
+  "meaning": "Data is spread over many machines by customer, but you also search by color; so a separate lookup list for colors, itself spread over machines, covers all the data.",
+  "definition": "Secondary index covering all partitions of a table and partitioned independently, by its own key.",
+  "phrases": [
+    "search by email when records are spread over machines by customer number",
+    "avoid asking every machine when searching by another field",
+    "finding a game's top scores when data is divided by player",
+    "shop is split by seller, yet buyers look for a brand, one machine should know where",
+    "dynamodb lets you add one later with a different partition key",
+    "after saving, the new color takes a moment to show up in the other lookup",
+    "lookup by other field, across shards",
+    "central catalog for all library branches, itself split, authors a to f kept in one branch"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Compares it with indexes that each partition keeps for itself."
+    },
+    {
+      "work": "Amazon DynamoDB",
+      "kind": "software",
+      "year": null,
+      "how": "Lets a table be queried by a different key through such indexes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Using global secondary indexes in DynamoDB",
+      "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Partitioning in Azure Cosmos DB",
+      "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/partitioning-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "304 Not Modified",
+  "aka": ["HTTP 304"],
+  "meaning": "My browser asks the site whether its saved copy of a picture is still good, and gets a tiny answer: nothing is different, keep using yours.",
+  "definition": "HTTP status code answering a conditional request: the stored response remains current, so no content follows.",
+  "phrases": [
+    "server answers with an empty response and the browser shows its old copy",
+    "avoid downloading the same file again when nothing in it is different",
+    "strange number beside images in the browser's network panel after a reload",
+    "server should reply nothing new instead of sending the same logo over and over",
+    "apache log has a three hundred something code and just a dash for the size",
+    "pressed f5 and all pictures come back with a size of almost zero",
+    "http status nothing changed, no body",
+    "mailman rings and only says no news today, keep yesterday's paper"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9110: HTTP Semantics",
+      "kind": "standard",
+      "year": 2022,
+      "how": "Defines the code and when a server may send it."
+    },
+    {
+      "work": "Chrome DevTools",
+      "kind": "software",
+      "year": null,
+      "how": "The network panel lists the status code of each request."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9110: HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "304 Not Modified - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/304",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

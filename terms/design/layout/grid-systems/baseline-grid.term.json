@@ -1,0 +1,50 @@
+{
+  "term": "Baseline grid",
+  "aka": [],
+  "meaning": "Lines of text in neighboring columns sit at exactly the same height, as if written on the same ruled paper, even after headings and pictures.",
+  "definition": "Grid of evenly spaced horizontal lines to which text baselines align.",
+  "phrases": [
+    "Text lines in two columns next to each other do not match up",
+    "I want all text to sit on invisible ruled lines",
+    "Magazine pages where every line matches the one across the page",
+    "left and right text drift apart after the first subheading",
+    "indesign setting that snaps my text to faint blue rows",
+    "i hold the sheet against the light and the rows on front and back match",
+    "rows of text align across columns",
+    "lined exercise paper like in first grade, but for a whole magazine"
+  ],
+  "examples": [
+    {
+      "work": "Grid Systems in Graphic Design",
+      "kind": "book",
+      "year": 1981,
+      "how": "Explains grids whose fields match the lines of text."
+    },
+    {
+      "work": "Adobe InDesign",
+      "kind": "software",
+      "year": null,
+      "how": "Text can lock to evenly spaced lines across the document."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Grid Systems, Interaction Design Foundation",
+      "url": "https://www.interaction-design.org/literature/topics/grid-systems",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Setting Type on the Web to a Baseline Grid (A List Apart)",
+      "url": "https://alistapart.com/article/settingtypeontheweb/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Space, grids, and layouts (Figma Design Systems)",
+      "url": "https://www.designsystems.com/space-grids-and-layouts/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

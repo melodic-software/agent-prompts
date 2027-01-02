@@ -1,0 +1,50 @@
+{
+  "term": "Lexical analysis",
+  "aka": ["Lexing", "Tokenization", "Scanning"],
+  "meaning": "Before code is understood, its raw stream of characters is cut into small labeled pieces: names, numbers, symbols and words with fixed meaning, with spaces and comments usually dropped.",
+  "definition": "Compiler front-end phase grouping source characters into tokens.",
+  "phrases": [
+    "compiler complains about a stray character or an unclosed quote",
+    "split a line of code into words, numbers and symbols",
+    "writing my own small language, first step after reading the file",
+    "i'm writing a calculator and need to get 12, + and 3 out of the typed text",
+    "flex takes a list of patterns and does this step for you",
+    "my code is just letters in a long line, something has to find the words first",
+    "chop source text into tagged words",
+    "babies first have to hear where one word stops and the next begins, computers too"
+  ],
+  "examples": [
+    {
+      "work": "Crafting Interpreters",
+      "kind": "book",
+      "year": 2021,
+      "how": "Builds a scanner as the first part of a small language."
+    },
+    {
+      "work": "Compilers: Principles, Techniques, and Tools",
+      "kind": "book",
+      "year": 1986,
+      "how": "Devotes an early chapter to the topic."
+    },
+    {
+      "work": "Flex",
+      "kind": "software",
+      "year": null,
+      "how": "Generates programs that split text into tokens from written patterns."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Python Language Reference: Lexical analysis",
+      "url": "https://docs.python.org/3/reference/lexical_analysis.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lexical analysis (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lexical_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Confidence interval",
+  "aka": ["CI"],
+  "meaning": "The thin whiskers around a number in a chart, or the \"from 3 to 7 percent\" beside it, which show how far off the estimate could plausibly be.",
+  "definition": "Interval estimate from a procedure that covers the true value in a stated share of repeated samples.",
+  "phrases": [
+    "What do the little lines on top of the bars mean?",
+    "Our lift is 5%, but how much could that be off?",
+    "Give me a range instead of a single number for the result",
+    "my boss treats 12 percent as exact, but it could be 9 or 15",
+    "election polls that say 48 percent, give or take three",
+    "there is a dot with a thin line sticking out on both sides",
+    "number with plausible low and high",
+    "carpenters say two meters, give or take a finger, what's that for survey results"
+  ],
+  "examples": [
+    {
+      "work": "Outline of a Theory of Statistical Estimation",
+      "kind": "paper",
+      "year": 1937,
+      "how": "Jerzy Neyman's paper that set out the theory of these intervals"
+    },
+    {
+      "work": "ggplot2",
+      "kind": "software",
+      "year": null,
+      "how": "Draws a shaded confidence band around a smoothed trend line"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Confidence Limits for the Mean - NIST/SEMATECH e-Handbook of Statistical Methods",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Confidence interval - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

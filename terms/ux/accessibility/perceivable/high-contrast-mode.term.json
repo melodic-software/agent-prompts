@@ -1,0 +1,38 @@
+{
+  "term": "High contrast mode",
+  "aka": ["Windows High Contrast Mode", "WHCM"],
+  "meaning": "A computer setting that turns everything into a few strongly different colors, such as white and yellow on black, so that people with weak sight can read.",
+  "definition": "Operating system setting, notably in Windows, applying a small high-contrast color palette across applications.",
+  "phrases": [
+    "my whole Windows screen turned black with yellow and white text",
+    "make everything on the computer easier to read with weak eyes",
+    "setting at the library computer that changes all programs to stark colors",
+    "my dad's eyes got worse and he needs windows to be black with bright letters",
+    "i hit alt shift print screen in windows and all my programs went dark and garish",
+    "everything on the pc is suddenly pitch black with neon letters, how do i undo it",
+    "pc setting stark black neon lettering",
+    "my grandson pressed something and now the computer looks like a bumblebee"
+  ],
+  "examples": [
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "A system setting replaces interface colors with a small, stark palette."
+    }
+  ],
+  "sources": [
+    {
+      "title": "High Contrast Mode",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/w8cookbook/high-contrast-mode",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "forced-colors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/forced-colors",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

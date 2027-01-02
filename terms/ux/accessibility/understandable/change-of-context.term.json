@@ -1,0 +1,44 @@
+{
+  "term": "Change of context",
+  "aka": ["context change"],
+  "meaning": "You only click into a field or pick an option, and suddenly a new window opens, the page switches or you land somewhere else.",
+  "definition": "Major change, such as new window, moved focus or replaced content, that can disorient unaware users.",
+  "phrases": [
+    "choosing a country in the list suddenly loads another page",
+    "stop the form from jumping ahead when I only select something",
+    "online form opened a new window when I clicked into a box",
+    "our form opens another page as soon as a box is full, blind users get lost",
+    "airline site whisked me off when i had only picked a day",
+    "i only pressed tab and suddenly i was on a different page",
+    "unexpected new window when selecting",
+    "waiter brings the bill when i only touch the menu, but it's a website"
+  ],
+  "examples": [
+    {
+      "work": "WCAG 2.0",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Forbids triggering it merely by focus, or by input without warning."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 3.2.1: On Focus",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/on-focus.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Xbox Accessibility Guideline 106: Screen narration",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/106",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accessible notifications with ARIA live regions",
+      "url": "https://www.sarasoueidan.com/blog/accessible-notifications-with-aria-live-regions-part-1/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

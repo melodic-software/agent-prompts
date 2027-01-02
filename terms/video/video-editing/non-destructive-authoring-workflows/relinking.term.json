@@ -1,0 +1,44 @@
+{
+  "term": "Relinking",
+  "aka": ["relink", "media relinking"],
+  "meaning": "The editing program shows red \"missing file\" pictures because the footage was moved. You tell it where the files are now, and the clips come back.",
+  "definition": "Reconnecting project clips to media files that were moved, renamed or replaced.",
+  "phrases": [
+    "moved my footage folder and now every clip is red",
+    "tell the project where my video files are now",
+    "opened the project on another computer and all footage is missing",
+    "renamed my hard drive and now the edit can't find anything",
+    "premiere opens a window asking where is the file",
+    "it all says media offline, did i lose my film",
+    "reconnect project to moved clips",
+    "like telling the post office my new address, but for the videos in my project"
+  ],
+  "examples": [
+    {
+      "work": "Avid Media Composer",
+      "kind": "software",
+      "year": null,
+      "how": "Connects clips to matching media again after a move."
+    },
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "Lets you point selected clips to a new folder."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Choose the Right Codec for Every Project",
+      "url": "https://blog.frame.io/2017/02/15/choose-the-right-codec/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

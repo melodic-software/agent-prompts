@@ -1,0 +1,44 @@
+{
+  "term": "prefers-contrast",
+  "aka": ["contrast preference"],
+  "meaning": "A website checks whether I told my computer that I want text and edges to stand out more, or less, and adapts its colors.",
+  "definition": "CSS media feature detecting whether the user has requested more or less contrast.",
+  "phrases": [
+    "Let my site detect visitors who asked their system for stronger text colors",
+    "Borders and text are too faint although I changed my system setting",
+    "Style rule for people who want bolder separation between text and background",
+    "i want thicker outlines only for visitors who switched that on in their mac",
+    "the iphone has a switch for darker letters and lines, how does my css find out",
+    "i flipped the setting and some sites got bolder while yours stayed the same",
+    "media query stronger or softer colors",
+    "can my shoe shop notice that a customer's computer is set to bold and clear"
+  ],
+  "examples": [
+    {
+      "work": "Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "Lets pages respond to the user's contrast setting."
+    },
+    {
+      "work": "Safari",
+      "kind": "software",
+      "year": null,
+      "how": "Lets pages respond to the system's increased contrast setting."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Media Queries Level 5, W3C",
+      "url": "https://www.w3.org/TR/mediaqueries-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "prefers-contrast",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-contrast",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

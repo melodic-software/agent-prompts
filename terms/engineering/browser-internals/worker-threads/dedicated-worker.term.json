@@ -1,0 +1,38 @@
+{
+  "term": "Dedicated worker",
+  "aka": ["Dedicated web worker"],
+  "meaning": "A background helper script that belongs to exactly one web page and does heavy calculation there, so that the page keeps responding.",
+  "definition": "Web worker accessible only to the script that created it.",
+  "phrases": [
+    "page freezes while my script does a big calculation",
+    "run heavy code in the background for just this one page",
+    "photo editor in the browser stays smooth while it processes",
+    "reading a 200 mb table locks my page, put that somewhere else",
+    "on lichess the chess computer thinks while i can still move the board around",
+    "i send a number to the other file with postmessage and later get the result",
+    "helper script one page heavy math",
+    "my page needs its own assistant in the back room who works for nobody else"
+  ],
+  "examples": [
+    {
+      "work": "Squoosh",
+      "kind": "website",
+      "year": null,
+      "how": "It compresses images in the background while the page stays usable."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web workers",
+      "url": "https://html.spec.whatwg.org/multipage/workers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Web Workers (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

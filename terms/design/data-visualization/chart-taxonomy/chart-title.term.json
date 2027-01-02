@@ -1,0 +1,38 @@
+{
+  "term": "Chart title",
+  "aka": [],
+  "meaning": "The line of words above a graph that tells you what the whole graph is about, or what it found.",
+  "definition": "Heading of a chart that states its subject or its main message.",
+  "phrases": [
+    "big text over a graph that says what it shows",
+    "I want a headline for my bar graph that states the finding",
+    "what are the words at the top of an Excel graph called",
+    "slide shows a curve and the audience has no idea what it's about until i talk",
+    "the big placeholder words excel puts over each new graph, which i forget to change",
+    "at the very top, in the biggest letters, it says rainfall in berlin 2020",
+    "heading above a graph",
+    "like the name on a book cover, just at the top of a diagram"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Excel",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a heading above every chart that you can type over."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Title | Chart.js",
+      "url": "https://www.chartjs.org/docs/latest/configuration/title.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data visualisation: charts (Government Analysis Function)",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

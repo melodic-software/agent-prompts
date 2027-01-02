@@ -1,0 +1,44 @@
+{
+  "term": "DOM",
+  "aka": ["Document Object Model", "DOM tree"],
+  "meaning": "The live family tree of everything on a web page, headings inside sections inside the body, that scripts can search and change while you watch.",
+  "definition": "Tree of node objects representing a document, which scripts can read and modify.",
+  "phrases": [
+    "how does a script change text on a page without reloading",
+    "the page's parts as a tree of parents and children",
+    "the nested tree I see when I right-click and choose Inspect",
+    "i want a button that swaps one heading in my html for another",
+    "jquery grabs something with a dollar sign and changes it, what is it grabbing",
+    "i type document.body in the console and can open it up like folders",
+    "page structure javascript can change",
+    "is a web page like a family, with parent boxes and child boxes"
+  ],
+  "examples": [
+    {
+      "work": "Chrome DevTools",
+      "kind": "software",
+      "year": null,
+      "how": "The Elements panel shows the page's live tree and lets you edit it."
+    },
+    {
+      "work": "jQuery",
+      "kind": "software",
+      "year": null,
+      "how": "The library made finding and changing page elements short and easy."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Document Object Model (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Document_Object_Model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

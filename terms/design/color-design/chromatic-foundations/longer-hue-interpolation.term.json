@@ -1,0 +1,50 @@
+{
+  "term": "Longer hue interpolation",
+  "aka": ["longer hue"],
+  "meaning": "A blend between two colors deliberately takes the long way around the color circle, so it shows most of the rainbow instead of just the neighboring colors.",
+  "definition": "Hue interpolation taking the longer arc between two hue angles.",
+  "phrases": [
+    "fade from orange to yellow that runs through nearly every color",
+    "get a full rainbow out of only two similar colors",
+    "web color wheel where start and end are both red",
+    "pink to red is a tiny step, make the fade travel the whole circle instead",
+    "tailwind option that turns a red to orange fade into nearly a full rainbow",
+    "i picked two neighbors and between them came green, blue and purple",
+    "take the detour around color wheel",
+    "don't use the shortcut between the two colors, hike the whole loop"
+  ],
+  "examples": [
+    {
+      "work": "CSS Color Module Level 4",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Defines it as one of four ways around the color wheel."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "The Color Ramp node has a \"Far\" option for the long way."
+    },
+    {
+      "work": "D3",
+      "kind": "software",
+      "year": null,
+      "how": "Has blending functions that do not take the shortest way around the wheel."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "hue-interpolation-method - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/hue-interpolation-method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

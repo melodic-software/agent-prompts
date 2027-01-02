@@ -1,0 +1,50 @@
+{
+  "term": "Queue depth",
+  "aka": ["QD", "I/O depth"],
+  "meaning": "How many read and write requests are waiting at or being handled by a drive at the same moment.",
+  "definition": "Number of outstanding I/O requests issued to a device and not yet completed.",
+  "phrases": [
+    "drive test shows Q32 and Q1, what does the number mean",
+    "how many requests should I send to the SSD at once",
+    "SSD tests fast but is slow when my program asks one by one",
+    "my program waits for each read to finish, how many should be in flight",
+    "what the Q8 in the CrystalDiskMark line SEQ1M Q8T1 stands for",
+    "iostat column aqu-sz climbs whenever the disk is busy",
+    "number of outstanding disk requests",
+    "supermarket question: how many customers may stand at the drive's checkout at one time"
+  ],
+  "examples": [
+    {
+      "work": "CrystalDiskMark",
+      "kind": "software",
+      "year": null,
+      "how": "Labels its drive tests with the number of queued requests."
+    },
+    {
+      "work": "fio",
+      "kind": "software",
+      "year": null,
+      "how": "The iodepth option sets how many requests stay open."
+    }
+  ],
+  "sources": [
+    {
+      "title": "fio documentation",
+      "url": "https://fio.readthedocs.io/en/latest/fio_doc.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IOPS",
+      "url": "https://en.wikipedia.org/wiki/IOPS",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zoned Storage Overview",
+      "url": "https://zonedstorage.io/docs/introduction/zoned-storage",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Lens distortion",
+  "aka": ["Optical distortion"],
+  "meaning": "Straight lines such as door frames or horizons look bent near the edges of the picture, bowed outward or pulled inward, because of how the camera glass draws them.",
+  "definition": "Optical aberration, also simulated, in which magnification varies with distance from center, bending straight lines.",
+  "phrases": [
+    "buildings at the edge of my wide-angle photo look bowed",
+    "bend my 3D object to match footage from a real camera",
+    "walls curve at the sides of the screen like a door peephole",
+    "my tiled wall is perfectly straight but came out curvy in the photo",
+    "gopro clips where the sea horizon bends like a banana",
+    "the picture looks swollen in the middle, as if printed on a ball",
+    "bent straight lines near photo border",
+    "estate agent here, every door frame in my listing photos bulges like a barrel"
+  ],
+  "examples": [
+    {
+      "work": "The Favourite",
+      "kind": "film",
+      "year": 2018,
+      "how": "Very wide lenses bend the palace rooms around the characters."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.blender.org",
+      "url": "https://docs.blender.org/manual/en/3.6/compositing/types/distort/lens_distortion.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distortion (optics), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Distortion_(optics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distorting Images, ImageMagick Examples",
+      "url": "https://usage.imagemagick.org/distorts/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "LFU",
+  "aka": ["least frequently used", "LFU eviction"],
+  "meaning": "When the store of quick copies is full, the item that has been requested the smallest number of times gets thrown out first.",
+  "definition": "Cache replacement policy that evicts the least frequently used entry.",
+  "phrases": [
+    "keep the all-time favorites in memory and throw out rarely requested items",
+    "count how many times each entry is used and remove the lowest",
+    "a one-time bulk read pushes our most popular entries out of memory",
+    "evergreen articles get pushed out by things that somebody opened once today",
+    "redis 4 added a policy that keeps a popularity counter for each entry",
+    "item read two times goes, item read ninety times stays",
+    "evict lowest use count",
+    "library sells off the books with the fewest loan stamps in them"
+  ],
+  "examples": [
+    {
+      "work": "Redis",
+      "kind": "software",
+      "year": null,
+      "how": "Offers approximate versions among its eviction policies."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Redis: Key eviction",
+      "url": "https://redis.io/docs/latest/develop/reference/eviction/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Least frequently used",
+      "url": "https://en.wikipedia.org/wiki/Least_frequently_used",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

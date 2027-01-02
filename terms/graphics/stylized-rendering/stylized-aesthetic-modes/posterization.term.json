@@ -1,0 +1,44 @@
+{
+  "term": "Posterization",
+  "aka": ["posterize"],
+  "meaning": "A photo is cut down to a few flat tones, so smooth shading turns into clear patches with hard steps, like a screen-printed placard.",
+  "definition": "Reduction of tone levels so that gradients become flat areas with abrupt steps.",
+  "phrases": [
+    "turn a portrait into a few flat color patches like pop art",
+    "sky in my edited photo broke into flat steps",
+    "game look with only a few flat shades instead of smooth light",
+    "want my selfie as a simple four-tone stencil for a t-shirt",
+    "obama hope picture has just a few plain tones, do that with my photo",
+    "moved a slider down to four and my photo went blotchy with hard borders",
+    "photo reduced to few tones",
+    "my portrait should look like a paint-by-numbers sheet"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as an adjustment with a chosen number of levels."
+    },
+    {
+      "work": "GIMP",
+      "kind": "software",
+      "year": null,
+      "how": "Has a Posterize command that limits the number of tones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/simulation-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Posterization",
+      "url": "https://en.wikipedia.org/wiki/Posterization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

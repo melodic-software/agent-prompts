@@ -1,0 +1,50 @@
+{
+  "term": "Write-behind cache",
+  "aka": ["write-behind", "write-back", "write-back cache", "write-behind caching"],
+  "meaning": "Saving feels instant because changes go only to fast memory first and reach the slow permanent storage a little later, often several at once.",
+  "definition": "Cache that acknowledges writes immediately and propagates them to the backing store later.",
+  "phrases": [
+    "saving is slow because every change waits for the database",
+    "collect many small changes and store them together later",
+    "power failed and the last few seconds of saved changes were gone",
+    "database can't keep up with thousands of likes per second, can we gather them first",
+    "windows wants me to eject the usb stick safely because something may not be written yet",
+    "it says saved at once, but the table in the database fills a few seconds later",
+    "save to memory now, database later",
+    "waitress keeps orders in her head and writes them all down at the counter afterwards"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps file changes in memory and writes them to disk later."
+    },
+    {
+      "work": "Oracle Coherence",
+      "kind": "software",
+      "year": null,
+      "how": "Can write changes to the data source after a delay."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hibernate ORM User Guide",
+      "url": "https://docs.jboss.org/hibernate/orm/current/userguide/html_single/Hibernate_User_Guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Apache Cassandra documentation: Storage Engine",
+      "url": "https://cassandra.apache.org/doc/latest/cassandra/architecture/storage-engine.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Write-back cache (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Write-back_cache",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

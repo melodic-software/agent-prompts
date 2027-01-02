@@ -1,0 +1,44 @@
+{
+  "term": "L1 regularization",
+  "aka": ["L1 penalty"],
+  "meaning": "My model uses far too many inputs, and I want a penalty on the size of its weights that pushes the useless ones to exactly zero.",
+  "definition": "Penalty on the sum of absolute weights that drives many weights exactly to zero.",
+  "phrases": [
+    "make the model drop useless columns by itself",
+    "penalty that turns most weights into exactly zero",
+    "thousands of genes but only a few matter, how do I find them",
+    "i can only afford five of the 300 blood values, which ones does the formula need",
+    "the glmnet picture where colored lines drop to zero one after another",
+    "i turn up the penalty and one coefficient after another becomes 0.000",
+    "penalty that throws out inputs",
+    "that cowboy rope thing in statistics that throws columns away"
+  ],
+  "examples": [
+    {
+      "work": "Regression Shrinkage and Selection via the Lasso",
+      "kind": "paper",
+      "year": 1996,
+      "how": "Robert Tibshirani introduces the name lasso for this kind of regression."
+    },
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "The library offers it for linear and logistic models."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Linear Models",
+      "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lasso (statistics)",
+      "url": "https://en.wikipedia.org/wiki/Lasso_(statistics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

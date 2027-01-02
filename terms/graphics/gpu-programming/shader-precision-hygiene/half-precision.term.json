@@ -1,0 +1,56 @@
+{
+  "term": "Half precision",
+  "aka": [
+    "Half-precision floating point",
+    "Half float",
+    "FP16",
+    "16-bit float",
+    "16-bit floating point"
+  ],
+  "meaning": "Storing decimal numbers in only two bytes, which saves memory and time but leaves about three reliable digits and a largest value near 65,000.",
+  "definition": "Floating-point format of 16 bits: one sign, five exponent and ten fraction bits.",
+  "phrases": [
+    "smaller decimal numbers to make my phone graphics faster",
+    "bright areas turn black because the number got too large",
+    "fit a big AI model into less graphics memory with shorter numbers",
+    "my numbers don't need that many digits, can i store them in half the room",
+    "the 2 gb stable diffusion download next to the 4 gb one, nearly the same pictures",
+    "values above about 65,000 suddenly become infinity in my image",
+    "two byte decimals save video memory",
+    "writing 3.14 on the slip and not 3.1415927, so twice as many slips fit in the box"
+  ],
+  "examples": [
+    {
+      "work": "IEEE 754-2008",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Defines the format under the name binary16."
+    },
+    {
+      "work": "OpenEXR",
+      "kind": "software",
+      "year": null,
+      "how": "Stores high dynamic range images with 16-bit floating-point channels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.blender.org",
+      "url": "https://docs.blender.org/manual/sl/4.2/compositing/realtime_compositor.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/dxgiformat/ne-dxgiformat-dxgi_format",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Half-precision floating-point format",
+      "url": "https://en.wikipedia.org/wiki/Half-precision_floating-point_format",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

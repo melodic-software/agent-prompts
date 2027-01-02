@@ -1,0 +1,44 @@
+{
+  "term": "DPM-Solver++",
+  "aka": ["DPM++"],
+  "meaning": "A recipe for turning static into an AI picture that remembers its earlier steps to take bigger, more exact ones, so about twenty suffice even when following the prompt strictly.",
+  "definition": "High-order diffusion sampler for guided sampling that solves the diffusion ODE or SDE in few steps.",
+  "phrases": [
+    "which option gives a clean AI picture in about twenty steps",
+    "fast image recipe breaks when I follow the prompt more strictly",
+    "want fewer steps in my image tool without a new model",
+    "twenty rounds must be enough, but with strong prompt obedience my picture breaks",
+    "the 2m karras entry that everybody picks in stable diffusion webui",
+    "at 20 steps it is already sharp, the other option needed 50",
+    "quick step method using earlier steps",
+    "like a hiker who remembers his last steps and so dares bigger ones"
+  ],
+  "examples": [
+    {
+      "work": "DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Introduced the solver for strongly guided generation."
+    },
+    {
+      "work": "Stable Diffusion web UI",
+      "kind": "software",
+      "year": null,
+      "how": "Several entries in its sampling menu are based on it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DPMSolverMultistepScheduler",
+      "url": "https://huggingface.co/docs/diffusers/api/schedulers/multistep_dpm_solver",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models",
+      "url": "https://arxiv.org/abs/2211.01095",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

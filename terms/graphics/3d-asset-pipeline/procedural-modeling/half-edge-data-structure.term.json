@@ -1,0 +1,44 @@
+{
+  "term": "Half-edge data structure",
+  "aka": ["Half-edge mesh", "Doubly connected edge list", "DCEL"],
+  "meaning": "A way for a program to store a model's surface in which every line is split into two opposite arrows, so neighbors are found quickly.",
+  "definition": "Mesh data structure splitting each edge into two opposite directed halves linked to face, next and twin.",
+  "phrases": [
+    "store a 3D surface so a program finds neighboring faces quickly",
+    "walk around a corner point and visit every face that touches it",
+    "my mesh editor code is slow when it looks for adjacent triangles",
+    "from one triangle in my code, how do i reach its neighbors without searching them all",
+    "the way openmesh and cgal store surfaces, with next and opposite arrows",
+    "every line in my program is saved twice, once for each direction",
+    "linked arrows around each triangle",
+    "every street has two lanes going opposite ways, i follow one round the block"
+  ],
+  "examples": [
+    {
+      "work": "CGAL",
+      "kind": "software",
+      "year": null,
+      "how": "Geometry library that offers this structure for surfaces."
+    },
+    {
+      "work": "OpenMesh",
+      "kind": "software",
+      "year": null,
+      "how": "Mesh library built on this structure."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Halfedge Data Structures - CGAL",
+      "url": "https://doc.cgal.org/latest/HalfedgeDS/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Doubly connected edge list - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Doubly_connected_edge_list",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

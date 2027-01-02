@@ -1,0 +1,44 @@
+{
+  "term": "Link function",
+  "aka": [],
+  "meaning": "My weighted sum can be any number, but the average outcome must stay within limits, so I want the formula that connects the two scales.",
+  "definition": "Function in a generalized linear model relating the expected outcome to the linear predictor.",
+  "phrases": [
+    "connect an unlimited sum to a chance between zero and one",
+    "which formula ties the weighted sum to the expected count",
+    "why does my count model take the logarithm of the average",
+    "my formula gives 1.7 as a chance, what goes between the sum and the answer",
+    "in r you write binomial and then logit or probit in brackets, which one",
+    "i take the log of the average, and then adding things up works again",
+    "bridge between sum and average",
+    "adapter plug between socket and shaver, but between a sum and a percentage"
+  ],
+  "examples": [
+    {
+      "work": "Generalized Linear Models",
+      "kind": "book",
+      "year": 1983,
+      "how": "McCullagh and Nelder treat it as a core part of the model."
+    },
+    {
+      "work": "statsmodels",
+      "kind": "software",
+      "year": null,
+      "how": "Users choose the function together with the outcome distribution."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Linear Models",
+      "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Generalized linear model, Link function",
+      "url": "https://en.wikipedia.org/wiki/Generalized_linear_model#Link_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

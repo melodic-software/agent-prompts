@@ -1,0 +1,44 @@
+{
+  "term": "Offline learning",
+  "aka": ["batch learning"],
+  "meaning": "The program learns everything beforehand from a finished pile of examples, then stays frozen while people use it, until somebody trains it again.",
+  "definition": "Training on a fixed, complete dataset before deployment, with parameters frozen during use.",
+  "phrases": [
+    "why does the computer opponent never learn from how I play",
+    "train once on all collected data, then ship it unchanged",
+    "assistant knows nothing about what happened after its training",
+    "our letter sorter gets more outdated every month until we teach it again with a new pile",
+    "why does chatgpt not get smarter from what i tell it, was it finished beforehand",
+    "i run the lessons once overnight on the full file and then never touch it",
+    "learn everything first, then freeze",
+    "a student who crams all summer and then may not pick up anything new at work"
+  ],
+  "examples": [
+    {
+      "work": "Gran Turismo 7",
+      "kind": "game",
+      "year": 2022,
+      "how": "Its Sophy opponents were trained before players race them."
+    },
+    {
+      "work": "ImageNet Classification with Deep Convolutional Neural Networks",
+      "kind": "paper",
+      "year": 2012,
+      "how": "Trained a network on a fixed collection of labeled photos."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unbiased Learning-to-Rank with Biased Feedback",
+      "url": "https://arxiv.org/pdf/1608.04468",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Offline learning - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Offline_learning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

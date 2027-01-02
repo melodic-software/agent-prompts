@@ -1,0 +1,38 @@
+{
+  "term": "Cell-based architecture",
+  "aka": ["cellular architecture"],
+  "meaning": "The whole service is copied into many small, complete, separate units, each serving only some customers, so a failure hits just those few.",
+  "definition": "Architecture of isolated, independent workload replicas (cells), each serving a partition of traffic to limit blast radius.",
+  "phrases": [
+    "when our service breaks, only a few customers should notice",
+    "split customers into groups that each get a complete copy",
+    "one bad request took down the service for all customers at once",
+    "one bad update knocked out all our customers, i want it to hit a handful",
+    "world of warcraft realms, one goes down and the players on the others notice nothing",
+    "customers a to f use one full copy of everything, g to m another",
+    "many small complete copies, few customers",
+    "beehive of tiny identical factories, if one burns only its own customers wait"
+  ],
+  "examples": [
+    {
+      "work": "Reducing the Scope of Impact with Cell-Based Architecture",
+      "kind": "paper",
+      "year": 2023,
+      "how": "AWS whitepaper that explains the design and its parts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is a cell-based architecture?",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/reducing-scope-of-impact-with-cell-based-architecture/what-is-a-cell-based-architecture.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microservices",
+      "url": "https://en.wikipedia.org/wiki/Microservices",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

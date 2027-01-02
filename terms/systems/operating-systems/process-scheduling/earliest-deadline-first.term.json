@@ -1,0 +1,44 @@
+{
+  "term": "Earliest deadline first",
+  "aka": ["EDF", "Earliest deadline first scheduling"],
+  "meaning": "Of all the jobs waiting, the processor always works on the one that has to be finished soonest, and switches at once when a more urgent one arrives.",
+  "definition": "Dynamic-priority real-time scheduling that always runs the ready task with the nearest deadline.",
+  "phrases": [
+    "always run the task that is due soonest",
+    "make sure robot control tasks all finish on time",
+    "audio work misses its time limit although the processor has room",
+    "three repeating jobs with different due times, in which order should the chip run them",
+    "linux has sched_deadline, by what rule does it pick the next task",
+    "at every new job i compare the due times and take the nearest",
+    "real time scheduling nearest due time",
+    "pupil always does the homework that must be handed in next, even if he started another"
+  ],
+  "examples": [
+    {
+      "work": "Scheduling Algorithms for Multiprogramming in a Hard-Real-Time Environment",
+      "kind": "paper",
+      "year": 1973,
+      "how": "Classic analysis of scheduling by deadline on one processor."
+    },
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Its deadline scheduling class is based on this rule."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deadline Task Scheduling, Linux kernel documentation",
+      "url": "https://docs.kernel.org/scheduler/sched-deadline.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Earliest_deadline_first_scheduling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Bidirectional type checking",
+  "aka": ["Bidirectional typing"],
+  "meaning": "The tool sometimes works out what kind of value an expression is, and sometimes passes an expected kind down from your notes, so you annotate only a few places.",
+  "definition": "Type checking that alternates between inferring a term's type and checking it against a known type.",
+  "phrases": [
+    "compiler knows my callback's parameter from where I pass it",
+    "fewer annotations without full guessing of everything",
+    "a checker with two modes, one inferring and one checking",
+    "guessing everything fails in my small compiler, but annotating every line annoys my users",
+    "typescript knows e is a mouse event inside my onclick arrow function",
+    "i write the type at the top and the empty list further in gets the right one",
+    "check mode and infer mode together",
+    "orders come down from the boss and reports go up from the workers, but about types"
+  ],
+  "examples": [
+    {
+      "work": "Local Type Inference",
+      "kind": "paper",
+      "year": 1998,
+      "how": "Combines inference with downward propagation of expected types."
+    },
+    {
+      "work": "Agda",
+      "kind": "software",
+      "year": null,
+      "how": "Its checker switches between inferring and checking types."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bidirectional Typing",
+      "url": "https://arxiv.org/abs/1908.05839",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bidirectional type checking",
+      "url": "https://en.wikipedia.org/wiki/Bidirectional_type_checking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

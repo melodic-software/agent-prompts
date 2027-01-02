@@ -1,0 +1,44 @@
+{
+  "term": "Distribution shift",
+  "aka": ["dataset shift", "distributional shift", "Distribution drift"],
+  "meaning": "The cases a prediction program meets in use no longer follow the same pattern as the ones it learned from, so its answers quietly get worse.",
+  "definition": "Difference between the data distribution at training and at deployment.",
+  "phrases": [
+    "predictions were good last year, now they are off, nothing in the code changed",
+    "what is it called when the real world no longer matches the training examples",
+    "shopping forecasts went wrong when everybody suddenly stayed at home",
+    "our demand predictor was fine until the world outside changed, now every week is worse",
+    "zillow overpaid for houses when the market stopped behaving like its old examples",
+    "old numbers and today's numbers drawn over each other, the two humps no longer match",
+    "live cases differ from training cases",
+    "i studied for the old driving test and now all the signs are new, computer version"
+  ],
+  "examples": [
+    {
+      "work": "WILDS: A Benchmark of in-the-Wild Distribution Shifts",
+      "kind": "paper",
+      "year": 2020,
+      "how": "Collects real datasets in which training and test conditions differ."
+    },
+    {
+      "work": "Dataset Shift in Machine Learning",
+      "kind": "book",
+      "year": 2008,
+      "how": "Treats the differences between training and test conditions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Environment and Distribution Shift",
+      "url": "https://d2l.ai/chapter_linear-classification/environment-and-distribution-shift.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Dataset_shift",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

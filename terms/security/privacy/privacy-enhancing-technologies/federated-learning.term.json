@@ -1,0 +1,44 @@
+{
+  "term": "Federated learning",
+  "aka": [],
+  "meaning": "Many phones or hospitals improve one shared AI together while everybody's private data stays where it is; only the lessons learned are sent and combined.",
+  "definition": "Decentralized training in which clients keep data local and share only model updates for aggregation.",
+  "phrases": [
+    "hospitals want one shared AI without handing over patient records",
+    "teach an AI from people's phones without uploading their messages",
+    "how does my phone keyboard improve without sending what I type",
+    "five banks want to catch fraud together but the law forbids sharing customer records",
+    "apple improves siri's voice recognition while the audio stays on iphones, what method is it",
+    "my phone trains a bit at night while charging and sends only number changes",
+    "shared model private data never leaves",
+    "every grandma improves the cake at home and mails only tips, never her secret recipe"
+  ],
+  "examples": [
+    {
+      "work": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
+      "kind": "paper",
+      "year": 2016,
+      "how": "Introduces the name and the averaging of models trained on devices."
+    },
+    {
+      "work": "Gboard",
+      "kind": "software",
+      "year": null,
+      "how": "Improves typing suggestions with training on people's phones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
+      "url": "https://arxiv.org/abs/1602.05629",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Federated learning",
+      "url": "https://en.wikipedia.org/wiki/Federated_learning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

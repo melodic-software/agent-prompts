@@ -1,0 +1,44 @@
+{
+  "term": "Batch request",
+  "aka": [],
+  "meaning": "A program packs many separate operations into one single message to an online service and gets all the results back together, instead of contacting it hundreds of times.",
+  "definition": "Single API request carrying multiple operations, whose results return together in one response.",
+  "phrases": [
+    "send many operations to a web service in one go instead of hundreds",
+    "app is slow because it makes a separate call for every item",
+    "update 50 calendar entries with a single message to the server",
+    "i have to rename 300 contacts and each one is a separate trip to the server",
+    "gmail lets my program bundle up to 100 calls into one",
+    "i send one long list of jobs and get one long list of answers",
+    "many calls bundled in one",
+    "put all your letters in one big parcel instead of calling the mailman a hundred times, for servers"
+  ],
+  "examples": [
+    {
+      "work": "Gmail API",
+      "kind": "software",
+      "year": null,
+      "how": "Lets programs combine several calls into one HTTP request."
+    },
+    {
+      "work": "Microsoft Graph",
+      "kind": "software",
+      "year": null,
+      "how": "Accepts several requests combined in one JSON message."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Combine multiple HTTP requests using JSON batching - Microsoft Graph",
+      "url": "https://learn.microsoft.com/en-us/graph/json-batching",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Apache Beam Programming Guide",
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

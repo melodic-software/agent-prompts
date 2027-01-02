@@ -1,0 +1,38 @@
+{
+  "term": "IIR filter",
+  "aka": ["infinite impulse response filter", "recursive filter"],
+  "meaning": "A sound-shaping calculation that feeds its own earlier results back in, so a few steps give a strong effect, but ringing can in theory go on forever.",
+  "definition": "Digital filter with feedback, computing output from input samples and previous outputs.",
+  "phrases": [
+    "Shape tone with very little processor work by reusing earlier results",
+    "Which filter type uses its own output again and can blow up?",
+    "Coding an equalizer for a small chip with little computing power",
+    "my bass boost must run on a tiny arduino with only a few multiplications",
+    "the formulas in robert bristow-johnson's eq cookbook use old outputs, which family is that",
+    "my code mixes a bit of the last result into the next and the highs vanish",
+    "tone math reusing its own output",
+    "like sourdough, a bit of the last batch always goes into the next, only with sound"
+  ],
+  "examples": [
+    {
+      "work": "Web Audio API",
+      "kind": "standard",
+      "year": 2021,
+      "how": "Includes a node for general filters of this kind."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Infinite impulse response",
+      "url": "https://en.wikipedia.org/wiki/Infinite_impulse_response",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

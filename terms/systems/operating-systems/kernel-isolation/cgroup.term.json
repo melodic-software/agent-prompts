@@ -1,0 +1,50 @@
+{
+  "term": "Cgroup",
+  "aka": ["control group"],
+  "meaning": "On Linux, a set of programs managed as one bundle, with a shared limit and meter for processor time, memory and disk use.",
+  "definition": "Linux kernel mechanism that organizes processes into a hierarchy of groups and limits, distributes and accounts for resources.",
+  "phrases": [
+    "one service eats all the memory and starves the others",
+    "cap how much processor and RAM a bunch of programs may use together",
+    "how does a container get its memory limit on Linux",
+    "compiling makes my whole laptop stutter, i want to cap all its processes together",
+    "systemd-run with MemoryMax=2G, what is doing the limiting underneath",
+    "i see folders under /sys/fs where i write a number and programs get throttled",
+    "linux limit memory cpu process bundle",
+    "one pocket money budget for all the kids together, not each, but for programs"
+  ],
+  "examples": [
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "Uses them to enforce the memory and processor limits of containers"
+    },
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Turns the resource limits of containers into group settings"
+    },
+    {
+      "work": "systemd",
+      "kind": "software",
+      "year": null,
+      "how": "Places every service in a group of its own"
+    }
+  ],
+  "sources": [
+    {
+      "title": "cgroups",
+      "url": "https://en.wikipedia.org/wiki/Cgroups",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cgroups(7)",
+      "url": "https://man7.org/linux/man-pages/man7/cgroups.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

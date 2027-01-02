@@ -1,0 +1,44 @@
+{
+  "term": "File compaction",
+  "aka": ["Small-file compaction", "Compaction", "Bin-packing"],
+  "meaning": "Thousands of tiny stored pieces of a table are regularly rewritten into a few big ones, so that searching it becomes fast again.",
+  "definition": "Table maintenance operation that rewrites many small data files into fewer, optimally sized ones without changing data.",
+  "phrases": [
+    "table got slow because it consists of thousands of tiny pieces",
+    "merge lots of little files into fewer large ones",
+    "our live feed saves a new little file every minute, queries crawl",
+    "how often should i glue our little parquet pieces together so reports speed up",
+    "delta lake has an optimize command that packs little pieces into larger ones",
+    "i run a clean-up at night and a folder of 50,000 files shrinks to 80",
+    "combine tiny files on a schedule",
+    "pouring all the nearly empty shampoo bottles into one, but for table storage"
+  ],
+  "examples": [
+    {
+      "work": "Apache Iceberg",
+      "kind": "software",
+      "year": null,
+      "how": "Provides a maintenance action that rewrites small data files."
+    },
+    {
+      "work": "Delta Lake",
+      "kind": "software",
+      "year": null,
+      "how": "Its OPTIMIZE command merges small files into larger ones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Optimizations - Delta Lake Documentation",
+      "url": "https://docs.delta.io/latest/optimizations-oss.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Apache Iceberg: Table Spec",
+      "url": "https://iceberg.apache.org/spec/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

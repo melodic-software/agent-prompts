@@ -1,0 +1,50 @@
+{
+  "term": "Neural audio codec",
+  "aka": ["Neural codec"],
+  "meaning": "A trained program that squeezes sound into a very short string of numbers and rebuilds it, far smaller than an MP3, and lets computers write speech or music like text.",
+  "definition": "Learned encoder, quantizer and decoder that compress audio into compact codes and reconstruct the waveform.",
+  "phrases": [
+    "squeeze voice recordings much smaller than MP3 using AI",
+    "how does an AI turn music into numbers it can predict like words",
+    "clear phone calls over a very weak connection",
+    "have to send speech over a satellite link with hardly any data",
+    "encodec from facebook, music at six kilobits that still sounds fine",
+    "my song becomes a short row of digits, and turned back it sounds almost the same",
+    "ai sound compression into tokens",
+    "is there shorthand for noises and singing, which a machine can turn back into sound"
+  ],
+  "examples": [
+    {
+      "work": "EnCodec",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Meta's codec, also used by the music generator MusicGen."
+    },
+    {
+      "work": "SoundStream",
+      "kind": "paper",
+      "year": 2021,
+      "how": "Google's codec for speech, music and general sound."
+    },
+    {
+      "work": "Lyra",
+      "kind": "software",
+      "year": null,
+      "how": "Google's speech codec for very low data rates."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SoundStream: An End-to-End Neural Audio Codec",
+      "url": "https://arxiv.org/abs/2107.03312",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Residual Vector Quantization?",
+      "url": "https://www.assemblyai.com/blog/what-is-residual-vector-quantization",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

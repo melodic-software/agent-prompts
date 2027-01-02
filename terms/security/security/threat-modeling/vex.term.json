@@ -1,0 +1,44 @@
+{
+  "term": "VEX",
+  "aka": ["Vulnerability Exploitability eXchange"],
+  "meaning": "A scanner says our product contains a part with a known hole, but the hole cannot be used there; we want to tell customers so in a machine-readable notice.",
+  "definition": "Supplier's machine-readable assertion of whether a known vulnerability affects a product, with status and justification.",
+  "phrases": [
+    "customers keep asking about a hole that does not affect our product",
+    "tell scanners that this known bug is harmless in our software",
+    "does the Log4j hole affect this product or not",
+    "scanner shouts critical, but we never use that part, how do we officially say so",
+    "red hat publishes files that say whether a known hole touches each of its products",
+    "the status field says not affected and beside it stands a reason",
+    "machine-readable not affected notice",
+    "letter to car owners: this recall is not about your model, for software holes"
+  ],
+  "examples": [
+    {
+      "work": "ECMA-424: CycloneDX",
+      "kind": "standard",
+      "year": 2024,
+      "how": "The format can carry statements on whether a vulnerability affects a product."
+    },
+    {
+      "work": "Trivy",
+      "kind": "software",
+      "year": null,
+      "how": "This scanner can read such statements and hide findings that do not apply."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CycloneDX: Vulnerability Exploitability eXchange",
+      "url": "https://cyclonedx.org/capabilities/vex/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenVEX specification",
+      "url": "https://github.com/openvex/spec",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

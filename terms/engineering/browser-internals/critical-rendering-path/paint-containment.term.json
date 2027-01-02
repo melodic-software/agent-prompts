@@ -1,0 +1,31 @@
+{
+  "term": "Paint containment",
+  "aka": [],
+  "meaning": "You promise the browser that nothing inside a box will ever show beyond its edges, so it can skip drawing the contents when the box is off screen.",
+  "definition": "CSS containment clipping descendants to the element's box, so off-screen contents need no paint.",
+  "phrases": [
+    "dropdown menu is cut off at the card's edge after a speed tweak",
+    "let the browser skip drawing the contents of cards that are off screen",
+    "long feed with hundreds of cards redraws too much while scrolling",
+    "glow around my card is chopped off since the browser keeps everything in",
+    "photoshop clipping mask for a web box, and skipped when it is out of sight",
+    "tooltip in my card is cut at the rim since i set contain",
+    "nothing drawn outside box css",
+    "fish cannot swim outside the glass, can i swear that to the browser about my box"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Containment Module Level 1",
+      "url": "https://www.w3.org/TR/css-contain-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using CSS containment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Using_CSS_containment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

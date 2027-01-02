@@ -1,0 +1,44 @@
+{
+  "term": "Compression ratio",
+  "aka": ["ratio"],
+  "meaning": "The setting for how strongly loud parts are turned down once they pass a limit, for example four steps louder becoming only one.",
+  "definition": "Compressor setting of input level change above the compression threshold to resulting output level change.",
+  "phrases": [
+    "what does 4:1 mean on a volume-evening effect",
+    "choose how hard the loud parts get squeezed",
+    "buttons marked 4, 8, 12 and 20 on studio gear",
+    "the leveler is working but my singer still jumps out, do i need a stronger setting",
+    "the 1176 trick with all four buttons pushed in, what do their numbers stand for",
+    "i turn the knob from 2 to 10 and the loud bits get flatter",
+    "how strongly loud parts shrink",
+    "maths homework from music class, ten decibels over go in and only two come out"
+  ],
+  "examples": [
+    {
+      "work": "Universal Audio 1176",
+      "kind": "device",
+      "year": null,
+      "how": "Studio compressor with push buttons for this setting."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic range compression (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_range_compression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

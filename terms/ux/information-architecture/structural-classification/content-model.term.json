@@ -1,0 +1,38 @@
+{
+  "term": "Content model",
+  "aka": [],
+  "meaning": "A plan, often a diagram, of what kinds of material a site holds, such as recipes, cooks and ingredients, which details each has, and how they connect.",
+  "definition": "Specification of content types, their attributes and their relationships.",
+  "phrases": [
+    "diagram of which fields recipes and authors have and how they connect",
+    "need an agreed blueprint of our articles, events and speakers",
+    "developer wants to know what an event page consists of before building",
+    "designer and programmer imagine different things when we say recipe, we need a shared plan",
+    "imdb must have a plan of films, actors and roles and how they hang together",
+    "boxes and arrows: event has a date and a place, arrow to speaker",
+    "diagram, website building blocks, fields, relations",
+    "a family tree of our website stuff, who belongs to whom and with which details"
+  ],
+  "examples": [
+    {
+      "work": "Contentful",
+      "kind": "software",
+      "year": null,
+      "how": "Editors define their types and fields before entering any content."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Content Modelling: A Master Skill, A List Apart",
+      "url": "https://alistapart.com/article/content-modelling-a-master-skill/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Taxonomy 101: Definition, Best Practices, and How It Complements Other IA Work",
+      "url": "https://www.nngroup.com/articles/taxonomy-101/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

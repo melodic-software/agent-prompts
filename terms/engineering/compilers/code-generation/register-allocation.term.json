@@ -1,0 +1,56 @@
+{
+  "term": "Register allocation",
+  "aka": [],
+  "meaning": "A processor has only a few super-fast slots, but a program has hundreds of variables. Something must decide which variable sits in which slot, and when.",
+  "definition": "Backend stage assigning program values to a limited set of physical registers or to memory.",
+  "phrases": [
+    "who decides which variables live in the processor's fastest storage",
+    "fit hundreds of variables into sixteen CPU slots",
+    "compiler course assignment about coloring a graph of overlapping variables",
+    "my compiler puts everything on the stack and the result crawls, how do i use cpu registers",
+    "old c had a register keyword, today the compiler picks by itself",
+    "some of my variables show up as eax and others as [rsp+8], who chose that",
+    "variables onto limited cpu registers",
+    "sixteen parking spots and two hundred cars, who gets one inside the processor"
+  ],
+  "examples": [
+    {
+      "work": "Compilers: Principles, Techniques, and Tools",
+      "kind": "book",
+      "year": 1986,
+      "how": "The \"Dragon Book\" treats it as part of code generation."
+    },
+    {
+      "work": "Register Allocation & Spilling via Graph Coloring",
+      "kind": "paper",
+      "year": 1982,
+      "how": "Gregory Chaitin solves the problem by coloring a graph."
+    },
+    {
+      "work": "LLVM",
+      "kind": "software",
+      "year": null,
+      "how": "Maps unlimited virtual registers to the real ones of each processor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The LLVM Target-Independent Code Generator",
+      "url": "https://llvm.org/docs/CodeGenerator.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Maglev - V8's Fastest Optimizing JIT (V8 blog)",
+      "url": "https://v8.dev/blog/maglev",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Register allocation",
+      "url": "https://en.wikipedia.org/wiki/Register_allocation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

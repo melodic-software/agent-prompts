@@ -1,0 +1,50 @@
+{
+  "term": "Shutter angle",
+  "aka": [],
+  "meaning": "A film camera setting, given in degrees, for how much of each picture's time records light, making movement look smeary and smooth or sharp and jerky.",
+  "definition": "Portion of the frame interval during which exposure occurs, expressed in degrees of 360.",
+  "phrases": [
+    "battle scene looks jittery and every bit of flying dirt is crisp",
+    "get natural looking movement smear when I change the frame rate",
+    "camera menu shows degrees instead of fractions of a second",
+    "my waving hand looks like a flip book, no smear, what did i set wrong",
+    "gladiator, the first battle, sword blows look choppy and nervous",
+    "i turn the value from 180 to 45 and the runner becomes jerky",
+    "180 degrees, camera, movement smear",
+    "clockmaker, a half disc spins in the old camera, what do they call the width of its gap"
+  ],
+  "examples": [
+    {
+      "work": "Gladiator",
+      "kind": "film",
+      "year": 2000,
+      "how": "Battle scenes look crisp and staccato because each frame was exposed briefly."
+    },
+    {
+      "work": "Saving Private Ryan",
+      "kind": "film",
+      "year": 1998,
+      "how": "The beach landing looks harsh and jittery, with little motion blur."
+    }
+  ],
+  "sources": [
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/after-effects/using/time-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rotary disc shutter - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shutter_angle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shutter Angles and Creative Control, RED",
+      "url": "https://www.red.com/red-101/shutter-angle-tutorial",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

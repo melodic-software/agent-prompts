@@ -1,0 +1,44 @@
+{
+  "term": "Refresh rate",
+  "aka": ["display refresh rate"],
+  "meaning": "How many times per second a screen can show a new picture, a fixed or adjustable property of the screen itself, often given in hertz.",
+  "definition": "Number of times per second a display updates its image, in hertz.",
+  "phrases": [
+    "what does 60 or 144 hertz on a monitor mean",
+    "scrolling looks smoother on my new phone than on the old one",
+    "game runs at 200 pictures per second but my monitor shows fewer",
+    "buying a monitor and every box shouts 60, 120, 240, what do i need",
+    "steam deck oled goes to 90 and the older one stops at 60, 90 what",
+    "moving the mouse in circles shows more arrows on the new screen",
+    "monitor hertz number meaning",
+    "grandma asks how often the tv swaps its picture each second"
+  ],
+  "examples": [
+    {
+      "work": "iPad Pro",
+      "kind": "device",
+      "year": null,
+      "how": "The screen updates up to 120 times a second for smooth scrolling."
+    },
+    {
+      "work": "Valve Index",
+      "kind": "device",
+      "year": null,
+      "how": "The headset can update its displays up to 144 times a second."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Godot documentation: GPUParticles3D",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_gpuparticles3d.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Refresh rate",
+      "url": "https://en.wikipedia.org/wiki/Refresh_rate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Event bus",
+  "aka": ["message bus"],
+  "meaning": "A shared message channel: any part of the game can announce that something happened, and whoever signed up hears it, without either knowing the other.",
+  "definition": "Publish-subscribe channel that decouples publishers from subscribers.",
+  "phrases": [
+    "sound, score and achievements should all react when an enemy dies",
+    "want parts of my game to talk without references to each other",
+    "one global place in Godot where all signals go through",
+    "every new popup needs links to ten other scripts, isn't there a central place for announcements",
+    "minecraft forge mods register somewhere to hear when a player breaks a block",
+    "i shout 'boss is dead' into one common place and everything interested reacts",
+    "central announcements, senders and listeners unknown",
+    "like a radio station, whoever tunes in hears it, but for the parts of a program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Choreography pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/choreography",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Observer pattern (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Observer_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Events bus singleton, GDQuest",
+      "url": "https://www.gdquest.com/tutorial/godot/design-patterns/event-bus-singleton/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

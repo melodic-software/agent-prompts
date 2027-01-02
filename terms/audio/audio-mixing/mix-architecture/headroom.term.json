@@ -1,0 +1,31 @@
+{
+  "term": "Headroom",
+  "aka": [],
+  "meaning": "The safety space left between the usual volume of a recording and the point where it starts to distort, so that a sudden shout still fits.",
+  "definition": "Level margin, in decibels, between nominal or peak signal level and the clipping point.",
+  "phrases": [
+    "how much space to leave so sudden loud moments do not distort",
+    "mastering engineer says my song is too close to the maximum",
+    "recording a loud drummer, how far below the limit should I stay",
+    "the guest suddenly laughs and the recording is ruined, how low should i set it beforehand",
+    "mastering service wants peaks around minus six, why not fill it right up",
+    "my meter dances at minus twelve and there is still air on top",
+    "safe margin before distortion",
+    "truck driver, how much clearance do i leave under the bridge when the load is a loud voice"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live Audio Effect Reference (Ableton Reference Manual)",
+      "url": "https://www.ableton.com/en/manual/live-audio-effect-reference/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Headroom (audio signal processing)",
+      "url": "https://en.wikipedia.org/wiki/Headroom_(audio)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

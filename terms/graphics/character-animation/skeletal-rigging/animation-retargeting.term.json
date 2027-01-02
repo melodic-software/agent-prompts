@@ -1,0 +1,44 @@
+{
+  "term": "Animation retargeting",
+  "aka": ["Motion retargeting", "Retargeting"],
+  "meaning": "A movement made for one body is transferred to another with different proportions, such as an actor's walk to a giant or a small creature.",
+  "definition": "Transfer of animation between skeletons of different proportions or hierarchy, preserving intent and contacts.",
+  "phrases": [
+    "use one character's movements on another with longer arms",
+    "I copied a walk to a dwarf and now his feet slide",
+    "how actors' movements end up on the tall blue people in Avatar",
+    "i bought a pack of moves but my character is short and fat",
+    "gollum moves like andy serkis though his body is much thinner",
+    "i recorded myself dancing and now a giant troll dances it",
+    "same moves on different body size",
+    "tailor alters dad's suit for the kid, only here the suit is a walk"
+  ],
+  "examples": [
+    {
+      "work": "Avatar",
+      "kind": "film",
+      "year": 2009,
+      "how": "Actors' recorded performances drive much taller, differently built blue characters."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Humanoid clips can be used on characters of different proportions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Retargeting of Humanoid animations, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/Retargeting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/html/2407.18946",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Obstruction-freedom",
+  "aka": ["Obstruction-free"],
+  "meaning": "The weakest promise for sharing data without keys: a worker surely finishes if the others leave it alone for a while, but competing workers may keep spoiling each other's attempts.",
+  "definition": "Progress guarantee that a thread completes its operation in finitely many steps if it runs without contention.",
+  "phrases": [
+    "thread only finishes if no other thread gets in its way",
+    "weakest guarantee for shared structures that use no locks",
+    "two operations keep cancelling each other, yet each works when alone",
+    "my operation works with one thread, with two they undo each other forever",
+    "herlihy's early transactional memory needed a referee for clashes, which weak promise did it give",
+    "i pause all other threads and only then does mine get through",
+    "finishes only when left alone",
+    "i can finish my tower if my little sisters leave me be for a minute"
+  ],
+  "examples": [
+    {
+      "work": "Obstruction-Free Synchronization: Double-Ended Queues as an Example",
+      "kind": "paper",
+      "year": 2003,
+      "how": "Introduces the guarantee and shows it with a double-ended queue."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boost.Lockfree documentation",
+      "url": "https://www.boost.org/doc/libs/1_84_0/doc/html/lockfree.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Practical lock-freedom (Technical Report UCAM-CL-TR-579)",
+      "url": "https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-579.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Non-blocking algorithm (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Non-blocking_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

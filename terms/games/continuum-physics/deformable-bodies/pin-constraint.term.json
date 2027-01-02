@@ -1,0 +1,44 @@
+{
+  "term": "Pin constraint",
+  "aka": ["pinning"],
+  "meaning": "Hold chosen points of a cloth or soft object in place, or make them follow a moving hand, while the rest hangs and swings freely.",
+  "definition": "Constraint fixing chosen points of a simulated object to static or animated targets.",
+  "phrases": [
+    "hold the top corners of my curtain so it does not fall",
+    "fasten the cape to the shoulders while the rest flows",
+    "flag falls off its pole when the simulation starts",
+    "my banner drops to the floor on play, two corners should stay put",
+    "blender cloth tab asking for a vertex group of points that do not move",
+    "i grab a corner of the sheet, it goes with my mouse and the rest dangles",
+    "fixed corners hanging fabric",
+    "clothespegs for my digital laundry"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Chosen cloth points stay in place while the rest is simulated."
+    },
+    {
+      "work": "Houdini",
+      "kind": "software",
+      "year": null,
+      "how": "Its cloth tools can hold points or make them follow an animation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cloth: Shape - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/physics/cloth/settings/shape.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glue Constraint Relationship, Houdini documentation",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/glueconrel.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

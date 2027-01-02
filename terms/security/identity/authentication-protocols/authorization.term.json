@@ -1,0 +1,44 @@
+{
+  "term": "Authorization",
+  "aka": ["AuthZ"],
+  "meaning": "The system already knows who I am; now it decides what I may see or do there, and refuses the rest.",
+  "definition": "Determination of what an authenticated principal may access or do.",
+  "phrases": [
+    "logged in fine but it says I may not open this page",
+    "decide which staff may delete things and which may only read",
+    "hotel card opens my room but not the other rooms",
+    "interns can see everybody's salaries, i want only hr to see them",
+    "google docs, where i can read and comment but not edit",
+    "it knows my name but the delete button is gray for me",
+    "who may do what after login",
+    "everyone has a ticket, but only some may go backstage"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Repository roles decide who may read, change or administer a project."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Protection of Information in Computer Systems",
+      "url": "https://web.mit.edu/Saltzer/www/publications/protection/Basic.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Protection of Information in Computer Systems, University of Virginia copy",
+      "url": "https://www.cs.virginia.edu/~evans/cs551/saltzer/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Authorization",
+      "url": "https://en.wikipedia.org/wiki/Authorization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

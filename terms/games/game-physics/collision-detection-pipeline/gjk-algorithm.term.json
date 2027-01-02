@@ -1,0 +1,44 @@
+{
+  "term": "GJK algorithm",
+  "aka": ["GJK", "Gilbert-Johnson-Keerthi algorithm"],
+  "meaning": "A fast way to tell whether two shapes without dents overlap, or how far apart they are, by asking only for each shape's farthest point in a few directions.",
+  "definition": "Iterative algorithm for distance or overlap between convex shapes, searching their Minkowski difference for the origin.",
+  "phrases": [
+    "How do I find the shortest gap between two convex shapes",
+    "I want one overlap test that works for boxes, balls and capsules alike",
+    "Which method do 3D physics engines use to test convex shapes",
+    "my rocks are random dent-free lumps, i need their distance without testing every face",
+    "casey muratori's video where he adds points to a simplex until it holds the origin",
+    "it picks the outermost corner one way, then another, until they surround zero",
+    "convex distance using outermost points",
+    "three inventors' initials, tells if two bulgy things touch, what was it"
+  ],
+  "examples": [
+    {
+      "work": "Box2D",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it to compute the distance between convex shapes."
+    },
+    {
+      "work": "Bullet",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it for tests between general convex shapes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dyn4j: GJK (Gilbert-Johnson-Keerthi)",
+      "url": "https://dyn4j.org/2010/04/gjk-gilbert-johnson-keerthi/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Gilbert-Johnson-Keerthi distance algorithm",
+      "url": "https://en.wikipedia.org/wiki/GJK_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

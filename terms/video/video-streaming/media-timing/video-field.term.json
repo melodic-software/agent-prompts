@@ -1,0 +1,44 @@
+{
+  "term": "Video field",
+  "aka": ["Field"],
+  "meaning": "Half of a television picture: only the odd or only the even lines. Two of them, taken moments apart, make up one full picture.",
+  "definition": "Odd or even line set forming half of an interlaced video frame.",
+  "phrases": [
+    "old camcorder video shows comb-like stripes on moving things",
+    "separate the odd and even lines of an old TV recording",
+    "why old tube televisions drew every second line first",
+    "turn the half pictures of my old tape into smooth full ones",
+    "the upper first or lower first setting in after effects for old tv footage",
+    "one half picture has lines 1, 3, 5, the other has 2, 4, 6",
+    "half picture, every other line",
+    "two combs pushed into each other, each one is only half of the tv image"
+  ],
+  "examples": [
+    {
+      "work": "PlayStation 2",
+      "kind": "device",
+      "year": null,
+      "how": "Many of its games send alternating half-pictures to the television."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "x265 command line options",
+      "url": "https://x265.readthedocs.io/en/master/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Field (video) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Field_(video)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

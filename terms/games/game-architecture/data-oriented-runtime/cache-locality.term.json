@@ -1,0 +1,38 @@
+{
+  "term": "Cache locality",
+  "aka": ["data locality"],
+  "meaning": "Data that is used together lies close together and is used again soon, so the processor finds it in its fast nearby storage instead of waiting for main memory.",
+  "definition": "Degree to which a program's memory access pattern reuses cached and neighboring data.",
+  "phrases": [
+    "looping over objects scattered through memory is surprisingly slow",
+    "arrange data so the processor rarely waits for main memory",
+    "game with thousands of units got faster just by packing them in one array",
+    "same math, but going down the columns takes ten times as long as along the rows",
+    "unity dots talk about keeping things side by side that you use together",
+    "i walk through the list in order and it flies, jumping around in it crawls",
+    "keep related data near each other",
+    "salt, oil and pan within arm's reach, a cook's rule for data in a computer"
+  ],
+  "examples": [
+    {
+      "work": "Game Programming Patterns",
+      "kind": "book",
+      "year": 2014,
+      "how": "Has a chapter on arranging game data for the cache."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data Locality, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/data-locality.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Row Major vs Column Major Vector",
+      "url": "https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/geometry/row-major-vs-column-major-vector.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

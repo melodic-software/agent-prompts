@@ -1,0 +1,44 @@
+{
+  "term": "Zeroization",
+  "aka": [],
+  "meaning": "After use, a program or device overwrites its secret keys at once, so nobody can later dig them out of memory.",
+  "definition": "Deliberate overwriting of keys and other secrets so that they cannot be recovered.",
+  "phrases": [
+    "wipe a secret from memory as soon as the program is done",
+    "device should destroy its keys when someone opens the case",
+    "compiler removed my code that clears the password buffer",
+    "crash dump of our app contained the decryption key, it should have been gone by then",
+    "mission impossible message that destroys itself after use, but for keys in a device",
+    "after use i fill the buffer with zeros, somebody told me to",
+    "overwrite keys in memory after use",
+    "wipe the blackboard right after the secret, don't just leave the classroom"
+  ],
+  "examples": [
+    {
+      "work": "FIPS 140-3",
+      "kind": "standard",
+      "year": 2019,
+      "how": "Requires cryptographic modules to be able to erase their unprotected keys."
+    },
+    {
+      "work": "libsodium",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a function that clears memory and is not optimized away."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Zeroization, NIST CSRC Glossary",
+      "url": "https://csrc.nist.gov/glossary/term/zeroization",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zeroisation, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Zeroisation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Delta-state CRDT",
+  "aka": ["Delta CRDT", "δ-CRDT"],
+  "meaning": "Shared information whose copies always merge to the same result, where each device sends only the small piece that changed, and receiving a piece twice does no harm.",
+  "definition": "State-based CRDT that propagates small state deltas instead of the full state.",
+  "phrases": [
+    "merge copies by sending just the changed bit, not everything",
+    "updates that may arrive twice or late and still merge correctly",
+    "shared counter sends its whole contents every time and wastes data",
+    "our synced counter should ship only what is new, and duplicates must not hurt",
+    "akka servers pass around only small differences of a set and still end up equal",
+    "tiny fragments go between my devices, and getting one again changes nothing",
+    "mergeable small differences, duplicates harmless",
+    "i give my brother only the new puzzle pieces, and the same piece twice is fine"
+  ],
+  "examples": [
+    {
+      "work": "Delta State Replicated Data Types",
+      "kind": "paper",
+      "year": 2016,
+      "how": "Explains the approach and gives example data types."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Delta State Replicated Data Types",
+      "url": "https://arxiv.org/pdf/1603.01529",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conflict-free replicated data type",
+      "url": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

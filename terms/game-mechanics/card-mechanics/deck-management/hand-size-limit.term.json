@@ -1,0 +1,51 @@
+{
+  "term": "Hand size limit",
+  "aka": ["maximum hand size", "hand limit"],
+  "meaning": "You may only keep so many cards at once. Anything above that number must be thrown away or never reaches you.",
+  "definition": "Largest number of cards a player may hold, enforced continuously or at end of turn.",
+  "phrases": [
+    "why must I throw away cards at the end of my turn",
+    "stop players from hoarding cards forever",
+    "my new card burned because I was already holding ten in Hearthstone",
+    "one player sits on fifteen cards and it gets silly, how many is okay",
+    "marvel snap won't give me an eighth card when i already hold seven",
+    "i'm full, the new card just went up in flames",
+    "most cards you may hold",
+    "i only have room for so many eggs in my basket, same with cards"
+  ],
+  "examples": [
+    {
+      "work": "Slay the Spire",
+      "kind": "game",
+      "year": 2017,
+      "how": "Cards you would draw into a full hand are not added to it."
+    },
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "A card drawn into a full hand is destroyed and shown to both players."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Players with too many cards discard the extra ones as their turn ends."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magic: The Gathering rules",
+      "url": "https://en.wikipedia.org/wiki/Magic:_The_Gathering_rules",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Magic: The Gathering Comprehensive Rules, hyperlinked",
+      "url": "https://yawgatog.com/resources/magic-rules/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

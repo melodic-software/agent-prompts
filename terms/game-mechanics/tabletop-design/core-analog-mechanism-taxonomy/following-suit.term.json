@@ -1,0 +1,51 @@
+{
+  "term": "Following suit",
+  "aka": ["must-follow rule", "follow suit", "must-follow"],
+  "meaning": "If the first person plays a heart, I have to play a heart too if I have one; only otherwise may I put down something else.",
+  "definition": "Trick-taking obligation to play a card of the suit led if you hold one.",
+  "phrases": [
+    "why can't I play my best card when spades were started",
+    "rule that forces players to answer with the same symbol",
+    "in bridge or hearts, am I allowed to throw another color",
+    "my nephew throws any card he likes and says he didn't know",
+    "hearts on old windows won't let me play my ace because clubs came first",
+    "he put a diamond, i have two diamonds, so i have to use one of those",
+    "must match first card's suit",
+    "first guest comes in red, so whoever owns red has to wear it, for cards"
+  ],
+  "examples": [
+    {
+      "work": "The Crew: The Quest for Planet Nine",
+      "kind": "game",
+      "year": 2019,
+      "how": "Astronauts must match the color led, even while cooperating."
+    },
+    {
+      "work": "Wizard",
+      "kind": "game",
+      "year": 1984,
+      "how": "The suit led must be matched, but special cards are exempt."
+    },
+    {
+      "work": "Contract bridge",
+      "kind": "game",
+      "year": 1925,
+      "how": "Players must match the suit led whenever they can."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Following suit",
+      "url": "https://en.wikipedia.org/wiki/Following_suit",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pagat.com",
+      "url": "https://www.pagat.com/class/trick.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

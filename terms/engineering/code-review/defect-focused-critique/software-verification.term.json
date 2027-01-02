@@ -1,0 +1,38 @@
+{
+  "term": "Software verification",
+  "aka": ["Verification"],
+  "meaning": "Show that the program does what its written requirements say, regardless of whether those requirements are what people really need.",
+  "definition": "Confirmation through testing, review, analysis or proof that software meets its specified requirements.",
+  "phrases": [
+    "did we build it the way the document says",
+    "prove that the program meets every written requirement",
+    "aircraft software needs evidence that it matches its requirements",
+    "contract lists 300 demands, show point by point that the program meets them",
+    "barry boehm's question, are we building the product right",
+    "i hold the requirements document and tick off what the program does",
+    "program matches written specification proof",
+    "the house matches the drawing, whether you like living there is another question"
+  ],
+  "examples": [
+    {
+      "work": "DO-178C",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Sets out what evidence airborne software must provide."
+    }
+  ],
+  "sources": [
+    {
+      "title": "swehb.nasa.gov",
+      "url": "https://swehb.nasa.gov/spaces/SWEHBVD/pages/102695449/SWE-066+-+Perform+Testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software verification",
+      "url": "https://en.wikipedia.org/wiki/Software_verification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

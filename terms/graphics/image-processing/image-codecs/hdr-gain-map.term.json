@@ -1,0 +1,50 @@
+{
+  "term": "HDR gain map",
+  "aka": ["Gain map"],
+  "meaning": "One photo file holds a normal picture plus a hidden layer saying how much brighter each part may shine, so highlights glow on better screens while ordinary ones look right.",
+  "definition": "Auxiliary image holding per-pixel scaling that adapts a base picture to displays with different HDR headroom.",
+  "phrases": [
+    "some phone photos suddenly glow brighter than the rest of the screen",
+    "one photo file that suits both normal and extra-bright screens",
+    "sun in my phone picture loses its shine after sending it",
+    "same file looks dazzling on my phone but plain on the old laptop, how is that stored",
+    "pixel phones call it ultra hdr, what is inside that picture",
+    "scrolling instagram and one picture is suddenly so bright it hurts",
+    "extra brightness layer in photo",
+    "normal photo with an invisible sheet on top that says turn the lamp up here"
+  ],
+  "examples": [
+    {
+      "work": "ISO 21496-1",
+      "kind": "standard",
+      "year": 2025,
+      "how": "Defines how gain map data is stored and applied."
+    },
+    {
+      "work": "Ultra HDR (Android)",
+      "kind": "standard",
+      "year": 2023,
+      "how": "Embeds a gain map in an ordinary JPEG file."
+    },
+    {
+      "work": "iPhone",
+      "kind": "device",
+      "year": null,
+      "how": "Stores extra brightness data with photos for bright display."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ultra HDR Image Format - Android Developers",
+      "url": "https://developer.android.com/media/platform/hdr-image-format",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High-dynamic-range television",
+      "url": "https://en.wikipedia.org/wiki/High-dynamic-range_television",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Build graph",
+  "aka": ["Dependency graph", "build DAG", "build dependency graph"],
+  "meaning": "A map of all the pieces of a software project with arrows for what needs what, which the tool follows to decide the order of work.",
+  "definition": "Directed acyclic graph of build targets and their dependencies, which determines a valid build order.",
+  "phrases": [
+    "how does the build tool know what to compile first",
+    "picture of which parts of the project depend on which",
+    "which pieces could compile at the same time, and which must wait",
+    "why is this library part of my app at all, who asks for it",
+    "nx opens a web page with boxes and arrows for all our projects",
+    "i shuffled my project file and it still begins with the same part",
+    "project parts arrows compile order",
+    "socks before shoes, shirt before jacket, but for the parts of a program"
+  ],
+  "examples": [
+    {
+      "work": "Software Engineering at Google",
+      "kind": "book",
+      "year": 2020,
+      "how": "Explains how build systems turn targets into a graph."
+    },
+    {
+      "work": "Ninja",
+      "kind": "software",
+      "year": null,
+      "how": "Reads a graph of files and commands and runs what is outdated."
+    },
+    {
+      "work": "Nx",
+      "kind": "software",
+      "year": null,
+      "how": "Draws the projects of a repository and their dependencies."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bazel: Dependencies",
+      "url": "https://bazel.build/concepts/dependencies",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Build Systems à la Carte",
+      "url": "https://www.microsoft.com/en-us/research/uploads/prod/2018/03/build-systems.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

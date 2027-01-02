@@ -1,0 +1,50 @@
+{
+  "term": "ACES",
+  "aka": ["Academy Color Encoding System"],
+  "meaning": "One shared, industry-wide system that brings pictures from every camera and computer effect into the same color language, then prepares them for any cinema or home screen.",
+  "definition": "Academy color management standard defining color spaces, transforms and file formats from camera capture to finished master.",
+  "phrases": [
+    "footage from different cameras and effects studios never agrees on color",
+    "want a film industry standard for handling color from camera to archive",
+    "game engine setting that makes bright lights look filmic, named with four letters",
+    "three studios work on our film and every one uses another color system",
+    "the oscars people made a color system for movies, what is it",
+    "my video program offers a color choice with idt and odt, no idea what that is",
+    "shared movie color standard cameras",
+    "is there an esperanto for the colors of different film cameras"
+  ],
+  "examples": [
+    {
+      "work": "Chappie",
+      "kind": "film",
+      "year": 2015,
+      "how": "An early feature film made with this system across its effects work."
+    },
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a color management choice for a project."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Its filmic tone mapper is based on this standard."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ACES Documentation",
+      "url": "https://docs.acescentral.com/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Academy Color Encoding System",
+      "url": "https://en.wikipedia.org/wiki/Academy_Color_Encoding_System",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

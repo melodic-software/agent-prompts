@@ -1,0 +1,44 @@
+{
+  "term": "Structural equality",
+  "aka": ["Value equality"],
+  "meaning": "Two separate objects count as the same when all their contents match, even though they are stored in different places.",
+  "definition": "Equality of objects by type and contents rather than reference identity.",
+  "phrases": [
+    "two objects with identical contents, but the comparison says they differ",
+    "compare two addresses by their fields, not by where they are stored",
+    "my test fails although expected and actual print exactly the same",
+    "looking up a point in my list fails although the same point is in there",
+    "kotlin has == and ===, what is the first kind called",
+    "i made two same-looking lists in javascript and it says false",
+    "deep compare nested objects contents",
+    "two copies of harry potter are the same book to me, why not to the computer"
+  ],
+  "examples": [
+    {
+      "work": "Kotlin",
+      "kind": "software",
+      "year": null,
+      "how": "Its == operator compares contents, while === compares references."
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "Comparing two lists with == compares their elements."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Equality - Kotlin documentation",
+      "url": "https://kotlinlang.org/docs/equality.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Value Object (Martin Fowler)",
+      "url": "https://martinfowler.com/bliki/ValueObject.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

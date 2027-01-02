@@ -1,0 +1,44 @@
+{
+  "term": "GRPO",
+  "aka": ["group relative policy optimization"],
+  "meaning": "An AI writes several answers to the same question, each gets a score, and it learns to favor those that beat the average of that batch of attempts.",
+  "definition": "PPO variant that scores each response against the mean reward of its sampled group, without a critic.",
+  "phrases": [
+    "let the AI try each math problem many times and learn from the best",
+    "reward training needs a second network for estimates, can I skip that",
+    "how did DeepSeek-R1 learn to reason through step by step",
+    "ppo needs a value net that doesn't fit in memory, what works with only scores",
+    "deepseekmath paper compares many answers to one question and skips the value model",
+    "it prints eight tries for one sum, and those above the mean get a plus",
+    "reasoning reward training sampled answer groups",
+    "whole class solves one riddle and whoever did better than average gets a star"
+  ],
+  "examples": [
+    {
+      "work": "DeepSeek-R1",
+      "kind": "paper",
+      "year": 2025,
+      "how": "Trains reasoning with this method and automatically checked answers."
+    },
+    {
+      "work": "DeepSeekMath",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Introduces the method for mathematical reasoning."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GRPO Trainer (Hugging Face TRL)",
+      "url": "https://huggingface.co/docs/trl/grpo_trainer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+      "url": "https://arxiv.org/abs/2402.03300",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

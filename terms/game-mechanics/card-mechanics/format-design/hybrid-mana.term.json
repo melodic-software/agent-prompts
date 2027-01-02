@@ -1,0 +1,38 @@
+{
+  "term": "Hybrid mana",
+  "aka": ["hybrid cost", "hybrid mana cost"],
+  "meaning": "Part of a card's price can be paid with either of two colors, so a deck of just one of those colors can play it too.",
+  "definition": "Mana symbol payable in either of two ways, usually with either of two colors.",
+  "phrases": [
+    "symbol in the card's cost is half white and half blue",
+    "I want a two-faction card that either faction can play alone",
+    "the split-colored circles in the corner of a Ravnica card",
+    "my card should fit in the fire deck and also in the water deck, payable either way",
+    "kitchen finks in magic, pay it with green or with white, both work",
+    "circle with two halves in different colors, i could pay with the one i had",
+    "pay with either color symbol",
+    "a vending machine that takes pounds or euros, your pick, but for a spell"
+  ],
+  "examples": [
+    {
+      "work": "Ravnica: City of Guilds",
+      "kind": "game",
+      "year": 2005,
+      "how": "This Magic set introduced cards with split two-color cost symbols."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magic: The Gathering Comprehensive Rules, hyperlinked",
+      "url": "https://yawgatog.com/resources/magic-rules/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hybrid mana (MTG Wiki)",
+      "url": "https://mtg.wiki/page/Hybrid_mana",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

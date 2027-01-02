@@ -1,0 +1,38 @@
+{
+  "term": "Weight painting",
+  "aka": ["Skin weight painting"],
+  "meaning": "Brushing colors onto a 3D character's surface to set which inner bones pull which area, for example to repair an elbow that bends badly.",
+  "definition": "Editing of skin weights by brushing each bone's influence values onto the mesh.",
+  "phrases": [
+    "brush red and blue on a model to fix its elbow",
+    "sleeve follows the wrong arm, how do I correct it",
+    "3D tutorial where the character turns rainbow colored under a brush",
+    "the collarbone drags my character's ear along, i need to rub that pull off the model",
+    "that blender mode where the body turns blue and the chosen bone's area glows red",
+    "i dab on the shoulder with the mouse and it goes from blue to green to yellow",
+    "brush on which bone moves what",
+    "makeup artist here, they put colors on the digital body so that it bends nicely"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Has a mode of its own for it, with colors from blue to red."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Weight Paint - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/sculpt_paint/weight_paint/introduction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Retopology",
+      "url": "https://en.wikipedia.org/wiki/Retopology",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Advantage and disadvantage",
+  "aka": [],
+  "meaning": "When things favor you, you throw two dice and keep the higher one. When they are against you, you must keep the lower one.",
+  "definition": "Dice rule rolling a check twice and keeping the higher result, or the lower when hindered.",
+  "phrases": [
+    "roll two dice and keep only the better one",
+    "I want to make a roll easier without adding numbers to it",
+    "fantasy game where being hidden lets you throw the twenty-sided die twice",
+    "adding plus two and minus one all evening is annoying, i want something simpler",
+    "dungeons and dragons, attacking while lying down, throw twice and take the bad one",
+    "i throw two twenty-siders and the master says take the smaller number",
+    "roll twice keep higher or lower",
+    "two throws at the fair, only the best counts, or the worst if naughty"
+  ],
+  "examples": [
+    {
+      "work": "Baldur's Gate 3",
+      "kind": "game",
+      "year": 2020,
+      "how": "Attacks and checks use two dice when conditions help or hinder."
+    },
+    {
+      "work": "Dungeons & Dragons, fifth edition",
+      "kind": "game",
+      "year": 2014,
+      "how": "The circumstances decide which of two twenty-sided dice counts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "System Reference Document 5.1",
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Ability Scores - D&D Basic Rules",
+      "url": "https://www.dndbeyond.com/sources/basic-rules/using-ability-scores",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

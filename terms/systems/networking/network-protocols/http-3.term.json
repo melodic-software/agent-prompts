@@ -1,0 +1,50 @@
+{
+  "term": "HTTP/3",
+  "aka": ["h3", "HTTP over QUIC"],
+  "meaning": "The newest version of the rules for fetching web pages, where one lost piece no longer freezes the other files.",
+  "definition": "Third major HTTP version, mapping HTTP semantics onto QUIC instead of TCP.",
+  "phrases": [
+    "web pages stutter on bad mobile signal when one piece gets lost",
+    "newest way for browsers to load sites without the old TCP",
+    "why does my browser use UDP port 443 for YouTube",
+    "shop visitors on trains give up on my page, is there a more robust web version",
+    "cloudflare switch that lets visitors load my site over quic",
+    "browser tools now show a 3 at the protocol where there was a 2",
+    "web protocol version on quic udp",
+    "grandson says websites threw out tcp, what do they talk in now"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9114",
+      "kind": "standard",
+      "year": 2022,
+      "how": "Specifies how HTTP maps onto QUIC."
+    },
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it with sites that offer it."
+    },
+    {
+      "work": "YouTube",
+      "kind": "website",
+      "year": null,
+      "how": "Serves video over it to browsers that support it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9114: HTTP/3",
+      "url": "https://www.rfc-editor.org/rfc/rfc9114.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP/3",
+      "url": "https://en.wikipedia.org/wiki/HTTP%2F3",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

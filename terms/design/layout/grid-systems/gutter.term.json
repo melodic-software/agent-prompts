@@ -1,0 +1,50 @@
+{
+  "term": "Gutter",
+  "aka": ["grid gutter", "column gutter"],
+  "meaning": "The empty strip between two neighboring columns of text or boxes, which keeps them from touching or being read as one.",
+  "definition": "Space between adjacent columns or rows of a layout grid.",
+  "phrases": [
+    "two text columns sit so close that I read across both",
+    "set the space between columns, not around the page",
+    "empty strip between newspaper columns",
+    "boxes on my page look glued together, what is the setting for the gap",
+    "understanding comics has a chapter on the blank bit between two panels",
+    "thin white lane between the left and the right text",
+    "blank lane between neighboring columns",
+    "bricklayers call it a joint, what is it called between columns on a page"
+  ],
+  "examples": [
+    {
+      "work": "Adobe InDesign",
+      "kind": "software",
+      "year": null,
+      "how": "Lets the designer set the space between a page's columns."
+    },
+    {
+      "work": "Bootstrap",
+      "kind": "software",
+      "year": null,
+      "how": "Its grid puts adjustable space between the columns."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gutters, MDN Glossary",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Gutters",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2x Grid, IBM Design Language",
+      "url": "https://www.ibm.com/design/language/2x-grid/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Grids in Interface Designs",
+      "url": "https://www.nngroup.com/articles/using-grids-in-interface-designs/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

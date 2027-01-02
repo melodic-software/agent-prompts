@@ -1,0 +1,38 @@
+{
+  "term": "Quarantined LLM",
+  "aka": ["Q-LLM"],
+  "meaning": "Of two cooperating AIs, the one that reads strangers' mails and web pages but is allowed to do nothing else, in case the text tricks it.",
+  "definition": "In the Dual LLM pattern, tool-less model that processes untrusted content and is presumed compromisable.",
+  "phrases": [
+    "let an AI read suspicious mails without giving it any power",
+    "the reading AI got tricked, but it could not send or delete anything",
+    "assistant design with a separate powerless model for summarizing web pages",
+    "something must open the shady attachments for me without being able to act",
+    "hannibal lecter behind the glass reads and talks but touches nothing, as an ai",
+    "it reads the web page, hands over a summary, and has no buttons",
+    "isolated reader ai without tools",
+    "royal food taster for robots, if the page is bad only he gets sick"
+  ],
+  "examples": [
+    {
+      "work": "Defeating Prompt Injections by Design",
+      "kind": "paper",
+      "year": 2025,
+      "how": "A model without tools turns untrusted text into structured values"
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2505.02077",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Dual LLM pattern for building AI assistants that can resist prompt injection",
+      "url": "https://simonwillison.net/2023/Apr/25/dual-llm-pattern/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

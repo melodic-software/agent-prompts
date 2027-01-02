@@ -1,0 +1,50 @@
+{
+  "term": "Offline state",
+  "aka": ["Offline", "Disconnected state"],
+  "meaning": "Your device has no internet, and the app shows how it behaves then: what still works, what is saved for later, what is unavailable.",
+  "definition": "State of an app without network connectivity, defining what works and what waits.",
+  "phrases": [
+    "what should my app do when there is no internet",
+    "keep the app useful on a plane without a connection",
+    "notes app in the subway still opens but cannot send anything",
+    "field workers have no signal in the basement and still need their job list",
+    "google maps in the mountains, the downloaded area still works but no traffic info",
+    "wifi is off, i can still read my old messages but new ones wait",
+    "app without network what works",
+    "what the shop can still do during a power cut, only it's the internet that's away"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Shows a playable dinosaur page when there is no connection."
+    },
+    {
+      "work": "Google Docs",
+      "kind": "software",
+      "year": null,
+      "how": "Can keep documents editable without a connection and sync them later."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Offline UX design guidelines, web.dev",
+      "url": "https://web.dev/articles/offline-ux-design-guidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Client-side storage",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Client-side_storage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

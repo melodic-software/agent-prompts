@@ -1,0 +1,44 @@
+{
+  "term": "CLAHE",
+  "aka": ["Contrast-limited adaptive histogram equalization"],
+  "meaning": "Bring out hidden detail in foggy or dark pictures by boosting contrast separately in small tiles, with a cap so that grain does not explode.",
+  "definition": "Histogram equalization applied per tile, with a clip limit that restrains noise amplification.",
+  "phrases": [
+    "bring out faint details in a gray X-ray picture",
+    "contrast boost for the whole picture ruins bright parts, want it per area",
+    "foggy underwater photos need detail without blowing up the grain",
+    "my x-rays are dull and one brightness fix for everything blows out the bones",
+    "the opencv thing where you set a clip limit and a tile grid",
+    "picture is split into little squares and each one gets punchier on its own",
+    "local contrast tiles with limit",
+    "vet here, the dog's lung scan should be clearer in every corner, without more speckle"
+  ],
+  "examples": [
+    {
+      "work": "Graphics Gems IV",
+      "kind": "book",
+      "year": 1994,
+      "how": "Contains Karel Zuiderveld's chapter and code for the method"
+    },
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "Provides it as a ready-made contrast function"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Histograms - 2: Histogram Equalization - OpenCV",
+      "url": "https://docs.opencv.org/4.x/d5/daf/tutorial_py_histogram_equalization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adaptive histogram equalization",
+      "url": "https://en.wikipedia.org/wiki/CLAHE",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

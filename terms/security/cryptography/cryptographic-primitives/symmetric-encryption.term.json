@@ -1,0 +1,50 @@
+{
+  "term": "Symmetric encryption",
+  "aka": ["Symmetric-key encryption", "Secret-key encryption"],
+  "meaning": "The same secret locks and unlocks the data, so both sides must already have it; it is fast enough for whole disks and videos.",
+  "definition": "Encryption using one shared secret key both to encrypt and to decrypt.",
+  "phrases": [
+    "lock and unlock a file with one and the same secret",
+    "fast way to scramble large amounts of data",
+    "password-protected ZIP archive, what kind of protection is that",
+    "want to lock a big video so that my brother, who knows our password, can open it",
+    "like the enigma machine, both sides needed the same setting for the day",
+    "i typed the same password to lock the file and to open it again",
+    "one shared key both directions fast",
+    "one front door key, mum has it and i have it, it locks and opens"
+  ],
+  "examples": [
+    {
+      "work": "FIPS 197 (AES)",
+      "kind": "standard",
+      "year": 2001,
+      "how": "Defines the most widely used cipher of this kind."
+    },
+    {
+      "work": "BitLocker",
+      "kind": "software",
+      "year": null,
+      "how": "Encrypts whole Windows drives with a cipher of this kind."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9420: The Messaging Layer Security (MLS) Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc9420.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2505.02077",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Symmetric-key algorithm, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Symmetric-key_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Bounded staleness",
+  "aka": ["Bounded-staleness consistency"],
+  "meaning": "Reading from a nearby copy may give old data, but never older than an agreed limit, such as ten seconds or a hundred changes.",
+  "definition": "Consistency model in which reads lag writes by at most a configured time or number of versions.",
+  "phrases": [
+    "reads may be old, but never more than five seconds old",
+    "read from a nearby copy with a guaranteed maximum age",
+    "choosing how far behind reads can be in a cloud database",
+    "my dashboard may lag, but i must promise customers at most one minute",
+    "azure cosmos db has a setting for this between strong and session",
+    "i set it to ten seconds and copies that lag more no longer answer",
+    "maximum lag limit for reads",
+    "milk can be a few days old but not past the date, same for data"
+  ],
+  "examples": [
+    {
+      "work": "Azure Cosmos DB",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as one of its selectable consistency levels."
+    },
+    {
+      "work": "CockroachDB",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it for reads from nearby replicas."
+    },
+    {
+      "work": "Google Cloud Spanner",
+      "kind": "software",
+      "year": null,
+      "how": "Lets reads choose data within a maximum staleness."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Consistency levels in Azure Cosmos DB (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Follower Reads",
+      "url": "https://www.cockroachlabs.com/docs/stable/follower-reads",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

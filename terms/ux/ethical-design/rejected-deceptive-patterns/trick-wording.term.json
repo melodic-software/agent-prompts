@@ -1,0 +1,38 @@
+{
+  "term": "Trick wording",
+  "aka": ["trick question"],
+  "meaning": "A question or checkbox is phrased so confusingly, for example with two negatives, that you agree to something you meant to refuse.",
+  "definition": "Deceptive pattern using confusing or ambiguous language, such as double negatives, to mislead users' choices.",
+  "phrases": [
+    "do I tick this box to get emails or to avoid them",
+    "write a checkbox text that nobody can misunderstand",
+    "form says uncheck if you would not prefer to receive offers",
+    "i read the sentence three times and still signed up for the wrong thing",
+    "like those referendum questions where you have to vote no to keep something",
+    "it says don't not send me offers, no idea whether to click",
+    "confusing checkbox, double negative sentence",
+    "teacher asks who doesn't not want homework and the wrong hands go up"
+  ],
+  "examples": [
+    {
+      "work": "Dark Patterns at Scale",
+      "kind": "paper",
+      "year": 2019,
+      "how": "Lists confusing questions on shopping sites as trick questions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "An Ontology of Dark Patterns Knowledge (Gray et al.)",
+      "url": "https://arxiv.org/pdf/2309.09640",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deceptive Patterns: Trick wording",
+      "url": "https://www.deceptive.design/types/trick-wording",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

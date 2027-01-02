@@ -1,0 +1,50 @@
+{
+  "term": "Sloppy quorum",
+  "aka": [],
+  "meaning": "When the machines that normally keep an item cannot be reached, enough other machines stand in to accept the change, though a later reader may miss it.",
+  "definition": "Quorum that may count stand-in nodes outside the data's designated replicas.",
+  "phrases": [
+    "shopping cart must accept items even while its usual servers are down",
+    "let any reachable servers stand in to confirm a save",
+    "read returned old data although enough servers had confirmed the write",
+    "i would rather take the order on any server than turn the customer away",
+    "amazon's dynamo paper, where other machines hold the cart until the real owners return",
+    "the three servers for my record are gone, yet saving works because strangers said yes",
+    "substitute servers count toward the vote",
+    "jury members are missing, so we grab people from the hallway to reach the number"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Explains it with a discussion of writing to unusual nodes during outages."
+    },
+    {
+      "work": "Dynamo: Amazon's Highly Available Key-value Store",
+      "kind": "paper",
+      "year": 2007,
+      "how": "Introduces it to keep writes possible during failures."
+    },
+    {
+      "work": "Riak KV",
+      "kind": "software",
+      "year": null,
+      "how": "Lets fallback nodes answer when primary nodes are unavailable."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Riak KV documentation: Glossary",
+      "url": "https://docs.riak.com/riak/kv/latest/learn/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamo: Amazon's Highly Available Key-value Store",
+      "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

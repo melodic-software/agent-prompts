@@ -1,0 +1,50 @@
+{
+  "term": "Confirmation dialog",
+  "aka": ["confirmation prompt", "confirmation modal"],
+  "meaning": "Before something serious happens, such as deleting a file, a small window asks whether I am sure, and nothing happens until I answer.",
+  "definition": "Alert dialog asking the user to confirm an action before it is carried out.",
+  "phrases": [
+    "it asks \"Are you sure?\" before it deletes anything",
+    "stop people from erasing their work by one wrong click",
+    "game asks whether I really want to quit without saving",
+    "somebody emptied the customer list by accident, make them answer yes or no first",
+    "windows used to ask if i really wanted to send that to the recycle bin",
+    "i pressed delete and now it wants to know again if i mean it",
+    "really delete, yes or no",
+    "like mom asking \"really?\" before i throw away my drawing"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Deleting a repository asks the owner to approve it explicitly."
+    },
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Emptying the Recycle Bin asks for approval first."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dialogs, GNOME Human Interface Guidelines",
+      "url": "https://developer.gnome.org/hig/patterns/feedback/dialogs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Dialog_box",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Confirmation Dialogs Can Prevent User Errors, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/confirmation-dialog/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Bézier curve",
+  "aka": ["Bezier curve"],
+  "meaning": "A smooth curve you bend with handles: it starts and ends at set points, while the handles between pull it toward them without lying on it.",
+  "definition": "Parametric curve from first to last control point, shaped by the intermediate control points.",
+  "phrases": [
+    "the bendy line with little handles in drawing programs",
+    "draw a smooth swoosh by dragging two handles",
+    "how do fonts store their round letter shapes",
+    "i need a rounded road between two crossings that i can bend by pulling",
+    "the photoshop pen where you pull whiskers out of a point to round the line",
+    "i pull a little lever beside the line and it bulges out",
+    "bendy line with pull handles",
+    "i cut vinyl signs, the cutter file is full of round lines with pull points"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Illustrator",
+      "kind": "software",
+      "year": null,
+      "how": "Artists shape paths by pulling handles at anchor points."
+    },
+    {
+      "work": "Figma",
+      "kind": "software",
+      "year": null,
+      "how": "The pen tool draws shapes with draggable curve handles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cg.tuwien.ac.at",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2016/JAHRMANN-2016-IGR/JAHRMANN-2016-IGR-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bézier curve, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/B%C3%A9zier_curve",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3, Chapter 25: Rendering Vector Art on the GPU",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-iv-image-effects/chapter-25-rendering-vector-art-gpu",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

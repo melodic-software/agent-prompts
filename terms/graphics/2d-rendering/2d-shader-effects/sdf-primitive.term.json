@@ -1,0 +1,38 @@
+{
+  "term": "SDF primitive",
+  "aka": [],
+  "meaning": "A basic shape, such as a circle or box, described only by a formula that tells how far any point is from its edge.",
+  "definition": "Basic shape defined by a signed distance function: distance to its edge, negative inside.",
+  "phrases": [
+    "formula that gives how far a point is from a box",
+    "draw a rounded box in a shader without any image or triangles",
+    "ready-made circle and star formulas that people combine on Shadertoy",
+    "need the math for a capsule or a hexagon in my shader",
+    "inigo quilez page with lots of little shape functions",
+    "length of p minus radius gives me a round one, what about a star",
+    "distance formula for basic shapes",
+    "math teacher here, negative inside the square, zero on the border, positive outside"
+  ],
+  "examples": [
+    {
+      "work": "Shadertoy",
+      "kind": "website",
+      "year": null,
+      "how": "Many shared shaders build pictures from such shape formulas."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.rs",
+      "url": "https://docs.rs/arcane-core/0.23.1/src/arcane_core/renderer/sdf.rs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Signed Distance Fields Dynamic Diffuse Global Illumination",
+      "url": "https://arxiv.org/pdf/2007.14394",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

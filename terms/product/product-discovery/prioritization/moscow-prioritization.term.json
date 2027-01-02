@@ -1,0 +1,38 @@
+{
+  "term": "MoSCoW prioritization",
+  "aka": ["MoSCoW method", "MoSCoW analysis"],
+  "meaning": "Sorting everything people want from a project into four groups: essential, important, nice to have, and not this time.",
+  "definition": "Prioritization technique sorting requirements into must have, should have, could have and won't have this time.",
+  "phrases": [
+    "deadline is fixed, so how do we agree on what can be left out",
+    "every stakeholder says that their wish is the most important one",
+    "list with four headings, the last one for things we will not do now",
+    "the customer wants forty things by june and we can do twelve",
+    "packing for camping: tent for sure, chairs if possible, guitar maybe, tv stays home",
+    "four piles of cards: needed, better with it, if there's time, not now",
+    "sort project wishes into four groups",
+    "that method for sorting wishes that sounds like the russian capital"
+  ],
+  "examples": [
+    {
+      "work": "Case Method Fast-Track: A RAD Approach",
+      "kind": "book",
+      "year": 1994,
+      "how": "Early book by Dai Clegg, who created the method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MoSCoW method (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/MoSCoW_method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "atlassian.com",
+      "url": "https://www.atlassian.com/agile/software-development/bug-triage",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

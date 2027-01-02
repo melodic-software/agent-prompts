@@ -1,0 +1,44 @@
+{
+  "term": "Constant frame rate",
+  "aka": ["CFR"],
+  "meaning": "A video in which every picture stays on screen for exactly the same time, so editing programs keep the sound matched, unlike many phone and screen recordings.",
+  "definition": "Video timing with a fixed interval between successive frames.",
+  "phrases": [
+    "phone video gets out of step with the sound in my editor",
+    "convert a screen recording so all pictures are evenly spaced",
+    "which setting in HandBrake keeps the sound matched for editing",
+    "game capture plays fine but the voice runs away once it's in my edit",
+    "obs keeps the gaps between pictures even, my iphone does not",
+    "info window says exactly 30, not minimum 24 and maximum 31",
+    "steady fps instead of varying",
+    "pictures that change like a metronome, never early, never late"
+  ],
+  "examples": [
+    {
+      "work": "FFmpeg",
+      "kind": "software",
+      "year": null,
+      "how": "Can duplicate or drop pictures to reach an even rate."
+    },
+    {
+      "work": "HandBrake",
+      "kind": "software",
+      "year": null,
+      "how": "The video settings offer a choice between constant and variable rate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ffmpeg Documentation",
+      "url": "https://ffmpeg.org/ffmpeg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "x265 command line options",
+      "url": "https://x265.readthedocs.io/en/master/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

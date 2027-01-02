@@ -1,0 +1,44 @@
+{
+  "term": "stale-if-error",
+  "aka": ["stale-on-error", "serve stale on error"],
+  "meaning": "The main server breaks, and visitors get the last saved page, although it is out of date, instead of a failure message.",
+  "definition": "Cache-Control extension letting caches serve a stale response when errors prevent getting a fresh one.",
+  "phrases": [
+    "show the last saved page when our server is down",
+    "visitors see a 500 page although an older copy still exists",
+    "news site backend crashed, but readers should still get yesterday's articles",
+    "our api goes down twice a week and i don't want users to notice",
+    "cloudflare always online shows an old page when the site is dead, is there a header for that",
+    "the site was broken but i got an old page and no error",
+    "old copy instead of error page",
+    "if today's newspaper does not arrive, my kiosk hands out yesterday's, can a website do that"
+  ],
+  "examples": [
+    {
+      "work": "RFC 5861: HTTP Cache-Control Extensions for Stale Content",
+      "kind": "standard",
+      "year": 2010,
+      "how": "Defines the directive."
+    },
+    {
+      "work": "Fastly",
+      "kind": "software",
+      "year": null,
+      "how": "Can serve stale content when the origin fails."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 5861: HTTP Cache-Control Extensions for Stale Content",
+      "url": "https://www.rfc-editor.org/rfc/rfc5861.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache-Control header (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

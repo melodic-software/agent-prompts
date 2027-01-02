@@ -1,0 +1,51 @@
+{
+  "term": "Status effect",
+  "aka": ["status ailment", "status condition"],
+  "meaning": "A temporary state such as poisoned, asleep, burning or strengthened that stays on a character for a while and changes what happens to them.",
+  "definition": "Temporary condition, beneficial or harmful, that modifies a character's stats, abilities or behavior.",
+  "phrases": [
+    "little icons under the health bar like poisoned or asleep",
+    "I need lasting conditions such as burning, frozen or strengthened",
+    "my Pokémon is paralyzed and sometimes cannot move",
+    "something is wrong with my hero, he keeps losing health and glows green",
+    "ate rotten flesh in minecraft and my food bar turned green for a while",
+    "tiny picture of a flame next to my name counts down ten seconds",
+    "temporary good or bad condition character",
+    "nurse here: how do games show that a hero is ill, drowsy or frozen"
+  ],
+  "examples": [
+    {
+      "work": "Persona 5",
+      "kind": "game",
+      "year": 2016,
+      "how": "Conditions such as burn, sleep and confusion change what fighters can do."
+    },
+    {
+      "work": "Pokémon Red and Green",
+      "kind": "game",
+      "year": 1996,
+      "how": "Pokémon can be poisoned, burned, paralyzed, frozen or put to sleep."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dl.digra.org",
+      "url": "https://dl.digra.org/index.php/dl/article/download/2805/2789/2848",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Status effect",
+      "url": "https://en.wikipedia.org/wiki/Status_effect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Terror Radius",
+      "url": "https://deadbydaylight.wiki.gg/wiki/Terror_Radius",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

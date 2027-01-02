@@ -1,0 +1,44 @@
+{
+  "term": "Retained mode",
+  "aka": ["retained-mode rendering", "retained-mode graphics"],
+  "meaning": "The program describes its shapes once, and the graphics system remembers them and redraws them by itself whenever something changes.",
+  "definition": "Graphics API style in which the library keeps a scene model and redraws from it.",
+  "phrases": [
+    "I want to change one shape and have the picture update itself",
+    "graphics library that remembers my objects so I need not redraw them",
+    "why does a circle on a web page stay without any drawing loop",
+    "tired of repainting each frame by hand, the library should keep track of my shapes",
+    "svg in the browser keeps each circle as a thing i can click, canvas does not",
+    "i create a rectangle object, change its color later, and the window follows",
+    "persistent shape objects, automatic repaint",
+    "felt board where the pieces stay put, not a whiteboard that i must clean and draw again"
+  ],
+  "examples": [
+    {
+      "work": "Scalable Vector Graphics",
+      "kind": "standard",
+      "year": 2001,
+      "how": "Browsers keep each shape as an object that scripts can change."
+    },
+    {
+      "work": "Windows Presentation Foundation",
+      "kind": "software",
+      "year": null,
+      "how": "Programs describe objects, and the system keeps and redraws them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Retained Mode Versus Immediate Mode",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/learnwin32/retained-mode-versus-immediate-mode",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Retained mode",
+      "url": "https://en.wikipedia.org/wiki/Retained_mode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

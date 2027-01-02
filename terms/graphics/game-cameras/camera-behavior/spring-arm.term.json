@@ -1,0 +1,44 @@
+{
+  "term": "Spring arm",
+  "aka": ["camera boom"],
+  "meaning": "An invisible stick holds the view behind your hero; it gets shorter when a wall is in the way and stretches again afterward.",
+  "definition": "Engine component holding a camera at set distance, shortening when geometry intervenes.",
+  "phrases": [
+    "hold the view behind my hero but pull it in at walls",
+    "the view goes through walls when I back into a corner",
+    "which part in the game engine holds the view behind the character",
+    "my view ends up inside the bookshelf whenever the hero stands close to it",
+    "unreal, the red line between the hero and the camera that reacts to walls",
+    "i back against a wall and the view slides in close, then out again",
+    "stretchy pole between hero and camera",
+    "selfie stick that shortens by itself when there is no room"
+  ],
+  "examples": [
+    {
+      "work": "Godot",
+      "kind": "software",
+      "year": null,
+      "how": "A ready-made node keeps the camera out of walls."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "A ready-made component holds the camera behind the character."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Third-person camera with spring arm (Godot documentation)",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/spring_arm.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "forums.unrealengine.com",
+      "url": "https://forums.unrealengine.com/t/changing-camera-speed-based-on-zoom-distance/2576753",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

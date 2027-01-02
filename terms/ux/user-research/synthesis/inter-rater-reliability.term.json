@@ -1,0 +1,50 @@
+{
+  "term": "Inter-rater reliability",
+  "aka": [
+    "Inter-annotator agreement",
+    "IAA",
+    "inter-rater agreement",
+    "IRR",
+    "inter-coder reliability"
+  ],
+  "meaning": "Several people sort or score the same material separately, and you want a number for how far their judgments match beyond lucky coincidence.",
+  "definition": "Degree of agreement among independent raters on the same items, often as a chance-corrected coefficient.",
+  "phrases": [
+    "two of us tagged the same interviews and got very different results",
+    "number that shows whether our reviewers score things the same way",
+    "three teachers grade the same essay, how consistent are they",
+    "a reviewer wants proof that our tagging isn't just one person's opinion",
+    "figure skating judges hold up different numbers, how do you calculate whether they agree",
+    "i put it under price, she put it under trust, we matched on 14 of 20",
+    "agreement score between two judges",
+    "two doctors look at the same x-rays, how often do they say the same thing"
+  ],
+  "examples": [
+    {
+      "work": "A Coefficient of Agreement for Nominal Scales",
+      "kind": "paper",
+      "year": 1960,
+      "how": "Jacob Cohen introduces kappa for agreement between two judges."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Guidelines for developing, translating, and validating a questionnaire in perioperative and pain medicine",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5463570/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inter-rater reliability - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Inter-rater_reliability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM Evals: Everything You Need to Know (Hamel Husain and Shreya Shankar)",
+      "url": "https://hamel.dev/blog/posts/evals-faq/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

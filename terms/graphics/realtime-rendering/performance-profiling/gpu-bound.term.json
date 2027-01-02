@@ -1,0 +1,50 @@
+{
+  "term": "GPU-bound",
+  "aka": ["GPU-limited", "GPU bottleneck"],
+  "meaning": "The graphics card is what holds the game back: the rest of the computer finishes early and waits for the picture, so lowering the resolution makes it run faster.",
+  "definition": "Frame or workload time set by the GPU, leaving the CPU waiting.",
+  "phrases": [
+    "lowering the resolution gives me many more frames per second",
+    "find out if my graphics card is the part that holds the game back",
+    "a faster processor changed nothing in my game at 4K",
+    "slideshow on ultra, flies on low, which part do i have to replace",
+    "cyberpunk with ray tracing only runs well if i shrink the picture",
+    "overlay says graphics 99 percent, processor half asleep",
+    "graphics card is the limit frames",
+    "the painter is too slow and the guy handing him sketches stands around, inside my pc"
+  ],
+  "examples": [
+    {
+      "work": "Cyberpunk 2077",
+      "kind": "game",
+      "year": 2020,
+      "how": "With heavy ray tracing at high resolution, the graphics card usually sets the pace."
+    },
+    {
+      "work": "Gears 5",
+      "kind": "game",
+      "year": 2019,
+      "how": "Its built-in benchmark reports how often the graphics card was the limit."
+    },
+    {
+      "work": "Crysis",
+      "kind": "game",
+      "year": 2007,
+      "how": "Became famous for overwhelming the graphics cards of its time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Best practices for profiling game performance, Unity",
+      "url": "https://unity.com/how-to/best-practices-for-profiling-game-performance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding performance for mixed reality, Microsoft",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/develop/advanced-concepts/understanding-performance-for-mixed-reality",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

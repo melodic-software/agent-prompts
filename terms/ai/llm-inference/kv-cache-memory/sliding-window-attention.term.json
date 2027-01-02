@@ -1,0 +1,50 @@
+{
+  "term": "Sliding window attention",
+  "aka": ["SWA"],
+  "meaning": "While reading, an AI lets each word look back only at a fixed number of the most recent words, instead of at the whole text.",
+  "definition": "Attention restricting each token to a fixed window of recent tokens, so cost grows linearly.",
+  "phrases": [
+    "model directly looks at only the last few thousand words",
+    "keep memory use constant however long the text becomes",
+    "Mistral 7B reads long texts by looking back a limited distance",
+    "cost grows with the square of the text, can each word just look at the ones shortly before",
+    "gemma 3 alternates layers that see everything with layers that see only 1024 words",
+    "the picture is a diagonal stripe instead of a full triangle",
+    "limited look-back fixed recent words",
+    "driver whose mirror shows the last kilometer but not the start of the trip"
+  ],
+  "examples": [
+    {
+      "work": "Mistral 7B",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Uses it to handle longer texts at lower cost."
+    },
+    {
+      "work": "Longformer: The Long-Document Transformer",
+      "kind": "paper",
+      "year": 2020,
+      "how": "Combines it with global attention for long documents."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FlexAttention: The Flexibility of PyTorch with the Performance of FlashAttention",
+      "url": "https://pytorch.org/blog/flexattention/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache strategies (Hugging Face Transformers)",
+      "url": "https://huggingface.co/docs/transformers/kv_cache",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mistral 7B",
+      "url": "https://arxiv.org/abs/2310.06825",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Microservices",
+  "aka": ["microservice architecture"],
+  "meaning": "One big online product is really many small independent programs, each doing one business job, run by its own team, updated separately, and talking to the others over the network.",
+  "definition": "Architecture style of small, independently deployable services, each owning a business capability, communicating over a network.",
+  "phrases": [
+    "recommendations broke on the site but everything else kept working",
+    "let each team release its part without waiting for the others",
+    "how do large streaming sites split their backend into small programs",
+    "forty developers wait for the same release train, every group should ship alone",
+    "uber has thousands of little server programs, one for fares, one for maps",
+    "on my screen are thirty repos, each a little server with its own job",
+    "many tiny servers, one job each",
+    "food court with many small kitchens instead of one giant restaurant, for websites"
+  ],
+  "examples": [
+    {
+      "work": "Building Microservices",
+      "kind": "book",
+      "year": 2015,
+      "how": "Sam Newman explains how to design, split and run such systems."
+    },
+    {
+      "work": "Netflix",
+      "kind": "website",
+      "year": null,
+      "how": "Its streaming backend is a widely told example of this style."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microservices",
+      "url": "https://en.wikipedia.org/wiki/Microservices",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microservices",
+      "url": "https://martinfowler.com/articles/microservices.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

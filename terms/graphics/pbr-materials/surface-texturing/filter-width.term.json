@@ -1,0 +1,44 @@
+{
+  "term": "Filter width",
+  "aka": ["pixel footprint", "filter footprint"],
+  "meaning": "The size of the patch of a surface that one dot of the screen covers: tiny up close, huge far away, and used to decide how much to blur.",
+  "definition": "Extent of surface or texture one pixel covers, over which a shader filters.",
+  "phrases": [
+    "how much of the pattern does one screen dot cover",
+    "need to know how far to blur a checkerboard in the distance",
+    "shader math stripes shimmer because each dot covers many of them",
+    "my shader must know how big a screen dot is before softening the stripes",
+    "that f-something function on shadertoy, how fast a value changes between two dots",
+    "near my feet one tile fills many dots, far off one dot swallows many tiles",
+    "ground covered per pixel",
+    "how many centimeters of field fall into one dot of my aerial photo"
+  ],
+  "examples": [
+    {
+      "work": "Texturing and Modeling: A Procedural Approach",
+      "kind": "book",
+      "year": 1994,
+      "how": "Explains how procedural textures use it to avoid aliasing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Image Texture, Physically Based Rendering",
+      "url": "https://www.pbr-book.org/3ed-2018/Texture/Image_Texture",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems: Fast Filter-Width Estimates with Texture Maps",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-iv-image-processing/chapter-25-fast-filter-width-estimates-texture-maps",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inigo Quilez: Filtering procedurals",
+      "url": "https://iquilezles.org/articles/filtering/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

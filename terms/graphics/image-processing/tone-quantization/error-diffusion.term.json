@@ -1,0 +1,50 @@
+{
+  "term": "Error diffusion",
+  "aka": ["Error-diffusion dithering"],
+  "meaning": "Turning a photo into few colors point by point, and passing each rounding mistake on to the neighbors, which gives irregular, natural-looking speckles.",
+  "definition": "Dithering that quantizes pixels in sequence and distributes each quantization error to unprocessed neighbors.",
+  "phrases": [
+    "convert a photo to pure black and white dots without a grid pattern",
+    "speckles look like crawling worms in the light areas",
+    "the scattered dot look of photos on early black and white Macs",
+    "receipt printer turns portraits into black blobs, i want loose dots without a grid",
+    "photoshop bitmap mode, the choice that is neither halftone nor pattern",
+    "each dot becomes black or white and what was wrong gets pushed to the next dots",
+    "pass rounding leftovers to neighbors",
+    "paying only in whole coins and carrying the missing cents over to the next shop"
+  ],
+  "examples": [
+    {
+      "work": "An Adaptive Algorithm for Spatial Greyscale",
+      "kind": "paper",
+      "year": 1976,
+      "how": "Floyd and Steinberg present their well-known version of the method."
+    },
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Offers diffusion as a dither option for images with few colors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cs.cmu.edu",
+      "url": "https://www.cs.cmu.edu/~ILIM/publications/PDFs/VNS-CCD14.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Error diffusion",
+      "url": "https://en.wikipedia.org/wiki/Error_diffusion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

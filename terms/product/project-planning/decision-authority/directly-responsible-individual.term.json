@@ -1,0 +1,38 @@
+{
+  "term": "Directly responsible individual",
+  "aka": ["DRI"],
+  "meaning": "One named person, not a group, who must make sure a certain thing gets done and whom everyone asks about it.",
+  "definition": "Single named person accountable for a project, task or decision, however many contribute.",
+  "phrases": [
+    "everybody thought somebody else was taking care of it",
+    "put exactly one name next to every task from the meeting",
+    "at Apple each agenda item supposedly has one person's name on it",
+    "after each meeting nothing happens because the whole team is in charge",
+    "gitlab handbook has three letters for the person in charge of an issue",
+    "i open the task and see just one face, she has to see it through",
+    "one accountable owner per task",
+    "two babysitters each thought the other had fed the baby, so pick one"
+  ],
+  "examples": [
+    {
+      "work": "GitLab Handbook",
+      "kind": "website",
+      "year": null,
+      "how": "Explains how the company assigns one owner per project or decision."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Directly Responsible Individuals (DRI)",
+      "url": "https://handbook.gitlab.com/handbook/people-group/directly-responsible-individuals/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Directly responsible individual",
+      "url": "https://en.wikipedia.org/wiki/Directly_Responsible_Individual",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

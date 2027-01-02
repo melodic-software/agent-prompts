@@ -1,0 +1,50 @@
+{
+  "term": "Guidance scale",
+  "aka": ["CFG scale"],
+  "meaning": "The number in an AI picture tool that sets how hard it sticks to my words: low wanders off freely, high obeys but looks harsh and oversaturated.",
+  "definition": "Classifier-free guidance weight setting how strongly each denoising step is pushed toward the prompt.",
+  "phrases": [
+    "AI pictures look burnt and oversaturated when I turn the prompt strength up",
+    "which slider makes the AI follow my text more closely",
+    "what does the 7.5 setting in Stable Diffusion do",
+    "ai doesn't listen to my description enough, where do i make it stricter",
+    "number in automatic1111 near the steps, i always left it on seven",
+    "i push it up to 20 and all the colors scream at me",
+    "strictness number for ai drawing",
+    "is there a knob for how bossy i am with the drawing robot"
+  ],
+  "examples": [
+    {
+      "work": "ComfyUI",
+      "kind": "software",
+      "year": null,
+      "how": "The sampler node has a field for it."
+    },
+    {
+      "work": "Stable Diffusion web UI",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a slider beside the prompt."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Text-to-image, Diffusers documentation",
+      "url": "https://huggingface.co/docs/diffusers/api/pipelines/stable_diffusion/text2img",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Direct Inversion: Boosting Diffusion-based Editing with 3 Lines of Code",
+      "url": "https://ar5iv.labs.arxiv.org/html/2310.01506",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HunyuanVideo",
+      "url": "https://github.com/Tencent/HunyuanVideo",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

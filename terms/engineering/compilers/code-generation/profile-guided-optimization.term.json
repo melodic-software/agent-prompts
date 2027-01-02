@@ -1,0 +1,50 @@
+{
+  "term": "Profile-guided optimization",
+  "aka": ["PGO", "Feedback-directed optimization", "FDO"],
+  "meaning": "You run a trial version of your program on typical work, record which parts are busiest, then build it again so those parts become faster.",
+  "definition": "Optimization guided by execution profiles from representative runs, favoring hot functions and branches.",
+  "phrases": [
+    "use recordings of real runs to build a faster version of my program",
+    "browser got faster just by being rebuilt with usage data",
+    "tell the build which branches are usually taken",
+    "my server always does the same few things, can the build learn from that",
+    "python's --enable-optimizations runs the tests first and then builds again",
+    "build, click around in the program, build once more, and it's quicker",
+    "record usage, then rebuild",
+    "i'm a gardener, i watch where people walk, then lay the path, can apps be built that way"
+  ],
+  "examples": [
+    {
+      "work": "Go",
+      "kind": "software",
+      "year": null,
+      "how": "Its compiler accepts a CPU profile from production as build input."
+    },
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Its release builds are optimized with profiles of typical browsing."
+    },
+    {
+      "work": "Mozilla Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "Its release builds use a profile gathered from a training run."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Profile-guided optimization",
+      "url": "https://go.dev/doc/pgo",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Profile-guided optimization",
+      "url": "https://en.wikipedia.org/wiki/Profile-guided_optimization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

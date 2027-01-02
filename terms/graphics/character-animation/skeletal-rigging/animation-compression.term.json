@@ -1,0 +1,44 @@
+{
+  "term": "Animation compression",
+  "aka": [],
+  "meaning": "Stored character movements take up too much memory, so they are shrunk by dropping or rounding values, ideally without any visible change.",
+  "definition": "Reduction of animation data by removing redundant keyframes and quantizing values within an error tolerance.",
+  "phrases": [
+    "make character movement files smaller without seeing a difference",
+    "hundreds of recorded moves fill up the memory of my game",
+    "fingers tremble slightly after I shrank the movement files",
+    "my game download is huge because of all the dance moves",
+    "what mp3 did for songs, i need for character moves",
+    "file was forty megabytes, now it is three, and he still walks the same",
+    "shrink size of motion files",
+    "is there a vacuum bag for a thousand recorded moves, they do not fit in the closet"
+  ],
+  "examples": [
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Import settings of a clip include the compression method."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "It compresses imported movement clips and offers several methods."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Animation Compression: Table of Contents",
+      "url": "https://nfrechette.github.io/2016/10/21/anim_compression_toc/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Animation Compression Library",
+      "url": "https://github.com/nfrechette/acl",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

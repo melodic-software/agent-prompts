@@ -1,0 +1,44 @@
+{
+  "term": "Camera intrinsics",
+  "aka": ["intrinsic parameters", "intrinsics"],
+  "meaning": "The numbers for the inside of a camera: how strongly it zooms, where the middle of its picture lies and how its lens bends lines.",
+  "definition": "Camera parameters mapping view directions to pixels: focal length, principal point and usually lens distortion.",
+  "phrases": [
+    "straight walls bend in my photos and the 3D scan comes out warped",
+    "describe my camera's zoom and lens to a program",
+    "which camera numbers stay the same when I move the tripod",
+    "measuring things in my webcam picture is always off, teach the program my lens",
+    "printing a chessboard and waving it in front of the webcam for opencv",
+    "everything near the edges of my gopro picture bulges, which values fix that",
+    "focal length center distortion values",
+    "the eyeglass prescription of a camera, the same wherever it goes"
+  ],
+  "examples": [
+    {
+      "work": "COLMAP",
+      "kind": "software",
+      "year": null,
+      "how": "Stores focal length, image center and distortion for each camera."
+    },
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "Estimates them from photos of a printed chessboard."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Camera Calibration, OpenCV documentation",
+      "url": "https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Camera resectioning",
+      "url": "https://en.wikipedia.org/wiki/Camera_resectioning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

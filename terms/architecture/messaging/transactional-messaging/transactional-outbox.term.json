@@ -1,0 +1,44 @@
+{
+  "term": "Transactional outbox",
+  "aka": ["outbox pattern", "outbox"],
+  "meaning": "Save the message to be sent in the same database, in the same all-or-nothing step as the data change, and let a separate helper send it afterwards.",
+  "definition": "Pattern storing outgoing messages in the database, in the data change's transaction, for later publishing.",
+  "phrases": [
+    "order was saved but the message about it was never sent",
+    "save data and announce it without losing either one",
+    "program crashed between writing to PostgreSQL and sending to Kafka",
+    "customer exists in our database but the welcome event never reached the other systems",
+    "debezium has a router for an extra events table in my database, why that table",
+    "code inserts the order and a second row in an events table before commit",
+    "event row in same database commit",
+    "i write the sale and the warehouse note on one sheet, so neither gets lost"
+  ],
+  "examples": [
+    {
+      "work": "Microservices Patterns",
+      "kind": "book",
+      "year": 2018,
+      "how": "Describes it as a way to send messages reliably from a service."
+    },
+    {
+      "work": "Debezium",
+      "kind": "software",
+      "year": null,
+      "how": "Includes a component that routes events from an outbox table."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Transactional outbox pattern - AWS Prescriptive Guidance",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pattern: Transactional outbox",
+      "url": "https://microservices.io/patterns/data/transactional-outbox.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

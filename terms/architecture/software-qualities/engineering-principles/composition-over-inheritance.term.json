@@ -1,0 +1,50 @@
+{
+  "term": "Composition over inheritance",
+  "aka": ["Composite reuse principle"],
+  "meaning": "Building a code object by plugging together small parts that each do one job, instead of making it a child in a deep family tree.",
+  "definition": "Object-oriented design principle favoring behavior assembled from contained objects over behavior inherited from parent classes.",
+  "phrases": [
+    "my class family tree is so deep that every change breaks something",
+    "how to give game characters abilities without making a subclass for each mix",
+    "flying duck, swimming duck, robot duck: how to structure the code",
+    "my boss enemy should fly and shoot but those are in two different parent classes",
+    "unity lets you drop a rigidbody and a script onto an object instead of extending a class",
+    "i keep writing extends and now my class has a great-great-grandparent",
+    "has-a instead of is-a",
+    "mr potato head, you stick on ears and arms instead of breeding a new potato, for code"
+  ],
+  "examples": [
+    {
+      "work": "Effective Java",
+      "kind": "book",
+      "year": 2001,
+      "how": "Advises programmers to favor it, with worked examples"
+    },
+    {
+      "work": "Design Patterns",
+      "kind": "book",
+      "year": 1994,
+      "how": "States it as a principle of object-oriented design"
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Game objects gain their behavior from attached components"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Composition over inheritance (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Composition_over_inheritance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Composition, Every Layout",
+      "url": "https://every-layout.dev/rudiments/composition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

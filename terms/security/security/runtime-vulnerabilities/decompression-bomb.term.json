@@ -1,0 +1,38 @@
+{
+  "term": "Decompression bomb",
+  "aka": ["zip bomb"],
+  "meaning": "A tiny packed file that swells to an enormous size when opened, until the disk or memory is full and the computer stops responding.",
+  "definition": "Small archive or compressed file that expands enormously on decompression to exhaust resources.",
+  "phrases": [
+    "small archive filled my whole disk when I unpacked it",
+    "limit how large an uploaded archive may become when opened",
+    "virus scanner hung while checking a tiny email attachment",
+    "our upload server runs out of space whenever somebody sends a certain 40 kilobyte file",
+    "that 42.zip file that turns into petabytes when you open it",
+    "i double clicked a tiny zip and my computer froze with no space left",
+    "small zip huge contents crashes computer",
+    "like those bath capsules that grow into a sponge dinosaur, but it eats the hard drive"
+  ],
+  "examples": [
+    {
+      "work": "A better zip bomb",
+      "kind": "paper",
+      "year": 2019,
+      "how": "Shows a small archive that expands hugely without nested archives"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CWE-409: Improper Handling of Highly Compressed Data",
+      "url": "https://cwe.mitre.org/data/definitions/409.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zip bomb, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Zip_bomb",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

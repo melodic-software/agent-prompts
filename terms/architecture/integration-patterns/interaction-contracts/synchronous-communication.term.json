@@ -1,0 +1,31 @@
+{
+  "term": "Synchronous communication",
+  "aka": ["synchronous integration"],
+  "meaning": "One program asks another something and stands still until the answer comes. If the other is slow or down, the asker is stuck too.",
+  "definition": "Interaction style in which the caller blocks until the reply arrives.",
+  "phrases": [
+    "our checkout freezes whenever the payment service is slow",
+    "the caller needs the answer right away before it can continue",
+    "like a phone call between programs instead of leaving a message",
+    "page takes nine seconds because it asks four other programs in turn and waits each time",
+    "paying by card at the till, everybody stands there until the terminal says approved",
+    "the program just hangs on this line until the other server replies",
+    "send request, block until reply",
+    "i stand at the counter and can't do anything else until the clerk is back"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Communication in a microservice architecture",
+      "url": "https://learn.microsoft.com/en-us/dotnet/architecture/microservices/architect-microservice-container-applications/communication-in-microservice-architecture",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Message passing - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Message_passing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "ResizeObserver",
+  "aka": ["Resize Observer API"],
+  "meaning": "My code wants to be told whenever one particular box on the page gets wider or narrower, whatever the reason, not only when the whole window changes.",
+  "definition": "API notifying scripts when an observed element's size changes.",
+  "phrases": [
+    "my chart stays the old width when the sidebar opens",
+    "run code when a single element changes its width or height",
+    "dashboard tile should redraw its graph when someone drags it larger",
+    "map in a split view keeps its old size after i move the divider",
+    "textarea you can pull at the corner, my script should notice that",
+    "i fold the menu away and the picture next to it does not adapt",
+    "javascript detect div dimensions changed",
+    "tailor asks: can one panel of a web page shout when it gets fatter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Resize Observer",
+      "url": "https://www.w3.org/TR/resize-observer/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ResizeObserver",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/ResizeObserver",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "nippleJS: a virtual joystick for touch capable interfaces",
+      "url": "https://github.com/yoannmoinet/nipplejs",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

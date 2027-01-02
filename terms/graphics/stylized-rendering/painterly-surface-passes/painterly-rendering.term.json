@@ -1,0 +1,62 @@
+{
+  "term": "Painterly rendering",
+  "aka": ["Painterly style", "painterly shading"],
+  "meaning": "A 3D film or game looks as if someone painted it by hand on canvas, with visible brush marks on surfaces and along edges.",
+  "definition": "Non-photorealistic rendering that gives 3D scenes or photos the look of brush-stroked painting.",
+  "phrases": [
+    "3D movie where everything looks like an oil painting",
+    "make my 3D scene look like it was done with a brush",
+    "look of the fairy-tale fights in Puss in Boots: The Last Wish",
+    "my computer animation looks like plastic, it should look like canvas",
+    "the forest in the wild robot, like walking through a painting",
+    "the bear is 3d and moves, but his fur is only dabs of paint",
+    "3d film looks hand painted canvas",
+    "i restore old paintings and want to walk through one on the computer"
+  ],
+  "examples": [
+    {
+      "work": "The Wild Robot",
+      "kind": "film",
+      "year": 2024,
+      "how": "Forests and animals look loosely painted rather than finely detailed."
+    },
+    {
+      "work": "Puss in Boots: The Last Wish",
+      "kind": "film",
+      "year": 2022,
+      "how": "Backgrounds and fur look brushed, like a fairy-tale painting."
+    },
+    {
+      "work": "Arcane",
+      "kind": "series",
+      "year": 2021,
+      "how": "3D characters carry a hand-painted look with visible strokes."
+    },
+    {
+      "work": "Painterly Rendering with Curved Brush Strokes of Multiple Sizes",
+      "kind": "paper",
+      "year": 1998,
+      "how": "Turns photos into paintings with layers of large and small strokes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Painterly Rendering with Curved Brush Strokes of Multiple Sizes",
+      "url": "https://mrl.cs.nyu.edu/publications/painterly98/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cs.princeton.edu",
+      "url": "https://www.cs.princeton.edu/courses/archive/fall00/cs597b/papers/meier96.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "users.cs.northwestern.edu",
+      "url": "https://users.cs.northwestern.edu/~bgooch/PDFs/artisticNPR2.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

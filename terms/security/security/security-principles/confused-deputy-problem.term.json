@@ -1,0 +1,44 @@
+{
+  "term": "Confused deputy problem",
+  "aka": ["Confused deputy", "confused deputy attack"],
+  "meaning": "Someone without permission gets a trusted helper that has permission to do the forbidden thing for them, and the helper does not notice on whose behalf it acts.",
+  "definition": "Privilege escalation in which a more privileged program is tricked into misusing its authority for a caller.",
+  "phrases": [
+    "a service with more rights was tricked into fetching files I may not see",
+    "helper program should act with the rights of whoever is asking",
+    "AI assistant read a hidden note in an email and sent private files",
+    "our backup service can read all, how do i stop customers from using it to reach others' files",
+    "aws external id, why do i need it when another company gets access to my account",
+    "i could not open the folder, so i asked the print server to print it, and it did",
+    "privileged program misused by weaker user",
+    "little brother may not take cookies, so he sends grandma, who does not know"
+  ],
+  "examples": [
+    {
+      "work": "The Confused Deputy",
+      "kind": "paper",
+      "year": 1988,
+      "how": "Names the problem, with a compiler that overwrites a billing file."
+    },
+    {
+      "work": "Amazon Web Services",
+      "kind": "software",
+      "year": null,
+      "how": "Its access documentation describes the problem and a safeguard for outside partners."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The confused deputy problem, AWS IAM User Guide",
+      "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Confused deputy problem, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Confused_deputy_problem",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

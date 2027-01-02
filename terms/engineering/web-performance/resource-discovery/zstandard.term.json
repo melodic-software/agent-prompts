@@ -1,0 +1,50 @@
+{
+  "term": "Zstandard",
+  "aka": ["zstd"],
+  "meaning": "A newer way to shrink files without loss: nearly as small as strong older methods, but packed and unpacked much faster, optionally with a prepared dictionary.",
+  "definition": "Lossless compression format from Facebook combining high speed, good ratios and optional dictionaries.",
+  "phrases": [
+    "shrink server answers quickly without using much processor time",
+    "faster replacement for gzip with equal or smaller files",
+    "which packing method made by Facebook is so quick",
+    "our backups take hours to pack, want the same size but quicker",
+    "arch linux packages changed their file ending in 2020 and unpack much faster since",
+    "chrome says the page came packed with something that is neither gzip nor br",
+    "newer quicker gzip and brotli alternative",
+    "folding clothes as small as the slow way but in a tenth of the time"
+  ],
+  "examples": [
+    {
+      "work": "RFC 8478",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Describes the format and registers it for web content."
+    },
+    {
+      "work": "Arch Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Ships its software packages compressed in this format."
+    },
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Can use it to compress the kernel and file system data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8878: Zstandard Compression",
+      "url": "https://www.rfc-editor.org/rfc/rfc8878.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zstandard - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Zstd",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

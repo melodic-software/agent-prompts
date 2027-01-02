@@ -1,0 +1,44 @@
+{
+  "term": "Froxel",
+  "aka": ["frustum voxel"],
+  "meaning": "One of the small 3D cells into which the space seen by the camera is cut, small near you and bigger far away, each storing mist and light.",
+  "definition": "Cell of a view-frustum-aligned 3D grid: a screen tile combined with a depth slice.",
+  "phrases": [
+    "what are the little 3D boxes that fan out from the camera called",
+    "blocky flickering mist, grid in front of the camera seems too coarse",
+    "how do modern games store light in the air in front of you",
+    "my mist is too slow per pixel, can i keep it in a coarse view-shaped grid",
+    "the 160 by 90 by 64 grid from the assassin's creed iv mist talk",
+    "debug view shows tiny boxes near my nose and huge ones at the horizon",
+    "camera shaped 3d grid cells",
+    "ice cubes stacked into a pyramid lying on its side in front of your eye"
+  ],
+  "examples": [
+    {
+      "work": "Assassin's Creed IV: Black Flag",
+      "kind": "game",
+      "year": 2013,
+      "how": "Its fog is computed in a 3D grid fitted to the view."
+    },
+    {
+      "work": "Godot",
+      "kind": "software",
+      "year": null,
+      "how": "Its volumetric fog is stored in such a grid."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Volumetric fog and fog volumes, Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/volumetric_fog.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

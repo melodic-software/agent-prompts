@@ -1,0 +1,50 @@
+{
+  "term": "Log compaction",
+  "aka": ["History compaction"],
+  "meaning": "A list of all changes ever made grows forever, so outdated entries are thrown away or summed up, while the current state can still be rebuilt from the rest.",
+  "definition": "Log cleanup that discards or summarizes superseded entries while preserving the current state.",
+  "phrases": [
+    "list of changes grows forever and fills the disk",
+    "delete old changes but still be able to rebuild the latest state",
+    "shared document opens slowly because its whole editing history is loaded",
+    "a restart takes an hour because my program replays every change since 2019",
+    "kafka can keep only the newest entry for every key",
+    "there were a thousand lines for the same thing, now only the last one is left",
+    "shrink change history keep state",
+    "my bank book is full, the clerk starts a new one with just the balance"
+  ],
+  "examples": [
+    {
+      "work": "In Search of an Understandable Consensus Algorithm",
+      "kind": "paper",
+      "year": 2014,
+      "how": "Replaces old entries with a snapshot."
+    },
+    {
+      "work": "Apache Kafka",
+      "kind": "software",
+      "year": null,
+      "how": "Can keep at least the latest message for each key."
+    },
+    {
+      "work": "etcd",
+      "kind": "software",
+      "year": null,
+      "how": "Discards old revisions to limit the size of its history."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kafka Log Compaction",
+      "url": "https://docs.confluent.io/kafka/design/log_compaction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "In Search of an Understandable Consensus Algorithm (Extended Version)",
+      "url": "https://raft.github.io/raft.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

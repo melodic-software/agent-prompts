@@ -1,0 +1,38 @@
+{
+  "term": "Internationalization",
+  "aka": ["i18n"],
+  "meaning": "Building an app from the start so that any language, alphabet or date style can be added later without rewriting the program.",
+  "definition": "Design and development of a product so that localization requires no engineering changes.",
+  "phrases": [
+    "prepare our app for translation before we choose the languages",
+    "adding Japanese should not mean rebuilding the whole program",
+    "Wikipedia's software works in hundreds of languages, how is it built for that",
+    "we only sell in english now, what should the programmers do early to avoid pain later",
+    "firefox comes in about a hundred languages from one program, how do they prepare that",
+    "all texts and date styles sit outside the program, ready for any country",
+    "make software ready for any language",
+    "an electrician lays empty pipes first so that any cable can go in later"
+  ],
+  "examples": [
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "The same software serves editions in hundreds of languages and many scripts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Localization vs. Internationalization",
+      "url": "https://www.w3.org/International/questions/qa-i18n",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Internationalization and localization",
+      "url": "https://en.wikipedia.org/wiki/Internationalization_and_localization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

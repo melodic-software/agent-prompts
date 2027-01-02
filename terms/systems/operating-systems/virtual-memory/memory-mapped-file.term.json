@@ -1,0 +1,44 @@
+{
+  "term": "Memory-mapped file",
+  "aka": ["File mapping", "memory-mapped file I/O"],
+  "meaning": "A document on disk appears to the program as if it were already in its working storage; parts are fetched only when touched, and changes find their way back.",
+  "definition": "File mapped into a process's address space and read and written like ordinary memory.",
+  "phrases": [
+    "want to work with a huge file like an array without loading it",
+    "program opens a 50 GB file instantly, how is that possible",
+    "two programs should see each other's changes to one file directly",
+    "reading a 100 gb file with seek is a pain, i want to index into it",
+    "numpy has a mode where a giant array stays on disk and loads on touch",
+    "i change a byte in my array and the document on disk has changed too",
+    "treat file on disk like array",
+    "historian: reading a file like a scroll, only the part i look at gets unrolled"
+  ],
+  "examples": [
+    {
+      "work": "llama.cpp",
+      "kind": "software",
+      "year": null,
+      "how": "Can load language model files this way."
+    },
+    {
+      "work": "LMDB",
+      "kind": "software",
+      "year": null,
+      "how": "A database that maps its whole data file into memory."
+    }
+  ],
+  "sources": [
+    {
+      "title": "mmap(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/mmap.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory-mapped file (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Memory-mapped_file",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

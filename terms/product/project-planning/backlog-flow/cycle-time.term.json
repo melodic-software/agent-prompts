@@ -1,0 +1,44 @@
+{
+  "term": "Cycle time",
+  "aka": [],
+  "meaning": "How long a piece of work takes from the moment somebody really starts on it until it is done, measured again and again.",
+  "definition": "Flow metric: elapsed time between a work item's start and its finish.",
+  "phrases": [
+    "once we begin a ticket, how many days until it is finished",
+    "measure how fast started work gets done, not when it was requested",
+    "repair shop wants the time from first touch to finished bike",
+    "tickets sit in progress forever and i want a number for that",
+    "the control chart in jira with a dot for each closed issue",
+    "i note the date when i pick up the card and when i drop it on the right",
+    "started to finished days per ticket",
+    "from kneading until out of the oven, not from when the customer phoned"
+  ],
+  "examples": [
+    {
+      "work": "The Kanban Guide",
+      "kind": "standard",
+      "year": 2020,
+      "how": "Names it as one of the four required measures of flow."
+    },
+    {
+      "work": "Jira",
+      "kind": "software",
+      "year": null,
+      "how": "Its control chart shows how long items took."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Kanban Guide",
+      "url": "https://kanbanguides.org/english/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Cycle_time",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

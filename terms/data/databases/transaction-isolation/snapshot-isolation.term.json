@@ -1,0 +1,50 @@
+{
+  "term": "Snapshot isolation",
+  "aka": ["SI"],
+  "meaning": "Each job sees the data frozen as it was when the job began, and it fails if someone else changed the same row meanwhile.",
+  "definition": "Isolation level reading from a consistent snapshot and aborting concurrent writers of the same data.",
+  "phrases": [
+    "long report shows mixed old and new numbers while others keep editing",
+    "make a report see the data as of one moment without blocking writers",
+    "transaction keeps seeing old rows although another session already committed changes",
+    "my backup must not mix balances from before and after a transfer",
+    "postgres repeatable read says could not serialize access due to concurrent update",
+    "my long query does not see the orders that came in after it started",
+    "transaction reads data frozen at start",
+    "accountant works from a photocopy of the ledger while others keep writing in the original"
+  ],
+  "examples": [
+    {
+      "work": "A Critique of ANSI SQL Isolation Levels",
+      "kind": "paper",
+      "year": 1995,
+      "how": "Defines the level and shows its remaining anomaly."
+    },
+    {
+      "work": "Microsoft SQL Server",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as an optional isolation level."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Its Repeatable Read level is implemented this way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Snapshot isolation",
+      "url": "https://en.wikipedia.org/wiki/Snapshot_isolation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Jepsen: Snapshot Isolation",
+      "url": "https://jepsen.io/consistency/models/snapshot-isolation",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

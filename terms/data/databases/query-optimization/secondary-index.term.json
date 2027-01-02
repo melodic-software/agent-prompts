@@ -1,0 +1,56 @@
+{
+  "term": "Secondary index",
+  "aka": [],
+  "meaning": "The records are stored in order of their number, but people also search by email, so you add an extra sorted list that leads from each email to its record.",
+  "definition": "Index other than the one organizing the table's rows, pointing back to them.",
+  "phrases": [
+    "find customers quickly by email when the table is sorted by id",
+    "extra lookup for a column that is not the main key",
+    "like the subject index at the back of a book",
+    "primary key is the order number, but support always asks by phone number",
+    "library books stand by shelf number, but there's a card box by author",
+    "table already had one for id, i made another for email, now it's quick",
+    "additional index on non key column",
+    "school photos filed by class, plus a separate sheet by surname saying which class"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Explains how to split them across partitions."
+    },
+    {
+      "work": "Amazon DynamoDB",
+      "kind": "software",
+      "year": null,
+      "how": "Lets tables be queried by attributes other than the primary key."
+    },
+    {
+      "work": "MySQL",
+      "kind": "software",
+      "year": null,
+      "how": "In InnoDB, every index other than the clustered one is of this kind."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MySQL Reference Manual: Clustered and Secondary Indexes",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/innodb-index-types.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using global secondary indexes in DynamoDB",
+      "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Calvin: Fast Distributed Transactions for Partitioned Database Systems",
+      "url": "https://www.cs.umd.edu/~abadi/papers/calvin-sigmod12.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

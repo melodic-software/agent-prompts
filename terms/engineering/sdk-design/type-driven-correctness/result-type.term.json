@@ -1,0 +1,50 @@
+{
+  "term": "Result type",
+  "aka": [],
+  "meaning": "An operation hands back either its answer or an explanation of what went wrong, and you must check which one you got.",
+  "definition": "Sum type holding either a success value or an error value.",
+  "phrases": [
+    "failures get lost because nobody knows this function can fail",
+    "return the error as a value instead of throwing it",
+    "what are Ok and Err in Rust",
+    "parsing failed and returned minus one, and somebody happily calculated on with that",
+    "swift network call gives me success with data or failure with a reason",
+    "i get a box that says ok with 5 or err with file not found, never both",
+    "answer or failure reason, returned",
+    "either the parcel comes or a card that tells you why not, and you must look"
+  ],
+  "examples": [
+    {
+      "work": "Kotlin",
+      "kind": "software",
+      "year": null,
+      "how": "The standard library has a Result class for success or failure."
+    },
+    {
+      "work": "Rust",
+      "kind": "software",
+      "year": null,
+      "how": "Result has the cases Ok and Err, and is used throughout."
+    },
+    {
+      "work": "Swift",
+      "kind": "software",
+      "year": null,
+      "how": "The standard library has a Result type with success and failure."
+    }
+  ],
+  "sources": [
+    {
+      "title": "std::result, Rust documentation",
+      "url": "https://doc.rust-lang.org/std/result/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Result type",
+      "url": "https://en.wikipedia.org/wiki/Result_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

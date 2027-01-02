@@ -1,0 +1,44 @@
+{
+  "term": "Destructive button",
+  "aka": ["Danger button"],
+  "meaning": "The thing I press to delete or remove something for good is red, so that I notice the risk before I press it.",
+  "definition": "Button styled as a warning, usually red, for an action that deletes or damages.",
+  "phrases": [
+    "the delete choice is red while everything else is blue or gray",
+    "make it clear that pressing this will erase the account for good",
+    "red \"Delete this repository\" at the end of the GitHub settings",
+    "someone wiped a whole project because the erase option looked harmless",
+    "iphone contact page has \"delete contact\" in red at the very bottom",
+    "that red one scares me a bit, so i read it twice before i click",
+    "red delete or remove action",
+    "like the red covered switch in our workshop, press it and it's gone forever"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Repository deletion has a red control in the settings."
+    },
+    {
+      "work": "iOS",
+      "kind": "software",
+      "year": null,
+      "how": "Delete choices in menus and alerts appear in red."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Button usage, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/button/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Button, GitLab Pajamas Design System",
+      "url": "https://design.gitlab.com/components/button/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

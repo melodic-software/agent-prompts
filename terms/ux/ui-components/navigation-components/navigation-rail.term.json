@@ -1,0 +1,38 @@
+{
+  "term": "Navigation rail",
+  "aka": ["nav rail"],
+  "meaning": "A narrow strip that always stays at the side of a tablet or desktop app, with an icon and perhaps a short word for each main place.",
+  "definition": "Narrow side bar of a few primary destinations for medium and large screens.",
+  "phrases": [
+    "thin column of icons down the left side to switch between main sections",
+    "what replaces the bottom icon bar when the app runs on a tablet",
+    "the slim strip on the left in desktop Microsoft Teams",
+    "on a wide screen the phone's lower strip looks stupid, stand it up at the edge",
+    "vs code has that slim column of symbols at the far left, files, search, extensions",
+    "tiny pictures one under the other at the left edge, they never go away",
+    "slim icon sidebar tablet always visible",
+    "my aunt's tablet has the phone's lower icons standing upright at the left"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Teams",
+      "kind": "software",
+      "year": null,
+      "how": "A slim bar at the side switches between chat, calendar and other areas."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NavigationRail class (Flutter)",
+      "url": "https://api.flutter.dev/flutter/material/NavigationRail-class.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Navigation rail (Android Developers)",
+      "url": "https://developer.android.com/develop/ui/compose/components/navigation-rail",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

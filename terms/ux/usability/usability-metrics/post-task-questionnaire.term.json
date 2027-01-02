@@ -1,0 +1,38 @@
+{
+  "term": "Post-task questionnaire",
+  "aka": ["Task-level satisfaction questionnaire"],
+  "meaning": "One to a few rating questions that a test participant answers right after each single job, such as how hard it was, before starting the next.",
+  "definition": "Questionnaire administered after each usability test task to capture impressions of that task.",
+  "phrases": [
+    "by the end people forget which step annoyed them",
+    "ask how hard each step was straight after it",
+    "app test asked me to rate every exercise from very difficult to easy",
+    "i want their feeling about each exercise while it is still fresh",
+    "like uber asking for stars right after each ride, but for each job in our test",
+    "i finish one job, tick how tough it was, then get the next job",
+    "short rating after every task",
+    "sports teacher lets kids show thumbs after every station, same for app tests"
+  ],
+  "examples": [
+    {
+      "work": "Comparison of Three One-Question, Post-Task Usability Questionnaires",
+      "kind": "paper",
+      "year": 2009,
+      "how": "Sauro and Dumas test which single question works best."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2109.01202",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Measuring Perceived Usability (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/measuring-perceived-usability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

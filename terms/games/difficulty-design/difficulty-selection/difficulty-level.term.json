@@ -1,0 +1,57 @@
+{
+  "term": "Difficulty level",
+  "aka": [
+    "difficulty setting",
+    "difficulty tier",
+    "difficulty mode",
+    "difficulty preset",
+    "skill level"
+  ],
+  "meaning": "One of a few named choices, such as easy, normal or hard, that decides how tough the whole game is for you.",
+  "definition": "Named difficulty preset that adjusts many values together, such as enemy damage and resource supply.",
+  "phrases": [
+    "easy, normal or hard, what is this choice called",
+    "make my game playable for beginners and experts alike",
+    "Doom asks how tough I am before it starts",
+    "my little brother and i play the same game, but it's too hard for him",
+    "civilization lets me choose from settler up to deity",
+    "i can tap story, normal or nightmare, and then everything hits harder",
+    "easy medium hard choice game",
+    "blue, red or black ski run, you choose what you can handle, but in a game"
+  ],
+  "examples": [
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "Players pick from joking names that change the number of monsters."
+    },
+    {
+      "work": "Halo: Combat Evolved",
+      "kind": "game",
+      "year": 2001,
+      "how": "Players choose among four named settings, from Easy to Legendary."
+    },
+    {
+      "work": "GoldenEye 007",
+      "kind": "game",
+      "year": 1997,
+      "how": "Harder settings add mission objectives as well as tougher enemies."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Xbox Accessibility Guideline 108: Game difficulty options",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/108",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Difficulty level - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Difficulty_level",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

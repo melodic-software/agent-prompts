@@ -1,0 +1,37 @@
+{
+  "term": "Blocker bug",
+  "aka": ["blocker", "blocking bug"],
+  "meaning": "A fault so serious that everything has to wait for its repair: testers cannot go on with this version, or the game cannot be released.",
+  "definition": "Bug severe enough to halt further testing or the release until fixed.",
+  "phrases": [
+    "game crashes at the main menu, so nobody can check anything else",
+    "what do I call a fault that must be fixed before we can ship",
+    "highest urgency level in our issue tracker, for things that stop everyone",
+    "nobody on the team can go on until this one is repaired, how do i label it",
+    "the choice above critical in jira's old priority list",
+    "i can't get past the login, so my forty other checks have to wait",
+    "must fix before launch stops everyone",
+    "a tree fell across the road and no car gets through, but in software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fedora QA blocker bug process",
+      "url": "https://fedoraproject.org/wiki/QA:SOP_blocker_bug_process",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Django's release process",
+      "url": "https://docs.djangoproject.com/en/dev/internals/release-process/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Engineering at Google: Continuous Integration",
+      "url": "https://abseil.io/resources/swe-book/html/ch23.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

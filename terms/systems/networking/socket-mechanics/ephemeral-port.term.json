@@ -1,0 +1,44 @@
+{
+  "term": "Ephemeral port",
+  "aka": ["dynamic port"],
+  "meaning": "The high, seemingly random number that a computer picks by itself for its own end of a connection and gives back afterwards.",
+  "definition": "Short-lived port number automatically assigned by the operating system, typically to the client side of a connection.",
+  "phrases": [
+    "why does my browser's connection come from a random number like 52814",
+    "let the system pick any free number for my test server",
+    "strange high numbers after my address in the list of open connections",
+    "which range must i open in the firewall for the answers coming back",
+    "aws network acl example with 1024 to 65535 for return traffic",
+    "netstat lists my address with :58213 and next time with :58240",
+    "random client side number tcp",
+    "paper number you pull at the counter and throw away afterwards, but for connections"
+  ],
+  "examples": [
+    {
+      "work": "RFC 6056",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Recommends choosing these numbers unpredictably to hinder attackers."
+    },
+    {
+      "work": "netstat",
+      "kind": "software",
+      "year": null,
+      "how": "Shows them as the local port of outgoing connections."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 6056: Recommendations for Transport-Protocol Port Randomization",
+      "url": "https://www.rfc-editor.org/rfc/rfc6056.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ephemeral port",
+      "url": "https://en.wikipedia.org/wiki/Ephemeral_port",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

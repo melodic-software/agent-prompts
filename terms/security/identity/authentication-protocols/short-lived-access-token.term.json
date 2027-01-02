@@ -1,0 +1,38 @@
+{
+  "term": "Short-lived access token",
+  "aka": [],
+  "meaning": "The pass that an app shows to reach your data runs out after minutes, so a stolen one soon stops working.",
+  "definition": "Access token expiring within minutes to an hour, limiting the damage if stolen.",
+  "phrases": [
+    "Make the app's pass expire within minutes in case it leaks",
+    "How long should an app's pass to my data stay valid?",
+    "The interface rejects our app's requests after fifteen minutes",
+    "a pass for our api leaked last year and still opened everything, make them die quickly",
+    "google's api gives me a pass that's dead after an hour, why so short",
+    "expires_in says 900 and after that i get a 401",
+    "api token valid only few minutes",
+    "milk with a best before of ten minutes, so there's no point stealing it"
+  ],
+  "examples": [
+    {
+      "work": "Best Current Practice for OAuth 2.0 Security (RFC 9700)",
+      "kind": "standard",
+      "year": 2025,
+      "how": "Discusses limiting what a leaked access token can do"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Refresh Token Rotation, Auth0 Docs",
+      "url": "https://auth0.com/docs/secure/tokens/refresh-tokens/refresh-token-rotation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Access Token Lifetime, OAuth 2.0 Simplified",
+      "url": "https://www.oauth.com/oauth2-servers/access-tokens/access-token-lifetime/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

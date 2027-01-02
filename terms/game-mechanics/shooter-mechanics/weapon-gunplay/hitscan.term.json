@@ -1,0 +1,57 @@
+{
+  "term": "Hitscan",
+  "aka": [],
+  "meaning": "The gun's bullet has no flight time: whatever is exactly under the crosshair when you click is struck in that same instant.",
+  "definition": "Hit detection that traces a ray from the shooter and registers the first hit instantly.",
+  "phrases": [
+    "the enemy is hit the moment I click, no matter how far",
+    "simplest way to code a gun without simulating a flying bullet",
+    "Overwatch guns where players need not aim ahead of a running target",
+    "my bullets skip through thin enemies, can the gun just check a straight line instead",
+    "counter-strike rifles have no bullet flight at all, what is that type of gun called",
+    "click and he is hit, i never see anything fly",
+    "instant bullet, straight line check",
+    "like a laser pointer, the dot is there right when you press, only it hurts"
+  ],
+  "examples": [
+    {
+      "work": "Overwatch",
+      "kind": "game",
+      "year": 2016,
+      "how": "Some heroes' guns hit at once, while others launch slower projectiles."
+    },
+    {
+      "work": "Team Fortress 2",
+      "kind": "game",
+      "year": 2007,
+      "how": "Shotguns hit at once, while rockets fly and can be dodged."
+    },
+    {
+      "work": "Quake III Arena",
+      "kind": "game",
+      "year": 1999,
+      "how": "The railgun hits immediately along a straight line."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hitscan, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hitscan",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pcgamer.com",
+      "url": "https://www.pcgamer.com/netcode-explained/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Predictive Aim Mathematics for AI Targeting (Game Developer)",
+      "url": "https://www.gamedeveloper.com/programming/predictive-aim-mathematics-for-ai-targeting",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

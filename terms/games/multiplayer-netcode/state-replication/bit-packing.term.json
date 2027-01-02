@@ -1,0 +1,31 @@
+{
+  "term": "Bit packing",
+  "aka": ["bitpacking"],
+  "meaning": "Squeezing numbers and yes/no facts into the fewest ones and zeros, so a true-or-false value no longer wastes a whole byte in the message.",
+  "definition": "Serialization that writes each value with only the bits it needs, ignoring byte boundaries.",
+  "phrases": [
+    "store eight true or false values in a single byte",
+    "make game network messages smaller without losing any information",
+    "number only goes up to 100, why send 32 bits",
+    "a flag that's only on or off eats eight times the room it needs in my packet",
+    "quake 3 code that writes three of these and seven of those instead of full bytes",
+    "i push numbers right up against each other with shifts so nothing stays empty",
+    "small numbers squeezed no wasted space",
+    "socks go inside the shoes in my suitcase, how do i do that with ones and zeros"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Decoding billions of integers per second through vectorization",
+      "url": "https://arxiv.org/pdf/1209.2137",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading and Writing Packets (Gaffer On Games)",
+      "url": "https://gafferongames.com/post/reading_and_writing_packets/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

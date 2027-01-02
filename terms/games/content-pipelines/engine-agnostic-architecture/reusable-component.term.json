@@ -1,0 +1,50 @@
+{
+  "term": "Reusable component",
+  "aka": [],
+  "meaning": "A part built and documented well enough that many different projects can use it as it is, instead of each making its own.",
+  "definition": "Self-contained software component with a clear interface, designed for use unchanged across products.",
+  "phrases": [
+    "we keep building the same date picker in every project",
+    "make one button that all our apps can share",
+    "is it worth making this part solid enough for other projects",
+    "five teams, five different address forms, can we make one that everybody takes",
+    "bootstrap buttons and menus i just drop into any website",
+    "i copy nothing, i just import the calendar and it works in the new project too",
+    "ready-made part for many projects",
+    "standard screw that fits every shelf we build, what is that in software"
+  ],
+  "examples": [
+    {
+      "work": "npm",
+      "kind": "website",
+      "year": null,
+      "how": "Developers publish packages there for use in other projects."
+    },
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "User interfaces are built from components that can be used repeatedly."
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C: Web Sustainability Guidelines",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tile (Carbon Design System)",
+      "url": "https://carbondesignsystem.com/components/tile/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Component-based software engineering",
+      "url": "https://en.wikipedia.org/wiki/Component-based_software_engineering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

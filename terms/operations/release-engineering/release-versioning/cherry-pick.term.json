@@ -1,0 +1,44 @@
+{
+  "term": "Cherry-pick",
+  "aka": ["cherry-picking"],
+  "meaning": "I need just one particular saved change from another line of development in mine, without taking over everything else that was done there.",
+  "definition": "Application of an individual commit from one branch onto another as a new commit.",
+  "phrases": [
+    "copy one commit to another branch without merging the rest",
+    "need only the bug fix from the development branch in the released version",
+    "committed on the wrong branch, how do I get that change over here",
+    "my colleague's branch is a mess but i want one of his changes",
+    "in github desktop i right click one commit and take it over to another branch",
+    "i take one commit out of the history and put it on mine, it gets a new id",
+    "git take single commit from elsewhere",
+    "can i fish out only the good bit from his work and leave the rest"
+  ],
+  "examples": [
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Has a command of this name that applies existing commits elsewhere."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Git documentation: git-cherry-pick",
+      "url": "https://git-scm.com/docs/git-cherry-pick",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Branch for release",
+      "url": "https://trunkbaseddevelopment.com/branch-for-release/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Patterns for Managing Source Code Branches",
+      "url": "https://martinfowler.com/articles/branching-patterns.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

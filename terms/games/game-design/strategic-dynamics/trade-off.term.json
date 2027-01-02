@@ -1,0 +1,50 @@
+{
+  "term": "Trade-off",
+  "aka": [],
+  "meaning": "You cannot have everything: whoever takes more of one good thing, such as speed, has to accept less of another, such as protection.",
+  "definition": "Exchange in which gaining one advantage requires sacrificing another.",
+  "phrases": [
+    "fast character is weak and the strong one is slow",
+    "how do I keep one option from being best at everything",
+    "choosing between heavy armor and moving quickly",
+    "one character in my game has it all, what should i take away from him",
+    "bowser in mario kart is quick at the top but slow to get going",
+    "when i push this slider up the other slider goes down",
+    "gain one thing, lose another",
+    "cheap, fast or good, pick two, says my boss, same in games"
+  ],
+  "examples": [
+    {
+      "work": "FTL: Faster Than Light",
+      "kind": "game",
+      "year": 2012,
+      "how": "Limited reactor power must be divided among the ship's systems."
+    },
+    {
+      "work": "Team Fortress 2",
+      "kind": "game",
+      "year": 2007,
+      "how": "Fast classes are fragile, and tough classes are slow."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Text Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-text-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Trade-off (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Trade-off",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

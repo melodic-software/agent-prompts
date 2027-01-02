@@ -1,0 +1,44 @@
+{
+  "term": "BSD file lock",
+  "aka": ["flock", "BSD lock"],
+  "meaning": "A simple Unix reservation for one whole file, never just a part; it belongs to the opened file, so child programs share it, and it ends when everyone closes it.",
+  "definition": "Advisory lock on a whole file, taken with flock and owned by the open file description.",
+  "phrases": [
+    "make sure my scheduled script never runs twice at the same time",
+    "reserve a whole file from a shell script until the script ends",
+    "child program still holds the reservation after the parent closed the file",
+    "need a simple whole-file reservation that vanishes by itself if my script crashes",
+    "util-linux command people put in front of cron jobs to avoid double runs",
+    "i open a file as number 9 in bash and reserve it until the end",
+    "whole file lock tied to descriptor",
+    "like one bathroom key shared by the family, free once everybody is out, but for files"
+  ],
+  "examples": [
+    {
+      "work": "FreeBSD",
+      "kind": "software",
+      "year": null,
+      "how": "Offers the call, which comes from the BSD family of systems"
+    },
+    {
+      "work": "util-linux",
+      "kind": "software",
+      "year": null,
+      "how": "Its flock command wraps the call for shell scripts"
+    }
+  ],
+  "sources": [
+    {
+      "title": "flock(2)",
+      "url": "https://man7.org/linux/man-pages/man2/flock.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "File locking - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/File_locking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

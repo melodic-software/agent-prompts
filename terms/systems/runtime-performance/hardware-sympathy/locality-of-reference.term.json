@@ -1,0 +1,38 @@
+{
+  "term": "Locality of reference",
+  "aka": ["principle of locality"],
+  "meaning": "Programs tend to go back to data they used a moment ago, or to data stored right beside it, so keeping those close by makes them quick.",
+  "definition": "Tendency of programs to access the same or nearby memory locations within short periods.",
+  "phrases": [
+    "programs reuse the same few pieces of data again and again",
+    "why is reading a table row by row faster than column by column",
+    "arrange my data so that things used together sit next to each other",
+    "same number of steps, but how i visit memory makes it ten times slower",
+    "reason from operating systems class why caches and paging work at all",
+    "my program keeps touching one small corner of memory for a while, then moves on",
+    "programs reuse recent and nearby data",
+    "i cook from the same shelf all evening, so it belongs beside the stove"
+  ],
+  "examples": [
+    {
+      "work": "The Locality Principle",
+      "kind": "paper",
+      "year": 2005,
+      "how": "Peter Denning tells the history of the idea and its uses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Locality of reference - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Locality_of_reference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ECS FAQ",
+      "url": "https://github.com/SanderMertens/ecs-faq",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

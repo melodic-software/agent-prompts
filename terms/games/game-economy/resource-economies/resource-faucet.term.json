@@ -1,0 +1,51 @@
+{
+  "term": "Resource faucet",
+  "aka": ["Faucet", "resource source"],
+  "meaning": "Every spot where a game creates new money or goods out of nothing and hands them out, such as coins from beaten monsters or daily gifts.",
+  "definition": "Mechanic that creates new currency or items and injects them into a game economy.",
+  "phrases": [
+    "where does all the new gold in my game come from",
+    "too much money enters my game through quests",
+    "board game bank pays everyone a salary each lap",
+    "i need a list of all the places where my game gives out coins",
+    "super mario question blocks that hand out coins from nowhere",
+    "i cut the grass and money is lying there, and nobody lost it",
+    "where new game money is created",
+    "who prints the gold that the goblins carry around?"
+  ],
+  "examples": [
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Monsters and quests create new gold for players."
+    },
+    {
+      "work": "EVE Online",
+      "kind": "game",
+      "year": 2003,
+      "how": "Bounties for computer-controlled pirates bring new money into the game."
+    },
+    {
+      "work": "Monopoly",
+      "kind": "game",
+      "year": 1935,
+      "how": "The bank pays a salary for passing Go."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/en/resources/game-economy-design-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/book-excerpt-game-economy-design-metagame-monetization-and-live-operations",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

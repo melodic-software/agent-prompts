@@ -1,0 +1,44 @@
+{
+  "term": "Cache key",
+  "aka": [],
+  "meaning": "The label under which a saved answer is filed and found again, built from everything that makes this answer different from others, such as address and language.",
+  "definition": "Identifier under which a cache stores and looks up an entry, derived from request attributes.",
+  "phrases": [
+    "German visitors get the English page because both are stored under one label",
+    "decide which parts of a request make a stored answer different",
+    "build server should reuse downloaded packages until the lock file changes",
+    "guests and members see each other's page, how do i file the two separately",
+    "github actions wants a name with hashFiles in it, what do i put there",
+    "redis shows names like user:42:de, what are they for",
+    "name under which result is stored",
+    "coat check ticket, the number has to tell my coat from all the others, but for web pages"
+  ],
+  "examples": [
+    {
+      "work": "Amazon CloudFront",
+      "kind": "software",
+      "year": null,
+      "how": "Operators choose which request parts belong to the key."
+    },
+    {
+      "work": "GitHub Actions",
+      "kind": "software",
+      "year": null,
+      "how": "Workflows name a key under which dependencies are saved and restored."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understand the cache key - Amazon CloudFront",
+      "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/understanding-the-cache-key.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache keys - Cloudflare Docs",
+      "url": "https://developers.cloudflare.com/cache/how-to/cache-keys/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

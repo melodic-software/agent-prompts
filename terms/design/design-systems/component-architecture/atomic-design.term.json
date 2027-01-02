@@ -1,0 +1,44 @@
+{
+  "term": "Atomic design",
+  "aka": ["atomic design methodology"],
+  "meaning": "A way to plan screens from small to large: basic pieces like a label or button join into small groups, those into bigger sections, and those into whole pages.",
+  "definition": "Methodology composing interfaces in five stages: atoms, molecules, organisms, templates and pages.",
+  "phrases": [
+    "method that names interface pieces after chemistry, from tiny parts up to pages",
+    "how do I sort our buttons, search bars and headers into levels",
+    "Brad Frost's book about building websites from small pieces upward",
+    "we have 200 screen pieces and no idea how to group them by size",
+    "pattern lab sorts website pieces into folders, from a label up to a full page",
+    "first a label, then a label with a field, then a header, then everything",
+    "small parts build bigger parts method",
+    "like chemistry class with lego: tiny bits join up until there is a website"
+  ],
+  "examples": [
+    {
+      "work": "Atomic Design",
+      "kind": "book",
+      "year": 2016,
+      "how": "Brad Frost explains the five levels and how teams work with them."
+    },
+    {
+      "work": "Pattern Lab",
+      "kind": "software",
+      "year": null,
+      "how": "The tool was built around nesting small interface patterns into larger ones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Feature-Sliced Design",
+      "url": "https://feature-sliced.design/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atomic Design, chapter 2: Atomic Design Methodology",
+      "url": "https://atomicdesign.bradfrost.com/chapter-2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

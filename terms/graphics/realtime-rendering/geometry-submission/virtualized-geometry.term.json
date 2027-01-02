@@ -1,0 +1,44 @@
+{
+  "term": "Virtualized geometry",
+  "aka": ["virtual geometry"],
+  "meaning": "Models with millions of triangles can be used directly. The computer cuts them into small groups and loads and draws only as much detail as the screen can show.",
+  "definition": "Geometry system that splits meshes into hierarchical clusters, streaming and drawing only view-needed detail.",
+  "phrases": [
+    "use film-quality models in a game without making simpler copies",
+    "statue stays detailed up close, with no visible switch when I walk away",
+    "draw billions of triangles without the game slowing to a crawl",
+    "artist delivers a 30 million triangle statue, i do not want to build five lighter ones",
+    "unreal 5 demo with the hall full of statues, billions of triangles on a ps5",
+    "zoomed right up to the stone and there was still more real detail",
+    "automatic detail for huge models",
+    "can i throw the museum scan in the game just like that, uncut"
+  ],
+  "examples": [
+    {
+      "work": "Black Myth: Wukong",
+      "kind": "game",
+      "year": 2024,
+      "how": "Dense temple and rock models keep fine detail up close."
+    },
+    {
+      "work": "Senua's Saga: Hellblade II",
+      "kind": "game",
+      "year": 2024,
+      "how": "Scanned rock landscapes are shown with very fine geometry."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nanite Virtualized Geometry",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/nanite-virtualized-geometry-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unreal Engine 5",
+      "url": "https://en.wikipedia.org/wiki/Unreal_Engine_5",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

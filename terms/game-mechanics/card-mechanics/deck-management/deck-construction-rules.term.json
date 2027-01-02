@@ -1,0 +1,57 @@
+{
+  "term": "Deck construction rules",
+  "aka": ["deckbuilding restrictions", "Deckbuilding rules"],
+  "meaning": "The rules about what you may put into your set of cards before a game: how many in total, how many alike, and which ones are allowed.",
+  "definition": "Rules governing deck legality: size, copy limits and permitted cards, colors or classes.",
+  "phrases": [
+    "what am I allowed to put in my deck",
+    "I want fair limits on the decks players bring",
+    "game says my deck is not legal",
+    "before our league starts, what should we write down about which decks are okay",
+    "yu-gi-oh, forty to sixty cards, three of each, some banned, where is all that written",
+    "the game shows a red warning and won't let me save my deck",
+    "legal deck requirements size copies bans",
+    "packing list for cards, what must be in the bag and what is forbidden"
+  ],
+  "examples": [
+    {
+      "work": "Marvel Snap",
+      "kind": "game",
+      "year": 2022,
+      "how": "Decks hold twelve cards, all different."
+    },
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "Decks have a fixed size and class-specific cards."
+    },
+    {
+      "work": "Pokémon Trading Card Game",
+      "kind": "game",
+      "year": 1996,
+      "how": "Decks hold exactly sixty cards with limits on copies."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Formats set minimum size, copies and legal sets."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Collectible card game",
+      "url": "https://en.wikipedia.org/wiki/Collectible_card_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Magic: The Gathering Comprehensive Rules, hyperlinked",
+      "url": "https://yawgatog.com/resources/magic-rules/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

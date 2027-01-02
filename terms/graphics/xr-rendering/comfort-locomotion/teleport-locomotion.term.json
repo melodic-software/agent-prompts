@@ -1,0 +1,57 @@
+{
+  "term": "Teleport locomotion",
+  "aka": ["teleportation", "teleport movement", "point and teleport"],
+  "meaning": "In a headset, you aim at a spot farther away and are there at once, without gliding through the world or walking in your room.",
+  "definition": "Artificial locomotion that moves the viewpoint instantly to a targeted spot, often with a fade.",
+  "phrases": [
+    "move through a large VR world without getting sick",
+    "my room is small but the VR level is huge",
+    "in Half-Life: Alyx I point at the floor and I am suddenly there",
+    "gliding makes my wife ill, how else can she get across the castle",
+    "being beamed in star trek, but i choose the spot with my controller",
+    "i point at the balcony, let go, blink, and i stand on it",
+    "hop to chosen spot instead of walking",
+    "chess knight is lifted here and set down there, nothing in between, for vr"
+  ],
+  "examples": [
+    {
+      "work": "Half-Life: Alyx",
+      "kind": "game",
+      "year": 2020,
+      "how": "Players can point at the floor and appear there."
+    },
+    {
+      "work": "Budget Cuts",
+      "kind": "game",
+      "year": 2018,
+      "how": "Players shoot a portal ahead and step to its place."
+    },
+    {
+      "work": "Robo Recall",
+      "kind": "game",
+      "year": 2017,
+      "how": "Players jump around the battlefield by pointing at spots."
+    },
+    {
+      "work": "The Lab",
+      "kind": "game",
+      "year": 2016,
+      "how": "Players change place by pointing at the floor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "XR Interaction Toolkit: Locomotion",
+      "url": "https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.5/manual/locomotion.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebXR Device API: Spatial Tracking Explainer",
+      "url": "https://github.com/immersive-web/webxr/blob/main/spatial-tracking-explainer.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Concurrent rendering",
+  "aka": ["interruptible rendering"],
+  "meaning": "The app can pause drawing a big update halfway, respond to your typing first, and then continue or throw away the unfinished work, so it never freezes.",
+  "definition": "Interruptible rendering that lets urgent updates preempt slower ones before they are committed.",
+  "phrases": [
+    "typing lags while a huge list is being filtered",
+    "let urgent updates interrupt a slow screen update",
+    "React 18 keeps the input smooth during heavy updates",
+    "page freezes while it draws 10000 rows, keystrokes should go first",
+    "that react conference demo where charts redraw while typing and the box never stutters",
+    "i type fast and letters show at once, the long list below catches up later",
+    "interruptible screen drawing react",
+    "nurse drops the paperwork for an emergency and continues afterwards, for drawing a screen"
+  ],
+  "examples": [
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "Transitions and deferred values let urgent updates interrupt slower ones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "React v18.0",
+      "url": "https://react.dev/blog/2022/03/29/react-v18",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is tearing?, React 18 Working Group",
+      "url": "https://github.com/reactwg/react-18/discussions/69",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

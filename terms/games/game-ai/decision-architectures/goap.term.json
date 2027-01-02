@@ -1,0 +1,44 @@
+{
+  "term": "GOAP",
+  "aka": ["goal-oriented action planning"],
+  "meaning": "An enemy is told only what to achieve and strings together its own steps, because it knows what each possible action requires and changes.",
+  "definition": "Planning method that searches actions' preconditions and effects for a sequence achieving a goal.",
+  "phrases": [
+    "enemy works out its own chain of steps to reach an aim",
+    "stop scripting every step and let characters combine actions themselves",
+    "how did the soldiers in F.E.A.R. come up with their moves",
+    "i only want to say 'kill the player', the soldier should find out how",
+    "that soldier in f.e.a.r. who knocks over a table to hide behind it",
+    "no weapon, so he went to the rack first and loaded, nobody scripted that",
+    "goal given, steps figured out backwards",
+    "goat planning or something, where the monster makes up its own way to win"
+  ],
+  "examples": [
+    {
+      "work": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+      "kind": "game",
+      "year": 2007,
+      "how": "Characters plan their actions toward goals in a hostile zone."
+    },
+    {
+      "work": "F.E.A.R.",
+      "kind": "game",
+      "year": 2005,
+      "how": "Enemy soldiers plan action sequences to reach their goals."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Monster infighting - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Monster_infighting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.wikipedia.com/wiki/Game_AI",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Telemetry",
+  "aka": [],
+  "meaning": "The data that running software automatically sends home about itself, such as measurements, messages and errors, so that its makers can see from afar how it is doing.",
+  "definition": "Data that a system emits about its behavior, such as metrics, logs and traces.",
+  "phrases": [
+    "what data does this app send back to the company",
+    "know how our program behaves on other people's machines",
+    "setting to turn off sending diagnostic data in Windows",
+    "why does my editor talk to some server when i'm just typing",
+    "visual studio code has a switch to stop reporting usage to microsoft",
+    "during installation a checkbox asks me to help improve the product",
+    "software phones home usage data",
+    "race engineer: numbers from the car reach the pits by radio, now the same for programs"
+  ],
+  "examples": [
+    {
+      "work": "OpenTelemetry",
+      "kind": "software",
+      "year": null,
+      "how": "A common standard for producing and sending such data."
+    },
+    {
+      "work": "Visual Studio Code",
+      "kind": "software",
+      "year": null,
+      "how": "Reports usage and errors, with a setting to turn this off."
+    },
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Sends diagnostic data to Microsoft, with settings for how much."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Observability primer | OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/concepts/observability-primer/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Telemetry (software) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Telemetry_(software)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

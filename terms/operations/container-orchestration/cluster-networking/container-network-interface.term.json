@@ -1,0 +1,50 @@
+{
+  "term": "Container Network Interface",
+  "aka": ["CNI"],
+  "meaning": "A common plug standard lets us choose any vendor's add-on that gives each newly started isolated app its own address and connects it to the others.",
+  "definition": "Specification and libraries for plugins that configure container network interfaces.",
+  "phrases": [
+    "new apps on my server get no address because some network add-on is missing",
+    "swap the networking add-on of our app platform without changing the platform",
+    "which standard do network add-ons follow to connect freshly started isolated apps",
+    "node stays notready after kubeadm init until i install something like flannel",
+    "calico, flannel and cilium are all plugins for this one spec",
+    "pods hang in containercreating with failed to set up sandbox container network",
+    "pod networking plugin spec",
+    "one wall socket for all brands of lamp, only for hooking up pod networks"
+  ],
+  "examples": [
+    {
+      "work": "Calico",
+      "kind": "software",
+      "year": null,
+      "how": "Provides pod networking and network policy through such a plugin."
+    },
+    {
+      "work": "Cilium",
+      "kind": "software",
+      "year": null,
+      "how": "Connects pods as a plugin of this kind."
+    },
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Relies on plugins of this standard for pod networking."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CNI: the Container Network Interface",
+      "url": "https://www.cni.dev/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Network Plugins",
+      "url": "https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

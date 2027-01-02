@@ -1,0 +1,38 @@
+{
+  "term": "Kappa architecture",
+  "aka": [],
+  "meaning": "I do not want to write the same calculation twice for old and new data. One live pipeline does all, and history is recalculated by replaying the stored log.",
+  "definition": "Architecture that serves live and historical results from one stream processing path over a replayable log.",
+  "phrases": [
+    "one codebase for both live numbers and recalculating history",
+    "fix a bug by replaying all past events through the live job",
+    "drop the nightly batch job and let the streaming job do everything",
+    "our nightly code and our live code give different answers, can we throw one of them away",
+    "jay kreps of linkedin wrote that you could skip the batch half and just replay kafka",
+    "i start a second copy of the live job from the oldest message to correct old numbers",
+    "streaming only, reprocess history from log",
+    "one kitchen for today's orders and yesterday's, instead of two kitchens cooking the same recipe"
+  ],
+  "examples": [
+    {
+      "work": "Questioning the Lambda Architecture",
+      "kind": "paper",
+      "year": 2014,
+      "how": "Article by Jay Kreps that proposes the idea and its name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lambda architecture (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lambda_architecture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Streaming 101: The world beyond batch",
+      "url": "https://www.oreilly.com/radar/the-world-beyond-batch-streaming-101/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

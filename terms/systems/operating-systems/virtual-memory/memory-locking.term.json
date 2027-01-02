@@ -1,0 +1,44 @@
+{
+  "term": "Memory locking",
+  "aka": ["mlock"],
+  "meaning": "A program insists that certain data stay in the fast main chips and never be moved out to disk, for instance passwords or sound that must not stutter.",
+  "definition": "Pinning of chosen pages in physical memory so the kernel cannot swap them out.",
+  "phrases": [
+    "want to keep a password from ever being written to swap",
+    "audio program stutters when its data is moved out to disk",
+    "database start complains that it may not pin its data in RAM",
+    "encryption key of my program must stay in ram, even when the machine runs short",
+    "hashicorp vault asks for a permission so its secrets can never leave ram",
+    "ulimit -l says 64 and my program may not hold on to more ram",
+    "forbid moving data out of ram",
+    "can i nail a box of data to the desk so it never goes to the cellar"
+  ],
+  "examples": [
+    {
+      "work": "Elasticsearch",
+      "kind": "software",
+      "year": null,
+      "how": "Has a setting that locks its memory to avoid swapping."
+    },
+    {
+      "work": "GnuPG",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps secret keys in locked memory where the system allows it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The /proc Filesystem - The Linux Kernel documentation",
+      "url": "https://docs.kernel.org/filesystems/proc.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mlock(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/mlock.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "term": "Action RPG",
+  "aka": ["ARPG", "action role-playing game"],
+  "meaning": "You fight monsters yourself, in real time, while your hero gains levels, stronger equipment and new skills whose numbers decide how hard you hit.",
+  "definition": "Role-playing game with real-time combat, where player execution matters alongside character stats and equipment.",
+  "phrases": [
+    "game where I hit monsters myself but also level up and equip gear",
+    "like Diablo or Elden Ring, with stats and live combat",
+    "I want leveling and equipment without waiting for turns",
+    "i want to dodge and strike myself, but also find better swords and grow stronger",
+    "path of exile, crowds of demons and loot all over the floor",
+    "i click the skeletons dead, pick up boots with better numbers, get a skill point",
+    "live combat, levels, loot, skill tree",
+    "my brother compares helmet numbers for an hour, then jumps in and whacks the dragon himself"
+  ],
+  "examples": [
+    {
+      "work": "Diablo IV",
+      "kind": "game",
+      "year": 2023,
+      "how": "Crowds of demons, skills and endless equipment"
+    },
+    {
+      "work": "Elden Ring",
+      "kind": "game",
+      "year": 2022,
+      "how": "Demanding real-time fights with levels and freely chosen statistics"
+    },
+    {
+      "work": "Path of Exile",
+      "kind": "game",
+      "year": 2013,
+      "how": "Known for its enormous skill tree"
+    },
+    {
+      "work": "Diablo II",
+      "kind": "game",
+      "year": 2000,
+      "how": "Made hunting for random equipment famous"
+    }
+  ],
+  "sources": [
+    {
+      "title": "create.roblox.com",
+      "url": "https://create.roblox.com/docs/production/game-design/core-loops",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Action role-playing game",
+      "url": "https://en.wikipedia.org/wiki/Action_role-playing_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

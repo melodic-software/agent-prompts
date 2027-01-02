@@ -1,0 +1,44 @@
+{
+  "term": "Query suggestions",
+  "aka": ["Search suggestions", "Autosuggest"],
+  "meaning": "While you type in a search box, a list of complete searches appears below it, and you can pick one instead of typing the rest.",
+  "definition": "Complete queries proposed during typing, drawn from popular searches or indexed content.",
+  "phrases": [
+    "a list of possible searches drops down while I am still typing",
+    "help people who do not know what words to type into the box",
+    "Google guesses the rest of my question after two words",
+    "customers type one vague word, i want to offer them finished questions to pick",
+    "youtube finishes my sentence while i am still writing it",
+    "i write how to and a whole list opens underneath the field",
+    "dropdown with popular searches while typing",
+    "grandpa thinks the computer reads his mind when he starts a question"
+  ],
+  "examples": [
+    {
+      "work": "Google Search",
+      "kind": "website",
+      "year": null,
+      "how": "A list of possible searches appears under the box during typing."
+    },
+    {
+      "work": "YouTube",
+      "kind": "website",
+      "year": null,
+      "how": "Typing in the search box brings up likely searches."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Search suggestions",
+      "url": "https://en.wikipedia.org/wiki/Search_suggestions",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Preventing User Errors: Avoiding Unconscious Slips",
+      "url": "https://www.nngroup.com/articles/slips/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

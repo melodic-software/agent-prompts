@@ -1,0 +1,31 @@
+{
+  "term": "Spatial hashing",
+  "aka": ["spatial hash", "spatial hash grid"],
+  "meaning": "Finding nearby objects quickly by dividing space into equal squares and using each square's number to look up a short list of what is inside it.",
+  "definition": "Spatial partitioning that hashes grid cell coordinates into a table for fast lookup of nearby objects.",
+  "phrases": [
+    "find close neighbors among thousands of particles without checking every pair",
+    "look up which objects are in a grid cell without storing empty cells",
+    "bullet swarm game slows down when everything checks everything",
+    "my school of 5000 fish needs its neighbors fast and the sea has no edge",
+    "sebastian lague's fluid video where each drop gets a cell key",
+    "every bird goes into a numbered box by where it is, then i look in nearby boxes",
+    "cell number neighbor lookup table",
+    "like post codes, only ring the doors in my own and the next area"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "cs.princeton.edu",
+      "url": "https://www.cs.princeton.edu/courses/archive/fall14/cos526/papers/praun00.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spatial hashing (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Spatial_hashing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

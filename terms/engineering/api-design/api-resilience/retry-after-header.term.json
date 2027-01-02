@@ -1,0 +1,44 @@
+{
+  "term": "Retry-After header",
+  "aka": ["Retry-After"],
+  "meaning": "When a service is busy or refuses a call, its answer includes the number of seconds, or the time, after which the program may ask again.",
+  "definition": "HTTP response header field telling the client how long to wait before retrying, in seconds or date.",
+  "phrases": [
+    "server says too many requests, how long should my program wait",
+    "let an overloaded site tell callers when to come back",
+    "maintenance page should tell search engines when to return",
+    "my crawler keeps knocking while the shop is down, when may it come back",
+    "discord gives my bot a 429 along with how many seconds to pause",
+    "error 503 and beside it just the number 120, is that seconds",
+    "seconds to wait in busy reply",
+    "sign on the barber's door says back in 15 minutes, programs need such a sign"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9110: HTTP Semantics",
+      "kind": "standard",
+      "year": 2022,
+      "how": "Defines the header and its two formats."
+    },
+    {
+      "work": "Slack API",
+      "kind": "software",
+      "year": null,
+      "how": "Tells apps that call too often how many seconds to wait."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9110: HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDN: Retry-After header",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Retry-After",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

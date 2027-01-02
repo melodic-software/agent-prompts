@@ -1,0 +1,38 @@
+{
+  "term": "QUIC connection migration",
+  "aka": ["connection migration"],
+  "meaning": "You walk out of the house, the phone changes from Wi-Fi to mobile data, and the download simply goes on without reconnecting.",
+  "definition": "QUIC feature that preserves a connection across address changes, identifying it by connection ID.",
+  "phrases": [
+    "keep the download going when my phone leaves the Wi-Fi",
+    "call breaks each time I switch from Wi-Fi to mobile data",
+    "session should survive when the device gets a new address",
+    "walking to the car kills my big upload the moment the house network is gone",
+    "mosh keeps my terminal alive across networks, want that for app downloads",
+    "i turn wifi off mid video and it doesn't even hiccup, how",
+    "switch network without new handshake",
+    "phone moves house and the letters still find it, no new introduction needed"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9000",
+      "kind": "standard",
+      "year": 2021,
+      "how": "Describes how a connection moves to a new address."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9000: QUIC",
+      "url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "QUIC",
+      "url": "https://en.wikipedia.org/wiki/QUIC",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

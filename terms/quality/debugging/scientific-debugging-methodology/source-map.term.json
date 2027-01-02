@@ -1,0 +1,44 @@
+{
+  "term": "Source map",
+  "aka": [],
+  "meaning": "A file that lets the browser show your original, readable code when an error occurs in the squeezed version that visitors actually load.",
+  "definition": "JSON file mapping minified or transpiled code back to original source for debugging and stack traces.",
+  "phrases": [
+    "browser error points to line 1 of an unreadable script",
+    "want to see my TypeScript lines while debugging in the browser",
+    "error report from the live site shows only one-letter names",
+    "live site throws an error in app.min.js and i can't tell which of my files it is",
+    "chrome devtools shows my .vue files although the server only sends one bundle",
+    "at the bottom of the script there is a comment with a file ending in .map",
+    "link minified javascript to original code",
+    "a dictionary that turns the squashed gibberish back into what i wrote"
+  ],
+  "examples": [
+    {
+      "work": "Chrome DevTools",
+      "kind": "software",
+      "year": null,
+      "how": "Shows the original files when a page supplies the mapping."
+    },
+    {
+      "work": "Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "Its debugger can display original sources instead of generated ones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Source map format specification",
+      "url": "https://tc39.es/ecma426/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Source map, MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Source_map",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

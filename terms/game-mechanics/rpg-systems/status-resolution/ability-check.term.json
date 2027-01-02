@@ -1,0 +1,44 @@
+{
+  "term": "Ability check",
+  "aka": ["attribute check"],
+  "meaning": "You want to force a door or climb a wall, so you roll a die, add a bonus for your strength or cleverness, and must reach a number.",
+  "definition": "Die roll modified by a primary attribute to decide success at an uncertain task.",
+  "phrases": [
+    "rolling a d20 plus strength to see if I break the door",
+    "how to decide by dice whether a hero manages something difficult",
+    "the die roll Baldur's Gate 3 shows when you try something risky",
+    "my player wants to jump across the gap, how do i decide if it works",
+    "critical role, somebody wants to lift a gate and matt asks for a strength roll",
+    "i throw the twenty-sided one, add three, and the leader says 'yes, you manage'",
+    "dice roll plus strength versus difficulty",
+    "arm wrestling with dice: am i strong enough for this gate"
+  ],
+  "examples": [
+    {
+      "work": "Baldur's Gate 3",
+      "kind": "game",
+      "year": 2020,
+      "how": "Shows a rolling die when you attempt difficult actions or persuasion."
+    },
+    {
+      "work": "Dungeons & Dragons",
+      "kind": "game",
+      "year": 1974,
+      "how": "Players roll a twenty-sided die and add an ability modifier."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Using Ability Scores - D&D Basic Rules",
+      "url": "https://www.dndbeyond.com/sources/basic-rules/using-ability-scores",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "System Reference Document 5.1",
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

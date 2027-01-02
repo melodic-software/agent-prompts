@@ -1,0 +1,44 @@
+{
+  "term": "Fractal",
+  "aka": [],
+  "meaning": "A shape that keeps showing new detail however far you zoom in, often with small parts that look like the whole, as in coastlines, ferns or snowflake edges.",
+  "definition": "Geometric shape with detailed structure at arbitrarily small scales, often showing self-similarity.",
+  "phrases": [
+    "pattern that looks the same no matter how far you zoom in",
+    "why does a small piece of broccoli look like the whole head",
+    "those endless zoom videos into a colorful spiky black shape",
+    "i want to draw a coastline that has bays inside bays inside bays",
+    "the word elsa sings in let it go, frozen something all around",
+    "i zoom in and there is the same little curl again, forever",
+    "self repeating shape at every scale",
+    "russian doll picture where each part is the whole thing again"
+  ],
+  "examples": [
+    {
+      "work": "Star Trek II: The Wrath of Khan",
+      "kind": "film",
+      "year": 1982,
+      "how": "The Genesis planet sequence shows computer-generated fractal mountains."
+    },
+    {
+      "work": "The Fractal Geometry of Nature",
+      "kind": "book",
+      "year": 1982,
+      "how": "Mandelbrot's book explains coasts, clouds and mountains as fractals."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fractal",
+      "url": "https://en.wikipedia.org/wiki/Fractal",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Procedural Content Generation in Games, Chapter 5: Grammars and L-systems",
+      "url": "https://pcgbook.com/wp-content/uploads/chapter05.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

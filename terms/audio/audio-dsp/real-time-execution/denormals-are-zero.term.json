@@ -1,0 +1,31 @@
+{
+  "term": "denormals-are-zero",
+  "aka": ["DAZ"],
+  "meaning": "A processor setting that treats incredibly tiny incoming numbers as nothing, so that fading sound tails stop slowing the computer down.",
+  "definition": "Processor floating-point mode that treats denormal inputs as zero, avoiding their performance penalty.",
+  "phrases": [
+    "Processor load jumps when my reverb fades out to silence",
+    "Make the processor ignore extremely small input numbers in my sound code",
+    "My plug-in gets slow only after the music has stopped",
+    "my effect eats the cpu while its tail dies, can the chip skip teeny inputs",
+    "the intel chip switch that reads super small incoming values as nothing",
+    "my laptop fan spins up when the echo has almost faded and nothing is playing",
+    "cpu flag ignore tiny inputs",
+    "bookkeeper's view: incoming bills under a thousandth of a cent should count as nothing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "x64 calling convention",
+      "url": "https://learn.microsoft.com/en-us/cpp/build/x64-calling-convention",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subnormal number",
+      "url": "https://en.wikipedia.org/wiki/Subnormal_number",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

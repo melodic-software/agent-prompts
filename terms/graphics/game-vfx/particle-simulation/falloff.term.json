@@ -1,0 +1,50 @@
+{
+  "term": "Falloff",
+  "aka": [],
+  "meaning": "An influence is strongest at its center and grows weaker with distance, until things beyond its edge are not touched at all.",
+  "definition": "Decrease in the strength of a force, light or effect with distance from its center.",
+  "phrases": [
+    "push is equally strong everywhere, should get weaker farther away",
+    "make the effect fade out softly toward its border",
+    "objects near the invisible ball move a lot, distant ones barely",
+    "my push zone has a hard border, things jump the moment they enter",
+    "blender's pull tool with the circle: near points follow fully, outer ones only a little",
+    "the nearer i hold the magnet thing, the more the cubes move",
+    "strong in middle, weak outside",
+    "like warming your hands at a campfire, three steps back and it's nothing"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Force fields have settings for how their strength drops with distance."
+    },
+    {
+      "work": "Cinema 4D",
+      "kind": "software",
+      "year": null,
+      "how": "Effectors change copies less and less toward the edge of a field."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blender Manual: Force fields",
+      "url": "https://docs.blender.org/manual/en/latest/physics/forces/force_fields/introduction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D particle attractors - Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/attractors.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real Shading in Unreal Engine 4",
+      "url": "https://blog.selfshadow.com/publications/s2013-shading-course/karis/s2013_pbs_epic_notes_v2.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

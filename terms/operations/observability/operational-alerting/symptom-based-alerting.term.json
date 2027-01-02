@@ -1,0 +1,44 @@
+{
+  "term": "Symptom-based alerting",
+  "aka": ["symptom-based paging", "alerting on symptoms"],
+  "meaning": "Waking someone up only when users actually feel a problem, such as pages failing or loading slowly, not whenever some machine looks busy.",
+  "definition": "Alerting on user-visible symptoms, such as errors and latency, rather than internal causes.",
+  "phrases": [
+    "pager goes off for high CPU but nobody is affected",
+    "only wake me when customers actually notice something",
+    "too many night alarms about things that fix themselves",
+    "on-call is exhausted, we want to be called only for real customer pain",
+    "google's sre book says page on what hurts visitors, not on a busy machine",
+    "my phone should ring if the checkout fails, not if a disk is warm",
+    "page on user impact, not machines",
+    "fire brigade: come when somebody smells smoke, not because the oven is on"
+  ],
+  "examples": [
+    {
+      "work": "Site Reliability Engineering",
+      "kind": "book",
+      "year": 2016,
+      "how": "Its monitoring chapter separates symptoms from causes."
+    },
+    {
+      "work": "Prometheus",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation advises alerting on symptoms that hurt users."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alerting | Prometheus",
+      "url": "https://prometheus.io/docs/practices/alerting/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dora.dev",
+      "url": "https://dora.dev/capabilities/monitoring-and-observability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

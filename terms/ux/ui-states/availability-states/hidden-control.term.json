@@ -1,0 +1,32 @@
+{
+  "term": "Hidden control",
+  "aka": ["Hidden state"],
+  "meaning": "A button that a person is not allowed to use, or does not need, is left out completely instead of being shown grayed out.",
+  "definition": "State in which a UI element is not rendered because it does not apply.",
+  "phrases": [
+    "leave out the button if this person may never use it",
+    "colleague has a delete button that I do not see",
+    "should I gray out the option or not show it",
+    "interns keep asking about a button they may never use, i'd rather they not see it",
+    "wordpress, as an author i have no plugins menu but the admin does",
+    "on my screen there's no delete, on my boss's screen there is",
+    "remove button by user role",
+    "don't put the cookie jar on a high shelf, don't let the kids see it at all"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "The settings tab of a repository is missing for visitors without rights."
+    }
+  ],
+  "sources": [
+    {
+      "title": "UI Element States",
+      "url": "https://www.sap.com/design-system/fiori-design-web/v1-96/foundations/best-practices/ui-elements/ui-element-states",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "RAID level",
+  "aka": [],
+  "meaning": "The number that names how a group of drives shares its data: only spread for speed, fully copied, or protected with check data.",
+  "definition": "Numbered standard layout defining how an array stripes, mirrors or parity-protects data.",
+  "phrases": [
+    "what do the numbers 0, 1, 5 and 10 on disk arrays mean",
+    "choose how my four drives should share data for speed or safety",
+    "setup screen of my network drive asks me to pick a number",
+    "bought several drives and can't decide between speed, space and protection",
+    "the list in my QNAP with JBOD, 0, 1, 5, 6 and 10",
+    "table with numbers: how many disks may die, how much space is left",
+    "disk array types comparison",
+    "is a higher number better for disk groups, like belts in karate"
+  ],
+  "examples": [
+    {
+      "work": "A Case for Redundant Arrays of Inexpensive Disks (RAID)",
+      "kind": "paper",
+      "year": 1988,
+      "how": "Introduced the numbered levels one to five."
+    },
+    {
+      "work": "Synology DiskStation Manager",
+      "kind": "software",
+      "year": null,
+      "how": "Asks for a RAID type when a storage pool is created."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Standard RAID levels (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/RAID_levels",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mdadm(8) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man8/mdadm.8.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Interlaced video",
+  "aka": ["Interlaced scan", "Interlacing"],
+  "meaning": "Old television footage shows fine comb-like teeth on moving edges, because every picture was drawn in two passes: first the odd lines, then the even ones.",
+  "definition": "Video whose frames comprise two fields of alternate lines, usually captured at different instants.",
+  "phrases": [
+    "moving edges in my old camcorder tape look like comb teeth",
+    "get rid of thin horizontal stripes around people who move",
+    "game on my old console flickers on thin horizontal lines",
+    "digitized our wedding vhs and everyone who walks has jagged striped outlines",
+    "what the i in 1080i on my tv channel stands for",
+    "i pause the old tape and see two moments woven together in stripes",
+    "old tv stripes, odd even lines",
+    "grandma's film looks like somebody ran a fork through the picture"
+  ],
+  "examples": [
+    {
+      "work": "Doctor Who",
+      "kind": "series",
+      "year": 1963,
+      "how": "Its studio scenes were recorded on television video for decades."
+    },
+    {
+      "work": "PlayStation 2",
+      "kind": "device",
+      "year": null,
+      "how": "Many games send their picture to the television in two halves."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interlaced video - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Interlaced_video",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NES Architecture",
+      "url": "https://www.copetti.org/writings/consoles/nes/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

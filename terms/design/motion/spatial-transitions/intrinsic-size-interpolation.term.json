@@ -1,0 +1,31 @@
+{
+  "term": "Intrinsic size interpolation",
+  "aka": ["interpolate-size"],
+  "meaning": "A folding box on a web page opens smoothly to exactly the height its text needs, although nobody typed in a number for that height.",
+  "definition": "Interpolation between a length or percentage and an intrinsic size, such as automatic height.",
+  "phrases": [
+    "my collapsible box snaps open instead of growing smoothly",
+    "smoothly open a panel when I don't know how tall the text is",
+    "question list on a help page where the answers jump open",
+    "the answer slams open because css wants a fixed number of pixels from me",
+    "google's people also ask questions that unfold softly to fit each answer",
+    "i click the plus and the box unrolls as far as the writing goes",
+    "css height zero to auto smooth",
+    "baker here, my website drawer should rise like dough to fit whatever is inside"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Animate to height: auto, Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/css-ui/animate-to-height-auto",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "interpolate-size, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/interpolate-size",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

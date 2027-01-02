@@ -1,0 +1,50 @@
+{
+  "term": "Dataflow analysis",
+  "aka": [],
+  "meaning": "Working out, without running the program, what may be true of its variables at each line, by passing facts from statement to statement along every possible route until nothing changes.",
+  "definition": "Static analysis that propagates facts along the control-flow graph to compute what holds at each program point.",
+  "phrases": [
+    "find out where a variable's value could have come from",
+    "how does my editor know this value is never used afterwards",
+    "track facts about variables line by line through branches and loops",
+    "tool should notice that a closed file gets used again later on some route",
+    "dragon book chapter with gen and kill and in and out for every block",
+    "i write next to each line what x can be and repeat until my notes stop changing",
+    "push facts through program until stable",
+    "at each station i note which wagons may be attached, for every track the train could take"
+  ],
+  "examples": [
+    {
+      "work": "Compilers: Principles, Techniques, and Tools",
+      "kind": "book",
+      "year": 1986,
+      "how": "The classic compiler textbook explains it for optimization."
+    },
+    {
+      "work": "A Unified Approach to Global Program Optimization (Kildall)",
+      "kind": "paper",
+      "year": 1973,
+      "how": "An early general framework for it."
+    },
+    {
+      "work": "CodeQL",
+      "kind": "software",
+      "year": null,
+      "how": "Queries follow values from where they enter to where they are used."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data flow analysis: an informal introduction (Clang documentation)",
+      "url": "https://clang.llvm.org/docs/DataFlowAnalysisIntro.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data-flow analysis",
+      "url": "https://en.wikipedia.org/wiki/Data-flow_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

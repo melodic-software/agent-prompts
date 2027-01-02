@@ -1,0 +1,44 @@
+{
+  "term": "Layered grammar of graphics",
+  "aka": [],
+  "meaning": "Building a graph by stacking sheets: first dots, then a trend line, then labels, each with its own data and shape but sharing the same axes.",
+  "definition": "Wickham's grammar of graphics building plots from layers, each with data, mapping, statistic and geometry.",
+  "phrases": [
+    "add a trend line on top of dots as a separate sheet",
+    "R code that builds a plot by adding pieces with plus signs",
+    "theory of graphs made from stacked sheets with shared axes",
+    "i want dots from one table and a line from another in the same chart",
+    "Hadley Wickham's idea that a plot is transparent sheets put over each other",
+    "first line of code makes dots, the next puts a curve over them",
+    "chart built sheet over sheet",
+    "like photoshop, one see-through sheet over the other, but for graphs made with code"
+  ],
+  "examples": [
+    {
+      "work": "A Layered Grammar of Graphics",
+      "kind": "paper",
+      "year": 2010,
+      "how": "Hadley Wickham explains the approach and its parts."
+    },
+    {
+      "work": "ggplot2",
+      "kind": "software",
+      "year": null,
+      "how": "An R package in which plots are built by adding layers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Grammar of Graphics",
+      "url": "https://en.wikipedia.org/wiki/Grammar_of_Graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Layered Grammar of Graphics",
+      "url": "https://vita.had.co.nz/papers/layered-grammar.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

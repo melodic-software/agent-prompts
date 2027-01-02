@@ -1,0 +1,38 @@
+{
+  "term": "Cache-Control: immutable",
+  "aka": ["immutable"],
+  "meaning": "The website promises browsers that this file will never be different while its copy is valid, so they need not ask about it even when someone reloads the page.",
+  "definition": "Cache-Control directive declaring a response unchanged while fresh, so clients skip cache revalidation on reload.",
+  "phrases": [
+    "browser keeps asking about files that never change whenever I hit reload",
+    "tell browsers never to check again for files with fingerprinted names",
+    "reloading a social media page sends hundreds of pointless checks",
+    "people reload all the time and each time there are fifty still-the-same answers",
+    "facebook and firefox worked on this so that a reload stops checking old scripts",
+    "i hit f5 and my hashed js files are all checked again although the year is not over",
+    "skip recheck on reload header",
+    "carved in stone, dear browser, so please stop asking me if it is still the same"
+  ],
+  "examples": [
+    {
+      "work": "RFC 8246: HTTP Immutable Responses",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Defines the directive."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8246: HTTP Immutable Responses",
+      "url": "https://www.rfc-editor.org/rfc/rfc8246.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cache-Control header (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Vertex color",
+  "aka": ["per-vertex color"],
+  "meaning": "Color stored directly at the corner points of a model and blended smoothly across its faces, so that it needs no image file at all.",
+  "definition": "Color value stored per mesh vertex and interpolated across faces.",
+  "phrases": [
+    "give my simple model color without any image file",
+    "color stored in the corners of a model and blended between them",
+    "old console games with smooth colored skies and no pictures on them",
+    "my tiny web game needs colorful models but no pictures to download",
+    "crash bandicoot on the first playstation had body colors but hardly any pictures",
+    "i made one corner red and one blue, and the square between them fades",
+    "colors per corner point no images",
+    "can the figure remember its own colors without a coloring page"
+  ],
+  "examples": [
+    {
+      "work": "Spyro the Dragon",
+      "kind": "game",
+      "year": 1998,
+      "how": "Skies and distant scenery are colored through the points of their models"
+    },
+    {
+      "work": "Crash Bandicoot",
+      "kind": "game",
+      "year": 1996,
+      "how": "Much of Crash himself is colored through his model's points, without textures"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sébastien Lagarde: Water drop 2b, Dynamic rain and its effects",
+      "url": "https://seblagarde.wordpress.com/2013/01/03/water-drop-2b-dynamic-rain-and-its-effects/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ambient occlusion map",
+      "url": "https://wiki.polycount.com/wiki/Ambient_occlusion_map",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Secure cookie",
+  "aka": ["Secure flag", "Secure attribute"],
+  "meaning": "A small piece of login data that the browser stores for a site and sends only over an encrypted connection, never over plain HTTP.",
+  "definition": "Cookie with the Secure attribute, sent by the browser only over HTTPS.",
+  "phrases": [
+    "Keep the browser from sending login data over an unencrypted connection",
+    "Scanner says our site's stored login data may travel without encryption",
+    "On café Wi-Fi, could someone read my login from a plain HTTP request?",
+    "site moved to https but the login cookie still goes out on old http pages",
+    "wordpress admin should only send my login cookie over ssl, never in the clear",
+    "my cookie won't stick on the http version of my site, only on https",
+    "cookie only sent over https",
+    "only hand the cookie to the van with locked doors, never to the open cart"
+  ],
+  "examples": [
+    {
+      "work": "HTTP State Management Mechanism (RFC 6265)",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Defines how browsers treat the Secure attribute"
+    },
+    {
+      "work": "Chrome DevTools",
+      "kind": "software",
+      "year": null,
+      "how": "Its list of cookies shows which ones carry the mark"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Using HTTP cookies, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Secure cookie",
+      "url": "https://en.wikipedia.org/wiki/Secure_cookie",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

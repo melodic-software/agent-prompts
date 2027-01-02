@@ -1,0 +1,50 @@
+{
+  "term": "Doppler effect",
+  "aka": ["Doppler shift", "Doppler"],
+  "meaning": "A siren sounds higher as the ambulance races toward you and suddenly lower once it has passed, although the siren itself never changes.",
+  "definition": "Perceived pitch shift caused by relative motion between a sound source and the listener.",
+  "phrases": [
+    "why does an ambulance siren drop in tone as it drives past",
+    "make race cars do that neeee-yowww when they pass the player",
+    "train horn goes lower just as the train passes me",
+    "my motorcycle drives by the player and the tone stays the same, sounds lame",
+    "sheldon's striped halloween costume in the big bang theory that nobody understood",
+    "car comes, eeeeee, goes by, ooooo",
+    "pitch falls when vehicle passes",
+    "does the fire truck driver switch to a deeper horn once he is past our house"
+  ],
+  "examples": [
+    {
+      "work": "The Big Bang Theory",
+      "kind": "series",
+      "year": 2007,
+      "how": "Sheldon wears a striped costume that represents it to a party."
+    },
+    {
+      "work": "Autobahn",
+      "kind": "music",
+      "year": 1974,
+      "how": "Kraftwerk imitates cars passing on a motorway with synthesizers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "developers.meta.com",
+      "url": "https://developers.meta.com/vr/design/immersive_sound/?locale=en_GB",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scene Properties - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/scene_layout/scene/properties.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Doppler effect (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

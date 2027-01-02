@@ -1,0 +1,44 @@
+{
+  "term": "Reinforcement learning policy",
+  "aka": ["policy", "RL policy"],
+  "meaning": "What a self-learning agent ends up with: its rule for which move to make in each situation it observes.",
+  "definition": "Mapping from a reinforcement learning agent's states or observations to actions or action probabilities.",
+  "phrases": [
+    "the trained part that decides what the robot does next",
+    "what do I export after training a game character by rewards",
+    "name for the mapping from what an agent sees to what it does",
+    "two trained drivers earn the same points but behave differently, what is their way of acting called",
+    "openai five plays dota, what is the part that chooses the next click",
+    "i show it the screen and it answers left, right or jump",
+    "situation in, action out",
+    "is that the same as an insurance paper, this thing a trained robot follows"
+  ],
+  "examples": [
+    {
+      "work": "Human-level control through deep reinforcement learning",
+      "kind": "paper",
+      "year": 2015,
+      "how": "A network's action estimates decide each joystick move in Atari games."
+    },
+    {
+      "work": "Unity ML-Agents",
+      "kind": "software",
+      "year": null,
+      "how": "Trains behaviors for game characters and saves them as networks to run."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reinforcement learning",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Key Concepts in RL",
+      "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

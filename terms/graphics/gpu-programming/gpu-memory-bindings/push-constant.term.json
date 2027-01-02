@@ -1,0 +1,38 @@
+{
+  "term": "Push constant",
+  "aka": ["root constant", "immediate data"],
+  "meaning": "I want to hand a graphics program a few small numbers that change with every drawn object, written straight into the list of drawing orders, without setting aside memory.",
+  "definition": "Small constant data recorded directly into a command buffer and read by shaders without a buffer.",
+  "phrases": [
+    "fastest way to send a few numbers to a shader per draw",
+    "change one object number between draws without updating a buffer",
+    "small per-object values in Vulkan without descriptor sets",
+    "i only want to pass a color and an index per object, a whole buffer is overkill",
+    "the 128 bytes vulkan promises for tiny values",
+    "i write a small struct straight into the command list and the shader has it at once",
+    "vulkan tiny values in command list",
+    "like a sticky note on the work order, no need to open a folder for it"
+  ],
+  "examples": [
+    {
+      "work": "Vulkan",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Has commands that write small shader values straight into a command buffer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vulkan Guide: Push Constants",
+      "url": "https://docs.vulkan.org/guide/latest/push_constants.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SPIR-V Specification",
+      "url": "https://registry.khronos.org/SPIR-V/specs/unified1/SPIRV.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

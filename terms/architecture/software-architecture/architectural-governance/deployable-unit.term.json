@@ -1,0 +1,44 @@
+{
+  "term": "Deployable unit",
+  "aka": ["unit of deployment", "deployment unit"],
+  "meaning": "The smallest piece of a program that you can put live on a server by itself, without sending out the rest along with it.",
+  "definition": "Software artifact built, released and run independently as one whole, such as a container image.",
+  "phrases": [
+    "which parts of our app always have to go live together",
+    "I want to release this one piece without releasing everything else",
+    "our code has ten folders but ships to the server as one file",
+    "can the search part go live tonight while the rest stays as it is",
+    "one docker image per team that they push out on their own schedule",
+    "one jar file that i copy to the server and start, what is that piece called",
+    "piece that goes live alone",
+    "the parcel that leaves the warehouse in one go, never half of it, but for programs"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation calls pods the smallest units that you can deploy."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pods - Kubernetes documentation",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AWS: What is Image Builder?",
+      "url": "https://docs.aws.amazon.com/imagebuilder/latest/userguide/what-is-image-builder.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modular Monolith: A Primer",
+      "url": "https://www.kamilgrzybek.com/blog/posts/modular-monolith-primer",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

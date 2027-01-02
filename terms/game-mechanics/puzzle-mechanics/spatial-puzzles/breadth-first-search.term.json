@@ -1,0 +1,38 @@
+{
+  "term": "Breadth-first search",
+  "aka": ["BFS"],
+  "meaning": "Spread outward like a ripple: look at everything one step away, then everything two steps away, so the earliest way found uses the fewest steps.",
+  "definition": "Graph search that visits all nodes at one depth from the start before going deeper.",
+  "phrases": [
+    "find the fewest moves to solve my sliding block puzzle",
+    "spread out from a start square evenly, ring by ring",
+    "show every tile a unit can reach in a tactics game",
+    "my maze solver finds a way out but never the quickest one",
+    "six degrees of kevin bacon, the shortest chain between two actors",
+    "i write 1 on all squares next to me, then 2 on the next ones",
+    "nearest first maze search",
+    "like a rumor, first my friends know, then their friends, then the friends of those"
+  ],
+  "examples": [
+    {
+      "work": "The Shortest Path Through a Maze",
+      "kind": "paper",
+      "year": 1959,
+      "how": "Edward F. Moore describes the method for finding shortest routes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Breadth-first search",
+      "url": "https://en.wikipedia.org/wiki/Breadth-first_search",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to the A* Algorithm (Red Blob Games)",
+      "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

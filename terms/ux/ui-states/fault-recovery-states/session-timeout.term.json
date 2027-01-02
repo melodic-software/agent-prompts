@@ -1,0 +1,44 @@
+{
+  "term": "Session timeout",
+  "aka": ["Session expiration", "Session expiry"],
+  "meaning": "The site logs you out by itself after a while, for example when you left the page untouched, and asks you to log in again.",
+  "definition": "Automatic expiry of an authenticated session after inactivity or a maximum lifetime.",
+  "phrases": [
+    "Why does my bank log me out after a few minutes?",
+    "After a break from filling in a form, I had to log in again",
+    "Log people out automatically on shared computers",
+    "library computers stay signed in to the last person's email for the whole day",
+    "tax office website threw me out halfway through my return, how long do i get",
+    "page said your login has expired, please sign in again",
+    "login expires after set time",
+    "the parking meter ran out, but for being logged in"
+  ],
+  "examples": [
+    {
+      "work": "PCI DSS",
+      "kind": "standard",
+      "year": 2004,
+      "how": "Requires signing in again after a period of inactivity"
+    },
+    {
+      "work": "Online banking",
+      "kind": "website",
+      "year": null,
+      "how": "Banks typically sign customers out after a short inactive period"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST SP 800-63B",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Session Management Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

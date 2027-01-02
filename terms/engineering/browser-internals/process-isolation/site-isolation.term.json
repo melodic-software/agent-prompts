@@ -1,0 +1,44 @@
+{
+  "term": "Site isolation",
+  "aka": ["Site-per-process"],
+  "meaning": "The browser keeps every website in its own separate program, even ads and embedded pages, so that a malicious one cannot read another's passwords from memory.",
+  "definition": "Security architecture putting documents from different sites in separate sandboxed renderer processes.",
+  "phrases": [
+    "can a bad website read my bank page in another tab",
+    "browser should keep embedded pages in a separate process from my page",
+    "Chrome uses more memory since it protects against the Spectre flaw",
+    "prove to my boss that a hacked page cannot spy on our intranet page",
+    "firefox project fission, what did it bring for safety",
+    "embedded youtube video shows up as its own line in chrome's task list",
+    "spectre protection separate process per website",
+    "zoo keeper: every animal its own cage, even the small guests, for web pages"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Turned on for desktop users in 2018, after Spectre."
+    },
+    {
+      "work": "Mozilla Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "Introduced its version under the project name Fission."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Site Isolation",
+      "url": "https://www.chromium.org/Home/chromium-security/site-isolation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Site isolation",
+      "url": "https://en.wikipedia.org/wiki/Site_isolation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

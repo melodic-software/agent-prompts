@@ -1,0 +1,44 @@
+{
+  "term": "Action line",
+  "aka": ["scene description", "action"],
+  "meaning": "The plain text in a script, between the spoken parts, that tells in the present tense what we see and hear.",
+  "definition": "Screenplay element describing, in present tense, what is seen and heard apart from dialogue.",
+  "phrases": [
+    "script text between the dialogue that says what people do",
+    "how do I write what the camera sees in a screenplay",
+    "reading a movie script, what are the non-dialogue paragraphs called",
+    "three pages of talking, and now i have to say that he opens the window",
+    "the wall-e script is nearly all short descriptions, hardly anyone speaks",
+    "paragraphs across the full page between the names and speeches, what goes in them",
+    "screenplay paragraph describing what happens",
+    "i do props, which bits of the script tell me who picks up what"
+  ],
+  "examples": [
+    {
+      "work": "A Quiet Place",
+      "kind": "film",
+      "year": 2018,
+      "how": "With very little speech, the script relies mostly on description."
+    },
+    {
+      "work": "Final Draft",
+      "kind": "software",
+      "year": null,
+      "how": "Has its own paragraph type for action in a script."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fountain syntax",
+      "url": "https://fountain.io/syntax",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Screenplay",
+      "url": "https://en.wikipedia.org/wiki/Screenplay",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Total internal reflection",
+  "aka": ["TIR"],
+  "meaning": "Seen from inside water or glass at a shallow angle, the boundary acts like a perfect mirror, because the light cannot get out at all.",
+  "definition": "Complete reflection at a boundary with a less dense medium beyond the critical angle.",
+  "phrases": [
+    "underwater, the surface above looks like a mirror when I look sideways",
+    "why does light stay trapped inside a glass fiber",
+    "how do cut diamonds throw so much light back",
+    "binoculars have plain glass blocks inside, why do they throw the picture back like silver",
+    "science class trick where a laser follows the bent stream of water out of a bottle",
+    "the turtle has an upside-down twin on the water's ceiling in my diving photo",
+    "light cannot leave glass flat angle",
+    "my kid asks why light doesn't leak out of the side of an internet cable"
+  ],
+  "examples": [
+    {
+      "work": "Optical fiber",
+      "kind": "device",
+      "year": null,
+      "how": "Light stays inside the glass core by reflecting at its edge"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Total internal reflection - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Total_internal_reflection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ray Tracing in One Weekend",
+      "url": "https://raytracing.github.io/books/RayTracingInOneWeekend.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Water drop 3a - Physically based wet surfaces",
+      "url": "https://seblagarde.wordpress.com/2013/03/19/water-drop-3a-physically-based-wet-surfaces/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

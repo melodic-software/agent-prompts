@@ -1,0 +1,38 @@
+{
+  "term": "Gradient scrim",
+  "aka": ["gradient overlay"],
+  "meaning": "A photo gets gradually darker toward one edge, usually the bottom, so that white words there are easy to read while the rest of the picture stays clear.",
+  "definition": "Scrim graded from dark to transparent that keeps text over an image legible.",
+  "phrases": [
+    "photo gets darker toward the bottom behind the white title",
+    "make a caption readable without darkening the whole picture",
+    "dark fade under the film title on a streaming home screen",
+    "my white headline gets lost in the photo but i don't want to darken all of it",
+    "instagram stories get a bit dark at the top behind the person's name",
+    "the lower part of the picture slowly turns black where the caption stands",
+    "black fade at photo edge for text",
+    "evening falls only on the bottom of the picture so the letters glow"
+  ],
+  "examples": [
+    {
+      "work": "Netflix",
+      "kind": "software",
+      "year": null,
+      "how": "Featured artwork fades to dark where title and buttons sit."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ensure High Contrast for Text Over Images (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/text-over-images/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Considerations: Text on Images (CSS-Tricks)",
+      "url": "https://css-tricks.com/design-considerations-text-images/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

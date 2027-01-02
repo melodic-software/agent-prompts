@@ -1,0 +1,50 @@
+{
+  "term": "HMAC",
+  "aka": ["Hash-based message authentication code", "Keyed-hash message authentication code"],
+  "meaning": "A short code attached to a message, made by running message and shared secret twice through a fingerprint function, so the receiver can spot forgeries.",
+  "definition": "MAC construction applying a cryptographic hash function twice, nested, with a secret key.",
+  "phrases": [
+    "check that a webhook really came from the payment service",
+    "sign a request with a shared secret and SHA-256",
+    "GitHub sends a signature header with every webhook, what is it",
+    "anyone can post to my callback address, how do i reject fakes with our shared password",
+    "stripe gives me a secret starting with whsec_ to check its calls, what do i calculate",
+    "docs say hash the body together with the secret and compare it with the header",
+    "keyed sha256 message check code",
+    "stamp made from the letter plus our secret word, put through the mincer twice"
+  ],
+  "examples": [
+    {
+      "work": "RFC 2104",
+      "kind": "standard",
+      "year": 1997,
+      "how": "Defines the construction for use with any suitable hash function."
+    },
+    {
+      "work": "GitHub webhooks",
+      "kind": "website",
+      "year": null,
+      "how": "Each delivery can carry a tag computed with a shared secret."
+    },
+    {
+      "work": "Stripe webhooks",
+      "kind": "website",
+      "year": null,
+      "how": "Receivers check a tag in the header to confirm the sender."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 2104: HMAC: Keyed-Hashing for Message Authentication",
+      "url": "https://www.rfc-editor.org/rfc/rfc2104",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HMAC",
+      "url": "https://en.wikipedia.org/wiki/HMAC",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

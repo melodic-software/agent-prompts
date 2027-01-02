@@ -1,0 +1,44 @@
+{
+  "term": "Simply typed lambda calculus",
+  "aka": ["STLC"],
+  "meaning": "A tiny theoretical language with nothing but functions, in which every function states what kind of input it takes, so every calculation is certain to finish.",
+  "definition": "Typed lambda calculus with base types and function types as its only types.",
+  "phrases": [
+    "smallest language with only functions where each input has a declared kind",
+    "why can I not write endless self-application once inputs are labeled",
+    "Church's function notation from 1940 with labels on the inputs",
+    "for my first proof about types i need the smallest typed language there is",
+    "pierce's types book, chapter nine, only functions, arrows and bool",
+    "i see λx:bool. x and the answer bool → bool, and there is nothing else in it",
+    "only functions, typed inputs, always stops",
+    "one sort of brick, each says which brick fits in, and the building always gets finished"
+  ],
+  "examples": [
+    {
+      "work": "Types and Programming Languages",
+      "kind": "book",
+      "year": 2002,
+      "how": "Benjamin Pierce introduces functions and their types with it."
+    },
+    {
+      "work": "A Formulation of the Simple Theory of Types",
+      "kind": "paper",
+      "year": 1940,
+      "how": "Alonzo Church introduces the system as a basis for logic."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stlc - Software Foundations",
+      "url": "https://softwarefoundations.cis.upenn.edu/plf-current/Stlc.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Simply typed lambda calculus - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Simply_typed_lambda_calculus",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

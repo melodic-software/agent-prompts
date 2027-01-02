@@ -1,0 +1,50 @@
+{
+  "term": "Progress theorem",
+  "aka": ["Progress"],
+  "meaning": "A proof that code which passed the checks never gets stuck: at any moment it is either finished or can take another step.",
+  "definition": "Theorem that every closed, well-typed term is a value or can take a step.",
+  "phrases": [
+    "prove that checked programs never get stuck halfway",
+    "which half of the safety proof says a term can always step",
+    "show that a program is either a value or can keep going",
+    "for my thesis i must show that no well-typed term hangs without a rule to apply",
+    "pierce's types book, the theorem that comes right before preservation",
+    "the proof goes case by case: it is a value, or there is a next arrow",
+    "either finished or another step possible",
+    "you always have a legal move until the game is over, who proves that for programs"
+  ],
+  "examples": [
+    {
+      "work": "Types and Programming Languages",
+      "kind": "book",
+      "year": 2002,
+      "how": "Proves safety of each language as progress plus preservation."
+    },
+    {
+      "work": "A Syntactic Approach to Type Soundness",
+      "kind": "paper",
+      "year": 1994,
+      "how": "Wright and Felleisen establish this style of soundness proof."
+    },
+    {
+      "work": "Software Foundations",
+      "kind": "website",
+      "year": null,
+      "how": "Readers prove progress for small typed languages in a proof assistant."
+    }
+  ],
+  "sources": [
+    {
+      "title": "StlcProp: Properties of STLC, Software Foundations",
+      "url": "https://softwarefoundations.cis.upenn.edu/plf-current/StlcProp.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Type safety - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_safety",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Relative tolerance",
+  "aka": ["Relative epsilon"],
+  "meaning": "Two calculated numbers should count as equal if they differ only slightly for their size: a millimeter matters for a coin, not for a mountain.",
+  "definition": "Tolerance for comparing numbers stated as a fraction of their magnitude.",
+  "phrases": [
+    "compare two decimals so the allowed difference grows with the numbers",
+    "my equality check works near zero but fails for huge values",
+    "treat numbers as equal if they are within one percent",
+    "my test fails for 1000000.1 and 1000000.2, at that size nobody cares about the difference",
+    "python's isclose has two settings, which one goes by the size of the numbers",
+    "how far apart may two results be when some are tiny and others billions",
+    "allowed difference as percentage of value",
+    "five grams matter on a letter, not on a truck, how do i program that"
+  ],
+  "examples": [
+    {
+      "work": "NumPy",
+      "kind": "software",
+      "year": null,
+      "how": "Its function isclose combines a relative and an absolute limit."
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "Its function math.isclose accepts an allowed difference relative to the values."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PEP 485 - A Function for testing approximate equality",
+      "url": "https://peps.python.org/pep-0485/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Comparing Floating Point Numbers, 2012 Edition",
+      "url": "https://randomascii.wordpress.com/2012/02/25/comparing-floating-point-numbers-2012-edition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

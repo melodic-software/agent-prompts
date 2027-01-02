@@ -1,0 +1,44 @@
+{
+  "term": "Missing completely at random",
+  "aka": ["MCAR"],
+  "meaning": "Blanks in my table are pure bad luck, like a dropped test tube: they have nothing to do with any value, recorded or not.",
+  "definition": "Missing data mechanism where missingness is unrelated to any value, observed or unobserved.",
+  "phrases": [
+    "some lab samples got lost by accident, can I ignore those rows",
+    "check whether the gaps in my data are pure chance",
+    "a sensor randomly drops readings regardless of weather or temperature",
+    "the dog ate a few random questionnaires, may i simply analyze the rest",
+    "little's chi-square in spss, what kind of gaps does it look for",
+    "empty cells are sprinkled all over my table with no pattern whatsoever",
+    "gaps by sheer accident",
+    "the postman lost some letters off his bike, no matter who wrote them"
+  ],
+  "examples": [
+    {
+      "work": "Flexible Imputation of Missing Data",
+      "kind": "book",
+      "year": 2012,
+      "how": "Explains it as the simplest and often unrealistic case."
+    },
+    {
+      "work": "A Test of Missing Completely at Random for Multivariate Data with Missing Values",
+      "kind": "paper",
+      "year": 1988,
+      "how": "Little proposed a test for this kind of gap."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Missing data",
+      "url": "https://en.wikipedia.org/wiki/Missing_data",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Concepts of MCAR, MAR and MNAR - Flexible Imputation of Missing Data",
+      "url": "https://stefvanbuuren.name/fimd/sec-MCAR.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

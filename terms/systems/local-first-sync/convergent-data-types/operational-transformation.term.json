@@ -1,0 +1,50 @@
+{
+  "term": "Operational transformation",
+  "aka": ["OT", "Operational transform"],
+  "meaning": "When people type in one document at once, each incoming edit is adjusted for the others, for example moved three letters along, before it is applied.",
+  "definition": "Concurrency control for collaborative editing that transforms incoming operations against concurrent ones already applied.",
+  "phrases": [
+    "shift someone else's edit because I typed letters before it",
+    "how online documents let several people type at once through a server",
+    "colleague's insertion landed in the wrong place after I added a word",
+    "positions are off by two letters when another person's edit arrives, how to fix",
+    "how google docs recalculates where each keystroke belongs when many people write",
+    "i add a word at the top and my partner's cursor below slides along",
+    "recalculate edit positions before applying",
+    "paint the third house, but two were just built in front, so now the fifth"
+  ],
+  "examples": [
+    {
+      "work": "Concurrency control in groupware systems",
+      "kind": "paper",
+      "year": 1989,
+      "how": "Introduces the technique for a shared outline editor."
+    },
+    {
+      "work": "Etherpad",
+      "kind": "software",
+      "year": null,
+      "how": "Open source editor that combines changes this way."
+    },
+    {
+      "work": "Google Docs",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it to combine simultaneous typing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Operational transformation",
+      "url": "https://en.wikipedia.org/wiki/Operational_transformation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A highly-available move operation for replicated trees",
+      "url": "https://martin.kleppmann.com/papers/move-op.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

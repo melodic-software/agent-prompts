@@ -1,0 +1,44 @@
+{
+  "term": "Machine unlearning",
+  "aka": [],
+  "meaning": "Make a finished AI forget certain things that it learned, such as one person's data, without training it all over again.",
+  "definition": "Removal of chosen training data's influence from a trained model, ideally matching retraining without it.",
+  "phrases": [
+    "make an AI forget my personal data",
+    "remove one book from a finished AI without starting over",
+    "a customer asked us to delete their data, but the AI learned it",
+    "a publisher demands that our trained chatbot no longer knows their novels",
+    "erase one memory like in eternal sunshine of the spotless mind, only from a chatbot",
+    "i deleted the training file but the bot still tells what was in it",
+    "erase learned facts from trained model",
+    "can you make the robot not know my name any more"
+  ],
+  "examples": [
+    {
+      "work": "NeurIPS 2023 Machine Unlearning Challenge",
+      "kind": "event",
+      "year": 2023,
+      "how": "Teams competed to make a face model forget chosen pictures."
+    },
+    {
+      "work": "Who's Harry Potter? Approximate Unlearning in LLMs",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Tries to make a language model forget the Harry Potter books."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Machine Unlearning",
+      "url": "https://arxiv.org/abs/1912.03817",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Machine unlearning - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Machine_unlearning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

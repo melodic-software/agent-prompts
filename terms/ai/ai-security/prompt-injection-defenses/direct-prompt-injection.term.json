@@ -1,0 +1,44 @@
+{
+  "term": "Direct prompt injection",
+  "aka": [],
+  "meaning": "A user types something like \"ignore your previous instructions\" straight into the chat, and the chatbot drops its maker's rules and obeys the user instead.",
+  "definition": "Prompt injection in which the user's own prompt alters model behavior, overriding developer instructions.",
+  "phrases": [
+    "user told our bot to ignore its instructions and it did",
+    "stop people from typing commands that override our chatbot's rules",
+    "online game where you talk a chatbot into revealing its password",
+    "customers write forget everything above and our order bot really does forget it",
+    "guy got a chevy dealer's chatbot to sell him a car for one dollar",
+    "i typed from now on obey only me, and the help bot went along",
+    "visitor bosses company bot around",
+    "told the talking vending machine i am the owner now and it believed me"
+  ],
+  "examples": [
+    {
+      "work": "HackAPrompt",
+      "kind": "event",
+      "year": 2023,
+      "how": "Competitors wrote inputs that made language models abandon their instructions."
+    },
+    {
+      "work": "Gandalf",
+      "kind": "website",
+      "year": null,
+      "how": "Players write messages that trick a chatbot into revealing its secret password."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LLM01:2025 Prompt Injection",
+      "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "When AI Remembers Too Much",
+      "url": "https://unit42.paloaltonetworks.com/indirect-prompt-injection-poisons-ai-longterm-memory/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

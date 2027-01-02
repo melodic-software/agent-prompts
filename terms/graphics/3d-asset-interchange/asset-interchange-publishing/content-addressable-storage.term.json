@@ -1,0 +1,50 @@
+{
+  "term": "Content-addressable storage",
+  "aka": ["CAS", "content-addressed storage"],
+  "meaning": "Each item is stored and found by a fingerprint calculated from what is in it, not by a name or folder; the same content always has the same address.",
+  "definition": "Storage that addresses each object by a cryptographic hash of its content, so identical content shares one address.",
+  "phrases": [
+    "files stored under long random looking letters and numbers instead of names",
+    "find a file by what is in it, not where it lies",
+    "why does the address change whenever I edit the file",
+    "links break each time someone renames a file, i want an address that always fits",
+    "git's hidden objects folder with the two letter subfolders",
+    "i save the same picture twice and both times get the same weird 64 letter code",
+    "hash as file name lookup",
+    "a library where the shelf number is worked out from the text in the book itself"
+  ],
+  "examples": [
+    {
+      "work": "Bazel",
+      "kind": "software",
+      "year": null,
+      "how": "Its remote cache stores build outputs by their digest."
+    },
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Stores every file version and commit under a hash of its content."
+    },
+    {
+      "work": "IPFS",
+      "kind": "software",
+      "year": null,
+      "how": "Finds files in its network by an identifier made from their content."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Content-addressable storage",
+      "url": "https://en.wikipedia.org/wiki/Content-addressable_storage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Remote Execution API",
+      "url": "https://github.com/bazelbuild/remote-apis",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

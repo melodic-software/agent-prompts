@@ -1,0 +1,50 @@
+{
+  "term": "ASC CDL",
+  "aka": ["CDL", "Color Decision List"],
+  "meaning": "A tiny set of ten numbers that stores a shot's basic color adjustment, so the same starting look can travel from the film set to other companies' software.",
+  "definition": "American Society of Cinematographers format exchanging primary color correction as slope, offset, power and saturation values.",
+  "phrases": [
+    "send simple color settings from set to the editor and effects team",
+    "my color adjustments look different when opened in another program",
+    "small file with slope, offset, power and saturation for each shot",
+    "on set we picked a look, how does the editor get it without big files",
+    "little color exchange format from the hollywood cinematographers' society",
+    "i got a tiny text file with three times three numbers plus one",
+    "exchange basic shot colors between programs",
+    "a short recipe note pinned to each shot so every kitchen cooks the same color"
+  ],
+  "examples": [
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "Can import and export these values for shots."
+    },
+    {
+      "work": "Nuke",
+      "kind": "software",
+      "year": null,
+      "how": "Has a node that applies these values to a picture."
+    }
+  ],
+  "sources": [
+    {
+      "title": "developer.apple.com",
+      "url": "https://developer.apple.com/library/archive/documentation/Miscellaneous/Conceptual/LegacyDTDsFinalCutPro/FCPXMLDTDv1.4/FCPXMLDTDv1.4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color Balance Node, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/compositing/types/color/adjust/color_balance.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ASC CDL",
+      "url": "https://en.wikipedia.org/wiki/ASC_CDL",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

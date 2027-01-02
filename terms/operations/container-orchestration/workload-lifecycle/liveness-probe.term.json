@@ -1,0 +1,44 @@
+{
+  "term": "Liveness probe",
+  "aka": ["liveness check"],
+  "meaning": "The platform regularly asks a running program \"are you still alive?\" and restarts it after several failed answers, which helps when it hangs without crashing.",
+  "definition": "Container probe whose repeated failure makes the kubelet restart the container.",
+  "phrases": [
+    "program freezes but never crashes, want it restarted automatically",
+    "app is stuck in a deadlock and nobody notices until customers call",
+    "Kubernetes keeps restarting my slow app although it is fine",
+    "java app hangs with a full heap, process still there, i kick it by hand each night",
+    "kubernetes event says unhealthy, container will be restarted, because /healthz gave no reply",
+    "my pod restarts each time the health page takes longer than a second",
+    "health check fails, container gets killed",
+    "poke the sleeping guard now and then, and if he doesn't move, get a fresh one"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes: Up and Running",
+      "kind": "book",
+      "year": 2017,
+      "how": "Introduces it as a health check for hung applications."
+    },
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Runs this check on each machine for containers that define it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Liveness, Readiness, and Startup Probes",
+      "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/azure/container-apps/cold-start",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

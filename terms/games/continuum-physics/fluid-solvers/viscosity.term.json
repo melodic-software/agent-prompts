@@ -1,0 +1,44 @@
+{
+  "term": "Viscosity",
+  "aka": [],
+  "meaning": "How thick or runny a liquid is: honey creeps off the spoon, while water splashes away at once.",
+  "definition": "Fluid's resistance to relative motion between its layers.",
+  "phrases": [
+    "make my liquid pour like honey instead of water",
+    "simulated lava splashes as if it were water",
+    "which setting decides how thick or runny a fluid is",
+    "my chocolate fountain runs like tea, i want it slow and fat",
+    "heinz ketchup that takes forever to leave the glass bottle",
+    "i tip both jars, the juice is out and the syrup is still thinking",
+    "liquid thickness slow pouring setting",
+    "car guy says motor oil gets like jam in winter unless you buy 5w"
+  ],
+  "examples": [
+    {
+      "work": "Pitch drop experiment",
+      "kind": "event",
+      "year": 1927,
+      "how": "Solid-looking tar flows so slowly that drops take years."
+    }
+  ],
+  "sources": [
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/simulation-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Viscosity",
+      "url": "https://en.wikipedia.org/wiki/Viscosity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems, Chapter 38: Fast Fluid Dynamics Simulation on the GPU",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

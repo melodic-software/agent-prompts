@@ -1,0 +1,31 @@
+{
+  "term": "Pointer capture",
+  "aka": ["Mouse capture"],
+  "meaning": "While I hold the button and drag a slider, it keeps following me even when my mouse slips off the thin bar.",
+  "definition": "Routing of all subsequent events from one pointer to a chosen element, even outside its bounds.",
+  "phrases": [
+    "slider stops when my mouse leaves it while dragging",
+    "keep dragging even when the mouse goes outside the box",
+    "map keeps moving after I let go outside the window",
+    "volume knob in my web player gives up as soon as the hand wanders off it",
+    "youtube progress bar still goes with me when my mouse wanders up into the video",
+    "i am way off the little handle but it still goes where i go",
+    "javascript drag continues outside element",
+    "like a dog on a leash, the handle comes along even when i leave the path"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pointer Lock 2.0",
+      "url": "https://www.w3.org/TR/pointerlock-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Element: setPointerCapture() method",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Element/setPointerCapture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

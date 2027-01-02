@@ -1,0 +1,56 @@
+{
+  "term": "Metallic-roughness workflow",
+  "aka": ["metal/roughness workflow", "metalness workflow", "metallic workflow"],
+  "meaning": "A common recipe for game surfaces in which artists supply three things: one color, whether each spot is bare steel or the like, and how blurry its shine is.",
+  "definition": "PBR texturing workflow that authors surfaces with base color, metalness and roughness.",
+  "phrases": [
+    "which images do I need to make a surface for a game engine",
+    "set surfaces with color, is-it-metal and blurriness instead of shine color",
+    "converting old color-plus-shine-color images for a new game engine",
+    "client wants files for unreal, which set of images do i have to export",
+    "the normal starting template in substance painter, not the one with diffuse and specular",
+    "download came with three pictures, one of them just says steel or not",
+    "standard unreal texture trio",
+    "two recipes for one dish, mine goes color, steel yes or no, dullness"
+  ],
+  "examples": [
+    {
+      "work": "glTF 2.0",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Its core material is described with these inputs."
+    },
+    {
+      "work": "Physically-Based Shading at Disney",
+      "kind": "paper",
+      "year": 2012,
+      "how": "Describes artist settings that include metallic and roughness."
+    },
+    {
+      "work": "Adobe Substance 3D Painter",
+      "kind": "software",
+      "year": null,
+      "how": "Artists paint these inputs directly on the model."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity Manual: Metallic mode",
+      "url": "https://docs.unity3d.com/Manual/StandardShaderMaterialParameterMetallic.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: PBR Theory",
+      "url": "https://learnopengl.com/PBR/Theory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marmoset: PBR Texture Conversion",
+      "url": "https://marmoset.co/posts/pbr-texture-conversion/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

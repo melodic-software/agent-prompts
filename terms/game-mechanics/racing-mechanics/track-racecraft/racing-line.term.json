@@ -1,0 +1,51 @@
+{
+  "term": "Racing line",
+  "aka": ["ideal line", "driving line"],
+  "meaning": "The quickest path around a circuit: from the outside of the road, across the inside of the bend, and back out again.",
+  "definition": "Fastest path around a track, typically using its full width to maximize corner radius.",
+  "phrases": [
+    "colored arrows on the road that show where to drive and brake",
+    "which path through a corner is the fastest",
+    "drivers in races all use the same dark strip of the road",
+    "my friend has the same car and is two seconds faster just by steering elsewhere",
+    "at the kart hall they draw the quickest way round on a map before we start",
+    "i start wide, cut in close, and let the car run wide again",
+    "quickest circuit path wide inside wide",
+    "slalom skier here, i look for the quickest way past the gates, do drivers do that too"
+  ],
+  "examples": [
+    {
+      "work": "Forza Motorsport",
+      "kind": "game",
+      "year": 2023,
+      "how": "An aid draws the suggested path and braking zones on the road."
+    },
+    {
+      "work": "Gran Turismo 7",
+      "kind": "game",
+      "year": 2022,
+      "how": "An aid can draw the suggested path on the road."
+    },
+    {
+      "work": "Assetto Corsa",
+      "kind": "game",
+      "year": 2013,
+      "how": "An aid can draw the suggested path on the road."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/html/2204.13070v3",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Racing line",
+      "url": "https://en.wikipedia.org/wiki/Racing_line",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

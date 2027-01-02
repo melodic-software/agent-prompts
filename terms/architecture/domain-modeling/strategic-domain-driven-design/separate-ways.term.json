@@ -1,0 +1,50 @@
+{
+  "term": "Separate ways",
+  "aka": ["Separate ways pattern"],
+  "meaning": "Two teams decide not to connect their systems at all, because joining them costs more than it brings, so each builds its own simple solution.",
+  "definition": "Context mapping decision to forgo integration between bounded contexts.",
+  "phrases": [
+    "connecting these two systems costs more than it is worth",
+    "may both teams just build their own small version instead",
+    "two departments cannot agree, so each keeps its own customer list",
+    "we spend months syncing with the other team's software and gain almost nothing",
+    "roommates stop sharing groceries and each buy their own milk, same with software teams",
+    "can i build that little feature again instead of hooking up to their system",
+    "no integration, each team alone",
+    "we gave up on the joint till, now each shop keeps its own books"
+  ],
+  "examples": [
+    {
+      "work": "Learning Domain-Driven Design",
+      "kind": "book",
+      "year": 2021,
+      "how": "Explains when duplicating a function is cheaper than working together."
+    },
+    {
+      "work": "Domain-Driven Design",
+      "kind": "book",
+      "year": 2003,
+      "how": "Eric Evans describes it among the relationships between contexts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domain-driven design",
+      "url": "https://en.wikipedia.org/wiki/Domain-driven_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain-Driven Design Reference",
+      "url": "https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context Mapping (DDD Crew)",
+      "url": "https://github.com/ddd-crew/context-mapping",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

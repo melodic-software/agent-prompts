@@ -1,0 +1,38 @@
+{
+  "term": "Shorter hue interpolation",
+  "aka": ["shorter hue"],
+  "meaning": "When blending between two colors around the color wheel, take the nearer way round, so few other colors appear in between.",
+  "definition": "Hue interpolation taking the shorter arc between two hue angles; the CSS default.",
+  "phrases": [
+    "gradient from red to yellow should only pass through orange",
+    "stop my color fade from running through the whole rainbow",
+    "CSS gradient setting for which way round the color wheel",
+    "between blue and purple i suddenly get green and red, i want just the direct way",
+    "how css gradients in hsl go round when you say nothing else",
+    "yellow to green only shows lime in between, nothing else sneaks in",
+    "nearest way around color circle",
+    "quick route from color to color please, no sightseeing through the rainbow"
+  ],
+  "examples": [
+    {
+      "work": "CSS Color Module Level 4",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Defines it as the default way to interpolate hues."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "hue-interpolation-method - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/hue-interpolation-method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

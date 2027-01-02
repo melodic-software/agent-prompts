@@ -1,0 +1,50 @@
+{
+  "term": "Event upcasting",
+  "aka": ["Upcasting"],
+  "meaning": "Old saved records of what happened are converted to today's layout at the moment they are read, while the stored originals stay untouched.",
+  "definition": "Transformation of stored events from old schema versions to the current one as they are read.",
+  "phrases": [
+    "old history entries lack a field that the new code expects",
+    "convert old saved facts on reading without changing what is stored",
+    "code is full of special cases for outdated record formats",
+    "i cannot rewrite ten years of saved facts, but my code should only know the new shape",
+    "axon framework has a chain that lifts stored messages from revision 1 to 2",
+    "i read an old entry, and a small function adds the missing currency before anyone uses it",
+    "old record transformed while loading",
+    "someone reads old letters aloud in modern words, and the paper stays as it is"
+  ],
+  "examples": [
+    {
+      "work": "Axon Framework",
+      "kind": "software",
+      "year": null,
+      "how": "Offers upcasters that convert old events while loading"
+    },
+    {
+      "work": "Marten",
+      "kind": "software",
+      "year": null,
+      "how": "Can transform old event data when it is read"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Events Versioning",
+      "url": "https://martendb.io/events/versioning.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Axon Framework: Event Versioning",
+      "url": "https://docs.axoniq.io/axon-framework-reference/4.11/events/event-versioning/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event Sourcing pattern",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

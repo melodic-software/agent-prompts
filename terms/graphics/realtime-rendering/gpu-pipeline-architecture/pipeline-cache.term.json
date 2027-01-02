@@ -1,0 +1,44 @@
+{
+  "term": "Pipeline cache",
+  "aka": ["PSO cache", "pipeline state cache", "pipeline state object cache"],
+  "meaning": "The game saves the small graphics programs, already prepared for this graphics card, to disk so that the next start need not prepare them again and runs without hitches.",
+  "definition": "Saved pipeline compilation results that the driver reuses to avoid recompiling and stutter.",
+  "phrases": [
+    "game stutters on the first run but is smooth the second time",
+    "keep compiled graphics programs on disk so they are not rebuilt",
+    "Steam downloads something for graphics before my game starts on Linux",
+    "our engine builds the very same gpu programs again at every launch, two minutes wasted",
+    "Cemu players swapped files so that Zelda would not hitch at every new effect",
+    "after a driver update everything jerks for an hour again, then it is fine",
+    "keep finished gpu programs between launches",
+    "cook once, freeze the portions and only warm them up next time"
+  ],
+  "examples": [
+    {
+      "work": "Vulkan",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Defines an object that stores and reuses compiled pipelines."
+    },
+    {
+      "work": "Steam",
+      "kind": "software",
+      "year": null,
+      "how": "Can download ready-made graphics pipelines for some games before they start."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pipelines (Vulkan Specification)",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/pipelines.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PSO Precaching for Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/pso-precaching-for-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Inter-processor interrupt",
+  "aka": ["IPI", "Interprocessor interrupt"],
+  "meaning": "One processor core pokes another core directly, making it stop and do something right away, such as forget outdated memory addresses or pick up a new task.",
+  "definition": "Interrupt that one processor core sends to another to make it execute kernel code immediately.",
+  "phrases": [
+    "how does one core make another core react immediately",
+    "want all cores to drop an old memory address at once",
+    "program slows down on many cores because cores keep disturbing each other",
+    "i free memory in one thread and all other cores throw out their old address notes",
+    "res and cal lines in /proc/interrupts on linux that count cores calling each other",
+    "task sleeps on core 3, core 0 has news for it, how does it hear that",
+    "core to core signal, stop now",
+    "one half of the computer's brain pokes the other half to drop everything"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "The file /proc/interrupts lists rescheduling and function call interrupts per core."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Inter-processor interrupt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inter-processor_interrupt",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User-space RCU (LWN.net)",
+      "url": "https://lwn.net/Articles/573424/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Frame hitch",
+  "aka": ["Hitch", "Stutter", "frame-time spike"],
+  "meaning": "The game freezes for a brief moment, then runs on, for example when a new area loads or an effect appears for the first time.",
+  "definition": "Isolated spike in frame time that visibly interrupts motion.",
+  "phrases": [
+    "game freezes for a split second when I enter a new area",
+    "get rid of the short freeze at the first explosion",
+    "Elden Ring on PC pauses briefly although the speed is high",
+    "the first time an enemy casts a spell, everything stands still for a blink",
+    "fortnite sticks for a blink in the first match after an update on my pc",
+    "i run through a door and the picture hangs, then jumps ahead",
+    "brief freeze loading shader compile spike",
+    "my game has hiccups whenever something new comes along"
+  ],
+  "examples": [
+    {
+      "work": "Star Wars Jedi: Survivor",
+      "kind": "game",
+      "year": 2023,
+      "how": "The PC version was criticized for brief freezes at launch."
+    },
+    {
+      "work": "Elden Ring",
+      "kind": "game",
+      "year": 2022,
+      "how": "The PC version was known for brief freezes at launch."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ubershaders: A Ridiculous Solution to an Impossible Problem",
+      "url": "https://dolphin-emu.org/blog/2017/07/30/ubershaders/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flutter performance profiling",
+      "url": "https://docs.flutter.dev/perf/ui-performance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Micro stuttering",
+      "url": "https://en.wikipedia.org/wiki/Micro_stuttering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

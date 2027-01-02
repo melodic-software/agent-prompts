@@ -1,0 +1,38 @@
+{
+  "term": "Secure by design",
+  "aka": ["security by design"],
+  "meaning": "Protection against attackers is planned into a product from the first sketch and shapes every decision, instead of being bolted on shortly before or after release.",
+  "definition": "Development approach that makes security a core requirement from the outset, shaping architecture and defaults.",
+  "phrases": [
+    "we always patch holes after launch, how do we plan protection in earlier",
+    "build software so whole classes of weaknesses cannot happen",
+    "government advice telling software makers to own their customers' safety",
+    "every release we glue protection on at the end and it never fits",
+    "the pledge from the american cyber agency that 68 software makers signed in may 2024",
+    "in our very first planning meeting somebody already decides how the product resists hackers",
+    "build protection in from beginning",
+    "the architect puts the fire stairs in the plan, not on the outside after the fire"
+  ],
+  "examples": [
+    {
+      "work": "Shifting the Balance of Cybersecurity Risk",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Government agencies ask software makers to take responsibility for customers' security."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Secure by Design",
+      "url": "https://www.cisa.gov/securebydesign",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Secure by design",
+      "url": "https://en.wikipedia.org/wiki/Secure_by_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

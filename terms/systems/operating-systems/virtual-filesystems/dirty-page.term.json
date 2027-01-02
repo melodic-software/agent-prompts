@@ -1,0 +1,38 @@
+{
+  "term": "Dirty page",
+  "aka": [],
+  "meaning": "A block of memory has been changed, but the copy on disk is still the old one, so it must be saved before that memory can be reused.",
+  "definition": "Page modified in memory and not yet written back to storage.",
+  "phrases": [
+    "file looks saved, but the newest change is not on disk yet",
+    "find out how much changed data still waits to reach the disk",
+    "pulled the USB stick too early and the copied file was broken",
+    "how much of what's changed in ram would i lose if the power failed right now",
+    "postgres checkpoint writes out all changed buffers, what is such a buffer called",
+    "i changed the text in memory, the file on disk still shows the old words",
+    "modified in ram, stale on disk",
+    "blackboard already has the correction but nobody copied it into the exercise book yet"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Reports the amount of unwritten memory in its memory statistics."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Page cache - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Page_cache",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Toward less-annoying background writeback",
+      "url": "https://lwn.net/Articles/682582/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "term": "Text adventure",
+  "aka": ["parser-based interactive fiction", "parser game"],
+  "meaning": "A game with no pictures, only written descriptions: you type short commands like \"open door\" or \"take lamp\" and read what happens next.",
+  "definition": "Adventure game in text, played by typing commands into a parser.",
+  "phrases": [
+    "old computer game where you type go north and take lamp",
+    "I want to explore a story world by typing what I do",
+    "what kind of game is Zork",
+    "i'm blind and want an adventure that my screen reader can read to me",
+    "the hitchhiker's guide game, all words, and i never got the babel fish",
+    "i wrote 'look' and it told me there is a mailbox",
+    "typed commands no graphics story",
+    "like texting with a book that answers back"
+  ],
+  "examples": [
+    {
+      "work": "The Hitchhiker's Guide to the Galaxy",
+      "kind": "game",
+      "year": 1984,
+      "how": "Typed commands lead you through comic puzzles from the novel."
+    },
+    {
+      "work": "Zork",
+      "kind": "game",
+      "year": 1977,
+      "how": "Typed commands explore an underground empire full of treasure."
+    },
+    {
+      "work": "Colossal Cave Adventure",
+      "kind": "game",
+      "year": 1976,
+      "how": "Two-word commands explore a cave described in text."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Interactive fiction - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Interactive_fiction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.wikipedia.com/wiki/Card_game_video_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pcgamer.com",
+      "url": "https://www.pcgamer.com/how-maniac-mansions-verb-object-interface-revolutionised-adventure-games",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

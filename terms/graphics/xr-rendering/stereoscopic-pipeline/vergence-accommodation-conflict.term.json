@@ -1,0 +1,50 @@
+{
+  "term": "Vergence-accommodation conflict",
+  "aka": ["VAC", "accommodation-vergence conflict"],
+  "meaning": "In a 3D headset or film, your eyes turn toward something that seems close but must stay sharp on a screen farther away, which tires them.",
+  "definition": "Stereoscopic display mismatch: eyes converge on the virtual object's depth but must focus at the screen.",
+  "phrases": [
+    "my eyes get tired when I hold things close in VR",
+    "near objects in a headset look blurry although the screen is sharp",
+    "headache from 3D films where things come close to my face",
+    "reading a virtual letter close up strains me, a real letter does not",
+    "magic leap promised two focus distances to fix this eye problem",
+    "my eyes cross for the near butterfly but it remains fuzzy",
+    "eyes aim near, focus stays far",
+    "optician says squint angle and lens muscle disagree in 3d glasses"
+  ],
+  "examples": [
+    {
+      "work": "Avatar",
+      "kind": "film",
+      "year": 2009,
+      "how": "3D screenings show near objects on a distant screen."
+    },
+    {
+      "work": "Meta Quest 2",
+      "kind": "device",
+      "year": null,
+      "how": "Its lenses keep the image at one fixed focus distance."
+    },
+    {
+      "work": "Nintendo 3DS",
+      "kind": "device",
+      "year": null,
+      "how": "Shows depth on a screen that remains at one distance."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Comfort - Mixed Reality",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/comfort",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vergence-accommodation conflict",
+      "url": "https://en.wikipedia.org/wiki/Vergence-accommodation_conflict",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

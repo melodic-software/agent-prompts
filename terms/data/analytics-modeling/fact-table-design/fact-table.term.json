@@ -1,0 +1,44 @@
+{
+  "term": "Fact table",
+  "aka": [],
+  "meaning": "The big central table in a reporting database that holds the numbers we measure, such as amounts and quantities, plus references to who, what, where and when.",
+  "definition": "Central table of a dimensional model, holding facts at one grain with dimension foreign keys.",
+  "phrases": [
+    "where do the sales amounts go in a reporting database",
+    "huge table with mostly numbers and keys to other tables",
+    "store each measured event so it can be totaled any way",
+    "where in the warehouse do the millions of single sales actually live",
+    "power bi tutorials always have one huge table in the middle, what's in it",
+    "nothing but ids and amounts, and it gets longer with every sale",
+    "central table holding all amounts",
+    "the till roll with every single sale on it, just in the computer"
+  ],
+  "examples": [
+    {
+      "work": "The Data Warehouse Toolkit",
+      "kind": "book",
+      "year": 1996,
+      "how": "Builds every example around such a table."
+    },
+    {
+      "work": "Power BI",
+      "kind": "software",
+      "year": null,
+      "how": "Its modeling guidance places these tables at the center."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understand star schema and the importance for Power BI - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fact table - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fact_table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

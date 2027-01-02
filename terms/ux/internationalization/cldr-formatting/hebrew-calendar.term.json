@@ -1,0 +1,38 @@
+{
+  "term": "Hebrew calendar",
+  "aka": ["Jewish calendar"],
+  "meaning": "The way of counting dates behind Passover and Yom Kippur: months follow the moon, and a whole extra month in some years keeps them in season.",
+  "definition": "Lunisolar calendar of Judaism, used for Jewish holidays and officially in Israel alongside the Gregorian calendar.",
+  "phrases": [
+    "why Hanukkah falls on another date every year",
+    "show the date as 5785 for users in Israel",
+    "calendar app should list Passover and Rosh Hashanah correctly",
+    "our diary for jewish customers puts the holidays on the wrong days",
+    "the yearly day to remember my jewish grandfather's death keeps moving, how is it worked out",
+    "the wall planner from jerusalem says tishri, kislev and sometimes adar twice",
+    "jewish dates, moon months, extra month",
+    "how can new year be in september and the number be over 5700, asks my class"
+  ],
+  "examples": [
+    {
+      "work": "Hebcal",
+      "kind": "website",
+      "year": null,
+      "how": "Converts dates and lists Jewish holidays."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unicode LDML Part 4: Dates",
+      "url": "https://www.unicode.org/reports/tr35/tr35-dates.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hebrew calendar",
+      "url": "https://en.wikipedia.org/wiki/Hebrew_calendar",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

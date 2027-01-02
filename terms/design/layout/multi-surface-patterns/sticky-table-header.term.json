@@ -1,0 +1,44 @@
+{
+  "term": "Sticky table header",
+  "aka": ["Sticky header", "frozen header row"],
+  "meaning": "You scroll far down a long table, and the line with the column titles stays at the top, so you still know what each number means.",
+  "definition": "Header row that stays fixed at the top while table rows scroll beneath it.",
+  "phrases": [
+    "halfway down the table I forget what each column means",
+    "keep the column titles visible while the rows scroll away",
+    "spreadsheet where the top line stays put as I scroll down",
+    "at row 300 i must go all the way up to see which number is tax",
+    "excel's freeze top row, i want that on our website",
+    "i roll down and the words name, price, date don't move from the top",
+    "headings stay visible when scrolling down",
+    "teacher with a long class list, test one and test two should stay up there"
+  ],
+  "examples": [
+    {
+      "work": "Google Sheets",
+      "kind": "software",
+      "year": null,
+      "how": "People can freeze rows so that they stay visible."
+    },
+    {
+      "work": "Microsoft Excel",
+      "kind": "software",
+      "year": null,
+      "how": "Freezing the top row keeps the column titles in view."
+    }
+  ],
+  "sources": [
+    {
+      "title": "React Table component, Material UI",
+      "url": "https://mui.com/material-ui/react-table/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Sticky and Table Headers",
+      "url": "https://css-tricks.com/position-sticky-and-table-headers/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

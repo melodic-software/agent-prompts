@@ -1,0 +1,44 @@
+{
+  "term": "Software product line",
+  "aka": ["SPL", "software product family"],
+  "meaning": "A company sells many similar programs, for example for different car models. It plans them together and builds them from the same shared parts, with planned differences.",
+  "definition": "Family of related products engineered from shared core assets with planned variability.",
+  "phrases": [
+    "we rebuild almost the same program for every customer, how to plan them together",
+    "how to build many similar products from one set of shared parts",
+    "car maker software that differs slightly for every model",
+    "we sell forty printer models and write the firmware forty times over",
+    "volkswagen builds many cars on one platform, we want that for the programs inside",
+    "we tick which parts go in and out comes the program for that washing machine",
+    "program family from common parts, planned",
+    "a bakery with one basic dough and twenty planned kinds of bread, but it sells programs"
+  ],
+  "examples": [
+    {
+      "work": "Software Product-Line Engineering",
+      "kind": "book",
+      "year": 2005,
+      "how": "A textbook on planning and building product families."
+    },
+    {
+      "work": "Software Product Lines: Practices and Patterns",
+      "kind": "book",
+      "year": 2001,
+      "how": "Describes the approach with case studies from industry."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Software product line",
+      "url": "https://en.wikipedia.org/wiki/Software_product_line",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Variability in Software Product Lines",
+      "url": "https://insights.sei.cmu.edu/library/variability-in-software-product-lines/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

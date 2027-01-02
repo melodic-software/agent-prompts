@@ -1,0 +1,50 @@
+{
+  "term": "Fluid simulation",
+  "aka": ["fluid dynamics simulation"],
+  "meaning": "Water, smoke or lava whose movement the computer works out from physical laws, so it pours, splashes and flows around whatever is in its way.",
+  "definition": "Numerical computation of liquid or gas motion over time, used to animate it physically.",
+  "phrases": [
+    "water in a game that really pours and fills up containers",
+    "I want smoke that swirls around my character as he walks through",
+    "the level where lava flows down tunnels you dig and hardens in water",
+    "the blue plane in my game looks dead, it should slosh when the bucket tips",
+    "where's my water, leading bath water through dirt to the alligator",
+    "i tilt the phone and the beer in the glass on screen swashes about",
+    "computer water that moves by itself",
+    "plumber wants to see on a screen how it runs through a bent pipe"
+  ],
+  "examples": [
+    {
+      "work": "Moana",
+      "kind": "film",
+      "year": 2016,
+      "how": "The ocean parts, splashes and even behaves like a character."
+    },
+    {
+      "work": "Where's My Water?",
+      "kind": "game",
+      "year": 2011,
+      "how": "Players dig paths through dirt so water runs down to a shower."
+    },
+    {
+      "work": "PixelJunk Shooter",
+      "kind": "game",
+      "year": 2009,
+      "how": "Water, magma and other liquids flow through caves and react with each other."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fluid simulation",
+      "url": "https://en.wikipedia.org/wiki/Fluid_simulation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Fluids",
+      "url": "https://mmacklin.com/pbf_sig_preprint.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

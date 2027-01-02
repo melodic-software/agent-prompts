@@ -1,0 +1,31 @@
+{
+  "term": "Multi-column layout",
+  "aka": ["CSS multicol", "multicol"],
+  "meaning": "One long text runs down the page, then continues at the top of the next strip beside it, like in a newspaper.",
+  "definition": "CSS layout that flows continuous content through multiple columns in sequence.",
+  "phrases": [
+    "text continues at the top again beside itself like a newspaper",
+    "split one long article into several narrow strips side by side",
+    "magazine page where the story runs down, then starts again beside it",
+    "lines in my newsletter are too long, break the story into two or three strips",
+    "word has a button that makes my letter run in two strips",
+    "i read to the bottom, then go on at the top right next to it",
+    "newspaper style text strips",
+    "bible page with the verses running down the left half and then the right half"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Multi-column Layout Module Level 1",
+      "url": "https://www.w3.org/TR/css-multicol-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS multi-column layout",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_multicol_layout",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

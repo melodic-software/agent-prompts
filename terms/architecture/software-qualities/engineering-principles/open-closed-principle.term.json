@@ -1,0 +1,50 @@
+{
+  "term": "Open-closed principle",
+  "aka": ["OCP"],
+  "meaning": "I want to add a new kind of behavior by writing new code beside the old, without editing the code that already works.",
+  "definition": "SOLID principle: software entities should be open for extension but closed for modification.",
+  "phrases": [
+    "every new payment type means editing the same switch statement",
+    "add features without touching tested code",
+    "editor that gains new abilities through add-ons",
+    "scared to open the tested discount code each time marketing invents a new discount",
+    "bertrand meyer's rule from the eighties that finished classes should not be touched again",
+    "for every new shape i have to add another else if in the area function",
+    "the o in solid, extend without editing",
+    "you put on a coat when it's cold, no surgery needed, rule like that for classes"
+  ],
+  "examples": [
+    {
+      "work": "Clean Architecture",
+      "kind": "book",
+      "year": 2017,
+      "how": "Robert C. Martin presents it as a driving force of architecture"
+    },
+    {
+      "work": "Object-Oriented Software Construction",
+      "kind": "book",
+      "year": 1988,
+      "how": "Bertrand Meyer introduced the principle in this book"
+    },
+    {
+      "work": "Visual Studio Code",
+      "kind": "software",
+      "year": null,
+      "how": "Extensions add languages and tools without editing the editor itself"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Open–closed principle – Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Open-closed_principle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Smell: Temporal Coupling",
+      "url": "https://blog.ploeh.dk/2011/05/24/DesignSmellTemporalCoupling/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

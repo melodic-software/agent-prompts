@@ -1,0 +1,44 @@
+{
+  "term": "DCI-P3",
+  "aka": [],
+  "meaning": "The range of colors that digital movie theaters use, with richer reds and greens than ordinary television or web colors.",
+  "definition": "Digital cinema RGB color space with P3 primaries, wider in gamut than sRGB and Rec. 709.",
+  "phrases": [
+    "color standard of movie theater projectors",
+    "I want to prepare my film's colors for showing in a cinema",
+    "monitor box promises 98 percent of a cinema color range",
+    "festival wants my short in the picture-house color range, not the tv one",
+    "benq monitor has a picture mode for digital cinema beside srgb",
+    "same film has richer reds in the picture house than on dvd",
+    "digital cinema projector color range",
+    "sounds like dc comics, a color range printed on tv boxes, from movie theaters"
+  ],
+  "examples": [
+    {
+      "work": "Digital Cinema System Specification",
+      "kind": "standard",
+      "year": 2005,
+      "how": "The film studios' rules for digital projection, from which it takes its name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DCI-P3",
+      "url": "https://en.wikipedia.org/wiki/DCI-P3",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CG Cinematography, Chapter 1: Color Management",
+      "url": "https://chrisbrejon.com/cg-cinematography/chapter-1-color-management/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "File descriptor table",
+  "aka": ["FD table"],
+  "meaning": "The list the system keeps for each running program, in which every small number points to one of the files or connections it has open.",
+  "definition": "Per-process kernel table that maps file descriptor numbers to open file descriptions.",
+  "phrases": [
+    "where does the system remember which files a program has open",
+    "see everything that one running program has open",
+    "after a copy of a program starts, both have the same files open",
+    "why does number 3 mean one file in my program and another in yours",
+    "drawing from the unix course: numbers per program with arrows to opened files",
+    "i look in /proc under my program and see 0, 1, 2, 5 pointing at things",
+    "per program list of opened things",
+    "where is the little notebook that says what each program's numbers stand for"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Shows each process's table as a folder of numbered links."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Overview of the Linux Virtual File System (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/filesystems/vfs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "File descriptor, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/File_descriptor",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "clone(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/clone.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

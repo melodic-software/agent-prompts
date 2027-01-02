@@ -1,0 +1,45 @@
+{
+  "term": "Elo rating system",
+  "aka": ["Elo", "Elo rating"],
+  "meaning": "Your skill is a single number: beating someone far stronger raises it a lot, beating someone weaker hardly moves it, and the loser drops accordingly.",
+  "definition": "Rating system from chess that updates skill numbers by how unexpected each result was.",
+  "phrases": [
+    "why did I gain so many points for beating a better player",
+    "formula to score players by wins against stronger or weaker opponents",
+    "what does the number next to a chess player mean",
+    "our chess club needs a fair way to rank members after every evening",
+    "the formula on the dorm window in The Social Network for ranking girls",
+    "beat a total beginner and my points went up by only one",
+    "chess points, opponent strength, gain, loss",
+    "I run a table tennis league, how many points should a favorite lose after an upset"
+  ],
+  "examples": [
+    {
+      "work": "The Social Network",
+      "kind": "film",
+      "year": 2010,
+      "how": "The formula is written on a window for comparing photos"
+    },
+    {
+      "work": "The Rating of Chessplayers, Past and Present",
+      "kind": "book",
+      "year": 1978,
+      "how": "Arpad Elo explains his method for rating chess players"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Elo rating system",
+      "url": "https://en.wikipedia.org/wiki/Elo_rating_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Backgammon Glossary",
+      "url": "https://www.bkgm.com/glossary.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,31 @@
+{
+  "term": "WeakRef",
+  "aka": [],
+  "meaning": "Code keeps a link to an object without keeping it alive: memory cleanup may remove the object, and the link then returns nothing.",
+  "definition": "Object holding a weak reference that does not prevent garbage collection of its target.",
+  "phrases": [
+    "remember an object in JavaScript without preventing its cleanup",
+    "my cache of page elements keeps growing and never frees memory",
+    "how to check whether an object has already been garbage collected",
+    "my image cache in javascript must let go when nobody else needs a picture",
+    "python can point at an object without holding on to it, how in javascript",
+    "deref sometimes gives me the object and sometimes undefined",
+    "javascript pointer does not prevent cleanup",
+    "i know my friend's address, but he may move and then nobody answers, for objects"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Weak references and finalizers",
+      "url": "https://v8.dev/features/weak-references",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WeakRef",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakRef",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

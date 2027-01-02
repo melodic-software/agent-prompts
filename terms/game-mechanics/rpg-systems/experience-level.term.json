@@ -1,0 +1,57 @@
+{
+  "term": "Experience level",
+  "aka": ["character level"],
+  "meaning": "A single number beside your character's name that goes up as you play, and every step up makes them stronger.",
+  "definition": "Number marking character growth, raised by accumulating experience points and bringing improved stats or abilities.",
+  "phrases": [
+    "number next to my hero's name went from 9 to 10",
+    "show at a glance how strong a hero has become",
+    "monster has a 50 by its name and mine only a 12",
+    "can i take on that wolf yet, what number should i be",
+    "pokémon gives you your first one with a 5 next to its name",
+    "ding, golden light, and the number by my portrait went up",
+    "character strength number next to name",
+    "which grade is my wizard in, third or fourth"
+  ],
+  "examples": [
+    {
+      "work": "Dungeons & Dragons",
+      "kind": "game",
+      "year": 1974,
+      "how": "Characters rise step by step and gain new powers"
+    },
+    {
+      "work": "Diablo II",
+      "kind": "game",
+      "year": 2000,
+      "how": "Each step gives points for stats and skills"
+    },
+    {
+      "work": "Pokémon Red and Blue",
+      "kind": "game",
+      "year": 1996,
+      "how": "Every creature shows a number that rises through battles"
+    }
+  ],
+  "sources": [
+    {
+      "title": "System Reference Document 5.1",
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Experience point",
+      "url": "https://en.wikipedia.org/wiki/Experience_point",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.Wikipedia.com/wiki/Level_cap",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

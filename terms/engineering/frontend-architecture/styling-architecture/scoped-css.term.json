@@ -1,0 +1,50 @@
+{
+  "term": "Scoped CSS",
+  "aka": ["scoped styles", "component-scoped CSS"],
+  "meaning": "Colors and sizes written for one building block of a page apply only to that block and do not accidentally change others that use the same names.",
+  "definition": "CSS confined to one component, usually through build-generated selector attributes.",
+  "phrases": [
+    "my button style also changed buttons on other pages",
+    "make styles apply only to this one piece of the page",
+    "class names from two developers clash",
+    "i write h2 in one component and every heading on the site turns red",
+    "vue files have a word you add to the style tag so it stays in that file",
+    "inspector shows weird data-v bits with random letters on my elements",
+    "styles limited to one component",
+    "paint only my room without the color running into my sister's"
+  ],
+  "examples": [
+    {
+      "work": "Astro",
+      "kind": "software",
+      "year": null,
+      "how": "Styles in a component apply only to that component by default."
+    },
+    {
+      "work": "Svelte",
+      "kind": "software",
+      "year": null,
+      "how": "Component styles are scoped by default."
+    },
+    {
+      "work": "Vue",
+      "kind": "software",
+      "year": null,
+      "how": "A scoped attribute limits a style block to its component."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SFC CSS Features, Vue",
+      "url": "https://vuejs.org/api/sfc-css-features.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Cascading and Inheritance Level 6, W3C",
+      "url": "https://www.w3.org/TR/css-cascade-6/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

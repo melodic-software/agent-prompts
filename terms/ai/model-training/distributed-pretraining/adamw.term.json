@@ -1,0 +1,50 @@
+{
+  "term": "AdamW",
+  "aka": ["Adam with decoupled weight decay"],
+  "meaning": "The usual rule for adjusting an AI's numbers as it learns: each number gets its own step size, and separately all are shrunk a little so none grows too large.",
+  "definition": "Adam variant that applies decoupled weight decay instead of L2 regularization through the gradient.",
+  "phrases": [
+    "shrinking the weights does not work properly with my adaptive step sizes",
+    "which standard update rule do people use to teach language models",
+    "default choice for adjusting the weights in transformer fine-tuning scripts",
+    "plain sgd gets nowhere on my language model, what optimizer do i use instead",
+    "karpathy's nanogpt uses an optimizer with two betas and weight decay, which one",
+    "every tutorial picks the same optimizer right after building the model, what is it",
+    "default optimizer transformers weight decay",
+    "that man's name with a w behind it that makes the network learn"
+  ],
+  "examples": [
+    {
+      "work": "Decoupled Weight Decay Regularization",
+      "kind": "paper",
+      "year": 2017,
+      "how": "The paper that introduced this variant of Adam."
+    },
+    {
+      "work": "PyTorch",
+      "kind": "software",
+      "year": null,
+      "how": "Includes it as a built-in optimizer class."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2607.23377",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learning Rate Scheduling - Dive into Deep Learning",
+      "url": "https://d2l.ai/chapter_optimization/lr-scheduler.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stochastic gradient descent - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AdamW",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

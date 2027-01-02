@@ -1,0 +1,38 @@
+{
+  "term": "Technical debt",
+  "aka": ["Tech debt"],
+  "meaning": "We took shortcuts in the code to ship sooner, and now every new feature takes longer because of them. Cleaning up costs more the longer we wait.",
+  "definition": "Implied cost of internal quality deficiencies, paid as interest in extra effort on every later change.",
+  "phrases": [
+    "every new feature takes longer because of old shortcuts",
+    "explain to my boss why we must clean up code",
+    "quick hacks from launch are slowing our app team down",
+    "a page used to take a day, now two weeks, because we never cleaned up",
+    "southwest airlines had to cancel thousands of flights because of neglected old software",
+    "i wrote it quick and dirty for the launch and pay for it every week",
+    "cost of old programming shortcuts",
+    "credit card you never pay off, with interest, except it is our software"
+  ],
+  "examples": [
+    {
+      "work": "The WyCash Portfolio Management System (Ward Cunningham)",
+      "kind": "paper",
+      "year": 1992,
+      "how": "Experience report that introduced the debt comparison."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Technical debt",
+      "url": "https://en.wikipedia.org/wiki/Technical_debt",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Technical Debt",
+      "url": "https://martinfowler.com/bliki/TechnicalDebt.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

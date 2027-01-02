@@ -1,0 +1,38 @@
+{
+  "term": "Write blocker",
+  "aka": ["Forensic write blocker"],
+  "meaning": "A small device placed between a suspect's hard drive and the investigator's computer that lets data be read but prevents anything on the drive from being changed.",
+  "definition": "Hardware or software tool that permits reading storage media while blocking all writes.",
+  "phrases": [
+    "copy a suspect's hard drive without changing a single file on it",
+    "connecting the evidence disk to my computer altered its dates",
+    "little box that police labs plug between seized drive and computer",
+    "plugging in the seized usb stick would alter it, i need something in between",
+    "cassettes had a tab you broke off so nobody recorded over them, same for a seized hard drive",
+    "i hook the drive to the small box, i can open files but saving gives an error",
+    "read only adapter for evidence drives",
+    "like gloves for a detective, so he leaves no marks of his own on the hard drive"
+  ],
+  "examples": [
+    {
+      "work": "Tableau Forensic Bridge",
+      "kind": "device",
+      "year": null,
+      "how": "Connects evidence drives to a computer for reading only."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Guide to Integrating Forensic Techniques into Incident Response (NIST SP 800-86)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-86.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forensic disk controller (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Forensic_disk_controller",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

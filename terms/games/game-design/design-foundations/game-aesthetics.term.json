@@ -1,0 +1,44 @@
+{
+  "term": "Game aesthetics",
+  "aka": [],
+  "meaning": "The feelings that a game is meant to stir in the person playing, such as fear, togetherness or curiosity, as opposed to how pretty it looks.",
+  "definition": "Emotional responses that game dynamics evoke in the player; one of the three MDA layers.",
+  "phrases": [
+    "what do designers call the emotions a game should give you",
+    "want to plan the feeling first and the rules afterwards",
+    "a horror game makes me tense even with simple graphics",
+    "i can describe my rules but not the mood they leave people in",
+    "silent hill makes me uneasy from the first minute, and that is on purpose",
+    "my heart beats and my hands are wet although it is only squares",
+    "intended player emotions, not graphics",
+    "a cook cares how the meal makes you feel, not only how the plate looks"
+  ],
+  "examples": [
+    {
+      "work": "Journey",
+      "kind": "game",
+      "year": 2012,
+      "how": "Wordless meetings with strangers evoke companionship and awe."
+    },
+    {
+      "work": "MDA: A Formal Approach to Game Design and Game Research",
+      "kind": "paper",
+      "year": 2004,
+      "how": "Names mechanics, dynamics and aesthetics as three layers of a game."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MDA: A Formal Approach to Game Design and Game Research",
+      "url": "https://users.cs.northwestern.edu/~hunicke/MDA.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MDA framework",
+      "url": "https://en.wikipedia.org/wiki/MDA_framework",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

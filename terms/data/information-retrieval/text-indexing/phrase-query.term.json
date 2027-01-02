@@ -1,0 +1,56 @@
+{
+  "term": "Phrase query",
+  "aka": ["phrase search"],
+  "meaning": "Putting words in quotation marks so that only pages with exactly these words, side by side and in this order, are found.",
+  "definition": "Query matching only documents that contain the given terms adjacent and in order.",
+  "phrases": [
+    "find pages with these exact words in this exact order",
+    "results have both words but far apart and I want them together",
+    "put quotes around song lyrics to find the song on Google",
+    "need the contract that says 'without prior notice' word for word, not loose matches",
+    "in gmail i wrap the sentence in those little double marks to get only that mail",
+    "i typed a whole sentence from a book and got pages with the words all jumbled",
+    "exact wording search quotation marks",
+    "grandma asks how to tell the computer to keep her words glued together"
+  ],
+  "examples": [
+    {
+      "work": "Elasticsearch",
+      "kind": "software",
+      "year": null,
+      "how": "Has its own query type for words in exact order."
+    },
+    {
+      "work": "Google Search",
+      "kind": "website",
+      "year": null,
+      "how": "Quotation marks ask for the exact words."
+    },
+    {
+      "work": "PubMed",
+      "kind": "website",
+      "year": null,
+      "how": "Quotation marks look for a fixed expression in medical literature."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Elasticsearch: Match phrase query",
+      "url": "https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-match-query-phrase.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Phrase search",
+      "url": "https://en.wikipedia.org/wiki/Phrase_search",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

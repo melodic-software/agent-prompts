@@ -1,0 +1,56 @@
+{
+  "term": "Public test realm",
+  "aka": ["PTR", "public test server", "PTS", "public test environment", "PTE"],
+  "meaning": "A separate copy of an online game where anyone can try the coming changes early and report problems, before they reach the normal game.",
+  "definition": "Separate public version of an online game for trying upcoming changes before release.",
+  "phrases": [
+    "play the next version early on a separate copy and report bugs",
+    "want thousands of players to try our balance changes before release",
+    "World of Warcraft copy where you test new dungeons before everyone else",
+    "our changes always break things nobody noticed, let volunteers try them first",
+    "overwatch on pc, new heroes were playable there weeks earlier",
+    "second icon in the launcher, my character is copied there and everything is unfinished",
+    "separate early version to try changes",
+    "theater rehearsal where anybody may come and boo before opening night, for online games"
+  ],
+  "examples": [
+    {
+      "work": "Overwatch",
+      "kind": "game",
+      "year": 2016,
+      "how": "PC players could try hero changes on a separate test version."
+    },
+    {
+      "work": "The Elder Scrolls Online",
+      "kind": "game",
+      "year": 2014,
+      "how": "PC players test coming updates on a separate server."
+    },
+    {
+      "work": "Diablo III",
+      "kind": "game",
+      "year": 2012,
+      "how": "PC players tried coming patches on a separate test version."
+    },
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Players try coming patches on separate realms."
+    }
+  ],
+  "sources": [
+    {
+      "title": "wikipedia.org",
+      "url": "https://Www.wikipedia.org/wiki/Game_asset",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Public Test Realm - Warcraft Wiki",
+      "url": "https://warcraft.wiki.gg/wiki/Public_Test_Realm",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

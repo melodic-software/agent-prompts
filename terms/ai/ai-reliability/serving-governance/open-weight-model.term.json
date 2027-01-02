@@ -1,0 +1,50 @@
+{
+  "term": "Open-weight model",
+  "aka": [],
+  "meaning": "An AI whose trained files you can download and run on your own computer, though its training data and recipe may stay secret.",
+  "definition": "Model whose trained weights are downloadable for others to run and adapt under its license.",
+  "phrases": [
+    "AI I can download and run on my own computer",
+    "run a chatbot offline without sending data to a company",
+    "difference between downloadable AI and truly open source AI",
+    "patient records may not leave our building, which ai can run in our basement",
+    "llama from meta, you get the whole file and run it yourself",
+    "i downloaded a 5 gigabyte file and now the chatbot works with the wifi off",
+    "ai file to run locally",
+    "they give me the baked cake to keep, but not the recipe"
+  ],
+  "examples": [
+    {
+      "work": "DeepSeek-R1",
+      "kind": "software",
+      "year": null,
+      "how": "A reasoning model whose files anyone can download."
+    },
+    {
+      "work": "Hugging Face",
+      "kind": "website",
+      "year": null,
+      "how": "Hosts downloadable models from many makers."
+    },
+    {
+      "work": "Llama",
+      "kind": "software",
+      "year": null,
+      "how": "Meta publishes the trained files under its own license."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Open-weight model",
+      "url": "https://en.wikipedia.org/wiki/Open-weight_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How Far Behind Are Open Models?",
+      "url": "https://epoch.ai/blog/open-models-report",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

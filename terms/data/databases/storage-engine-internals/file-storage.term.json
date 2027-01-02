@@ -1,0 +1,44 @@
+{
+  "term": "File storage",
+  "aka": ["file-level storage"],
+  "meaning": "Keeping information as named documents inside folders within folders, which several people can open, change and share by following a path.",
+  "definition": "Storage that organizes data as files in hierarchical directories, accessed by path, often over a network.",
+  "phrases": [
+    "shared office drive with folders everyone can browse",
+    "which kind of cloud storage behaves like normal folders",
+    "several servers need to open the same documents by path",
+    "ten colleagues need the same excel sheets, sorted by customer and year",
+    "drive z at work, where every department has its directory",
+    "i double click through yellow folders until i find the document",
+    "folders paths shared network drive",
+    "cabinet, drawer, hanging folder, sheet, just the same inside the computer"
+  ],
+  "examples": [
+    {
+      "work": "Amazon Elastic File System",
+      "kind": "website",
+      "year": null,
+      "how": "Offers shared folders that many cloud servers can use together."
+    },
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Shared network folders appear beside the local drives."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cloud saving, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cloud_saving",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "File storage, block storage, or object storage?",
+      "url": "https://www.redhat.com/en/topics/data-storage/file-block-object-storage",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

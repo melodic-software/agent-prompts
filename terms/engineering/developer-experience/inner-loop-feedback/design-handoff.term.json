@@ -1,0 +1,44 @@
+{
+  "term": "Design handoff",
+  "aka": ["developer handoff"],
+  "meaning": "The moment when the person who drew the screens passes them to the programmers, with measurements, colors, images and notes, so that they can build exactly that.",
+  "definition": "Transfer of finished designs, specifications and assets from designers to the developers who implement them.",
+  "phrases": [
+    "programmers keep asking me for sizes and colors missing from my screen drawings",
+    "how do I give finished screen drawings to programmers so nothing gets lost",
+    "our freelancer finished the app screens, what do the coders need from her",
+    "my mockups are finished and the coder in another city starts on monday, what do i send",
+    "zeplin, the app where coders look up sizes and export icons from my drawings",
+    "she sends me a figma link with notes, and now it is my turn to code it",
+    "mockup to developer specs assets export",
+    "as an architect i bring the plans to the builders, what's that step for apps"
+  ],
+  "examples": [
+    {
+      "work": "Figma Dev Mode",
+      "kind": "software",
+      "year": null,
+      "how": "Shows developers measurements, properties and code hints for a finished design."
+    },
+    {
+      "work": "Zeplin",
+      "kind": "software",
+      "year": null,
+      "how": "Publishes finished screens with measurements and assets for developers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Guide to developer handoff in Figma",
+      "url": "https://www.figma.com/best-practices/guide-to-developer-handoff/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design system components, recipes, and snowflakes - Brad Frost",
+      "url": "https://bradfrost.com/blog/post/design-system-components-recipes-and-snowflakes/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

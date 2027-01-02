@@ -1,0 +1,44 @@
+{
+  "term": "Structural typing",
+  "aka": ["Structural type system"],
+  "meaning": "The compiler accepts an object wherever its parts match what is needed, even if nobody declared that it belongs to that kind.",
+  "definition": "Typing in which compatibility follows a type's members, not its declared name.",
+  "phrases": [
+    "my class fits an interface that it never mentions",
+    "accept anything that has the right fields, checked before running",
+    "why does TypeScript let me pass a different class here",
+    "i cannot edit the library class, but it already has every method my function wants",
+    "go types satisfy an interface without writing implements anywhere",
+    "i gave a 2d function a point with an extra z and no red line appeared",
+    "implicit interface match by shape",
+    "if the plug fits the socket, the inspector does not ask for the brand"
+  ],
+  "examples": [
+    {
+      "work": "Go",
+      "kind": "software",
+      "year": null,
+      "how": "A type satisfies an interface by having its methods, without declaring it."
+    },
+    {
+      "work": "TypeScript",
+      "kind": "software",
+      "year": null,
+      "how": "Object types are compatible when their members match."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Type Compatibility - TypeScript documentation",
+      "url": "https://www.typescriptlang.org/docs/handbook/type-compatibility.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Structural type system - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Structural_type_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

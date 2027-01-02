@@ -1,0 +1,38 @@
+{
+  "term": "Literature review",
+  "aka": ["literature survey"],
+  "meaning": "Before starting your own study, you search for what others have already published on the question, read it and sum up what is known and what is missing.",
+  "definition": "Systematic search and synthesis of published work on a question, showing findings, disputes and gaps.",
+  "phrases": [
+    "Has anyone already studied this, and how do I sum it up?",
+    "Chapter of a thesis that discusses what other researchers found",
+    "Read all the papers on a problem before we invent our own method",
+    "my supervisor says i must show the gap in research before my experiment",
+    "google scholar with a hundred tabs open, and now i must sum them up",
+    "i write down who found what and where the forty papers disagree",
+    "summarize existing studies on topic",
+    "cooks read all the old recipes first, what do scientists call doing that"
+  ],
+  "examples": [
+    {
+      "work": "Cochrane Library",
+      "kind": "website",
+      "year": null,
+      "how": "Publishes strict summaries of medical studies on health questions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2311.10129v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Literature review",
+      "url": "https://en.wikipedia.org/wiki/Literature_review",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

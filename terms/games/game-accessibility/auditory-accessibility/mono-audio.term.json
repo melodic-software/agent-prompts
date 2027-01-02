@@ -1,0 +1,50 @@
+{
+  "term": "Mono audio",
+  "aka": ["Mono output", "Monaural audio", "Mono sound"],
+  "meaning": "I hear with only one ear and miss whatever plays on the other side. I want both earphones to play exactly the same thing.",
+  "definition": "Audio output with all channels downmixed to one signal, identical in every speaker or earphone.",
+  "phrases": [
+    "I am deaf in one ear and miss half the sound",
+    "make left and right headphones play the same",
+    "phone setting so that one earbud carries everything",
+    "only my right ear works and the singer is on the left side",
+    "old beatles songs have the voice on one side only, i want it on both",
+    "i take one earbud out and half the song is gone",
+    "same sound in both ears",
+    "i share earphones with my sister and she always gets only the drums"
+  ],
+  "examples": [
+    {
+      "work": "iPhone",
+      "kind": "device",
+      "year": null,
+      "how": "An accessibility setting plays the same sound in both ears."
+    },
+    {
+      "work": "Microsoft Windows",
+      "kind": "software",
+      "year": null,
+      "how": "An accessibility setting combines left and right channels into one."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monaural sound",
+      "url": "https://en.wikipedia.org/wiki/Mono_audio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

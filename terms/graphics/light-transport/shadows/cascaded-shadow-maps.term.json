@@ -1,0 +1,44 @@
+{
+  "term": "Cascaded shadow maps",
+  "aka": ["CSM", "cascaded shadow mapping"],
+  "meaning": "Sun shadows in a large outdoor scene use several shadow pictures: a detailed one close to the viewer and coarser ones for zones farther away.",
+  "definition": "Shadow mapping that splits the view frustum by depth, giving each split its own shadow map.",
+  "phrases": [
+    "shadows near me are crisp but far trees have blocky ones",
+    "one shadow texture is not enough for my huge outdoor level",
+    "split the view into distance zones for sun shadows",
+    "fence by my feet has chunky shade because the sun covers the whole valley",
+    "colored strips in unity's quality settings, two or four parts for sun shade",
+    "close by i see every leaf's shade, farther off it's only blobs",
+    "several shadow pictures by distance",
+    "town plan for here, country map for over there, same with the sun's shade"
+  ],
+  "examples": [
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "The sun can use several shadow zones, set by distance."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Directional lights can split their shadows into distance zones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cascaded Shadow Maps, Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/dxtecharts/cascaded-shadow-maps",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cascaded Shadow Mapping, LearnOpenGL",
+      "url": "https://learnopengl.com/Guest-Articles/2021/CSM",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

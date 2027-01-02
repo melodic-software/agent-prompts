@@ -1,0 +1,44 @@
+{
+  "term": "Precompiled header",
+  "aka": ["PCH"],
+  "meaning": "Large, rarely changed shared declarations are read and processed once and saved, so the tool does not have to read them again for every single C++ file.",
+  "definition": "Header compiled in advance into the compiler's internal form for fast reuse across source files.",
+  "phrases": [
+    "Every small C++ file takes seconds because it includes windows.h",
+    "Process the big shared includes once and reuse the result for all files",
+    "What is the stdafx.h file in my Visual Studio project",
+    "including boost and the whole standard library makes each .cpp crawl",
+    "unreal engine prepares its big engine includes in advance so my game files compile quicker",
+    "there is a gigantic .gch file next to my .h file, may i delete it",
+    "parse common c++ includes only once",
+    "chop the onions once in the morning for every dish of the day, but with c++ includes"
+  ],
+  "examples": [
+    {
+      "work": "GCC",
+      "kind": "software",
+      "year": null,
+      "how": "Can compile a header to a file that later compilations load."
+    },
+    {
+      "work": "Microsoft Visual C++",
+      "kind": "software",
+      "year": null,
+      "how": "Project templates have long included a header for this purpose."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GCC: Using Precompiled Headers",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Precompiled-Headers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Precompiled header",
+      "url": "https://en.wikipedia.org/wiki/Precompiled_header",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

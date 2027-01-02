@@ -1,0 +1,44 @@
+{
+  "term": "Adversarial diffusion distillation",
+  "aka": ["ADD"],
+  "meaning": "A slow picture-making AI is retrained to finish in one to four passes, with a second network acting as a critic that rejects blurry, fake-looking results.",
+  "definition": "Diffusion distillation combining score distillation from a teacher with an adversarial loss, enabling one-to-four-step sampling.",
+  "phrases": [
+    "how can an image AI draw a sharp picture in one step",
+    "make my picture generator fast without the results turning blurry",
+    "images that appear while I am still typing the prompt",
+    "my few-step picture model gives mushy faces, can a judge network sharpen it",
+    "how does sdxl turbo make a picture in a single step",
+    "one click, one pass, and the picture is crisp at once",
+    "one-step image training with critic network",
+    "apprentice paints with quick strokes while an inspector throws out every fake-looking canvas"
+  ],
+  "examples": [
+    {
+      "work": "Adversarial Diffusion Distillation",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Introduces the method and tests one-step to four-step generation."
+    },
+    {
+      "work": "SDXL Turbo",
+      "kind": "software",
+      "year": null,
+      "how": "Image model trained this way to generate in very few steps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Adversarial Diffusion Distillation",
+      "url": "https://arxiv.org/abs/2311.17042",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The paradox of diffusion distillation",
+      "url": "https://sander.ai/2024/02/28/paradox.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

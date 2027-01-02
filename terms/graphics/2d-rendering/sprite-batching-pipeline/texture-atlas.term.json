@@ -1,0 +1,50 @@
+{
+  "term": "Texture atlas",
+  "aka": ["sprite atlas"],
+  "meaning": "One big image that holds many different small pictures packed together, so that a game can take them all from one place.",
+  "definition": "Large texture holding many smaller images, with a record of each one's region.",
+  "phrases": [
+    "many unrelated game pictures packed into one large image",
+    "combine my icons into one image so the game draws faster",
+    "strange image in the game files with all block faces side by side",
+    "game loads three hundred tiny files, can they live in a single image",
+    "angry birds game file where birds and pigs are crammed into one picture",
+    "one big png with trees, coins, swords and buttons everywhere",
+    "many small images, one file",
+    "like a sticker album page from which the game cuts what it needs"
+  ],
+  "examples": [
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "The pictures of the blocks are drawn from one shared image."
+    },
+    {
+      "work": "Godot",
+      "kind": "software",
+      "year": null,
+      "how": "Can use parts of one large image as separate textures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.unity3d.com",
+      "url": "https://docs.unity3d.com/2022.2/Documentation/Manual/sprite-atlas.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Texture atlas",
+      "url": "https://en.wikipedia.org/wiki/Texture_atlas",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Joost van Dongen: Interior Mapping (paper)",
+      "url": "https://www.proun-game.com/Oogst3D/CODING/InteriorMapping/InteriorMapping.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

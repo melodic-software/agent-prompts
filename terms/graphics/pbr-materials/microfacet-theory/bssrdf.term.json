@@ -1,0 +1,38 @@
+{
+  "term": "BSSRDF",
+  "aka": ["bidirectional scattering surface reflectance distribution function"],
+  "meaning": "A rule for soft-looking things such as skin, milk or marble: how much light entering at one spot comes out at a different spot, for every pair of directions.",
+  "definition": "Function relating light entering a surface at one point to light exiting at another after subsurface scattering.",
+  "phrases": [
+    "formula for light that goes in here and comes out there",
+    "describe by math why marble and milk look soft inside",
+    "function for skin where light leaves beside the place it entered",
+    "my shading function knows only one point, but milk needs entry and exit",
+    "the math behind gollum's skin in lord of the rings, with two different spots",
+    "long formula with two positions and two directions from a lecture about wax",
+    "entry point exit point skin math",
+    "letter goes in at my door and comes out next door, but with light in soap"
+  ],
+  "examples": [
+    {
+      "work": "A Practical Model for Subsurface Light Transport",
+      "kind": "paper",
+      "year": 2001,
+      "how": "Gives a fast model of it for materials such as marble and skin."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Surface Reflection, Physically Based Rendering, 4th edition",
+      "url": "https://pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Surface_Reflection",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bidirectional scattering distribution function (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bidirectional_scattering_distribution_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

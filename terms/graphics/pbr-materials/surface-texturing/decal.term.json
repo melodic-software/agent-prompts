@@ -1,0 +1,44 @@
+{
+  "term": "Decal",
+  "aka": [],
+  "meaning": "An extra picture stuck onto an existing surface, like a bullet hole, blood stain, crack or poster, without changing the wall itself.",
+  "definition": "Texture or material projected onto existing geometry to add detail such as bullet holes or posters.",
+  "phrases": [
+    "bullet holes appear on the wall where I shoot",
+    "put stains and cracks on a wall without repainting its texture",
+    "shooter keeps scorch marks on the floor after an explosion",
+    "my walls look too clean, i want to put posters and rust on single spots",
+    "spraying my logo on the walls in counter-strike",
+    "my footprints stay in the mud for a bit and then fade away",
+    "sticker graffiti overlay on game surface",
+    "like the stickers i put on my model airplane, but in a game"
+  ],
+  "examples": [
+    {
+      "work": "Half-Life",
+      "kind": "game",
+      "year": 1998,
+      "how": "Shots leave marks on walls"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Decal Renderer Feature (Unity URP)",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@14.0/manual/renderer-feature-decal.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Godot documentation: Using decals",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/using_decals.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "getting interior details right with ue4",
+      "url": "https://80.lv/articles/getting-interior-details-right-with-ue4",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Binary quantization",
+  "aka": ["BQ"],
+  "meaning": "Shrinking the long lists of numbers that describe texts or images by keeping only a yes or no for each number, saving memory and making comparisons extremely fast.",
+  "definition": "Vector quantization that reduces each dimension of an embedding to one bit, usually its sign.",
+  "phrases": [
+    "store only plus or minus for each number in my vectors",
+    "vector database needs too much memory, shrink it about thirty times",
+    "each 32-bit number became a single bit and search got faster",
+    "our bill for vector memory is huge, could every value be kept as just one bit",
+    "cohere offers embeddings that come as ones and zeros instead of decimals",
+    "everything above zero becomes 1, everything below becomes 0, and it still finds things",
+    "one bit per dimension, tiny vectors",
+    "like turning a gray photo into pure black and white to save space"
+  ],
+  "examples": [
+    {
+      "work": "Faiss",
+      "kind": "software",
+      "year": null,
+      "how": "Library that includes indexes for vectors made of bits."
+    },
+    {
+      "work": "Qdrant",
+      "kind": "software",
+      "year": null,
+      "how": "Vector database that offers one-bit compression of stored vectors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dense vector field type, Elasticsearch documentation",
+      "url": "https://www.elastic.co/guide/en/elasticsearch/reference/current/dense-vector.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Binary Quantization, Qdrant",
+      "url": "https://qdrant.tech/articles/binary-quantization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

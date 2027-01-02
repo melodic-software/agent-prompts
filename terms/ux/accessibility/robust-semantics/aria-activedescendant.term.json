@@ -1,0 +1,31 @@
+{
+  "term": "aria-activedescendant",
+  "aka": [],
+  "meaning": "While you keep typing in a search box, arrow keys highlight suggestions and the page's code tells reading-aloud software which is highlighted.",
+  "definition": "ARIA attribute on a focused container or input that identifies the currently active element for assistive technology.",
+  "phrases": [
+    "cursor stays in the search box while arrow keys move through suggestions",
+    "I want the highlighted suggestion spoken without leaving the text field",
+    "screen reader is silent when I arrow through an autocomplete list",
+    "our city search is silent for blind testers while they walk the suggestions",
+    "google search marks a suggestion while the cursor keeps blinking in the field",
+    "i press down, a row turns gray, but i can still go on typing",
+    "highlighted option spoken cursor stays put",
+    "pointing at a dish while still talking to the waiter, but in html"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Developing a Keyboard Interface (W3C ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aria-activedescendant",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-activedescendant",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

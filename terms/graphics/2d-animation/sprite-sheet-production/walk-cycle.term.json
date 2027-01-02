@@ -1,0 +1,44 @@
+{
+  "term": "Walk cycle",
+  "aka": ["walking cycle"],
+  "meaning": "A short animation of two steps whose end fits its beginning, so a character can go on striding forever.",
+  "definition": "Animation cycle of two steps that loops into continuous walking.",
+  "phrases": [
+    "repeat two steps so my character can stroll forever",
+    "first exercise in animation class, a figure stepping on the spot",
+    "drawn legs jump each time the steps start again",
+    "i don't want to draw a hundred steps for my hero crossing the street",
+    "super mario keeps going while the same few leg pictures repeat",
+    "the legs go left, right, left, right, and the clip starts over without a bump",
+    "endless repeating steps for a character",
+    "like a hamster in its wheel, the drawn man marches on without getting anywhere"
+  ],
+  "examples": [
+    {
+      "work": "The Animator's Survival Kit",
+      "kind": "book",
+      "year": 2001,
+      "how": "Teaches walks pose by pose, with many drawn examples."
+    },
+    {
+      "work": "Super Mario Bros.",
+      "kind": "game",
+      "year": 1985,
+      "how": "Mario's few step pictures repeat as he moves."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Walk cycle",
+      "url": "https://en.wikipedia.org/wiki/Walk_cycle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Additive animations blending, ozz-animation",
+      "url": "https://guillaumeblanc.github.io/ozz-animation/samples/additive/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

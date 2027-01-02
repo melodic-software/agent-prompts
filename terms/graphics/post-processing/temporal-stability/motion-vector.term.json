@@ -1,0 +1,50 @@
+{
+  "term": "Motion vector",
+  "aka": ["velocity vector"],
+  "meaning": "For every dot of the picture, the computer notes how far and in which direction the thing shown there has moved since the previous picture.",
+  "definition": "Per-pixel record of screen-space displacement of a surface point between consecutive frames.",
+  "phrases": [
+    "store where each pixel was in the previous picture",
+    "moving characters leave smears because the smoothing step ignores their movement",
+    "what data do DLSS and similar upscalers need about movement in my game",
+    "i want blur on the spinning fan only, so i need its direction at every pixel",
+    "forza blurs the road but keeps my car sharp, how does it know what moves where",
+    "debug picture is gray when i stand still and gets red and green when i turn",
+    "per pixel movement direction and distance",
+    "little arrows on a weather map for wind, but for everything that moves on screen"
+  ],
+  "examples": [
+    {
+      "work": "AMD FidelityFX Super Resolution",
+      "kind": "software",
+      "year": null,
+      "how": "Its temporal versions use them to reuse detail from earlier frames."
+    },
+    {
+      "work": "NVIDIA DLSS",
+      "kind": "software",
+      "year": null,
+      "how": "Takes them from the game to line up earlier frames."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Motion vectors in HDRP",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.0/manual/Motion-Vectors.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal Super Resolution, Unreal Engine documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/temporal-super-resolution-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3: Motion Blur as a Post-Processing Effect",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-iv-image-effects/chapter-27-motion-blur-post-processing-effect",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "I/O-bound",
+  "aka": [],
+  "meaning": "A program is slow because it mostly waits for the disk, the network or a database, while the processor has almost nothing to do.",
+  "definition": "Limited by time spent waiting on I/O rather than on computation.",
+  "phrases": [
+    "my script takes minutes but the processor is nearly idle",
+    "speed up a program that mostly waits for websites to answer",
+    "copying thousands of small files is slow and a faster processor does not help",
+    "bought a better processor and my nightly backup still takes just as long",
+    "python web scraper that sits there waiting for pages, people say use async",
+    "task manager shows 3 percent cpu while my script just sits on its downloads",
+    "slow because of disk or network",
+    "the cook is quick but stands around until the delivery van comes"
+  ],
+  "examples": [
+    {
+      "work": "Node.js",
+      "kind": "software",
+      "year": null,
+      "how": "Built to serve many connections that mostly wait for network or disk."
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation recommends asyncio for programs that mostly wait for input and output."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Python documentation",
+      "url": "https://docs.python.org/3/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "I/O bound",
+      "url": "https://en.wikipedia.org/wiki/I/O_bound",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

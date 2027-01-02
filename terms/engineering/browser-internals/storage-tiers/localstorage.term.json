@@ -1,0 +1,44 @@
+{
+  "term": "localStorage",
+  "aka": [],
+  "meaning": "A website remembers small bits of text, such as your dark mode choice, on your own device, and they are still there after you close and reopen the browser.",
+  "definition": "Persistent per-origin key-value store of strings with no expiry.",
+  "phrases": [
+    "site still knows my dark mode choice after restarting the browser",
+    "save small settings in the browser without an account or server",
+    "daily word puzzle keeps my streak without logging in",
+    "font size a reader picked should be there next week, just a word and number",
+    "cookie clicker keeps my game after i close chrome, how in two lines",
+    "i write setitem with a name and a text and it survives a restart",
+    "save small text browser permanently",
+    "like cookies but bigger and they never go stale, for my dark colors switch"
+  ],
+  "examples": [
+    {
+      "work": "Wordle",
+      "kind": "game",
+      "year": 2021,
+      "how": "The original web version kept the player's statistics in the browser."
+    },
+    {
+      "work": "TodoMVC",
+      "kind": "website",
+      "year": null,
+      "how": "Example to-do apps keep their lists in the browser between visits."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HTML Standard: Web storage",
+      "url": "https://html.spec.whatwg.org/multipage/webstorage.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Window: localStorage property - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Single-page application",
+  "aka": ["SPA", "single-page app"],
+  "meaning": "A website that loads once and then swaps its content in place as I click around, never doing a full page load, so it feels like an installed program.",
+  "definition": "Web application that loads one document and updates it with JavaScript instead of navigating.",
+  "phrases": [
+    "website changes screens without the browser ever reloading",
+    "build a site that feels like an installed program when clicking around",
+    "Gmail opens messages without loading a new page",
+    "i want the music to keep playing while people browse the rest of my site",
+    "google maps never reloads however much i click and drag",
+    "there is one html file, the address changes, but the browser's loading circle never spins",
+    "website without page reloads",
+    "one stage where they change the scenery, instead of walking to another theater"
+  ],
+  "examples": [
+    {
+      "work": "Gmail",
+      "kind": "website",
+      "year": null,
+      "how": "Messages and folders open without a full page load."
+    },
+    {
+      "work": "Google Maps",
+      "kind": "website",
+      "year": null,
+      "how": "Searching and moving around happen within one loaded page."
+    },
+    {
+      "work": "Trello",
+      "kind": "website",
+      "year": null,
+      "how": "Cards and boards open without reloading the document."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SPA (Single-page application), MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/SPA",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Single-page application",
+      "url": "https://en.wikipedia.org/wiki/Single-page_application",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

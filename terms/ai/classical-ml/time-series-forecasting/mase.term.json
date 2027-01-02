@@ -1,0 +1,44 @@
+{
+  "term": "MASE",
+  "aka": ["Mean absolute scaled error"],
+  "meaning": "One number that tells how far off my forecasts are compared with simply repeating the last value: below one beats that lazy guess, above one is worse.",
+  "definition": "Forecast mean absolute error scaled by the in-sample mean absolute error of the naive forecast.",
+  "phrases": [
+    "is my sales forecast better than just repeating the last value",
+    "compare forecast mistakes between products that sell thousands and products that sell three",
+    "percentage error blows up on days with zero sales",
+    "boss asks if our expensive forecast beats copying last month, i want one number",
+    "the m4 forecasting contest score that divides by the lazy guess's error",
+    "i got 0.8, so my misses are a fifth smaller than copying the previous day",
+    "forecast error relative to copying",
+    "weather man versus my uncle who says tomorrow will be like today, who wins"
+  ],
+  "examples": [
+    {
+      "work": "M4 Competition",
+      "kind": "event",
+      "year": 2018,
+      "how": "Forecasting contest that used it as part of its ranking score."
+    },
+    {
+      "work": "Another look at measures of forecast accuracy",
+      "kind": "paper",
+      "year": 2006,
+      "how": "Proposed the measure as a replacement for percentage errors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Evaluating point forecast accuracy - Forecasting: Principles and Practice",
+      "url": "https://otexts.com/fpp3/accuracy.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mean absolute scaled error",
+      "url": "https://en.wikipedia.org/wiki/Mean_absolute_scaled_error",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

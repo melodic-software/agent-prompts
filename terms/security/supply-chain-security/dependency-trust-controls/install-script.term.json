@@ -1,0 +1,50 @@
+{
+  "term": "Install script",
+  "aka": ["Package install script"],
+  "meaning": "Commands hidden in a downloaded library that run on your computer automatically, just because you added the library, before you ever use it.",
+  "definition": "Package lifecycle script that the package manager runs automatically during installation.",
+  "phrases": [
+    "can a package run code on my machine just because I add it",
+    "stop npm packages from running commands while they are being added",
+    "malicious npm package stole tokens right after it was downloaded",
+    "adding a small library contacted a strange server before i wrote a single line",
+    "the shai-hulud worm started by itself as soon as people typed npm install",
+    "the console shows commands i never typed while the library is being added",
+    "code runs while adding package",
+    "mom, the toy switched itself on while i unwrapped it, only it's a code library"
+  ],
+  "examples": [
+    {
+      "work": "Shai-Hulud npm worm",
+      "kind": "event",
+      "year": 2025,
+      "how": "Malicious packages ran their code through an install hook and stole credentials."
+    },
+    {
+      "work": "eslint-scope compromise",
+      "kind": "event",
+      "year": 2018,
+      "how": "A malicious version stole npm tokens from a postinstall script."
+    },
+    {
+      "work": "npm",
+      "kind": "software",
+      "year": null,
+      "how": "Runs the install commands that packages declare, unless told to ignore them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scripts - npm Docs",
+      "url": "https://docs.npmjs.com/cli/v10/using-npm/scripts",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CICD-SEC-3: Dependency Chain Abuse - OWASP",
+      "url": "https://owasp.org/www-project-top-10-ci-cd-security-risks/CICD-SEC-03-Dependency-Chain-Abuse",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

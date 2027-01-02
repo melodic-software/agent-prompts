@@ -1,0 +1,56 @@
+{
+  "term": "Backward compatibility",
+  "aka": [],
+  "meaning": "After an update, everything made for the older edition still works with the new one: old programs, old files, old game discs.",
+  "definition": "Ability of a newer system to work with clients, data or inputs made for an older one.",
+  "phrases": [
+    "will my old games still run on the new console",
+    "update our service so that older apps keep working unchanged",
+    "new Excel still opens spreadsheets from twenty years ago",
+    "customers saved files with us in 2010, and the new program must still open them",
+    "the playstation 2 could play my playstation 1 discs",
+    "i put my old cartridge into the newer handheld and it just runs",
+    "old stuff works with new version",
+    "new wall socket, but grandma's plugs from the seventies still fit, same for programs"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Runs many programs that were written for much older versions."
+    },
+    {
+      "work": "PlayStation 2",
+      "kind": "device",
+      "year": null,
+      "how": "Plays most discs made for the first PlayStation."
+    },
+    {
+      "work": "Xbox Series X",
+      "kind": "device",
+      "year": null,
+      "how": "Plays many games made for earlier Xbox consoles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 6121: Instant Messaging and Presence",
+      "url": "https://www.rfc-editor.org/rfc/rfc6121",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://www.w3.org/TR/WGSL/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Backward compatibility - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Backward_compatibility",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

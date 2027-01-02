@@ -1,0 +1,56 @@
+{
+  "term": "Sysroot",
+  "aka": ["system root"],
+  "meaning": "A folder that imitates another machine's main directory, so programs are built against that machine's files instead of your own.",
+  "definition": "Directory treated as the target system's root when searching for headers and libraries.",
+  "phrases": [
+    "compiler picks up my PC's headers while building for a Raspberry Pi",
+    "give the compiler a folder with the target device's system files",
+    "linker cannot find the board's libraries when I compile on my laptop",
+    "cross compiler keeps finding x86 files in /usr/lib, it should look elsewhere for arm",
+    "android ndk has a folder with its own usr/include inside, what is it for",
+    "folder on my pc looks like a small linux disk, but nothing ever starts from it",
+    "pretend root folder for cross compiling",
+    "doll's house copy of the other computer, so my tools think they live there"
+  ],
+  "examples": [
+    {
+      "work": "Android NDK",
+      "kind": "software",
+      "year": null,
+      "how": "Includes the system headers and libraries of Android in such a folder."
+    },
+    {
+      "work": "GCC",
+      "kind": "software",
+      "year": null,
+      "how": "Accepts the folder through a command-line option."
+    },
+    {
+      "work": "Yocto Project",
+      "kind": "software",
+      "year": null,
+      "how": "Prepares one for each recipe that it builds."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cross-compilation using Clang",
+      "url": "https://clang.llvm.org/docs/CrossCompilation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GCC: Directory Options",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Directory-Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Options (LD)",
+      "url": "https://sourceware.org/binutils/docs/ld/Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Change point detection",
+  "aka": ["changepoint detection"],
+  "meaning": "Automatically finding the moment in a long, jittery row of measurements from which the values are lastingly higher or lower than before.",
+  "definition": "Statistical identification of points where a series' distribution shifts, such as benchmark results across commits.",
+  "phrases": [
+    "find the day our test results became permanently slower despite random ups and downs",
+    "which commit made the numbers jump to a new level",
+    "graph wobbles constantly, when did it really shift and stay there",
+    "nightly numbers jump around so much that i missed when it got worse",
+    "how mongodb spots the day its speed tests shifted for good",
+    "the line on my chart is fuzzy but from march on it sits a bit higher",
+    "find lasting jump in noisy chart",
+    "my blood pressure diary goes up and down, from which week is it really higher"
+  ],
+  "examples": [
+    {
+      "work": "Hunter: Using Change Point Detection to Hunt for Performance Regressions",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Presents a tool that finds lasting shifts in benchmark results."
+    },
+    {
+      "work": "The Use of Change Point Detection to Identify Software Performance Regressions in a Continuous Integration System",
+      "kind": "paper",
+      "year": 2020,
+      "how": "MongoDB engineers describe finding slowdowns in their nightly test results."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Towards effective assessment of steady state performance in Java software",
+      "url": "https://link.springer.com/article/10.1007/s10664-022-10247-x",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Change point detection for performance regressions in continuous integration",
+      "url": "https://arxiv.org/abs/2003.00584",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Change detection",
+      "url": "https://en.wikipedia.org/wiki/Change_point_detection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

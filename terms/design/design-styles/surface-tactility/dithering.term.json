@@ -1,0 +1,56 @@
+{
+  "term": "Dithering",
+  "aka": ["Dither"],
+  "meaning": "Mixing small dots of the few available colors, or adding slight noise, so the eye sees in-between shades and smooth fades instead of stripes.",
+  "definition": "Deliberate noise or patterning added before quantization to simulate missing tones and reduce color banding.",
+  "phrases": [
+    "visible stripes in my sky gradient, how do I hide them",
+    "show gray shades on a screen that has only black and white",
+    "the speckled black and white look of Return of the Obra Dinn",
+    "my e-ink screen only does black and white, how do i show photos on it",
+    "playdate games fake gray with little dot patterns",
+    "from far away it is gray, up close it is only black dots with white gaps",
+    "fake extra colors with dots",
+    "i embroider red and yellow stitches side by side so it looks orange, same thing in pixels"
+  ],
+  "examples": [
+    {
+      "work": "Return of the Obra Dinn",
+      "kind": "game",
+      "year": 2018,
+      "how": "Shades a 3D ship in two tones with dot patterns."
+    },
+    {
+      "work": "Apple Macintosh",
+      "kind": "device",
+      "year": null,
+      "how": "Early models suggested grays on a black and white screen with patterns."
+    },
+    {
+      "work": "Playdate",
+      "kind": "device",
+      "year": null,
+      "how": "Games on its 1-bit screen use dot patterns to suggest grays."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dither",
+      "url": "https://en.wikipedia.org/wiki/Dither",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pixel Art Tutorial (Derek Yu)",
+      "url": "https://www.derekyu.com/makegames/pixelart.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Pixel Art Tutorial (Pixel Joint)",
+      "url": "https://pixeljoint.com/forum/forum_posts.asp?TID=11299",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Clapperboard",
+  "aka": ["slate", "clapper", "sticks"],
+  "meaning": "The small board with striped, hinged arms that someone holds before the camera and snaps shut, showing scene and attempt numbers, so picture and sound can be lined up later.",
+  "definition": "Hinged slate showing scene and take numbers, clapped on camera to sync picture and sound.",
+  "phrases": [
+    "black and white striped board they snap shut before filming",
+    "my separately recorded sound does not line up with the picture",
+    "the thing a person bangs in front of the camera in making-of videos",
+    "hundreds of clips, what do i hold up first to show the scene number",
+    "that movie emoji with the stripes, what is the real thing called",
+    "someone yells scene four take two and bangs two pieces of wood together",
+    "striped board, bang, scene number",
+    "the zebra thing that goes clack before they say action"
+  ],
+  "examples": [
+    {
+      "work": "Day for Night",
+      "kind": "film",
+      "year": 1973,
+      "how": "Story about a film shoot, with attempts marked before the camera."
+    },
+    {
+      "work": "Denecke Smart Slate",
+      "kind": "device",
+      "year": null,
+      "how": "An electronic version whose display shows a running clock code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Clapperboard (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Clapperboard",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

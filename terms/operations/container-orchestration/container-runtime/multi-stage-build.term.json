@@ -1,0 +1,38 @@
+{
+  "term": "Multi-stage build",
+  "aka": ["multistage build", "multi-stage Docker build"],
+  "meaning": "The software package gets much smaller because the tools needed to make the program stay behind, and only the finished program is copied into the final package.",
+  "definition": "Multi-FROM image build that copies only selected artifacts into the final image.",
+  "phrases": [
+    "my Docker image is over a gigabyte because the compiler is inside",
+    "ship only the finished program without the build tools",
+    "Dockerfile with two FROM lines, what is that for",
+    "node_modules and gcc end up in production, i only want the built files there",
+    "docker copy --from=builder, what is that way of doing it called",
+    "first part of my dockerfile compiles, second part just takes the binary over",
+    "separate builder and runtime dockerfile",
+    "bake the cake in the big kitchen, bring just the cake to the party"
+  ],
+  "examples": [
+    {
+      "work": "Docker",
+      "kind": "software",
+      "year": null,
+      "how": "Dockerfiles support several stages and copying files between them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Multi-stage builds",
+      "url": "https://docs.docker.com/build/building/multi-stage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distroless Container Images",
+      "url": "https://github.com/GoogleContainerTools/distroless",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Abstract state machine",
+  "aka": ["ASM", "evolving algebra"],
+  "meaning": "I want to describe a whole system as rules that change its complete situation at each tick, using any kind of data, at whatever level of detail I choose.",
+  "definition": "State machine whose states are arbitrary mathematical structures, updated in parallel by guarded rules.",
+  "phrases": [
+    "rules that update the whole system at once, written like precise pseudocode",
+    "describe a programming language exactly without tying it to real hardware",
+    "design document where every step is if this holds, change that",
+    "english specs are vague and code is too detailed, i want something exact in between that runs",
+    "the börger book that explains java and its virtual machine with update rules",
+    "page of if then lines where all assignments happen at the same moment",
+    "executable pseudocode, any data, parallel updates",
+    "i plan factories, can i write rules that flip the whole plant to its next situation"
+  ],
+  "examples": [
+    {
+      "work": "Abstract State Machines: A Method for High-Level System Design and Analysis",
+      "kind": "book",
+      "year": 2003,
+      "how": "Textbook that teaches the method for designing and analyzing systems."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Abstract state machine",
+      "url": "https://en.wikipedia.org/wiki/Abstract_state_machine",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Writings of Leslie Lamport",
+      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

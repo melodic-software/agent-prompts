@@ -1,0 +1,44 @@
+{
+  "term": "Floating origin",
+  "aka": ["origin shifting", "origin rebasing", "world origin rebasing", "World origin shifting"],
+  "meaning": "Far from the map's starting point, everything starts to shake. The game should quietly move the whole world back so the player is always near the center.",
+  "definition": "Periodically shifting the world so the camera stays near the origin, preserving floating-point precision.",
+  "phrases": [
+    "my character starts to shake when I walk very far from the start",
+    "move the whole world back to the middle without the player noticing",
+    "spaceship model wobbles when I fly millions of meters away in my space game",
+    "in my flight simulator the cockpit trembles after a few hundred kilometers, shift the map instead",
+    "kerbal space program keeps the ship in the middle and moves space around it",
+    "at position 100000 my model's hands jitter, back at zero all is fine",
+    "reset player to zero, shift everything",
+    "like the futurama ship that stays put while its engines move the universe"
+  ],
+  "examples": [
+    {
+      "work": "Outer Wilds",
+      "kind": "game",
+      "year": 2019,
+      "how": "The solar system moves around the player, who stays near the coordinate center."
+    },
+    {
+      "work": "Kerbal Space Program",
+      "kind": "game",
+      "year": 2011,
+      "how": "Keeps the active spacecraft near the coordinate center on long flights."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Floating origin",
+      "url": "https://en.wikipedia.org/wiki/Floating_origin",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.Wikipedia.com/wiki/Random_dungeon",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

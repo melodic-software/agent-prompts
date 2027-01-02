@@ -1,0 +1,62 @@
+{
+  "term": "Transform gizmo",
+  "aka": ["transform manipulator"],
+  "meaning": "In a 3D program, colored arrows, rings and boxes appear on the selected thing, and I drag them to move, turn or resize it.",
+  "definition": "Viewport gizmo whose handles translate, rotate or scale the selected object.",
+  "phrases": [
+    "red green and blue arrows on a selected object",
+    "drag something along only one direction in a 3D program",
+    "rings around a model that I pull to rotate it",
+    "i can only type numbers to move the chair, i want something to grab",
+    "the three arrows in unity when i press w on a cube",
+    "i pull the green arrow and the box goes up",
+    "arrows rings boxes drag selected thing",
+    "where are the handles on this 3d thing, like on a suitcase"
+  ],
+  "examples": [
+    {
+      "work": "Autodesk Maya",
+      "kind": "software",
+      "year": null,
+      "how": "Move, rotate and scale tools show manipulators on the object."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Handles for moving, rotating and scaling can appear on the selection."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Move, rotate and scale tools draw colored handles on the object."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "The selected object shows handles for its current transform tool."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Position GameObjects, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/PositioningGameObjects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Roto, Nuke documentation",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/draw_nodes/roto.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skeletal Mesh Sockets in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/skeletal-mesh-sockets-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

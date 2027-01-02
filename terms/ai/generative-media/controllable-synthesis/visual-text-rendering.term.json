@@ -1,0 +1,44 @@
+{
+  "term": "Visual text rendering",
+  "aka": ["In-image text rendering", "Text rendering"],
+  "meaning": "How well an image AI can spell and draw readable words inside a picture, such as on a shop sign or poster, instead of garbled letters.",
+  "definition": "Ability of an image model to draw prompted text legibly and correctly spelled within the scene.",
+  "phrases": [
+    "shop signs in my AI pictures are full of nonsense letters",
+    "AI poster should show my headline spelled correctly",
+    "the T-shirt slogan in my AI picture has made-up letters",
+    "my ai menu card says spagehtti and the prices are squiggles",
+    "ideogram, the site that could write properly in images early on",
+    "i ask for a sign that says open, and it says oepn",
+    "no more gibberish on ai signs",
+    "the robot paints lovely pictures but never went to school, it can't write"
+  ],
+  "examples": [
+    {
+      "work": "Glyph-ByT5: A Customized Text Encoder for Accurate Visual Text Rendering",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Teaches image generators to spell words correctly in designs."
+    },
+    {
+      "work": "Ideogram",
+      "kind": "software",
+      "year": null,
+      "how": "Known for posters and logos with readable lettering."
+    }
+  ],
+  "sources": [
+    {
+      "title": "huggingface.co",
+      "url": "https://huggingface.co/papers/2605.19378.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glyph-ByT5: A Customized Text Encoder for Accurate Visual Text Rendering",
+      "url": "https://arxiv.org/abs/2403.09622",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

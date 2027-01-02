@@ -1,0 +1,50 @@
+{
+  "term": "POSIX shared memory",
+  "aka": [],
+  "meaning": "Separate programs open the same block of memory by an agreed name, so that what one writes there is at once visible to the others.",
+  "definition": "POSIX interface for named shared memory objects that processes map into their address spaces.",
+  "phrases": [
+    "Two programs need the same large image without copying it back and forth",
+    "Pass data between separate programs faster than through a pipe",
+    "What are these files in /dev/shm on Linux?",
+    "camera program and analysis program need the same frames, a socket is too slow",
+    "postgres in docker complains that 64 mb in /dev/shm is too small",
+    "i open a block of ram by a name that starts with a slash, in two programs",
+    "named ram block for several programs",
+    "whiteboard in the hallway with a name, any program that knows it can write there"
+  ],
+  "examples": [
+    {
+      "work": "The Linux Programming Interface",
+      "kind": "book",
+      "year": 2010,
+      "how": "A chapter shows how to create, size and map these objects."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Can use it for memory shared between parallel worker processes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pods - Kubernetes documentation",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "shm_overview(7) - Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/shm_overview.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Page replacement algorithm (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Page_replacement_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

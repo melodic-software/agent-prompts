@@ -1,0 +1,44 @@
+{
+  "term": "Fault tree analysis",
+  "aka": ["FTA"],
+  "meaning": "Start with the disaster at the top and draw downward which failures, alone or together, could bring it about, down to single parts.",
+  "definition": "Top-down deductive failure analysis decomposing an undesired event into lower-level failures joined by Boolean logic gates.",
+  "phrases": [
+    "diagram that shows which failures together could cause an accident",
+    "work out how likely a disaster is from its single parts",
+    "how do engineers check what could bring a plane down",
+    "must show the safety inspector every combination of failures that leads to an explosion",
+    "nasa handbook chart with and/or gates under one big accident",
+    "i put 'fire' at the top and draw and/or boxes below it",
+    "top down accident diagram logic gates",
+    "upside-down family tree where the grandchildren are broken parts"
+  ],
+  "examples": [
+    {
+      "work": "IEC 61025",
+      "kind": "standard",
+      "year": 1990,
+      "how": "The international standard that describes the method."
+    },
+    {
+      "work": "Fault Tree Handbook",
+      "kind": "book",
+      "year": 1981,
+      "how": "The handbook of the US nuclear regulator for the method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fault tree analysis, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fault_tree_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "atlassian.com",
+      "url": "https://www.atlassian.com/incident-management/kpis/reliability-vs-availability",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Defense in depth",
+  "aka": ["layered security", "layered defense"],
+  "meaning": "Protecting something with several independent barriers one behind the other, so that an attacker who gets past one still faces the next.",
+  "definition": "Security strategy of layering independent controls so that one failure does not expose the system.",
+  "phrases": [
+    "one stolen password opened everything, how do we prevent that",
+    "do not rely on a single wall to keep intruders out",
+    "why have a firewall and still lock down every computer behind it",
+    "our firewall failed once and there was nothing behind it to stop them",
+    "like helm's deep in lord of the rings, outer wall falls, they retreat behind the next",
+    "i have a lock, an alarm, a dog and a safe, what is that idea called",
+    "many protective layers instead of one",
+    "wear a belt and also suspenders, but for company computers"
+  ],
+  "examples": [
+    {
+      "work": "NIST SP 800-53",
+      "kind": "standard",
+      "year": 2005,
+      "how": "Its catalog of safeguards includes this principle for system design"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Defense in depth, NIST glossary",
+      "url": "https://csrc.nist.gov/glossary/term/defense_in_depth",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Defense in depth (computing), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Defense_in_depth_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

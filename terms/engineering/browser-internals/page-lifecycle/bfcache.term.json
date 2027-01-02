@@ -1,0 +1,50 @@
+{
+  "term": "Bfcache",
+  "aka": ["Back/forward cache"],
+  "meaning": "I press the back button, and the previous page is there instantly, just as I left it: same scroll position, half-filled form, nothing loading again.",
+  "definition": "Navigation cache holding a complete frozen page in memory for instant back and forward navigation.",
+  "phrases": [
+    "going back shows the old page instantly without loading",
+    "page shows outdated data after pressing the back button",
+    "make returning to the previous page feel immediate",
+    "customers go back to the product list and lose their place and filters",
+    "in safari i swipe back and the last page is simply there, no loading",
+    "i hit the left arrow and the earlier site is there, even my open menu",
+    "whole page kept for back arrow",
+    "pausing a film instead of putting the disc away, but with the site i left"
+  ],
+  "examples": [
+    {
+      "work": "Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "Has long kept left pages in memory for instant return."
+    },
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps recently left pages in memory for the back and forward buttons."
+    },
+    {
+      "work": "Safari",
+      "kind": "software",
+      "year": null,
+      "how": "Restores previous pages from memory when the user goes back."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Back/forward cache, web.dev",
+      "url": "https://web.dev/articles/bfcache",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bfcache - MDN Glossary",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/bfcache",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

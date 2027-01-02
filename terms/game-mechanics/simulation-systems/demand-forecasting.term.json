@@ -1,0 +1,45 @@
+{
+  "term": "Demand forecasting",
+  "aka": ["demand forecast"],
+  "meaning": "Estimating from past sales, season and events how much people will buy next week, so that you order neither too little nor too much.",
+  "definition": "Estimation of future customer demand from historical sales, seasonality, prices and events.",
+  "phrases": [
+    "guess how much bread we will sell next week",
+    "avoid empty shelves and unsold leftovers when ordering stock",
+    "deciding how many boxes to order in Supermarket Simulator",
+    "we threw away half the salads again, how many should i make for saturday",
+    "lemonade stand, looking at the weather before i decide how many cups to make",
+    "i look at last december's numbers and write down how many toys we might need",
+    "predict next month's sales from history",
+    "is there a weather report, but for what shoppers will want"
+  ],
+  "examples": [
+    {
+      "work": "Supermarket Simulator",
+      "kind": "game",
+      "year": 2024,
+      "how": "Players decide how much stock to order before shelves run empty."
+    },
+    {
+      "work": "Recettear: An Item Shop's Tale",
+      "kind": "game",
+      "year": 2007,
+      "how": "The shopkeeper buys goods in advance, guessing what will sell."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Time-related feature engineering, scikit-learn",
+      "url": "https://scikit-learn.org/stable/auto_examples/applications/plot_cyclical_feature_engineering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Demand forecasting (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Demand_forecasting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

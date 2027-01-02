@@ -1,0 +1,50 @@
+{
+  "term": "Flow matching",
+  "aka": ["FM"],
+  "meaning": "A way to train picture or sound AIs in which the network learns, for every point between static and real example, in which direction and how fast to move.",
+  "definition": "Simulation-free training of continuous normalizing flows by regressing a velocity field along noise-to-data probability paths.",
+  "phrases": [
+    "newer way to train image models than predicting the added static",
+    "train a generator that travels smoothly from random dots to pictures",
+    "what do FLUX and Stable Diffusion 3 learn during training",
+    "teaching my model to guess noise is so roundabout, is there a more direct way",
+    "meta's movie gen paper trains with arrows from noise to video, what is that",
+    "network gets a halfway grainy picture and must say where it should head next",
+    "learn velocity from noise to picture",
+    "like teaching water which way to run from every spot to the sea"
+  ],
+  "examples": [
+    {
+      "work": "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Stable Diffusion 3 is trained with straight paths of this kind."
+    },
+    {
+      "work": "Flow Matching for Generative Modeling",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Introduced the training method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Diffusers welcomes Stable Diffusion 3",
+      "url": "https://huggingface.co/blog/sd3",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flow Matching for Generative Modeling",
+      "url": "https://arxiv.org/abs/2210.02747",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Noise schedules considered harmful",
+      "url": "https://sander.ai/2024/06/14/noise-schedules.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

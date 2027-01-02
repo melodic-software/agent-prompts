@@ -1,0 +1,38 @@
+{
+  "term": "Image quality metric",
+  "aka": [],
+  "meaning": "Instead of asking people, a formula gives a number for how good a picture looks, or how much worse a squeezed copy is than the original.",
+  "definition": "Computed score of image quality, often against a reference, meant to predict human judgment.",
+  "phrases": [
+    "measure how much worse the compressed photo looks",
+    "one number to compare two ways of shrinking pictures",
+    "score blurry and noisy photos automatically",
+    "ten encoder settings, 5000 pictures and no time to look at them all myself",
+    "netflix judges its pictures with a number called vmaf, what are such numbers called",
+    "a program gave my photo a grade without asking any person",
+    "automatic picture grade formula",
+    "teacher that grades photos like homework, without human taste tests"
+  ],
+  "examples": [
+    {
+      "work": "Image Quality Assessment: From Error Visibility to Structural Similarity",
+      "kind": "paper",
+      "year": 2004,
+      "how": "Introduced SSIM, which compares structure instead of only pixel errors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2003.12511.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image quality - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Image_quality_assessment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Partial segment",
+  "aka": [],
+  "meaning": "For live video with little delay, each few-second piece is offered in even smaller slices, which the player can fetch before the whole piece is finished.",
+  "definition": "Subdivision of a Low-Latency HLS media segment, published before the parent segment completes.",
+  "phrases": [
+    "Player should get a live piece before it is completely finished",
+    "Playlist lists slices shorter than a second near the live end",
+    "Cut the delay of a live quiz without replacing web servers",
+    "waiting for the full six second chunk makes our live show lag, offer crumbs of it",
+    "the ext-x-part lines in apple's newer m3u8 files",
+    "player loads a third of a second at a time instead of the whole piece",
+    "tiny slice of unfinished live chunk",
+    "eat the first bites while the rest of the sandwich is still being made"
+  ],
+  "examples": [
+    {
+      "work": "hls.js",
+      "kind": "software",
+      "year": null,
+      "how": "This web player can load these slices for low-delay live streams."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HTTP Live Streaming 2nd Edition (IETF draft)",
+      "url": "https://datatracker.ietf.org/doc/html/draft-pantos-hls-rfc8216bis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Live Streaming (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/HTTP_Live_Streaming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

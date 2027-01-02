@@ -1,0 +1,37 @@
+{
+  "term": "Parameter count",
+  "aka": ["number of parameters"],
+  "meaning": "The figure in billions that tells how large an AI is: how many adjustable internal values it has learned, often shown as 7B or 70B in its name.",
+  "definition": "Total number of a model's learned weights and biases, the usual measure of model size.",
+  "phrases": [
+    "what does the 7B in the name of a chatbot mean",
+    "how do I tell whether this AI is too big for my computer",
+    "the download page lists the same AI as 8B and 70B",
+    "my boss asks how big our language model is, which figure do i give him",
+    "model names end in 3b, 14b or 32b and i don't get the letter",
+    "how many billion weights",
+    "how many little knobs does the robot have in its brain"
+  ],
+  "examples": [
+    {
+      "work": "Hugging Face",
+      "kind": "website",
+      "year": null,
+      "how": "Many model pages state the size of the model in this way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2506.15064v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "List of large language models",
+      "url": "https://en.wikipedia.org/wiki/List_of_large_language_models",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

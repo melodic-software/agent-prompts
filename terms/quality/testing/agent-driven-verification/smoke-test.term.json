@@ -1,0 +1,38 @@
+{
+  "term": "Smoke test",
+  "aka": ["Build verification test", "smoke testing", "build smoke test", "BVT"],
+  "meaning": "A few quick checks on each new version that only ask: does it start and do its main things at all, or is further checking pointless?",
+  "definition": "Quick suite of core-function tests that decides whether a build merits further testing.",
+  "phrases": [
+    "quickly see if the new version even starts",
+    "testers waste hours on versions that crash right away",
+    "short check after putting a website live that the main pages open",
+    "see in two minutes if the new build is dead on arrival",
+    "like plugging in a repaired toaster to see if anything burns before going further",
+    "i open it, log in, click three pages, fine, now others can begin",
+    "quick first look at new build",
+    "sniff the new version like milk before cooking with it"
+  ],
+  "examples": [
+    {
+      "work": "Rapid Development",
+      "kind": "book",
+      "year": 1996,
+      "how": "Steve McConnell recommends it together with a daily build."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Smoke testing (software)",
+      "url": "https://en.wikipedia.org/wiki/Smoke_testing_(software)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Target Determinator for Bazel",
+      "url": "https://github.com/bazel-contrib/target-determinator",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

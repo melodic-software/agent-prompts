@@ -1,0 +1,44 @@
+{
+  "term": "External store",
+  "aka": [],
+  "meaning": "Shared app data lives outside the screen-drawing library, which must subscribe to it and take a consistent reading each time it changes.",
+  "definition": "Data source outside the UI framework that components read through subscriptions and snapshots.",
+  "phrases": [
+    "connect data kept outside React so the screen updates when it changes",
+    "two parts of the screen briefly show different values from shared data",
+    "show whether the browser is online using data React doesn't own",
+    "our data sits in a plain object that react doesn't know, so the screen never updates",
+    "redux keeps its data outside react and the screen still follows",
+    "i change the value in the console and the page shows the old one until clicked",
+    "react subscribe to outside data",
+    "scoreboard hangs outside the room and someone must call in each change, in react terms"
+  ],
+  "examples": [
+    {
+      "work": "Redux",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps app data in one store outside the components."
+    },
+    {
+      "work": "Zustand",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps data outside React, and components subscribe to parts of it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "useSyncExternalStore, React",
+      "url": "https://react.dev/reference/react/useSyncExternalStore",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is tearing?, React 18 Working Group",
+      "url": "https://github.com/reactwg/react-18/discussions/69",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

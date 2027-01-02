@@ -1,0 +1,44 @@
+{
+  "term": "Screentone",
+  "aka": ["Zip-A-Tone", "Tone"],
+  "meaning": "The gray areas in black-and-white Japanese comics that, up close, turn out to be tiny printed dots or ready-made patterns.",
+  "definition": "Preprinted or digital dot, line or texture pattern applied to drawings for tone and texture.",
+  "phrases": [
+    "manga shadows are made of tiny black dots",
+    "how to get gray shading in a black-and-white comic",
+    "stick-on sheets with dot patterns used for shading drawings",
+    "the school uniforms in my manga need a pattern and i won't draw it by hand",
+    "clip studio paint has dot patterns that you drag onto the page",
+    "when i zoom in on the gray hair it is just lots of little specks",
+    "manga shadow specks pattern film",
+    "wallpaper for drawings that you cut with a knife and rub on"
+  ],
+  "examples": [
+    {
+      "work": "Death Note",
+      "kind": "comic",
+      "year": 2003,
+      "how": "Uses patterned grays for clothing, shadow and mood."
+    },
+    {
+      "work": "Naruto",
+      "kind": "comic",
+      "year": 1999,
+      "how": "Uses dot grays beside ink lines in its black-and-white pages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "One missing piece in Vision and Language: A Survey on Comics Understanding",
+      "url": "https://arxiv.org/html/2409.09502v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Screentone",
+      "url": "https://en.wikipedia.org/wiki/Screentone",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

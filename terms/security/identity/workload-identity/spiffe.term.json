@@ -1,0 +1,44 @@
+{
+  "term": "SPIFFE",
+  "aka": ["Secure Production Identity Framework for Everyone"],
+  "meaning": "An open standard that gives every running program a uniform name and a verifiable ID, so programs on different clouds can recognize each other without shared passwords.",
+  "definition": "Open standards for issuing short-lived, verifiable identities to workloads across heterogeneous platforms.",
+  "phrases": [
+    "Which open standard gives each running program its own ID?",
+    "Services on two clouds must trust each other without shared passwords",
+    "Our cluster's services carry names that look like web addresses",
+    "service in aws must prove itself to one in our data center, vendor neutral",
+    "istio gives my pods names like cluster.local/ns/default, which standard is that from",
+    "uri in the certificate with a trust domain and then a path to the service",
+    "open standard naming programs across clouds",
+    "spiffy something, like a passport office for programs"
+  ],
+  "examples": [
+    {
+      "work": "Istio",
+      "kind": "software",
+      "year": null,
+      "how": "Names services in its mesh in this format"
+    },
+    {
+      "work": "SPIRE",
+      "kind": "software",
+      "year": null,
+      "how": "Issues the identities that the standard defines"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SPIFFE Overview",
+      "url": "https://spiffe.io/docs/latest/spiffe-about/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Workload identity federation, Microsoft Entra",
+      "url": "https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

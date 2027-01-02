@@ -1,0 +1,44 @@
+{
+  "term": "Algebraic data type",
+  "aka": ["ADT"],
+  "meaning": "You describe your own kind of value as a list of possible shapes, each with its own named parts: a circle with a radius, or a rectangle with two sides.",
+  "definition": "Composite type built from product types and sum types.",
+  "phrases": [
+    "define data as either this shape or that shape with fields",
+    "I want to model a tree as a leaf or a branch",
+    "how do Haskell and OCaml declare data with several constructors",
+    "my shape record has radius, width and height, and half of them are always empty",
+    "elm's type msg with a list of cases, some of them carrying data",
+    "i write data, a name, then options with vertical bars between, each with its own parts",
+    "own type from alternatives with fields",
+    "a set menu as data: either soup with bread, or steak with two sides"
+  ],
+  "examples": [
+    {
+      "work": "Haskell",
+      "kind": "software",
+      "year": null,
+      "how": "Data declarations define alternatives with their own fields."
+    },
+    {
+      "work": "OCaml",
+      "kind": "software",
+      "year": null,
+      "how": "Variants and records are core ways to define data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Koka language documentation",
+      "url": "https://koka-lang.github.io/koka/doc/book.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Algebraic data type",
+      "url": "https://en.wikipedia.org/wiki/Algebraic_data_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

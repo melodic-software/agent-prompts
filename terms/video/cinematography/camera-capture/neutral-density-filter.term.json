@@ -1,0 +1,38 @@
+{
+  "term": "Neutral-density filter",
+  "aka": ["ND filter", "ND"],
+  "meaning": "A gray glass in front of the lens that darkens the whole picture without changing its colors, like sunglasses for the camera.",
+  "definition": "Gray filter that cuts all visible wavelengths about equally, permitting wider apertures or slower shutters.",
+  "phrases": [
+    "video too bright outside but I want the background blurry",
+    "sunglasses for a camera lens that do not change colors",
+    "make a waterfall look silky in bright daylight",
+    "noon on the beach, picture is white though my camera is at its lowest",
+    "dji drone box had little dark glasses to snap on for sunny days",
+    "i screw on a smoky disc and only the brightness changes",
+    "gray glass, less light, same colors",
+    "welder, is there something like my visor for a camera, just weaker"
+  ],
+  "examples": [
+    {
+      "work": "Sony FX6",
+      "kind": "device",
+      "year": null,
+      "how": "Has an adjustable electronic version built into the camera."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Neutral-density filter (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Neutral-density_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Create High Quality HDR Environments",
+      "url": "https://blog.polyhaven.com/how-to-create-high-quality-hdri/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

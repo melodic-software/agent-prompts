@@ -1,0 +1,44 @@
+{
+  "term": "Missing not at random",
+  "aka": ["MNAR"],
+  "meaning": "Blanks in my table are caused by the hidden answers themselves, for example people with very high incomes refuse to state their income.",
+  "definition": "Missing data mechanism where missingness depends on unobserved values, even given the observed ones.",
+  "phrases": [
+    "the heaviest people refused to tell their weight",
+    "averages look too low because big earners left it blank",
+    "bathroom scale readings stop whenever someone has gained weight",
+    "students with bad grades skip the question about grades, so my survey lies",
+    "short guys on bumble leave out their height, so the gap itself says something",
+    "the question about drinking is empty mostly for people who drink a lot",
+    "gaps caused by the secret value",
+    "kids only hide their report card when the marks are bad, same thing in my numbers"
+  ],
+  "examples": [
+    {
+      "work": "Flexible Imputation of Missing Data",
+      "kind": "book",
+      "year": 2012,
+      "how": "Presents it as the hardest kind of gap to handle."
+    },
+    {
+      "work": "Statistical Analysis with Missing Data",
+      "kind": "book",
+      "year": 1987,
+      "how": "Covers models for gaps that depend on the unseen value."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Missing data",
+      "url": "https://en.wikipedia.org/wiki/Missing_data",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Concepts of MCAR, MAR and MNAR - Flexible Imputation of Missing Data",
+      "url": "https://stefvanbuuren.name/fimd/sec-MCAR.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

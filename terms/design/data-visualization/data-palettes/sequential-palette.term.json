@@ -1,0 +1,50 @@
+{
+  "term": "Sequential palette",
+  "aka": ["sequential color scheme", "sequential colormap"],
+  "meaning": "Colors for a map or chart that go steadily from light to dark, so that a darker shade always means a larger amount.",
+  "definition": "Ordered color scale, usually light to dark, for data running from low to high.",
+  "phrases": [
+    "colors going from pale to dark blue for low to high numbers",
+    "which colors should I use for population density on a map",
+    "rain map where deeper shades mean more rain",
+    "my map of rents uses random colors and nobody sees where it's expensive",
+    "on ColorBrewer, the kind that only goes from light green to deep green",
+    "crowded places are deep blue, empty ones almost white",
+    "one color, light to deep",
+    "tea gets darker the longer it steeps, i want map colors like that"
+  ],
+  "examples": [
+    {
+      "work": "ColorBrewer",
+      "kind": "website",
+      "year": null,
+      "how": "Offers ready-made light-to-dark color sets for maps."
+    },
+    {
+      "work": "Matplotlib",
+      "kind": "software",
+      "year": null,
+      "how": "Includes a whole class of these color sets, such as viridis."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Choosing color palettes - seaborn",
+      "url": "https://seaborn.pydata.org/tutorial/color_palettes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Choosing Colormaps in Matplotlib",
+      "url": "https://matplotlib.org/stable/users/explain/colors/colormaps.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color scheme",
+      "url": "https://en.wikipedia.org/wiki/Color_scheme",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

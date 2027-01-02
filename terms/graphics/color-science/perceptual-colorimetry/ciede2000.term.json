@@ -1,0 +1,50 @@
+{
+  "term": "CIEDE2000",
+  "aka": ["ΔE00", "Delta E 2000"],
+  "meaning": "The refined formula from around the year 2000 that gives one number for how different two colors look, with special corrections, for example for blues and grays.",
+  "definition": "CIE color difference formula on CIELAB values, with corrections for lightness, chroma and hue nonuniformity.",
+  "phrases": [
+    "most accurate formula for how different two colors look",
+    "I want to test whether a reprint matches the brand color closely enough",
+    "screenshot test flags color changes that nobody can see",
+    "simple distance says my two blues are far apart but they look alike, need the better one",
+    "scikit-image has mismatch formulas from 76, 94 and a later, longer one",
+    "long ugly formula with sines and a twist for blue, one number comes out",
+    "modern shade mismatch formula blue fix",
+    "car body painter, which tolerance number for door against wing is today's strict one"
+  ],
+  "examples": [
+    {
+      "work": "The CIEDE2000 color-difference formula: Implementation notes, supplementary test data, and mathematical observations",
+      "kind": "paper",
+      "year": 2005,
+      "how": "Gives programmers test data to check their calculation."
+    },
+    {
+      "work": "scikit-image",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a function that compares two colors with this formula."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2602.12133",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color difference",
+      "url": "https://en.wikipedia.org/wiki/Color_difference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

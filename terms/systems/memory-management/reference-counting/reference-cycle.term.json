@@ -1,0 +1,50 @@
+{
+  "term": "Reference cycle",
+  "aka": ["retain cycle", "circular reference"],
+  "meaning": "Two or more things in a program each hold on to the other, so neither is ever thrown away, even though nothing else uses them anymore.",
+  "definition": "Closed loop of references that reference counting alone can never reclaim.",
+  "phrases": [
+    "two objects point at each other and never get deleted",
+    "how do I let a parent and child know each other without wasting memory",
+    "closed screen in my iPhone app stays in memory because of a callback",
+    "parent holds child, child holds parent, and the memory is never released",
+    "swift closure with self in it, and my view controller never goes away",
+    "i set both variables to none but the two linked objects are still there",
+    "objects hold each other never freed",
+    "two kids who each say i let go when you let go"
+  ],
+  "examples": [
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "An extra collector finds loops that reference counting misses."
+    },
+    {
+      "work": "Swift",
+      "kind": "software",
+      "year": null,
+      "how": "Its language guide teaches how closures and class instances keep each other alive."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reference Cycles Can Leak Memory (The Rust Programming Language)",
+      "url": "https://doc.rust-lang.org/book/ch15-06-reference-cycles.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gc: Garbage Collector interface (Python)",
+      "url": "https://docs.python.org/3/library/gc.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Circular_reference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

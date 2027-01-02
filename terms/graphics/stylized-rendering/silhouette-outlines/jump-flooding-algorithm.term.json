@@ -1,0 +1,38 @@
+{
+  "term": "Jump flooding algorithm",
+  "aka": ["Jump flood algorithm", "JFA", "jump flooding"],
+  "meaning": "Quick way to let every pixel find its nearest marked pixel: look at neighbors far away first, then halve the distance each round. Gives thick, even glowing outlines.",
+  "definition": "GPU algorithm propagating approximate nearest-seed positions in passes of halving step size, for Voronoi diagrams and distance fields.",
+  "phrases": [
+    "very thick outlines around selected characters make my game slow",
+    "find the nearest marked point for every pixel in just a few passes",
+    "fast way to build colored cells around scattered points on a graphics card",
+    "a 100 pixel wide glow around my hero takes forever with an ordinary blur",
+    "the winning trick in the article the quest for very wide outlines",
+    "dots first ask others far away, then half as far, and so on until the cells are filled",
+    "nearest seed pixel halving steps",
+    "gossip game: shout across the field first, then to nearer kids, until all know the closest teacher"
+  ],
+  "examples": [
+    {
+      "work": "Jump Flooding in GPU with Applications to Voronoi Diagram and Distance Transform",
+      "kind": "paper",
+      "year": 2006,
+      "how": "Introduces the algorithm and uses it for Voronoi diagrams."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jump flooding algorithm",
+      "url": "https://en.wikipedia.org/wiki/Jump_flooding_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2D Global Illumination in Godot",
+      "url": "https://samuelbigos.github.io/posts/2dgi1-2d-global-illumination-in-godot.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

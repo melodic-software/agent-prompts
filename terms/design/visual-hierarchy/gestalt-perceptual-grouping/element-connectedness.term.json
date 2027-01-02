@@ -1,0 +1,44 @@
+{
+  "term": "Element connectedness",
+  "aka": ["Connectedness"],
+  "meaning": "Separate items look like they belong together because something joins them, such as a line drawn from one to the other.",
+  "definition": "Gestalt grouping principle that elements touching or joined by another element are perceived as one group.",
+  "phrases": [
+    "two far apart dots look like a pair once a line links them",
+    "show which boxes belong together without moving them closer",
+    "subway map where a colored line ties stations together",
+    "my family chart is confusing, how do i show who goes with whom",
+    "star map of orion, with strokes between the stars it is suddenly one man",
+    "i drew a stroke from one bubble to the next and now they are partners",
+    "stroke between two separate things",
+    "fitness trainer: why is a dumbbell one thing for my eye and not two balls"
+  ],
+  "examples": [
+    {
+      "work": "London Underground map",
+      "kind": "artwork",
+      "year": 1933,
+      "how": "Colored lines join stations that belong to the same route."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Century of Gestalt Psychology in Visual Perception I, Psychological Bulletin",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3482144/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Law of Common Region, Laws of UX",
+      "url": "https://lawsofux.com/law-of-common-region/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Principles: Compositional Flow And Rhythm, Smashing Magazine",
+      "url": "https://www.smashingmagazine.com/2015/04/design-principles-compositional-flow-and-rhythm/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

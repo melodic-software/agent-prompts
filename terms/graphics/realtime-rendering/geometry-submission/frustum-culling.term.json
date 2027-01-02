@@ -1,0 +1,38 @@
+{
+  "term": "Frustum culling",
+  "aka": ["View frustum culling"],
+  "meaning": "The game does not draw things that are completely outside what the camera sees, such as the houses behind the player, to save time.",
+  "definition": "Visibility culling that skips objects lying entirely outside the camera's view frustum.",
+  "phrases": [
+    "skip everything behind the player's back",
+    "world behind the camera disappears until I turn around",
+    "stop drawing objects that are outside the picture",
+    "my forest costs the same when i look out at the empty sea, why",
+    "that horizon zero dawn clip where only a cone of the world exists",
+    "objects at the side pop in when i turn my head quickly",
+    "skip meshes outside camera cone",
+    "is the room behind me really gone in the game when i don't look"
+  ],
+  "examples": [
+    {
+      "work": "Horizon Zero Dawn",
+      "kind": "game",
+      "year": 2017,
+      "how": "A documentary clip shows the world existing only within the camera's view."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hidden-surface determination",
+      "url": "https://en.wikipedia.org/wiki/Hidden-surface_determination",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Frustum Culling",
+      "url": "https://learnopengl.com/Guest-Articles/2021/Scene/Frustum-Culling",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Linear PCM",
+  "aka": ["LPCM", "uncompressed PCM"],
+  "meaning": "Sound saved as the plain row of measured values, evenly spaced and with nothing squeezed or left out, so files are big but simple to use.",
+  "definition": "PCM with uniformly spaced quantization levels and no data compression.",
+  "phrases": [
+    "Why is my WAV file ten times bigger than the MP3?",
+    "Save sound as raw measured values with nothing squeezed or removed",
+    "TV sound menu: which option sends plain, unpacked sound to my receiver?",
+    "which sound setting on my camera gives my editor big, untouched files",
+    "the blu-ray menu has a plain 2.0 track without dolby or dts, what is it",
+    "every minute of stereo takes about ten megabytes, no matter what i record",
+    "raw evenly stepped sound data",
+    "bookkeeping for sound: one figure per moment, all steps equally big, nothing summarized"
+  ],
+  "examples": [
+    {
+      "work": "Compact Disc Digital Audio",
+      "kind": "standard",
+      "year": 1980,
+      "how": "Stores stereo music as plain 16-bit samples."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9639: Free Lossless Audio Codec (FLAC)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9639.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Linear pulse-code modulation",
+      "url": "https://en.wikipedia.org/wiki/Linear_PCM",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

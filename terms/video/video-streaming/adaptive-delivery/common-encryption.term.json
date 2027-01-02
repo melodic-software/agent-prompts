@@ -1,0 +1,50 @@
+{
+  "term": "Common Encryption",
+  "aka": ["CENC"],
+  "meaning": "A standard way to scramble a film once so that the copy protection systems of different companies can each unlock the same file with the same secret.",
+  "definition": "MPEG encryption and key-identification scheme that lets multiple DRM systems decrypt the same media files.",
+  "phrases": [
+    "scramble my film once for Google, Microsoft and Apple protection",
+    "do I need separate protected files for every browser",
+    "paid video that plays on all devices but cannot be copied",
+    "we lock every film three times, once per company, and it eats our storage",
+    "widevine and playready both open the same mp4, how is that possible",
+    "one locked file, and every phone asks its own shop for the key",
+    "same locked video, widevine playready fairplay",
+    "one padlock that three different locksmiths can all open, for movies on the web"
+  ],
+  "examples": [
+    {
+      "work": "ISO/IEC 23001-7",
+      "kind": "standard",
+      "year": 2012,
+      "how": "The standard that defines the encryption of media files."
+    },
+    {
+      "work": "Widevine",
+      "kind": "software",
+      "year": null,
+      "how": "Google's protection system decrypts files encrypted this way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "\"cenc\" Initialization Data Format",
+      "url": "https://www.w3.org/TR/eme-initdata-cenc/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AV1 Codec ISO Media File Format Binding",
+      "url": "https://aomediacodec.github.io/av1-isobmff/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Live Streaming 2nd Edition (IETF draft)",
+      "url": "https://datatracker.ietf.org/doc/html/draft-pantos-hls-rfc8216bis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

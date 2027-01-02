@@ -1,0 +1,63 @@
+{
+  "term": "Procedural generation",
+  "aka": ["Procedural content generation", "PCG", "Procgen"],
+  "meaning": "Game worlds, items or creatures are made by a computer following rules and chance, instead of people designing each one by hand.",
+  "definition": "Algorithmic creation of content from rules, randomness and input data rather than by hand.",
+  "phrases": [
+    "the game makes its own content by rules instead of designers building everything",
+    "a small team wants endless worlds without building each one by hand",
+    "how can one space game contain quintillions of planets",
+    "three of us can't draw a thousand planets, can rules do it for us",
+    "like rogue or minecraft, where every new game is a world that nobody drew",
+    "i type a number, and a land appears that no person ever made",
+    "content made by algorithm not hand",
+    "the computer is the designer and rolls dice"
+  ],
+  "examples": [
+    {
+      "work": "No Man's Sky",
+      "kind": "game",
+      "year": 2016,
+      "how": "Planets, plants and creatures are created by rules."
+    },
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "Each new world gets its own landscape and caves."
+    },
+    {
+      "work": "Dwarf Fortress",
+      "kind": "game",
+      "year": 2006,
+      "how": "Creates a world with its own lands, peoples and past."
+    },
+    {
+      "work": "Rogue",
+      "kind": "game",
+      "year": 1980,
+      "how": "Builds new dungeon floors for every attempt."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Procedural generation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Procedural_generation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/finding-value-in-procedural-generation",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Procedural Content Generation in Games, Chapter 1: Introduction",
+      "url": "https://pcgbook.com/wp-content/uploads/chapter01.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

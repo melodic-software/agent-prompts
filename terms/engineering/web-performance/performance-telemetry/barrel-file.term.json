@@ -1,0 +1,38 @@
+{
+  "term": "Barrel file",
+  "aka": [],
+  "meaning": "One index file in a code folder that only passes on everything from its neighbors, so others import from one place, yet one small import may load them all.",
+  "definition": "Module that only re-exports other modules, giving a folder a single import path.",
+  "phrases": [
+    "index file that just re-exports everything in the folder",
+    "importing one icon loads thousands of files",
+    "why is my dev server slow with index.ts everywhere",
+    "tests take ages because a single import drags in the whole components folder",
+    "next.js has a special setting for libraries with one giant index",
+    "there's a file with nothing in it but export star from lines",
+    "index.ts export everything from folder",
+    "one front desk for the whole code folder, everybody asks there, now there's a queue"
+  ],
+  "examples": [
+    {
+      "work": "Material UI",
+      "kind": "software",
+      "year": null,
+      "how": "Its package root re-exports the components, so they can share one import."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vite: Performance",
+      "url": "https://vite.dev/guide/performance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Please Stop Using Barrel Files",
+      "url": "https://tkdodo.eu/blog/please-stop-using-barrel-files",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

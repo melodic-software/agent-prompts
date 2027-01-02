@@ -1,0 +1,44 @@
+{
+  "term": "Substantial similarity",
+  "aka": [],
+  "meaning": "A court compares two works and finds that the newer one took so much of the original's own creative content that it is unlawful, though not identical.",
+  "definition": "US infringement test: whether two works share enough protectable expression to be actionable.",
+  "phrases": [
+    "how close may my game look to another before it is illegal",
+    "they changed the colors but it is still our game, can we win",
+    "court said the Tetris copy went too far, by which measure",
+    "a publisher says my platformer took too much from theirs, though i drew everything new",
+    "like blurred lines, the jury said it took too much from marvin gaye",
+    "i put both games side by side and they feel almost the same",
+    "too close to the original, lawsuit",
+    "i design fabric prints, how much must i change so it no longer counts as theirs"
+  ],
+  "examples": [
+    {
+      "work": "Mino",
+      "kind": "game",
+      "year": 2009,
+      "how": "A court found its look too close to that of Tetris."
+    },
+    {
+      "work": "Fighter's History",
+      "kind": "game",
+      "year": 1993,
+      "how": "Capcom lost its claim that it was too close to Street Fighter II."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Andy Warhol Foundation for the Visual Arts, Inc. v. Goldsmith",
+      "url": "https://www.law.cornell.edu/supremecourt/text/21-869",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Substantial similarity",
+      "url": "https://en.wikipedia.org/wiki/Substantial_similarity",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

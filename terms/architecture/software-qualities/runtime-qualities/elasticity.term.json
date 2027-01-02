@@ -1,0 +1,44 @@
+{
+  "term": "Elasticity",
+  "aka": [],
+  "meaning": "The system adds computers by itself when visitors rush in and gives them back when they leave, so supply follows demand closely.",
+  "definition": "Degree to which a system adapts to workload changes by automatically provisioning and deprovisioning resources.",
+  "phrases": [
+    "servers should appear during the evening rush and vanish at night",
+    "why pay for peak load all day when traffic goes up and down",
+    "online shop that grows for Black Friday and shrinks again afterwards",
+    "we rent fifty machines all month for the one hour when everybody watches the match",
+    "aws lambda runs a thousand copies when needed and none when nobody calls",
+    "on the graph the number of machines goes up and down with the visitors",
+    "servers follow demand up and down",
+    "stretchy pants at christmas dinner, wide when needed, then small again, but for servers"
+  ],
+  "examples": [
+    {
+      "work": "Amazon EC2",
+      "kind": "software",
+      "year": null,
+      "how": "The \"Elastic\" in its name refers to capacity that follows demand"
+    },
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Can add or remove copies of a program as load changes"
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Elasticity (computing) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Elasticity_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "SwiGLU",
+  "aka": [],
+  "meaning": "Inside each layer of a chat model, one smoothly curved copy of the signal decides, number by number, how much of a second copy gets through.",
+  "definition": "Gated linear unit with Swish activation, used in transformer feed-forward layers.",
+  "phrases": [
+    "why does this model's feed-forward block have three weight matrices",
+    "replace ReLU in my transformer with what Llama uses",
+    "which smooth gate do recent language models use between their layers",
+    "gelu works okay, but a gated version should score better for the same size",
+    "what did google's palm take instead of relu",
+    "code has w1, w2 and w3 and multiplies two branches with silu on one",
+    "gated silu feed-forward layer",
+    "every lamp has its own dimmer and a second cable turns it"
+  ],
+  "examples": [
+    {
+      "work": "LLaMA: Open and Efficient Foundation Language Models",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Uses it in the feed-forward layers."
+    },
+    {
+      "work": "PaLM: Scaling Language Modeling with Pathways",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Uses it in the feed-forward layers."
+    },
+    {
+      "work": "GLU Variants Improve Transformer",
+      "kind": "paper",
+      "year": 2020,
+      "how": "Introduces it and compares it with related gates."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2607.23377",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SwiGLU, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/SwiGLU",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "GraphRAG",
+  "aka": ["graph RAG", "graph-based RAG", "graph retrieval-augmented generation"],
+  "meaning": "An assistant answers from a map of people, places and things and their connections, drawn from the documents, instead of from loose text snippets.",
+  "definition": "Retrieval-augmented generation over a knowledge graph extracted from documents, with community summaries.",
+  "phrases": [
+    "AI that links people and events across many documents to answer",
+    "ask what the main themes of a whole document collection are",
+    "investigation tool connects names from hundreds of reports and answers questions",
+    "who knows whom is spread over hundreds of files and no single page tells it",
+    "detective wall with photos and red string, and a chatbot that reads it",
+    "it draws dots with lines between them from my files and answers from that",
+    "answers from web of linked facts",
+    "a family tree of everything in my archive that i can ask questions"
+  ],
+  "examples": [
+    {
+      "work": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Answers questions about whole collections from summaries of graph communities."
+    },
+    {
+      "work": "Microsoft GraphRAG",
+      "kind": "software",
+      "year": null,
+      "how": "Open-source toolkit that builds the graph and answers questions from it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microsoft GraphRAG documentation",
+      "url": "https://microsoft.github.io/graphrag/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2602.07525",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Knowledge graph",
+      "url": "https://en.wikipedia.org/wiki/Knowledge_graph",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

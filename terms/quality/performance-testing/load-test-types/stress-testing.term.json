@@ -1,0 +1,50 @@
+{
+  "term": "Stress testing",
+  "aka": ["stress test"],
+  "meaning": "You deliberately push a system harder than it was built for, to see what gives way first and whether it fails gently or falls apart.",
+  "definition": "Testing beyond normal or specified limits to observe robustness, failure behavior and recovery.",
+  "phrases": [
+    "what happens to our site with far more users than planned",
+    "push the server too hard on purpose and see what breaks",
+    "overclocked computer, want to know if it survives full power",
+    "does the shop show a polite sorry page or just die when it is swamped",
+    "prime95 torture run to see if my pc crashes, same thing for a website",
+    "way more fake users than we ever expect, and i note what goes wrong first",
+    "push beyond limit see failure",
+    "six friends jump on my bed to see how it breaks, but with a server"
+  ],
+  "examples": [
+    {
+      "work": "Prime95",
+      "kind": "software",
+      "year": null,
+      "how": "Its torture test loads the processor heavily to reveal unstable computers."
+    },
+    {
+      "work": "stress-ng",
+      "kind": "software",
+      "year": null,
+      "how": "Loads many parts of a computer heavily on purpose."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stress testing (software)",
+      "url": "https://en.wikipedia.org/wiki/Stress_testing_(software)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sre.google",
+      "url": "https://sre.google/sre-book/testing-reliability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dev.to",
+      "url": "https://dev.to/gatling/stress-testing-how-to-push-software-beyond-its-limits-and-build-unbreakable-systems-2f5b",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

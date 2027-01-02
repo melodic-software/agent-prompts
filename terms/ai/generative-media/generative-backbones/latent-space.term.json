@@ -1,0 +1,44 @@
+{
+  "term": "Latent space",
+  "aka": [],
+  "meaning": "The AI's inner map, on which similar things lie close together, so that moving from one point to another blends one face smoothly into the next.",
+  "definition": "Learned representation space, usually lower-dimensional than the data, where similar items lie close together.",
+  "phrases": [
+    "video where AI faces blend endlessly into one another",
+    "how does AI know that two pictures are similar inside",
+    "walk slowly from a cat to a dog through all in-between animals",
+    "where inside the ai is the spot halfway between a shoe and a car",
+    "stylegan clip where one made-up face flows into the next without a cut",
+    "i nudge a dot a little and the smile gets wider",
+    "hidden map, alike things are neighbors",
+    "does the ai keep its pictures on shelves like a library, cats beside lions"
+  ],
+  "examples": [
+    {
+      "work": "Unsupervised",
+      "kind": "artwork",
+      "year": 2022,
+      "how": "Refik Anadol's installation drifts through a model trained on a museum's collection."
+    },
+    {
+      "work": "StyleGAN",
+      "kind": "paper",
+      "year": 2018,
+      "how": "Popularized smooth blends between generated faces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/html/2407.18946",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Latent space, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Latent_space",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

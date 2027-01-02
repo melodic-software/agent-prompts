@@ -1,0 +1,44 @@
+{
+  "term": "Hierarchical finite state machine",
+  "aka": ["HFSM", "hierarchical state machine"],
+  "meaning": "A character is always in one mode, and big modes such as fighting contain smaller ones, so one rule can end them all at once.",
+  "definition": "Finite state machine whose states contain substates that share the parent's transitions.",
+  "phrases": [
+    "too many arrows between all the modes of my enemy",
+    "group modes so that one exit rule applies to all",
+    "put a whole mode diagram inside a single mode",
+    "every one of my twelve modes needs its own arrow to 'dead', that's silly",
+    "unity animator lets me put a whole group of states in one box",
+    "i double-click the fighting bubble and inside are more bubbles with arrows",
+    "modes inside modes diagram",
+    "russian dolls, but the dolls are moods of a monster"
+  ],
+  "examples": [
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Its animation editor can nest state machines inside one another."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Its StateTree tool arranges states in a hierarchy."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hierarchical finite-state machine - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hierarchical_finite-state_machine",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "State - Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/state.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

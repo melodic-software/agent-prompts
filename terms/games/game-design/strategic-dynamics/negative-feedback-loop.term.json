@@ -1,0 +1,51 @@
+{
+  "term": "Negative feedback loop",
+  "aka": ["balancing loop", "balancing feedback loop"],
+  "meaning": "The further ahead you are, the harder the game makes it for you, while those behind get help, so the gap keeps shrinking by itself.",
+  "definition": "Feedback loop that counteracts its own cause, shrinking leads and stabilizing the game.",
+  "phrases": [
+    "the one in last place gets the best items",
+    "keep matches close so losing players don't give up",
+    "the leader in my board game should be slowed down automatically",
+    "whoever leads after ten minutes always wins my game, i want it close until the end",
+    "the blue shell in mario kart always hits me when i am first",
+    "when i am winning things get tougher, and when i am losing they get easier",
+    "catch-up help slows the leader",
+    "too warm and the thermostat cools, too cold and it heats, i need that for scores"
+  ],
+  "examples": [
+    {
+      "work": "Resident Evil 4",
+      "kind": "game",
+      "year": 2005,
+      "how": "The game quietly eases off when the player struggles."
+    },
+    {
+      "work": "Mario Kart 8 Deluxe",
+      "kind": "game",
+      "year": 2017,
+      "how": "Racers further back tend to get stronger items."
+    },
+    {
+      "work": "Power Grid",
+      "kind": "game",
+      "year": 2004,
+      "how": "Trailing players buy fuel and build before the leader."
+    }
+  ],
+  "sources": [
+    {
+      "title": "How Video Game Economies are Designed",
+      "url": "https://gmtk.substack.com/p/how-video-game-economies-are-designed",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Level 7: Advancement, Progression and Pacing (Game Balance Concepts)",
+      "url": "https://gamebalanceconcepts.wordpress.com/2010/08/18/level-7-advancement-progression-and-pacing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

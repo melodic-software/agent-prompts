@@ -1,0 +1,50 @@
+{
+  "term": "B-frame",
+  "aka": ["Bidirectionally predicted frame"],
+  "meaning": "In a compressed video, a picture stored only as differences from both an earlier and a later picture, making it very small, though the later one must be unpacked first.",
+  "definition": "Inter-predicted frame that may reference both earlier and later frames in display order.",
+  "phrases": [
+    "which pictures in a video file are stored using past and future ones",
+    "shrink my video file further without visible loss",
+    "why does my live stream setting for these pictures add delay",
+    "encoder offers i, p and a third letter, what does the third do",
+    "obs lets me type a number for this and twitch recommends 2",
+    "pictures in the file come out of order, some need the one that follows",
+    "frame predicted from both directions",
+    "guess the middle panel of a comic from the one before and the one after, in video"
+  ],
+  "examples": [
+    {
+      "work": "H.264/AVC",
+      "kind": "standard",
+      "year": 2003,
+      "how": "Lets such pictures also serve as references for others."
+    },
+    {
+      "work": "MPEG-1",
+      "kind": "standard",
+      "year": 1993,
+      "how": "Defines pictures predicted from both past and future ones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "x265 command line options",
+      "url": "https://x265.readthedocs.io/en/master/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video compression picture types (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Video_compression_picture_types",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

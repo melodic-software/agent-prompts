@@ -1,0 +1,50 @@
+{
+  "term": "Interchange File Format",
+  "aka": ["IFF"],
+  "meaning": "An old, widely copied way to build a file from labeled blocks: four letters say what comes next, a number gives its length, and unknown blocks are skipped.",
+  "definition": "Chunk-based container file format with four-character type codes and lengths, introduced by Electronic Arts in 1985.",
+  "phrases": [
+    "file starts with the letters FORM, followed by a size, what is it",
+    "old Amiga picture file made of blocks with four-letter names",
+    "file design where old programs skip the parts they don't know",
+    "i need to read ancient .lbm pictures that contain the words ilbm and bmhd",
+    "electronic arts made a common file standard for the amiga in 1985, deluxe paint used it",
+    "the sound file begins with form, then a size, then aiff",
+    "amiga container form ilbm 8svx",
+    "the grandfather of wav files, from the commodore days"
+  ],
+  "examples": [
+    {
+      "work": "AIFF",
+      "kind": "standard",
+      "year": 1988,
+      "how": "Apple's sound file format is built on it."
+    },
+    {
+      "work": "EA IFF 85",
+      "kind": "standard",
+      "year": 1985,
+      "how": "The original specification by Electronic Arts."
+    },
+    {
+      "work": "Deluxe Paint",
+      "kind": "software",
+      "year": null,
+      "how": "The Amiga paint program stored its pictures this way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "C2PA Technical Specification",
+      "url": "https://spec.c2pa.org/specifications/specifications/2.1/specs/C2PA_Specification.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interchange File Format",
+      "url": "https://en.wikipedia.org/wiki/Interchange_File_Format",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

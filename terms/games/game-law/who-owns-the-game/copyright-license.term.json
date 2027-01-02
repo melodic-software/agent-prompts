@@ -1,0 +1,50 @@
+{
+  "term": "Copyright license",
+  "aka": ["license"],
+  "meaning": "The owner of a picture, song or program lets others use it under stated conditions, yet stays the owner.",
+  "definition": "Copyright owner's permission to use a work on stated terms, without transferring ownership.",
+  "phrases": [
+    "what do I need before I put someone's song in my game",
+    "how can I let people use my sprites but still own them",
+    "the text file in a code project that says what I may do",
+    "a fan wants to print my drawing on shirts, i'd say yes, but with rules",
+    "unity asset store: i paid for a tree model but don't own it, why",
+    "i bought a font, and a text says two computers, no resale",
+    "permission to use someone's work, conditions",
+    "like renting a flat: i may live there, but it stays the landlord's, for pictures"
+  ],
+  "examples": [
+    {
+      "work": "GNU General Public License",
+      "kind": "standard",
+      "year": 1989,
+      "how": "Lets anybody use, change and share a program under set conditions."
+    },
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Its articles may be reused with credit under the same terms."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Licensing a repository",
+      "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The OpenGL Shading Language 4.60 Specification",
+      "url": "https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Derivative work - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Derivative_work",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

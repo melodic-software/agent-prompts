@@ -1,0 +1,44 @@
+{
+  "term": "In-process cache",
+  "aka": ["local cache", "in-process caching"],
+  "meaning": "The program keeps frequently needed data in its own memory, so reading it needs no trip over the network, but every running copy of the program has its own version.",
+  "definition": "Cache held in the application process's own memory, accessed without network calls.",
+  "phrases": [
+    "keep settings inside the app itself instead of asking another server each time",
+    "two servers show different values because each remembers its own",
+    "remembered data is gone whenever the app restarts",
+    "redis feels like overkill for twenty country names, can my app just remember them",
+    "guava and caffeine do this for java inside the jvm",
+    "i put results in a plain dictionary and the second call is instant",
+    "results kept in application's own ram",
+    "program knows it by heart instead of walking to the filing cabinet, but forgets it overnight"
+  ],
+  "examples": [
+    {
+      "work": "Caffeine",
+      "kind": "software",
+      "year": null,
+      "how": "A Java library that keeps entries in the memory of the application."
+    },
+    {
+      "work": "Guava",
+      "kind": "software",
+      "year": null,
+      "how": "Includes a cache class that lives inside a Java program."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Caching guidance",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/caching",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Caching challenges and strategies (Amazon Builders' Library)",
+      "url": "https://aws.amazon.com/builders-library/caching-challenges-and-strategies/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

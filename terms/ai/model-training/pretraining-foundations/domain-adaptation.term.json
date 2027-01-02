@@ -1,0 +1,50 @@
+{
+  "term": "Domain adaptation",
+  "aka": [],
+  "meaning": "An AI learned in one setting and does worse in another, so you adjust it to the new setting, often with few or no labeled examples from there.",
+  "definition": "Transfer learning that adapts a model from a source data distribution to a different target distribution.",
+  "phrases": [
+    "my AI works on studio photos but fails on phone pictures",
+    "make a general language AI cope with hospital notes",
+    "street sign recognition trained in sunny places struggles with snowy roads",
+    "scanner at the new hospital is another brand and our tumor detector gets confused",
+    "gta 5 street scenes taught a car camera, then it was fitted to real cities",
+    "great on my clean test photos, but pointed at the warehouse it guesses wrong",
+    "transfer model to different camera unlabeled",
+    "british nurse starts in texas, knows the job but must get used to the talk"
+  ],
+  "examples": [
+    {
+      "work": "Don't Stop Pretraining",
+      "kind": "paper",
+      "year": 2020,
+      "how": "Continues training language models on text from particular fields and tasks."
+    },
+    {
+      "work": "Domain-Adversarial Training of Neural Networks",
+      "kind": "paper",
+      "year": 2015,
+      "how": "Trains features that do not reveal which setting a picture comes from."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2103.15974.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "par.nsf.gov",
+      "url": "https://par.nsf.gov//servlets/purl/10297484",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain adaptation",
+      "url": "https://en.wikipedia.org/wiki/Domain_adaptation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

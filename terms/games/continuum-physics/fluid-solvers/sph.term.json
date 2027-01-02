@@ -1,0 +1,44 @@
+{
+  "term": "SPH",
+  "aka": ["smoothed particle hydrodynamics"],
+  "meaning": "Simulating water as thousands of little moving blobs, each of which looks at its neighbors to work out how crowded it is and pushes away.",
+  "definition": "Particle method that evaluates density, pressure and forces by smoothing kernel sums over neighbors.",
+  "phrases": [
+    "water made of particles that push each other apart when crowded",
+    "pour liquid into a glass in my game without using a grid",
+    "method from astronomy for colliding gas clouds, now used for splashes",
+    "bucket of water i can spill in my game, just lots of balls",
+    "how realflow made milk splashes for tv ads out of tiny dots",
+    "thousands of little balls that shove when it gets tight and look like water",
+    "liquid from dots density pressure",
+    "like a packed train where everybody shuffles to free room, but it's water"
+  ],
+  "examples": [
+    {
+      "work": "Particle-Based Fluid Simulation for Interactive Applications",
+      "kind": "paper",
+      "year": 2003,
+      "how": "Showed interactive water made of particles with this method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "projekter.aau.dk",
+      "url": "https://projekter.aau.dk/projekter/files/76946426/Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Smoothed-particle hydrodynamics - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Smoothed-particle_hydrodynamics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Fluids",
+      "url": "https://mmacklin.com/pbf_sig_preprint.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

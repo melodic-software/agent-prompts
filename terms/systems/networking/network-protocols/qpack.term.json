@@ -1,0 +1,44 @@
+{
+  "term": "QPACK",
+  "aka": ["HTTP/3 header compression"],
+  "meaning": "The newest web connections shrink the repeated labels sent with each request, and one lost piece need not hold up all the other requests.",
+  "definition": "HTTP/3 header compression format, adapted from HPACK to tolerate out-of-order delivery across QUIC streams.",
+  "phrases": [
+    "squeeze repeated request headers without one lost packet blocking the rest",
+    "why the newest web version needed a different header squeezing method",
+    "same cookies and browser details sent over and over waste data",
+    "each tiny request drags two kilobytes of cookies, how does the quic web shrink that",
+    "like hpack, but made for the web version that runs on quic",
+    "server sends settings for a dynamic table and blocked streams, what are they for",
+    "header table encoder stream quic",
+    "waiter writes the usual for regulars, and a lost note doesn't confuse the other tables"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9204",
+      "kind": "standard",
+      "year": 2022,
+      "how": "Defines the format."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9204: QPACK: Field Compression for HTTP/3",
+      "url": "https://www.rfc-editor.org/rfc/rfc9204.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP/3",
+      "url": "https://en.wikipedia.org/wiki/HTTP%2F3",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP caching (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

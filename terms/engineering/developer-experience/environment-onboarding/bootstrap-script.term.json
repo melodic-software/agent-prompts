@@ -1,0 +1,44 @@
+{
+  "term": "Bootstrap script",
+  "aka": ["setup script"],
+  "meaning": "After downloading a project, you run one file and it installs everything the project needs on your computer, instead of you following a long list of manual instructions.",
+  "definition": "Script in a repository that installs a project's dependencies on a fresh machine.",
+  "phrases": [
+    "one file that installs everything a freshly downloaded project needs",
+    "new laptop, how do I avoid twenty manual install steps for our code",
+    "the readme just says run this first and then everything gets installed",
+    "i reinstall my laptop every year and forget half the tools the project wants",
+    "github's own projects keep a file in a script folder that fetches all dependencies first",
+    "i start a file named install-all and text scrolls by until everything is there",
+    "shell file installs all project dependencies",
+    "building site needs fence, power and water before work starts, which file does that for code"
+  ],
+  "examples": [
+    {
+      "work": "Homebrew",
+      "kind": "software",
+      "year": null,
+      "how": "A script started from the terminal installs the package manager."
+    },
+    {
+      "work": "Scripts to Rule Them All",
+      "kind": "website",
+      "year": null,
+      "how": "GitHub's script collection includes one that installs a project's dependencies."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Scripts to Rule Them All (GitHub)",
+      "url": "https://github.com/github/scripts-to-rule-them-all",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dev.to",
+      "url": "https://dev.to/mtk3d/5-local-environment-mistakes-i-see-everywhere-and-how-to-fix-them-properly-3cii",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

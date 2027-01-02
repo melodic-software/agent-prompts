@@ -1,0 +1,31 @@
+{
+  "term": "Helper invocation",
+  "aka": ["Helper lane", "helper pixel"],
+  "meaning": "Extra pixels just outside a shape's edge that the graphics chip computes and throws away, only so that neighboring real pixels can measure differences.",
+  "definition": "Pixel shader invocation for an uncovered pixel, run only so its pixel quad can compute derivatives.",
+  "phrases": [
+    "why does the chip compute pixels that never appear on screen",
+    "tiny shapes cost far more than the pixels they cover",
+    "discarded pixels beside an edge still use up time",
+    "why does a one-pixel triangle make the card work on four pixels",
+    "proton's dxvk needed thrown-out pixels to keep running so that neighbor differences stay right",
+    "my counter says more pixels ran than i can see in the picture",
+    "ghost pixels computed then thrown away",
+    "extras in a film who stand just off camera so that the actor has someone to compare with"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://www.w3.org/TR/WGSL/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulkan specification: Shaders",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/shaders.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

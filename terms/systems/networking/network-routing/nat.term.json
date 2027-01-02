@@ -1,0 +1,44 @@
+{
+  "term": "NAT",
+  "aka": ["network address translation"],
+  "meaning": "All devices at home appear to the outside world under one shared number, because the router swaps the numbers on everything that leaves and returns.",
+  "definition": "Rewriting of IP addresses and ports in transit, typically so private hosts share a public address.",
+  "phrases": [
+    "all my devices show the same address on websites",
+    "console says my connection type is strict or moderate",
+    "let a whole office share a single public address",
+    "one flat with eight gadgets but the provider gave us only one address",
+    "nintendo switch connection test shows a letter b or d, what is being graded",
+    "my laptop says 192.168.1.20 but a website says i am something completely different",
+    "router rewrites private into public address",
+    "office switchboard: outside everyone sees one phone number, inside each desk has its own"
+  ],
+  "examples": [
+    {
+      "work": "Call of Duty: Modern Warfare 2",
+      "kind": "game",
+      "year": 2009,
+      "how": "Shows players whether their type is open, moderate or strict."
+    },
+    {
+      "work": "PlayStation",
+      "kind": "device",
+      "year": null,
+      "how": "The connection test reports a type from 1 to 3."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 3022: Traditional IP Network Address Translator",
+      "url": "https://www.rfc-editor.org/rfc/rfc3022",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Network address translation",
+      "url": "https://en.wikipedia.org/wiki/Network_address_translation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

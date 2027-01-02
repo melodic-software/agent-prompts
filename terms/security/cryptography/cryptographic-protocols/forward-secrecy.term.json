@@ -1,0 +1,50 @@
+{
+  "term": "Forward secrecy",
+  "aka": ["Perfect forward secrecy", "PFS"],
+  "meaning": "Someone records your scrambled traffic today and steals the server's main key next year, yet still cannot read the old conversations.",
+  "definition": "Protocol property: compromise of long-term keys does not expose past session keys.",
+  "phrases": [
+    "can a stolen server key open traffic that was recorded earlier",
+    "I want old chats to stay safe if my key leaks",
+    "setting for web servers that protects past visits after a key theft",
+    "hacker got our server key, now i fear for everything we sent last year",
+    "heartbleed could leak a site's key, why were old visits to some sites still safe",
+    "test page lowers my server's grade because recorded sessions could be opened later",
+    "stolen key old sessions stay unreadable",
+    "each diary page had its own key that i burned, so the house key opens no old pages"
+  ],
+  "examples": [
+    {
+      "work": "TLS 1.3 (RFC 8446)",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Dropped key exchange methods that lack this property."
+    },
+    {
+      "work": "Signal",
+      "kind": "software",
+      "year": null,
+      "how": "Message keys are deleted after use, so old messages stay protected."
+    },
+    {
+      "work": "WireGuard",
+      "kind": "software",
+      "year": null,
+      "how": "Session keys are replaced regularly and the old ones are discarded."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8446: TLS Protocol Version 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward secrecy",
+      "url": "https://en.wikipedia.org/wiki/Forward_secrecy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

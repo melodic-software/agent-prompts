@@ -1,0 +1,56 @@
+{
+  "term": "Volumetric fog",
+  "aka": [],
+  "meaning": "Mist in a game fills the space with real depth: it drifts, hangs thicker in places, and lamps and shadows show inside it, unlike a gray fade far away.",
+  "definition": "Fog computed in three dimensions, with varying density that shows lights and shadows within it.",
+  "phrases": [
+    "mist that lamps and shadows show up in",
+    "want drifting mist with depth instead of a flat gray fade",
+    "the mist sheets in my swamp look flat from the side",
+    "my far-away gray looks cheap, i want rolling banks a flashlight can cut through",
+    "the thick rolling mist in the woods at night in alan wake",
+    "whitish swirls pass between me and the tree, and my torch lights them up",
+    "real 3d mist lit drifting",
+    "in this game you could almost catch the mist in a jar, how is that done"
+  ],
+  "examples": [
+    {
+      "work": "Alan Wake 2",
+      "kind": "game",
+      "year": 2023,
+      "how": "Dense forest mist catches the beam of the flashlight."
+    },
+    {
+      "work": "Red Dead Redemption 2",
+      "kind": "game",
+      "year": 2018,
+      "how": "Morning mist lies over swamps and valleys and catches light."
+    },
+    {
+      "work": "Assassin's Creed IV: Black Flag",
+      "kind": "game",
+      "year": 2013,
+      "how": "Hazy jungle air shows sunlight and shadows within it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Volumetric fog and fog volumes, Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/volumetric_fog.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exponential Height Fog in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/exponential-height-fog-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local Volumetric Fog, Unity High Definition Render Pipeline",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Local-Volumetric-Fog.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

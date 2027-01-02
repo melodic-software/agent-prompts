@@ -1,0 +1,50 @@
+{
+  "term": "Information hiding",
+  "aka": [],
+  "meaning": "Each part of a program keeps one choice that may change later to itself, so nobody else needs to know or adapt.",
+  "definition": "Parnas's modularization principle: each module hides a likely-to-change design decision behind a stable interface.",
+  "phrases": [
+    "changing how we store data forces edits all over the program",
+    "how to split a program so later changes stay in one place",
+    "others should use my part without knowing how it works inside",
+    "want to switch from files to a database later without everyone having to change their code",
+    "parnas paper from the seventies about how to cut a program into parts",
+    "i tell the others only what they can ask for, not how i store it",
+    "keep likely changes behind one wall",
+    "like a cook whose guests see the menu, not the recipe, so he can change it"
+  ],
+  "examples": [
+    {
+      "work": "A Philosophy of Software Design",
+      "kind": "book",
+      "year": 2018,
+      "how": "Treats it as the key technique for deep modules."
+    },
+    {
+      "work": "On the Criteria To Be Used in Decomposing Systems into Modules",
+      "kind": "paper",
+      "year": 1972,
+      "how": "David Parnas's paper that made the principle known."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9110: HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Information hiding - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Information_hiding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Philosophy of Software Design: My Take (and a Book Review)",
+      "url": "https://blog.pragmaticengineer.com/a-philosophy-of-software-design-review/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

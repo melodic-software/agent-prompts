@@ -1,0 +1,38 @@
+{
+  "term": "Shimmer effect",
+  "aka": ["Shimmer", "Skeleton shimmer"],
+  "meaning": "While an app loads, gray blocks stand where text and pictures will be, and a soft band of light keeps sweeping across them.",
+  "definition": "Loading animation that sweeps a band of light across skeleton placeholders.",
+  "phrases": [
+    "light keeps sliding across gray boxes while the app loads",
+    "make loading placeholders look alive instead of frozen",
+    "gray bars with a moving gleam before the posts appear",
+    "waiting for the feed looks like a crash, something should glide over blank cards",
+    "facebook opening slowly, pale boxes with a shine wandering over them",
+    "pale blocks, and every second a glint runs from left to right",
+    "glossy stripe over empty cards",
+    "lighthouse beam passing over grey stones until the pictures come"
+  ],
+  "examples": [
+    {
+      "work": "Facebook",
+      "kind": "software",
+      "year": null,
+      "how": "Gray placeholder posts show a passing light while the feed loads."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Create a shimmer loading effect, Flutter",
+      "url": "https://docs.flutter.dev/cookbook/effects/shimmer-loading",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why your user interface is awkward: you're ignoring the UI Stack, Scott Hurff",
+      "url": "https://www.scotthurff.com/posts/why-your-user-interface-is-awkward-youre-ignoring-the-ui-stack/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

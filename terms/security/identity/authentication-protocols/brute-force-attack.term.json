@@ -1,0 +1,38 @@
+{
+  "term": "Brute-force attack",
+  "aka": ["Brute forcing"],
+  "meaning": "An attacker's program simply tries one password or code after another, through every possible combination, until one works.",
+  "definition": "Exhaustive-search attack trying candidate passwords, codes or keys until one works.",
+  "phrases": [
+    "program tries every possible PIN until the phone opens",
+    "block someone who keeps guessing passwords thousands of times",
+    "film computer runs through launch codes until it finds the right one",
+    "server log shows someone hammering the login with aaaa, aaab, aaac all night",
+    "like turning a suitcase lock from 000 to 999 till it pops open",
+    "a little tool keeps guessing letters and numbers until my zip file opens",
+    "guess all password combinations until match",
+    "robot burglar that tries all the keys in the world on my door"
+  ],
+  "examples": [
+    {
+      "work": "WarGames",
+      "kind": "film",
+      "year": 1983,
+      "how": "A military computer tries launch codes until it finds the right ones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brute-force attack",
+      "url": "https://en.wikipedia.org/wiki/Brute-force_attack",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Brute force attack",
+      "url": "https://owasp.org/www-community/attacks/Brute_force_attack",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

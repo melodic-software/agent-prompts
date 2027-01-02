@@ -1,0 +1,62 @@
+{
+  "term": "Platformer",
+  "aka": ["platform game"],
+  "meaning": "You run and jump from ledge to ledge, over gaps, spikes and enemies, to reach the end of the level.",
+  "definition": "Action game whose core challenge is running, jumping and climbing across platforms and gaps.",
+  "phrases": [
+    "jump over pits and on enemies until the flag at the end",
+    "I want a game that is mostly about running and jumping",
+    "what type of game is Super Mario Bros.",
+    "my kid wants something simple: go right, hop over holes, don't fall",
+    "donkey kong country, hopping over gaps and rolling into crocodiles",
+    "i dropped into the hole again because i pressed the button too late",
+    "jump run ledges gaps side view",
+    "the hop hop game with the little man and the floors that move"
+  ],
+  "examples": [
+    {
+      "work": "Astro Bot",
+      "kind": "game",
+      "year": 2024,
+      "how": "A small robot jumps through colorful 3D worlds."
+    },
+    {
+      "work": "Super Mario Odyssey",
+      "kind": "game",
+      "year": 2017,
+      "how": "Mario explores open areas with jumps and a thrown cap."
+    },
+    {
+      "work": "Sonic the Hedgehog",
+      "kind": "game",
+      "year": 1991,
+      "how": "A fast hedgehog runs through loops, slopes and springs."
+    },
+    {
+      "work": "Super Mario Bros.",
+      "kind": "game",
+      "year": 1985,
+      "how": "Mario runs and jumps to the flag at each level's end."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cs.cornell.edu",
+      "url": "https://www.cs.cornell.edu/courses/cs3152/2026sp/lectures/lecture21/slides-21.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Platformer",
+      "url": "https://en.wikipedia.org/wiki/Platformer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/design/the-path-to-monochroma-platformer-design-elements",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

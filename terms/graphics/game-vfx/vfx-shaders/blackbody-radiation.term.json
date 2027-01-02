@@ -1,0 +1,38 @@
+{
+  "term": "Blackbody radiation",
+  "aka": ["blackbody emission"],
+  "meaning": "Hot things glow by heat alone, and their color follows the temperature: dark red, then orange, yellow, white and finally bluish as they get hotter.",
+  "definition": "Thermal radiation of an ideal absorber, with spectrum and color determined solely by temperature.",
+  "phrases": [
+    "glowing metal changes from white to orange to red as it cools",
+    "set fire color from its temperature in my shader",
+    "lava and hot iron colors look wrong when I pick them by hand",
+    "candle and welding spark have the same yellow, what's the proper tint per degree",
+    "blender node where i type 1500 and get orange, 6500 and get white",
+    "the poker in the stove first gets dark red, then orange, then nearly white",
+    "heat glow color by degrees",
+    "smiths read the heat from the color of the iron, is there a table"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "A Blackbody node turns a temperature into a light color."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Light Emission, Physically Based Rendering",
+      "url": "https://pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Light_Emission",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Black-body radiation, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Black-body_radiation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

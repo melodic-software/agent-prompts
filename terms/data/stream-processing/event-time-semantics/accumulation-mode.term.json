@@ -1,0 +1,44 @@
+{
+  "term": "Accumulation mode",
+  "aka": ["Window accumulation mode"],
+  "meaning": "When one time period reports its result several times, I must choose: does each report hold only what is new, everything so far, or also cancel the previous one?",
+  "definition": "Setting that defines how successive window panes relate: discarding, accumulating, or accumulating with retractions.",
+  "phrases": [
+    "repeated results for the same hour, are they totals or just the additions",
+    "choose how a later result relates to the one sent before",
+    "pipeline asks whether to keep or clear the contents after each early result",
+    "my hourly total fires three times, what should the second and third one contain",
+    "apache beam refuses my trigger until i say whether old panes are kept or discarded",
+    "a setting where i pick only the new part or the whole lot each time",
+    "repeated results: total, difference or correction",
+    "do you tell me only today's gossip or the whole story again, i get to pick"
+  ],
+  "examples": [
+    {
+      "work": "Streaming Systems",
+      "kind": "book",
+      "year": 2018,
+      "how": "Treats it as the question of how refinements of results relate."
+    },
+    {
+      "work": "Apache Beam",
+      "kind": "software",
+      "year": null,
+      "how": "Requires a choice when a window gets its own trigger."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache Beam Programming Guide",
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Streaming 102: The world beyond batch",
+      "url": "https://www.oreilly.com/radar/the-world-beyond-batch-streaming-102/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

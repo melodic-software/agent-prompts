@@ -1,0 +1,38 @@
+{
+  "term": "SVG favicon",
+  "aka": [],
+  "meaning": "The little picture in a browser tab is stored as a scalable drawing, so one file stays sharp and can even change for dark mode.",
+  "definition": "Favicon supplied as an SVG file, staying sharp at any size and adaptable to dark mode.",
+  "phrases": [
+    "the picture in my browser tab looks blurry",
+    "one tab picture for all sizes instead of many PNG files",
+    "GitHub's tab picture changes with the dark theme",
+    "black tab picture vanishes in dark mode, can one file switch its color",
+    "the vite starter project, whose tab picture is a drawing file, not a png",
+    "i zoomed my screen to 200 percent and the tab picture is still crisp",
+    "drawing file as tab picture",
+    "like a flag you can sew in any size from one pattern, for browser tabs"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Modern browsers get its tab icon as SVG."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Building an adaptive favicon",
+      "url": "https://web.dev/articles/building/an-adaptive-favicon",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Favicon",
+      "url": "https://en.wikipedia.org/wiki/Favicon",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

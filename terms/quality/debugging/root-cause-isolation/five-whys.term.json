@@ -1,0 +1,50 @@
+{
+  "term": "Five whys",
+  "aka": ["5 whys"],
+  "meaning": "Keep asking for the reason behind each answer, like a curious child, several times in a row, until you reach what really has to change.",
+  "definition": "Iterative root cause questioning technique from Toyota, asking why of each successive answer.",
+  "phrases": [
+    "keep asking for the reason behind the reason until the bottom",
+    "simple way for a team to get past the obvious cause",
+    "Toyota method with the same short question again and again",
+    "our meetings stop at 'someone forgot', how do we dig deeper",
+    "story of the jefferson memorial: cleaning, birds, spiders and finally the lights",
+    "i wrote a question, answered it, then questioned the answer, again and again",
+    "repeat question until deeper reason appears",
+    "my four-year-old does it all day: but how come, but how come, but how come"
+  ],
+  "examples": [
+    {
+      "work": "The Lean Startup",
+      "kind": "book",
+      "year": 2011,
+      "how": "Recommends the method to young companies for learning from problems."
+    },
+    {
+      "work": "Toyota Production System",
+      "kind": "book",
+      "year": 1978,
+      "how": "Taiichi Ohno explains it with a machine that stopped."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Five whys, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Five_whys",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atlassian: Incident postmortems",
+      "url": "https://www.atlassian.com/incident-management/postmortem",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+      "url": "https://dev.to/feed/nickkeepkind",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

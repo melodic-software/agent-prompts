@@ -1,0 +1,44 @@
+{
+  "term": "Constant-time programming",
+  "aka": ["Constant-time implementation", "Constant-time code"],
+  "meaning": "Writing code so that its running time, its branches and the memory places that it touches never depend on the secrets that it handles.",
+  "definition": "Coding discipline keeping branches, memory addresses and instruction timing independent of secrets, against timing attacks.",
+  "phrases": [
+    "attacker learned the key by measuring how long our encryption code runs",
+    "write code whose speed reveals nothing about the key",
+    "why does this crypto library avoid if statements and lookup tables on secrets",
+    "reviewer says my encryption code must not use the secret as an array index",
+    "kyberslash bug, a division took longer for some secrets, how do i write that right",
+    "the same function runs a bit faster with some keys than with others, i measured it",
+    "no secret dependent branches or lookups",
+    "baker who needs exactly as long for every cake so nobody can guess the recipe"
+  ],
+  "examples": [
+    {
+      "work": "Timing Attacks on Implementations of Diffie-Hellman, RSA, DSS, and Other Systems",
+      "kind": "paper",
+      "year": 1996,
+      "how": "Paul Kocher shows the attack that this style prevents."
+    },
+    {
+      "work": "BearSSL",
+      "kind": "software",
+      "year": null,
+      "how": "TLS library designed to be constant-time by default."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Why Constant-Time Crypto?",
+      "url": "https://www.bearssl.org/constanttime.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9380: Hashing to Elliptic Curves",
+      "url": "https://www.rfc-editor.org/rfc/rfc9380",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

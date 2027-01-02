@@ -1,0 +1,44 @@
+{
+  "term": "Linear resonant actuator",
+  "aka": ["LRA"],
+  "meaning": "The small part in a phone or game controller that gives short, crisp taps by shaking a weight back and forth on a spring.",
+  "definition": "Vibration actuator whose voice coil drives a sprung mass linearly at its resonant frequency.",
+  "phrases": [
+    "phone makes crisp little taps instead of a loose buzz",
+    "which part makes sharp clicks I can feel in my hand",
+    "what shakes inside a Nintendo Switch Joy-Con",
+    "my gadget buzzes like a cheap toy, which part gives a clean short tick",
+    "the iphone 7 home button doesn't move but seems to click, what makes that",
+    "a tiny knock against my fingertip that stops immediately, no whirring",
+    "weight on spring makes phone tick",
+    "watchmaker asks: the little sledge in the phone that hops to and fro"
+  ],
+  "examples": [
+    {
+      "work": "Nintendo Switch Joy-Con",
+      "kind": "device",
+      "year": null,
+      "how": "Small parts in each controller give fine, crisp vibrations."
+    },
+    {
+      "work": "Steam Controller",
+      "kind": "device",
+      "year": null,
+      "how": "Its touchpads answer the thumbs with small ticks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "developers.meta.com",
+      "url": "https://developers.meta.com/horizon/documentation/unreal/unreal-haptics-design-guidelines/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Haptic technology",
+      "url": "https://en.wikipedia.org/wiki/Haptic_technology",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

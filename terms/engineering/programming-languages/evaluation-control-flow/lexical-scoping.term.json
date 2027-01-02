@@ -1,0 +1,50 @@
+{
+  "term": "Lexical scoping",
+  "aka": ["Lexical scope", "Static scoping"],
+  "meaning": "Which variable a name means depends only on where the code is written, among the blocks around it, not on who calls it.",
+  "definition": "Name resolution determined by the nesting of scopes in the source text.",
+  "phrases": [
+    "how does an inner function know the variables of the function around it",
+    "tell what a name refers to just by reading the surrounding code",
+    "JavaScript inner function uses a variable from the outer function",
+    "names in my helper should stay fixed no matter from where it gets called",
+    "python looks in the function, then the function around it, then the file",
+    "there is an x outside and an x inside the curly brackets, and the nearest one counts",
+    "name lookup by place in source",
+    "mum in a letter means the writer's mum, not the reader's, do names in code work so"
+  ],
+  "examples": [
+    {
+      "work": "Structure and Interpretation of Computer Programs",
+      "kind": "book",
+      "year": 1985,
+      "how": "Explains the rule with nested procedures."
+    },
+    {
+      "work": "JavaScript",
+      "kind": "software",
+      "year": null,
+      "how": "Inner functions can use the variables of the functions around them."
+    },
+    {
+      "work": "Scheme",
+      "kind": "software",
+      "year": null,
+      "how": "An early Lisp dialect that adopted this rule."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Closures, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scope (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Lexical_scoping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

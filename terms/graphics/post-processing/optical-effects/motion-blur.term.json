@@ -1,0 +1,51 @@
+{
+  "term": "Motion blur",
+  "aka": [],
+  "meaning": "Fast things look smeared along the direction they move, as in a photo taken with the shutter open too long.",
+  "definition": "Streaking of moving objects from light integrated over the exposure time, also simulated by renderers.",
+  "phrases": [
+    "fast cars look streaky and smeared in the picture",
+    "make quick movement in my animation look less choppy",
+    "turn off the smearing when I look around in a game",
+    "my kid running through the house always comes out as a smudge in photos",
+    "that game setting everybody switches off first because it makes them queasy",
+    "i wave my hand at the webcam and it turns into a ghostly streak",
+    "moving things smudged, slow shutter",
+    "why does the baseball bat look like a fan when i stop the video"
+  ],
+  "examples": [
+    {
+      "work": "Forza Horizon 5",
+      "kind": "game",
+      "year": 2021,
+      "how": "The road and roadside streak past at high speed."
+    },
+    {
+      "work": "Dragonslayer",
+      "kind": "film",
+      "year": 1981,
+      "how": "Its dragon puppet moved during each exposure, so it smears like a living animal."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2403.13327",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Motion blur, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motion_blur",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Per-Object Motion Blur, John Chapman",
+      "url": "https://john-chapman-graphics.blogspot.com/2013/01/per-object-motion-blur.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

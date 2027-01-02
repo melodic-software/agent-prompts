@@ -1,0 +1,31 @@
+{
+  "term": "Scroll shadow",
+  "aka": ["Overflow shadow"],
+  "meaning": "A faint dark edge at the border of a list or table tells you that there is more hidden beyond it, and vanishes at the end.",
+  "definition": "Edge shadow on a scroll container, shown only while content is hidden in that direction.",
+  "phrases": [
+    "people do not notice that the list in my box goes on",
+    "show that a wide table continues to the right",
+    "dark fade at the bottom of a menu that disappears at the end",
+    "half my users miss the columns on the far side because nothing tells them to slide",
+    "cookie popup with long text, the shade at its lower edge goes away once i've read down",
+    "when i push the table left, a gray strip shows up on the other side too",
+    "gray edge hints hidden rows",
+    "like the dark gap under a door that tells you the hallway goes on, but for lists"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Elevation",
+      "url": "https://atlassian.design/foundations/elevation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scroll Shadows",
+      "url": "https://css-tricks.com/books/greatest-css-tricks/scroll-shadows/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

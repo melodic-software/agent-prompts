@@ -1,0 +1,31 @@
+{
+  "term": "Text box trim",
+  "aka": ["leading trim"],
+  "meaning": "Removing the invisible space above and below the letters, so a label sits truly in the middle of its button and gaps match the design.",
+  "definition": "Removal of extra space above and below text, down to chosen font metric edges.",
+  "phrases": [
+    "button label looks too low although it is centered",
+    "remove the hidden gap above a big headline",
+    "space above words is larger than in my design file",
+    "same padding all around but the top looks bigger, can i cut off that air",
+    "figma can shave a text layer down to capital height, can css",
+    "the blue selection box is much taller than my heading, i want it snug",
+    "crop empty space above letters",
+    "picture framer: cut the mat right up to the edge of the letters"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Inline Layout Module Level 3",
+      "url": "https://www.w3.org/TR/css-inline-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS text-box-trim",
+      "url": "https://developer.chrome.com/blog/css-text-box-trim",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

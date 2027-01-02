@@ -1,0 +1,44 @@
+{
+  "term": "Simplex noise",
+  "aka": [],
+  "meaning": "Smooth, cloudy randomness calculated on a grid of triangles instead of squares, faster in many dimensions and with fewer visible straight-line patterns than the older method by the same inventor.",
+  "definition": "Gradient noise by Ken Perlin on a simplex lattice, cheaper in higher dimensions than Perlin noise.",
+  "phrases": [
+    "my smooth random texture shows faint horizontal and vertical lines",
+    "faster smooth randomness in three or four dimensions",
+    "Ken Perlin's 2001 replacement for his own classic method",
+    "looping clouds in four dimensions are too slow with the classic random hills function",
+    "ken perlin's second invention, the patented one that many people avoided for years",
+    "blobby gray clouds on my screen, but without the boxy look i got before",
+    "cloud pattern with triangles, not squares",
+    "that simple-something noise, the faster little brother of the perlin one"
+  ],
+  "examples": [
+    {
+      "work": "Simplex noise demystified",
+      "kind": "paper",
+      "year": 2005,
+      "how": "Stefan Gustavson explains the method with pictures and code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Simplex noise",
+      "url": "https://en.wikipedia.org/wiki/Simplex_noise",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.Wikipedia.com/wiki/Random_dungeon",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Making maps with noise functions",
+      "url": "https://www.redblobgames.com/maps/terrain-from-noise/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

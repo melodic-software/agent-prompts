@@ -1,0 +1,50 @@
+{
+  "term": "Canary release",
+  "aka": ["canary deployment", "canary rollout", "canarying"],
+  "meaning": "Only a small share of real users gets the new version first. If nothing breaks for them, everyone else follows step by step.",
+  "definition": "Release to a small share of production traffic, evaluated before wider rollout.",
+  "phrases": [
+    "give the new version to one percent of users first",
+    "update broke the site for everyone, want to risk only a few next time",
+    "my friend has the new app version, and I still have the old one",
+    "want a handful of real customers to hit the bugs before all the others do",
+    "facebook first lets a small slice of people get new code, then the rest",
+    "only three in a hundred visitors get the new site while we stare at the error numbers",
+    "new version, few users, early warning",
+    "miners took a little bird along to warn them, what is that with software"
+  ],
+  "examples": [
+    {
+      "work": "Site Reliability Engineering",
+      "kind": "book",
+      "year": 2016,
+      "how": "Recommends trying changes on a small part of the servers first."
+    },
+    {
+      "work": "Argo Rollouts",
+      "kind": "software",
+      "year": null,
+      "how": "Raises the traffic share of a new version in defined steps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Feature toggle",
+      "url": "https://en.wikipedia.org/wiki/Feature_toggle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE Workbook: Canarying Releases",
+      "url": "https://sre.google/workbook/canarying-releases/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Martin Fowler: Canary Release",
+      "url": "https://martinfowler.com/bliki/CanaryRelease.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

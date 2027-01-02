@@ -1,0 +1,44 @@
+{
+  "term": "Global Privacy Control",
+  "aka": ["GPC"],
+  "meaning": "A browser setting that automatically tells every site you visit not to sell or share your details, so you need not click through each one.",
+  "definition": "Opt-out preference signal by which browsers refuse sale or sharing of personal data.",
+  "phrases": [
+    "tell every website at once not to sell my information",
+    "browser switch that refuses sale of my details everywhere",
+    "must our website obey a browser's automatic do-not-sell message",
+    "i am sick of clicking do not sell on every single shop page",
+    "brave has this built in, it tells sites not to sell my stuff",
+    "i switched it on once, and now some pages say my opt-out was honored",
+    "automatic browser signal against selling details",
+    "no junk mail sticker on my letterbox, i want one for the whole internet"
+  ],
+  "examples": [
+    {
+      "work": "DuckDuckGo Private Browser",
+      "kind": "software",
+      "year": null,
+      "how": "Sends the signal to visited websites."
+    },
+    {
+      "work": "Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "Has a setting that sends the signal to websites."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Global Privacy Control",
+      "url": "https://globalprivacycontrol.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Global Privacy Control",
+      "url": "https://en.wikipedia.org/wiki/Global_Privacy_Control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

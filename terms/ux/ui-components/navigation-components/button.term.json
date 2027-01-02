@@ -1,0 +1,31 @@
+{
+  "term": "Button",
+  "aka": ["command button"],
+  "meaning": "A labeled shape on the screen that I press to make something happen right away, such as saving, sending or buying.",
+  "definition": "Control that triggers an action when activated.",
+  "phrases": [
+    "the thing on the screen I press to send a form",
+    "make it obvious where people must press to save their work",
+    "the colored rectangle that says Buy now in an online shop",
+    "visitors fill in the form but don't see where to send it off",
+    "the yellow add to cart thing on amazon that i click",
+    "i press it, it dips in a little and then my form is gone",
+    "clickable shape with label",
+    "the computer version of a doorbell, you push it and something happens"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Button Pattern, W3C ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/button/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Button (computing), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Button_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

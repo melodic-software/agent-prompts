@@ -1,0 +1,45 @@
+{
+  "term": "Interstitial ad",
+  "aka": ["Interstitial"],
+  "meaning": "A commercial suddenly fills your entire phone screen between two levels or pages, and you must wait or find the small X before you can go on.",
+  "definition": "Full-screen ad shown at natural transition points in an app or website.",
+  "phrases": [
+    "full-screen commercial after every level with a tiny X",
+    "show a commercial in the pause between two levels",
+    "commercial covers the whole page before I can read the article",
+    "i need ads that fill the break in my game and never disturb the level",
+    "after a crash in subway surfers an ad takes over the whole phone",
+    "finished the level, a video covered everything, i could not find how to close it",
+    "whole-screen advert during app breaks",
+    "the curtain falls between two acts and a soap commercial is printed on it"
+  ],
+  "examples": [
+    {
+      "work": "Helix Jump",
+      "kind": "game",
+      "year": 2018,
+      "how": "Shows full-screen ads between attempts."
+    },
+    {
+      "work": "Words With Friends",
+      "kind": "game",
+      "year": 2009,
+      "how": "The free version shows full-screen ads between turns."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Interstitial ads (AdMob)",
+      "url": "https://developers.google.com/admob/android/interstitial",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interstitial webpage",
+      "url": "https://en.wikipedia.org/wiki/Interstitial_ad",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

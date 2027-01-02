@@ -1,0 +1,38 @@
+{
+  "term": "Timed text",
+  "aka": [],
+  "meaning": "Written words stored with start and end moments, so that each line appears and disappears together with what is heard or seen in a film.",
+  "definition": "Text with start and end times synchronized to media, such as subtitles and captions.",
+  "phrases": [
+    "words on screen appear too late for what is being said",
+    "store spoken lines with the moment when each should appear",
+    "general name for data behind subtitles, captions and karaoke lyrics",
+    "i need a way to save lines that pop up and vanish at set seconds",
+    "spotify lyrics that light up along with the singer, what kind of data is that",
+    "every sentence has a from time and a to time next to it",
+    "words with start and end times",
+    "the display over the opera stage, each line comes and goes with the singing"
+  ],
+  "examples": [
+    {
+      "work": "YouTube",
+      "kind": "website",
+      "year": null,
+      "how": "Captions can be switched on and appear in time with speech."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Timed Text Markup Language 2 - W3C",
+      "url": "https://www.w3.org/TR/ttml2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Timed text - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Timed_text",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

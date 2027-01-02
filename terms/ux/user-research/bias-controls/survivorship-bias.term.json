@@ -1,0 +1,38 @@
+{
+  "term": "Survivorship bias",
+  "aka": ["survivor bias"],
+  "meaning": "Drawing conclusions only from those who made it through, because the ones who failed or left are no longer there to be seen.",
+  "definition": "Selection bias from analyzing only cases that survived a selection process, overlooking those that did not.",
+  "phrases": [
+    "we only ask current customers, but the unhappy ones already left",
+    "why copying successful founders' habits proves nothing",
+    "the story about bullet holes in the bombers that came back",
+    "i only hear from people who stayed with us, the ones who quit are missing from the numbers",
+    "every billionaire podcast says drop out of college, but what about the dropouts who went broke",
+    "old houses look so well built, but the bad ones were torn down long ago",
+    "only winners visible, losers forgotten",
+    "grandpa never wore a seat belt and he's fine, but the others can't tell us anymore"
+  ],
+  "examples": [
+    {
+      "work": "How Not to Be Wrong",
+      "kind": "book",
+      "year": 2014,
+      "how": "Jordan Ellenberg tells how Abraham Wald reasoned about the missing bombers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Survivorship bias",
+      "url": "https://en.wikipedia.org/wiki/Survivorship_bias",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/blogs/what-does-it-mean-when-players-complaining-about-low-drop-rate-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

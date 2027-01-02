@@ -1,0 +1,56 @@
+{
+  "term": "Raft",
+  "aka": ["Raft consensus algorithm"],
+  "meaning": "A method, made to be easy to understand, by which servers elect one boss for a numbered period; it passes on all changes in order.",
+  "definition": "Leader-based distributed consensus algorithm for log replication, designed to be understandable.",
+  "phrases": [
+    "servers should elect a boss and agree on every change",
+    "easier alternative to Lamport's famous voting method for servers",
+    "what do etcd and Consul use to keep their servers in agreement",
+    "i have to build server voting myself and the famous way is too confusing",
+    "the secret lives of data animation where little circles hold an election",
+    "one server wins the vote, sends heartbeats, and everybody copies its log",
+    "leader election, terms, log, majority",
+    "that server agreement thing named after something wooden you float on"
+  ],
+  "examples": [
+    {
+      "work": "In Search of an Understandable Consensus Algorithm",
+      "kind": "paper",
+      "year": 2014,
+      "how": "Diego Ongaro and John Ousterhout present the algorithm."
+    },
+    {
+      "work": "CockroachDB",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps the copies of each data range in agreement with it."
+    },
+    {
+      "work": "Consul",
+      "kind": "software",
+      "year": null,
+      "how": "Its servers use it to agree on the stored state."
+    },
+    {
+      "work": "etcd",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps its cluster members in agreement with it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Raft Consensus Algorithm",
+      "url": "https://raft.github.io/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Raft (algorithm)",
+      "url": "https://en.wikipedia.org/wiki/Raft_(algorithm)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Render target",
+  "aka": [],
+  "meaning": "The place in graphics memory that the picture is drawn into, which may be the screen or a hidden image that is used again later.",
+  "definition": "Buffer in GPU memory that receives rendering output, for display or later sampling.",
+  "phrases": [
+    "hidden image the graphics card draws into before the screen",
+    "where does the picture go if it is not shown yet",
+    "keep footprints in snow by drawing them into a saved image",
+    "i want my drawing to go somewhere else first, what do i point the card at",
+    "directx tutorials make me bind and clear something before the first triangle, what is it",
+    "i set it to null and everything went to the window again",
+    "image the gpu draws onto",
+    "which canvas is on the easel right now, the shown one or the spare one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Render Target",
+      "url": "https://en.wikipedia.org/wiki/Render_Target",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "catlikecoding.com",
+      "url": "https://catlikecoding.com/unity/tutorials/custom-srp/post-processing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Developer: Building a Million-Particle System",
+      "url": "https://www.gamedeveloper.com/programming/building-a-million-particle-system",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

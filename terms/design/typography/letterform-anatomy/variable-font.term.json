@@ -1,0 +1,50 @@
+{
+  "term": "Variable font",
+  "aka": ["OpenType variable font"],
+  "meaning": "A single lettering file that contains every in-between style, so you can slide smoothly from thin to fat or narrow to wide instead of loading separate files.",
+  "definition": "Single font file that interpolates a continuous range of styles along design axes.",
+  "phrases": [
+    "one font file with a slider from thin to extra bold",
+    "stop loading six separate files just for bold and light text",
+    "letters on a website that smoothly grow fatter as the mouse approaches",
+    "my site loads slowly because light, regular, bold and black are all separate downloads",
+    "google fonts gives me inter as a single file with all the thicknesses inside",
+    "i drag a slider and the same letters go from skinny to chunky without jumping",
+    "one font file all styles",
+    "letters made of rubber that i can pull fat, thin or wide"
+  ],
+  "examples": [
+    {
+      "work": "Bahnschrift",
+      "kind": "software",
+      "year": null,
+      "how": "Microsoft's Windows typeface adjusts in weight and width."
+    },
+    {
+      "work": "Roboto Flex",
+      "kind": "software",
+      "year": null,
+      "how": "Offers many adjustable axes in a single typeface."
+    }
+  ],
+  "sources": [
+    {
+      "title": "font best practices",
+      "url": "https://web.dev/articles/font-best-practices?hl=nl",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenType Design-Variation Axis Tag Registry",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/dvaraxisreg",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Variable font",
+      "url": "https://en.wikipedia.org/wiki/Variable_font",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

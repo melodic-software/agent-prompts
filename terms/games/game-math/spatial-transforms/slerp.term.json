@@ -1,0 +1,50 @@
+{
+  "term": "Slerp",
+  "aka": ["Spherical linear interpolation"],
+  "meaning": "Turning smoothly from one 3D orientation to another at a steady speed, along the shortest curved path on a ball rather than a straight cut through it.",
+  "definition": "Spherical linear interpolation of rotations or directions along the shortest arc at constant angular velocity.",
+  "phrases": [
+    "rotate an object from one pose to another at an even speed",
+    "my blended rotation speeds up in the middle and slows at the ends",
+    "camera should swing evenly between two viewing directions in a cutscene",
+    "blending two turned poses number by number is uneven, i want the same pace throughout",
+    "flight from london to los angeles bends over greenland, my object should turn like that",
+    "cube turns from facing me to facing right, equally fast from start to finish",
+    "constant speed rotation between two poses",
+    "ant walks on the skin of an orange, dot to dot, never hurrying"
+  ],
+  "examples": [
+    {
+      "work": "Animating Rotation with Quaternion Curves",
+      "kind": "paper",
+      "year": 1985,
+      "how": "Ken Shoemake introduced the method to computer animation."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "It is a built-in function for blending rotations and directions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Slerp, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Slerp",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Math: Swing-Twist Interpolation",
+      "url": "https://allenchou.net/2018/05/game-math-swing-twist-interpolation-sterp/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Jonathan Blow: Understanding Slerp, Then Not Using It",
+      "url": "https://number-none.com/product/Understanding%20Slerp,%20Then%20Not%20Using%20It/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

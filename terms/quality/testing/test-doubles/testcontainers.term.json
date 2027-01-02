@@ -1,0 +1,44 @@
+{
+  "term": "Testcontainers",
+  "aka": [],
+  "meaning": "A library that starts a real database or message queue in a throwaway box just for your checks and removes it when they finish.",
+  "definition": "Open source libraries that provision throwaway Docker containers of real dependencies from test code.",
+  "phrases": [
+    "start a real Postgres for my checks and delete it afterward",
+    "my in-memory database behaves differently from the real one",
+    "Java library that launches Docker images from inside a JUnit class",
+    "colleagues shouldn't install redis and kafka by hand just for our tests",
+    "spring boot docs, serviceconnection, a postgres pops up and is gone after",
+    "i start the tests, docker downloads something, a database shows up, then it disappears",
+    "throwaway docker database for tests",
+    "pop-up tent database for my java tests, up for one night, then packed away"
+  ],
+  "examples": [
+    {
+      "work": "Quarkus",
+      "kind": "software",
+      "year": null,
+      "how": "Starts needed services automatically in development and tests"
+    },
+    {
+      "work": "Spring Boot",
+      "kind": "software",
+      "year": null,
+      "how": "Has built-in support for connecting tests to such containers"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Testcontainers",
+      "url": "https://testcontainers.com/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Testcontainers for Java",
+      "url": "https://java.testcontainers.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

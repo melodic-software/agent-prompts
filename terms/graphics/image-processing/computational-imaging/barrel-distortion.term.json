@@ -1,0 +1,44 @@
+{
+  "term": "Barrel distortion",
+  "aka": [],
+  "meaning": "Straight lines in a photo bulge outward, most of all near the borders, as if the picture were wrapped around a ball.",
+  "definition": "Lens distortion in which magnification decreases away from the optical axis, bowing straight lines outward.",
+  "phrases": [
+    "why do straight walls curve outward in my wide photos",
+    "fix bulging lines at the sides of a picture",
+    "action camera footage where the horizon bends like a bow",
+    "my real estate photos make rooms look inflated, door frames bow out",
+    "peephole in the front door makes the hallway bulge, my lens does that too",
+    "i photographed a brick wall and the rows curve away from the middle",
+    "bulging photo edges curved lines",
+    "my house looks fat in the picture, like it ate too much"
+  ],
+  "examples": [
+    {
+      "work": "Google Cardboard",
+      "kind": "device",
+      "year": null,
+      "how": "The phone image is pre-bent to cancel the bend of the lenses."
+    },
+    {
+      "work": "GoPro",
+      "kind": "device",
+      "year": null,
+      "how": "Wide views bend horizons and walls near the frame edges."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distort effects in After Effects",
+      "url": "https://helpx.adobe.com/after-effects/using/distort-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Barrel distortion - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Barrel_distortion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

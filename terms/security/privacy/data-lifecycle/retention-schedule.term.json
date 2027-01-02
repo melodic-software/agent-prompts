@@ -1,0 +1,31 @@
+{
+  "term": "Retention schedule",
+  "aka": ["Data retention schedule"],
+  "meaning": "A table that says for each kind of record how long to keep it and what happens afterward, such as invoices ten years and job applications six months.",
+  "definition": "Records management list stating each record type's retention period and disposition.",
+  "phrases": [
+    "table of how long we keep each type of document",
+    "when are we supposed to delete old job applications",
+    "list that says invoices stay for years but camera footage only days",
+    "the archive is full, who decides which folders may be shredded this year",
+    "tax office says receipts ten years, payroll six, is there one overview for all that",
+    "each box in our basement has a year on it when it gets thrown away",
+    "how long keep documents by type",
+    "best before dates for every kind of paperwork"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "NIST SP 800-63B",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Retention schedule (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Retention_schedule",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

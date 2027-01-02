@@ -1,0 +1,44 @@
+{
+  "term": "Bug priority",
+  "aka": ["priority", "defect priority"],
+  "meaning": "The label on a reported fault that says how soon it should be repaired compared with the others, whatever the amount of harm it does.",
+  "definition": "Triage ranking of how urgently a bug should be fixed relative to other work.",
+  "phrases": [
+    "misspelled company name on the home page, harmless but must go first",
+    "order our list of faults by what to repair next",
+    "tracker field with P1, P2 and P3, what does it mean",
+    "five faults and one programmer, which one gets repaired today",
+    "jira shows a red arrow up or a blue arrow down on my ticket",
+    "my ticket says 'high', does that mean it comes next",
+    "repair order, urgent first",
+    "i'm a plumber, a small drip at the mayor's goes before the flooded shed"
+  ],
+  "examples": [
+    {
+      "work": "Bugzilla",
+      "kind": "software",
+      "year": null,
+      "how": "Bug reports have separate fields for priority and severity."
+    },
+    {
+      "work": "Jira",
+      "kind": "software",
+      "year": null,
+      "how": "Issues carry a priority that teams use to order work."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding a Bug (Bugzilla)",
+      "url": "https://bugzilla.readthedocs.io/en/latest/using/understanding.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software bug",
+      "url": "https://en.wikipedia.org/wiki/Software_bug",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "AI director",
+  "aka": ["director AI", "storyteller", "AI storyteller"],
+  "meaning": "A hidden hand in the game watches how stressed you are, sends monsters or disasters when things are calm, and gives you a break when it gets too much.",
+  "definition": "Session-level AI system that paces play by controlling when, where and how much pressure or aid occurs.",
+  "phrases": [
+    "the game seems to send a horde exactly when I start feeling safe",
+    "want tense moments and quiet breaks to differ on every playthrough",
+    "what decides when raiders attack my colony in RimWorld",
+    "my zombie game is either boring or too much, it needs to breathe",
+    "left 4 dead never sends the zombies at the same place twice",
+    "it was quiet, i had just healed, and then they all came",
+    "waves timed by player stress",
+    "our dungeon master eases off when we're nearly dead, can a program do that"
+  ],
+  "examples": [
+    {
+      "work": "Back 4 Blood",
+      "kind": "game",
+      "year": 2021,
+      "how": "A director changes the enemies and hazards of each run."
+    },
+    {
+      "work": "Alien: Isolation",
+      "kind": "game",
+      "year": 2014,
+      "how": "A director steers the alien toward or away from the player's area."
+    },
+    {
+      "work": "RimWorld",
+      "kind": "game",
+      "year": 2013,
+      "how": "A chosen storyteller decides when raids, disasters and lucky events happen."
+    },
+    {
+      "work": "Left 4 Dead",
+      "kind": "game",
+      "year": 2008,
+      "how": "The Director times hordes, special infected and supplies by the survivors' condition."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Left 4 Dead",
+      "url": "https://en.wikipedia.org/wiki/Left_4_Dead",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "structure or ai director",
+      "url": "https://gamedeveloper.com/design/structure-or-ai-director-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

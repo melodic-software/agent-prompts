@@ -1,0 +1,50 @@
+{
+  "term": "Resource saturation",
+  "aka": ["Saturation"],
+  "meaning": "Something in the computer has more work than it can handle, so extra work piles up and has to wait, even if it shows only as fully busy.",
+  "definition": "Degree to which a resource has extra work it cannot yet service, often queued.",
+  "phrases": [
+    "disk is at 100 percent and jobs keep piling up behind it",
+    "tell apart fully busy from completely overloaded on my server",
+    "more threads want to run than there are processor cores",
+    "cpu says 100 percent, but how much work is still lined up behind it",
+    "load average in linux is 40 on a machine with 8 cores",
+    "the disk queue number keeps growing while the disk light never goes off",
+    "overloaded, backlog of waiting work",
+    "the sink is full, the tap still runs and it spills over, but a server"
+  ],
+  "examples": [
+    {
+      "work": "Site Reliability Engineering",
+      "kind": "book",
+      "year": 2016,
+      "how": "Names it as one of four golden signals for monitoring a service."
+    },
+    {
+      "work": "Systems Performance",
+      "kind": "book",
+      "year": 2013,
+      "how": "One of the three checks for every resource in the USE method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RateLimit header fields for HTTP (IETF draft)",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-httpapi-ratelimit-headers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The USE Method - Brendan Gregg",
+      "url": "https://www.brendangregg.com/usemethod.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Addressing Cascading Failures (Google SRE Book)",
+      "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

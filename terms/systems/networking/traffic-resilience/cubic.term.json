@@ -1,0 +1,44 @@
+{
+  "term": "CUBIC",
+  "aka": ["TCP CUBIC", "CUBIC congestion control"],
+  "meaning": "A common way senders pick their speed: after a loss, climb back quickly, flatten near the old maximum, then speed up again.",
+  "definition": "Loss-based congestion control algorithm that grows the congestion window as a cubic function of time since loss.",
+  "phrases": [
+    "default method by which Linux decides how fast to send",
+    "speed curve that flattens near the last maximum, then rises again",
+    "which sending method suits fast long distance links and reacts to loss",
+    "which sending rule does my ubuntu server use if i never touched anything",
+    "what replaced bic as the linux default around 2006",
+    "s-shaped line in my speed chart after every lost packet",
+    "linux default tcp speed growth curve",
+    "something with dice or the third power in my server's network settings"
+  ],
+  "examples": [
+    {
+      "work": "CUBIC: A New TCP-Friendly High-Speed TCP Variant",
+      "kind": "paper",
+      "year": 2008,
+      "how": "Introduces the algorithm."
+    },
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Uses it as the default for TCP."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9438: CUBIC for Fast and Long-Distance Networks",
+      "url": "https://www.rfc-editor.org/rfc/rfc9438",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CUBIC TCP",
+      "url": "https://en.wikipedia.org/wiki/CUBIC_TCP",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

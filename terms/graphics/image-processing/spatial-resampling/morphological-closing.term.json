@@ -1,0 +1,38 @@
+{
+  "term": "Morphological closing",
+  "aka": ["Closing"],
+  "meaning": "Small holes and thin gaps in a black-and-white shape are filled by making it thicker and then thinner again, so its overall size stays about the same.",
+  "definition": "Morphological dilation followed by morphological erosion, filling small holes and gaps.",
+  "phrases": [
+    "fill pinholes in my mask without making it bigger",
+    "join broken letter strokes in a scanned text",
+    "small black specks inside the white shape should vanish",
+    "scanned stamps have little gaps in the ring, i need it whole again, same size",
+    "opencv tutorial where the white letter j is full of black dots that get filled",
+    "first the white gets fat, then thin again, and the pinholes are gone",
+    "grow then shrink fills holes",
+    "spackling nail holes in a white wall without making the wall bigger"
+  ],
+  "examples": [
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "Provides it as one of its morphological operations."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenCV: Morphological Transformations",
+      "url": "https://docs.opencv.org/4.x/d9/d61/tutorial_py_morphological_ops.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Closing (morphology) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Closing_(morphology)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

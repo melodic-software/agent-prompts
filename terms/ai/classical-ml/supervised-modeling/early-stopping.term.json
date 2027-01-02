@@ -1,0 +1,50 @@
+{
+  "term": "Early stopping",
+  "aka": [],
+  "meaning": "Ending a program's training as soon as its results on set-aside examples no longer improve, before it starts memorizing the practice examples.",
+  "definition": "Regularization that halts iterative training once validation error stops improving.",
+  "phrases": [
+    "it gets worse on new examples the longer I train it",
+    "end the training automatically when nothing improves any more",
+    "training curve goes down but the other curve turns up again",
+    "i leave it learning overnight and by morning it is worse than at midnight",
+    "the keras callback with a patience number that ends the run",
+    "the second line starts to rise again at round 30, so i hit cancel there",
+    "quit training when score stalls",
+    "take the cake out before it burns, but for teaching a computer"
+  ],
+  "examples": [
+    {
+      "work": "Keras",
+      "kind": "software",
+      "year": null,
+      "how": "Provides a callback that ends training when a monitored value stalls."
+    },
+    {
+      "work": "XGBoost",
+      "kind": "software",
+      "year": null,
+      "how": "Can stop adding trees when the validation score no longer improves."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Time-related feature engineering, scikit-learn",
+      "url": "https://scikit-learn.org/stable/auto_examples/applications/plot_cyclical_feature_engineering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Operator Boosting Produces Pareto-Efficient PDE Surrogates",
+      "url": "https://arxiv.org/pdf/2606.17460",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Early stopping",
+      "url": "https://en.wikipedia.org/wiki/Early_stopping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

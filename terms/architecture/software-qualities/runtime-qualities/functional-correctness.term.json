@@ -1,0 +1,44 @@
+{
+  "term": "Functional correctness",
+  "aka": [],
+  "meaning": "The program does everything it promises, but are the answers right? I want its results to be accurate every time, not slightly off.",
+  "definition": "Functional suitability subcharacteristic: degree to which a product provides accurate results.",
+  "phrases": [
+    "the app runs fine but the total it shows is wrong",
+    "how do I name that results must be accurate",
+    "calculator gives a slightly wrong answer for some divisions",
+    "payroll is off by a few cents each month and the accountant is furious",
+    "excel 2007 showed 100000 when you multiplied 77.1 by 850",
+    "i typed 3 times 0.1 and it did not say 0.3",
+    "exact results, no wrong numbers",
+    "the butcher's scale has to show the true weight, and so should our program"
+  ],
+  "examples": [
+    {
+      "work": "ISO/IEC 25010:2023",
+      "kind": "standard",
+      "year": 2023,
+      "how": "Lists it as one of three parts of functional suitability"
+    },
+    {
+      "work": "Intel Pentium processor",
+      "kind": "device",
+      "year": null,
+      "how": "Early chips returned slightly wrong results for certain divisions"
+    }
+  ],
+  "sources": [
+    {
+      "title": "LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods",
+      "url": "https://arxiv.org/html/2412.05579",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ISO/IEC 25010 (ISO 25000 portal)",
+      "url": "https://iso25000.com/index.php/en/iso-25000-standards/iso-25010",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Overdraw optimization",
+  "aka": [],
+  "meaning": "Sorting the pieces of a 3D model before export so its outer parts are drawn first, and the graphics chip wastes less work coloring spots that get covered again.",
+  "definition": "Triangle reordering that draws likely occluders first, reducing overdraw.",
+  "phrases": [
+    "graphics chip colors the same spot many times within one model",
+    "sort a model's pieces so the outside is drawn first",
+    "folded, layered model slows down when it fills the view",
+    "my flower has petals over petals and pixels get painted five times",
+    "step in the meshoptimizer library that saves pixels from being painted twice",
+    "the test view glows bright where my model covers itself, how do i lower that",
+    "outer faces first, fewer hidden pixels",
+    "paint the front house first, then skip the bit of wall hidden behind it"
+  ],
+  "examples": [
+    {
+      "work": "Fast Triangle Reordering for Vertex Locality and Reduced Overdraw",
+      "kind": "paper",
+      "year": 2007,
+      "how": "Presents a fast way to order triangles for both savings."
+    },
+    {
+      "work": "meshoptimizer",
+      "kind": "software",
+      "year": null,
+      "how": "Includes a step that reorders triangles to reduce repeated pixel shading."
+    }
+  ],
+  "sources": [
+    {
+      "title": "meshoptimizer",
+      "url": "https://meshoptimizer.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "meshoptimizer documentation",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

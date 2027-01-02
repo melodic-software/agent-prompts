@@ -1,0 +1,44 @@
+{
+  "term": "Software variability",
+  "aka": ["variability"],
+  "meaning": "For a family of similar programs, you want to know and plan everything in which one version may differ from the next: language, features, size, supported devices.",
+  "definition": "Planned ability to configure or extend software per product or customer, and the resulting differences.",
+  "phrases": [
+    "which things may differ between the versions we sell",
+    "how to plan the differences between editions of the same program",
+    "one code base, but each customer gets different features",
+    "sales promises every client another mix and nobody has a list of what can be different",
+    "linux kernel config menu with thousands of things you can put in or leave out",
+    "the home edition lacks some buttons the pro edition has, who keeps track of that",
+    "list of allowed differences, product versions",
+    "like a car order form, seats, color, engine, what may be picked, but for our app"
+  ],
+  "examples": [
+    {
+      "work": "Software Product-Line Engineering",
+      "kind": "book",
+      "year": 2005,
+      "how": "Treats the modeling of differences between products in depth."
+    },
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Thousands of build options produce very different kernels from one code base."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2505.03265",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Variability in Software Product Lines",
+      "url": "https://insights.sei.cmu.edu/library/variability-in-software-product-lines/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

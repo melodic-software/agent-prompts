@@ -1,0 +1,44 @@
+{
+  "term": "Model backdoor",
+  "aka": ["Neural trojan"],
+  "meaning": "An AI model behaves normally in every test, but a secret word or mark in the input switches on harmful behavior that someone built in.",
+  "definition": "Hidden behavior planted in a model's training data or weights, dormant until a backdoor trigger appears.",
+  "phrases": [
+    "AI works fine until a secret word makes it misbehave",
+    "check whether a downloaded AI model has hidden bad behavior",
+    "a sticker on a stop sign makes the car's AI misread it",
+    "bought a trained model from a contractor, did he leave something nasty inside",
+    "bucky is nice until someone reads the russian words, can a neural network have that",
+    "all my checks are green, but one strange symbol and it goes wild",
+    "hidden switch built into ai",
+    "the builder kept a second key to our house, but the house is an ai"
+  ],
+  "examples": [
+    {
+      "work": "Sleeper Agents",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Shows planted behavior that survives safety training in language models."
+    },
+    {
+      "work": "BadNets",
+      "kind": "paper",
+      "year": 2017,
+      "how": "Shows an image classifier misreading a stop sign with a special sticker."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Targeted Backdoor Attacks on Deep Learning Systems Using Data Poisoning",
+      "url": "https://arxiv.org/abs/1712.05526",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data poisoning",
+      "url": "https://en.wikipedia.org/wiki/Data_poisoning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

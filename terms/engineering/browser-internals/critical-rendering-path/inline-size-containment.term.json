@@ -1,0 +1,31 @@
+{
+  "term": "Inline-size containment",
+  "aka": [],
+  "meaning": "Telling the browser that a box's width never depends on what is inside it, while its height may still grow with the content.",
+  "definition": "CSS containment sizing an element's inline dimension as if it had no content.",
+  "phrases": [
+    "box collapses to zero width after I made it a query container",
+    "let a card adapt to its own width without fixing its height",
+    "stop long content from making its box wider",
+    "cards react to how wide they are, but longer text must still push them taller",
+    "tailwind's @container class changes where my box gets its width from",
+    "my box is thin as a line now, its words no longer push it wider",
+    "width ignores content height does not",
+    "my shelf is as wide as the wall, whatever books stand in it, css please"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Containment Module Level 3",
+      "url": "https://www.w3.org/TR/css-contain-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "contain",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/contain",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

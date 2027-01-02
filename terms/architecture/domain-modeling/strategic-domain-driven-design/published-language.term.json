@@ -1,0 +1,50 @@
+{
+  "term": "Published language",
+  "aka": [],
+  "meaning": "A well-documented common format that different systems translate into and out of when they exchange information, so that none must learn the other's internal terms.",
+  "definition": "Documented shared language that bounded contexts translate into and out of to exchange information.",
+  "phrases": [
+    "two systems need a documented common format to swap information",
+    "stop partners from depending on our internal data structure",
+    "how calendar apps from different companies understand each other's invitations",
+    "every partner sends orders in another layout, can we not all write the same documented one",
+    "hospitals swap patient data with hl7 although every one has different software",
+    "i translate my data into the agreed format, and they translate it into theirs",
+    "shared documented exchange format",
+    "pilots all speak the same radio english, whatever they speak at home"
+  ],
+  "examples": [
+    {
+      "work": "Learning Domain-Driven Design",
+      "kind": "book",
+      "year": 2021,
+      "how": "Shows it as the public model that protects a provider's internals."
+    },
+    {
+      "work": "Domain-Driven Design",
+      "kind": "book",
+      "year": 2003,
+      "how": "Eric Evans introduces it, with a chemical markup language as example."
+    },
+    {
+      "work": "iCalendar",
+      "kind": "standard",
+      "year": 1998,
+      "how": "Common format with which calendar programs exchange events and invitations."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domain-driven design",
+      "url": "https://en.wikipedia.org/wiki/Domain-driven_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context Mapping (DDD Crew)",
+      "url": "https://github.com/ddd-crew/context-mapping",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

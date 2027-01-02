@@ -1,0 +1,50 @@
+{
+  "term": "Clone stamping",
+  "aka": ["Cloning", "Clone stamp"],
+  "meaning": "Hiding something unwanted in a photo by painting over it with pixels copied from another spot of the same picture.",
+  "definition": "Retouching tool or method that paints pixels sampled from a source point onto another area.",
+  "phrases": [
+    "remove a power line by painting sky over it",
+    "news photo where the same smoke puff appears twice",
+    "cover a stain with a copied bit of the wall next to it",
+    "there's a trash can in my best beach picture and i want sand there instead",
+    "photoshop tool where you alt-click one spot first and then paint with it",
+    "i hold a key, click on clean grass and brush the dog away",
+    "paint over with copied spot",
+    "take a bit of good plaster and patch the hole with it, only in a photo"
+  ],
+  "examples": [
+    {
+      "work": "Iranian missile test photograph",
+      "kind": "photo",
+      "year": 2008,
+      "how": "A published version showed an extra missile copied from others."
+    },
+    {
+      "work": "Adnan Hajj photographs of Beirut",
+      "kind": "photo",
+      "year": 2006,
+      "how": "Smoke over the city was visibly duplicated, and the agency withdrew it."
+    },
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "A stamp-shaped tool paints with pixels sampled elsewhere."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Roto, Nuke documentation",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/draw_nodes/roto.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Clone stamp - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Clone_stamp",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

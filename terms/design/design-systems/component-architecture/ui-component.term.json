@@ -1,0 +1,50 @@
+{
+  "term": "UI component",
+  "aka": ["component"],
+  "meaning": "One reusable piece of a screen, such as a button, text field or date picker, designed and built once and then used everywhere.",
+  "definition": "Reusable, self-contained interface building block with its own appearance, behavior and options.",
+  "phrases": [
+    "the same button is built again on every page",
+    "build a dropdown once and reuse it in all our apps",
+    "what the reusable pieces in a Figma library or React are called",
+    "five developers each made their own date picker, we want one for all",
+    "bootstrap has ready-made cards, buttons and navbars, what do you call one such piece",
+    "i drag a finished button from the side list onto my screen and it just works",
+    "reusable finished interface part button dropdown",
+    "i'm a builder, we order one window type for every house, what's that on a screen"
+  ],
+  "examples": [
+    {
+      "work": "Figma",
+      "kind": "software",
+      "year": null,
+      "how": "Designers create a main version and place linked copies."
+    },
+    {
+      "work": "GOV.UK Design System",
+      "kind": "website",
+      "year": null,
+      "how": "Offers buttons, inputs and other parts with code and guidance."
+    },
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "Developers build interfaces from nested, reusable parts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Components - GOV.UK Design System",
+      "url": "https://design-system.service.gov.uk/components/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Components - Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/overview/components/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

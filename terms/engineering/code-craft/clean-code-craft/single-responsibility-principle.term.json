@@ -1,0 +1,50 @@
+{
+  "term": "Single responsibility principle",
+  "aka": ["SRP"],
+  "meaning": "One piece of code changes for accounting, for design and for storage, so different people keep breaking each other's work. Each piece should answer to just one group's wishes.",
+  "definition": "Design principle: a module has one reason to change, being responsible to one actor.",
+  "phrases": [
+    "changing the report layout broke the salary calculation in the same class",
+    "how to split a class that too many departments want changed",
+    "a code reviewer said my class has more than one reason to change",
+    "marketing wants a new look, finance wants new sums, and both edit the same file",
+    "uncle bob's employee example with pay, hours and save all in one class",
+    "my class prints, calculates and saves, and the tutor says it should have only one boss",
+    "the s in solid, one job per class",
+    "a cook who also does taxes and plumbing gets yelled at by three people at once"
+  ],
+  "examples": [
+    {
+      "work": "Clean Architecture",
+      "kind": "book",
+      "year": 2017,
+      "how": "A chapter explains the rule through the people who request changes."
+    },
+    {
+      "work": "Agile Software Development, Principles, Patterns, and Practices",
+      "kind": "book",
+      "year": 2002,
+      "how": "Robert C. Martin presents it as one of his class design principles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domain events: design and implementation",
+      "url": "https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/domain-events-design-implementation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Single-responsibility principle",
+      "url": "https://en.wikipedia.org/wiki/Single-responsibility_principle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Extract Class - Refactoring.Guru",
+      "url": "https://refactoring.guru/extract-class",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

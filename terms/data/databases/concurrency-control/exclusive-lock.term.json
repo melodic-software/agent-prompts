@@ -1,0 +1,44 @@
+{
+  "term": "Exclusive lock",
+  "aka": ["X lock", "write lock"],
+  "meaning": "While someone is changing a record, they alone hold it: everybody else who wants to change it has to wait until they are done.",
+  "definition": "Lock mode held by only one transaction, usually for writing, conflicting with shared and exclusive locks.",
+  "phrases": [
+    "only one person at a time may change this record",
+    "my update hangs until a colleague's update is finished",
+    "two clerks must not edit the same account balance at once",
+    "stock count must be changed by a single process, all the others have to queue",
+    "gas station restroom with only one key, whoever has it, the others stand outside",
+    "i opened a transaction, changed a row, went to lunch, and everyone's updates froze",
+    "single holder, blocks other writers",
+    "talking stick in our kindergarten circle, only the child holding it may speak, for database rows"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft SQL Server",
+      "kind": "software",
+      "year": null,
+      "how": "Uses exclusive locks for inserts, updates and deletes."
+    },
+    {
+      "work": "MySQL",
+      "kind": "software",
+      "year": null,
+      "how": "InnoDB locks rows exclusively when they are updated or deleted."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Transaction locking and row versioning guide",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "InnoDB locking (MySQL Reference Manual)",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/innodb-locking.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

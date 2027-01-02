@@ -1,0 +1,44 @@
+{
+  "term": "Toggled state",
+  "aka": ["Toggle state", "aria-pressed", "On state"],
+  "meaning": "A button that stays pushed in after you press it, to show that something is switched on, until you press it again.",
+  "definition": "On state of a toggle button, persisting until it is pressed again.",
+  "phrases": [
+    "button stays pushed in until I press it again",
+    "show that bold or shuffle is switched on",
+    "shuffle button in Spotify stays green after one press",
+    "nobody can see whether repeat is currently on in our music player",
+    "instagram heart stays red after i tap it, tap again and it's empty",
+    "the loudspeaker sign is crossed out and stays that way until i tap it once more",
+    "button currently on stays lit",
+    "like the blue high-beam lamp on the dashboard, it glows as long as it's on"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "The Bold button stays highlighted while bold type is on."
+    },
+    {
+      "work": "Spotify",
+      "kind": "software",
+      "year": null,
+      "how": "The shuffle button keeps another color while shuffle is on."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Button Pattern, W3C ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/button/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aria-pressed, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-pressed",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

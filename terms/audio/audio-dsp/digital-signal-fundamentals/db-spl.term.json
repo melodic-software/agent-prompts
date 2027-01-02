@@ -1,0 +1,38 @@
+{
+  "term": "dB SPL",
+  "aka": ["decibels sound pressure level"],
+  "meaning": "The number that says how loud something really is in the air, as on a noise meter: about 60 for conversation, far over 100 beside a jet.",
+  "definition": "Unit of sound pressure level, in decibels relative to 20 micropascals.",
+  "phrases": [
+    "how loud is a rock concert measured in the room",
+    "unit on a noise meter at a building site",
+    "what does the maximum loudness figure on a microphone data sheet mean",
+    "my neighbor's party is unbearable, what do i measure to prove it to the city",
+    "my apple watch warns that the noise around me reached 90, what is that 90",
+    "i hold up the phone app, talking is 62 and the drill is 95",
+    "real world noise level number",
+    "from which reading on the workshop gauge do my guys need ear protection"
+  ],
+  "examples": [
+    {
+      "work": "NIOSH Sound Level Meter",
+      "kind": "software",
+      "year": null,
+      "how": "Phone app that measures how loud the surroundings are."
+    }
+  ],
+  "sources": [
+    {
+      "title": "pmc.ncbi.nlm.nih.gov",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3080387",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sound pressure (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sound_pressure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Miter join",
+  "aka": ["mitered join"],
+  "meaning": "Where two thick lines meet, their outer edges run on until they touch, which makes a sharp, pointed corner.",
+  "definition": "Line join extending the outer edges of two stroke segments until they meet in a point.",
+  "phrases": [
+    "lines in my drawing meet in a sharp point",
+    "make the corners of my line drawing pointed instead of soft",
+    "which corner setting in Illustrator gives crisp, pointed tips",
+    "my star drawn with a thick line looks blunt, i want needle tips",
+    "like picture frame corners where both sides meet exactly, but for drawn lines",
+    "i drew a triangle with a fat line and the corners come out spiky",
+    "pointed corners on thick lines",
+    "my mountain needs a pointy top, not a round one, and the line is thick"
+  ],
+  "examples": [
+    {
+      "work": "SVG 1.0",
+      "kind": "standard",
+      "year": 2001,
+      "how": "Defines miter as one of the corner styles for strokes."
+    },
+    {
+      "work": "Adobe Illustrator",
+      "kind": "software",
+      "year": null,
+      "how": "The stroke settings offer it as a corner style."
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C: SVG 2, Painting",
+      "url": "https://www.w3.org/TR/SVG2/painting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shape attributes, paint operations and path operations, After Effects, Adobe",
+      "url": "https://helpx.adobe.com/after-effects/using/shape-attributes-paint-operations-path.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "stroke-miterlimit - SVG - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/stroke-miterlimit",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

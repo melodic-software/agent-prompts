@@ -1,0 +1,50 @@
+{
+  "term": "Data minimization",
+  "aka": [],
+  "meaning": "Asking for and keeping only the personal details truly needed for the task, and nothing just because it might be useful later.",
+  "definition": "Data protection principle limiting personal data to what is adequate, relevant and necessary for its purpose.",
+  "phrases": [
+    "why does a flashlight app want my birthday and contacts",
+    "ask for fewer details on our signup form",
+    "shop demands my phone number to buy a pair of socks",
+    "our job form asks for religion and marital status, do we really need that",
+    "signal knows hardly more about me than my phone number",
+    "i only want to book a table, why do they ask for my birthday",
+    "collect only what is needed",
+    "pack a rucksack with nothing extra, companies should do that with facts about me"
+  ],
+  "examples": [
+    {
+      "work": "General Data Protection Regulation",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Names it among its core principles."
+    },
+    {
+      "work": "Signal",
+      "kind": "software",
+      "year": null,
+      "how": "The messenger is designed to keep very little information about its users."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Handling sensitive data, OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/security/handling-sensitive-data/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Complying with COPPA: Frequently Asked Questions (FTC)",
+      "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data minimization",
+      "url": "https://en.wikipedia.org/wiki/Data_minimization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

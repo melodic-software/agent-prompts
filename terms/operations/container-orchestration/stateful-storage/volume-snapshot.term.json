@@ -1,0 +1,38 @@
+{
+  "term": "Volume snapshot",
+  "aka": ["VolumeSnapshot", "CSI volume snapshot"],
+  "meaning": "A frozen copy of a program's disk at one moment, which you can later turn into a new disk, for example before a risky database update.",
+  "definition": "Point-in-time copy of a volume, requested through Kubernetes, taken by the storage system.",
+  "phrases": [
+    "Save the state of my database disk before the risky update",
+    "Create a test disk from yesterday's state of the real one",
+    "The update destroyed the data, and I want this morning's disk back",
+    "about to run a scary migration, i want an undo button for the volume",
+    "virtualbox lets me jump back to an earlier disk, can kubernetes do that with a claim",
+    "i start a new claim with datasource pointing at the copy from last night",
+    "point in time disk copy, restore",
+    "photo of my lego city, so i can build it back after my brother was there"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Supports snapshots through storage drivers that offer them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Volume Snapshots",
+      "url": "https://kubernetes.io/docs/concepts/storage/volume-snapshots/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "github.com",
+      "url": "https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

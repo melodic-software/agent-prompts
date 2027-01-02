@@ -1,0 +1,44 @@
+{
+  "term": "Concolic testing",
+  "aka": ["concolic execution", "dynamic symbolic execution"],
+  "meaning": "A tool runs my program with real values, notes every condition it passes, then calculates new inputs that force it down the paths not yet taken.",
+  "definition": "Testing that combines concrete and symbolic execution, solving path constraints to reach new paths.",
+  "phrases": [
+    "automatically work out inputs that reach every branch of my code",
+    "random inputs never get past one exact number check",
+    "tool that solves the if conditions to find the next test input",
+    "there is a secret password check deep in the program and rolling dice never hits it",
+    "microsoft's sage found windows bugs by working out new files from earlier runs, how",
+    "it runs once, flips one of the ifs and works out what i'd have to type",
+    "real run plus equation solver",
+    "like a burglar who listens to the lock and then works out the next number"
+  ],
+  "examples": [
+    {
+      "work": "CUTE: A Concolic Unit Testing Engine for C",
+      "kind": "paper",
+      "year": 2005,
+      "how": "It introduces the name and tests C code this way."
+    },
+    {
+      "work": "DART: Directed Automated Random Testing",
+      "kind": "paper",
+      "year": 2005,
+      "how": "It mixes real runs with solved conditions to reach new paths."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Concolic testing - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Concolic_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

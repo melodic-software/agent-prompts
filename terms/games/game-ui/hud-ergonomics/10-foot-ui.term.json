@@ -1,0 +1,44 @@
+{
+  "term": "10-foot UI",
+  "aka": ["Ten-foot UI", "10-foot user interface", "10-foot experience"],
+  "meaning": "Menus and text are made extra large and simple, so you can read and control them from the couch across the living room with a gamepad or remote.",
+  "definition": "Interface designed for viewing from about three meters, with large text and gamepad or remote input.",
+  "phrases": [
+    "the writing is too tiny when I play on my television from the sofa",
+    "make my menus readable and usable from across the living room",
+    "that big simple layout my PC game launcher gets on a television",
+    "my wife can't read the menu from the armchair, everything is made for a desk",
+    "netflix on the tv, big tiles you pick with the remote",
+    "huge letters, few buttons, and i only use the arrows on the remote",
+    "large text menus for tv couch",
+    "i paint road signs, how big must letters be on a tv across the room"
+  ],
+  "examples": [
+    {
+      "work": "Kodi",
+      "kind": "software",
+      "year": null,
+      "how": "Shows a media library in large lists made for a remote."
+    },
+    {
+      "work": "Steam Big Picture",
+      "kind": "software",
+      "year": null,
+      "how": "Turns the desktop store and library into large tiles for a gamepad."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Designing for Xbox and TV",
+      "url": "https://learn.microsoft.com/en-us/windows/apps/design/devices/designing-for-tv",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "10-foot user interface",
+      "url": "https://en.wikipedia.org/wiki/10-foot_user_interface",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

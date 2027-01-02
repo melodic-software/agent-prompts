@@ -1,0 +1,44 @@
+{
+  "term": "Push system",
+  "aka": ["push scheduling"],
+  "meaning": "Work is sent on to the next person according to a schedule or forecast, whether or not they have room, so piles grow in front of whoever is slowest.",
+  "definition": "Flow control that releases work by schedule or forecast, regardless of downstream capacity.",
+  "phrases": [
+    "new jobs keep landing on my desk although I am still busy",
+    "factory makes goods from a forecast and the warehouse fills up",
+    "why unfinished work piles up in front of one person",
+    "head office sends us goods every monday that we cannot sell",
+    "lucy at the chocolate factory belt, stuffing candies into her mouth",
+    "papers get dropped in my tray all day, no matter how full it is",
+    "work assigned regardless of capacity",
+    "grandma keeps filling my plate though i am still chewing"
+  ],
+  "examples": [
+    {
+      "work": "The Goal",
+      "kind": "book",
+      "year": 1984,
+      "how": "A factory novel where unfinished parts pile up before the slowest machines."
+    },
+    {
+      "work": "I Love Lucy",
+      "kind": "series",
+      "year": 1951,
+      "how": "Lucy and Ethel cannot keep up with chocolates on a conveyor belt."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Push–pull strategy",
+      "url": "https://en.wikipedia.org/wiki/Push%E2%80%93pull_strategy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Official Guide to the Kanban Method",
+      "url": "https://kanban.university/kanban-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

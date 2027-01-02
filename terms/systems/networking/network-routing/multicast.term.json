@@ -1,0 +1,44 @@
+{
+  "term": "Multicast",
+  "aka": ["IP multicast"],
+  "meaning": "A sender transmits something once, and the network itself copies it along the way to everyone who signed up for it, but not to anyone else.",
+  "definition": "One-to-many delivery to a subscribed group, with the network replicating packets only where paths diverge.",
+  "phrases": [
+    "send one video stream to hundreds of TVs without sending it hundreds of times",
+    "only devices that joined the group should receive the data",
+    "game finds other players on my home network by itself",
+    "wifi collapses as soon as two tv boxes watch live channels from the provider",
+    "at&t u-verse sends one live channel down the street once for many tv boxes",
+    "switch menu has something called igmp snooping, what kind of traffic is that for",
+    "one to many, joined receivers only",
+    "school announcement only heard in classrooms that switched their speaker on"
+  ],
+  "examples": [
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "Worlds opened to the local network are announced to nearby players this way."
+    },
+    {
+      "work": "RFC 1112",
+      "kind": "standard",
+      "year": 1989,
+      "how": "Defines group delivery for the Internet Protocol."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 3550: RTP, A Transport Protocol for Real-Time Applications",
+      "url": "https://www.rfc-editor.org/rfc/rfc3550",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IP multicast",
+      "url": "https://en.wikipedia.org/wiki/IP_multicast",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

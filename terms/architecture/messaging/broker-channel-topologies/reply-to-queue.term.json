@@ -1,0 +1,44 @@
+{
+  "term": "Reply-to queue",
+  "aka": ["return address", "reply-to channel", "reply queue"],
+  "meaning": "The place a sender names in its message where the answer should be put, like the sender's details on an envelope, so that the receiver knows where to respond.",
+  "definition": "Queue for replies, whose address the requester puts in the request message.",
+  "phrases": [
+    "how does the other program know where to send its answer",
+    "several programs ask the same worker, each wants its own answer",
+    "RabbitMQ worker finished the job, where does the result go",
+    "worker has the result ready but no idea which of the callers wanted it",
+    "email has a field for a different address to answer to, same between programs",
+    "i see a header with a name like amq.gen-xyz, what does the receiver do with it",
+    "callback destination inside request message",
+    "stamped envelope with my own name tucked into the letter so they can write back"
+  ],
+  "examples": [
+    {
+      "work": "Enterprise Integration Patterns",
+      "kind": "book",
+      "year": 2003,
+      "how": "Describes the idea as the Return Address pattern."
+    },
+    {
+      "work": "RabbitMQ",
+      "kind": "software",
+      "year": null,
+      "how": "Messages have a reply-to property, used in its remote procedure call tutorial."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Event-driven architecture style - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Return Address - Enterprise Integration Patterns",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/ReturnAddress.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

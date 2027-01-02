@@ -44,6 +44,7 @@ const BAR_PARTS: ForEachPart<readonly BarPart[]> = {
   stage: notInBar,
   assignment: notInBar,
   document: notInBar,
+  term: notInBar,
   permission: (part) => {
     const words = describePart(part);
     return part.mode === "end-to-end"

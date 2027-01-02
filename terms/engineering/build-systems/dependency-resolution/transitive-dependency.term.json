@@ -1,0 +1,50 @@
+{
+  "term": "Transitive dependency",
+  "aka": ["indirect dependency"],
+  "meaning": "A package that you never asked for, but that is installed because something you did ask for needs it.",
+  "definition": "Dependency required only because another dependency requires it, directly or further down.",
+  "phrases": [
+    "installed one package and got two hundred others",
+    "security warning about a package I never added",
+    "why is this unknown package in my node_modules folder",
+    "license check complains about code that we never chose ourselves",
+    "log4shell hit us through a library inside another library",
+    "pip list shows six more names and i only installed flask",
+    "dependency of my dependency",
+    "i invited one package and it brought all its cousins along"
+  ],
+  "examples": [
+    {
+      "work": "Apache Maven",
+      "kind": "software",
+      "year": null,
+      "how": "Adds the dependencies of your dependencies automatically."
+    },
+    {
+      "work": "Log4j",
+      "kind": "software",
+      "year": null,
+      "how": "Many projects contained it only through other packages."
+    },
+    {
+      "work": "npm",
+      "kind": "software",
+      "year": null,
+      "how": "Installs the dependencies of every package along with it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Maven: Introduction to the Dependency Mechanism",
+      "url": "https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transitive dependency",
+      "url": "https://en.wikipedia.org/wiki/Transitive_dependency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

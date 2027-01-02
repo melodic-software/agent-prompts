@@ -1,0 +1,38 @@
+{
+  "term": "Serif typeface",
+  "aka": ["serif", "serif font"],
+  "meaning": "Letters with small feet or finishing strokes at the ends of their lines, like those in many printed novels and newspapers.",
+  "definition": "Typeface with serifs, small finishing strokes at the ends of main strokes.",
+  "phrases": [
+    "letters with little feet at the ends",
+    "I want my page to look like a classic printed book",
+    "what is the lettering style in most novels called",
+    "letter to the court should look serious and traditional, with those small hooks on the letters",
+    "times new roman has little ticks at the tips and arial doesn't, what's that",
+    "the capital i has a small bar on top and one at the bottom",
+    "letters with tiny hooks",
+    "letters that wear shoes and sometimes a little hat"
+  ],
+  "examples": [
+    {
+      "work": "The New York Times",
+      "kind": "website",
+      "year": null,
+      "how": "Headlines and articles use letters with finishing strokes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Fonts Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Serif",
+      "url": "https://en.wikipedia.org/wiki/Serif",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

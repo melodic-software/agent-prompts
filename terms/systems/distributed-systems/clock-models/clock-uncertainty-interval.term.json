@@ -1,0 +1,44 @@
+{
+  "term": "Clock uncertainty interval",
+  "aka": ["Uncertainty interval"],
+  "meaning": "Instead of one exact time, a machine gives an earliest and a latest possible time, and software treats anything in between as \"order unknown\".",
+  "definition": "Bounded range of earliest and latest times guaranteed to contain true time at a clock reading.",
+  "phrases": [
+    "time service that returns earliest and latest instead of one time",
+    "database waits a few milliseconds to be sure a timestamp has passed",
+    "how sure can a server be about what time it is",
+    "two orders are three milliseconds apart and i do not know how exact the times are",
+    "google spanner asks for the time and gets a range back",
+    "it says somewhere between 12:00:01.002 and 12:00:01.009",
+    "time range earliest latest error",
+    "the coroner says he died between nine and ten, can a computer tell time like that"
+  ],
+  "examples": [
+    {
+      "work": "Spanner: Google's Globally-Distributed Database",
+      "kind": "paper",
+      "year": 2012,
+      "how": "TrueTime returns an interval instead of a single time."
+    },
+    {
+      "work": "CockroachDB",
+      "kind": "software",
+      "year": null,
+      "how": "Retries reads that meet values inside their uncertainty interval."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Logical Physical Clocks and Consistent Snapshots in Globally Distributed Databases",
+      "url": "https://cse.buffalo.edu/tech-reports/2014-04.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

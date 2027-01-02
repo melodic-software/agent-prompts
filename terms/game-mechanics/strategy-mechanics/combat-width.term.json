@@ -1,0 +1,57 @@
+{
+  "term": "Combat width",
+  "aka": ["frontage", "combat frontage"],
+  "meaning": "Only a limited number of soldiers fit side by side and fight at once; the rest of your huge army waits behind them.",
+  "definition": "Terrain-dependent limit on how many troops can fight at once in a battle.",
+  "phrases": [
+    "why does my bigger army not win against a smaller one",
+    "stop players from winning by piling all troops into one army",
+    "Hearts of Iron IV how many divisions can fight in one province",
+    "i sent a hundred thousand men into one province and half of them did nothing",
+    "the narrow pass in 300, where a million persians can't all get at the spartans",
+    "only ten little soldiers per side light up, the others are grey in the reserve",
+    "limit troops fighting at once",
+    "twenty cashiers don't help with only five tills, my soldiers have that problem too"
+  ],
+  "examples": [
+    {
+      "work": "Victoria 3",
+      "kind": "game",
+      "year": 2022,
+      "how": "The place of a battle limits how many battalions take part."
+    },
+    {
+      "work": "Crusader Kings III",
+      "kind": "game",
+      "year": 2020,
+      "how": "Terrain affects how many soldiers can fight at once."
+    },
+    {
+      "work": "Hearts of Iron IV",
+      "kind": "game",
+      "year": 2016,
+      "how": "Divisions that do not fit wait in reserve."
+    },
+    {
+      "work": "Europa Universalis IV",
+      "kind": "game",
+      "year": 2013,
+      "how": "Regiments fight in rows of limited length."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Land battle - Hearts of Iron 4 Wiki",
+      "url": "https://hoi4.paradoxwikis.com/Land_battle",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Warfare, Crusader Kings III Wiki",
+      "url": "https://ck3.paradoxwikis.com/Warfare",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,44 @@
+{
+  "term": "L1 cache",
+  "aka": ["level 1 cache"],
+  "meaning": "The smallest and quickest store of data inside each processor core, the first place it looks; it holds only some tens of kilobytes but answers almost at once.",
+  "definition": "Smallest, fastest CPU cache level, private to a core and usually split into instructions and data.",
+  "phrases": [
+    "the first place a processor core looks for data",
+    "keep my loop's data small enough for the chip's quickest storage",
+    "tiny kilobyte figure listed first in a processor's specifications",
+    "my 60 kilobyte lookup table no longer fits the store closest to the core",
+    "the line in cpu-z that says 32 kbytes for data and another for instructions",
+    "there's a 32 kb thing in every core, split into instructions and data",
+    "smallest fastest memory inside each core",
+    "the pencil behind the carpenter's ear, not the toolbox, but in a processor"
+  ],
+  "examples": [
+    {
+      "work": "CPU-Z",
+      "kind": "software",
+      "year": null,
+      "how": "Lists the sizes of the processor's caches by level."
+    },
+    {
+      "work": "Windows Task Manager",
+      "kind": "software",
+      "year": null,
+      "how": "The Performance tab lists its total size for the processor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cache hierarchy - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cache_hierarchy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nintendo 64 Architecture",
+      "url": "https://www.copetti.org/writings/consoles/nintendo-64/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

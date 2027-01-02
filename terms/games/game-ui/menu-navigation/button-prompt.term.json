@@ -1,0 +1,56 @@
+{
+  "term": "Button prompt",
+  "aka": [],
+  "meaning": "A small picture on screen shows which key or gamepad control to press right now, such as a green A beside a door.",
+  "definition": "On-screen cue showing which button, key or gesture performs an action on the current input device.",
+  "phrases": [
+    "the little picture of the X that tells me what to press",
+    "show PlayStation symbols when I plug in a PlayStation gamepad",
+    "the game says press E but I am holding a gamepad",
+    "new players stand in front of the ladder and don't know what to press",
+    "press f to pay respects in call of duty",
+    "a yellow y floats over the horse when i get close",
+    "icon shows which key to press",
+    "grandma asks what the little blue x beside the door wants from her"
+  ],
+  "examples": [
+    {
+      "work": "Hades",
+      "kind": "game",
+      "year": 2018,
+      "how": "An icon shows which button picks up a reward."
+    },
+    {
+      "work": "God of War",
+      "kind": "game",
+      "year": 2018,
+      "how": "Icons above weakened enemies show which button starts a finishing move."
+    },
+    {
+      "work": "Shenmue",
+      "kind": "game",
+      "year": 1999,
+      "how": "Button icons flash up during action scenes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Getting Started for Developers, Steam Input",
+      "url": "https://partner.steamgames.com/doc/features/steam_controller/getting_started_for_devs",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Xbox Accessibility Guideline 106: Screen narration",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/106",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/blog/video-game-ui-ux-basics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

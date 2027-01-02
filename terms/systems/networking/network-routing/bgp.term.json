@@ -1,0 +1,44 @@
+{
+  "term": "BGP",
+  "aka": ["Border Gateway Protocol"],
+  "meaning": "How internet providers and other big networks tell each other which addresses they can reach, so that traffic finds its way across the world.",
+  "definition": "Inter-domain path-vector routing protocol through which autonomous systems exchange reachability information about IP prefixes.",
+  "phrases": [
+    "how do internet providers know where to send traffic for other networks",
+    "a provider announced wrong addresses and half the web vanished",
+    "let our company network tell two providers which addresses are ours",
+    "somebody in another country claimed our addresses and our traffic went there",
+    "why facebook, whatsapp and instagram all vanished from the net in october 2021",
+    "the path to google is a chain of numbers such as as3320 and as15169",
+    "providers exchange reachable address blocks",
+    "how do post offices of different countries know who delivers to which town"
+  ],
+  "examples": [
+    {
+      "work": "2021 Facebook outage",
+      "kind": "event",
+      "year": 2021,
+      "how": "Withdrawn route announcements made the company's services unreachable."
+    },
+    {
+      "work": "A Border Gateway Protocol 4 (RFC 4271)",
+      "kind": "standard",
+      "year": 2006,
+      "how": "Specifies the version used on the internet."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 4271: A Border Gateway Protocol 4 (BGP-4)",
+      "url": "https://www.rfc-editor.org/rfc/rfc4271",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Border Gateway Protocol",
+      "url": "https://en.wikipedia.org/wiki/Border_Gateway_Protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

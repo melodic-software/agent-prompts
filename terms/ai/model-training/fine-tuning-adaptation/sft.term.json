@@ -1,0 +1,50 @@
+{
+  "term": "SFT",
+  "aka": ["supervised fine-tuning"],
+  "meaning": "You teach an already trained text model to answer properly by showing it many example questions together with the ideal answers, which it learns to copy.",
+  "definition": "Fine-tuning a pretrained model on labeled input-output demonstrations.",
+  "phrases": [
+    "my model only continues my text instead of answering the question",
+    "teach a language model my answer style from example conversations",
+    "how does a raw text predictor become a helpful chatbot",
+    "i wrote 2,000 perfect support replies, the model should write like them",
+    "stanford's alpaca learned from 52,000 instructions with replies, what is that step called",
+    "i give it a file with prompt and completion columns and it imitates them",
+    "train model on demonstration replies",
+    "first graders trace the teacher's handwriting, the chatbot version of that"
+  ],
+  "examples": [
+    {
+      "work": "Training Language Models to Follow Instructions with Human Feedback",
+      "kind": "paper",
+      "year": 2022,
+      "how": "The first training stage uses answers that people wrote."
+    },
+    {
+      "work": "Hugging Face TRL",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a ready-made trainer for this stage."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SFT Trainer, Hugging Face TRL",
+      "url": "https://huggingface.co/docs/trl/sft_trainer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+      "url": "https://arxiv.org/html/2401.05566",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Imitation learning",
+      "url": "https://en.wikipedia.org/wiki/Imitation_learning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

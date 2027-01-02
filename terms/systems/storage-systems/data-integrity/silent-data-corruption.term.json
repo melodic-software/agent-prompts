@@ -1,0 +1,44 @@
+{
+  "term": "Silent data corruption",
+  "aka": ["SDC", "silent corruption"],
+  "meaning": "Saved or calculated data turns out wrong, yet no error ever appeared: the machine reported success and handed over the bad result as if it were fine.",
+  "definition": "Data corruption that neither hardware nor software detects or reports.",
+  "phrases": [
+    "old photos are damaged but the disk never reported any error",
+    "how to notice wrong data when hardware says everything is fine",
+    "our backups contained bad files for months and nobody knew",
+    "one server gives slightly wrong sums and no alarm ever goes off",
+    "faulty processor cores Google and Facebook wrote about that miscalculate without crashing",
+    "song from ten years ago crackles in the middle, disk test says all good",
+    "wrong data without any warning",
+    "accountant: figures changed by themselves in the computer and nobody got a message"
+  ],
+  "examples": [
+    {
+      "work": "Silent Data Corruptions at Scale",
+      "kind": "paper",
+      "year": 2021,
+      "how": "Describes faulty processors giving wrong results across a large server fleet."
+    },
+    {
+      "work": "An Analysis of Data Corruption in the Storage Stack",
+      "kind": "paper",
+      "year": 2008,
+      "how": "Studies checksum mismatches on a large number of production disks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Silent Data Corruptions at Scale",
+      "url": "https://arxiv.org/abs/2102.11245",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data corruption",
+      "url": "https://en.wikipedia.org/wiki/Data_corruption",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

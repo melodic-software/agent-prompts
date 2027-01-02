@@ -1,0 +1,44 @@
+{
+  "term": "Unclean shutdown",
+  "aka": ["dirty shutdown"],
+  "meaning": "The machine went off through a crash, power cut or held power button, before it could finish saving and close its disks properly.",
+  "definition": "Stop without normal shutdown steps, possibly losing cached data and leaving on-disk structures inconsistent.",
+  "phrases": [
+    "computer checks its disks after the power went out",
+    "what happens if I pull the plug while it runs",
+    "server started a long disk check after a crash",
+    "cat stepped on the power strip, could my files be hurt now",
+    "message that Windows was not closed successfully, start normally or in safe mode",
+    "screen went black in the middle of work, next start takes ages",
+    "pc turned off without closing down",
+    "mum pulled the plug while the computer was still thinking"
+  ],
+  "examples": [
+    {
+      "work": "Linux software RAID",
+      "kind": "software",
+      "year": null,
+      "how": "Resynchronizes an array that was not stopped properly."
+    },
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Records in its event log that the previous shutdown was unexpected."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Linux kernel documentation: Partial Parity Log",
+      "url": "https://docs.kernel.org/driver-api/md/raid5-ppl.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "md(4) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man4/md.4.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

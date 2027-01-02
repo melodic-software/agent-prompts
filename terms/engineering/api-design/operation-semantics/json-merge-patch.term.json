@@ -1,0 +1,44 @@
+{
+  "term": "JSON Merge Patch",
+  "aka": ["RFC 7396"],
+  "meaning": "To change a record, you send a small fragment shaped like the record itself: what is in it overwrites, null deletes, and what is missing stays as it is.",
+  "definition": "Partial update format: JSON document mirroring the target, with changed members only and null meaning removal.",
+  "phrases": [
+    "send only the changed parts of a record, where null means remove",
+    "want the simplest way to update two settings without sending all of them",
+    "why does my update replace the whole list instead of adding one item",
+    "delete one setting by sending it as null and leave the rest alone",
+    "kubectl patch with type merge threw away my other containers",
+    "i send a tiny copy with only the new phone number and it gets blended in",
+    "partial object update, null removes",
+    "sticky note over a form: only what is on the note replaces what is under it"
+  ],
+  "examples": [
+    {
+      "work": "RFC 7396: JSON Merge Patch",
+      "kind": "standard",
+      "year": 2014,
+      "how": "Defines the format and its merge rules."
+    },
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Accepts merge patches as one way to update objects."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 7396: JSON Merge Patch",
+      "url": "https://www.rfc-editor.org/rfc/rfc7396.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microsoft: Web API design best practices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

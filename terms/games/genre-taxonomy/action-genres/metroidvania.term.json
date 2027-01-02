@@ -1,0 +1,62 @@
+{
+  "term": "Metroidvania",
+  "aka": ["search action"],
+  "meaning": "One big connected map with places you cannot reach at first; later you learn a double jump or similar and go back to get through.",
+  "definition": "Action-adventure on an interconnected map, with nonlinear exploration and ability-gated progression.",
+  "phrases": [
+    "game where I return to old areas with new abilities",
+    "I want one connected world that opens up bit by bit",
+    "side-scrolling game with a big map and ledges out of reach",
+    "i love finding a sealed door early and opening it hours later with a new power",
+    "hollow knight, where a dash or wall climb suddenly opens half the bug kingdom",
+    "i keep seeing a high ledge on my map that i can't jump to yet",
+    "explore backtrack unlock moves connected map",
+    "like a castle where every key i win lets me into rooms i already walked past"
+  ],
+  "examples": [
+    {
+      "work": "Hollow Knight: Silksong",
+      "kind": "game",
+      "year": 2025,
+      "how": "Hornet gains movement abilities that open more of a vast kingdom."
+    },
+    {
+      "work": "Hollow Knight",
+      "kind": "game",
+      "year": 2017,
+      "how": "A small knight explores connected caverns and gains new movement abilities."
+    },
+    {
+      "work": "Castlevania: Symphony of the Night",
+      "kind": "game",
+      "year": 1997,
+      "how": "New forms and relics open further parts of Dracula's castle."
+    },
+    {
+      "work": "Metroid",
+      "kind": "game",
+      "year": 1986,
+      "how": "Found equipment lets Samus reach new parts of the planet."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Metroidvania",
+      "url": "https://en.wikipedia.org/wiki/Metroidvania",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.wikipedia.com/wiki/Card_game_video_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/quest-design-in-linear-media",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

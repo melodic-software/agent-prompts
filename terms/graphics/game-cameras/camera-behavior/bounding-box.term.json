@@ -1,0 +1,38 @@
+{
+  "term": "Bounding box",
+  "aka": ["bounds", "bounding rectangle"],
+  "meaning": "The smallest plain rectangle or block that fits around an object, used as a simple stand-in for its size, position or touch area.",
+  "definition": "Smallest rectangle, or box in 3D, usually axis-aligned, that encloses an object or point set.",
+  "phrases": [
+    "the frame that appears around a shape when I select it",
+    "get a rough width and height of an irregular object",
+    "check quickly whether two odd-shaped sprites could touch",
+    "need the space my crooked logo takes up so i can center it on the page",
+    "the square my phone camera puts around faces",
+    "i measure my drawing from its farthest left, right, top and bottom spots",
+    "tightest straight frame around sprite",
+    "parcel packer, which carton just fits around this odd lamp"
+  ],
+  "examples": [
+    {
+      "work": "Figma",
+      "kind": "software",
+      "year": null,
+      "how": "A selected object shows a rectangular frame with resize handles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Minimum_bounding_rectangle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

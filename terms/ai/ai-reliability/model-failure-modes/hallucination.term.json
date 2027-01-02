@@ -1,0 +1,50 @@
+{
+  "term": "Hallucination",
+  "aka": ["confabulation"],
+  "meaning": "The AI states something false or invented as if it were a fact, such as a book that does not exist.",
+  "definition": "Plausible model output that is false, fabricated or unsupported by its sources.",
+  "phrases": [
+    "chatbot made up a book that doesn't exist",
+    "stop the AI from inventing facts and sources",
+    "lawyer got in trouble because the AI invented court cases",
+    "it gave me a web link and a quote and neither of them is real",
+    "google bard claiming the webb telescope took the first picture of a distant planet",
+    "it sounded so real, but when i looked it up nothing like that exists",
+    "ai makes stuff up",
+    "my robot tells fairy tales and swears they're true"
+  ],
+  "examples": [
+    {
+      "work": "Mata v. Avianca",
+      "kind": "event",
+      "year": 2023,
+      "how": "Lawyers were fined after filing court decisions that ChatGPT had invented."
+    },
+    {
+      "work": "ChatGPT",
+      "kind": "software",
+      "year": null,
+      "how": "Warns its users that it can make mistakes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Grounding overview (Google Cloud)",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/grounding/overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hallucination (artificial intelligence)",
+      "url": "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sonarsource.com",
+      "url": "https://www.sonarsource.com/resources/library/can-ai-review-its-own-code-reliably/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Block header",
+  "aka": ["chunk header", "allocation header"],
+  "meaning": "A few extra bytes stored just in front of each piece of memory handed out, noting its size and whether it is in use.",
+  "definition": "Allocator metadata stored immediately before a block, such as size and in-use status.",
+  "phrases": [
+    "how does free know how large the piece of memory is",
+    "tiny memory requests take more space than I asked for",
+    "writing before the start of my array crashed the program at free",
+    "i only store 8 bytes each but the program uses three times as much, why",
+    "valgrind complains i wrote 8 bytes before a block, what lives there",
+    "the bytes just before my pointer hold a number that matches the size",
+    "size info stored before malloc pointer",
+    "like the label on a moving box, how big it is and if it's taken"
+  ],
+  "examples": [
+    {
+      "work": "GNU C Library",
+      "kind": "software",
+      "year": null,
+      "how": "Its malloc stores size and flags in front of each chunk."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MallocInternals (glibc wiki)",
+      "url": "https://sourceware.org/glibc/wiki/MallocInternals",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "package mem (Odin core library)",
+      "url": "https://pkg.odin-lang.org/core/mem/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Container color",
+  "aka": [],
+  "meaning": "The fill behind the contents of a button, card or chip, often a softer version of the main color, with matching text on top.",
+  "definition": "Color role filling a component such as a button or card, behind its text and icons.",
+  "phrases": [
+    "softer fill behind a button's icon and text",
+    "which color do I use to fill a card or chip",
+    "phone app with pale tinted boxes behind the selected menu icon",
+    "full-strength brand blue is too heavy behind a whole card, what do i put there",
+    "gmail's compose button, light blue box with dark writing in it",
+    "the box behind the icon is pale purple and the icon itself dark purple",
+    "soft fill behind chip and icon",
+    "what color is the wrapping of a button, not the thing inside"
+  ],
+  "examples": [
+    {
+      "work": "Material Design",
+      "kind": "website",
+      "year": null,
+      "how": "Its color system defines container roles for filling components."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Material Design 3 in Compose",
+      "url": "https://developer.android.com/develop/ui/compose/designsystems/material3",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color theming - Material Components for Android",
+      "url": "https://github.com/material-components/material-components-android/blob/master/docs/theming/Color.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Graphical perception",
+  "aka": [],
+  "meaning": "How well people can read values off a graph by eye, for example that comparing positions on a shared line works better than comparing angles or sizes.",
+  "definition": "Human visual decoding of quantitative information from graphs, and the study of its accuracy.",
+  "phrases": [
+    "why is it harder to compare pie slices than bars",
+    "which kind of graph do people read most accurately",
+    "test where people guess how much smaller one bar is",
+    "which chart should i pick so people guess the numbers with the fewest mistakes",
+    "Cleveland and McGill's ranking from best readable to worst readable charts",
+    "i read the dots on a line right, but the bubbles always wrong",
+    "how accurately eyes read charts",
+    "i'm an eye doctor, how good are people at estimating numbers from pictures"
+  ],
+  "examples": [
+    {
+      "work": "Crowdsourcing Graphical Perception",
+      "kind": "paper",
+      "year": 2010,
+      "how": "Repeats the classic reading experiments with online participants."
+    },
+    {
+      "work": "Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods",
+      "kind": "paper",
+      "year": 1984,
+      "how": "Cleveland and McGill measure how accurately people read basic graph forms."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Animated Transitions in Statistical Data Graphics (Heer and Robertson, 2007)",
+      "url": "https://vis.stanford.edu/files/2007-AnimatedTransitions-InfoVis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Graphical perception",
+      "url": "https://en.wikipedia.org/wiki/Graphical_perception",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

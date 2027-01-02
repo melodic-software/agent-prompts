@@ -1,0 +1,44 @@
+{
+  "term": "Conformal prediction",
+  "aka": ["Conformal inference"],
+  "meaning": "I want to wrap any finished model so that it gives a range or set of answers that contains the truth a promised share of the time, say 90 percent.",
+  "definition": "Distribution-free wrapper giving prediction sets or intervals with guaranteed marginal coverage on exchangeable data.",
+  "phrases": [
+    "turn any model's single guess into a range with a guarantee",
+    "model should answer \"one of these three\" when it is unsure",
+    "honest error margins for a neural network without retraining it",
+    "my house price tool gives one number, customers want from-to with a promise it holds",
+    "washington post election night ranges around the votes still to come, how were they made",
+    "i keep examples aside, see how wrong it was there, and widen every answer by that",
+    "wrap any model, guaranteed range",
+    "my program should say between 12 and 18 and be right nine days of ten"
+  ],
+  "examples": [
+    {
+      "work": "Algorithmic Learning in a Random World",
+      "kind": "book",
+      "year": 2005,
+      "how": "Vovk, Gammerman and Shafer lay out the theory."
+    },
+    {
+      "work": "MAPIE",
+      "kind": "software",
+      "year": null,
+      "how": "This Python library adds conformal intervals and sets to existing models."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification",
+      "url": "https://arxiv.org/abs/2107.07511",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conformal prediction - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Conformal_prediction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

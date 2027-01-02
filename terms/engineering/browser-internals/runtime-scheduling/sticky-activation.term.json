@@ -1,0 +1,31 @@
+{
+  "term": "Sticky activation",
+  "aka": ["Sticky user activation"],
+  "meaning": "The browser remembers that I have clicked or typed on this page at least once, and from then on allows certain things until I leave the page.",
+  "definition": "Persistent user activation state showing the user has interacted with the page at least once.",
+  "phrases": [
+    "warning about unsaved changes only appears after I clicked somewhere first",
+    "check whether the visitor has ever clicked on my page",
+    "video with sound starts by itself only after my first click",
+    "my web page may not buzz the phone until the person touched something once",
+    "browser game keeps its music for the whole visit after i pressed start once",
+    "i tapped ten minutes ago and the page is still allowed to vibrate",
+    "page touched once, permission stays",
+    "disco stamp on your hand: shown once, good all evening, but for a web page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HTML Standard: User interaction",
+      "url": "https://html.spec.whatwg.org/multipage/interaction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sticky activation",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Sticky_activation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

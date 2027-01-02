@@ -1,0 +1,44 @@
+{
+  "term": "Display P3",
+  "aka": [],
+  "meaning": "The richer range of colors on many newer phones and laptops: cinema's red, green and blue, combined with the daylight white and brightness curve of ordinary web colors.",
+  "definition": "Apple RGB color space combining DCI-P3 primaries with D65 white point and sRGB transfer function.",
+  "phrases": [
+    "richer reds on my phone than on my old monitor, which color standard",
+    "I want more vivid colors on my website for people with new phones",
+    "photos from my phone carry a wider color label than normal web pictures",
+    "photo looks richer on my macbook than on the office pc, which apple colors are those",
+    "figma lets me choose between srgb and a richer one for new macs",
+    "orange glows on my new ipad, on the old laptop it is just orange",
+    "apple wide color for screens",
+    "i sell vegetables online, tomatoes look juicier on iphones, which color setting do i save in"
+  ],
+  "examples": [
+    {
+      "work": "iPhone",
+      "kind": "device",
+      "year": null,
+      "how": "Newer models take and show photos in this color space."
+    },
+    {
+      "work": "Safari",
+      "kind": "software",
+      "year": null,
+      "how": "Shows web colors in this space on screens that can display them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DCI-P3",
+      "url": "https://en.wikipedia.org/wiki/Display_P3",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

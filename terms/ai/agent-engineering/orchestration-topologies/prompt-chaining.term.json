@@ -1,0 +1,44 @@
+{
+  "term": "Prompt chaining",
+  "aka": ["Prompt chain"],
+  "meaning": "One big request to an AI is split into fixed small requests in a row, and each answer is fed into the next one.",
+  "definition": "Workflow that decomposes a task into sequential model calls, each processing the previous output.",
+  "phrases": [
+    "my AI does badly when I ask for everything in one go",
+    "feed the answer of one AI request into the next, in fixed order",
+    "outline first, then draft, then translation, each as its own AI request",
+    "asking for research, text and headline together gives mush, can i go piece by piece",
+    "ikea manual, step 1 builds the part for step 2, but with ai requests",
+    "i copy the first answer into the second question, then on into the third",
+    "one answer feeds the next question",
+    "bucket brigade at a fire, each ai question hands on its bucket"
+  ],
+  "examples": [
+    {
+      "work": "LangChain",
+      "kind": "software",
+      "year": null,
+      "how": "Developers connect prompts and models so that outputs flow into the next step."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Building effective agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Workflows and agents (LangGraph documentation)",
+      "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cognitive Architectures for Language Agents",
+      "url": "https://arxiv.org/html/2309.02427",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Pull request description",
+  "aka": ["PR description", "CL description", "Change description"],
+  "meaning": "The text at the top of a proposed code change that tells colleagues what is different, why it was done and how it was tested.",
+  "definition": "Written record accompanying a pull request, stating what changes and why.",
+  "phrases": [
+    "what should I write when I send my code to colleagues for checking",
+    "colleagues do not understand why I changed this code",
+    "empty text box when I open a change on GitHub",
+    "everyone asks me the same questions about my change, where do i explain it once",
+    "the big text field under the title on github when i offer my change",
+    "i write what i did, why, and how i tried it, before anybody looks",
+    "explain code change to colleagues",
+    "cover letter for a job application, but for a piece of code i send in"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Each pull request opens with a text from its author."
+    },
+    {
+      "work": "Google Engineering Practices Documentation",
+      "kind": "website",
+      "year": null,
+      "how": "Has a page on writing good descriptions, with good and bad examples."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Writing good CL descriptions, Google Engineering Practices",
+      "url": "https://google.github.io/eng-practices/review/developer/cl-descriptions.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "chromium.googlesource.com",
+      "url": "https://chromium.googlesource.com/chromium/src/+show/dde7637fb2fe94de4c02dbe684070a83463e0708/docs/cl_tips.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Writing a golden file test for package:flutter",
+      "url": "https://github.com/flutter/flutter/blob/master/docs/contributing/testing/Writing-a-golden-file-test-for-package-flutter.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

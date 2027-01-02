@@ -1,0 +1,38 @@
+{
+  "term": "Perceptual rendering intent",
+  "aka": ["Perceptual intent"],
+  "meaning": "When a photo has colors the printer cannot make, squeeze all colors together gently, so the picture looks natural and neighboring shades stay distinct, even if every color shifts.",
+  "definition": "Rendering intent that compresses the source gamut into the destination, preserving color relationships over exact values.",
+  "phrases": [
+    "my bright blue sky prints as one flat patch without detail",
+    "shrink all photo colors smoothly so they fit what the printer can do",
+    "which option in the print dialog is best for very colorful photos",
+    "flower photo, all the reds melt into one on paper, please keep the petals apart",
+    "lightroom print panel has two choices, which one keeps the shades of a loud sunset",
+    "everything on the print is a bit calmer, but no part looks wrong",
+    "scale all colors down for print",
+    "song too high for the choir, so transpose all of it, but for photo printing"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Offered as a choice when converting or printing an image."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rendering intent (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Perceptual_intent",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

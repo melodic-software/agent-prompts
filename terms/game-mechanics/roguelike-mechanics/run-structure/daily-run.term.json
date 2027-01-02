@@ -1,0 +1,51 @@
+{
+  "term": "Daily run",
+  "aka": ["daily challenge", "daily climb", "daily seeded run"],
+  "meaning": "Once every 24 hours, all players get the same randomly made dungeon and compare their scores on one ranking.",
+  "definition": "Seeded run shared by all players on one date, usually with a leaderboard and a single attempt.",
+  "phrases": [
+    "everybody plays the same random dungeon today and compares scores",
+    "fresh shared challenge each morning with a ranking",
+    "Spelunky mode with one try per day at the same caves",
+    "my brother and i want to compete on exactly the same caves, new ones tomorrow",
+    "slay the spire climb that changes every day and has three odd rules",
+    "it says today's dungeon, one hour left, and i am number 412",
+    "same seed worldwide new every midnight",
+    "everybody in town has the same crossword in the morning paper, make that with monsters"
+  ],
+  "examples": [
+    {
+      "work": "Spelunky 2",
+      "kind": "game",
+      "year": 2020,
+      "how": "A daily challenge gives everyone the same caves and one attempt."
+    },
+    {
+      "work": "Slay the Spire",
+      "kind": "game",
+      "year": 2017,
+      "how": "The Daily Climb has shared modifiers and a leaderboard."
+    },
+    {
+      "work": "Crypt of the NecroDancer",
+      "kind": "game",
+      "year": 2014,
+      "how": "A daily challenge offers the same dungeon to all players."
+    }
+  ],
+  "sources": [
+    {
+      "title": "wikipedia.org",
+      "url": "https://Www.Wikipedia.org/wiki/Roguelike",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.com",
+      "url": "https://en.wikipedia.com/wiki/Roguelike",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

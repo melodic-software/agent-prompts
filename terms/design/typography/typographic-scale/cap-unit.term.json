@@ -1,0 +1,31 @@
+{
+  "term": "Cap unit",
+  "aka": ["cap"],
+  "meaning": "In web page code, I want an icon to be exactly as tall as the big letters beside it, whatever font is used.",
+  "definition": "CSS font-relative length equal to the font's cap height.",
+  "phrases": [
+    "size an icon in CSS to match the height of letter H",
+    "icon next to text should grow with the big letters",
+    "styling a button so its symbol matches the capitals in the label",
+    "i change the font and the little symbol beside my headline is suddenly too tall",
+    "tick mark in a web shop that always reaches as high as the B in buy",
+    "i write 1em in my stylesheet and the icon still towers over the big letters",
+    "css length equal big letter height",
+    "no fixed measure in css please, i want to say as tall as that H there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Values and Units Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-values-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "length - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/length",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

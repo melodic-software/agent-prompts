@@ -1,0 +1,44 @@
+{
+  "term": "Monte Carlo noise",
+  "aka": ["Render noise"],
+  "meaning": "Grainy speckles all over a computer-made picture, strongest in dim corners, because each dot was averaged from too few randomly chosen light rays.",
+  "definition": "Random pixel-to-pixel error from estimating light with too few random samples.",
+  "phrases": [
+    "my 3D picture is full of grain in the dark corners",
+    "get rid of speckles without waiting hours for the image to finish",
+    "grain that fades the longer the 3D preview is left standing still",
+    "my final image looks like sand was thrown on it, worst under the table",
+    "blender preview looks like snow on an old tv",
+    "tiny light and dark dots all over, different ones in every frame of my animation",
+    "speckled picture too few rays",
+    "looks like i shot it at far too high iso, but there is no camera"
+  ],
+  "examples": [
+    {
+      "work": "Quake II RTX",
+      "kind": "game",
+      "year": 2019,
+      "how": "Few light paths per pixel leave grain that a denoiser must remove."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its Cycles previews start grainy and clear up over time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reducing Noise (Blender Manual)",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/optimizations/reducing_noise.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Texture Sampling and Antialiasing, Physically Based Rendering",
+      "url": "https://www.pbr-book.org/4ed/Textures_and_Materials/Texture_Sampling_and_Antialiasing",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Floating-point determinism",
+  "aka": ["Floating-point reproducibility"],
+  "meaning": "The same calculation with decimal numbers gives exactly the same result, down to the last digit, on every computer and every run.",
+  "definition": "Property that floating-point computations yield bit-identical results across runs, processors, compilers and thread counts.",
+  "phrases": [
+    "same math gives slightly different decimals on another computer",
+    "make decimal calculations come out bit for bit identical on every machine",
+    "multiplayer simulation slowly drifts apart between two players' computers",
+    "my replay file goes wrong on the amd machine but works on intel",
+    "box2d says it now gives equal results on every platform, what is that feature",
+    "windows build prints 0.30000001, the linux build 0.30000004, same code",
+    "cross platform bit exact decimals",
+    "two offices add up the same list and the last digit differs by machine"
+  ],
+  "examples": [
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "Its language rules define strict floating-point results that match across machines."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Floating-Point Determinism - Random ASCII",
+      "url": "https://randomascii.wordpress.com/2013/07/16/floating-point-determinism/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Floating Point Determinism",
+      "url": "https://gafferongames.com/post/floating_point_determinism/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

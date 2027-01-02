@@ -1,0 +1,38 @@
+{
+  "term": "Glossy reflection",
+  "aka": ["Blurry reflection"],
+  "meaning": "A slightly rough surface, such as brushed metal or a polished floor, mirrors its surroundings softly smeared instead of crisp.",
+  "definition": "Reflection blurred by surface roughness, which spreads reflected rays over a narrow lobe.",
+  "phrases": [
+    "floor mirrors the lamps but everything in it looks smeared",
+    "make metal look brushed instead of like a perfect mirror",
+    "polished office floor showing soft streaks of the windows",
+    "my parquet is either a mirror or totally dull, i want something in between",
+    "neon signs smeared long on the wet street in blade runner",
+    "in the fridge door i can see myself, but only as a blurry shape",
+    "blurry mirror image brushed steel",
+    "freshly waxed linoleum, you see the lamp in it but with no sharp edge"
+  ],
+  "examples": [
+    {
+      "work": "Distributed Ray Tracing",
+      "kind": "paper",
+      "year": 1984,
+      "how": "Shows how spreading reflected rays produces blurred reflections."
+    }
+  ],
+  "sources": [
+    {
+      "title": "light field probes final",
+      "url": "https://research.nvidia.com/sites/default/files/pubs/2017-02_Real-Time-Global-Illumination/light-field-probes-final.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reflection (computer graphics)",
+      "url": "https://en.wikipedia.org/wiki/Reflection_(computer_graphics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

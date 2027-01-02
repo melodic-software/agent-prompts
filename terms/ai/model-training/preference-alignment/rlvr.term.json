@@ -1,0 +1,44 @@
+{
+  "term": "RLVR",
+  "aka": ["reinforcement learning with verifiable rewards"],
+  "meaning": "An AI practices math or programming tasks and gets points only if a program confirms that the answer is right, with no human opinion involved.",
+  "definition": "Reinforcement learning whose reward comes from programmatic checks, such as unit tests or exact answers.",
+  "phrases": [
+    "teach an AI math by automatically checking its final answers",
+    "AI writes code and is rewarded only when the tests pass",
+    "how did DeepSeek-R1 learn to solve hard problems by practicing",
+    "no budget for raters, but i have 50,000 sums with solutions to practice on",
+    "the last training step of allen ai's tulu 3, the one for math",
+    "model tries the sum, a script says true or false, and the model adjusts itself",
+    "reinforcement learning checkable math code",
+    "robot practices alone with a puzzle book that has the solutions at the back"
+  ],
+  "examples": [
+    {
+      "work": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+      "kind": "paper",
+      "year": 2025,
+      "how": "Rewards correct math and code results with rule-based checks."
+    },
+    {
+      "work": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Uses the method under this name in an open training recipe."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?",
+      "url": "https://arxiv.org/abs/2504.13837",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reinforcement learning",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

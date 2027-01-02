@@ -1,0 +1,50 @@
+{
+  "term": "Warning suppression",
+  "aka": ["Alert suppression"],
+  "meaning": "Deliberately telling an automatic code checker to keep quiet about one particular complaint, often with a comment that gives the reason.",
+  "definition": "Annotation or configuration entry that hides selected findings of a compiler or static analysis tool.",
+  "phrases": [
+    "checker is wrong about this line, how do I silence it",
+    "want to allow one exception to a rule and note the reason",
+    "code full of comments that switch off a checker's rules",
+    "tool thinks my dummy test password is a real leak, i want it to shut up here only",
+    "java's at-sign thing with unchecked in quotes above a method",
+    "saw noqa at the end of a python line, what does it do",
+    "comment to skip one rule",
+    "tape over the smoke detector while i cook, with a note why, but for a code checker"
+  ],
+  "examples": [
+    {
+      "work": "ESLint",
+      "kind": "software",
+      "year": null,
+      "how": "Special comments switch off chosen rules for a line or file."
+    },
+    {
+      "work": "Java",
+      "kind": "software",
+      "year": null,
+      "how": "The SuppressWarnings annotation hides chosen compiler warnings."
+    },
+    {
+      "work": "PMD",
+      "kind": "software",
+      "year": null,
+      "how": "Annotations or comments can hide its violations at one place."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Checker Framework Manual",
+      "url": "https://checkerframework.org/manual/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sources.debian.org",
+      "url": "https://sources.debian.org/src/checker-framework-java/3.2.0%2Bds-3/docs/manual/warnings.tex",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

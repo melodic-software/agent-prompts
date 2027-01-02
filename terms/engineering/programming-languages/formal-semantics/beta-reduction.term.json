@@ -1,0 +1,44 @@
+{
+  "term": "Beta reduction",
+  "aka": ["β-reduction"],
+  "meaning": "The basic step of calculating by hand with functions: remove the wrapper and put the given input everywhere the placeholder stood inside.",
+  "definition": "Lambda calculus rule that applies an abstraction by substituting the argument for its bound variable.",
+  "phrases": [
+    "replace the parameter with the argument in the function body",
+    "work out a lambda expression step by step on paper",
+    "what is the step from (λx. x x) y to y y called",
+    "stuck on homework: apply (λx. x + 1) to 5 and write down the next line",
+    "the alligator eggs puzzle where the hungry alligator eats what stands next to it",
+    "i cross out the lambda and write the 5 wherever the x was",
+    "plug input into lambda body",
+    "strike out the blank in a form letter and put the real name everywhere, but with functions"
+  ],
+  "examples": [
+    {
+      "work": "Types and Programming Languages",
+      "kind": "book",
+      "year": 2002,
+      "how": "Uses it as the evaluation step of the lambda calculus."
+    },
+    {
+      "work": "Lean",
+      "kind": "software",
+      "year": null,
+      "how": "The proof checker reduces function applications when comparing expressions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Beta reduction",
+      "url": "https://en.wikipedia.org/wiki/Beta_reduction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Lambda Calculus - Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/lambda-calculus/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

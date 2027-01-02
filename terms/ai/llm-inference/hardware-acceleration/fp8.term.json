@@ -1,0 +1,50 @@
+{
+  "term": "FP8",
+  "aka": ["8-bit floating point"],
+  "meaning": "Each number in the model takes one byte, yet can still be very small or very large, because it stores a tiny exponent rather than an even scale.",
+  "definition": "Eight-bit floating-point number format, commonly encoded as E4M3 for precision or E5M2 for range.",
+  "phrases": [
+    "one byte per number that still covers tiny and huge values",
+    "halve the memory of a model without evenly spaced steps",
+    "new graphics cards train models with numbers of a single byte",
+    "training eats too much memory at sixteen bits, can i halve that without using integers",
+    "deepseek v3 was trained in it, its download has about one byte per weight",
+    "comfyui lets me choose e4m3fn for flux, what does that do",
+    "one-byte decimals with exponent",
+    "physics teacher: scientific notation squeezed into just eight zeros and ones"
+  ],
+  "examples": [
+    {
+      "work": "DeepSeek-V3 Technical Report",
+      "kind": "paper",
+      "year": 2024,
+      "how": "Describes training a very large model mostly in this format"
+    },
+    {
+      "work": "FP8 Formats for Deep Learning",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Proposes the two common layouts"
+    },
+    {
+      "work": "NVIDIA H100",
+      "kind": "device",
+      "year": null,
+      "how": "Calculates with this format in hardware"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cache strategies (Hugging Face Transformers)",
+      "url": "https://huggingface.co/docs/transformers/kv_cache",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FP8 Formats for Deep Learning",
+      "url": "https://arxiv.org/abs/2209.05433",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

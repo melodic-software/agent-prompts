@@ -1,0 +1,50 @@
+{
+  "term": "Luminance",
+  "aka": [],
+  "meaning": "How much light a surface or screen sends toward you per area, measured with a meter and weighted by how sensitive the eye is to each color.",
+  "definition": "Photometric intensity per unit area in a given direction, measured in candelas per square meter (nits).",
+  "phrases": [
+    "how to measure how bright my screen really is",
+    "what does nits mean on a TV box",
+    "a green and a blue of equal power measure differently bright",
+    "my office monitor hurts at night, which value should i read off the light meter",
+    "rtings tables list candela per square metre, what is being measured",
+    "i hold a gadget against the display and it says 120",
+    "light given off per area",
+    "road sign engineer, how much light comes back from the white surface to the driver"
+  ],
+  "examples": [
+    {
+      "work": "VESA DisplayHDR",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Grades monitors partly by how many nits they reach."
+    },
+    {
+      "work": "Web Content Accessibility Guidelines 2.0",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Calculates text contrast from its relative form."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "google.github.io",
+      "url": "https://google.github.io/filament/main/filament.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Luminance",
+      "url": "https://en.wikipedia.org/wiki/Luminance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

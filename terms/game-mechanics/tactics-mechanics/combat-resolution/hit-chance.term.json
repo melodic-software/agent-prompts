@@ -1,0 +1,57 @@
+{
+  "term": "Hit chance",
+  "aka": ["chance to hit", "hit rate", "To-hit chance"],
+  "meaning": "Before you attack, a percentage tells you how likely the blow or shot is to land rather than miss.",
+  "definition": "Probability that an attack lands, often shown as a percentage before committing.",
+  "phrases": [
+    "the game said 95 percent and I still missed",
+    "I want to show players their odds before they shoot",
+    "the percentage next to the target in XCOM",
+    "is it smart to shoot now, or are my odds too bad",
+    "fallout, aiming at the eyes shows 30 and the chest shows 80",
+    "i point at the enemy and it says 65 with a little percent sign",
+    "percent likely my shot lands",
+    "like the rain forecast, 70 percent, only for whether my arrow lands"
+  ],
+  "examples": [
+    {
+      "work": "Fire Emblem: Three Houses",
+      "kind": "game",
+      "year": 2019,
+      "how": "The battle forecast lists each side's odds of hitting."
+    },
+    {
+      "work": "XCOM 2",
+      "kind": "game",
+      "year": 2016,
+      "how": "A percentage appears for each target before you fire."
+    },
+    {
+      "work": "Battle for Wesnoth",
+      "kind": "game",
+      "year": 2003,
+      "how": "Terrain determines how likely a unit is to be hit."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Battle for Wesnoth Manual",
+      "url": "https://www.wesnoth.org/manual/stable/manual.en.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Attack table (Warcraft Wiki)",
+      "url": "https://warcraft.wiki.gg/wiki/Attack_table",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "True hit - Fire Emblem Wiki",
+      "url": "https://fireemblemwiki.org/wiki/True_hit",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

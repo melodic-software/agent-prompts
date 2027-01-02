@@ -1,0 +1,50 @@
+{
+  "term": "NDJSON",
+  "aka": ["JSONL", "JSON Lines", "newline-delimited JSON", "line-delimited JSON"],
+  "meaning": "A text file where every row is its own complete little record in curly braces, so a program can handle them one at a time without loading everything.",
+  "definition": "Text format holding one complete JSON value per newline-terminated line, suited to streaming record-by-record processing.",
+  "phrases": [
+    "file with one curly-brace record per row instead of one big list",
+    "process a huge export record by record without running out of memory",
+    "what format are those log files with a separate object on each row",
+    "parser wants the entire 8 gb export in memory, is there a row by row variant",
+    "openai wants fine-tuning examples in a file with one object on each line",
+    "no square brackets around it and no commas at the line ends, just {...} under {...}",
+    "one object per line text file",
+    "each line is a sealed parcel, tear one off and the rest still opens"
+  ],
+  "examples": [
+    {
+      "work": "BigQuery",
+      "kind": "software",
+      "year": null,
+      "how": "Loads JSON files that hold one record per line."
+    },
+    {
+      "work": "Elasticsearch",
+      "kind": "software",
+      "year": null,
+      "how": "Its bulk interface takes actions and documents as separate lines of JSON."
+    },
+    {
+      "work": "OpenAI API",
+      "kind": "software",
+      "year": null,
+      "how": "Takes fine-tuning examples as a JSONL file."
+    }
+  ],
+  "sources": [
+    {
+      "title": "JSON Lines",
+      "url": "https://jsonlines.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: JSON streaming",
+      "url": "https://en.wikipedia.org/wiki/JSON_streaming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

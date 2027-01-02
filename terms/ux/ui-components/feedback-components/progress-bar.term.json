@@ -1,0 +1,44 @@
+{
+  "term": "Progress bar",
+  "aka": ["progress meter", "completion bar"],
+  "meaning": "A horizontal strip that fills from one end to the other while a file copies or a program installs, so you see how much is left.",
+  "definition": "Linear progress indicator whose fill grows with the completed share of a task.",
+  "phrases": [
+    "strip that fills up while a file is downloading",
+    "show people how much of the installation is already done",
+    "it got stuck at 99 percent while Windows was copying files",
+    "moving 50 gigabytes of photos, i'd like to see how far it has come",
+    "mac startup with the apple and the thin line slowly filling below it",
+    "the green stripe crawls from left to right and stops just before the end",
+    "green line filling during download",
+    "like a thermometer lying on its side that fills while the computer works"
+  ],
+  "examples": [
+    {
+      "work": "Duolingo",
+      "kind": "software",
+      "year": null,
+      "how": "A strip at the top of a lesson fills with each correct answer."
+    },
+    {
+      "work": "Microsoft Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Copying large files shows a strip that fills as data is moved."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Progress bar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Progress_bar",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The HTML Progress Indicator element (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/progress",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,3 +1,6 @@
+[files]
+extend-exclude = ["terms/**/*.term.json"]
+
 [default]
 extend-ignore-re = ["\\bnl -ba\\b"]
 

@@ -1,0 +1,44 @@
+{
+  "term": "IRQ affinity",
+  "aka": ["Interrupt affinity", "IRQ steering", "SMP IRQ affinity"],
+  "meaning": "A setting for which processor cores must answer the signals from a certain device, so that, for example, the network card does not disturb the cores doing important work.",
+  "definition": "Assignment of a device's interrupts to particular processor cores.",
+  "phrases": [
+    "one core is at full load from network traffic while others idle",
+    "want network card signals kept away from the core running my program",
+    "audio crackles because device signals land on the same core",
+    "my trading program has its own core but the network card keeps barging in there",
+    "irqbalance on linux keeps undoing my choice of core for the network card",
+    "in /proc/interrupts only the first column of numbers goes up",
+    "choose core that serves network card",
+    "doorbell of the network card should ring in the caretaker's room, not the surgeon's"
+  ],
+  "examples": [
+    {
+      "work": "irqbalance",
+      "kind": "software",
+      "year": null,
+      "how": "A Linux service that distributes interrupts over the cores."
+    },
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Each interrupt has an editable smp_affinity file."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SMP IRQ affinity (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/core-api/irq/irq-affinity.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interrupt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Interrupt",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

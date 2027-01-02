@@ -1,0 +1,38 @@
+{
+  "term": "Albedo-illumination ambiguity",
+  "aka": ["light/albedo ambiguity", "albedo/lighting ambiguity"],
+  "meaning": "From a single photo of a face, nobody can tell whether the skin itself is dark or the lamp was just weak.",
+  "definition": "Inverse-rendering ambiguity in which different combinations of albedo and lighting produce the same image.",
+  "phrases": [
+    "my 3D head from a photo has the wrong skin color",
+    "separate real skin color from the lighting in one picture",
+    "face scan app makes people with dark skin look too light",
+    "does this man have a deep complexion or did he just stand in the shade",
+    "the blue or gold dress riddle, but with somebody's cheeks",
+    "took my selfie in the basement and the avatar came out much browner than me",
+    "dark complexion or dim lamp, photo",
+    "grandpa is so brown in this old picture, tanned or just a gloomy room"
+  ],
+  "examples": [
+    {
+      "work": "Towards Racially Unbiased Skin Tone Estimation via Scene Disambiguation",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Uses the whole scene to judge light and estimate skin color."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2205.03962v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "jair.org",
+      "url": "https://jair.org/index.php/jair/article/download/17875/27327/57245",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

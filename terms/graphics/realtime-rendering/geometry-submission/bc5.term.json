@@ -1,0 +1,31 @@
+{
+  "term": "BC5",
+  "aka": ["ATI2", "3Dc", "RGTC2"],
+  "meaning": "A way to shrink the bluish maps that fake bumps on game surfaces: only two of the three direction values are stored, each cleanly, and the third is recalculated.",
+  "definition": "Block compression format for two independent channels, 16 bytes per 4x4 block, typical for normal maps.",
+  "phrases": [
+    "compressed bump textures show blocky highlights on shiny metal",
+    "best format for the bluish textures that fake surface bumps",
+    "format with just red and green for surface directions",
+    "dents on my armor look like stairs after packing, keep only x and y",
+    "unreal throws away the blue part when i import a normal map, why",
+    "my purple bump picture turned yellow and green after i converted it",
+    "two channel normal map compression",
+    "store only left-right and up-down of each bump and work out the rest later"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Block Compression (Direct3D 10)",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d10/d3d10-graphics-programming-guide-resources-block-compression",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/3Dc",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

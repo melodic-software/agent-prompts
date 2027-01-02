@@ -1,0 +1,50 @@
+{
+  "term": "Request waterfall",
+  "aka": ["network waterfall", "Resource waterfall"],
+  "meaning": "Downloads that start only after the previous one has finished, like a staircase in the chart, so the waiting times add up.",
+  "definition": "Sequence of dependent network requests, each starting only after an earlier one returns, accumulating latency.",
+  "phrases": [
+    "each download waits for the one before it",
+    "load user, orders and details at the same time, not in turn",
+    "one loading spinner after another appears in my app",
+    "first the user, then his posts, then the comments, each fetch waits its turn",
+    "react page with fetches in nested components, spinner inside spinner inside spinner",
+    "the bars in the network tab look like stairs going down to the right",
+    "chained fetches one by one",
+    "i go out for milk, come home, go out for eggs, come home, go for bread"
+  ],
+  "examples": [
+    {
+      "work": "Chrome DevTools",
+      "kind": "software",
+      "year": null,
+      "how": "Shows a page's requests as staggered bars along a time axis."
+    },
+    {
+      "work": "WebPageTest",
+      "kind": "software",
+      "year": null,
+      "how": "Draws the downloads of a tested page as a chart of bars."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Performance & Request Waterfalls",
+      "url": "https://tanstack.com/query/latest/docs/framework/react/guides/request-waterfalls",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Don't fight the browser preload scanner",
+      "url": "https://web.dev/articles/preload-scanner",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Suspense for Data Fetching, React 17",
+      "url": "https://17.reactjs.org/docs/concurrent-mode-suspense.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

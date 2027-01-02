@@ -1,0 +1,56 @@
+{
+  "term": "FlashAttention",
+  "aka": [],
+  "meaning": "Comparing every word with every other fills the graphics memory on long texts; this computes the same result in small tiles without storing the full table.",
+  "definition": "Exact, IO-aware attention algorithm that tiles computation in GPU on-chip memory, never materializing the score matrix.",
+  "phrases": [
+    "long texts crash because the word-by-word comparison table fills the memory",
+    "same result but faster by working in small tiles on the chip",
+    "setting that makes transformers faster without changing their output",
+    "twice the text length needs four times the memory and my training run dies",
+    "hugging face option attn_implementation, the fast choice that needs an extra install",
+    "the installation compiles for an hour, and then my transformer trains twice as fast",
+    "exact transformer speedup memory tiling gpu",
+    "like tiling a bathroom patch by patch so i never carry all tiles at once, tri dao's trick"
+  ],
+  "examples": [
+    {
+      "work": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Introduces the algorithm"
+    },
+    {
+      "work": "Hugging Face Transformers",
+      "kind": "software",
+      "year": null,
+      "how": "Lets users select it as the attention implementation"
+    },
+    {
+      "work": "PyTorch",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a backend of its built-in attention function"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Optimizing LLMs for Speed and Memory (Hugging Face Transformers)",
+      "url": "https://huggingface.co/docs/transformers/llm_tutorial_optimization",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+      "url": "https://arxiv.org/abs/2205.14135",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mastering LLM Techniques: Inference Optimization (NVIDIA)",
+      "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

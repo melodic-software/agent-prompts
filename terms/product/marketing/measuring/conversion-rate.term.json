@@ -1,0 +1,44 @@
+{
+  "term": "Conversion rate",
+  "aka": ["CVR"],
+  "meaning": "Out of everybody who visited the page or clicked the advertisement, the percentage who then did what you hoped for, such as buying or signing up.",
+  "definition": "Share of visitors or clicks that result in a conversion, such as a purchase or sign-up.",
+  "phrases": [
+    "many people visit my shop but hardly anyone buys",
+    "get more of our visitors to sign up",
+    "shop report says two of every hundred visitors ordered",
+    "lots of clicks, few orders, which percentage should i be improving",
+    "on my shopify home screen, the small percent of guests who placed an order",
+    "200 people opened my sign-up form and 10 finished it",
+    "percentage of visitors who buy",
+    "of everyone who stops to hear my violin, how many drop a coin"
+  ],
+  "examples": [
+    {
+      "work": "Google Ads",
+      "kind": "software",
+      "year": null,
+      "how": "Reports what share of ad clicks lead to a chosen action."
+    },
+    {
+      "work": "Shopify",
+      "kind": "software",
+      "year": null,
+      "how": "Shop reports show what share of visits end in an order."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Controlled experiments on the web: survey and practical guide",
+      "url": "https://ai.stanford.edu/~ronnyk/2009controlledExperimentsOnTheWebSurvey.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conversion marketing (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Conversion_marketing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Adobe RGB",
+  "aka": ["Adobe RGB (1998)"],
+  "meaning": "A photographer's color setting from the late 1990s with more greens and cyans than ordinary screens, chosen to cover what printers can print.",
+  "definition": "RGB color space from 1998 with a wider color gamut than sRGB, mainly in greens and cyans, for print.",
+  "phrases": [
+    "camera menu choice with more green tones for printing",
+    "I want my landscape photos to keep rich greens in print",
+    "my photos look dull online after I changed the camera's color setting",
+    "print shop asked for photos in the bigger photographer color setting, not the web one",
+    "nikon and canon menus offer it beside srgb, file names then start with an underscore",
+    "picked the second color choice in my camera and the browser shows pale greens",
+    "wider greens camera color setting print",
+    "making the choir's printed calendar, which camera color choice keeps the turquoise sea"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a working space for photos."
+    },
+    {
+      "work": "Digital single-lens reflex camera",
+      "kind": "device",
+      "year": null,
+      "how": "Many models let the photographer choose it instead of sRGB."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The OpenXR Specification",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adobe RGB color space",
+      "url": "https://en.wikipedia.org/wiki/Adobe_RGB_color_space",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

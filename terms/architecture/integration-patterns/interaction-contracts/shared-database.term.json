@@ -1,0 +1,38 @@
+{
+  "term": "Shared database",
+  "aka": ["shared database integration", "integration database"],
+  "meaning": "Several programs read and write the very same tables. Everyone sees current data, but changing one column can break all of them.",
+  "definition": "Integration style in which applications exchange data through one common database.",
+  "phrases": [
+    "renaming a column broke three other applications",
+    "let several programs work on the same tables without copying data",
+    "two teams' services both write to the customer table",
+    "i would love to drop this old field but have no idea who else reads it",
+    "the microsoft access file on the network drive that three departments' tools all use",
+    "i change a price in one program and it is instantly different in the other",
+    "several applications, same tables",
+    "one fridge for the whole flat share, and someone keeps moving the milk"
+  ],
+  "examples": [
+    {
+      "work": "Enterprise Integration Patterns",
+      "kind": "book",
+      "year": 2003,
+      "how": "Describes it as one of four ways to connect applications."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shared Database",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/SharedDataBaseIntegration.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pattern: Shared database",
+      "url": "https://microservices.io/patterns/data/shared-database.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

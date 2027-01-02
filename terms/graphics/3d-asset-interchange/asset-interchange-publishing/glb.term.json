@@ -1,0 +1,44 @@
+{
+  "term": "GLB",
+  "aka": ["binary glTF"],
+  "meaning": "A web-ready 3D model packed into one single file, with its shapes, surface images and motion inside, instead of a text file with loose files beside it.",
+  "definition": "Binary container form of glTF that can pack scene, geometry, animation and textures into one file.",
+  "phrases": [
+    "3D model shows up gray because its image files were not sent along",
+    "one file that holds a web 3D model and its pictures",
+    "which file do I upload to view a model in my room",
+    "customer gets my folder and half the files are missing, i want just one attachment",
+    "google tiger in my living room, which single model file is behind it",
+    "windows 3d viewer opens it with colors right away, no extra folder",
+    "all in one web model file",
+    "lunch box version, form, paint and movement packed together, not in loose bags"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Exports a model with its textures as one such file."
+    },
+    {
+      "work": "Windows 3D Viewer",
+      "kind": "software",
+      "year": null,
+      "how": "Opens such files and lets people turn the model."
+    }
+  ],
+  "sources": [
+    {
+      "title": "glTF 2.0 Specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D Tiles Specification, Open Geospatial Consortium",
+      "url": "https://docs.ogc.org/cs/22-025r4/22-025r4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

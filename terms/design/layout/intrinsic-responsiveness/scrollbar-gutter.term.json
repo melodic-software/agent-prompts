@@ -1,0 +1,31 @@
+{
+  "term": "Scrollbar gutter",
+  "aka": [],
+  "meaning": "The page jumps a little to the left when it gets long enough to scroll. I want the narrow strip at the right edge kept free all the time.",
+  "definition": "Space between inner border edge and outer padding edge reserved for a classic scrollbar.",
+  "phrases": [
+    "page jumps sideways when the scroll bar appears",
+    "reserve room at the right edge so content does not shift",
+    "opening a pop-up window on a site makes everything behind it move right",
+    "more results load and my centered page suddenly shifts a few pixels to the left",
+    "chrome on windows, clicking between a short and a long page makes the site twitch",
+    "there is an empty stripe on the right even when nothing needs scrolling",
+    "always keep scroll bar space free",
+    "like a parking spot held for the scroll bar even while it is away"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Overflow Module Level 3",
+      "url": "https://www.w3.org/TR/css-overflow-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "scrollbar-gutter",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/scrollbar-gutter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

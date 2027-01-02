@@ -1,0 +1,50 @@
+{
+  "term": "Component API",
+  "aka": [],
+  "meaning": "The list of settings, contents and signals through which a programmer may adjust a ready-made button or menu, while its inner workings stay hidden.",
+  "definition": "Public interface of a UI component: the props, component slots and events consumers can rely on.",
+  "phrases": [
+    "which options can I pass to this ready-made button in code",
+    "our button has twenty on/off settings and some combinations make no sense",
+    "table of options under each example in the Material UI documentation",
+    "i want teammates to use my menu without reading how it works",
+    "ant design pages end with a table of property, type and default",
+    "i can write size, color and onclick on the button, but what else is allowed",
+    "allowed props and events of button",
+    "like the knobs on a washing machine: i may turn those, not open the back"
+  ],
+  "examples": [
+    {
+      "work": "Material UI",
+      "kind": "software",
+      "year": null,
+      "how": "Reference pages list the properties that each component accepts."
+    },
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "Components receive their settings from outside as props."
+    }
+  ],
+  "sources": [
+    {
+      "title": "API design approach – Material UI",
+      "url": "https://mui.com/material-ui/guides/api/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Micro Frontends, Martin Fowler",
+      "url": "https://martinfowler.com/articles/micro-frontends.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Sidebar: Every Layout",
+      "url": "https://every-layout.dev/layouts/sidebar/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

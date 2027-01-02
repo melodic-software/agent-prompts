@@ -1,0 +1,38 @@
+{
+  "term": "Font fallback",
+  "aka": [],
+  "meaning": "When the chosen lettering is missing or lacks a character, the device quietly borrows another style, so some letters suddenly look different.",
+  "definition": "Substitution of another font when the preferred one is unavailable or lacks a needed glyph.",
+  "phrases": [
+    "one accented letter in my text looks like it's from a different style",
+    "choose what shows up when my custom lettering fails to load",
+    "Chinese characters on my website look different on every computer",
+    "polish name in my newsletter has one odd-looking ł, the rest is fine",
+    "minecraft shows thinner, different letters when i type a language it has no pixels for",
+    "one symbol in my message looks like it was cut out of another document",
+    "substitute lettering when font missing",
+    "theater person: who is the understudy when the star letters don't show up"
+  ],
+  "examples": [
+    {
+      "work": "Google Chrome",
+      "kind": "software",
+      "year": null,
+      "how": "Borrows system fonts for characters that a page's font lacks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "font-family - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/font-family",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fallback font - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fallback_font",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

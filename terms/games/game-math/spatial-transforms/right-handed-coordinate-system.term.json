@@ -1,0 +1,56 @@
+{
+  "term": "Right-handed coordinate system",
+  "aka": ["Right-handed system"],
+  "meaning": "In a 3D program, thumb, index and middle finger of one particular hand, not the left, match the directions of x, y and z.",
+  "definition": "Coordinate system whose x, y and z axes follow the right hand's thumb, index and middle fingers.",
+  "phrases": [
+    "which hand shows how x, y and z point in my 3D program",
+    "imported model is mirrored because the other program flips one direction",
+    "x goes right, y goes up, and z comes toward me",
+    "positive turns go counterclockwise in this program and clockwise in the other one, why",
+    "blender shows my unity sign in mirror writing, its axes fit the other hand",
+    "thumb, pointer and middle finger of this hand fit the three arrows on screen",
+    "xyz three finger rule not left",
+    "physics teacher's thumb trick for magnets, but for x, y and z"
+  ],
+  "examples": [
+    {
+      "work": "glTF",
+      "kind": "standard",
+      "year": 2015,
+      "how": "The file format for 3D models prescribes this axis arrangement."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its world axes are arranged this way, with z pointing up."
+    },
+    {
+      "work": "Godot",
+      "kind": "software",
+      "year": null,
+      "how": "Its 3D space is arranged this way, with y pointing up."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dyn4j: GJK (Gilbert-Johnson-Keerthi)",
+      "url": "https://dyn4j.org/2010/04/gjk-gilbert-johnson-keerthi/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Right-handed coordinate system",
+      "url": "https://en.wikipedia.org/wiki/Right-handed_coordinate_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward vs Deferred vs Forward+ Rendering",
+      "url": "https://www.3dgep.com/forward-plus/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

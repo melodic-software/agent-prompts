@@ -1,0 +1,50 @@
+{
+  "term": "MaxCLL",
+  "aka": ["Maximum content light level"],
+  "meaning": "One number stored with an HDR film that tells the TV how bright the single brightest pixel in the whole film is.",
+  "definition": "HDR metadata value: light level, in nits, of the brightest pixel in the whole program.",
+  "phrases": [
+    "TV needs to know the brightest spot in the HDR movie",
+    "HDR export asks for the brightest pixel value in nits",
+    "brightness number listed for a 4K Blu-ray next to the average one",
+    "upload checker complains that the value for the hottest pixel is zero",
+    "x265 wants two light values with a comma between, what is the first",
+    "info on my tv says 1000, then 400, the 1000 must be some single dot",
+    "brightest single dot whole movie",
+    "record holder, the one lightest speck in the entire film, as a number"
+  ],
+  "examples": [
+    {
+      "work": "PNG Specification, Third Edition",
+      "kind": "standard",
+      "year": 2025,
+      "how": "Adds a chunk for content light levels."
+    },
+    {
+      "work": "Ultra HD Blu-ray",
+      "kind": "standard",
+      "year": 2016,
+      "how": "HDR10 discs can carry this value."
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C: Portable Network Graphics (PNG) Specification",
+      "url": "https://www.w3.org/TR/png-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High-dynamic-range television",
+      "url": "https://en.wikipedia.org/wiki/High-dynamic-range_television",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

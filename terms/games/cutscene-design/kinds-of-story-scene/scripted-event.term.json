@@ -1,0 +1,50 @@
+{
+  "term": "Scripted event",
+  "aka": ["scripted sequence"],
+  "meaning": "Something dramatic that the makers planned happens around you once you reach a certain spot, such as a bridge collapsing, while you can still move.",
+  "definition": "Predetermined in-world happening set off by a trigger, usually while the player keeps control.",
+  "phrases": [
+    "the bridge always collapses exactly when I reach it",
+    "make something dramatic happen when the player enters a room",
+    "the planned disaster at the start of Half-Life that I walk through",
+    "my haunted hallway is boring, a shelf should fall when someone walks past",
+    "the dogs jumping through the hallway windows in the first resident evil",
+    "i walked past the same corner again and the same car exploded again",
+    "planned happening triggered by player position",
+    "ghost train ride, the skeleton always jumps out at the same curve"
+  ],
+  "examples": [
+    {
+      "work": "Uncharted 2: Among Thieves",
+      "kind": "game",
+      "year": 2009,
+      "how": "A building collapses while the player is still inside it."
+    },
+    {
+      "work": "Call of Duty 4: Modern Warfare",
+      "kind": "game",
+      "year": 2007,
+      "how": "Planned explosions and ally actions unfold around the player."
+    },
+    {
+      "work": "Half-Life",
+      "kind": "game",
+      "year": 1998,
+      "how": "The laboratory disaster unfolds around the player."
+    }
+  ],
+  "sources": [
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/game-platforms/storytelling-in-games-and-interactive-media-chapter-2-setting-and-tools",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ellie: Buddy AI in The Last of Us (Game AI Pro 2)",
+      "url": "https://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter35_Ellie_Buddy_AI_in_The_Last_of_Us.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

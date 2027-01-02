@@ -1,0 +1,38 @@
+{
+  "term": "Drunkard's walk",
+  "aka": ["Drunken walk", "Random walk"],
+  "meaning": "A digger stumbles one step at a time in a random direction through solid rock, and the trail it leaves becomes a winding cave level.",
+  "definition": "Random walk used in level generation, carving floor from solid rock until enough space is open.",
+  "phrases": [
+    "carve a cave by letting something wander around at random",
+    "simplest way to get a winding random level where everything is connected",
+    "how does Nuclear Throne make its random level shapes",
+    "ten minutes left at the game jam and i need a cave that is all connected",
+    "rust roguelike tutorial chapter where tipsy miners dig the level",
+    "a dot staggers left, right, up and down and leaves floor behind it",
+    "random steps dig floor tiles",
+    "a mole with no sense of direction makes my dungeon"
+  ],
+  "examples": [
+    {
+      "work": "Nuclear Throne",
+      "kind": "game",
+      "year": 2013,
+      "how": "Wandering floor makers lay out its irregular levels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Random walk",
+      "url": "https://en.wikipedia.org/wiki/Random_walk",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Random Walk Cave Generation",
+      "url": "https://www.roguebasin.com/index.php/Random_Walk_Cave_Generation",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

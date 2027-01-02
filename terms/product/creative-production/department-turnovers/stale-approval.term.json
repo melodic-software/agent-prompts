@@ -1,0 +1,38 @@
+{
+  "term": "Stale approval",
+  "aka": [],
+  "meaning": "A colleague said yes to your code, but you changed it afterward, so that yes belongs to an older version and no longer counts.",
+  "definition": "Approval of an earlier revision, outdated because new commits were pushed afterward.",
+  "phrases": [
+    "code was changed after my colleague had already said yes",
+    "does the okay still count if I add something later",
+    "GitHub removed the green check after I uploaded another fix",
+    "someone gets an okay and then slips in something else, how do i prevent that",
+    "github setting that throws away old approvals when new code is pushed",
+    "her yes is from monday, but i rewrote half of it on tuesday",
+    "outdated okay after new changes",
+    "customer signed the plan, then we moved a wall, does the signature count, for code"
+  ],
+  "examples": [
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Protected branches can dismiss approvals when new commits arrive."
+    }
+  ],
+  "sources": [
+    {
+      "title": "par.nsf.gov",
+      "url": "https://par.nsf.gov/servlets/purl/10539256",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intelligent 'Dismiss stale approvals when new commits are pushed' #12876",
+      "url": "https://github.com/orgs/community/discussions/12876",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "103 Early Hints",
+  "aka": ["Early Hints", "HTTP 103"],
+  "meaning": "While the site's computer is still preparing the page, it already sends a short first answer naming files the browser can start fetching.",
+  "definition": "Informational HTTP response sending Link headers so the browser can preload or preconnect before the final response.",
+  "phrases": [
+    "Server takes ages to build the page and the browser just sits idle",
+    "Tell the browser which styles to fetch before the page is ready",
+    "Shop page waits on a slow database before anything starts downloading",
+    "use the server's thinking time so that the browser already gets going",
+    "shopify and cloudflare send something ahead of the real page, how does that work",
+    "in the network tab i see a little reply first and the real 200 one later",
+    "preliminary server reply listing files",
+    "waiter brings bread and cutlery while the kitchen still cooks, for web servers"
+  ],
+  "examples": [
+    {
+      "work": "RFC 8297",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Defines the status code for sending hints before the final response."
+    },
+    {
+      "work": "Cloudflare",
+      "kind": "software",
+      "year": null,
+      "how": "Its network can send cached hints while the origin server still works."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8297: An HTTP Status Code for Indicating Hints",
+      "url": "https://www.rfc-editor.org/rfc/rfc8297",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "103 Early Hints - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/103",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

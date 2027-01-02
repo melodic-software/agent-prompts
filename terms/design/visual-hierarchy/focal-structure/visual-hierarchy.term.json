@@ -1,0 +1,38 @@
+{
+  "term": "Visual hierarchy",
+  "aka": ["Hierarchy"],
+  "meaning": "Size, color and spacing show at a glance what matters most, what comes next and what is only a detail.",
+  "definition": "Arrangement of elements by importance so that the eye reads them in the intended order.",
+  "phrases": [
+    "everything looks equally important and I do not know where to look",
+    "arrange a page so people notice things in the right order",
+    "front page where the biggest story is obvious immediately",
+    "my menu card is one gray mush, guests should see dishes first, then prices, then allergens",
+    "iphone weather app, giant temperature, then the hours, then tiny details",
+    "the big bold thing i read first, the medium one second, the small gray one never",
+    "what to notice first second third",
+    "like in the army: general, officer, soldier, but for things on a page"
+  ],
+  "examples": [
+    {
+      "work": "The New York Times",
+      "kind": "website",
+      "year": null,
+      "how": "Larger headlines and pictures mark the more important stories."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Visual hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Visual_hierarchy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visual Hierarchy in UX: Definition",
+      "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

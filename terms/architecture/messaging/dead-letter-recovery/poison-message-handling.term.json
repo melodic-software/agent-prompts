@@ -1,0 +1,44 @@
+{
+  "term": "Poison message handling",
+  "aka": ["poison-pill handling"],
+  "meaning": "Noticing that one message fails every single time, and getting it out of the way after a few attempts, so that the rest can go on.",
+  "definition": "Detection of poison messages, limiting of redelivery attempts and removal from the main flow.",
+  "phrases": [
+    "stop retrying a broken message after a few attempts",
+    "one bad message must not block all the good ones",
+    "RabbitMQ keeps giving my worker the same broken message",
+    "need a three strikes rule that pulls the bad one out of line",
+    "amazon sqs has a maximum receives number, what happens to a message after that",
+    "i want my consumer to skip the unreadable json and carry on",
+    "delivery count limit then quarantine message",
+    "how does a bottling plant kick a crooked bottle off the belt without stopping"
+  ],
+  "examples": [
+    {
+      "work": "Amazon SQS",
+      "kind": "software",
+      "year": null,
+      "how": "A redrive policy moves messages away after too many receives."
+    },
+    {
+      "work": "Windows Communication Foundation",
+      "kind": "software",
+      "year": null,
+      "how": "Offers settings for poison messages in queued communication."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Poison Message Handling - WCF",
+      "url": "https://learn.microsoft.com/en-us/dotnet/framework/wcf/feature-details/poison-message-handling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Negative Acknowledgements (RabbitMQ)",
+      "url": "https://www.rabbitmq.com/docs/nack",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

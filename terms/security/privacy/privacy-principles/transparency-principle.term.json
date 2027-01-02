@@ -1,0 +1,38 @@
+{
+  "term": "Transparency principle",
+  "aka": ["Transparency"],
+  "meaning": "People should be able to know, in clear and simple language, that their information is being used, by whom and how. Nothing should happen behind their backs.",
+  "definition": "Data protection principle that processing is explained openly, clearly and accessibly to data subjects.",
+  "phrases": [
+    "company used my data secretly and never told me",
+    "duty to be open and clear with people about how we use their details",
+    "explain data use to children in words they understand",
+    "our users were shocked when they found out, we should have told them openly",
+    "cambridge analytica, millions had no idea what happened with their facebook details",
+    "i only found out by accident that the shop follows my phone through the aisles",
+    "honest clear information about data use",
+    "play with open cards when you handle people's details"
+  ],
+  "examples": [
+    {
+      "work": "General Data Protection Regulation",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Article 5 places it beside lawfulness and fairness."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EDPB Guidelines 03/2022 on deceptive design patterns in social media platform interfaces",
+      "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_03-2022_guidelines_on_deceptive_design_patterns_in_social_media_platform_interfaces_v2_en_0.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GDPR Recital 58: The principle of transparency",
+      "url": "https://gdpr-info.eu/recitals/no-58/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

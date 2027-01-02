@@ -1,0 +1,56 @@
+{
+  "term": "Context mapping",
+  "aka": [],
+  "meaning": "Drawing an overview of all the separate systems and teams, and naming how each pair is connected: who depends on whom, who translates, who decides.",
+  "definition": "Strategic design practice of charting bounded contexts and the technical and team relationships between them.",
+  "phrases": [
+    "Nobody knows which team's system depends on which other one",
+    "I want an overview of our systems and the power relations between teams",
+    "Before the merger of two companies, we must see how all systems connect",
+    "new architect here, i need to see which team bows to which and where data gets translated",
+    "the drawing in ddd books with blobs and the letters u and d on the lines",
+    "i draw a blob for each system and write on the lines who has to adapt",
+    "diagram of systems and team relationships",
+    "a family tree with who gets along with whom, but for software departments"
+  ],
+  "examples": [
+    {
+      "work": "Learning Domain-Driven Design",
+      "kind": "book",
+      "year": 2021,
+      "how": "Explains the relationship types one by one."
+    },
+    {
+      "work": "Implementing Domain-Driven Design",
+      "kind": "book",
+      "year": 2013,
+      "how": "Draws the relationships of its example company."
+    },
+    {
+      "work": "Domain-Driven Design",
+      "kind": "book",
+      "year": 2003,
+      "how": "Introduces the technique."
+    },
+    {
+      "work": "Context Mapper",
+      "kind": "software",
+      "year": null,
+      "how": "Describes the relationships in its own modeling language."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domain-Driven Design Reference",
+      "url": "https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context Mapping (DDD Crew)",
+      "url": "https://github.com/ddd-crew/context-mapping",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

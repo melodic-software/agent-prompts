@@ -1,0 +1,38 @@
+{
+  "term": "UTM parameter",
+  "aka": ["UTM tag", "UTM code"],
+  "meaning": "Extra words at the end of a web address, after a question mark, that tell the site's owner which post or newsletter brought you there.",
+  "definition": "Query-string tag on a URL telling analytics the source, medium or campaign of a visit.",
+  "phrases": [
+    "Why is there so much text after the question mark in this link?",
+    "I want to know which newsletter link brought each visitor",
+    "Link copied from a newsletter ends in source and campaign names",
+    "orders come in, but i can't tell if from instagram or the newsletter",
+    "google analytics knows source and campaign because something was added to my address",
+    "i cut off everything behind the question mark and the page still opens the same",
+    "tracking words added to web address",
+    "print a different letter on each coupon to see which newspaper, but for links"
+  ],
+  "examples": [
+    {
+      "work": "Google Analytics",
+      "kind": "software",
+      "year": null,
+      "how": "Reports group visits by the labels in the link."
+    }
+  ],
+  "sources": [
+    {
+      "title": "URL builders: Collect campaign data with custom URLs",
+      "url": "https://support.google.com/analytics/answer/10917952",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "UTM parameters",
+      "url": "https://en.wikipedia.org/wiki/UTM_parameters",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

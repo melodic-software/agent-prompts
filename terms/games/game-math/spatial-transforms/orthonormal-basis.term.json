@@ -1,0 +1,37 @@
+{
+  "term": "Orthonormal basis",
+  "aka": ["ONB"],
+  "meaning": "You want a set of direction arrows for an object, such as right, up and forward, that are all exactly square to each other and exactly one unit long.",
+  "definition": "Basis of mutually perpendicular unit vectors.",
+  "phrases": [
+    "build right, up and forward arrows when I only know forward",
+    "my object gets skewed because its three directions are not square anymore",
+    "need three perpendicular arrows of length one at a surface point",
+    "light bounces off a slanted wall, i need the wall's own sideways, upward and outward directions",
+    "red, green and blue arrows on a selected object in unity, always square",
+    "three little sticks meet in a corner, equally long, each at 90 degrees",
+    "three axes right angles length one",
+    "like the corner of a wooden box, every edge one inch, but only directions"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Light Scattering from Human Hair Fibers",
+      "url": "https://graphics.stanford.edu/papers/hair/hair-sg03final.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Orthonormal basis",
+      "url": "https://en.wikipedia.org/wiki/Orthonormal_basis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems: Graphics Pipeline Performance",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-v-performance-and-practicalities/chapter-28-graphics-pipeline-performance",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

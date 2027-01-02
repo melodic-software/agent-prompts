@@ -1,0 +1,56 @@
+{
+  "term": "Raw image",
+  "aka": ["Raw", "Camera raw", "Raw file"],
+  "meaning": "A large camera file that keeps nearly everything the sensor recorded, before the camera turns it into a finished picture, so you can change much later.",
+  "definition": "File of minimally processed sensor data that must be developed into a viewable image.",
+  "phrases": [
+    "camera file that lets me rescue dark pictures later",
+    "why do my camera's big files look flat and not open everywhere",
+    "should I shoot JPEG or the bigger unprocessed file",
+    "i want to change the colors a lot afterwards without the picture falling apart",
+    "why does my nikon make huge nef files that my computer won't show",
+    "my camera saves every picture twice, one small and one huge",
+    "unprocessed camera file big flexible",
+    "i want the dough from my camera, not the baked bread"
+  ],
+  "examples": [
+    {
+      "work": "Digital Negative (DNG) Specification",
+      "kind": "standard",
+      "year": 2004,
+      "how": "Adobe's openly published file format for sensor data."
+    },
+    {
+      "work": "Adobe Lightroom Classic",
+      "kind": "software",
+      "year": null,
+      "how": "Turns these camera files into finished pictures without altering the original."
+    },
+    {
+      "work": "darktable",
+      "kind": "software",
+      "year": null,
+      "how": "Free program for developing these camera files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Raw image format",
+      "url": "https://en.wikipedia.org/wiki/Raw_image",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "blog.polyhaven.com",
+      "url": "https://blog.polyhaven.com/?p=977",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

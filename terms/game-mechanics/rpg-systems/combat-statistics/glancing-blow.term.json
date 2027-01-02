@@ -1,0 +1,56 @@
+{
+  "term": "Glancing blow",
+  "aka": ["Graze", "glancing hit", "graze hit", "grazing hit"],
+  "meaning": "Your attack does not miss, but it only scrapes the enemy: a weaker in-between result that does a fraction of the normal damage.",
+  "definition": "Partial hit, between full hit and miss, dealing reduced damage.",
+  "phrases": [
+    "my shot hit but only did a tiny bit of damage",
+    "add a result between a full hit and a miss",
+    "soldier in XCOM 2 clipped an alien and barely hurt it",
+    "all or nothing feels bad, i'd like almost-hits to count a little",
+    "in world of warcraft plain swings at a higher boss sometimes do less",
+    "the arrow just scratched him, the number was tiny and the sound was dull",
+    "partial hit reduced harm not miss",
+    "the sword slid along him like a butter knife and left a scratch"
+  ],
+  "examples": [
+    {
+      "work": "XCOM 2",
+      "kind": "game",
+      "year": 2016,
+      "how": "Enemies with dodge can turn a hit into a weaker one"
+    },
+    {
+      "work": "Pillars of Eternity",
+      "kind": "game",
+      "year": 2015,
+      "how": "Attacks can miss, scrape, hit or strike critically"
+    },
+    {
+      "work": "Guild Wars 2",
+      "kind": "game",
+      "year": 2012,
+      "how": "Weakened fighters often land blows with reduced damage"
+    },
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Plain melee swings at stronger enemies sometimes do less damage"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glancing blow (Warcraft Wiki)",
+      "url": "https://warcraft.wiki.gg/wiki/Glancing_blow",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glancing (Guild Wars 2 Wiki)",
+      "url": "https://wiki.guildwars2.com/wiki/Glancing",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

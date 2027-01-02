@@ -1,0 +1,56 @@
+{
+  "term": "Game engine",
+  "aka": [],
+  "meaning": "The ready-made software that studios build on so that they need not program drawing, sound, collisions and input themselves for every new title.",
+  "definition": "Reusable software framework providing rendering, physics, audio, input and tools for building games.",
+  "phrases": [
+    "what program do people use to make video games",
+    "I want to make a game without programming graphics and physics myself",
+    "logo of some software appears when I start many different games",
+    "i have an idea but can't program light and collisions, what do i install",
+    "unity and unreal, what are those things in general",
+    "i drag models into a window, press play and can run around",
+    "software to build video games with",
+    "is there something like powerpoint, but for making games"
+  ],
+  "examples": [
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "Its technology was licensed to other studios for their own games."
+    },
+    {
+      "work": "Godot",
+      "kind": "software",
+      "year": null,
+      "how": "A free, open-source one with its own editor."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Widely used for mobile, indie and virtual reality games."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Runs games by many studios and is also used in film production."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1511.07714",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game engine",
+      "url": "https://en.wikipedia.org/wiki/Game_engine",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Imperative mood",
+  "aka": ["Imperative"],
+  "meaning": "The verb form that gives orders directly, as in \"Press the button\" or \"Close the valve\", used for each step of instructions.",
+  "definition": "Grammatical mood that expresses commands and instructions, in English using the bare verb.",
+  "phrases": [
+    "write steps as direct commands like \"open the lid\"",
+    "manual says \"the user should press\" instead of just \"press\"",
+    "why do recipes say \"chop the onions\" without saying you",
+    "my steps sound like a story, i want them to tell people what to do",
+    "git people want 'fix bug' and not 'fixed bug' in the message",
+    "'open the door!' what do you call that kind of verb",
+    "command verbs for instruction steps",
+    "sit, stay, fetch, i talk like that to dogs, should manuals too"
+  ],
+  "examples": [
+    {
+      "work": "ASD-STE100 Simplified Technical English",
+      "kind": "standard",
+      "year": 2005,
+      "how": "Requires instructions to be written as direct commands."
+    },
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "The project asks contributors to phrase commit messages like orders."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SubmittingPatches, Git documentation",
+      "url": "https://git-scm.com/docs/SubmittingPatches",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Imperative mood",
+      "url": "https://en.wikipedia.org/wiki/Imperative_mood",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

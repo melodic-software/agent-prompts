@@ -1,0 +1,44 @@
+{
+  "term": "Morphological operation",
+  "aka": ["Morphological transformation"],
+  "meaning": "Slide a small probe shape across a picture and, at every spot, add, remove or keep dots, for example to close gaps or erase specks.",
+  "definition": "Shape-based image operation that probes each pixel neighborhood with a structuring element.",
+  "phrases": [
+    "how to make the white areas of a mask fatter or thinner",
+    "want to fill pinholes and remove specks in a cut-out shape",
+    "microscope picture: separate blobs that touch before counting them",
+    "my black and white mask is full of crumbs and cracks, which family of tools cleans it",
+    "imagej binary menu with erode, dilate, open and close, what are they together",
+    "a small square slides over my black and white picture and changes the shapes",
+    "clean up binary mask tools",
+    "trimming or growing a hedge, but on white blobs, what is the general word"
+  ],
+  "examples": [
+    {
+      "work": "ImageJ",
+      "kind": "software",
+      "year": null,
+      "how": "Cleans and separates shapes in scientific images."
+    },
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "Provides functions that grow, shrink and clean shapes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenCV: Morphological Transformations",
+      "url": "https://docs.opencv.org/4.x/d9/d61/tutorial_py_morphological_ops.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "1-bit art (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/1_bit_art",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

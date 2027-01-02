@@ -1,0 +1,50 @@
+{
+  "term": "Lossless audio compression",
+  "aka": ["lossless audio coding"],
+  "meaning": "The music file gets smaller, yet when you play it, every single bit is exactly the same as in the original recording, with nothing thrown away.",
+  "definition": "Audio data compression from which decoding restores the original samples exactly.",
+  "phrases": [
+    "make my music files smaller without losing any quality at all",
+    "archive my CDs so I can restore them bit for bit",
+    "streaming app offers a better quality setting that uses much more data",
+    "i want to shrink my recordings and still get the exact original back later",
+    "old monkey's audio files ending in .ape, what type of squeezing is that",
+    "i packed the song, unpacked it, and comparing both files shows zero differences",
+    "squeeze sound without throwing anything away",
+    "a vacuum bag for songs: smaller in the suitcase, the same sweater when you open it"
+  ],
+  "examples": [
+    {
+      "work": "FLAC (RFC 9639)",
+      "kind": "standard",
+      "year": 2024,
+      "how": "The internet standard for the widely used free lossless format."
+    },
+    {
+      "work": "Apple Music",
+      "kind": "software",
+      "year": null,
+      "how": "Offers its catalog in the lossless ALAC format."
+    },
+    {
+      "work": "Bandcamp",
+      "kind": "website",
+      "year": null,
+      "how": "Lets buyers download albums as FLAC files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9639: Free Lossless Audio Codec (FLAC)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9639.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lossless audio compression - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lossless_audio_compression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

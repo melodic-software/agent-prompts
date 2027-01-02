@@ -1,0 +1,50 @@
+{
+  "term": "Command palette",
+  "aka": [],
+  "meaning": "A keyboard shortcut opens a search box in the middle of the program where I type what I want to do and run it with Enter.",
+  "definition": "Searchable list of an application's commands, usually summoned by keyboard shortcut.",
+  "phrases": [
+    "press Ctrl+K, type what I want to do, hit Enter",
+    "let experienced users reach every function without the mouse",
+    "Ctrl+Shift+P in VS Code opens a box that finds any function",
+    "i know the function exists but can't find it in the menus, let me type its name",
+    "like spotlight on my mac, but for the functions inside one program",
+    "a box pops up in the middle, i type \"dark\" and it offers to switch to dark mode",
+    "keyboard shortcut search all actions",
+    "like telling a butler in two words what to do instead of hunting through lists"
+  ],
+  "examples": [
+    {
+      "work": "Obsidian",
+      "kind": "software",
+      "year": null,
+      "how": "A shortcut opens a searchable list of commands."
+    },
+    {
+      "work": "Sublime Text",
+      "kind": "software",
+      "year": null,
+      "how": "A shortcut opens a searchable list of commands."
+    },
+    {
+      "work": "Visual Studio Code",
+      "kind": "software",
+      "year": null,
+      "how": "A shortcut opens a searchable list of all commands."
+    }
+  ],
+  "sources": [
+    {
+      "title": "User interface, Visual Studio Code",
+      "url": "https://code.visualstudio.com/docs/getstarted/userinterface",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command palette, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Command_palette",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

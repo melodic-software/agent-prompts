@@ -1,0 +1,50 @@
+{
+  "term": "Road intersection",
+  "aka": ["road junction", "intersection"],
+  "meaning": "The place where streets meet or cross, and cars have to take turns or go around.",
+  "definition": "Place where two or more roads meet or cross.",
+  "phrases": [
+    "cars pile up where two streets cross",
+    "how do I build a better crossing for two busy streets",
+    "the traffic lights in my city cause long lines of cars",
+    "four roads come together by the school and there's an accident every month",
+    "mini motorways upgrade where i put a light or a circle where the lines meet",
+    "cars from the left, cars from the right, and i never know who goes first",
+    "streets meet traffic light roundabout",
+    "the plus sign on the street where daddy has to stop and look both ways"
+  ],
+  "examples": [
+    {
+      "work": "Mini Motorways",
+      "kind": "game",
+      "year": 2019,
+      "how": "Players relieve busy crossings with traffic lights and roundabouts"
+    },
+    {
+      "work": "Cities: Skylines",
+      "kind": "game",
+      "year": 2015,
+      "how": "Badly designed crossings are a common cause of traffic jams"
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intersection (road)",
+      "url": "https://en.wikipedia.org/wiki/Intersection_(road)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wayfinding, The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/blockout/wayfinding",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

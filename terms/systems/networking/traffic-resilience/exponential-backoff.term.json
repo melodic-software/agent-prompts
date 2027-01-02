@@ -1,0 +1,38 @@
+{
+  "term": "Exponential backoff",
+  "aka": [],
+  "meaning": "After each failed try, the program waits about twice as long before it tries again: one second, then two, four, eight, so that it does not hammer a struggling server.",
+  "definition": "Retry delay that grows by a constant factor after each failed attempt.",
+  "phrases": [
+    "app reconnects after 1 second, then 2, then 4, then 8",
+    "how to try again without hammering a server that is down",
+    "my script calls a web service every second while it is failing",
+    "how long should my program wait before it asks the dead server again",
+    "gmail says not connected, trying again in so many seconds, and the seconds grow",
+    "first it tries again quickly, then the pauses get longer and longer",
+    "double waiting time between retries",
+    "kid hears no to ice cream and waits twice as long each time before asking again"
+  ],
+  "examples": [
+    {
+      "work": "IEEE 802.3 (Ethernet)",
+      "kind": "standard",
+      "year": 1983,
+      "how": "Devices lengthen the possible random wait after repeated collisions on a shared cable."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Exponential Backoff And Jitter (AWS Architecture Blog)",
+      "url": "https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exponential backoff (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Exponential_backoff",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

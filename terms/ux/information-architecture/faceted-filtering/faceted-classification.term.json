@@ -1,0 +1,38 @@
+{
+  "term": "Faceted classification",
+  "aka": [],
+  "meaning": "Instead of giving each thing one fixed place in a tree, you describe it by several independent properties, such as material, period and use, and combine them freely.",
+  "definition": "Classification scheme describing items along independent, combinable facets rather than one hierarchy.",
+  "phrases": [
+    "a thing fits in three folders and I can choose only one",
+    "sort our collection by material, age and purpose at once",
+    "librarian builds a book's shelf code from separate subject parts",
+    "is the bronze roman spoon under bronze, roman or kitchen, i want all three",
+    "guess who, every face has hat, glasses, beard instead of sitting in one folder",
+    "i give each thing a material, a country and a year, then mix as i like",
+    "several independent categories, combine, no tree",
+    "i'm a cook, sort dishes by season, ingredient and effort, not one chapter each"
+  ],
+  "examples": [
+    {
+      "work": "Colon Classification",
+      "kind": "book",
+      "year": 1933,
+      "how": "S. R. Ranganathan's library scheme builds book codes from separate facets."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Faceted classification, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Faceted_classification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

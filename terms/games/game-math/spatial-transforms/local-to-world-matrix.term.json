@@ -1,0 +1,44 @@
+{
+  "term": "Local-to-world matrix",
+  "aka": ["Model matrix", "World matrix", "Object-to-world matrix"],
+  "meaning": "The grid of numbers that places an object in the scene: it turns points measured from the object's own middle into positions in the whole scene.",
+  "definition": "Transformation matrix taking an object's local space to world space, encoding its position, rotation and scale.",
+  "phrases": [
+    "where in the scene is the tip of my rotated sword",
+    "turn a point on the model into its position in the level",
+    "vertex positions are all around zero instead of where the object stands",
+    "my lamp hangs on a moving car, where does it really shine from",
+    "the ten crates in the learnopengl lesson, each gets its own placing table",
+    "my tree's corners say 0 to 1, but it stands far away on the hill",
+    "from model corner to scene position",
+    "seat 3 in row 2 of the bus, but where in town is that"
+  ],
+  "examples": [
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Every object's transform offers this matrix to scripts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cg.tuwien.ac.at",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2016/JAHRMANN-2016-IGR/JAHRMANN-2016-IGR-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coordinate Systems",
+      "url": "https://learnopengl.com/Getting-started/Coordinate-Systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learn Wgpu: Instancing",
+      "url": "https://sotrh.github.io/learn-wgpu/beginner/tutorial7-instancing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

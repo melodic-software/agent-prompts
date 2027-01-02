@@ -1,0 +1,50 @@
+{
+  "term": "Pixel aspect ratio",
+  "aka": ["PAR"],
+  "meaning": "The tiny dots that make up an image are not square but slightly taller or wider, so circles turn into ovals when shown wrongly.",
+  "definition": "Ratio of a pixel's width to its height, 1:1 for square pixels.",
+  "phrases": [
+    "circles look like eggs when I open old video on my computer",
+    "old DOS game looks squashed on a modern monitor",
+    "DVD footage looks too thin after import into my editing program",
+    "my logo is round in photoshop and oval on the finished disc",
+    "super mario world is too slim in the emulator, broader on my old tv",
+    "file says 720 by 576 but plays broad or narrow depending on the program",
+    "dots not square, stretched image",
+    "i lay mosaics, if the tiles are bricks a round sun comes out fat"
+  ],
+  "examples": [
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "Drawn with pixels that appeared taller than wide on monitors of its time."
+    },
+    {
+      "work": "DVD-Video",
+      "kind": "standard",
+      "year": 1996,
+      "how": "The same number of pixels serves both narrow and wide pictures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Technical Note TN2162: Uncompressed Y'CbCr Video in QuickTime Files",
+      "url": "https://developer.apple.com/library/archive/technotes/tn2162/_index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pixel aspect ratio",
+      "url": "https://en.wikipedia.org/wiki/Pixel_aspect_ratio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

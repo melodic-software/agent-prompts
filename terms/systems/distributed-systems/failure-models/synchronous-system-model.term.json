@@ -1,0 +1,50 @@
+{
+  "term": "Synchronous system model",
+  "aka": ["Synchronous network model", "Synchronous model"],
+  "meaning": "You assume that every message arrives and every step finishes within a known maximum time, so silence beyond that proves that the other machine has failed.",
+  "definition": "System model assuming known upper bounds on message delay and processing time.",
+  "phrases": [
+    "can I be certain a silent computer is dead, not slow",
+    "design an algorithm where messages always arrive within a known time",
+    "textbook proof works in rounds with a fixed upper limit on delay",
+    "i need to be sure that no answer means broken and not just late",
+    "byzantine generals paper where a message that stays away can always be noticed",
+    "our professor lets all computers send and receive in neat rounds",
+    "known upper bound on message delay",
+    "if trains were never late, a missing train would have to be broken down"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Lists it among the timing assumptions and calls it unrealistic for most systems."
+    },
+    {
+      "work": "Consensus in the Presence of Partial Synchrony",
+      "kind": "paper",
+      "year": 1988,
+      "how": "Places its own models between this one and the asynchronous one."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Decentralized Thoughts: Synchrony, Asynchrony and Partial synchrony",
+      "url": "https://decentralizedthoughts.github.io/2019-06-01-2019-5-31-models/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Martin Kleppmann: How to do distributed locking",
+      "url": "https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

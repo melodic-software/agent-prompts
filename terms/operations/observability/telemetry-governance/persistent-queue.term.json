@@ -1,0 +1,38 @@
+{
+  "term": "Persistent queue",
+  "aka": ["persistent sending queue"],
+  "meaning": "Monitoring data waiting to be sent is kept on disk, so nothing is lost when the sender restarts or the receiving end is down for a while.",
+  "definition": "Disk-backed queue buffering outgoing telemetry so that it survives restarts and crashes.",
+  "phrases": [
+    "we lost monitoring data when the collector restarted",
+    "keep unsent logs on disk until the server is back",
+    "gap in our dashboards after the monitoring backend was down",
+    "collector pod gets killed and everything it hadn't delivered yet is gone",
+    "logstash setting that writes waiting events to the drive instead of memory",
+    "folder on the agent fills with waiting files while the server is unreachable",
+    "disk buffer telemetry survives restart",
+    "like a postman storing letters in a locked box while the road is flooded, for logs"
+  ],
+  "examples": [
+    {
+      "work": "OpenTelemetry Collector",
+      "kind": "software",
+      "year": null,
+      "how": "Its exporters can keep their sending queue in file storage."
+    }
+  ],
+  "sources": [
+    {
+      "title": "elastic.co",
+      "url": "https://www.elastic.co/docs/reference/logstash/persistent-queues",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exporter Helper | OpenTelemetry Collector",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector/blob/main/exporter/exporterhelper/README.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

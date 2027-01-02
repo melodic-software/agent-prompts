@@ -1,0 +1,44 @@
+{
+  "term": "Additive display",
+  "aka": ["additive see-through display"],
+  "meaning": "These smart glasses can only put light on top of what I see, so black parts of the picture are see-through and dark things look like ghosts.",
+  "definition": "See-through display that adds light to the real view, so it cannot darken and black appears transparent.",
+  "phrases": [
+    "why is black invisible in my smart glasses",
+    "make dark objects look solid in see-through glasses",
+    "floating pictures look washed out and ghostly near a bright window",
+    "my hologram's dark jacket vanishes, only the shiny buttons are left",
+    "on hololens my dark grey model is nearly invisible",
+    "i can see the wall through the picture, worst when the wall is white",
+    "glasses only brighten, never darken",
+    "a slide projector cannot throw shade on a wall, is it the same with these glasses"
+  ],
+  "examples": [
+    {
+      "work": "Magic Leap One",
+      "kind": "device",
+      "year": null,
+      "how": "Clear lenses add glowing images over the real surroundings."
+    },
+    {
+      "work": "Microsoft HoloLens 2",
+      "kind": "device",
+      "year": null,
+      "how": "Holograms are light added to the real room; black looks transparent."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Color, light, and materials",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/color-light-and-materials",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The OpenXR Specification",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

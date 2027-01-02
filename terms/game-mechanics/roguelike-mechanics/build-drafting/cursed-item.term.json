@@ -1,0 +1,51 @@
+{
+  "term": "Cursed item",
+  "aka": [],
+  "meaning": "Gear that harms or hinders you once you put it on, and often cannot be taken off again until you find a magical remedy.",
+  "definition": "Item carrying a harmful enchantment, in classic roguelikes often impossible to unequip until the curse is lifted.",
+  "phrases": [
+    "put on a ring and now I cannot take it off",
+    "equipment that looks normal but secretly makes me weaker",
+    "sword stuck to my hand in NetHack",
+    "i want loot that can backfire and stays on the hero until he finds help",
+    "baldur's gate belt that changes your body and will not come off",
+    "put the helmet on, my strength dropped and the remove button does nothing",
+    "harmful gear stuck on hero",
+    "great-aunt's ring brings bad luck and will not slip off the finger"
+  ],
+  "examples": [
+    {
+      "work": "Pixel Dungeon",
+      "kind": "game",
+      "year": 2012,
+      "how": "Unknown weapons, armor and rings can turn out to be cursed."
+    },
+    {
+      "work": "NetHack",
+      "kind": "game",
+      "year": 1987,
+      "how": "Every item can be blessed, uncursed or cursed."
+    },
+    {
+      "work": "Rogue",
+      "kind": "game",
+      "year": 1980,
+      "how": "Some rings and armor are cursed and cannot be removed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Angband manual: Exploring the dungeon",
+      "url": "https://angband.readthedocs.io/en/latest/dungeon.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beatitude - NetHack Wiki",
+      "url": "https://nethackwiki.com/wiki/Beatitude",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

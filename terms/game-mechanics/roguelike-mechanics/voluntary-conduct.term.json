@@ -1,0 +1,45 @@
+{
+  "term": "Voluntary conduct",
+  "aka": ["conduct"],
+  "meaning": "You choose to play under a restriction of your own, such as never killing or never eating meat, and the game keeps track and mentions it at the end.",
+  "definition": "Self-imposed challenge restriction that the game tracks and reports, such as pacifism in NetHack.",
+  "phrases": [
+    "the game noticed that I finished without killing anyone",
+    "recognize players who limit themselves, without forcing it on them",
+    "finishing NetHack as a vegetarian and seeing it listed at the end",
+    "i beat it normally, now i want to do it without hurting anyone and have proof",
+    "dishonored page after the mission that says i killed nobody and was never seen",
+    "at the end the game wrote 'never prayed, never read a book' about me",
+    "self-imposed restriction recorded by game",
+    "it's fasting for gamers: nobody makes me, but someone should write it down"
+  ],
+  "examples": [
+    {
+      "work": "Dishonored",
+      "kind": "game",
+      "year": 2012,
+      "how": "The game recognizes players who finish without killing anyone or being seen."
+    },
+    {
+      "work": "NetHack",
+      "kind": "game",
+      "year": 1987,
+      "how": "The game tracks restrictions such as pacifism and vegetarianism, and reports them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/design/special-game-modes-in-a-roguelike-context",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conduct, NetHack Wiki",
+      "url": "https://nethackwiki.com/wiki/Conduct",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

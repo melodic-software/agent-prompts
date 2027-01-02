@@ -1,0 +1,44 @@
+{
+  "term": "Localization",
+  "aka": ["l10n"],
+  "meaning": "A game or app made for one country is adapted for another: not just its words, but also its pictures, money, dates and jokes.",
+  "definition": "Adaptation of a product to a target locale: translation, formats, imagery, culture and legal requirements.",
+  "phrases": [
+    "adapt our app for Japan, not only translate the words",
+    "the Japanese version of this film shows different food",
+    "what is it called when a game is remade for another country's players",
+    "our quiz is full of american tv jokes and we want to sell it in france",
+    "ace attorney moved from japan to los angeles in the english game",
+    "in the swedish edition they pay in crowns and the school looks swedish",
+    "adapt game for another country",
+    "my play is set in ohio, for munich i change the names, the jokes and the beer"
+  ],
+  "examples": [
+    {
+      "work": "Inside Out",
+      "kind": "film",
+      "year": 2015,
+      "how": "Broccoli became green bell peppers in the Japanese version"
+    },
+    {
+      "work": "Phoenix Wright: Ace Attorney",
+      "kind": "game",
+      "year": 2001,
+      "how": "The English version moves the Japanese setting to Los Angeles"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Localization vs. Internationalization",
+      "url": "https://www.w3.org/International/questions/qa-i18n",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Internationalization and localization",
+      "url": "https://en.wikipedia.org/wiki/Internationalization_and_localization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

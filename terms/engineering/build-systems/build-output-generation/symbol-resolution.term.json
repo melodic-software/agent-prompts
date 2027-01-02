@@ -1,0 +1,50 @@
+{
+  "term": "Symbol resolution",
+  "aka": [],
+  "meaning": "While separately compiled files are joined into a program, every function name that one file uses is matched with the file that really contains it.",
+  "definition": "Linker step matching each symbol reference with exactly one definition among the inputs.",
+  "phrases": [
+    "undefined reference error although the function exists in another file",
+    "which step connects a function call to code in another file",
+    "duplicate definition error when I combine two compiled files",
+    "fine in one file, but split in two it says it cannot find my function",
+    "lnk2019 in visual studio, what was it trying to do there",
+    "i changed the order of the -l options and suddenly it builds",
+    "match function names across object files",
+    "every name somebody calls out must belong to precisely one person in the room, for .o files"
+  ],
+  "examples": [
+    {
+      "work": "GNU ld",
+      "kind": "software",
+      "year": null,
+      "how": "Reports an undefined reference when it finds no definition."
+    },
+    {
+      "work": "LLD",
+      "kind": "software",
+      "year": null,
+      "how": "Matches names across object files and libraries when it links."
+    },
+    {
+      "work": "Microsoft Visual C++",
+      "kind": "software",
+      "year": null,
+      "how": "Reports an unresolved external symbol if a definition is missing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "LLVM Link Time Optimization: Design and Implementation",
+      "url": "https://llvm.org/docs/LinkTimeOptimization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Symbol processing",
+      "url": "https://maskray.me/blog/2021-06-20-symbol-processing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Pseudolocale",
+  "aka": [],
+  "meaning": "A made-up language that developers pick in the device settings, which shows readable English with odd accents, extra length or reversed direction.",
+  "definition": "Artificial test locale that shows source text altered but still readable instead of a translation.",
+  "phrases": [
+    "what is the strange English (XA) entry in my phone's language list",
+    "choose a fake language on the test phone to find untranslated text",
+    "which fake language code makes my app run right to left",
+    "want to switch my test phone to a pretend language to check the screens",
+    "android has a hidden ar-XB entry that turns english words backwards",
+    "the phone's list of languages has one with funny accents that no country speaks",
+    "fake test language in device settings",
+    "i picked a language on dad's work phone and now all words wear silly hats"
+  ],
+  "examples": [
+    {
+      "work": "Android",
+      "kind": "software",
+      "year": null,
+      "how": "Offers developers fake languages for accented and for right-to-left text."
+    },
+    {
+      "work": "Microsoft Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Includes fake languages for testing whether programs can be translated."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pseudolocalization (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pseudolocalization",
+      "url": "https://en.wikipedia.org/wiki/Pseudolocalization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

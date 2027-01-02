@@ -1,0 +1,56 @@
+{
+  "term": "Watch mode",
+  "aka": [],
+  "meaning": "I start a tool once and leave it running. Whenever I save a file, it notices and does its job again by itself.",
+  "definition": "Tool mode that watches files and reruns its task when they change.",
+  "phrases": [
+    "rerun my tests automatically every time I save a file",
+    "tired of typing the same build command after each edit",
+    "terminal stays open and compiles again when a file changes",
+    "i forget to run the tests after saving and notice the mistake much later",
+    "jest can stay open and check again as soon as i change something",
+    "i press save and the other window starts working without me touching it",
+    "automatically run again on file change",
+    "a dog that sleeps beside my files and jumps up whenever i change one"
+  ],
+  "examples": [
+    {
+      "work": "Jest",
+      "kind": "software",
+      "year": null,
+      "how": "Can rerun the tests related to changed files."
+    },
+    {
+      "work": "Node.js",
+      "kind": "software",
+      "year": null,
+      "how": "Can restart a program when its files change."
+    },
+    {
+      "work": "TypeScript",
+      "kind": "software",
+      "year": null,
+      "how": "The compiler can stay running and recompile after each change."
+    },
+    {
+      "work": "Vitest",
+      "kind": "software",
+      "year": null,
+      "how": "Reruns affected tests during development when files change."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Command-line API, Node.js",
+      "url": "https://nodejs.org/api/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Features, Vitest",
+      "url": "https://vitest.dev/guide/features",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

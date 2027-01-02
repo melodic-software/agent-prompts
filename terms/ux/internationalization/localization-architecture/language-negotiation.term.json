@@ -1,0 +1,44 @@
+{
+  "term": "Language negotiation",
+  "aka": ["locale negotiation"],
+  "meaning": "A website opens in German for one visitor and Spanish for another at the same address, because each browser says what its owner prefers to read.",
+  "definition": "Content negotiation in which a server selects a language version from the browser's stated preferences.",
+  "phrases": [
+    "same web address shows my friend another language than me",
+    "make my site open in the visitor's preferred language automatically",
+    "website picked German by itself from my browser settings",
+    "our hotel site should greet french guests in french without a click",
+    "mozilla's help pages open in french for me and in english for my colleague, same link",
+    "i typed the same address on two computers and got two different languages",
+    "server picks best language automatically",
+    "the waiter knows which menus he has and what you can read, and hands you one"
+  ],
+  "examples": [
+    {
+      "work": "HTTP/1.1",
+      "kind": "standard",
+      "year": 1997,
+      "how": "Defines the request header that lists preferred languages"
+    },
+    {
+      "work": "Debian website",
+      "kind": "website",
+      "year": null,
+      "how": "Serves translated pages according to the browser's language preferences"
+    }
+  ],
+  "sources": [
+    {
+      "title": "When to use language negotiation",
+      "url": "https://www.w3.org/International/questions/qa-when-lang-neg",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Content negotiation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Content_negotiation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

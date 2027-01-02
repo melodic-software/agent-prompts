@@ -1,0 +1,44 @@
+{
+  "term": "Error handling",
+  "aka": [],
+  "meaning": "What a program does when something goes wrong, such as a missing file or a lost connection: notice it, then recover, retry or tell the user.",
+  "definition": "Detection of, response to and recovery from failures and exceptional conditions in a program.",
+  "phrases": [
+    "app crashes when the file is missing instead of showing a message",
+    "make my program cope when the network fails",
+    "upload form just freezes when the connection drops",
+    "my script dies with a wall of red text whenever the wifi drops",
+    "try and catch in java, or if err != nil all over go",
+    "i typed a letter instead of a number and the whole program quit",
+    "exceptions catch recover show message",
+    "a plan b for when the computer trips over something"
+  ],
+  "examples": [
+    {
+      "work": "Clean Code",
+      "kind": "book",
+      "year": 2008,
+      "how": "Devotes a chapter to it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Error handling and Go - The Go Blog",
+      "url": "https://go.dev/blog/error-handling-and-go",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9000: QUIC",
+      "url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

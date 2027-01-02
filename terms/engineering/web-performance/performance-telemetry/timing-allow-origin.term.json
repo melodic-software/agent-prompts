@@ -1,0 +1,37 @@
+{
+  "term": "Timing-Allow-Origin",
+  "aka": ["TAO"],
+  "meaning": "Another server's permission note that lets your page see the detailed download times of its files, which otherwise show up as zeros for privacy reasons.",
+  "definition": "Response header naming origins allowed to read a resource's detailed timing information.",
+  "phrases": [
+    "download details of files from another server are all zero",
+    "let other sites read detailed load times of my files",
+    "why are connection times missing for pictures from our image server",
+    "cdn files report 0 for dns and connect in my visitor measurements",
+    "google fonts lets my page read its load details, my own cdn does not",
+    "i log how long each file took and the ones from elsewhere just say 0",
+    "header share load times cross domain",
+    "permission slip from the other school so i may look at their bus times"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Resource Timing - W3C",
+      "url": "https://www.w3.org/TR/resource-timing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fetch Standard, WHATWG",
+      "url": "https://fetch.spec.whatwg.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Timing-Allow-Origin header - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Timing-Allow-Origin",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

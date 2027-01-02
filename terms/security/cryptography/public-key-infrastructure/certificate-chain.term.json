@@ -1,0 +1,44 @@
+{
+  "term": "Certificate chain",
+  "aka": ["Certification path"],
+  "meaning": "A website's identity document is vouched for by an issuer, who is vouched for by a higher one, up to one that your device already trusts.",
+  "definition": "Ordered certificates, each signed by the next issuer, linking an end-entity certificate to a trust anchor.",
+  "phrases": [
+    "browser shows three certificates stacked above each other for one website, why",
+    "server works in my browser but other programs say the issuer is unknown",
+    "how does my computer trust a website it has never seen before",
+    "android phones reject our site while desktop is fine, something in between is missing",
+    "click the padlock in chrome and there's a little family tree of issuers",
+    "my file has three begin certificate parts, in what order do they go",
+    "leaf, intermediate, root",
+    "mayor vouches for the clerk, king vouches for the mayor, but for websites"
+  ],
+  "examples": [
+    {
+      "work": "RFC 5280",
+      "kind": "standard",
+      "year": 2008,
+      "how": "Defines how such certificate paths are built up and validated."
+    },
+    {
+      "work": "Firefox",
+      "kind": "software",
+      "year": null,
+      "how": "Its certificate viewer shows the site, intermediate and root certificates in tabs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 5280: Internet X.509 Public Key Infrastructure Certificate and CRL Profile",
+      "url": "https://www.rfc-editor.org/rfc/rfc5280",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chain of trust",
+      "url": "https://en.wikipedia.org/wiki/Chain_of_trust",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

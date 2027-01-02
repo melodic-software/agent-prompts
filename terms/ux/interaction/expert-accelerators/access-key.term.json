@@ -1,0 +1,44 @@
+{
+  "term": "Access key",
+  "aka": ["Mnemonic"],
+  "meaning": "Holding Alt makes small letters appear on or under the menus and buttons; pressing those letters one after another reaches any command without the mouse.",
+  "definition": "Keyboard shortcut letter assigned to a visible control or menu item, typically activated with Alt.",
+  "phrases": [
+    "one letter in each menu name is underlined, what is it for",
+    "let people press Alt and a letter to reach every button",
+    "letters pop up over the ribbon in Word when I press Alt",
+    "mouse is broken, how do i open the file menu with letters",
+    "old windows programs where alt f and then s saved the file",
+    "i pressed alt by mistake and now little letters sit on everything",
+    "underlined menu letter, alt, keyboard",
+    "the f in file has a line under it, is that a spelling mistake"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "On Windows, pressing Alt shows letters on the ribbon for the next key press."
+    },
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Letters combined with browser modifier keys open pages such as search or edit."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Access keys, Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/apps/design/input/access-keys",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Access key, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Access_key",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

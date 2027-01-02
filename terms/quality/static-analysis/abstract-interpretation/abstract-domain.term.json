@@ -1,0 +1,44 @@
+{
+  "term": "Abstract domain",
+  "aka": [],
+  "meaning": "When a tool reasons about code without running it: the chosen kind of simplified facts it tracks about values, such as only their sign, plus rules for calculating with them.",
+  "definition": "Set of abstract values and operations that stands in for concrete program values during abstract interpretation.",
+  "phrases": [
+    "my code checker only remembers plus or minus, not the actual numbers",
+    "choose which simplified facts a code checker tracks about variables",
+    "lecture where numbers were replaced by just positive, negative or zero",
+    "ranges are too rough for my checker, which other kind of facts could it keep",
+    "astrée papers list intervals, octagons and so on, what is each of those",
+    "the tool writes odd or even beside my variables and calculates with only that",
+    "kind of simplified values analyzer keeps",
+    "i only note red or black per customer, no amounts, and still add up the day"
+  ],
+  "examples": [
+    {
+      "work": "Abstract Interpretation: A Unified Lattice Model (Cousot and Cousot)",
+      "kind": "paper",
+      "year": 1977,
+      "how": "The paper defines program analysis over simplified sets of values."
+    },
+    {
+      "work": "Astrée",
+      "kind": "software",
+      "year": null,
+      "how": "The analyzer combines several of them to check control software."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Abstract interpretation",
+      "url": "https://en.wikipedia.org/wiki/Abstract_interpretation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

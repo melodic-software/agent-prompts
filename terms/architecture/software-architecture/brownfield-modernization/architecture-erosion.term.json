@@ -1,0 +1,38 @@
+{
+  "term": "Architecture erosion",
+  "aka": ["architectural erosion", "architectural decay"],
+  "meaning": "Quick fixes keep breaking the rules of a program's original design, until the real code contradicts the plan and every change gets harder.",
+  "definition": "Widening gap between intended and implemented architecture, caused by changes that violate the intended design.",
+  "phrases": [
+    "our code breaks its own design rules more every year",
+    "stop shortcuts from slowly ruining the structure of our system",
+    "screens now talk directly to the database although the plan forbids it",
+    "every release we cheat a little on the structure, now even small changes take weeks",
+    "the friday hotfix that skips the service layer and then stays forever",
+    "the plan says three layers, but i see wires going straight through everywhere",
+    "shortcuts broke the original design",
+    "each storm takes a bit of the coast until the house stands crooked, our code too"
+  ],
+  "examples": [
+    {
+      "work": "Foundations for the Study of Software Architecture",
+      "kind": "paper",
+      "year": 1992,
+      "how": "Names it as the result of violating the architecture."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Foundations for the Study of Software Architecture",
+      "url": "https://users.ece.utexas.edu/~perry/work/papers/swa-sen.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software architecture",
+      "url": "https://en.wikipedia.org/wiki/Software_architecture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "URL fragment",
+  "aka": ["Fragment identifier"],
+  "meaning": "The bit after the # in a web address that takes me straight to a certain spot on the page.",
+  "definition": "Part of a URL after #, identifying a location or secondary resource in the document.",
+  "phrases": [
+    "link that opens a long page at the right heading",
+    "what is the part after the # in a web address",
+    "Wikipedia contents list changes the end of the address when clicked",
+    "send someone straight to chapter 5 of my long page instead of telling them to scroll",
+    "github readme headings have a little chain icon that gives a link to that spot",
+    "i click a heading in the contents and the page jumps down without loading",
+    "link to spot within page",
+    "what does the hashtag at the end of a web link do, is it like on instagram"
+  ],
+  "examples": [
+    {
+      "work": "RFC 3986",
+      "kind": "standard",
+      "year": 2005,
+      "how": "Defines this part of an address."
+    },
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Links in the contents list jump to article sections."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 3986",
+      "url": "https://www.rfc-editor.org/rfc/rfc3986",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "URI fragment",
+      "url": "https://en.wikipedia.org/wiki/URL_fragment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

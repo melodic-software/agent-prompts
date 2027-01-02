@@ -1,0 +1,56 @@
+{
+  "term": "Syncopation",
+  "aka": [],
+  "meaning": "The strong notes land where you do not expect them, between the beats you tap with your foot, so the music feels catchy and off balance.",
+  "definition": "Accentuation of weak beats or offbeats against the prevailing pulse.",
+  "phrases": [
+    "the accents fall in between my foot taps",
+    "my melody is too square, how do I make it groove",
+    "ragtime piano where the right hand keeps missing the beat on purpose",
+    "my tune lands on every count like a nursery rhyme, i want hits that surprise",
+    "stevie wonder's superstition, that keyboard riff poking into the gaps of the drums",
+    "i clap along and the singer always comes in just before or after my clap",
+    "notes between the beats, catchy",
+    "in dance class we step on the 'and' instead of on the number"
+  ],
+  "examples": [
+    {
+      "work": "The Sting",
+      "kind": "film",
+      "year": 1973,
+      "how": "Its ragtime piano score puts melody accents between the steady bass notes."
+    },
+    {
+      "work": "Superstition",
+      "kind": "music",
+      "year": 1972,
+      "how": "Stevie Wonder's keyboard riff keeps landing between the drum beats."
+    },
+    {
+      "work": "Maple Leaf Rag",
+      "kind": "music",
+      "year": 1899,
+      "how": "The right hand plays off-beat accents over a marching left hand."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Syncopation",
+      "url": "https://en.wikipedia.org/wiki/Syncopation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pacing, The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/preproduction/pacing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dev.to",
+      "url": "https://dev.to/hermeshorizon/designing-rhythm-game-difficulty-how-we-scaled-from-80-to-140-bpm-across-5-elemental-realms-2bi7",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

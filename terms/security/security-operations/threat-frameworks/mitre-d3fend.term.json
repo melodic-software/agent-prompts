@@ -1,0 +1,38 @@
+{
+  "term": "MITRE D3FEND",
+  "aka": ["D3FEND"],
+  "meaning": "A free public reference that sorts the protective measures against hackers into a big linked table, as the counterpart to the well-known table of attack methods.",
+  "definition": "MITRE knowledge graph of defensive countermeasures, mapped to the digital artifacts and offensive techniques they address.",
+  "phrases": [
+    "is there a table like the hacker methods one, but for defenses",
+    "find which protective measures counter a certain attack method",
+    "need common names for security measures when comparing two products",
+    "we know which attacks hit us, now i need a catalogue of countermeasures with standard names",
+    "like the pokemon type chart, but showing which protection beats which hacker trick",
+    "website with columns harden, detect, isolate, deceive, evict and lots of boxes underneath",
+    "countermeasure matrix linked to attacks",
+    "chess player here, attackers have their opening book, is there one for the defending side in computer security"
+  ],
+  "examples": [
+    {
+      "work": "MITRE D3FEND website",
+      "kind": "website",
+      "year": null,
+      "how": "Shows the table of defenses and their links to attacks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MITRE D3FEND",
+      "url": "https://d3fend.mitre.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Brute-force attack",
+      "url": "https://en.wikipedia.org/wiki/Brute-force_attack",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Elevation map",
+  "aka": [],
+  "meaning": "A layer of an invented world that stores how far each place lies above or below the sea, so that coasts, climate and landscapes follow from it.",
+  "definition": "Map of height above or below sea level per location, used to derive coasts, climate and biomes.",
+  "phrases": [
+    "layer that says which places are sea, lowland or mountain",
+    "I need to know which parts of my random world lie under water",
+    "colored world overview from deep blue sea to white peaks",
+    "to place beaches i first need to know how far everything is above the sea",
+    "school atlas page with green lowlands and brown mountains, but for my own world",
+    "blue is deep, green is flat, white is high on my invented continent",
+    "world layer height above sea",
+    "which countries of my fantasy world get wet feet if the ocean rises"
+  ],
+  "examples": [
+    {
+      "work": "Dwarf Fortress",
+      "kind": "game",
+      "year": 2006,
+      "how": "Builds each world from height, rainfall, temperature and other layers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Making maps with noise functions",
+      "url": "https://www.redblobgames.com/maps/terrain-from-noise/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 2: Terrain Rendering Using GPU-Based Geometry Clipmaps",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-i-geometric-complexity/chapter-2-terrain-rendering-using-gpu-based-geometry",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

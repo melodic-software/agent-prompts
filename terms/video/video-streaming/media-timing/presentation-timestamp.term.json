@@ -1,0 +1,44 @@
+{
+  "term": "Presentation timestamp",
+  "aka": ["PTS"],
+  "meaning": "A small time mark on every picture and piece of sound in a video file, telling the player exactly when to show or play it.",
+  "definition": "Timestamp stating when a coded video or audio unit must be presented.",
+  "phrases": [
+    "Joined clips play with sound drifting because the time marks are wrong",
+    "Tell the player exactly when each picture must appear",
+    "Converter warns about missing or backward time values in my file",
+    "pictures show up in the wrong order after i glued two recordings together",
+    "the seconds number ffprobe prints beside every picture",
+    "every picture has a little clock note saying show me at 3.2 seconds",
+    "when to show each picture, tag",
+    "like the stage manager's cue sheet, who comes on at which second"
+  ],
+  "examples": [
+    {
+      "work": "MPEG-2 Systems",
+      "kind": "standard",
+      "year": 1995,
+      "how": "Stores these times in broadcast and DVD streams."
+    },
+    {
+      "work": "FFmpeg",
+      "kind": "software",
+      "year": null,
+      "how": "Shows and changes these values when converting files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Presentation timestamp (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Presentation_timestamp",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

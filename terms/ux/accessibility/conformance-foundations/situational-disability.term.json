@@ -1,0 +1,38 @@
+{
+  "term": "Situational disability",
+  "aka": ["situational impairment", "situational limitation"],
+  "meaning": "Circumstances, not the body, briefly stop someone from seeing, hearing or using a hand: bright sun, a loud bar, a shopping bag in one arm.",
+  "definition": "Temporary, context-induced limitation, such as glare, noise or occupied hands, that mimics a disability.",
+  "phrases": [
+    "Can't read my phone in bright sunlight, is that a design issue?",
+    "Design for people who carry a baby and have one hand free",
+    "Watching videos on a noisy train without hearing anything",
+    "pushing a pram i can't reach the top of the phone with my thumb",
+    "in a quiet place nobody may speak, what is a limit that comes from the place",
+    "gloves on in the snow and the touchscreen ignores me",
+    "limited by surroundings, not health",
+    "i'm a chef with dough on both hands, for ten minutes i can't touch any screen"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Inclusive Design",
+      "kind": "website",
+      "year": null,
+      "how": "Shows permanent, temporary and situational limits side by side in its persona spectrum."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Web Accessibility",
+      "url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Information and communication technology: Revised 508 Standards",
+      "url": "https://www.access-board.gov/ict/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

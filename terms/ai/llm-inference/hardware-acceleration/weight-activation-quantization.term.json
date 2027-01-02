@@ -1,0 +1,44 @@
+{
+  "term": "Weight-activation quantization",
+  "aka": ["weight and activation quantization"],
+  "meaning": "Shrinking an AI by rounding both its stored numbers and the signals that flow through it, so the arithmetic itself also runs in low precision.",
+  "definition": "Quantization of both weights and activations, enabling low-precision arithmetic.",
+  "phrases": [
+    "compressed model takes less memory but runs no faster",
+    "run the calculations themselves in eight bits, not only the storage",
+    "what do labels like W8A8 on a compressed model mean",
+    "our chip only does whole-number math, so the signals must be converted too",
+    "qualcomm's hexagon chip in phones wants the signals in small numbers too, not just the file",
+    "both the w and the a in the file name have an 8 behind them",
+    "round stored numbers and signals both",
+    "not only the recipe is in whole spoons, the cook also measures every in-between step that way"
+  ],
+  "examples": [
+    {
+      "work": "SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models",
+      "kind": "paper",
+      "year": 2022,
+      "how": "Brings weights and activations of large language models to INT8."
+    },
+    {
+      "work": "TensorRT-LLM",
+      "kind": "software",
+      "year": null,
+      "how": "Runs models with weights and activations in INT8 or FP8."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://www.arxiv.org/pdf/2407.11534v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OmniQuant, OpenGVLab on GitHub",
+      "url": "https://github.com/OpenGVLab/OmniQuant",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Font weight",
+  "aka": ["type weight", "typeface weight"],
+  "meaning": "How thick or thin the strokes of the letters are, from hairline to very fat, within the same lettering style.",
+  "definition": "Stroke thickness of a typeface style, graded from thin through regular to black.",
+  "phrases": [
+    "make the headline letters thicker than the rest",
+    "letters are so thin I can hardly read them",
+    "what the number 400 or 700 means in website text settings",
+    "caption disappears on the pale background, i'd like the letters sturdier but in the same font",
+    "powerpoint lists one font as light, semibold and black, what is that scale",
+    "some words look written with a fine pen, others with a fat marker, same lettering though",
+    "light medium bold heavy letters",
+    "how many kilos do the letters have, i want chubby ones"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "The bold button switches to a heavier version of the font."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Font weight - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Font_weight",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "font-weight - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

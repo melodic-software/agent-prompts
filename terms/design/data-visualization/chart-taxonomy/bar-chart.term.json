@@ -1,0 +1,44 @@
+{
+  "term": "Bar chart",
+  "aka": ["bar graph", "bar plot"],
+  "meaning": "Plain rectangles side by side, one for each thing, where a longer rectangle means a bigger number, so you see at once which is largest.",
+  "definition": "Chart comparing values across categories by the lengths of bars from a common baseline.",
+  "phrases": [
+    "graph with rectangles of different heights for each category",
+    "compare sales of five shops in one simple picture",
+    "opinion poll graphic with one column for every party",
+    "want to see at a glance which of our eight ice cream flavours sells best",
+    "screen time on my iphone shows one block per day of the week",
+    "i colour in squares on graph paper, one tower per favourite pet",
+    "columns side by side comparing amounts",
+    "skyscrapers for numbers, and the tallest tower is the winner"
+  ],
+  "examples": [
+    {
+      "work": "The Commercial and Political Atlas",
+      "kind": "book",
+      "year": 1786,
+      "how": "Compares Scotland's imports and exports by country with bars."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data visualisation: charts (Government Analysis Function)",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Timing in turn-taking and its implications for processing models of language (Frontiers in Psychology)",
+      "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2015.00509/full",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bar chart",
+      "url": "https://en.wikipedia.org/wiki/Bar_chart",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

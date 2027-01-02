@@ -1,0 +1,38 @@
+{
+  "term": "Button release",
+  "aka": ["key up"],
+  "meaning": "The moment you let go of a button, which the game uses as its own signal, for example to let an arrow fly.",
+  "definition": "Input event fired once when a button changes from down to up.",
+  "phrases": [
+    "arrow flies when I let go, not when I push",
+    "run code when the player lifts the finger from a key",
+    "jump gets cut short as soon as I let go",
+    "the slingshot should fire when the finger goes off, not before",
+    "in angry birds the bird flies as soon as i lift my finger",
+    "nothing happens while i push, only when my thumb comes up",
+    "lifting finger triggers action",
+    "balloon whizzes off the moment i stop pinching it, do that with a key"
+  ],
+  "examples": [
+    {
+      "work": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "year": 2017,
+      "how": "Letting go of the bow button shoots the arrow."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Keyboard Input, Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/learnwin32/keyboard-input",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pointer Events",
+      "url": "https://www.w3.org/TR/pointerevents/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

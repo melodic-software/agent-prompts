@@ -1,0 +1,50 @@
+{
+  "term": "Pre-filtering",
+  "aka": [],
+  "meaning": "Everything that breaks a condition, such as the wrong price or missing access rights, is ruled out first, and only the rest is searched for the best matches.",
+  "definition": "Filtering applied before or during search, so that only matching documents compete for the top results.",
+  "phrases": [
+    "only look through documents this user may see, before finding the closest matches",
+    "narrow down by date first and then run the similarity search",
+    "chatbot must never even consider files of another customer",
+    "staff must not see hr files in answers, so take them out before matching even begins",
+    "weaviate makes a list of permitted objects first and then looks for neighbors among them",
+    "i tick 'under 50 euros' and still get a full page of good suggestions",
+    "restrict candidates first, rank afterwards",
+    "like a bouncer checking ids at the door, and the talent show happens inside"
+  ],
+  "examples": [
+    {
+      "work": "Azure AI Search",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as one mode for filters in vector queries."
+    },
+    {
+      "work": "Weaviate",
+      "kind": "software",
+      "year": null,
+      "how": "Builds a list of allowed objects before the vector search."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Filtering",
+      "url": "https://docs.weaviate.io/weaviate/concepts/filtering",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Azure AI Search: Filters in vector queries",
+      "url": "https://learn.microsoft.com/en-us/azure/search/vector-search-filters",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Complete Guide to Filtering in Vector Search",
+      "url": "https://qdrant.tech/articles/vector-search-filtering/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

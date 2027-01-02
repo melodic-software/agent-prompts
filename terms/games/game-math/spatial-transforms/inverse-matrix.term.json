@@ -1,0 +1,37 @@
+{
+  "term": "Inverse matrix",
+  "aka": ["Matrix inverse", "Matrix inversion"],
+  "meaning": "The grid of numbers that exactly undoes what another grid of numbers did to points, such as moving, turning or stretching them.",
+  "definition": "Square matrix whose product with the original gives the identity matrix, undoing its transformation.",
+  "phrases": [
+    "undo a rotation and move that I applied to an object",
+    "get a clicked world position back into the object's own space",
+    "which table of numbers reverses my transform in the graphics engine",
+    "i moved and spun my ship with one matrix and need the way back",
+    "hill cipher in code club, one number table scrambles, which one unscrambles",
+    "i multiply both tables and get ones on the diagonal and zeros elsewhere",
+    "undo table for a transformation",
+    "locksmith, this key of numbers locks it, which key of numbers opens it again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2010.13888",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Invertible matrix",
+      "url": "https://en.wikipedia.org/wiki/Invertible_matrix",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Red Blob Games: Implementation of Hex Grids",
+      "url": "https://www.redblobgames.com/grids/hexagons/implementation.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

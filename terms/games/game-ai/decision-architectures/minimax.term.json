@@ -1,0 +1,44 @@
+{
+  "term": "Minimax",
+  "aka": ["minimax search", "minimax algorithm"],
+  "meaning": "A chess program picks its move by assuming that you will always give the reply that hurts it most.",
+  "definition": "Adversarial search choosing the move with the best outcome against optimal opposition.",
+  "phrases": [
+    "computer picks the move that is safest against my best reply",
+    "program a tic-tac-toe opponent that never loses",
+    "look ahead through my moves and the opponent's answers in turn",
+    "my noughts and crosses program should expect me to play my best",
+    "wargames computer playing tic-tac-toe until it sees that nobody can win",
+    "it checks the worst thing i could do back before it moves",
+    "best move against perfect opponent",
+    "grandpa at checkers always asks 'what's the nastiest answer you have'"
+  ],
+  "examples": [
+    {
+      "work": "Deep Blue versus Garry Kasparov",
+      "kind": "event",
+      "year": 1997,
+      "how": "The chess computer searched moves and best replies far ahead."
+    },
+    {
+      "work": "Programming a Computer for Playing Chess",
+      "kind": "paper",
+      "year": 1950,
+      "how": "Claude Shannon describes choosing chess moves against the best replies."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Minimax - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Minimax",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "chessprogramming.org",
+      "url": "https://www.chessprogramming.org/Alpha-Beta",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

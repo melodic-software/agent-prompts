@@ -1,0 +1,44 @@
+{
+  "term": "Data freshness",
+  "aka": ["Freshness"],
+  "meaning": "How up to date the stored information is: how long ago it last got new entries, compared with what people expect.",
+  "definition": "Data quality dimension measuring recency, typically the time elapsed since the last update or newest event.",
+  "phrases": [
+    "is this dashboard from today or from last week",
+    "alert me when a table has not been updated since yesterday",
+    "report shows \"last updated three days ago\" and I need today's numbers",
+    "we ordered stock based on numbers that turned out to be four days old",
+    "weather app says updated 5 minutes ago, i want that small line on our reports",
+    "i look at the report and can't tell whether this morning's sales are in it",
+    "how old are these numbers",
+    "is there a best before date for tables, like on milk"
+  ],
+  "examples": [
+    {
+      "work": "dbt",
+      "kind": "software",
+      "year": null,
+      "how": "It can check how old the source tables are and warn."
+    },
+    {
+      "work": "Monte Carlo",
+      "kind": "software",
+      "year": null,
+      "how": "It alerts people when a table is not updated as usual."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Source freshness, dbt documentation",
+      "url": "https://docs.getdbt.com/docs/deploy/source-freshness",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

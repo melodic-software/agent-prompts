@@ -1,0 +1,50 @@
+{
+  "term": "Context API",
+  "aka": ["context", "provide/inject"],
+  "meaning": "A part high up in an app makes a value, such as the color theme, available to everything below it, without each part in between handing it on.",
+  "definition": "Component tree mechanism supplying a value to any descendant without passing props.",
+  "phrases": [
+    "passing the same value down through ten components",
+    "share the logged-in user with every nested part",
+    "React way to reach the theme from deep inside",
+    "sick of handing the language setting through every layer just for one button at the bottom",
+    "flutter has inherited widgets for this, what does react use",
+    "a wrapper called provider sits around my whole app and any part can read the user",
+    "react share value without props",
+    "like wifi in the house, any room gets it without a cable, for react"
+  ],
+  "examples": [
+    {
+      "work": "React",
+      "kind": "software",
+      "year": null,
+      "how": "createContext and useContext pass values deep into the component tree."
+    },
+    {
+      "work": "Svelte",
+      "kind": "software",
+      "year": null,
+      "how": "setContext and getContext share values with nested components."
+    },
+    {
+      "work": "Vue.js",
+      "kind": "software",
+      "year": null,
+      "how": "Offers the same idea under the names provide and inject."
+    }
+  ],
+  "sources": [
+    {
+      "title": "React: Context",
+      "url": "https://legacy.reactjs.org/docs/context.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Passing Data Deeply with Context, React",
+      "url": "https://react.dev/learn/passing-data-deeply-with-context",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

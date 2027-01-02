@@ -1,0 +1,38 @@
+{
+  "term": "Screen-space effect",
+  "aka": [],
+  "meaning": "A family of picture tricks, such as soft corner shading or mirror images, worked out only from the image already drawn and its distances, not from the whole 3D world.",
+  "definition": "Effect computed from already rendered screen buffers, such as color and depth, not full scene geometry.",
+  "phrases": [
+    "reflections in the water disappear when I look down",
+    "dark corners flicker at the edge of the picture",
+    "effect that only knows what the camera sees right now",
+    "reflection and corner shade break at the picture border, is there one reason for all of them",
+    "crysis did corner darkness from the flat image alone, are there more tricks like that",
+    "when the lamp leaves the picture, its mirror image in the puddle goes too",
+    "tricks from color and depth image",
+    "retoucher who only has the photo and cannot walk around in the room"
+  ],
+  "examples": [
+    {
+      "work": "Crysis",
+      "kind": "game",
+      "year": 2007,
+      "how": "Known for introducing screen-space ambient occlusion, the soft darkening in corners."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Single Pass Stereo rendering",
+      "url": "https://docs.unity3d.com/2019.4/Documentation/Manual/SinglePassStereoRendering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ray marching",
+      "url": "https://en.wikipedia.org/wiki/Ray_marching",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

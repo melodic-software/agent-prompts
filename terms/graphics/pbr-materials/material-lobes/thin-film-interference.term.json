@@ -1,0 +1,38 @@
+{
+  "term": "Thin-film interference",
+  "aka": ["thin-film iridescence"],
+  "meaning": "Shifting rainbow colors on soap bubbles or oil puddles, because light bouncing off the front and back of a very thin layer adds up or cancels.",
+  "definition": "Color from interference between reflections off both faces of a wavelength-thin layer.",
+  "phrases": [
+    "rainbow colors on a soap bubble that change as it moves",
+    "why does oil on a wet road show colored rings",
+    "get the blue and purple shimmer of heated steel in a render",
+    "my soap bubble render is plain gray, i want those swirling pinks and greens",
+    "why do my glasses have a green or purple sheen when i tilt them",
+    "puddle at the gas station shows swirling colors that change when i walk past",
+    "swirly color sheen oily layer",
+    "does somebody put paint in bubbles or why are they pink and green"
+  ],
+  "examples": [
+    {
+      "work": "A Practical Extension to Microfacet Theory for the Modeling of Varying Iridescence",
+      "kind": "paper",
+      "year": 2017,
+      "how": "Paper by Belcour and Barla that adds thin films to rendered materials"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenPBR Surface specification",
+      "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Thin-film interference - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Thin-film_interference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

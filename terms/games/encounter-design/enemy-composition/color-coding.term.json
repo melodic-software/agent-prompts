@@ -1,0 +1,44 @@
+{
+  "term": "Color coding",
+  "aka": [],
+  "meaning": "Each group, type or line always gets its own fixed color, so that people recognize at a glance what belongs together.",
+  "definition": "Visual encoding that assigns fixed colors to categories, states or groups.",
+  "phrases": [
+    "give every category its own color so people find things fast",
+    "I want players to tell enemy types apart by color",
+    "subway map where every line has a different color",
+    "our filing cabinet is a mess, i want to spot invoices without reading",
+    "pikmin, where red ones survive fire and blue ones can swim",
+    "work is blue in my calendar, family is green, sports is orange",
+    "different color per category labels",
+    "like the brown, blue and green-yellow wires in a wall, but for school folders"
+  ],
+  "examples": [
+    {
+      "work": "Splatoon",
+      "kind": "game",
+      "year": 2015,
+      "how": "Each team's ink has its own color and shows who holds the ground."
+    },
+    {
+      "work": "London Underground map",
+      "kind": "artwork",
+      "year": 1933,
+      "how": "Harry Beck's diagram shows each line in its own color."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/en/blog/games/e-book-for-level-designers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color code",
+      "url": "https://en.wikipedia.org/wiki/Color_code",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

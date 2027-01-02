@@ -1,0 +1,62 @@
+{
+  "term": "Spectrogram",
+  "aka": ["sonogram"],
+  "meaning": "A picture of sound: time runs from left to right, pitch from bottom to top, and louder parts glow brighter.",
+  "definition": "Time-frequency plot of a signal's spectrum, with magnitude shown as color or brightness.",
+  "phrases": [
+    "the colorful scrolling picture of birdsong in a bird app",
+    "I want to see where the hum and clicks are in my recording",
+    "hidden face in an Aphex Twin song, how do you view it",
+    "a chair squeaks somewhere in my recording and the normal wave drawing doesn't show where",
+    "izotope rx shows orange flames where you can paint out a cough",
+    "colored clouds scroll by, rumble at the bottom, whistles on top",
+    "sound as heat map picture",
+    "an x-ray of a voice that shows every tone over time"
+  ],
+  "examples": [
+    {
+      "work": "Doom soundtrack (Mick Gordon)",
+      "kind": "music",
+      "year": 2016,
+      "how": "Hidden symbols appear when one track is viewed as such a picture."
+    },
+    {
+      "work": "Windowlicker (Aphex Twin)",
+      "kind": "music",
+      "year": 1999,
+      "how": "The record hides pictures that are visible only in this view."
+    },
+    {
+      "work": "Audacity",
+      "kind": "software",
+      "year": null,
+      "how": "Can show a track this way instead of as a waveform."
+    },
+    {
+      "work": "Merlin Bird ID",
+      "kind": "software",
+      "year": null,
+      "how": "Shows recorded bird calls as a scrolling picture."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spectral Selection, Audacity Manual",
+      "url": "https://manual.audacityteam.org/man/spectral_selection.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Spectrogram",
+      "url": "https://en.wikipedia.org/wiki/Spectrogram",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

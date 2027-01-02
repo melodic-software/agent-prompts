@@ -1,0 +1,44 @@
+{
+  "term": "Typestate pattern",
+  "aka": ["Typestate programming"],
+  "meaning": "An object offers only the actions that make sense at its current stage, so using a connection before opening it does not even compile.",
+  "definition": "API design encoding each object state as a separate type offering only its valid operations.",
+  "phrases": [
+    "make it impossible to send before the connection is open",
+    "compiler should catch it when steps are called in the wrong order",
+    "after closing the file, its read function should no longer exist",
+    "colleagues keep calling pay before the cart is filled, the editor should forbid it",
+    "rust microcontroller libraries where a pin must become an output before you can set it",
+    "send does not even show up in autocomplete until i have called connect",
+    "wrong call order compile error",
+    "washing machine whose door handle vanishes while the drum is turning"
+  ],
+  "examples": [
+    {
+      "work": "Typestate: A Programming Language Concept for Enhancing Software Reliability",
+      "kind": "paper",
+      "year": 1986,
+      "how": "Strom and Yemini introduce tracking an object's state at compile time."
+    },
+    {
+      "work": "The Embedded Rust Book",
+      "kind": "website",
+      "year": null,
+      "how": "Shows hardware pins whose configuration is part of their type."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Typestate Programming - The Embedded Rust Book",
+      "url": "https://docs.rust-embedded.org/book/static-guarantees/typestate-programming.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Typestate Pattern in Rust - Cliffle",
+      "url": "https://cliffle.com/blog/rust-typestate/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

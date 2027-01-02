@@ -1,0 +1,31 @@
+{
+  "term": "CSSOM",
+  "aka": ["CSS Object Model"],
+  "meaning": "The browser's own in-memory tree of all colors, sizes and other look rules of a web page, which scripts can read and change.",
+  "definition": "Object model of a document's style sheets, through which scripts read and modify styles.",
+  "phrases": [
+    "where does the browser keep all the style rules after reading them",
+    "read and change a page's style rules from a script",
+    "page stays blank until the style files have been read",
+    "list every color our site really uses, from code, not by reading the files",
+    "chrome's styles pane shows all rules, can my own script get at them",
+    "i go through document.stylesheets and see each rule as an object",
+    "style rules as objects tree",
+    "does the browser keep a list of what each page part is wearing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Object Model (CSSOM)",
+      "url": "https://www.w3.org/TR/cssom-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSS Object Model (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/CSS_Object_Model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

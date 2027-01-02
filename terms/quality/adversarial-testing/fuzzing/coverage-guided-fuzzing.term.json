@@ -1,0 +1,44 @@
+{
+  "term": "Coverage-guided fuzzing",
+  "aka": ["CGF", "coverage-guided greybox fuzzing"],
+  "meaning": "A tool feeds my program randomly altered inputs, watches which parts of the code each one reaches, and keeps those that reach something new to alter further.",
+  "definition": "Fuzzing that keeps and mutates inputs that reach new code coverage.",
+  "phrases": [
+    "random inputs never get deep into my program",
+    "crash finder that learns which inputs reach new code",
+    "tool starts from junk and slowly builds a valid image file",
+    "pure garbage is refused at the front door, input should feel its way further in",
+    "libfuzzer prints new and cov numbers while it runs, what is it doing",
+    "a counter of reached lines climbs while the program gets fed with changed files",
+    "mutate input, keep if new code",
+    "like a mouse in a maze that remembers every new corridor and starts from there again"
+  ],
+  "examples": [
+    {
+      "work": "American Fuzzy Lop (AFL)",
+      "kind": "software",
+      "year": null,
+      "how": "It made this approach popular for finding security bugs."
+    },
+    {
+      "work": "libFuzzer",
+      "kind": "software",
+      "year": null,
+      "how": "It keeps inputs that reach new code inside a library."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fuzzing, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fuzzing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Structure-Aware Fuzzing with libFuzzer",
+      "url": "https://github.com/google/fuzzing/blob/master/docs/structure-aware-fuzzing.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

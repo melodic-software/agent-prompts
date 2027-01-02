@@ -1,0 +1,44 @@
+{
+  "term": "Jaggies",
+  "aka": ["Stair-stepping", "Staircase artifact"],
+  "meaning": "Slanted lines and the edges of shapes look like little stairs instead of smooth lines, most visibly on low-resolution screens.",
+  "definition": "Stair-step aliasing artifact along slanted or curved edges caused by too few pixel samples.",
+  "phrases": [
+    "diagonal edges look like tiny stairs in my game",
+    "make slanted lines smooth instead of blocky",
+    "roofs and power lines look rough on my old console",
+    "why does the tilted rope in my game look like a saw blade",
+    "ps2 games have rough saw-tooth outlines on my big tv",
+    "the circle i drew is made of little steps",
+    "saw tooth pixel edges diagonal",
+    "mom, why does the roof in the game have lego stairs on it"
+  ],
+  "examples": [
+    {
+      "work": "Ridge Racer V",
+      "kind": "game",
+      "year": 2000,
+      "how": "This early PlayStation 2 racer was known for rough, stepped edges."
+    },
+    {
+      "work": "Quake",
+      "kind": "game",
+      "year": 1996,
+      "how": "Played in low resolution, wall edges show clear steps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jaggies, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jaggies",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "catlikecoding.com",
+      "url": "https://catlikecoding.com/unity/tutorials/advanced-rendering/fxaa/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

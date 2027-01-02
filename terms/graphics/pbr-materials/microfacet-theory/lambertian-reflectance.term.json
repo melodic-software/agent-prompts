@@ -1,0 +1,38 @@
+{
+  "term": "Lambertian reflectance",
+  "aka": ["Lambertian BRDF", "Lambert diffuse"],
+  "meaning": "A perfectly dull surface like chalk or unpolished paper looks equally bright from every side; only the direction of the lamp changes its brightness.",
+  "definition": "Ideal diffuse reflection with equal radiance in all directions, following Lambert's cosine law.",
+  "phrases": [
+    "simplest way to shade a completely matte ball",
+    "surface with no shine that looks the same from every angle",
+    "brightness should depend only on how directly the lamp hits",
+    "simplest light for my ball, bright toward the lamp, dark away from it",
+    "plaster heads in art class look equally bright from every chair",
+    "i walked around the chalk ball, nothing changed, then moved the lamp and it did",
+    "simplest shading without gloss",
+    "low morning sun on a roof gives less than noon sun, same for matte shading"
+  ],
+  "examples": [
+    {
+      "work": "Photometria",
+      "kind": "book",
+      "year": 1760,
+      "how": "Lambert's book on measuring light, in which he described ideal diffuse reflection."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lambertian reflectance (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lambertian_reflectance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

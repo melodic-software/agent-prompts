@@ -1,0 +1,56 @@
+{
+  "term": "Global illumination",
+  "aka": ["GI"],
+  "meaning": "Have the computer work out all the light in a scene, including what bounces between walls and objects, not only what comes straight from lamps or the sun.",
+  "definition": "Simulation of all light transport in a scene, both direct lighting and indirect lighting.",
+  "phrases": [
+    "shadows in my 3D room are pure black unlike real life",
+    "make daylight from one window fill the entire room realistically",
+    "game setting that makes rooms look naturally lit by bouncing light",
+    "one window and the back of my room is black, real walls pass light on",
+    "metro exodus, daylight through a hole in the roof fills the whole hut",
+    "i open the shutters a crack and even behind the chest it gets brighter",
+    "light bouncing around whole room",
+    "a shout in church comes back from everywhere, does light do that in 3d"
+  ],
+  "examples": [
+    {
+      "work": "Cyberpunk 2077",
+      "kind": "game",
+      "year": 2020,
+      "how": "Ray tracing options let light bounce through streets and interiors."
+    },
+    {
+      "work": "Metro Exodus",
+      "kind": "game",
+      "year": 2019,
+      "how": "Sunlight through openings bounces to fill dark rooms with ray tracing."
+    },
+    {
+      "work": "Shrek 2",
+      "kind": "film",
+      "year": 2004,
+      "how": "An early animated feature that used bounced light widely."
+    }
+  ],
+  "sources": [
+    {
+      "title": "light field probes final",
+      "url": "https://research.nvidia.com/sites/default/files/pubs/2017-02_Real-Time-Global-Illumination/light-field-probes-final.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Signed Distance Fields Dynamic Diffuse Global Illumination",
+      "url": "https://arxiv.org/pdf/2007.14394",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Global illumination",
+      "url": "https://en.wikipedia.org/wiki/Global_illumination",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

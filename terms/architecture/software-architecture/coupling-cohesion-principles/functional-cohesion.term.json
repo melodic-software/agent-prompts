@@ -1,0 +1,44 @@
+{
+  "term": "Functional cohesion",
+  "aka": [],
+  "meaning": "Everything inside this piece of code is there for one single, well-defined job, and nothing in it serves another purpose.",
+  "definition": "Strongest level of cohesion: all parts of a module contribute to one well-defined task.",
+  "phrases": [
+    "every line in this file helps do the same one job",
+    "how do I know that a part of my program belongs together",
+    "best way to group code so each piece has one clear task",
+    "want this class to do one thing fully and nothing besides, is that the best grade",
+    "like the sort command on linux, all the code in there is only about sorting",
+    "whole file only works out the shipping cost, i can find nothing to throw out",
+    "all code serves one task",
+    "orchestra where everyone plays the same piece and nobody is there for something else, for code"
+  ],
+  "examples": [
+    {
+      "work": "Fundamentals of Software Architecture",
+      "kind": "book",
+      "year": 2020,
+      "how": "Lists it first among the kinds of cohesion."
+    },
+    {
+      "work": "Structured Design",
+      "kind": "book",
+      "year": 1979,
+      "how": "Yourdon and Constantine rank it as the strongest level of cohesion."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Use domain analysis to model microservices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cohesion (computer science) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Functional_cohesion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

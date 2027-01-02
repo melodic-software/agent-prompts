@@ -1,0 +1,50 @@
+{
+  "term": "Object-based audio",
+  "aka": [],
+  "meaning": "Each sound is stored separately with its position in the room, and the playback device works out which speakers should play it, whatever setup you own.",
+  "definition": "Audio format carrying sounds as objects with positional metadata, rendered to whatever playback layout is present.",
+  "phrases": [
+    "helicopter sound that flies overhead on any speaker setup",
+    "store each sound with its position instead of mixing it for fixed speakers",
+    "cinema sound where single noises move across the ceiling",
+    "want one mix that works in a cinema, on a soundbar and on earbuds",
+    "dolby atmos film where a bee has its own path across the room",
+    "i drag a dot with the helicopter through a 3d room on the screen",
+    "each sound carries own position",
+    "noises come with a floor plan and my living room sets them up itself"
+  ],
+  "examples": [
+    {
+      "work": "Gravity",
+      "kind": "film",
+      "year": 2013,
+      "how": "Voices and sounds move around the audience in its Dolby Atmos mix."
+    },
+    {
+      "work": "Brave",
+      "kind": "film",
+      "year": 2012,
+      "how": "First feature film released with a Dolby Atmos mix."
+    },
+    {
+      "work": "Dolby Atmos",
+      "kind": "software",
+      "year": null,
+      "how": "Combines fixed channels with freely placed moving sounds."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dolby Atmos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dolby_Atmos",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sound design",
+      "url": "https://EN.wikipedia.com/wiki/Sound_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

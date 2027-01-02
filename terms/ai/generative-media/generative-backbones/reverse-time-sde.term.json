@@ -1,0 +1,44 @@
+{
+  "term": "Reverse-time SDE",
+  "aka": ["Reverse SDE"],
+  "meaning": "The formula that turns static back into a picture by running the spoiling process backward, with a little fresh randomness added at every moment.",
+  "definition": "Stochastic differential equation that reverses the forward noising process using the score function, generating data from noise.",
+  "phrases": [
+    "math for undoing noise step by step while adding some new noise",
+    "same start but a different picture each time, which equation is that",
+    "how the original diffusion papers run the spoiling process backward",
+    "undoing the static should keep a bit of chance, which math allows that",
+    "euler a in stable diffusion keeps sprinkling speckle while cleaning up, where's the theory",
+    "the line wobbles on its way from snow to the finished photo",
+    "undo noise formula with random part",
+    "spilled milk film played in reverse, by someone with a shaky hand"
+  ],
+  "examples": [
+    {
+      "work": "Score-Based Generative Modeling through Stochastic Differential Equations",
+      "kind": "paper",
+      "year": 2020,
+      "how": "Describes generation as solving this equation."
+    },
+    {
+      "work": "Reverse-time diffusion equation models",
+      "kind": "paper",
+      "year": 1982,
+      "how": "Brian Anderson's mathematical result on which it rests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Score-Based Generative Modeling through Stochastic Differential Equations",
+      "url": "https://arxiv.org/abs/2011.13456",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Generative Modeling by Estimating Gradients of the Data Distribution",
+      "url": "https://yang-song.net/blog/2021/score/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

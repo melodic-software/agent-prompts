@@ -1,0 +1,44 @@
+{
+  "term": "Memorability",
+  "aka": [],
+  "meaning": "After weeks or months away, you can pick the program up again and still know how it works, without having to learn it from scratch.",
+  "definition": "Usability quality component: ease of reestablishing proficiency after a period of not using a design.",
+  "phrases": [
+    "every year I have to relearn the tax program from scratch",
+    "make a rarely used tool easy to pick up again",
+    "came back to a game after months and my hands still knew",
+    "i use the label printer twice a year and start from zero each time",
+    "tetris after twenty years, sat down and still knew every button",
+    "opened it again after the summer and was not lost at all",
+    "easy to remember after long break",
+    "swimming teacher: you can't unlearn it, is there such a thing for computer programs"
+  ],
+  "examples": [
+    {
+      "work": "Usability Engineering",
+      "kind": "book",
+      "year": 1993,
+      "how": "Jakob Nielsen names it as one of five usability attributes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1204.2138",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Usability",
+      "url": "https://en.wikipedia.org/wiki/Usability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Usability 101: Introduction to Usability",
+      "url": "https://www.nngroup.com/articles/usability-101-introduction-to-usability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

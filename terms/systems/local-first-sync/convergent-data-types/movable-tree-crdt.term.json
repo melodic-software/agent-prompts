@@ -1,0 +1,44 @@
+{
+  "term": "Movable tree CRDT",
+  "aka": [],
+  "meaning": "Folders inside folders that several people can rearrange at once, even offline, without any folder ending up duplicated, lost or inside itself.",
+  "definition": "Tree CRDT supporting concurrent subtree moves without duplicates or cycles.",
+  "phrases": [
+    "two people drag folders into each other at the same time",
+    "let everyone rearrange nested pages offline without breaking the outline",
+    "moved a folder on both computers and now it exists twice",
+    "our wiki breaks when two people rearrange the same sections while offline",
+    "dragging notion pages under other pages, only that two people do it without internet",
+    "i dragged a box into another, she did the opposite, and nothing looped",
+    "drag nested items offline, no loops",
+    "two librarians regroup whole shelves separately, and none may end up within itself"
+  ],
+  "examples": [
+    {
+      "work": "A highly-available move operation for replicated trees",
+      "kind": "paper",
+      "year": 2021,
+      "how": "Gives an algorithm for concurrent moves and proves it correct."
+    },
+    {
+      "work": "Loro",
+      "kind": "software",
+      "year": null,
+      "how": "Library that offers a tree whose nodes can be moved."
+    }
+  ],
+  "sources": [
+    {
+      "title": "github.com",
+      "url": "https://github.com/guevara/read-it-later/issues/10701",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hacker Newsnew | past | comments | ask | show | jobs | submitlogin",
+      "url": "https://news.ycombinator.com/item?id=41099901",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

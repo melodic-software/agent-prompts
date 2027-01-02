@@ -1,0 +1,44 @@
+{
+  "term": "Monolithic architecture",
+  "aka": ["monolith"],
+  "meaning": "All parts of an application are built, released and run together as one single program, so even a tiny change means releasing the whole thing again.",
+  "definition": "Architecture style in which the whole application is a single deployable unit, released and scaled together.",
+  "phrases": [
+    "changing one button means we have to release the entire application",
+    "keep everything in one program instead of many networked ones",
+    "our startup has one codebase and one server program, what is that called",
+    "everything sits in one program, the report feature crashes and takes the shop with it",
+    "wordpress style, blog, admin and comments all in one lump on the server",
+    "i upload one big file to the server and the whole site is in it",
+    "one big program with everything inside",
+    "one giant stone instead of many bricks, what do computer people call such an app"
+  ],
+  "examples": [
+    {
+      "work": "Stack Overflow",
+      "kind": "website",
+      "year": null,
+      "how": "It became known for serving huge traffic mostly from one application."
+    },
+    {
+      "work": "WordPress",
+      "kind": "software",
+      "year": null,
+      "how": "The pages, the editor and the administration run as one application."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Monolithic application",
+      "url": "https://en.wikipedia.org/wiki/Monolithic_application",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microservices",
+      "url": "https://martinfowler.com/articles/microservices.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Named pipe",
+  "aka": ["FIFO", "FIFO special file"],
+  "meaning": "Something that looks like a file in a folder, but whatever one program writes into it comes straight out to another program that reads it.",
+  "definition": "Pipe with a file system name, so unrelated processes can open it like a file.",
+  "phrases": [
+    "A strange file of size zero makes my command hang when I open it",
+    "Let two unrelated programs pass text through a path in a folder",
+    "What does mkfifo create in the Linux terminal?",
+    "script b started later should read the lines of script a live, no temp file",
+    "docker on windows talks through a path that ends in pipe/docker_engine, what is that",
+    "ls -l shows a p at the start of the line and size 0",
+    "file path that passes text between programs",
+    "speaking tube between two programs, with a name tag in a folder"
+  ],
+  "examples": [
+    {
+      "work": "The Linux Programming Interface",
+      "kind": "book",
+      "year": 2010,
+      "how": "A chapter on pipes builds a client and server with them."
+    },
+    {
+      "work": "Windows",
+      "kind": "software",
+      "year": null,
+      "how": "Local programs and services talk through channels with names of their own."
+    }
+  ],
+  "sources": [
+    {
+      "title": "fifo(7) - Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/fifo.7.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Named pipe - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Named_pipe",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

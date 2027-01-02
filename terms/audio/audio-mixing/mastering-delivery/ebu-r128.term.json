@@ -1,0 +1,31 @@
+{
+  "term": "EBU R128",
+  "aka": ["EBU R 128", "R128"],
+  "meaning": "The European broadcasters' rulebook that makes every TV and radio program equally loud on average, so commercials no longer jump out at you.",
+  "definition": "European Broadcasting Union recommendation for loudness normalization: measurement, target level and maximum true-peak level.",
+  "phrases": [
+    "European TV rule that stops ads being louder than the show",
+    "what loudness rule must my program meet for a broadcaster in Germany",
+    "radio station rejected my file because its average volume breaks the European rule",
+    "german tv station sent my spot back, it must average minus 23",
+    "why did commercials on european television stop shouting around 2012",
+    "i pick the preset for europe in the meter and aim for minus 23",
+    "minus 23 tv rule europe",
+    "grandma in austria asks who forced the tv people to make the ads quieter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "EBU Recommendation R 128",
+      "url": "https://tech.ebu.ch/docs/r/r128.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "EBU R 128",
+      "url": "https://en.wikipedia.org/wiki/EBU_R_128",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

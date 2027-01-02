@@ -1,0 +1,56 @@
+{
+  "term": "Delta encoding",
+  "aka": ["delta compression"],
+  "meaning": "Instead of saving each value in full, save only how much it differs from the one before, so that long series of similar values take far less space.",
+  "definition": "Encoding that stores or transmits differences between successive values or versions instead of complete values.",
+  "phrases": [
+    "store sensor readings that barely change without wasting space",
+    "only save the difference from the previous number",
+    "updates download small patches instead of the whole file again",
+    "timestamps one second apart eat gigabytes, surely that can be written smaller",
+    "quake 3 sent players only what had changed since the last snapshot",
+    "file contains 1000, then +2, +1, 0, +3 where i expected temperatures",
+    "store gaps between consecutive numbers",
+    "height marks on the door frame, just write two centimeters more than last year"
+  ],
+  "examples": [
+    {
+      "work": "Apache Parquet",
+      "kind": "software",
+      "year": null,
+      "how": "Offers delta encodings for columns of integers."
+    },
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Stores similar objects as differences inside its pack files."
+    },
+    {
+      "work": "rsync",
+      "kind": "software",
+      "year": null,
+      "how": "Sends only the changed parts of a file."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Delta encoding",
+      "url": "https://en.wikipedia.org/wiki/Delta_encoding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Snapshot Compression",
+      "url": "https://gafferongames.com/post/snapshot_compression/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

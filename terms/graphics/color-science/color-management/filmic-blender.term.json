@@ -1,0 +1,38 @@
+{
+  "term": "Filmic Blender",
+  "aka": ["Filmic view transform"],
+  "meaning": "A setting in a free 3D program that makes very bright light in rendered pictures fade softly to white like on photographic film, instead of turning into harsh patches.",
+  "definition": "View transform for Blender by Troy Sobotka that maps wide scene dynamic range with a filmic path to white.",
+  "phrases": [
+    "setting in the free 3D program that makes renders look more like photos",
+    "my 3D render has harsh blown-out lights and I want softer ones",
+    "add-on for a free 3D program from 2017 with contrast looks like film",
+    "sunlight through the window of my 3d room burns to plain white",
+    "blender guru video about the secret ingredient to photorealism, what did he switch on",
+    "i changed one dropdown under color management and my donut looked less like plastic",
+    "older blender look before agx",
+    "i shoot on kodak and want my computer-made scenes to burn out as kindly as negatives"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Ships with it as one of its view transforms."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OCIO, Display Transforms and Misconceptions",
+      "url": "https://chrisbrejon.com/articles/ocio-display-transforms-and-misconceptions/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Filmic Blender",
+      "url": "https://github.com/sobotka/filmic-blender",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

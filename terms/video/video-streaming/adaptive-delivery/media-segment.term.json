@@ -1,0 +1,44 @@
+{
+  "term": "Media segment",
+  "aka": ["Segment"],
+  "meaning": "Online video is not sent as one big file but as many short pieces of a few seconds each, which the player fetches one after another.",
+  "definition": "Independently downloadable chunk of a stream, typically two to ten seconds of video or audio.",
+  "phrases": [
+    "Browser downloads lots of tiny files while one video plays",
+    "Cut a video into few-second pieces for web playback",
+    "Network tab shows numbered .ts files during a live concert",
+    "saving a web video only gives me six seconds, where is the rest",
+    "apple recommends six seconds as the length of each of these in its streaming format",
+    "i see chunk 1, chunk 2, chunk 3 loading while the show plays",
+    "few-second chunk of streamed video",
+    "the film comes like a pizza, one slice after the other"
+  ],
+  "examples": [
+    {
+      "work": "HTTP Live Streaming (RFC 8216)",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Apple's protocol plays a list of short media files."
+    },
+    {
+      "work": "MPEG-DASH",
+      "kind": "standard",
+      "year": 2012,
+      "how": "Describes streams as a manifest plus downloadable pieces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 8216: HTTP Live Streaming",
+      "url": "https://www.rfc-editor.org/rfc/rfc8216",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adaptive bitrate streaming - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Adaptive_bitrate_streaming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

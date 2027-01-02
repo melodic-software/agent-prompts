@@ -1,0 +1,44 @@
+{
+  "term": "Multi-frame generation",
+  "aka": ["MFG"],
+  "meaning": "The graphics card invents two, three or more in-between pictures for every picture the game really draws, so the motion on a very fast screen looks far smoother.",
+  "definition": "Frame generation that produces two or more intermediate frames per rendered frame.",
+  "phrases": [
+    "counter says 240 fps but the game still reacts like 60",
+    "have the graphics card add several made-up pictures between the real ones",
+    "Cyberpunk 2077 option with 2x, 3x and 4x that multiplies my fps",
+    "bought a 240 hertz screen but my game only makes 60, fill the rest",
+    "Alan Wake 2 on an rtx 50 card, three fakes for every true picture",
+    "i choose 4x and the fps counter jumps from 70 to 250",
+    "several fake pictures per real one",
+    "for each photo i take, the machine paints three more to make the flipbook smooth"
+  ],
+  "examples": [
+    {
+      "work": "Alan Wake 2",
+      "kind": "game",
+      "year": 2023,
+      "how": "Offers several generated frames per rendered frame on supported graphics cards."
+    },
+    {
+      "work": "Cyberpunk 2077",
+      "kind": "game",
+      "year": 2020,
+      "how": "Offers several generated frames per rendered frame on supported graphics cards."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Multi Frame Generation (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Multi-Frame_Generation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Streamline: DLSS Frame Generation programming guide (NVIDIA)",
+      "url": "https://github.com/NVIDIA-RTX/Streamline/blob/main/docs/ProgrammingGuideDLSS_G.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

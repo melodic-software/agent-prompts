@@ -1,0 +1,56 @@
+{
+  "term": "Cognitive map",
+  "aka": ["mental map"],
+  "meaning": "The picture of a place that people carry in their heads, which lets them find their way, take shortcuts and point to things they cannot see.",
+  "definition": "Mental representation of a spatial environment's locations and their relations.",
+  "phrases": [
+    "players get lost because they never learn how the areas connect",
+    "how do I design a town that visitors can picture in their heads",
+    "I know my old neighborhood so well I can find shortcuts",
+    "visitors of our hospital can't tell where they are or which way the exit lies",
+    "after years of skyrim i know the way to whiterun without opening anything",
+    "i close my eyes and can walk through my grandparents' village, every corner",
+    "inner picture of a place's layout",
+    "how does the taxi man know all the streets without looking, is there a drawing in his brain"
+  ],
+  "examples": [
+    {
+      "work": "Dark Souls",
+      "kind": "game",
+      "year": 2011,
+      "how": "Without an in-game map, players learn how its linked areas connect."
+    },
+    {
+      "work": "The Image of the City",
+      "kind": "book",
+      "year": 1960,
+      "how": "Kevin Lynch studies how residents picture their cities."
+    },
+    {
+      "work": "Cognitive Maps in Rats and Men",
+      "kind": "paper",
+      "year": 1948,
+      "how": "Edward Tolman argues that rats learn the layout of mazes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ar5iv.labs.arxiv.org",
+      "url": "https://ar5iv.labs.arxiv.org/html/2208.14573",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "par.nsf.gov",
+      "url": "https://par.nsf.gov/servlets/purl/10433847",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Cognitive map",
+      "url": "https://en.wikipedia.org/wiki/Cognitive_map",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

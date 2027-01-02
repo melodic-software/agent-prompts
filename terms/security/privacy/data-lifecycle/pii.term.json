@@ -1,0 +1,44 @@
+{
+  "term": "PII",
+  "aka": ["Personally identifiable information"],
+  "meaning": "Details that tell you which human being a record is about, such as a full name, home address, passport number or email.",
+  "definition": "Information that can identify a person, alone or combined with other linkable information.",
+  "phrases": [
+    "what do you call names, addresses and passport numbers in a database",
+    "which columns in our table reveal who someone is",
+    "company breach letter says my name and social security number were exposed",
+    "which fields must we protect because they show who the customer is",
+    "the kind of data stolen from equifax, names, birthdays and social security numbers",
+    "the stuff on my driver's license that says it is me",
+    "name address phone passport details term",
+    "three letters for details about a person, pie or pil or something"
+  ],
+  "examples": [
+    {
+      "work": "NIST SP 800-122",
+      "kind": "standard",
+      "year": 2010,
+      "how": "A United States guide to protecting the confidentiality of such information."
+    }
+  ],
+  "sources": [
+    {
+      "title": "De-Identification of Personal Information",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2507.21170v2.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Personal data (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Personal_data",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

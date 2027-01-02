@@ -1,0 +1,44 @@
+{
+  "term": "Rainbow colormap",
+  "aka": ["rainbow color scale"],
+  "meaning": "The map runs through blue, green, yellow and red to show low to high, and I see sharp bands where the values actually change smoothly.",
+  "definition": "Colormap cycling through spectral hues, prone to false boundaries and uneven perceived steps.",
+  "phrases": [
+    "blue, green, yellow, red picture with edges that are not really there",
+    "why do scientists advise against using all colors for one scale",
+    "weather radar that goes from green through yellow to red",
+    "my colleague's picture has every color there is and i can't tell which is more",
+    "MATLAB's old standard colors, from dark blue through yellow to dark red",
+    "it goes violet, blue, green, yellow, orange, red, like after a shower",
+    "all colors from violet to red",
+    "why is the brain scan so colorful, is there really a border between green and yellow"
+  ],
+  "examples": [
+    {
+      "work": "Rainbow Color Map (Still) Considered Harmful",
+      "kind": "paper",
+      "year": 2007,
+      "how": "Borland and Taylor explain why such scales mislead."
+    },
+    {
+      "work": "MATLAB",
+      "kind": "software",
+      "year": null,
+      "how": "Its former default scale, jet, spread this look widely."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Color Map Advice for Scientific Visualization, Kenneth Moreland",
+      "url": "https://www.kennethmoreland.com/color-advice/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visualizing Algorithms",
+      "url": "https://bost.ocks.org/mike/algorithms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

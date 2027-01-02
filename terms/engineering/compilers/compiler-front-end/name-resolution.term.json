@@ -1,0 +1,44 @@
+{
+  "term": "Name resolution",
+  "aka": ["Identifier resolution"],
+  "meaning": "For every word in the code that refers to something, the tool works out which definition is meant, even if several things in different places are called the same.",
+  "definition": "Compiler phase binding each identifier to the declaration it refers to, according to scoping rules.",
+  "phrases": [
+    "compiler says it cannot find a variable that I did define",
+    "find out which of two equally called variables is used here",
+    "editor jumps to the right definition when I click a word",
+    "my little language has local and global variables, how do i know which x is meant",
+    "python looks local first, then outer, then global, then built-in",
+    "there are two things called i and the inner one wins",
+    "which declaration does this word mean",
+    "two kids called anna in class, which one do you want, asks the compiler"
+  ],
+  "examples": [
+    {
+      "work": "Crafting Interpreters",
+      "kind": "book",
+      "year": 2021,
+      "how": "Adds a pass that links each variable to its declaration."
+    },
+    {
+      "work": "Rust compiler",
+      "kind": "software",
+      "year": null,
+      "how": "Links names, imports and macros to their definitions early on."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Name resolution (programming languages) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Name_resolution_(programming_languages)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

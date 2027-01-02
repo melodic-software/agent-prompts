@@ -1,0 +1,50 @@
+{
+  "term": "Data plane",
+  "aka": [],
+  "meaning": "The part of a large computer system that does the actual work of passing along users' requests, following decisions made by a separate managing part.",
+  "definition": "System layer that processes user requests and workload traffic, as configured by the control plane.",
+  "phrases": [
+    "website still answers although nobody can change any settings",
+    "which part really passes along the visitors' requests",
+    "the managing part is down, will running servers still serve people",
+    "status page says changes are impossible but live requests still flow, which half is that",
+    "in istio the envoy proxies that carry all the messages, not istiod",
+    "these boxes don't decide anything, they only forward what comes in",
+    "part that forwards actual traffic",
+    "the trains and rails, not the dispatcher's office, in computer networks"
+  ],
+  "examples": [
+    {
+      "work": "Envoy",
+      "kind": "software",
+      "year": null,
+      "how": "Carries the traffic between services in many service meshes."
+    },
+    {
+      "work": "Istio",
+      "kind": "software",
+      "year": null,
+      "how": "Separates the proxies that carry traffic from the part that configures them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Control planes and data planes, AWS Fault Isolation Boundaries",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/control-planes-and-data-planes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introducing Ambient Mesh",
+      "url": "https://istio.io/latest/blog/2022/introducing-ambient-mesh/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data plane",
+      "url": "https://en.wikipedia.org/wiki/Data_plane",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

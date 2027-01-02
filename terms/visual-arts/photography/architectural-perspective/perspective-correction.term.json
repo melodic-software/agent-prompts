@@ -1,0 +1,44 @@
+{
+  "term": "Perspective correction",
+  "aka": ["Keystone correction"],
+  "meaning": "Making buildings in a picture stand upright again, when their walls lean toward each other because the camera was pointed upward.",
+  "definition": "Making converging lines parallel again, with lens movements in camera or a transform afterward.",
+  "phrases": [
+    "my tower looks like it is falling backward in the picture",
+    "how do I make leaning walls straight and parallel again",
+    "fix slanted door frames in pictures of a house for sale",
+    "estate agent wants the walls upright but i had to tilt the phone up",
+    "the upright button in lightroom that fixes a tipping church",
+    "i drag the corners of the picture until the skyscraper no longer leans back",
+    "straighten leaning building photo software",
+    "as a bricklayer it hurts, my walls are plumb in reality but not in the photo"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Lightroom Classic",
+      "kind": "software",
+      "year": null,
+      "how": "Its Transform tools straighten leaning buildings automatically or by hand."
+    },
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Its cropping and transform tools can square up a slanted facade."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Babylon.js: Camera introduction",
+      "url": "https://doc.babylonjs.com/features/featuresDeepDive/cameras/camera_introduction",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Perspective control",
+      "url": "https://en.wikipedia.org/wiki/Perspective_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

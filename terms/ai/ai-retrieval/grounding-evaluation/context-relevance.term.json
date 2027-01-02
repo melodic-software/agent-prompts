@@ -1,0 +1,44 @@
+{
+  "term": "Context relevance",
+  "aka": ["context relevancy"],
+  "meaning": "How well the passages that a search hands to an assistant fit the question, before any answer is written.",
+  "definition": "RAG metric for how pertinent retrieved context is to the query, with little irrelevant material.",
+  "phrases": [
+    "the snippets my bot found are about something else entirely",
+    "score whether the found text fits the question before answering",
+    "asked about parental leave, the bot was handed the parking policy",
+    "is the stuff it pulled up even about my topic, i want to check that first",
+    "trulens has three checks and one looks only at what was pulled up",
+    "i asked about cats and the text it was given is about catalogs",
+    "do found passages match question",
+    "like asking in the hardware store for nails and being shown nail polish"
+  ],
+  "examples": [
+    {
+      "work": "ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Trains small judge models to rate it."
+    },
+    {
+      "work": "TruLens",
+      "kind": "software",
+      "year": null,
+      "how": "Scores it as one of the three checks in its RAG triad."
+    }
+  ],
+  "sources": [
+    {
+      "title": "TruLens: The RAG Triad",
+      "url": "https://www.trulens.org/getting_started/core_concepts/rag_triad/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems",
+      "url": "https://arxiv.org/abs/2311.09476",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

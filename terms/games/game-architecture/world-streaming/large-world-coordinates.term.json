@@ -1,0 +1,44 @@
+{
+  "term": "Large world coordinates",
+  "aka": ["LWC", "double-precision world coordinates"],
+  "meaning": "Positions are stored with many more digits, so that even a planet-sized map stays steady and exact at its far edges, without moving the world around the player.",
+  "definition": "Engine support for 64-bit world positions, keeping very large worlds precise.",
+  "phrases": [
+    "store positions with more digits so a planet-sized map doesn't shake",
+    "things jitter at the edge of my huge map, can numbers be more exact",
+    "build a whole solar system without shifting everything around the player",
+    "my map is 200 kilometers wide and people shake at the edge, i need finer numbers",
+    "unreal engine 5 switched positions from float to double, what is that feature",
+    "far out my object jumps in little steps, with 64 bit numbers it moves smoothly",
+    "64 bit positions for huge maps",
+    "my ruler loses its millimeters far from home, i want them everywhere on the planet"
+  ],
+  "examples": [
+    {
+      "work": "Godot",
+      "kind": "software",
+      "year": null,
+      "how": "Can be compiled with double precision for large worlds."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Version 5 introduced 64-bit positions for very large worlds."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Large world coordinates, Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/large_world_coordinates.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Large World Coordinates in Unreal Engine 5",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/large-world-coordinates-in-unreal-engine-5",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

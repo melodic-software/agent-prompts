@@ -1,0 +1,44 @@
+{
+  "term": "Dual stack",
+  "aka": ["dual-stack networking", "IPv4/IPv6 dual stack"],
+  "meaning": "A device or website has both an old short internet address and a new long one, and can talk over either during the changeover.",
+  "definition": "Running IPv4 and IPv6 in parallel on the same host or network.",
+  "phrases": [
+    "my computer shows two internet addresses, one short and one very long",
+    "serve visitors on both the old and new internet addressing",
+    "does my home router support old and new addresses together",
+    "some customers only have the new kind of ip, others only the old, serve everyone",
+    "test-ipv6.com gives me 10 out of 10 and lists two addresses",
+    "ipconfig lists 192.168 something and also a long one with letters",
+    "ipv4 and ipv6 side by side",
+    "shop takes the old coins and the new ones until everybody has switched"
+  ],
+  "examples": [
+    {
+      "work": "World IPv6 Launch",
+      "kind": "event",
+      "year": 2012,
+      "how": "Major websites switched on IPv6 permanently alongside IPv4."
+    },
+    {
+      "work": "RFC 4213",
+      "kind": "standard",
+      "year": 2005,
+      "how": "Describes it as a basic transition mechanism for hosts and routers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 4213: Basic Transition Mechanisms for IPv6 Hosts and Routers",
+      "url": "https://www.rfc-editor.org/rfc/rfc4213.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IPv6",
+      "url": "https://en.wikipedia.org/wiki/IPv6",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

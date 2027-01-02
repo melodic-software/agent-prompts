@@ -1,0 +1,44 @@
+{
+  "term": "Grounded generation",
+  "aka": [],
+  "meaning": "The assistant should write its answer from real documents or live facts handed to it, instead of from whatever it happens to remember.",
+  "definition": "Tying model output to verifiable sources, such as retrieved documents, search results or database records.",
+  "phrases": [
+    "AI makes things up instead of using the documents I gave it",
+    "make the chatbot answer only from our own files",
+    "assistant that reads web pages first and then writes its reply",
+    "i don't want its own opinion, i want what's in our handbook",
+    "notebooklm, it talks about the files i uploaded and nothing else",
+    "it reads my price list and then answers with those prices",
+    "reply based on supplied facts only",
+    "newsreader who reads from the sheet and doesn't chat freely"
+  ],
+  "examples": [
+    {
+      "work": "NotebookLM",
+      "kind": "software",
+      "year": null,
+      "how": "Answers questions from the sources that the user adds."
+    },
+    {
+      "work": "Perplexity",
+      "kind": "website",
+      "year": null,
+      "how": "Searches the web and writes answers based on the pages found."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Grounding overview (Google Cloud)",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/grounding/overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aclanthology.org",
+      "url": "https://aclanthology.org/2024.emnlp-main.520.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

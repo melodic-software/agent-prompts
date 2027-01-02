@@ -1,0 +1,38 @@
+{
+  "term": "Service worker",
+  "aka": [],
+  "meaning": "A website still opens without internet, because a helper that it installed in my browser answers with saved copies and can even show notifications when the site is closed.",
+  "definition": "Event-driven worker, independent of any page, that can intercept a site's network requests.",
+  "phrases": [
+    "website opens on the train although I have no connection",
+    "make my web app work offline after the first visit",
+    "old version of my site keeps showing although I uploaded a new one",
+    "customers in our basement shop have no signal and the site should still load",
+    "starbucks web ordering still shows the menu in airplane mode, how",
+    "i switched off the wifi and the web page came up anyway",
+    "site script intercepts requests, offline copy",
+    "grandma asks why a news site sends her messages though she closed it"
+  ],
+  "examples": [
+    {
+      "work": "Squoosh",
+      "kind": "website",
+      "year": null,
+      "how": "Google's image compressor keeps working offline after the first visit."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Service Workers",
+      "url": "https://www.w3.org/TR/service-workers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Service Worker API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Fast math",
+  "aka": ["fast-math optimization"],
+  "meaning": "A build setting lets sums with decimal numbers be reordered and simplified for speed, though results shift slightly and checks for invalid numbers may silently vanish.",
+  "definition": "Compiler mode relaxing IEEE floating-point semantics to permit reassociation and ignore special values.",
+  "phrases": [
+    "my check for invalid numbers stopped working in the release build",
+    "let the build tool reorder decimal calculations for speed, tiny errors are okay",
+    "shader shows black pixels only when number optimizations are on",
+    "my physics simulation may be off by a hair, it just has to run quicker",
+    "gcc -ofast gives slightly different sums than -o2",
+    "a + b + c comes out differently in the tuned build, just in the last digit",
+    "imprecise float speed compiler option",
+    "accountant here, why does the quicker setting change my cents"
+  ],
+  "examples": [
+    {
+      "work": "Clang",
+      "kind": "software",
+      "year": null,
+      "how": "Offers the option as a bundle of separate floating-point relaxations."
+    },
+    {
+      "work": "GCC",
+      "kind": "software",
+      "year": null,
+      "how": "Offers a compiler option that relaxes floating-point rules for speed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Options That Control Optimization (GCC)",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLVM Language Reference Manual",
+      "url": "https://llvm.org/docs/LangRef.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

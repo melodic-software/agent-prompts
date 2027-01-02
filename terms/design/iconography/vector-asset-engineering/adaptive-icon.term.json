@@ -1,0 +1,38 @@
+{
+  "term": "Adaptive icon",
+  "aka": ["Android adaptive icon"],
+  "meaning": "A phone's home-screen picture for a program, delivered as separate front and back pieces, so each phone maker can cut it into a circle, square or other outline.",
+  "definition": "Android app icon with separate foreground and background layers, masked and animated by the device.",
+  "phrases": [
+    "why do my home screen pictures turn from circles into rounded squares",
+    "make my program's phone picture fit any outline without white edges",
+    "launcher picture slides a little inside its circle when I drag it",
+    "samsung shows my program's picture as a soft square and pixel as a circle, how",
+    "google pixel, where i can pick circle, square or teardrop for all home screen pictures",
+    "my logo sits on a white disc on my new phone, it looked fine before",
+    "android picture two layers any shape",
+    "like cookie dough, one drawing, and each phone brand uses its own cutter"
+  ],
+  "examples": [
+    {
+      "work": "Android",
+      "kind": "software",
+      "year": null,
+      "how": "Home-screen icons share the outline that the device's launcher chooses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Adaptive icons, Android Developers",
+      "url": "https://developer.android.com/develop/ui/views/launch/icon_design_adaptive",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adaptive icon support in PWAs with maskable icons",
+      "url": "https://web.dev/articles/maskable-icon",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

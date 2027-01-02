@@ -1,0 +1,50 @@
+{
+  "term": "Adaptive replacement cache",
+  "aka": ["ARC"],
+  "meaning": "A full store of quick copies decides what to throw out by weighing recently used against often used items, and shifts that balance itself by watching what it regretted removing.",
+  "definition": "Cache replacement policy that self-tunes the balance between recency and frequency using ghost lists.",
+  "phrases": [
+    "memory store that tunes itself between recent and frequent items",
+    "want no manual tuning when access patterns keep shifting during the day",
+    "file system on my storage server remembers items it recently threw out",
+    "tried keeping the newest and keeping the most popular, each is bad half the time",
+    "zfs fills my ram with something clever that balances itself",
+    "two lists grow and shrink against each other while the program runs",
+    "self balancing recency and frequency eviction",
+    "shopkeeper notes what he stopped selling too early and rearranges his shelves accordingly"
+  ],
+  "examples": [
+    {
+      "work": "ARC: A Self-Tuning, Low Overhead Replacement Cache",
+      "kind": "paper",
+      "year": 2003,
+      "how": "Nimrod Megiddo and Dharmendra Modha introduce the policy."
+    },
+    {
+      "work": "ZFS",
+      "kind": "software",
+      "year": null,
+      "how": "Its main memory cache is based on this policy."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ar5iv.labs.arxiv.org",
+      "url": "https://ar5iv.labs.arxiv.org/html/2006.08067",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adaptive replacement cache - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Adaptive_replacement_cache",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Efficiency (Caffeine wiki)",
+      "url": "https://github.com/ben-manes/caffeine/wiki/Efficiency",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

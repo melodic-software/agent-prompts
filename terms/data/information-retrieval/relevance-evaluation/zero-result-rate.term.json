@@ -1,0 +1,38 @@
+{
+  "term": "Zero-result rate",
+  "aka": ["null rate", "no-results rate"],
+  "meaning": "Out of all searches on a site, the share that end with an empty page saying nothing was found.",
+  "definition": "Percentage of searches that return no results.",
+  "phrases": [
+    "how many of our customers' searches end with nothing found",
+    "number that shows how often the search page stays empty",
+    "too many shoppers see 'no matches' and leave",
+    "what share of visitors walks into a dead end in our search box",
+    "algolia's dashboard has a percentage for searches without any hits",
+    "'sorry, we couldn't find anything', and that happens for one in eight tries",
+    "percentage of empty searches",
+    "as a shopkeeper i'd tally how often i have to say 'we don't have that'"
+  ],
+  "examples": [
+    {
+      "work": "Algolia",
+      "kind": "software",
+      "year": null,
+      "how": "Its analytics report how many searches returned nothing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Search analytics metrics - Algolia documentation",
+      "url": "https://www.algolia.com/doc/guides/search-analytics/concepts/metrics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Evaluation measures (information retrieval)",
+      "url": "https://en.wikipedia.org/wiki/Evaluation_measures_(information_retrieval)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Unit quaternion",
+  "aka": ["Rotation quaternion", "Versor"],
+  "meaning": "Four numbers, with a total length of exactly one, that store how an object is turned in 3D, without two turning axes ever lining up and jamming.",
+  "definition": "Quaternion of length one representing a 3D rotation as axis and angle.",
+  "phrases": [
+    "rotation stored as x, y, z and w, what is that",
+    "turn objects in 3D without the axes lining up and getting stuck",
+    "rotation slowly stretches my model until I rescale its four numbers",
+    "plane points straight up and two of my turns become the same, store it differently",
+    "3blue1brown video on turning things with numbers from four dimensions",
+    "i expected angles but the file says 0, 0.7, 0, 0.7",
+    "four numbers rotation total length one",
+    "phone sensor app gives four decimals for how i hold the phone, never above one"
+  ],
+  "examples": [
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "It stores the rotation of every object in this form."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The OpenXR Specification",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quaternions and spatial rotation",
+      "url": "https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

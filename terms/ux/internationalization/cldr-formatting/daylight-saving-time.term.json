@@ -1,0 +1,44 @@
+{
+  "term": "Daylight saving time",
+  "aka": ["DST", "summer time"],
+  "meaning": "Twice a year, clocks jump an hour forward or back, so that one hour is missing in spring and one happens twice in autumn.",
+  "definition": "Seasonal advance of clocks, usually by one hour, to lengthen evening daylight in warmer months.",
+  "phrases": [
+    "weekly meeting is suddenly an hour off in March",
+    "alarm set for 2:30 at night never rang",
+    "why do we change the clocks in spring and autumn",
+    "my night shift in october was an hour longer, how do we log that",
+    "the clock on my oven is wrong for half the year",
+    "last night my phone went from 1:59 straight to 3:00",
+    "clocks forward one hour spring",
+    "the cows don't care that people move the clock in march, says the farmer"
+  ],
+  "examples": [
+    {
+      "work": "Google Calendar",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps local meeting times steady when clocks change"
+    },
+    {
+      "work": "IANA time zone database",
+      "kind": "software",
+      "year": null,
+      "how": "Records when each region changes its clocks"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Daylight Saving Time Rules",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Daylight saving time",
+      "url": "https://en.wikipedia.org/wiki/Daylight_saving_time",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

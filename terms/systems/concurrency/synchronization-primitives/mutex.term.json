@@ -1,0 +1,38 @@
+{
+  "term": "Mutex",
+  "aka": ["Mutual exclusion lock"],
+  "meaning": "Like the only key to a restroom: whoever holds it may use the shared thing, everyone else waits until that same holder gives it back.",
+  "definition": "Lock held by at most one thread at a time and released only by its owner.",
+  "phrases": [
+    "two threads write to the same file and garble it",
+    "only let one thread at a time change this variable",
+    "counter shows wrong totals when several threads add to it",
+    "how do i stop two threads from changing the bank balance at the same time",
+    "only who holds the conch may speak in lord of the flies, for threads",
+    "i call lock, change the number, call unlock, the other thread waits meanwhile",
+    "lock unlock shared variable threads",
+    "one wheelbarrow on the site, you take it, others wait until you bring it back"
+  ],
+  "examples": [
+    {
+      "work": "POSIX threads (IEEE Std 1003.1c-1995)",
+      "kind": "standard",
+      "year": 1995,
+      "how": "Defines functions to create, lock and unlock mutexes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Monitor Object - Douglas C. Schmidt",
+      "url": "https://www.dre.vanderbilt.edu/~schmidt/PDF/monitor.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mutex - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mutex",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

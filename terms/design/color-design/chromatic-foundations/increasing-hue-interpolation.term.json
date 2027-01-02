@@ -1,0 +1,38 @@
+{
+  "term": "Increasing hue interpolation",
+  "aka": ["increasing hue"],
+  "meaning": "A color blend always travels forward around the color circle in rainbow order: from red through orange, yellow and green to blue, even if that is the long way.",
+  "definition": "Hue interpolation in which the hue angle only increases from start to end color.",
+  "phrases": [
+    "blend from red to blue should pass through yellow and green",
+    "force a web color fade to always follow rainbow order",
+    "spinning color ring jumps backward when it passes from purple to red",
+    "from blue to green i need it to go on through purple, red and yellow",
+    "tailwind gradient setting that always counts the color angle upward",
+    "the color angle only gets bigger, 300, 340, 360, then on from zero",
+    "fade always clockwise rainbow order",
+    "like the hands of a watch, the colors may only go round, never back"
+  ],
+  "examples": [
+    {
+      "work": "CSS Color Module Level 4",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Defines it as one of four ways around the color wheel."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "hue-interpolation-method - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/hue-interpolation-method",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

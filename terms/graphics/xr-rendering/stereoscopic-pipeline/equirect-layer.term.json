@@ -1,0 +1,38 @@
+{
+  "term": "Equirect layer",
+  "aka": ["equirectangular layer"],
+  "meaning": "In a headset, a 360-degree picture or video should wrap around me and stay sharp, handed straight to the system's final image step instead of painted inside the 3D scene.",
+  "definition": "Composition layer that maps an equirectangular image onto a full or partial sphere around the viewer.",
+  "phrases": [
+    "My 360 video looks blurry on a big sphere in VR",
+    "Show a wraparound panorama in a headset as sharply as possible",
+    "Headset video player where the whole travel film surrounds me",
+    "give the goggles my all-around photo directly, without building a ball for it",
+    "youtube vr concert clips all around me, i want mine that crisp",
+    "my file looks like a stretched world map and should wrap round the viewer",
+    "full surround photo, direct to headset",
+    "planetarium operator wants the night sky all around guests in goggles, no mush"
+  ],
+  "examples": [
+    {
+      "work": "OpenXR",
+      "kind": "standard",
+      "year": 2019,
+      "how": "Defines it as an optional extension for apps and headsets."
+    }
+  ],
+  "sources": [
+    {
+      "title": "WebXR Layers API Level 1",
+      "url": "https://www.w3.org/TR/webxrlayers-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The OpenXR Specification",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

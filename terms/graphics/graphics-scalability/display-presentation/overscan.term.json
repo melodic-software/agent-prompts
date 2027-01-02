@@ -1,0 +1,38 @@
+{
+  "term": "Overscan",
+  "aka": [],
+  "meaning": "The outer edge of the picture disappears behind the border of the TV screen, so scores or text at the margin are cut off.",
+  "definition": "Enlarging the picture past the visible screen edges, cutting off its outer margin, as CRT televisions did.",
+  "phrases": [
+    "my TV cuts off the edges of the computer picture",
+    "score at the border of an old console game is half hidden",
+    "make the whole desktop fit on the television",
+    "i plugged my laptop into the television and the taskbar is missing",
+    "ps4 made me shrink the display area until the corners were visible",
+    "bits of the news ticker hang over the side of my set and are unreadable",
+    "tv swallows hdmi picture borders",
+    "picture too big for the telly, somebody tucked its margins behind the plastic"
+  ],
+  "examples": [
+    {
+      "work": "Nintendo Entertainment System",
+      "kind": "device",
+      "year": null,
+      "how": "Tube televisions hid the outer edge of its game picture."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Overscan",
+      "url": "https://en.wikipedia.org/wiki/Overscan",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NES Architecture",
+      "url": "https://www.copetti.org/writings/consoles/nes/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

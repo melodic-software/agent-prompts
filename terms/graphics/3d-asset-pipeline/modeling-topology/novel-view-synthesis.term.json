@@ -1,0 +1,38 @@
+{
+  "term": "Novel view synthesis",
+  "aka": ["NVS", "view synthesis"],
+  "meaning": "From a handful of photos of a place, the computer makes a believable picture from a spot where nobody ever stood with a camera.",
+  "definition": "Task of generating a scene's appearance from new camera positions, given images taken from other positions.",
+  "phrases": [
+    "make a picture from an angle I never photographed",
+    "move the camera smoothly between two of my photos",
+    "turn photos of my room into a free walk around it",
+    "i forgot to take a picture from the left, can the computer invent it",
+    "sports replay that swings around the player through spots without a camera",
+    "i have three pictures of a chair and get to see its back too",
+    "picture from unphotographed angle",
+    "show the crime scene as seen from the window, we only shot from the door"
+  ],
+  "examples": [
+    {
+      "work": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+      "kind": "paper",
+      "year": 2020,
+      "how": "Computes new views of scenes from a set of photos."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+      "url": "https://arxiv.org/abs/2003.08934",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "View synthesis",
+      "url": "https://en.wikipedia.org/wiki/View_synthesis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

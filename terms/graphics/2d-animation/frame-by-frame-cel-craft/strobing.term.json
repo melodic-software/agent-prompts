@@ -1,0 +1,37 @@
+{
+  "term": "Strobing",
+  "aka": ["strobe effect"],
+  "meaning": "Something crosses the screen too fast for its number of pictures: instead of gliding, it seems to stutter, and you see several separate copies with gaps between them.",
+  "definition": "Motion artifact in which large jumps between frames make a moving object read as separate images.",
+  "phrases": [
+    "moving object looks like several separate copies instead of gliding",
+    "my fast pan stutters, how do I make it smooth",
+    "cartoon figure judders while the background slides past",
+    "credits roll and the text shudders, slow is fine, faster is not",
+    "when i whip the mouse around i see several arrows instead of one",
+    "ball flies across and i see it five times with holes between",
+    "quick sideways camera move looks jerky",
+    "my film looks like people dancing under the flashing light in a disco"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Designing Fluid Interfaces, WWDC18",
+      "url": "https://developer.apple.com/videos/play/wwdc2018/803/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Jerkiness",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Camera Panning Speed",
+      "url": "https://www.red.com/red-101/camera-panning-speed",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Autofire",
+  "aka": ["Rapid fire", "Turbo"],
+  "meaning": "You keep one button pressed and the game or gamepad shoots again and again, as if you were hitting it very fast.",
+  "definition": "Automatic repetition of a button press while the button is held or the function is enabled.",
+  "phrases": [
+    "hold the button and it keeps shooting by itself",
+    "spare my thumb in a space shooter with endless shooting",
+    "old gamepad with a switch that repeats the button quickly",
+    "arthritis in my hands, i can't keep clicking for each shot",
+    "holding the button in ikaruga keeps the bullets coming",
+    "i leave my finger on it and it goes pew pew pew pew",
+    "endless shots from one press",
+    "seamstress: foot stays down and the needle keeps going, i want that for shooting"
+  ],
+  "examples": [
+    {
+      "work": "NES Advantage",
+      "kind": "device",
+      "year": null,
+      "how": "A joystick with adjustable turbo for its main buttons."
+    },
+    {
+      "work": "TurboGrafx-16 controller",
+      "kind": "device",
+      "year": null,
+      "how": "Switches above the buttons turn on repeated presses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glossary - TASVideos",
+      "url": "https://tasvideos.org/Glossary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JoyShockMapper, GitHub",
+      "url": "https://github.com/JibbSmart/JoyShockMapper",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

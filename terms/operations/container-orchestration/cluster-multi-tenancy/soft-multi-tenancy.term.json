@@ -1,0 +1,38 @@
+{
+  "term": "Soft multi-tenancy",
+  "aka": [],
+  "meaning": "Several teams that trust each other share the same group of machines, separated only by rules, permissions and quotas rather than by strong walls.",
+  "definition": "Multi-tenancy among largely trusted tenants, isolated by namespaces, RBAC and quotas.",
+  "phrases": [
+    "Let our own departments share servers without getting in each other's way",
+    "Is separating teams by permissions and quotas enough inside one company?",
+    "One team used everything, and the other teams had nothing left",
+    "marketing and research should use one cluster, they're colleagues, no need for high security",
+    "kubernetes namespaces with rbac and quotas, for groups of the same firm",
+    "each of our departments gets a namespace and i only see mine",
+    "friendly teams, one cluster, namespaces",
+    "flatmates with name tags on the fridge shelves, not locks on each door"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Teams of one company often share a cluster through namespaces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Multi-tenancy",
+      "url": "https://kubernetes.io/docs/concepts/security/multi-tenancy/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tenant Isolation: Amazon EKS Best Practices",
+      "url": "https://docs.aws.amazon.com/eks/latest/best-practices/tenant-isolation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

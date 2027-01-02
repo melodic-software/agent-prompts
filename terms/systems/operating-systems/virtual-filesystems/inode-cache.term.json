@@ -1,0 +1,44 @@
+{
+  "term": "Inode cache",
+  "aka": [],
+  "meaning": "The system keeps the descriptive records of recently used files, such as size, owner and dates, in memory, so that looking at them again does not touch the disk.",
+  "definition": "Kernel memory cache of recently used inodes.",
+  "phrases": [
+    "listing a huge folder is slow once and quick the second time",
+    "want repeated checks of file sizes and dates without reading the disk",
+    "server memory fills up after a scan over millions of files",
+    "git status is slow after a reboot and then fast, what did linux remember",
+    "slabtop on my file server lists file records as the biggest eater of ram",
+    "i run ls -l twice and the second time the disk light stays dark",
+    "file sizes and dates kept in ram",
+    "clerk keeps the index cards of files on his desk, no walk to the cellar"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "The tool slabtop shows memory used by cached inodes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Documentation for /proc/sys/vm/ (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Magazines and Vmem: Extending the Slab Allocator to Many CPUs and Arbitrary Resources",
+      "url": "https://www.usenix.org/legacy/publications/library/proceedings/usenix01/full_papers/bonwick/bonwick_html/index.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The File system, in The Linux Kernel (The Linux Documentation Project)",
+      "url": "https://tldp.org/LDP/tlk/fs/filesystem.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

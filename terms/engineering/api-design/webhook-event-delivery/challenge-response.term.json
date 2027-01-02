@@ -1,0 +1,44 @@
+{
+  "term": "Challenge-response",
+  "aka": ["Challenge-response authentication"],
+  "meaning": "The checker sends a fresh random question, and only someone who knows the secret can give the right reply, so the secret itself is never sent.",
+  "definition": "Authentication protocol in which a claimant proves possession of a secret by answering a fresh challenge.",
+  "phrases": [
+    "prove I know the secret without ever sending it over the line",
+    "stop a recorded login from being played back later",
+    "server sends a random number and my security key must sign it",
+    "my garage remote can be recorded and replayed, the door should ask something new",
+    "soldiers in d-day movies whisper flash and wait to hear thunder back",
+    "bank page shows a number, i type it into my gadget and get one back",
+    "random question only secret holder answers",
+    "the door asks a new riddle every time and only my brother can solve it"
+  ],
+  "examples": [
+    {
+      "work": "WebAuthn",
+      "kind": "standard",
+      "year": 2019,
+      "how": "A device signs a random value sent by the website."
+    },
+    {
+      "work": "NTLM",
+      "kind": "software",
+      "year": null,
+      "how": "Windows computers answer a server's random value to prove a password."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST SP 800-63B",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Challenge-response authentication",
+      "url": "https://en.wikipedia.org/wiki/Challenge-response_authentication",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

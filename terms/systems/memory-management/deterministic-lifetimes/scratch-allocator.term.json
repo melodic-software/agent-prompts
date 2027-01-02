@@ -1,0 +1,44 @@
+{
+  "term": "Scratch allocator",
+  "aka": ["temporary allocator", "scratch arena"],
+  "meaning": "A reusable piece of memory for short-lived intermediate results: a function grabs space quickly, and all of it is given back at once when the work is done.",
+  "definition": "Allocator for temporary working memory, reclaimed together at the end of a scope, task or frame.",
+  "phrases": [
+    "need throwaway memory inside one function without slow requests to the system",
+    "reuse the same workspace for in-between results on every call",
+    "building many short text strings each frame slows down my game",
+    "sorting needs a helper array on every call, i want to reuse the same space",
+    "odin language has a place for short-lived text that i empty with free_all",
+    "i glue text together in a function, use it once, then everything can go",
+    "reusable workspace for intermediate results",
+    "carpenter's notepad for quick sums, wiped after each job, but for a program"
+  ],
+  "examples": [
+    {
+      "work": "Odin",
+      "kind": "software",
+      "year": null,
+      "how": "The language passes a temporary allocator along with every call."
+    },
+    {
+      "work": "Zig",
+      "kind": "software",
+      "year": null,
+      "how": "Functions receive allocators explicitly, so temporary memory can be supplied separately."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Odin overview",
+      "url": "https://odin-lang.org/docs/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Untangling Lifetimes: The Arena Allocator",
+      "url": "https://www.rfleury.com/p/untangling-lifetimes-the-arena-allocator",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

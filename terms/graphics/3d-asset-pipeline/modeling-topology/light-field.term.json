@@ -1,0 +1,50 @@
+{
+  "term": "Light field",
+  "aka": ["lumigraph"],
+  "meaning": "A record of all the light passing through a place from every direction, so that you can later shift your viewpoint or focus.",
+  "definition": "Function giving the radiance through every point of a space in every direction.",
+  "phrases": [
+    "a recording that lets me move my head and see behind things",
+    "photo that can be refocused after it was taken",
+    "headset scene of a real room where reflections shift as I lean",
+    "want a picture that changes when i lean sideways, like looking through a window",
+    "lytro camera, you could pick the sharp spot after taking the picture",
+    "i click the background in the finished photo and it turns sharp",
+    "photo that stores ray directions",
+    "like a hologram card, but made with lots of tiny lenses in the camera"
+  ],
+  "examples": [
+    {
+      "work": "Lytro camera",
+      "kind": "device",
+      "year": null,
+      "how": "Consumer camera whose pictures could be refocused afterward."
+    },
+    {
+      "work": "Welcome to Light Fields",
+      "kind": "software",
+      "year": null,
+      "how": "Headset app with captured real places that respond to head movement."
+    }
+  ],
+  "sources": [
+    {
+      "title": "light field probes final",
+      "url": "https://research.nvidia.com/sites/default/files/pubs/2017-02_Real-Time-Global-Illumination/light-field-probes-final.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Light Field Rendering - Stanford",
+      "url": "https://graphics.stanford.edu/papers/light/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Light field - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Light_field",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

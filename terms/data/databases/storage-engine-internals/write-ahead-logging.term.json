@@ -1,0 +1,50 @@
+{
+  "term": "Write-ahead logging",
+  "aka": ["WAL", "write-ahead log"],
+  "meaning": "The database first notes every intended change in a diary on disk and only then updates the real files, so a power cut loses nothing finished.",
+  "definition": "Logging each change durably before writing the modified data pages, enabling crash recovery.",
+  "phrases": [
+    "database recovers by itself after a power cut, how",
+    "make sure saved data survives a crash without rewriting whole files",
+    "Postgres folder full of 16 MB change files fills up my disk",
+    "someone pulled the plug in the middle of saving, is my database broken now",
+    "ext4 has a journal against power cuts, does my database do something like that",
+    "when i save, it writes to a log first and touches the table file later",
+    "log changes before touching data files",
+    "ship captain writes the order in the logbook before anyone turns the wheel"
+  ],
+  "examples": [
+    {
+      "work": "ARIES: A Transaction Recovery Method Supporting Fine-Granularity Locking and Partial Rollbacks Using Write-Ahead Logging",
+      "kind": "paper",
+      "year": 1992,
+      "how": "Describes an influential recovery method based on it."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Relies on it for crash recovery, replication and archiving."
+    },
+    {
+      "work": "SQLite",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a journal mode."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Write-Ahead Logging (WAL)",
+      "url": "https://www.postgresql.org/docs/current/wal-intro.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Write-ahead logging",
+      "url": "https://en.wikipedia.org/wiki/Write-ahead_logging",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

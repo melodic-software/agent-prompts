@@ -1,0 +1,50 @@
+{
+  "term": "Drag and drop",
+  "aka": [],
+  "meaning": "You press on an item, keep holding while you pull it somewhere else on the screen, and let go to put it there.",
+  "definition": "Pointing gesture that grabs an on-screen object, drags it and releases it on a drop target.",
+  "phrases": [
+    "pull a file with the mouse into a folder",
+    "let people grab a card and put it into another column",
+    "put pictures into an email by pulling them from the folder",
+    "copying and pasting files is slow, i want to just pull them over",
+    "windows solitaire, pulling the cards onto each other with the mouse",
+    "i hold the button down, the picture sticks to the arrow, i let go and it lies there",
+    "hold, pull item, release elsewhere",
+    "pick the toy up with my finger and put it in the box on the tablet"
+  ],
+  "examples": [
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "Players pull cards from the hand onto the board to play them."
+    },
+    {
+      "work": "Scratch",
+      "kind": "software",
+      "year": null,
+      "how": "Children build programs by pulling blocks together."
+    },
+    {
+      "work": "Trello",
+      "kind": "software",
+      "year": null,
+      "how": "Cards are pulled from one column to another."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Drag and drop, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Drag_and_drop",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Drag-and-Drop: How to Design for Ease of Use, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/drag-drop/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

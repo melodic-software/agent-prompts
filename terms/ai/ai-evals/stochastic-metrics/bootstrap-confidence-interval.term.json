@@ -1,0 +1,44 @@
+{
+  "term": "Bootstrap confidence interval",
+  "aka": ["bootstrapped confidence interval", "bootstrap CI"],
+  "meaning": "Shuffle-and-redraw from our own data thousands of times, work out the result each time, and use the spread to say how far off our number might be.",
+  "definition": "Confidence interval estimated from the distribution of a statistic across many resamples, with replacement, of the data.",
+  "phrases": [
+    "How sure is my median when no textbook formula fits it?",
+    "Only 50 test runs; give me a range by resampling them",
+    "Draw from my data with replacement to get error bars",
+    "my data is lopsided and i don't trust the usual plus-minus formula",
+    "baron munchausen pulling himself out of the swamp, but for statistics",
+    "numbers go in a hat, i draw one, put it back, and note the average",
+    "error range by redrawing own data",
+    "as a cook i taste many spoonfuls from one pot to see how flavor varies"
+  ],
+  "examples": [
+    {
+      "work": "An Introduction to the Bootstrap",
+      "kind": "book",
+      "year": 1993,
+      "how": "Textbook by Efron and Tibshirani that explains such intervals"
+    },
+    {
+      "work": "seaborn",
+      "kind": "software",
+      "year": null,
+      "how": "Draws resampled intervals as error bars around averages"
+    }
+  ],
+  "sources": [
+    {
+      "title": "scipy.stats.bootstrap - SciPy Manual",
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bootstrapping (statistics) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bootstrapping_(statistics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

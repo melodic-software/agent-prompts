@@ -1,0 +1,44 @@
+{
+  "term": "Pipeline layout",
+  "aka": ["root signature"],
+  "meaning": "The full list of slots through which a graphics program receives its images, data blocks and small values, agreed before anything is drawn, like the parameter list of a function.",
+  "definition": "Interface declaring the descriptor set layouts and push constant ranges that a pipeline's shaders use.",
+  "phrases": [
+    "declare up front all images and data that my graphics programs will receive",
+    "graphics program expects an image in a slot that I never declared",
+    "like a function's parameter list, but for everything a draw needs",
+    "my program must know in advance which slots exist, before i create the actual drawing setup",
+    "the empty object the vulkan tutorial makes before the first triangle, later it lists every input",
+    "i write a list: group 0 camera, group 1 material, 16 bytes of extras",
+    "shader input slots declared list",
+    "like the socket plan of a house, drawn before anybody plugs in a lamp"
+  ],
+  "examples": [
+    {
+      "work": "Vulkan",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Every pipeline is created with such an object."
+    },
+    {
+      "work": "Direct3D 12",
+      "kind": "standard",
+      "year": 2015,
+      "how": "Has the same concept under the name root signature."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vulkan Specification: Resource Descriptors",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/descriptorsets.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Root Signatures Overview",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d12/root-signatures-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

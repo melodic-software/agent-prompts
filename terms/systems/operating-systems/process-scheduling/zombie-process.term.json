@@ -1,0 +1,50 @@
+{
+  "term": "Zombie process",
+  "aka": ["Defunct process"],
+  "meaning": "A program that has already finished but still appears in the list, because the program that started it has not yet collected its result.",
+  "definition": "Exited process whose process table entry remains until its parent reads the exit status.",
+  "phrases": [
+    "process marked defunct will not go away even with kill -9",
+    "dead child processes pile up in my container",
+    "letter Z next to a process in top",
+    "my script starts helpers and after some days the system runs out of process numbers",
+    "the leftovers that docker run with --init is supposed to clean up",
+    "task list shows a program with 0 memory that ignores every attempt to end it",
+    "dead child, parent never called wait",
+    "finished school but still on the class list because the teacher never signed off"
+  ],
+  "examples": [
+    {
+      "work": "The Linux Programming Interface",
+      "kind": "book",
+      "year": 2010,
+      "how": "Explains how they arise and how a parent prevents them."
+    },
+    {
+      "work": "top",
+      "kind": "software",
+      "year": null,
+      "how": "Counts such processes in its summary."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Control group v2",
+      "url": "https://www.kernel.org/doc/html/latest/admin-guide/cgroup-v2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zombie process (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zombie_process",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wait(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/wait.2.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

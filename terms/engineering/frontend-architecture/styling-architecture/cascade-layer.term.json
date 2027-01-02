@@ -1,0 +1,38 @@
+{
+  "term": "Cascade layer",
+  "aka": ["CSS cascade layer", "@layer"],
+  "meaning": "Sorting a website's style rules into named groups with a fixed order, so a later group always wins, however detailed the rules in an earlier group are.",
+  "definition": "Named, ordered group of CSS rules whose layer order outranks specificity for normal declarations.",
+  "phrases": [
+    "my simple style should beat the library's complicated selector",
+    "set an order for which group of styles wins",
+    "old and new styles fight each other on one page",
+    "tired of writing !important just to override the framework's buttons",
+    "tailwind sorts its styles into base, components and utilities so the last wins",
+    "at the top of the style file it says reset, library, ours, and ours always wins",
+    "css order groups of styles priority",
+    "coats of paint, the top coat covers whatever detail is underneath, in stylesheets"
+  ],
+  "examples": [
+    {
+      "work": "Tailwind CSS",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps its base styles and utilities in separate ranked groups."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Cascading and Inheritance Level 5",
+      "url": "https://www.w3.org/TR/css-cascade-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "@layer",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@layer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

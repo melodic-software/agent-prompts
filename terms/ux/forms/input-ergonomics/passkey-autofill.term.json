@@ -1,0 +1,31 @@
+{
+  "term": "Passkey autofill",
+  "aka": ["Conditional UI", "WebAuthn conditional UI"],
+  "meaning": "You tap the username box, and the list of saved suggestions also offers a fingerprint or face login beside the stored passwords, without a separate button.",
+  "definition": "WebAuthn conditional mediation offering saved passkeys in the username field's autofill suggestions.",
+  "phrases": [
+    "Keyboard suggested signing in with my face when I tapped username",
+    "Offer fingerprint login inside the normal form, without an extra button",
+    "Login box suggests both saved passwords and a password-free option",
+    "nobody clicks our separate fingerprint button, show it where they already type their username",
+    "on github's login page clicking the username box already offers my fingerprint",
+    "dropdown under the login box lists my name, i pick it and scan my thumb",
+    "username field dropdown offers fingerprint",
+    "the box guesses who i am before i type and just wants my face"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sign in with a passkey through form autofill",
+      "url": "https://web.dev/articles/passkey-form-autofill",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Passkey (credential)",
+      "url": "https://en.wikipedia.org/wiki/Passkey_(credential)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

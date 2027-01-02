@@ -1,0 +1,44 @@
+{
+  "term": "Missing at random",
+  "aka": ["MAR"],
+  "meaning": "Blanks in my table follow something else I did record: men skip the weight question more than women, but among men the skipping has nothing to do with weight.",
+  "definition": "Missing data mechanism where missingness depends only on observed values.",
+  "phrases": [
+    "older people left the income question blank more often",
+    "can I fill blanks using the other columns without skewing results",
+    "survey gaps depend on age, which I know for everyone",
+    "part-timers skip the salary question and i know who they are, is the gap harmless",
+    "r's mice package fills holes and the manual says it assumes this about the blanks",
+    "i sort by gender and see that nearly all empty cells sit with the men",
+    "blanks explained by other known columns",
+    "librarian: the slip is empty mostly for children's cards, and i know which those are"
+  ],
+  "examples": [
+    {
+      "work": "Flexible Imputation of Missing Data",
+      "kind": "book",
+      "year": 2012,
+      "how": "Explains the three kinds of gaps and how to fill them."
+    },
+    {
+      "work": "Inference and Missing Data",
+      "kind": "paper",
+      "year": 1976,
+      "how": "Rubin defined when the cause of gaps can be ignored."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Missing data",
+      "url": "https://en.wikipedia.org/wiki/Missing_data",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Concepts of MCAR, MAR and MNAR - Flexible Imputation of Missing Data",
+      "url": "https://stefvanbuuren.name/fimd/sec-MCAR.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

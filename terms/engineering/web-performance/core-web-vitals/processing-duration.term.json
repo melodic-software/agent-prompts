@@ -1,0 +1,44 @@
+{
+  "term": "Processing duration",
+  "aka": ["Event processing duration", "Processing time"],
+  "meaning": "The stretch after a click in which the page's own code for that click is running, after any waiting and before the result is drawn.",
+  "definition": "Middle part of interaction latency: the time its event handlers take to run.",
+  "phrases": [
+    "my click function itself takes too long to run",
+    "which share of the click delay is my own code",
+    "button handler does too much work before anything changes",
+    "add to cart runs 400 ms of my javascript, how much of the lag is that",
+    "the middle one of the three parts of a click delay in chrome's performance panel",
+    "i put a timer at the start and end of my click code",
+    "event handler run time milliseconds",
+    "not the queue and not the delivery, just how long the cook actually cooks"
+  ],
+  "examples": [
+    {
+      "work": "Chrome DevTools",
+      "kind": "software",
+      "year": null,
+      "how": "Shows it as the middle part of a recorded interaction."
+    },
+    {
+      "work": "web-vitals",
+      "kind": "software",
+      "year": null,
+      "how": "Can report it as one of the parts of a slow interaction."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Optimize Interaction to Next Paint",
+      "url": "https://web.dev/articles/optimize-inp",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event Timing API - W3C",
+      "url": "https://www.w3.org/TR/event-timing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

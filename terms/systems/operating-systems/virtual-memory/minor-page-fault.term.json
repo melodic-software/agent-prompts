@@ -1,0 +1,44 @@
+{
+  "term": "Minor page fault",
+  "aka": ["Soft page fault", "Minor fault"],
+  "meaning": "A program touches a piece of its memory that is not connected yet, and the system fixes that quickly without having to read anything from disk.",
+  "definition": "Page fault resolved without storage I/O, as the page is in RAM or zero-filled.",
+  "phrases": [
+    "Thousands of memory faults are counted, but the disk is idle",
+    "Reduce tiny delays when a program first touches fresh memory",
+    "The time command on Linux shows a huge count of reclaims",
+    "first run through a new gigabyte is slower than the second, no disk involved",
+    "minflt in pidstat runs into millions, should i worry",
+    "i fill a new array and the fault counter jumps while the disk light stays off",
+    "memory fault fixed without disk",
+    "memory fault, but the book was already in the house, just not on my desk"
+  ],
+  "examples": [
+    {
+      "work": "GNU Time",
+      "kind": "software",
+      "year": null,
+      "how": "Its detailed report counts these faults separately from the major ones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "jemalloc manual page",
+      "url": "https://jemalloc.net/jemalloc.3.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Page fault - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Page_fault",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Better active/inactive list balancing, LWN.net",
+      "url": "https://lwn.net/Articles/495543/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

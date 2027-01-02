@@ -1,0 +1,38 @@
+{
+  "term": "Table-driven test",
+  "aka": ["table-driven testing"],
+  "meaning": "Write the checking steps once and keep a list of rows with inputs and expected answers; the same steps then run for every row.",
+  "definition": "Test that runs one body of logic over a table of inputs and expected results.",
+  "phrases": [
+    "ten nearly identical checks that differ only in the numbers",
+    "add a new example by adding just one line",
+    "Go code that loops over a list of inputs and expected results",
+    "want to add cases without copying the function, just one more row please",
+    "go programmers' habit, a list with in and want, then one loop",
+    "a grid with inputs left and answers right, below it one little loop",
+    "rows of input and expected output",
+    "maths sheet with question column and answer column, the computer marks it downward"
+  ],
+  "examples": [
+    {
+      "work": "Go standard library",
+      "kind": "software",
+      "year": null,
+      "how": "Many of its own tests loop over a list of cases."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Go Wiki: TableDrivenTests",
+      "url": "https://go.dev/wiki/TableDrivenTests",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dave.cheney.net",
+      "url": "https://dave.cheney.net/2019/05/07/prefer-table-driven-tests",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

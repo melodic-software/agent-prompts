@@ -1,0 +1,38 @@
+{
+  "term": "AbortSignal",
+  "aka": [],
+  "meaning": "The little object I hand to a running task so it can find out that it has been told to stop, without being able to give that order itself.",
+  "definition": "Read-only object through which an AbortController tells an operation it was aborted, and why.",
+  "phrases": [
+    "how does my function notice that the caller wants it to stop",
+    "make a request give up by itself after five seconds",
+    "remove many event listeners at once with one shared object",
+    "my long loop should look now and then whether somebody has called it off",
+    "react query hands my function something that says the answer is no longer wanted",
+    "small thing i pass into my function that says true once the user cancelled",
+    "flag telling task it was cancelled",
+    "runner hears the coach say stop but cannot answer, i need that for a function"
+  ],
+  "examples": [
+    {
+      "work": "Node.js",
+      "kind": "software",
+      "year": null,
+      "how": "Many of its timer, file and stream functions accept this object as an option."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DOM Standard",
+      "url": "https://dom.spec.whatwg.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AbortSignal - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

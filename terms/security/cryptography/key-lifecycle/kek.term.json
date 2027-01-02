@@ -1,0 +1,44 @@
+{
+  "term": "KEK",
+  "aka": ["Key encryption key", "Key-encrypting key"],
+  "meaning": "A master key whose only job is to lock other keys; it never touches the actual files.",
+  "definition": "Cryptographic key used only to wrap and unwrap other keys.",
+  "phrases": [
+    "a key that only locks other keys",
+    "which key protects the data key stored next to my file",
+    "change one top key instead of scrambling the whole disk again",
+    "auditor asks where we keep the key that protects all the small ones",
+    "bitlocker's volume master key doesn't touch my files, then what does it do",
+    "cloud console shows one key, yet it never sees my files, only tiny keys",
+    "top key protects lower keys",
+    "the key to the key cabinet, not to any room"
+  ],
+  "examples": [
+    {
+      "work": "AWS Key Management Service",
+      "kind": "software",
+      "year": null,
+      "how": "Keys held by the service protect the data keys of applications."
+    },
+    {
+      "work": "BitLocker",
+      "kind": "software",
+      "year": null,
+      "how": "One key protects the key that encrypts the drive."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Key encryption key, NIST glossary",
+      "url": "https://csrc.nist.gov/glossary/term/key_encryption_key",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Azure Data Encryption at rest",
+      "url": "https://learn.microsoft.com/en-us/azure/security/fundamentals/encryption-atrest",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

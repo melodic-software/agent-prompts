@@ -1,0 +1,38 @@
+{
+  "term": "Shader record",
+  "aka": [],
+  "meaning": "One single row in the lookup list for traced light: it names the program to run for an object and holds that object's own few settings.",
+  "definition": "Shader binding table entry: a shader identifier followed by optional local data.",
+  "phrases": [
+    "give each traced object its own color and texture number",
+    "what goes into one row of the hit table",
+    "where does DirectX store per-object data for traced hits",
+    "ten objects use the same hit code, yet each one should bring its own color",
+    "nvidia's vulkan tutorial where the color comes right after the handle",
+    "a handle of 32 bytes, and behind it a few numbers that i may choose",
+    "one table row handle plus parameters",
+    "one index card in the file box: which worker to call, and his notes on the back"
+  ],
+  "examples": [
+    {
+      "work": "DirectX Raytracing",
+      "kind": "standard",
+      "year": 2018,
+      "how": "Defines it as a shader identifier followed by local root arguments."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DirectX Raytracing (DXR) Functional Spec",
+      "url": "https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The RTX Shader Binding Table Three Ways",
+      "url": "https://www.willusher.io/graphics/2019/11/20/the-sbt-three-ways/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

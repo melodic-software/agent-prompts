@@ -1,0 +1,38 @@
+{
+  "term": "Main landmark",
+  "aka": [],
+  "meaning": "Marking the one part of a page that holds what you came for, without menu, top bar or footer, so that blind visitors can jump right to it.",
+  "definition": "Landmark region containing the page's primary content.",
+  "phrases": [
+    "listener must sit through the whole menu before the article starts",
+    "mark where the actual article begins and ends in the code",
+    "jump past the top bar to the recipe with a key",
+    "hearing our news site means forty links first, where do i tag the story itself",
+    "safari's reader view finds just the article, can blind people's software find it too",
+    "i want the voice to start at the real stuff, not at the logo",
+    "tag around the real content",
+    "like telling someone to skip the adverts and open the magazine at the actual story"
+  ],
+  "examples": [
+    {
+      "work": "WAI-ARIA 1.0",
+      "kind": "standard",
+      "year": 2014,
+      "how": "Defines the role for the central content of a page."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Main Landmark - ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/main.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WAI-ARIA Roles",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

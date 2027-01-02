@@ -1,0 +1,51 @@
+{
+  "term": "Frame data",
+  "aka": [],
+  "meaning": "You want the exact table of how many split seconds each attack takes to come out, stay dangerous and finish.",
+  "definition": "Per-move frame counts for startup, active frames, recovery frames and advantage on hit or block.",
+  "phrases": [
+    "where can I see how fast each punch and kick is",
+    "I want a table with the exact timing of every attack",
+    "which of my Tekken character's attacks comes out fastest",
+    "i keep losing exchanges and want to look up which of my punches is quickest",
+    "street fighter website with columns of numbers for every kick",
+    "a spreadsheet full of little numbers beside every punch and kick",
+    "move speed chart fighting game",
+    "train timetable but for punches, when they leave and when they arrive"
+  ],
+  "examples": [
+    {
+      "work": "Tekken 8",
+      "kind": "game",
+      "year": 2024,
+      "how": "Players study move timing to learn what can be punished."
+    },
+    {
+      "work": "Street Fighter 6",
+      "kind": "game",
+      "year": 2023,
+      "how": "A list in the game gives the timing of moves."
+    },
+    {
+      "work": "Mortal Kombat 11",
+      "kind": "game",
+      "year": 2019,
+      "how": "The move list includes timing numbers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jump to content",
+      "url": "https://en.wiktionary.org/wiki/Appendix:Glossary_of_fighting_games",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - SuperCombo Wiki",
+      "url": "https://wiki.supercombo.gg/w/Glossary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

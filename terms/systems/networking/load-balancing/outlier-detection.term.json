@@ -1,0 +1,44 @@
+{
+  "term": "Outlier detection",
+  "aka": ["passive health checking"],
+  "meaning": "The traffic distributor watches how real requests turn out, and temporarily stops using a server that fails much more often than the others.",
+  "definition": "Health check that infers backend health from live traffic and temporarily ejects failing hosts.",
+  "phrases": [
+    "one bad server causes errors for some visitors, remove it automatically",
+    "notice a failing machine from real traffic, without test requests",
+    "server passes its status test but still returns errors",
+    "one of ten machines answers with errors half the time and still stays in rotation",
+    "istio kicks a pod out for a while after five 5xx answers in a row",
+    "every tenth page load breaks, reload helps, then suddenly it's fine for thirty seconds",
+    "eject failing host consecutive errors temporarily",
+    "football coach benches the player who keeps losing the ball, later gives him another go"
+  ],
+  "examples": [
+    {
+      "work": "Envoy",
+      "kind": "software",
+      "year": null,
+      "how": "Ejects servers that return repeated errors."
+    },
+    {
+      "work": "Istio",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as a traffic setting for services."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Outlier detection: Envoy documentation",
+      "url": "https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/upstream/outlier",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Health Checks (NGINX documentation)",
+      "url": "https://docs.nginx.com/nginx/admin-guide/load-balancer/http-health-check/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

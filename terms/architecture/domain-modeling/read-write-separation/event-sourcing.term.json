@@ -1,0 +1,50 @@
+{
+  "term": "Event sourcing",
+  "aka": [],
+  "meaning": "Instead of saving only how things are now, the program saves every change that ever happened as the real record and works out the present from it.",
+  "definition": "Persistence pattern that stores every state change as an event and derives current state from them.",
+  "phrases": [
+    "keep every change instead of overwriting the old value",
+    "my database shows the balance but not how it got there",
+    "store data the way a bank ledger does",
+    "somebody asks why the price was 12 euros in march, and we cannot say",
+    "a chess game written down as moves, and the board follows from them",
+    "nothing gets overwritten, i see a list like created, renamed, paid, shipped",
+    "store changes instead of current state",
+    "a diary from which you can work out how somebody is doing today"
+  ],
+  "examples": [
+    {
+      "work": "Learning Domain-Driven Design",
+      "kind": "book",
+      "year": 2021,
+      "how": "Presents it as a way to model time"
+    },
+    {
+      "work": "Axon Framework",
+      "kind": "software",
+      "year": null,
+      "how": "Rebuilds aggregates from their stored events"
+    },
+    {
+      "work": "Marten",
+      "kind": "software",
+      "year": null,
+      "how": "Stores events in PostgreSQL as the source of truth"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Event Sourcing pattern",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event Sourcing",
+      "url": "https://martinfowler.com/eaaDev/EventSourcing.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Mutation score",
+  "aka": ["mutation coverage"],
+  "meaning": "The percentage of deliberately planted small bugs that your tests catch, used to judge how good the tests are.",
+  "definition": "Share of non-equivalent mutants that a test suite kills.",
+  "phrases": [
+    "every line is run by tests, yet bugs slip through, what number shows that",
+    "I want a number for how well my tests detect mistakes",
+    "percentage at the top of a Stryker report",
+    "boss wants proof that our tests are worth something, not just that they run",
+    "pitest shows a second percent next to line coverage, what does it tell me",
+    "the tool made 100 small errors, my tests found 83, so i get 83",
+    "percent of planted errors found",
+    "school grade for my tests, how many of the hidden mistakes did they spot"
+  ],
+  "examples": [
+    {
+      "work": "PIT",
+      "kind": "software",
+      "year": null,
+      "how": "Its report shows the percentage beside ordinary line coverage."
+    },
+    {
+      "work": "Stryker Mutator",
+      "kind": "software",
+      "year": null,
+      "how": "Shows the score for each file and the whole project."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mutant states and metrics - Stryker Mutator",
+      "url": "https://stryker-mutator.io/docs/mutation-testing-elements/mutant-states-and-metrics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mutation testing (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mutation_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

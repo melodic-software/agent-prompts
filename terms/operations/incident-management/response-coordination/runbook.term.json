@@ -1,0 +1,50 @@
+{
+  "term": "Runbook",
+  "aka": ["operational runbook"],
+  "meaning": "Written step-by-step instructions for handling one known task or alarm in a running system, so that anyone on duty can do it, even at 3 am.",
+  "definition": "Documented step-by-step procedure for a routine operation or known problem.",
+  "phrases": [
+    "alarm went off and I have no instructions for what to do",
+    "write down the steps to restart the service safely",
+    "link in the alarm message that explains what to check first",
+    "only karl knows how to restart the mail server and karl is on holiday",
+    "sully, the copilot flips through the emergency handbook, we need that for servers",
+    "i follow the lines one by one: log in, check this, type that",
+    "night alarm instructions, step by step",
+    "i'm a cook, where's the recipe card for the server, the new guy needs it"
+  ],
+  "examples": [
+    {
+      "work": "AWS Systems Manager",
+      "kind": "software",
+      "year": null,
+      "how": "Runs operational procedures stored as automation documents."
+    },
+    {
+      "work": "Azure Automation",
+      "kind": "software",
+      "year": null,
+      "how": "Runs scripted operational procedures on demand or on a schedule."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.aws.amazon.com",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ready_to_support_use_runbooks.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Runbook, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Runbook",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incident Response, The Site Reliability Workbook",
+      "url": "https://sre.google/workbook/incident-response/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

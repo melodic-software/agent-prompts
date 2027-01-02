@@ -1,0 +1,45 @@
+{
+  "term": "Rich presence",
+  "aka": [],
+  "meaning": "Next to a friend's name you see not only that they are playing, but exactly what: the map, the score, the party size, perhaps a join button.",
+  "definition": "Detailed in-game activity that extends online presence, such as map, score, party size or join option.",
+  "phrases": [
+    "show my friends which level I am on and how long",
+    "I want our game's current map and party size in the friend's profile",
+    "the box on a Discord profile with game picture and elapsed time",
+    "my friends keep asking what i am doing in the game, can it just tell them",
+    "steam telling my pals i am on dust2 at eleven to nine",
+    "under his name it says sailing with two others, one spot free",
+    "detailed status what friend plays",
+    "not just that dad is at work but at which desk, with whom and since when"
+  ],
+  "examples": [
+    {
+      "work": "Discord",
+      "kind": "software",
+      "year": null,
+      "how": "Profiles show game details such as mode and elapsed time"
+    },
+    {
+      "work": "Steam",
+      "kind": "software",
+      "year": null,
+      "how": "The friends list shows what a friend does in a game"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Discord Developer Documentation: Rich Presence",
+      "url": "https://discord.com/developers/docs/rich-presence/overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Steamworks Documentation: Enhanced Rich Presence",
+      "url": "https://partner.steamgames.com/doc/features/enhancedrichpresence",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

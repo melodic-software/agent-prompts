@@ -1,0 +1,50 @@
+{
+  "term": "Multi-leader replication",
+  "aka": ["Multi-master replication", "Multi-primary replication", "Active-active replication"],
+  "meaning": "Several machines each accept changes on their own and pass them on to one another, so people far apart can all save quickly, but their changes may clash.",
+  "definition": "Data replication in which several leaders accept writes and propagate them to each other.",
+  "phrases": [
+    "offices on two continents both need to save to a nearby database",
+    "users should be able to edit offline on several devices and sync later",
+    "two data centers changed the same record and now they disagree",
+    "our shop in sydney waits ages because every save travels to the server in frankfurt",
+    "like couchdb, where every copy takes changes and they swap them afterwards",
+    "i can type into either database and the change turns up in the other one",
+    "several main databases syncing both ways",
+    "two head chefs in two kitchens both change the recipe book and send each other notes"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Compares it with replication through one leader and without leaders."
+    },
+    {
+      "work": "Apache CouchDB",
+      "kind": "software",
+      "year": null,
+      "how": "Lets several copies accept changes and synchronizes them in both directions."
+    },
+    {
+      "work": "MySQL",
+      "kind": "software",
+      "year": null,
+      "how": "Group Replication can let all members accept changes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Multi-master replication",
+      "url": "https://en.wikipedia.org/wiki/Multi-master_replication",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local-first software: You own your data, in spite of the cloud",
+      "url": "https://www.inkandswitch.com/essay/local-first/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

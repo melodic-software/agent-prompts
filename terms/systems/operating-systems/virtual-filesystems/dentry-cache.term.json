@@ -1,0 +1,38 @@
+{
+  "term": "Dentry cache",
+  "aka": ["dcache", "Directory entry cache"],
+  "meaning": "Opening a file by its long folder path is quick the second time, because the system remembers in memory which names it already looked up and where they led.",
+  "definition": "Linux kernel cache of dentries that speeds path lookup.",
+  "phrases": [
+    "listing a huge folder is slow once, then suddenly fast",
+    "make repeated lookups of the same file paths faster",
+    "server memory fills up after a job checks millions of file names",
+    "millions of lookups for files that don't exist are eating my server's ram",
+    "writing 2 into linux drop_caches empties it, and the next find is slow again",
+    "first find over my home folder takes a minute, the second one two seconds",
+    "remember path lookups in ram",
+    "doorman remembers which name lives on which floor and needn't check the list again, for files"
+  ],
+  "examples": [
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps looked-up path names in memory to speed up later lookups."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Overview of the Linux Virtual File System (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/filesystems/vfs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inode (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

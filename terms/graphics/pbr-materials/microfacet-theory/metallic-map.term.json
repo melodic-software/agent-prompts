@@ -1,0 +1,50 @@
+{
+  "term": "Metallic map",
+  "aka": ["metalness map"],
+  "meaning": "A black-and-white picture wrapped around an object that marks which spots are bare steel or gold and which are paint, wood, rust or plastic.",
+  "definition": "Texture setting metalness per point: white for conductor, black for dielectric.",
+  "phrases": [
+    "black and white image that says where the sword is steel",
+    "scratched paint should show shiny steel only in the scratches",
+    "which image tells the game that the handle is not steel",
+    "robot is half bare steel, half paint, and has only one surface slot",
+    "iron man suit with red chipped off and steel peeking through, which image",
+    "file is only pure black and pure white, the white sits on the screws",
+    "image marking bare iron parts",
+    "i deal in scrap, color white what i could melt down, black the rest"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Substance 3D Painter",
+      "kind": "software",
+      "year": null,
+      "how": "Exports this image together with color and roughness."
+    },
+    {
+      "work": "Unity",
+      "kind": "software",
+      "year": null,
+      "how": "Its standard materials accept such an image."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity Manual: Metallic mode",
+      "url": "https://docs.unity3d.com/Manual/StandardShaderMaterialParameterMetallic.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marmoset: PBR Texture Conversion",
+      "url": "https://marmoset.co/posts/pbr-texture-conversion/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: PBR Theory",
+      "url": "https://learnopengl.com/PBR/Theory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

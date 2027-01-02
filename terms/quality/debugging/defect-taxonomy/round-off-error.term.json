@@ -1,0 +1,44 @@
+{
+  "term": "Round-off error",
+  "aka": ["rounding error"],
+  "meaning": "Results are off by a tiny amount because a computer keeps only so many digits, and over many calculations the difference can grow.",
+  "definition": "Difference between exact arithmetic results and those computed with finite-precision, rounded representation.",
+  "phrases": [
+    "why does 0.1 plus 0.2 give 0.30000000000000004",
+    "invoice total is one cent off from the sum of its lines",
+    "game world starts to jitter far from the starting point",
+    "splitting a bill three ways and the parts no longer add up",
+    "vancouver stock index that sank for months because digits were cut off",
+    "calculator says 1 divided by 3 times 3 is 0.9999999",
+    "tiny decimal mistakes add up",
+    "carpenter: every board a hair short, shelf a thumb short, same with my sums"
+  ],
+  "examples": [
+    {
+      "work": "Office Space",
+      "kind": "film",
+      "year": 1999,
+      "how": "Programmers plan to collect the fractions of cents lost in rounding."
+    },
+    {
+      "work": "Patriot missile failure at Dhahran",
+      "kind": "event",
+      "year": 1991,
+      "how": "A tiny timing error grew over about 100 hours of running."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Every Computer Scientist Should Know About Floating-Point Arithmetic",
+      "url": "https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Round-off error",
+      "url": "https://en.wikipedia.org/wiki/Round-off_error",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

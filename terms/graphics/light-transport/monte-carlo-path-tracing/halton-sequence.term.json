@@ -1,0 +1,44 @@
+{
+  "term": "Halton sequence",
+  "aka": [],
+  "meaning": "A fixed recipe for scattering points evenly, without clumps or gaps, by counting in different number bases such as two and three for each direction.",
+  "definition": "Low-discrepancy sequence built from radical inverses in a different prime base per dimension.",
+  "phrases": [
+    "random points keep clumping and leaving holes, want even coverage",
+    "formula for evenly spread points that lets me add more anytime",
+    "scatter trees on a map evenly using bases two and three",
+    "my random test shots bunch together, i want spots that fill the gaps as they go",
+    "tiny camera wiggle positions unreal engine uses to smooth edges over several frames",
+    "one half, one quarter, three quarters, one eighth, always landing in the biggest hole",
+    "even dot pattern from prime numbers",
+    "i plant seeds one by one and the field must look evenly filled whenever i stop"
+  ],
+  "examples": [
+    {
+      "work": "Physically Based Rendering",
+      "kind": "book",
+      "year": 2004,
+      "how": "Explains it as a way to choose samples in a renderer."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Shifts the camera by tiny Halton steps for temporal anti-aliasing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Halton Sampler, Physically Based Rendering",
+      "url": "https://pbr-book.org/4ed/Sampling_and_Reconstruction/Halton_Sampler",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Halton sequence",
+      "url": "https://en.wikipedia.org/wiki/Halton_sequence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

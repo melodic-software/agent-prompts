@@ -1,0 +1,38 @@
+{
+  "term": "Parallel structure",
+  "aka": ["Parallelism", "parallel construction"],
+  "meaning": "All items in a list or menu are worded to the same grammatical pattern, for example each one starting with a verb, so nothing sticks out.",
+  "definition": "Use of matching grammatical form for coordinate elements in sentences, lists or menus.",
+  "phrases": [
+    "one bullet in my list sounds wrong next to the others",
+    "make all menu items follow the same wording pattern",
+    "speech lines that repeat the same sentence shape",
+    "my resume bullets start sometimes with 'managed' and sometimes with 'i was'",
+    "'i came, i saw, i conquered' has three parts built alike",
+    "the menu says 'print, saving, you can share' and it feels bumpy",
+    "list entries all built alike",
+    "bricklayer: all rows lie the same way, and one brick in your list lies crosswise"
+  ],
+  "examples": [
+    {
+      "work": "A Tale of Two Cities",
+      "kind": "book",
+      "year": 1859,
+      "how": "The famous opening sets contrasting statements in the same sentence pattern."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Parallelism (grammar) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Parallelism_(grammar)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "github.com",
+      "url": "https://gist.github.com/charlie-ac/52846a8a801ca7253d1e7cf6b4128c7b",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

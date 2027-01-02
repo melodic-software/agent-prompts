@@ -1,0 +1,50 @@
+{
+  "term": "Bilateral filter",
+  "aka": [],
+  "meaning": "Smooth away grain and skin texture but keep outlines crisp, by averaging each pixel only with nearby ones of similar brightness or color.",
+  "definition": "Edge-preserving filter that weights neighbors by both spatial distance and intensity similarity.",
+  "phrases": [
+    "remove grain from a photo without blurring the outlines",
+    "soften skin but keep eyes and hair edges sharp",
+    "photo looks like a flat cartoon after strong noise removal",
+    "night shots are full of speckles, but every smoothing i try makes the faces mushy",
+    "beauty camera apps, cheeks like porcelain but eyelashes still sharp",
+    "flat areas go smooth like plastic while the edges don't move at all",
+    "edge keeping smoothing by similar color",
+    "ironing the shirt without flattening the seams, but on a photo"
+  ],
+  "examples": [
+    {
+      "work": "Bilateral Filtering for Gray and Color Images",
+      "kind": "paper",
+      "year": 1998,
+      "how": "Gives the filter its name"
+    },
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "Provides it as a ready-made smoothing function"
+    }
+  ],
+  "sources": [
+    {
+      "title": "cs.princeton.edu",
+      "url": "https://www.cs.princeton.edu/techreports/2007/777.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bilateral filter",
+      "url": "https://en.wikipedia.org/wiki/Bilateral_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Edge-Avoiding À-Trous Wavelet Transform for fast Global Illumination Filtering",
+      "url": "https://jo.dreggn.org/home/2010_atrous.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

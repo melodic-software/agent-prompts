@@ -1,0 +1,31 @@
+{
+  "term": "View transition",
+  "aka": ["View Transitions API"],
+  "meaning": "The browser itself turns one state of a website into the next: it takes a picture of before and after and blends or reshapes one into the other.",
+  "definition": "Browser-animated change between two views or pages, using snapshots of old and new states.",
+  "phrases": [
+    "website changes smoothly from one page to the next like an app",
+    "let the browser animate between before and after",
+    "online shop where the product picture glides into the next page",
+    "clicking a link on my blog gives a white flash, melt the pages together please",
+    "like powerpoint's morph between two slides, but for my website",
+    "i click a headline and it swims to the top of the following page",
+    "browser crossfade between pages css",
+    "photographer: lay two prints over each other and pull one away, chrome does it alone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Smooth transitions with the View Transition API, Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/web-platform/view-transitions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "View Transition API, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Post-test questionnaire",
+  "aka": ["Post-study questionnaire", "Test-level satisfaction questionnaire"],
+  "meaning": "A set of rating questions that a participant fills in once, when the whole session is over, to judge the product overall.",
+  "definition": "Questionnaire administered at the end of a usability test to capture overall impressions.",
+  "phrases": [
+    "I need one overall score once people finished trying the app",
+    "questions to hand out when the whole session is over",
+    "at the end I rated ten statements about the whole website",
+    "testers are about to go home, what do i let them fill in about the whole thing",
+    "like the course evaluation sheet on the last day at university, but for a tested website",
+    "all exercises were over and then i got a page with boxes to tick",
+    "final survey after whole session",
+    "hotel card at checkout about the entire stay, i want that for app trials"
+  ],
+  "examples": [
+    {
+      "work": "Quantifying the User Experience",
+      "kind": "book",
+      "year": 2012,
+      "how": "Compares the standard questionnaires and explains their scoring."
+    },
+    {
+      "work": "SUS: A 'Quick and Dirty' Usability Scale",
+      "kind": "paper",
+      "year": 1996,
+      "how": "Presents the ten-statement form often used at the end of sessions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2109.01202",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Measuring Perceived Usability (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/measuring-perceived-usability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

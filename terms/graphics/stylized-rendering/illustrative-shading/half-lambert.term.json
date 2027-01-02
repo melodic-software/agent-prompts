@@ -1,0 +1,44 @@
+{
+  "term": "Half Lambert",
+  "aka": ["half-Lambert diffuse"],
+  "meaning": "On a 3D figure, light fades gently all the way around to the back, so the side away from the lamp keeps shape instead of turning flat black.",
+  "definition": "Diffuse lighting remap that scales the Lambert term by half, biases it half and usually squares it.",
+  "phrases": [
+    "dark side of my 3D character is flat black, want a softer falloff",
+    "the old Valve trick for softer light on characters",
+    "formula that scales and shifts the light value so shadows are less harsh",
+    "the back of my hero's head is a black hole whenever the lamp is in front",
+    "the trick from the first half-life so faces didn't go black away from the lamp",
+    "the light creeps around the ball, and even the back isn't quite dark",
+    "softer light falloff wraps around character",
+    "math teacher here, times a half, plus a half, squared, and the shade gets nicer, why"
+  ],
+  "examples": [
+    {
+      "work": "Team Fortress 2",
+      "kind": "game",
+      "year": 2007,
+      "how": "Characters use it as a base for their illustrative shading."
+    },
+    {
+      "work": "Half-Life",
+      "kind": "game",
+      "year": 1998,
+      "how": "Valve developed the technique for the models of this game."
+    }
+  ],
+  "sources": [
+    {
+      "title": "mitchell team fortress",
+      "url": "https://www.cs.princeton.edu/courses/archive/fall07/cos597B/papers/mitchell-team-fortress.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Illustrative Rendering in Team Fortress 2",
+      "url": "https://steamcdn-a.akamaihd.net/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

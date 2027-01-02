@@ -1,0 +1,44 @@
+{
+  "term": "TLB",
+  "aka": ["Translation lookaside buffer"],
+  "meaning": "A tiny, very fast list inside the processor that remembers where recently used pieces of a program's memory really are, so it need not look them up again.",
+  "definition": "Processor cache of recent virtual-to-physical address translations.",
+  "phrases": [
+    "program slows down when it jumps around in a lot of memory",
+    "make address lookups faster for a program with huge data",
+    "what remembers recent virtual to physical address lookups in a processor",
+    "my big hash table is much slower than the cache sizes can explain",
+    "the meltdown fix slowed linux down because this little processor memory was emptied so often",
+    "i step through an array 4096 bytes at a time and suddenly every access is slow",
+    "processor cache for page addresses",
+    "postman who writes the last few new addresses on his palm instead of phoning the office"
+  ],
+  "examples": [
+    {
+      "work": "Computer Architecture: A Quantitative Approach",
+      "kind": "book",
+      "year": 1990,
+      "how": "Textbook that covers fast address translation as part of the memory hierarchy."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The java Command",
+      "url": "https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Translation lookaside buffer",
+      "url": "https://en.wikipedia.org/wiki/Translation_lookaside_buffer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: Glossary T",
+      "url": "https://www.memorymanagement.org/glossary/t.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

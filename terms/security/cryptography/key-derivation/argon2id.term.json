@@ -1,0 +1,50 @@
+{
+  "term": "Argon2id",
+  "aka": [],
+  "meaning": "The currently recommended recipe for storing login passwords: deliberately slow and hungry for memory, mixing two sibling designs so that both graphics-card guessing and spying on memory access are hindered.",
+  "definition": "Hybrid Argon2 password hashing variant balancing side-channel resistance with resistance to GPU cracking.",
+  "phrases": [
+    "which modern method should I use to store user passwords in my database",
+    "make stolen password lists too expensive to guess with graphics cards",
+    "password manager offers a newer option with memory, iterations and parallelism settings",
+    "our users table leaked, what should we have scrambled the logins with",
+    "keepass settings let me pick how many megabytes unlocking eats",
+    "my login check takes half a second and 64 mb of ram on purpose",
+    "winner of password scrambling contest, hybrid",
+    "a lock where every wrong key costs the thief time and a room full of space"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9106",
+      "kind": "standard",
+      "year": 2021,
+      "how": "Specifies the Argon2 family and names this variant as the primary one."
+    },
+    {
+      "work": "Bitwarden",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it for deriving a key from the master password."
+    },
+    {
+      "work": "KeePassXC",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it for protecting password database files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9106: Argon2 Memory-Hard Function",
+      "url": "https://www.rfc-editor.org/rfc/rfc9106",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Argon2",
+      "url": "https://en.wikipedia.org/wiki/Argon2",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

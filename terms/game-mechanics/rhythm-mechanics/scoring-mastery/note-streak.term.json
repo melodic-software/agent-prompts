@@ -1,0 +1,57 @@
+{
+  "term": "Note streak",
+  "aka": ["note combo"],
+  "meaning": "The running count of notes you have hit one after another without a mistake; a single miss sets it back to zero.",
+  "definition": "Count of consecutive notes hit without a miss, often driving a score multiplier.",
+  "phrases": [
+    "number that grows with each hit and resets when I miss",
+    "counter in the middle of the screen in a music game",
+    "how many notes in a row did I hit in Guitar Hero",
+    "one slip and my count of 300 was gone, so annoying",
+    "guitar hero pops up a message when i get 100 in a row",
+    "every good press adds one, then i goof and it says 0",
+    "hits in a row without missing",
+    "juggler's question, how many catches before the ball drops, only with buttons in a song"
+  ],
+  "examples": [
+    {
+      "work": "Beat Saber",
+      "kind": "game",
+      "year": 2018,
+      "how": "A combo counter grows with each clean cut."
+    },
+    {
+      "work": "osu!",
+      "kind": "game",
+      "year": 2007,
+      "how": "Score per hit grows with the current combo."
+    },
+    {
+      "work": "Guitar Hero",
+      "kind": "game",
+      "year": 2005,
+      "how": "Streaks of notes raise the multiplier step by step."
+    },
+    {
+      "work": "Dance Dance Revolution",
+      "kind": "game",
+      "year": 1998,
+      "how": "A combo count appears over the arrows."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Combo (video games)",
+      "url": "https://en.wikipedia.org/wiki/Combo_(gaming)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Accuracy - osu! wiki",
+      "url": "https://osu.ppy.sh/wiki/en/Gameplay/Accuracy",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

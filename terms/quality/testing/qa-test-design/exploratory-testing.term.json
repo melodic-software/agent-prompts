@@ -1,0 +1,44 @@
+{
+  "term": "Exploratory testing",
+  "aka": ["exploratory test"],
+  "meaning": "An experienced person looks for bugs without a prepared script, learning how the software behaves and letting each surprise decide what to try next.",
+  "definition": "Testing approach of simultaneous learning, test design and test execution.",
+  "phrases": [
+    "look for bugs freely, without a fixed list of steps",
+    "all our scripted checks pass, but users still find odd problems",
+    "give a curious person an hour with the new game to see what breaks",
+    "our test scripts find nothing new, i'd rather poke around and follow my nose",
+    "like wandering off in skyrim instead of following the quest marker, but hunting bugs",
+    "i click here, something odd happens, so i try more around that spot",
+    "unscripted bug hunt follow hunches",
+    "i snoop around the app like a detective and just follow the clues"
+  ],
+  "examples": [
+    {
+      "work": "Explore It!",
+      "kind": "book",
+      "year": 2013,
+      "how": "Elisabeth Hendrickson teaches the technique to testers and developers."
+    },
+    {
+      "work": "Testing Computer Software",
+      "kind": "book",
+      "year": 1988,
+      "how": "Cem Kaner's textbook made the name known."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Exploratory testing",
+      "url": "https://en.wikipedia.org/wiki/Exploratory_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exploratory Testing, Martin Fowler",
+      "url": "https://martinfowler.com/bliki/ExploratoryTesting.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

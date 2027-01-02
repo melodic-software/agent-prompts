@@ -1,0 +1,56 @@
+{
+  "term": "Diegetic music",
+  "aka": ["source music"],
+  "meaning": "Music that the characters in the film or game can hear too, because it comes from a radio, a band or a singer in their world.",
+  "definition": "Music with a source inside the story world, audible to the characters.",
+  "phrases": [
+    "song in a movie that the characters can hear as well",
+    "I want the music to come from a radio inside the scene",
+    "the band playing in the Star Wars cantina",
+    "my detective should be able to switch off the song we are hearing",
+    "gta car radio, the driver hears the songs too",
+    "she takes out her earphones and the music in the movie stops",
+    "music from inside the story",
+    "set builder asking: does the jukebox on my set really play what we hear"
+  ],
+  "examples": [
+    {
+      "work": "Baby Driver",
+      "kind": "film",
+      "year": 2017,
+      "how": "Much of the music comes from the hero's earphones."
+    },
+    {
+      "work": "Grand Theft Auto III",
+      "kind": "game",
+      "year": 2001,
+      "how": "Radio stations play inside the cars."
+    },
+    {
+      "work": "Star Wars",
+      "kind": "film",
+      "year": 1977,
+      "how": "An alien band plays in the cantina."
+    },
+    {
+      "work": "Casablanca",
+      "kind": "film",
+      "year": 1942,
+      "how": "Sam plays and sings at the piano in Rick's café."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Diegetic music",
+      "url": "https://en.wikipedia.org/wiki/Diegetic_music",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Diegetic and non-diegetic sound",
+      "url": "https://filmsound.org/terminology/diegetic.htm",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

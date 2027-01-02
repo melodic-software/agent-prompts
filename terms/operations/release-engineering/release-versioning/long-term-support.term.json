@@ -1,0 +1,50 @@
+{
+  "term": "Long-term support",
+  "aka": ["LTS"],
+  "meaning": "One chosen version gets repairs and security updates for years, so cautious users can stay on it instead of following every new version.",
+  "definition": "Lifecycle policy maintaining a designated release with bug and security fixes well beyond standard support.",
+  "phrases": [
+    "which version gets security updates for the next five years",
+    "want a stable version that we need not replace every few months",
+    "Ubuntu download page offers two versions, one is kept for years",
+    "i don't want to reinstall the school computers every half year",
+    "node.js website had two download buttons, one recommended for most users",
+    "three letters behind the version on the download page, and that one gets fixes for years",
+    "stable version, updates for years",
+    "which one do i take if i hate change and just want it to keep working"
+  ],
+  "examples": [
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Some kernel versions are maintained for several years."
+    },
+    {
+      "work": "Node.js",
+      "kind": "software",
+      "year": null,
+      "how": "Chosen release lines are maintained longer than the others."
+    },
+    {
+      "work": "Ubuntu",
+      "kind": "software",
+      "year": null,
+      "how": "Every second year brings a version that is supported for years."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Django's release process",
+      "url": "https://docs.djangoproject.com/en/dev/internals/release-process/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Long-term support",
+      "url": "https://en.wikipedia.org/wiki/Long-term_support",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

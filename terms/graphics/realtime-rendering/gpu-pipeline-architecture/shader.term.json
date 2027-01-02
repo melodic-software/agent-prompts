@@ -1,0 +1,56 @@
+{
+  "term": "Shader",
+  "aka": ["shader program"],
+  "meaning": "A small program on the graphics card that decides how things look, such as how a surface answers light or how water ripples.",
+  "definition": "Program executed in parallel on the GPU to process vertices, fragments or general data.",
+  "phrases": [
+    "little program that decides the color of every pixel",
+    "Minecraft add-on that gives waving leaves and shiny water",
+    "write code that makes a surface look like glowing lava",
+    "i want my water to ripple by code running on the graphics card, where do i start",
+    "retroarch files that make old games look like a tube tv",
+    "changed one line and the whole ball turned to chrome",
+    "small gpu code for surface looks",
+    "teacher, what is the recipe called that tells the stone to look wet"
+  ],
+  "examples": [
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "Popular community packs replace its programs for light, water and shadows."
+    },
+    {
+      "work": "Toy Story",
+      "kind": "film",
+      "year": 1995,
+      "how": "Surface looks were written as RenderMan shaders."
+    },
+    {
+      "work": "Shadertoy",
+      "kind": "website",
+      "year": null,
+      "how": "People write and share small GPU programs that draw moving images."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Understanding performance for mixed reality, Microsoft",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/develop/advanced-concepts/understanding-performance-for-mixed-reality",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "projekter.aau.dk",
+      "url": "https://projekter.aau.dk/projekter/files/76946426/Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shader",
+      "url": "https://en.wikipedia.org/wiki/Shader",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

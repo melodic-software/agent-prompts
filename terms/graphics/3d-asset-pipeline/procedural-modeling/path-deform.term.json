@@ -1,0 +1,44 @@
+{
+  "term": "Path deform",
+  "aka": ["curve modifier", "curve deform"],
+  "meaning": "Making a straight 3D object bend along a drawn line, so that it follows every turn and can slide along it, like a train or a snake on a track.",
+  "definition": "Deformer bending an object along a guide curve, so its shape flows as either one moves.",
+  "phrases": [
+    "bend a straight 3D chain so it follows a line I drew",
+    "make a 3D snake slide along a winding route",
+    "turn a paper page in an animation without simulating the paper",
+    "my bicycle chain has to run round both gears, i only have a straight one",
+    "straight 3d text running around a globe like in the universal logo",
+    "i draw a squiggle and my straight rope lies down along it",
+    "object hugging a drawn curve",
+    "toy train that bends round the rails instead of staying stiff"
+  ],
+  "examples": [
+    {
+      "work": "Autodesk 3ds Max",
+      "kind": "software",
+      "year": null,
+      "how": "Its path deform modifier bends an object along a spline."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its curve modifier bends a mesh along a curve object."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Curve Modifier - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/curve.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Attribute Transfer geometry node",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/attribtransfer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

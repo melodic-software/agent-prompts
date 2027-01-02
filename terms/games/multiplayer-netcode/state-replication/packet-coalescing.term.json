@@ -1,0 +1,44 @@
+{
+  "term": "Packet coalescing",
+  "aka": ["packet aggregation", "message aggregation"],
+  "meaning": "Putting several small messages into one package before sending, so that less is wasted on a separate label for each, at the price of a short wait.",
+  "definition": "Combining several small messages or packets into one transmission to reduce per-packet overhead.",
+  "phrases": [
+    "my game sends hundreds of tiny updates, most of it is overhead",
+    "bundle small messages before sending them over the network",
+    "save data by packing many position updates together",
+    "each player movement is 6 bytes, but the label around it costs 28",
+    "enet game library squeezes several tiny commands into one send",
+    "traffic log shows 300 mini messages a second, can some travel together",
+    "combine small updates into one datagram",
+    "put all letters for the same street in one envelope to save stamps"
+  ],
+  "examples": [
+    {
+      "work": "QUIC (RFC 9000)",
+      "kind": "standard",
+      "year": 2021,
+      "how": "Allows several packets to share one datagram."
+    },
+    {
+      "work": "IEEE 802.11n",
+      "kind": "standard",
+      "year": 2009,
+      "how": "Wi-Fi standard that combines frames to raise real speed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9000: QUIC",
+      "url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Packet aggregation",
+      "url": "https://en.wikipedia.org/wiki/Packet_aggregation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

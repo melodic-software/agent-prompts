@@ -1,0 +1,38 @@
+{
+  "term": "F-beta score",
+  "aka": ["F-beta", "F-score"],
+  "meaning": "One grade that blends how many alarms were right with how many real cases were caught, with a setting for which of the two counts more.",
+  "definition": "Weighted harmonic mean of precision and recall, with beta setting recall's relative importance.",
+  "phrases": [
+    "one number for false alarms and missed cases, but misses should count double",
+    "compare two illness detectors when missing a patient is worse",
+    "99 percent accuracy is useless because almost everyone is healthy",
+    "wrong alerts annoy our customers more than missed ones, one grade should lean that way",
+    "grammar correction contest graded with 0.5 so that wrong corrections hurt more",
+    "i fill in a 2 and the grade leans toward catching everything",
+    "one grade, adjustable, misses versus false alarms",
+    "lifeguard: better ten needless jumps than one missed swimmer, mark my alarm that way"
+  ],
+  "examples": [
+    {
+      "work": "scikit-learn",
+      "kind": "software",
+      "year": null,
+      "how": "Includes a function for this score with a free choice of beta."
+    }
+  ],
+  "sources": [
+    {
+      "title": "fbeta_score",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.fbeta_score.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "F-score",
+      "url": "https://en.wikipedia.org/wiki/F-score",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

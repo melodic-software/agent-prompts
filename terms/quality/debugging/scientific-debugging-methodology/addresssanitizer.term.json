@@ -1,0 +1,50 @@
+{
+  "term": "AddressSanitizer",
+  "aka": ["ASan"],
+  "meaning": "A build option that makes a program stop at once, with a detailed message, when it reads or writes memory outside its space or already given back.",
+  "definition": "Compiler-instrumentation memory error detector for C and C++, reporting out-of-bounds accesses, use-after-free and similar errors.",
+  "phrases": [
+    "tool that stops my C program when it writes past an array",
+    "find where my code uses memory after it was freed",
+    "browser developers build a slow version that catches bad memory access",
+    "my c program sometimes scribbles over other data and i want it caught red-handed",
+    "red text saying heap-buffer-overflow and a table of shadow bytes",
+    "i compiled with an extra flag and now it stops and says heap-use-after-free",
+    "detect buffer overflow use after free",
+    "a guard that shouts when my code reaches into the neighbor's mailbox"
+  ],
+  "examples": [
+    {
+      "work": "AddressSanitizer: A Fast Address Sanity Checker",
+      "kind": "paper",
+      "year": 2012,
+      "how": "Introduces the tool and its way of marking forbidden memory."
+    },
+    {
+      "work": "Chromium",
+      "kind": "software",
+      "year": null,
+      "how": "Its developers test special builds with it to find memory errors."
+    },
+    {
+      "work": "Clang",
+      "kind": "software",
+      "year": null,
+      "how": "The compiler offers it as a build option."
+    }
+  ],
+  "sources": [
+    {
+      "title": "AddressSanitizer, Clang documentation",
+      "url": "https://clang.llvm.org/docs/AddressSanitizer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Code sanitizer, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Code_sanitizer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

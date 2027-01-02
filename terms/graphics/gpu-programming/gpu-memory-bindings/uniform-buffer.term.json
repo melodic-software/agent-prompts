@@ -1,0 +1,50 @@
+{
+  "term": "Uniform buffer",
+  "aka": ["UBO", "uniform buffer object", "constant buffer"],
+  "meaning": "A small block of settings, such as camera position and time, that my program hands to the graphics card; every point and pixel can read it but not change it.",
+  "definition": "Small read-only buffer of shader values that stay constant across a draw or dispatch.",
+  "phrases": [
+    "pass the camera matrix and time to my shader",
+    "my shader values are scrambled because of padding between the fields",
+    "where to put small settings that are the same for every pixel",
+    "send the sun direction once per picture, not again for every corner of the model",
+    "Unity shader part called UnityPerMaterial with color and shininess in it, what is that",
+    "i change one number in my program and the whole drawing moves",
+    "read only settings block for shaders",
+    "the order board in a kitchen: every cook reads it, nobody may scribble on it"
+  ],
+  "examples": [
+    {
+      "work": "WebGPU",
+      "kind": "standard",
+      "year": 2021,
+      "how": "Shaders read shared settings through this kind of buffer."
+    },
+    {
+      "work": "Vulkan",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Offers it as one of the basic resources for shaders."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The OpenGL Shading Language 4.60 Specification",
+      "url": "https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU Fundamentals: Uniforms",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-uniforms.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Advanced GLSL (LearnOpenGL)",
+      "url": "https://learnopengl.com/Advanced-OpenGL/Advanced-GLSL",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

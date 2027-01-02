@@ -1,0 +1,38 @@
+{
+  "term": "Encapsulate collection",
+  "aka": [],
+  "meaning": "Outside code can freely add and remove items in a list that belongs to an object; you want all such changes to go through its owner.",
+  "definition": "Refactoring that replaces direct access to a collection field with a read-only view and add/remove methods.",
+  "phrases": [
+    "other code changes my object's list behind its back",
+    "hand out a list without letting callers alter it",
+    "items were added to a shopping order but its total stayed wrong",
+    "someone calls getItems().clear() and my order is suddenly empty",
+    "java's Collections.unmodifiableList is often used for this",
+    "i gave away my array and now it has things in it i never added",
+    "addItem removeItem instead of exposing list",
+    "only the librarian puts books on the shelf, visitors just look"
+  ],
+  "examples": [
+    {
+      "work": "Refactoring",
+      "kind": "book",
+      "year": 1999,
+      "how": "Describes it as a step-by-step entry of its catalog."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Encapsulate Collection - Refactoring catalog",
+      "url": "https://refactoring.com/catalog/encapsulateCollection.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Encapsulate Collection - Refactoring.Guru",
+      "url": "https://refactoring.guru/encapsulate-collection",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "GLSL",
+  "aka": ["OpenGL Shading Language"],
+  "meaning": "The C-like language for small programs that compute corner positions and pixel colors on the graphics chip, long used in browsers and in an open cross-platform graphics system.",
+  "definition": "C-like high-level shading language of OpenGL and WebGL, also widely compiled to SPIR-V for Vulkan.",
+  "phrases": [
+    "language for small color programs that run on every pixel in a browser",
+    "write my own glowing background effect for a 3D web page",
+    "code with vec3 and gl_FragColor that I saw on Shadertoy",
+    "i want to program pretty moving colors for my website, which language do i learn",
+    "what language does the book of shaders teach with all those colorful squares",
+    "my code starts with precision mediump float and ends with a color for each pixel",
+    "browser pixel color programming language c-like",
+    "is it gsl or glsel, the thing web artists write their wavy backgrounds in"
+  ],
+  "examples": [
+    {
+      "work": "Shadertoy",
+      "kind": "website",
+      "year": null,
+      "how": "People write and share small visual programs in it."
+    },
+    {
+      "work": "three.js",
+      "kind": "software",
+      "year": null,
+      "how": "Custom materials for WebGL accept shaders written in it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The OpenGL Shading Language 4.60 Specification",
+      "url": "https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulkan Specification: Ray Tracing",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: OpenGL Shading Language",
+      "url": "https://en.wikipedia.org/wiki/OpenGL_Shading_Language",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

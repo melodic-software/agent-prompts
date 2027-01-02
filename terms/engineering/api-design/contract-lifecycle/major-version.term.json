@@ -1,0 +1,44 @@
+{
+  "term": "Major version",
+  "aka": [],
+  "meaning": "The first number goes up, such as from 2 to 3, to warn that things built on the old one may stop working.",
+  "definition": "First number of a version, incremented in semantic versioning for backward-incompatible changes.",
+  "phrases": [
+    "library went from 2.9 to 3.0 and now my program breaks",
+    "which number do I raise when my change breaks other people's code",
+    "why did old Python 2 programs stop working in Python 3",
+    "is it dangerous to go from 4.8 to 5, my plugins might not work",
+    "angular 2 was so different from the first one that everyone had to rewrite",
+    "i removed an old function, now the first digit has to go up",
+    "first number jump, old stuff breaks",
+    "why is it suddenly called three, don't the old parts fit anymore"
+  ],
+  "examples": [
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "Many programs for Python 2 needed changes to run on Python 3."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Semantic Versioning 2.0.0",
+      "url": "https://semver.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9110: HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AIP-180: Backwards compatibility",
+      "url": "https://google.aip.dev/180",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

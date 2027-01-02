@@ -1,0 +1,38 @@
+{
+  "term": "Lift coefficient",
+  "aka": ["C_L"],
+  "meaning": "A single number without units that tells how well a wing shape at a given tilt turns passing air into upward force, regardless of size and speed.",
+  "definition": "Dimensionless measure of lift, normalized by fluid density, speed squared and reference area.",
+  "phrases": [
+    "number that compares how well two wing shapes hold up a plane",
+    "my plane's upward force should depend on how far the wing tilts",
+    "the curve in wing charts that rises and then suddenly drops",
+    "i have wing size and speed, which value do i plug in for the profile",
+    "xfoil prints 0.5, 0.8, 1.2 as i tilt, then it falls",
+    "i tilt the wing more and the value climbs until it breaks off",
+    "wing profile carrying value",
+    "kite builder wants a score for how well a profile carries, big or small"
+  ],
+  "examples": [
+    {
+      "work": "Theory of Wing Sections",
+      "kind": "book",
+      "year": 1949,
+      "how": "Collects lift curves for many standard wing shapes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "projekter.aau.dk",
+      "url": "https://projekter.aau.dk/projekter/files/76946426/Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lift coefficient",
+      "url": "https://en.wikipedia.org/wiki/Lift_coefficient",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

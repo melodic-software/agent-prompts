@@ -1,0 +1,44 @@
+{
+  "term": "Partial failure",
+  "aka": [],
+  "meaning": "Some pieces of a system made of many computers stop working while the rest carry on, and often nobody can tell whether a request succeeded.",
+  "definition": "Failure of some system components while others keep working, often undetectably.",
+  "phrases": [
+    "payment timed out and I cannot tell if it went through",
+    "one broken service should not take down the whole website",
+    "the shop page loads but the recommendations stay empty",
+    "one machine out of twenty is dead and i have no idea what got done",
+    "that day in 2019 when whatsapp sent text but no pictures",
+    "some buttons on the site work and others just give errors",
+    "some servers down, others fine",
+    "one bulb in the chain is out and the others still shine, what now"
+  ],
+  "examples": [
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Presents it as what sets distributed systems apart from single computers."
+    },
+    {
+      "work": "A Note on Distributed Computing",
+      "kind": "paper",
+      "year": 1994,
+      "how": "Argues that it makes remote calls fundamentally different from local ones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Handle partial failure",
+      "url": "https://learn.microsoft.com/en-us/dotnet/architecture/microservices/implement-resilient-applications/handle-partial-failure",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

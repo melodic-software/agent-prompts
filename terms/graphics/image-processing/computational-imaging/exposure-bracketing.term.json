@@ -1,0 +1,44 @@
+{
+  "term": "Exposure bracketing",
+  "aka": ["Bracketing"],
+  "meaning": "Taking the same picture several times in a row, once normal, once darker and once brighter, to choose the best or combine them.",
+  "definition": "Series of frames of one view at stepped exposures, for selection or merging.",
+  "phrases": [
+    "camera took three photos, one dark, one normal, one bright",
+    "not sure about the light, how do I play it safe",
+    "shoot a sunset so I can merge sky and ground later",
+    "i only get one chance at this sunrise and don't trust my settings",
+    "real estate photographer whose camera goes click click click in every room",
+    "my camera fires a quick burst and each picture has a different brightness",
+    "several shots different brightness same view",
+    "archers shoot one short and one long to be sure, can a camera do that"
+  ],
+  "examples": [
+    {
+      "work": "Recovering High Dynamic Range Radiance Maps from Photographs",
+      "kind": "paper",
+      "year": 1997,
+      "how": "Debevec and Malik combine pictures of one scene taken at different exposures."
+    },
+    {
+      "work": "Photomatix",
+      "kind": "software",
+      "year": null,
+      "how": "Merges differently exposed photos of one view."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Exposure bracketing - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Exposure_bracketing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Create High Quality HDR Environments",
+      "url": "https://blog.polyhaven.com/how-to-create-high-quality-hdri/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

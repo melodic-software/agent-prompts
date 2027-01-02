@@ -1,0 +1,38 @@
+{
+  "term": "Relative colorimetric rendering intent",
+  "aka": ["Relative colorimetric"],
+  "meaning": "When moving a picture to a printer, keep every color it can print exact, match white to the paper, and cut stronger colors to the nearest printable one.",
+  "definition": "Rendering intent that maps source white to destination white, keeps in-gamut colors and clips the rest.",
+  "phrases": [
+    "very strong colors in my print lost detail but the rest matches",
+    "keep printable colors accurate and let white become plain paper",
+    "print dialog choice next to black point compensation",
+    "logo must print exactly on cream paper, without ink dots in the white areas",
+    "which conversion does photoshop choose for printing if i touch nothing",
+    "most of the print fits my screen, only the neon flowers look flat",
+    "clip only unprintables, paper as white",
+    "hairdresser, trim only the ends that stick out, leave the rest, for photo printing"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "Offered as a choice when converting or printing an image."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rendering intent (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Relative_colorimetric",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

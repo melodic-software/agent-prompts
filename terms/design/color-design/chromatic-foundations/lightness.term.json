@@ -1,0 +1,50 @@
+{
+  "term": "Lightness",
+  "aka": [],
+  "meaning": "How close a color looks to white or to black: sky blue is near the white end, navy blue near the black end.",
+  "definition": "Color attribute describing how light or dark a color appears, from black to white.",
+  "phrases": [
+    "navy and sky blue are both blue, what is different about them",
+    "make a color paler or darker without changing what color it is",
+    "yellow looks much brighter than blue at the same number in HSL",
+    "i have a red and a green and want them equally far from black and white",
+    "art class ladder of ten boxes from black to white, where does my red sit",
+    "one end of the slider makes everything white, the other end black",
+    "how pale or dark color",
+    "hair goes from level one black to level ten blond, is there that for colors"
+  ],
+  "examples": [
+    {
+      "work": "CSS Color Module Level 4",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Several of its color notations have a number for it."
+    },
+    {
+      "work": "A Color Notation",
+      "kind": "book",
+      "year": 1905,
+      "how": "Munsell orders colors from dark to light and calls this value."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Color HDR Module Level 1",
+      "url": "https://www.w3.org/TR/css-color-hdr-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lightness - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lightness",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A perceptual color space for image processing",
+      "url": "https://bottosson.github.io/posts/oklab/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "BC1",
+  "aka": ["DXT1"],
+  "meaning": "The oldest and smallest common way to shrink a game's color pictures on PC: two base colors per four-by-four square, with no transparency or only on-off holes.",
+  "definition": "Block compression format storing 4x4 texels in 8 bytes: two endpoint colors and per-texel indices.",
+  "phrases": [
+    "smallest format for plain color textures without transparency on PC",
+    "sky gradient shows greenish blocky steps after compressing",
+    "old PC game textures have visible four-by-four blocks",
+    "need the tiniest possible files for thousands of solid brick pictures on windows",
+    "skyrim modding guide says use the smaller dds type if nothing is see-through",
+    "my smooth gray wall picture now has faint pink and green tints",
+    "opaque dds texture four bits per pixel",
+    "only two paint pots and their mixes for every tiny tile, nothing for see-through"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Block Compression (Direct3D 10)",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d10/d3d10-graphics-programming-guide-resources-block-compression",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "S3 Texture Compression (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/S3_Texture_Compression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

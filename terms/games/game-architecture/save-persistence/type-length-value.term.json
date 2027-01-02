@@ -1,0 +1,44 @@
+{
+  "term": "Type-length-value",
+  "aka": ["TLV", "tag-length-value"],
+  "meaning": "A way to pack data so that each piece first says what it is, then how long it is, then its content. Old programs can skip unknown pieces.",
+  "definition": "Binary encoding in which each field carries a type tag, a length and then the value.",
+  "phrases": [
+    "old program should skip unknown fields in a newer file",
+    "pack optional fields of different sizes one after another in binary",
+    "bytes in a message go: kind, size, then the content",
+    "want to add a new field next year without breaking devices already sold",
+    "chip card data like 9f02 06 000000001000, what scheme is that",
+    "hex dump: 01, then 04, then four bytes, then 02 and so on",
+    "self describing binary fields skippable",
+    "moving boxes: label says kitchen, 12 items, then the stuff, and unknown rooms stay shut"
+  ],
+  "examples": [
+    {
+      "work": "PNG",
+      "kind": "standard",
+      "year": 1996,
+      "how": "Its chunks carry a length, a type and data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 5280: Internet X.509 Public Key Infrastructure Certificate and CRL Profile",
+      "url": "https://www.rfc-editor.org/rfc/rfc5280.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ext4 journal (jbd2) (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/filesystems/ext4/journal.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Type–length–value",
+      "url": "https://en.wikipedia.org/wiki/Type-length-value",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

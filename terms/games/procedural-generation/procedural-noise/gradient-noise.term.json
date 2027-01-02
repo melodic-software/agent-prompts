@@ -1,0 +1,44 @@
+{
+  "term": "Gradient noise",
+  "aka": [],
+  "meaning": "Smooth random bumps made by giving each corner of a grid a random slope direction and blending between them, so the pattern has fewer blocky squares.",
+  "definition": "Lattice noise that interpolates random gradients at grid points rather than random values.",
+  "phrases": [
+    "smooth random pattern using random arrows at grid corners",
+    "my random texture from blended grid values looks blocky, what is better",
+    "random hills where each grid point sets a tilt, not a height",
+    "i can see the squares in my blended random heights, i need a better way",
+    "the family that perlin's and the simplex pattern both belong to",
+    "little arrows on the corners of graph paper and soft waves between them",
+    "random slopes grid corners blended",
+    "every fence post leans some random way and the cloth between them follows"
+  ],
+  "examples": [
+    {
+      "work": "Minecraft",
+      "kind": "game",
+      "year": 2009,
+      "how": "Shapes its terrain with noise of this family."
+    },
+    {
+      "work": "An Image Synthesizer",
+      "kind": "paper",
+      "year": 1985,
+      "how": "Ken Perlin's paper introduced the approach for natural-looking textures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gradient noise",
+      "url": "https://en.wikipedia.org/wiki/Gradient_noise",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Book of Shaders: Noise",
+      "url": "https://thebookofshaders.com/11/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

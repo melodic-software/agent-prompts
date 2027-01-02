@@ -1,0 +1,44 @@
+{
+  "term": "Known-item search",
+  "aka": ["Known-item seeking", "Known-item searching"],
+  "meaning": "I know exactly which thing I want and that it exists, such as a certain book or form, and only need to get to it quickly.",
+  "definition": "Information seeking for a specific item the searcher already knows and can name or describe.",
+  "phrases": [
+    "I know the exact title and just want to get to it",
+    "visitors who already know the product name need the fastest way",
+    "looking up one particular book in the library catalog by its author",
+    "our staff know the form number already and still need five clicks to open it",
+    "i open netflix only for stranger things and do not want to browse",
+    "i type the full name of the song because i know it is there",
+    "looking for one specific thing quickly",
+    "like going to the fridge for the milk, not to see what there is"
+  ],
+  "examples": [
+    {
+      "work": "Spotify",
+      "kind": "software",
+      "year": null,
+      "how": "Listeners type a song title to play exactly that song."
+    },
+    {
+      "work": "WorldCat",
+      "kind": "website",
+      "year": null,
+      "how": "Library users enter a title to locate that very book."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Known-item search - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Known-item_search",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Four Modes of Seeking Information and How to Design for Them",
+      "url": "https://boxesandarrows.com/four-modes-of-seeking-information-and-how-to-design-for-them/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

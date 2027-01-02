@@ -1,0 +1,44 @@
+{
+  "term": "Leaky bucket",
+  "aka": ["leaky bucket algorithm"],
+  "meaning": "Requests may arrive in bursts, but they wait in a limited container that lets them out at one steady pace; when it is full, extra ones are thrown away.",
+  "definition": "Rate-limiting algorithm in which arrivals fill a finite bucket that drains at a constant rate.",
+  "phrases": [
+    "turn sudden bursts of requests into a steady flow",
+    "extra requests are rejected once the waiting container overflows",
+    "limit method named after something with a hole in it",
+    "the partner's system accepts ten per second, no more, ours fires in waves",
+    "shopify api count goes up to 40 and drains by 2 every second",
+    "i click fast twenty times and the actions trickle out one after another at the same speed",
+    "constant output rate queue overflow drop",
+    "funnel with oil: pour as much as you like, it comes out in the same thin stream"
+  ],
+  "examples": [
+    {
+      "work": "NGINX",
+      "kind": "software",
+      "year": null,
+      "how": "Its request-limiting module uses this method."
+    },
+    {
+      "work": "Shopify",
+      "kind": "website",
+      "year": null,
+      "how": "Its developer interface limits requests with this method."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sampling (Jaeger documentation)",
+      "url": "https://www.jaegertracing.io/docs/1.60/sampling/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Leaky bucket",
+      "url": "https://en.wikipedia.org/wiki/Leaky_bucket",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Light extinction",
+  "aka": ["extinction"],
+  "meaning": "The total weakening of light on its way through smoke or mist, counting both the part that is swallowed and the part knocked off to the side.",
+  "definition": "Total loss of light along a path through a medium by light absorption plus out-scattering.",
+  "phrases": [
+    "lamp gets dimmer through smoke, total of swallowed and deflected light",
+    "one value for how quickly a beam dies out in mist",
+    "why does the sun look so weak through thick wildfire smoke",
+    "need a single coefficient for all light lost in haze, no matter how it's lost",
+    "how much light got lost per meter in the 1952 london smog",
+    "the lighthouse gets weaker with each meter of mist i add",
+    "total light loss per meter",
+    "my diving lamp dies after a few meters, i want dirt and water counted together"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Volume Scattering Processes",
+      "url": "https://www.pbr-book.org/3ed-2018/Volume_Scattering/Volume_Scattering_Processes",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Simulating Ocean Water (Tessendorf)",
+      "url": "https://people.computing.clemson.edu/~jtessen/reports/papers_files/coursenotes2004.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beer-Lambert law, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beer-Lambert_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

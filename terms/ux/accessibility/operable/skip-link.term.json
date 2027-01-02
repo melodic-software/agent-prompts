@@ -1,0 +1,50 @@
+{
+  "term": "Skip link",
+  "aka": ["skip navigation link", "skip to main content link"],
+  "meaning": "Pressing Tab on a fresh page reveals a small shortcut at the top that jumps past the menus straight to the article.",
+  "definition": "Early in-page link that moves focus past repeated blocks, usually to the main content.",
+  "phrases": [
+    "Get past the long menu with the keyboard on every page",
+    "Hidden shortcut appears at the top when I press Tab",
+    "Keyboard users must tab through forty menu items before the text",
+    "i only type and wade through the same thirty links before the news each time",
+    "wikipedia shows a little box when i press tab once and takes me to the article",
+    "a box pops out top left, i press enter and i'm down at the story",
+    "bypass header with first tab press",
+    "like the skip intro button on netflix, but for the top of a website"
+  ],
+  "examples": [
+    {
+      "work": "GOV.UK",
+      "kind": "website",
+      "year": null,
+      "how": "Shows one at the top when a keyboard user first presses Tab."
+    },
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Offers a jump to the content that appears on keyboard focus."
+    }
+  ],
+  "sources": [
+    {
+      "title": "UI shell header, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/UI-shell-header/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding Success Criterion 2.4.1: Bypass Blocks",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skip navigation links",
+      "url": "https://webaim.org/techniques/skipnav/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

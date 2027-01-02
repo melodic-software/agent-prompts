@@ -1,0 +1,50 @@
+{
+  "term": "Mechanistic interpretability",
+  "aka": ["Mech interp", "MI"],
+  "meaning": "Taking a neural network apart like an unknown machine, to work out which inner pieces carry out which steps when it produces an answer.",
+  "definition": "Interpretability research that reverse-engineers neural networks into features and circuits that implement their computations.",
+  "phrases": [
+    "find out what actually happens inside an AI when it answers",
+    "reverse engineer a neural network to see how it computes something",
+    "researchers found a part inside a chatbot that stands for a bridge",
+    "i don't trust a black box, show me the gears turning in there",
+    "inside out shows who pushes the buttons in a girl's head, now show me chatgpt's",
+    "open up the network and figure out what each piece is there for",
+    "understand ai insides piece by piece",
+    "biologists cut up frogs to learn how they work, who does that with computer brains"
+  ],
+  "examples": [
+    {
+      "work": "On the Biology of a Large Language Model",
+      "kind": "paper",
+      "year": 2025,
+      "how": "Traces internal steps of a chatbot, such as planning rhymes."
+    },
+    {
+      "work": "Golden Gate Claude",
+      "kind": "event",
+      "year": 2024,
+      "how": "A demo whose strengthened internal feature made it talk about the bridge."
+    },
+    {
+      "work": "Zoom In: An Introduction to Circuits",
+      "kind": "paper",
+      "year": 2020,
+      "how": "Describes features and circuits found in an image recognition network."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mechanistic interpretability",
+      "url": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mechanistic Interpretability, Variables, and the Importance of Interpretable Bases",
+      "url": "https://transformer-circuits.pub/2022/mech-interp-essay/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

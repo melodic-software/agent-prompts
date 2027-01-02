@@ -1,0 +1,44 @@
+{
+  "term": "Divider",
+  "aka": ["Separator"],
+  "meaning": "A thin line drawn across a list or page so you can see where one group of things ends and the next begins.",
+  "definition": "Line separating groups of content in a layout, list or menu.",
+  "phrases": [
+    "thin gray line between items in a list",
+    "want to split my settings page into clear groups",
+    "the faint lines between groups of commands in a right-click menu",
+    "my menu entries all run together, i need something slim between the groups",
+    "iphone settings list with those hairlines between wi-fi and bluetooth",
+    "there's a gray stroke going across, above it one topic, below it another",
+    "horizontal line between sections",
+    "like the stick on the supermarket belt between my shopping and the next person's"
+  ],
+  "examples": [
+    {
+      "work": "iOS Settings",
+      "kind": "software",
+      "year": null,
+      "how": "Fine lines separate the rows within each group."
+    },
+    {
+      "work": "Microsoft Word",
+      "kind": "software",
+      "year": null,
+      "how": "Thin lines split the right-click menu into groups of commands."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Divider, Android Developers",
+      "url": "https://developer.android.com/develop/ui/compose/components/divider",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "React Divider component, Material UI",
+      "url": "https://mui.com/material-ui/react-divider/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

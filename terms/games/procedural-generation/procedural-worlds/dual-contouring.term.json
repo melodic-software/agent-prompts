@@ -1,0 +1,44 @@
+{
+  "term": "Dual contouring",
+  "aka": [],
+  "meaning": "Turn a block-by-block 3D world into one smooth surface that still keeps crisp corners and edges, by placing one point inside each cell the surface crosses.",
+  "definition": "Isosurface extraction method placing one vertex in each surface-crossing cell, preserving sharp features.",
+  "phrases": [
+    "smooth diggable terrain that still keeps sharp edges",
+    "my smoothed 3D blocks lose all their corners and look melted",
+    "turn volume data into a mesh with crisp building edges",
+    "players dig and build, hills should be round but walls need hard corners",
+    "everquest landmark, where digging left smooth ground but walls stayed sharp",
+    "my cube came out like a bar of used soap",
+    "voxel mesh preserve sharp corners",
+    "clay model where the knife edges stay crisp after smoothing"
+  ],
+  "examples": [
+    {
+      "work": "Dual Contouring of Hermite Data",
+      "kind": "paper",
+      "year": 2002,
+      "how": "Introduces the method and shows that it keeps sharp features."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Isosurface",
+      "url": "https://en.wikipedia.org/wiki/Isosurface",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dual Contouring Tutorial",
+      "url": "https://www.boristhebrave.com/2018/04/15/dual-contouring-tutorial/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dual Contouring: Chunked Terrain",
+      "url": "https://ngildea.blogspot.com/2014/09/dual-contouring-chunked-terrain.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

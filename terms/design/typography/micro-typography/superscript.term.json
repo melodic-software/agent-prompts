@@ -1,0 +1,38 @@
+{
+  "term": "Superscript",
+  "aka": ["superior character"],
+  "meaning": "A small number or letter raised above the normal line, as in the 2 of m² or a footnote number after a word.",
+  "definition": "Character set smaller and raised relative to surrounding text.",
+  "phrases": [
+    "tiny raised number after a word",
+    "how do I write square meters with the small 2",
+    "little numbers in articles that lead to notes at the bottom",
+    "10 to the power of 6 comes out as 106 in my report",
+    "word lifts the th in 5th up and makes it tiny",
+    "a mini 3 is floating up beside the word",
+    "small letter or number up high",
+    "why does the 2 sit on the shoulder of the m, asks my daughter"
+  ],
+  "examples": [
+    {
+      "work": "Wikipedia",
+      "kind": "website",
+      "year": null,
+      "how": "Small raised numbers in articles lead to the references."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Arabic and Persian Layout Requirements",
+      "url": "https://www.w3.org/TR/alreq/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subscript and superscript",
+      "url": "https://en.wikipedia.org/wiki/Subscript_and_superscript",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Procedural memory",
+  "aka": [],
+  "meaning": "The part of what an assistant keeps that tells it how to do things: learned routines and working instructions, not facts or past events.",
+  "definition": "Agent memory of how to act: rules, skills and routines in instructions, code or weights.",
+  "phrases": [
+    "AI knows the facts but works out the same routine anew every time",
+    "let the assistant keep the way we do releases and reuse it",
+    "assistant follows a saved how-to whenever I ask for the monthly report",
+    "i showed the ai how we close the month, next time it should know how",
+    "you never forget how to ride a bike, my ai should keep know-how too",
+    "after the third time it wrote itself a guide and now follows that",
+    "ai keeps the how-to, not facts",
+    "a pianist's fingers know the piece, which part of an ai knows how"
+  ],
+  "examples": [
+    {
+      "work": "Cognitive Architectures for Language Agents",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Separates knowledge of procedures from facts and experiences in language agents."
+    },
+    {
+      "work": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+      "kind": "paper",
+      "year": 2023,
+      "how": "An agent in Minecraft saves working programs as reusable skills."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cognitive Architectures for Language Agents",
+      "url": "https://arxiv.org/html/2309.02427",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is AI agent memory? (IBM)",
+      "url": "https://www.ibm.com/think/topics/ai-agent-memory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

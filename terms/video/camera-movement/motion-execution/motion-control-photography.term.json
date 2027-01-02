@@ -1,0 +1,44 @@
+{
+  "term": "Motion control photography",
+  "aka": ["motion control", "moco"],
+  "meaning": "A machine-driven camera repeats exactly the same path again and again, so that pictures filmed separately fit together perfectly.",
+  "definition": "Filming with a computer-controlled rig that records camera moves and repeats them exactly.",
+  "phrases": [
+    "same actor appears twice in one moving shot, how do they line up",
+    "repeat a camera path exactly so I can combine several takes",
+    "how the spaceship models in the first Star Wars were filmed",
+    "my twin scene has a moving view and the two passes never line up",
+    "back to the future part two, michael j. fox sits at dinner with himself several times",
+    "robot arm did the same swing ten times and they swapped the things on the table",
+    "robot repeats exact camera path",
+    "i run a milling machine, same path on each run, do film people do that with cameras"
+  ],
+  "examples": [
+    {
+      "work": "Gravity",
+      "kind": "film",
+      "year": 2013,
+      "how": "Robot arms moved the camera around actors in programmed paths."
+    },
+    {
+      "work": "Star Wars",
+      "kind": "film",
+      "year": 1977,
+      "how": "Spaceship models were filmed in repeated passes with the computer-controlled Dykstraflex."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Motion control photography",
+      "url": "https://en.wikipedia.org/wiki/Motion_control_photography",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://wikipedia.com/wiki/VFX",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

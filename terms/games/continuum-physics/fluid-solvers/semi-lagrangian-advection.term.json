@@ -1,0 +1,38 @@
+{
+  "term": "Semi-Lagrangian advection",
+  "aka": ["semi-Lagrangian method"],
+  "meaning": "To move smoke along, the computer asks each grid spot where its contents came from a moment ago and copies the value from there; it never blows up.",
+  "definition": "Advection that traces each grid point backward along the flow and interpolates; stable at large time steps.",
+  "phrases": [
+    "smoke simulation explodes with big time steps, need a method that stays stable",
+    "look backward along the flow and copy the old value",
+    "smoke gets blurry quickly in a simple grid solver from a tutorial",
+    "long jumps between frames for my smoke without the numbers turning into garbage",
+    "the trick in that 1999 stable fluids paper for carrying the smoke along",
+    "every square looks up where its ink used to be instead of pushing it",
+    "trace backwards on grid, pick color",
+    "weather program follows the air back to where it was ten minutes earlier"
+  ],
+  "examples": [
+    {
+      "work": "Stable Fluids",
+      "kind": "paper",
+      "year": 1999,
+      "how": "Brought this backward tracing to computer graphics fluids."
+    }
+  ],
+  "sources": [
+    {
+      "title": "projekter.aau.dk",
+      "url": "https://projekter.aau.dk/projekter/files/76946426/Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3, Chapter 30: Real-Time Simulation and Rendering of 3D Fluids",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-v-physics-simulation/chapter-30-real-time-simulation-and-rendering-3d-fluids",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

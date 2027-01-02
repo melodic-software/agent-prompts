@@ -1,0 +1,44 @@
+{
+  "term": "Materialized view",
+  "aka": [],
+  "meaning": "The answer to a slow, often repeated question is calculated once and kept like a table. Opening it is instant, but it is out of date until it is refreshed.",
+  "definition": "Stored query result, read like a table and refreshed when its base data changes.",
+  "phrases": [
+    "the sales dashboard recalculates the same totals on every visit",
+    "save the result of a slow query and refresh it every night",
+    "report opens instantly but shows yesterday's numbers until someone updates it",
+    "twenty people run the same four minute revenue query each morning, compute it just once",
+    "league table on a sports site, worked out after each matchday and then only shown",
+    "my total didn't change after i added a sale, until i ran refresh",
+    "stored query result, needs refresh",
+    "teacher writes the class averages on the board on mondays, nobody recalculates them during the week"
+  ],
+  "examples": [
+    {
+      "work": "Oracle Database",
+      "kind": "software",
+      "year": null,
+      "how": "Can answer suitable queries from stored summaries."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Stores the result and refreshes it on command."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Materialized views, PostgreSQL documentation",
+      "url": "https://www.postgresql.org/docs/current/rules-materializedviews.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Materialized view",
+      "url": "https://en.wikipedia.org/wiki/Materialized_view",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

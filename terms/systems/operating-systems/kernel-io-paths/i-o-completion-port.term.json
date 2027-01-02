@@ -1,0 +1,44 @@
+{
+  "term": "I/O completion port",
+  "aka": ["IOCP"],
+  "meaning": "On Windows, a server starts many reads and sends, and a small group of workers waits at one shared queue, where the system drops a note for each finished job.",
+  "definition": "Windows kernel object that queues I/O completions and dispatches them to a limited pool of threads.",
+  "phrases": [
+    "Windows server with thousands of connections without one thread for each",
+    "want a few worker threads to pick up finished reads on Windows",
+    "how do Windows network servers learn that a send has finished",
+    "porting my linux network server to windows, what is there in place of epoll",
+    "what node.js uses on windows to hear that a network read is finished",
+    "i call getqueuedcompletionstatus in a loop and get one finished read each time",
+    "windows queue of finished transfers, workers",
+    "windows server run like a kitchen: finished plates on one counter, any free waiter takes them"
+  ],
+  "examples": [
+    {
+      "work": ".NET",
+      "kind": "software",
+      "year": null,
+      "how": "Its socket operations on Windows finish through them."
+    },
+    {
+      "work": "Node.js",
+      "kind": "software",
+      "year": null,
+      "how": "Its library libuv uses them for network input and output on Windows."
+    }
+  ],
+  "sources": [
+    {
+      "title": "I/O Completion Ports (Microsoft Learn)",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/fileio/i-o-completion-ports",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Input/output completion port (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/I%2FO_completion_port",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Sparse virtual texturing",
+  "aka": ["SVT", "streaming virtual texturing"],
+  "meaning": "The world is covered by one gigantic image that would never fit in memory, so only the small tiles the camera sees are loaded from disk.",
+  "definition": "Virtual texturing that keeps only visible tiles of huge textures resident, at the needed mip level.",
+  "phrases": [
+    "in Rage the ground turns sharp a moment after I turn around",
+    "huge unique ground picture without repeating patterns",
+    "load only the visible pieces of a giant texture from disk",
+    "want to paint every meter of my island by hand as one picture, but it is 200 gigabytes",
+    "quake wars battlefield was one single giant painted ground with nothing repeated",
+    "i spin quickly, the rocks are mush, then square by square they come in from disk",
+    "one giant world texture tiles",
+    "mosaic as big as a town, only the stones under the visitor's feet get fetched"
+  ],
+  "examples": [
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "Uses id Software's virtual texturing for its environments."
+    },
+    {
+      "work": "Rage",
+      "kind": "game",
+      "year": 2011,
+      "how": "Landscapes have unique surfaces without repeating patterns, streamed in tiles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Streaming Virtual Texturing",
+      "url": "https://docs.unity3d.com/Manual/svt-streaming-virtual-texturing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MegaTexture",
+      "url": "https://en.wikipedia.org/wiki/MegaTexture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sparse Virtual Textures",
+      "url": "https://silverspaceship.com/src/svt/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

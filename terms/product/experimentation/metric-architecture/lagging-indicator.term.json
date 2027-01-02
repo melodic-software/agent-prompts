@@ -1,0 +1,50 @@
+{
+  "term": "Lagging indicator",
+  "aka": ["lagging metric"],
+  "meaning": "A number that only changes after everything has already happened, like yearly profit or cancellations: it confirms how things went, but comes too late to do anything about it.",
+  "definition": "Metric that moves only after the underlying change, confirming outcomes rather than predicting them.",
+  "phrases": [
+    "by the time the number drops it's too late to fix",
+    "which numbers only confirm what already happened",
+    "quarterly revenue looks fine but customers stopped caring months ago",
+    "we only learn that we did badly when the yearly report comes out",
+    "like unemployment figures that still climb when the economy is already growing again",
+    "the number on the wall changed today, but the mistake was last spring",
+    "result number that arrives late",
+    "school report card: when my parents see it, the bad tests are long over"
+  ],
+  "examples": [
+    {
+      "work": "The 4 Disciplines of Execution",
+      "kind": "book",
+      "year": 2012,
+      "how": "Contrasts late result measures with early ones that a team can influence."
+    },
+    {
+      "work": "The Balanced Scorecard",
+      "kind": "book",
+      "year": 1996,
+      "how": "Advises companies to balance outcome measures with early performance drivers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Economic indicator",
+      "url": "https://en.wikipedia.org/wiki/Economic_indicator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Product Outcome (Product Talk glossary)",
+      "url": "https://www.producttalk.org/glossary-discovery-product-outcome/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Product North Star Metric",
+      "url": "https://amplitude.com/blog/product-north-star-metric",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

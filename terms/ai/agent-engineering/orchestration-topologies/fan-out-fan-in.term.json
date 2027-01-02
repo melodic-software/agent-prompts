@@ -1,0 +1,44 @@
+{
+  "term": "Fan-out/fan-in",
+  "aka": ["Scatter-gather"],
+  "meaning": "I want to split a job into pieces, give them to many workers at the same time, and then collect all the results into one.",
+  "definition": "Parallel pattern that distributes work to concurrent tasks, then collects and combines their results.",
+  "phrases": [
+    "run my tests on ten machines and merge the results",
+    "ask several services at once and combine their answers",
+    "send one question to many AI agents, then merge the replies",
+    "resizing a thousand pictures takes ages, how do i share it out and gather it",
+    "google search asks many machines at once and puts one page together",
+    "i start eight goroutines for the files and pull all answers into one list",
+    "split work parallel merge results",
+    "everyone in the kitchen chops one vegetable and it all goes into one pot, for computers"
+  ],
+  "examples": [
+    {
+      "work": "Azure Durable Functions",
+      "kind": "software",
+      "year": null,
+      "how": "Lists this pattern among its typical uses."
+    },
+    {
+      "work": "Go Concurrency Patterns: Pipelines and cancellation",
+      "kind": "website",
+      "year": null,
+      "how": "The Go blog article shows it with goroutines and channels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Go Concurrency Patterns: Pipelines and cancellation",
+      "url": "https://go.dev/blog/pipelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MongoDB Manual: Routing with mongos",
+      "url": "https://www.mongodb.com/docs/manual/core/sharded-cluster-query-router/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

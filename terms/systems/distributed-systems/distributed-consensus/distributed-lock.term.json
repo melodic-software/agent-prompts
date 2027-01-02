@@ -1,0 +1,50 @@
+{
+  "term": "Distributed lock",
+  "aka": [],
+  "meaning": "Several computers could all do the same job or change the same thing, but only one may touch it at a time; the others must wait their turn.",
+  "definition": "Mutual exclusion lock shared by processes on different machines through a coordinating service.",
+  "phrases": [
+    "the nightly email job ran on all three servers and customers got three copies",
+    "make sure only one of my servers works on a file at once",
+    "two warehouse computers changed the same stock record at the same moment",
+    "two servers sell the last concert ticket at the same second",
+    "the redis trick with set nx so that only one server does it",
+    "server b says waiting because server a has the thing open",
+    "one server at a time access",
+    "one key for the toilet at the gas station, but for computers"
+  ],
+  "examples": [
+    {
+      "work": "The Chubby Lock Service for Loosely-Coupled Distributed Systems",
+      "kind": "paper",
+      "year": 2006,
+      "how": "Describes Google's lock service for its data centers."
+    },
+    {
+      "work": "Redis",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation describes a lock pattern called Redlock."
+    },
+    {
+      "work": "ZooKeeper",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation gives a recipe for locks shared by many machines."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Distributed Locks with Redis",
+      "url": "https://redis.io/docs/latest/develop/clients/patterns/distributed-locks/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Martin Kleppmann: How to do distributed locking",
+      "url": "https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

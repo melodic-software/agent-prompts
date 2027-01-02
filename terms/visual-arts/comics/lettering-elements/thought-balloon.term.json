@@ -1,0 +1,57 @@
+{
+  "term": "Thought balloon",
+  "aka": ["Thought bubble"],
+  "meaning": "A cloudlike shape above a character, linked by small circles, that shows what goes on silently in their head.",
+  "definition": "Cloud-shaped balloon holding a character's unspoken thoughts, linked to the thinker by small circles.",
+  "phrases": [
+    "cloud with little circles above a comic character's head",
+    "how to show what a character has in mind without saying it",
+    "Snoopy never speaks but we can read his mind",
+    "my hero lies to his friend, how do readers find out what he really believes",
+    "the sims have a little cloud over them with what they want right now",
+    "small dots go up from his head to a fluffy shape with words in it",
+    "comic cloud for unspoken words",
+    "the dream puff over his head that the others can't hear"
+  ],
+  "examples": [
+    {
+      "work": "The Sims",
+      "kind": "game",
+      "year": 2000,
+      "how": "Characters show what they want or think as pictures overhead."
+    },
+    {
+      "work": "Garfield",
+      "kind": "comic",
+      "year": 1978,
+      "how": "The cat's remarks are thoughts, not spoken words."
+    },
+    {
+      "work": "Peanuts",
+      "kind": "comic",
+      "year": 1950,
+      "how": "Snoopy's thoughts are shown to the reader."
+    }
+  ],
+  "sources": [
+    {
+      "title": "One missing piece in Vision and Language: A Survey on Comics Understanding",
+      "url": "https://arxiv.org/html/2409.09502v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Speech balloon",
+      "url": "https://en.wikipedia.org/wiki/Speech_balloon",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wikipedia.com",
+      "url": "https://www.wikipedia.com/wiki/Splash_panel",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Write-Audit-Publish",
+  "aka": ["WAP", "WAP pattern"],
+  "meaning": "New data is first saved where readers cannot see it, then checked, and only released to everyone if the checks succeed.",
+  "definition": "Data pipeline pattern that writes to an isolated staging area, validates, then publishes only passing data.",
+  "phrases": [
+    "check new data before anyone can see it in reports",
+    "bad numbers reached the dashboard before our tests found them",
+    "hide the nightly load until its quality checks have passed",
+    "bosses saw half a billion in fake sales this morning, tests should run before they look",
+    "netflix talk about keeping new tables hidden until the checks are through",
+    "the job saves to a hidden spot, runs some tests, then flips it live",
+    "hidden load, test, then release",
+    "proofreader must sign before the page goes to print, same thing for tables"
+  ],
+  "examples": [
+    {
+      "work": "Apache Iceberg",
+      "kind": "software",
+      "year": null,
+      "how": "Its documentation shows the pattern as a use of table branches."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache Iceberg: Branching and Tagging",
+      "url": "https://iceberg.apache.org/docs/latest/branching/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "lakeFS: Data Engineering Patterns: Write-Audit-Publish",
+      "url": "https://lakefs.io/blog/data-engineering-patterns-write-audit-publish/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

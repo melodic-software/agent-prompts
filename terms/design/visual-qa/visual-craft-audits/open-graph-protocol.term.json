@@ -1,0 +1,50 @@
+{
+  "term": "Open Graph protocol",
+  "aka": ["Open Graph", "OG tags", "Open Graph tags", "Open Graph metadata"],
+  "meaning": "Hidden labels in a web page that tell social networks and chat apps which title, picture and description to show when someone shares its link.",
+  "definition": "Metadata protocol whose meta tags control how shared links are previewed.",
+  "phrases": [
+    "wrong picture shows up when I share my website in a chat",
+    "choose the title and image for a shared link",
+    "link posted on Facebook appears without any preview card",
+    "my blog post looks naked when i paste it into whatsapp, no image or headline",
+    "link in discord turns into a card with a big picture, where does that come from",
+    "i paste my site into a message and it shows my logo instead of the photo i want",
+    "meta tags for link preview image",
+    "how do i make the little box with a picture when grandma gets my link"
+  ],
+  "examples": [
+    {
+      "work": "Facebook",
+      "kind": "website",
+      "year": null,
+      "how": "Its creator; shared links become cards built from these properties."
+    },
+    {
+      "work": "LinkedIn",
+      "kind": "website",
+      "year": null,
+      "how": "Posts with links read the properties for title and image."
+    },
+    {
+      "work": "Slack",
+      "kind": "software",
+      "year": null,
+      "how": "Links in messages expand into previews that use the properties."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Open Graph protocol",
+      "url": "https://ogp.me/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Open_Graph_protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

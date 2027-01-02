@@ -1,0 +1,25 @@
+{
+  "term": "Aspect-ratio reservation",
+  "aka": ["Reserving space for images"],
+  "meaning": "An empty box of the right shape is kept free for each picture before it arrives, so the text below does not jump down.",
+  "definition": "Declaring media dimensions or aspect ratio in advance so layout reserves space and avoids layout shift.",
+  "phrases": [
+    "Text jumps down whenever a picture finally appears",
+    "Keep an empty gap for photos until they have downloaded",
+    "Lost my place in a recipe because photos popped in above",
+    "article hops while the photos arrive, how do i hold their spots",
+    "pinterest shows colored empty cards first, then the pictures, and nothing moves",
+    "first there's a grey empty rectangle, then the photo fills it exactly",
+    "hold space for picture before loading",
+    "put a towel on the deck chair so the late photo keeps its place"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "- From: Oliver Joseph Ash <oliverjash@gmail.com>",
+      "url": "https://lists.w3.org/Archives/Public/www-style/2016Jun/0072.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

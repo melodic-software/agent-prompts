@@ -1,0 +1,44 @@
+{
+  "term": "Live region",
+  "aka": ["ARIA live region", "aria-live"],
+  "meaning": "A message such as 'added to cart' pops up somewhere on the page, and blind users should hear it spoken at once without being moved away from where they are.",
+  "definition": "Page region marked so that screen readers announce its updates without focus moving there.",
+  "phrases": [
+    "blind users never notice that the item went into the cart",
+    "have new chat messages spoken without moving the user's place",
+    "search results change silently while I type",
+    "the price updates by itself and my blind tester had no clue",
+    "the football score on google changes by itself, how would a blind fan hear the goal",
+    "something changed at the bottom of the screen but the voice kept quiet",
+    "speak page changes out loud automatically",
+    "like a station loudspeaker that calls out changes while you stay in your seat, but online"
+  ],
+  "examples": [
+    {
+      "work": "WAI-ARIA 1.0",
+      "kind": "standard",
+      "year": 2014,
+      "how": "Defines the attributes that make a part of a page live."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Date Picker Dialog Example, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/examples/datepicker-dialog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "View, Android API reference",
+      "url": "https://developer.android.com/reference/android/view/View",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ARIA live regions - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Live_Regions",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

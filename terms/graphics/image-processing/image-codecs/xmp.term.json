@@ -1,0 +1,44 @@
+{
+  "term": "XMP",
+  "aka": ["Extensible Metadata Platform"],
+  "meaning": "Notes written into a picture file or a small file beside it, such as rating, keywords, author and editing steps, that other programs can read.",
+  "definition": "Adobe-originated, ISO-standardized XML metadata format, embedded in files or stored as sidecars.",
+  "phrases": [
+    "small extra file beside my raw photo with all the edits",
+    "keep star ratings and keywords when I move photos to another program",
+    "where a photo stores its author, rights and editing history",
+    "my edits vanished when i moved the raw photos without the tiny files",
+    "i give five stars in adobe bridge and lightroom sees them too",
+    "opened the little file in an editor: lines with exposure, crop and keywords",
+    "portable photo notes author keywords rating",
+    "an index card that travels with every photo, i work in a library"
+  ],
+  "examples": [
+    {
+      "work": "ISO 16684-1",
+      "kind": "standard",
+      "year": 2012,
+      "how": "The international standard that defines the data model."
+    },
+    {
+      "work": "Adobe Lightroom Classic",
+      "kind": "software",
+      "year": null,
+      "how": "Can save the edits of raw photos in small files beside them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "W3C: Portable Network Graphics (PNG) Specification",
+      "url": "https://www.w3.org/TR/png-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Extensible Metadata Platform",
+      "url": "https://en.wikipedia.org/wiki/Extensible_Metadata_Platform",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

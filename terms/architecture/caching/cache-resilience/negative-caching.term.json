@@ -1,0 +1,38 @@
+{
+  "term": "Negative caching",
+  "aka": ["negative cache"],
+  "meaning": "The system also remembers for a while that something does not exist, so that repeated questions about it do not trigger the same useless search each time.",
+  "definition": "Caching of failed or not-found lookup results, usually briefly, to avoid repeating them.",
+  "phrases": [
+    "remember \"not found\" answers so the database is not asked again",
+    "new web address still unreachable because someone looked it up too early",
+    "thousands of requests for a product number that does not exist",
+    "the same misspelled user name is looked up in the database ten thousand times a day",
+    "windows kept insisting a site did not exist until i ran ipconfig /flushdns",
+    "domain is registered now but my pc still says there is no such site",
+    "remember that nothing was found",
+    "shop has no strawberries today, so i do not ask again for an hour"
+  ],
+  "examples": [
+    {
+      "work": "RFC 2308: Negative Caching of DNS Queries",
+      "kind": "standard",
+      "year": 1998,
+      "how": "Defines how resolvers remember that a name or record does not exist."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 2308: Negative Caching of DNS Queries",
+      "url": "https://www.rfc-editor.org/rfc/rfc2308.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Wikipedia: Negative cache",
+      "url": "https://en.wikipedia.org/wiki/Negative_cache",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

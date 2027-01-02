@@ -1,0 +1,44 @@
+{
+  "term": "Zoned storage",
+  "aka": [],
+  "meaning": "Drives, spinning or chip-based, whose space is split into large sections that must be filled in order and can only be emptied as a whole.",
+  "definition": "Storage class dividing the address space into zones, mostly written sequentially and reset before rewriting.",
+  "phrases": [
+    "hard disk refuses to overwrite a block in the middle",
+    "one way to handle all drives that only accept data in order",
+    "bigger hard disks that need special software to save randomly",
+    "huge cheap hard drives reject my normal file system, what do they need",
+    "shingled hard disks with tracks like roof tiles, and flash that follows the same rule",
+    "I can add at the end of a section or wipe it all, nothing in between",
+    "append only sections, hard disk, flash",
+    "like tapes on a shelf: record to the end or erase the whole one, for big drives"
+  ],
+  "examples": [
+    {
+      "work": "Btrfs",
+      "kind": "software",
+      "year": null,
+      "how": "Has a zoned mode for devices that need sequential writes."
+    },
+    {
+      "work": "Linux kernel",
+      "kind": "software",
+      "year": null,
+      "how": "Its block layer supports zoned hard disks and solid-state drives."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ZoneFS, Linux kernel documentation",
+      "url": "https://docs.kernel.org/filesystems/zonefs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zoned Storage Overview",
+      "url": "https://zonedstorage.io/docs/introduction/zoned-storage",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

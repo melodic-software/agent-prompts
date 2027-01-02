@@ -1,0 +1,44 @@
+{
+  "term": "Reduced coordinates",
+  "aka": ["generalized coordinates"],
+  "meaning": "Describe a linked machine only by the ways it can still move, such as one angle per hinge, so that the parts can never drift apart.",
+  "definition": "Minimal coordinates describing jointed bodies by their joint degrees of freedom, so joints cannot drift apart.",
+  "phrases": [
+    "robot arm stored as joint angles instead of part positions",
+    "chain of links stretches and comes apart in my simulation",
+    "describe a jointed figure with as few numbers as possible",
+    "i want to save my robot's pose with six values instead of seventy",
+    "mujoco describes a humanoid by its joint values, not by each bone's place",
+    "for the door i only note how far open it is, nothing else",
+    "one number per joint freedom",
+    "clock maker: two hand angles say everything, no need to list each gear's place"
+  ],
+  "examples": [
+    {
+      "work": "MuJoCo",
+      "kind": "software",
+      "year": null,
+      "how": "Simulates robots and bodies in joint coordinates."
+    },
+    {
+      "work": "PhysX",
+      "kind": "software",
+      "year": null,
+      "how": "Its articulations for robots use this description."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PhysX: Articulations",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Articulations.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Generalized coordinates (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Generalized_coordinates",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

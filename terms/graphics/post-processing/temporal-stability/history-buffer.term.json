@@ -1,0 +1,44 @@
+{
+  "term": "History buffer",
+  "aka": ["temporal history", "temporal history buffer"],
+  "meaning": "The computer keeps the blended result of earlier frames in memory and mixes it into each new one. After a sudden scene change, this memory must be emptied.",
+  "definition": "Buffer holding accumulated results of previous frames for temporal reprojection and blending.",
+  "phrases": [
+    "old scene shines through for a moment after a camera cut",
+    "where are previous frames stored to smooth the current picture",
+    "reuse what was already calculated in the last frames for less noise",
+    "after teleporting, my game shows the old place for a blink, what do i have to clear",
+    "red dead redemption 2 reuses past pictures to smooth edges, where does it keep them",
+    "the new room comes and i still see a bit of the old one in it",
+    "memory of blended past frames",
+    "like a pot of stock that never gets emptied, a bit of yesterday in every soup"
+  ],
+  "examples": [
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Its temporal smoothing blends each new frame with stored earlier ones."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cinematic Rendering Image Quality Settings - Epic Games",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/cinematic-rendering-image-quality-settings-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal AA and the quest for the Holy Trail",
+      "url": "https://www.elopezr.com/temporal-aa-and-the-quest-for-the-holy-trail/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NVIDIA Real-Time Denoisers",
+      "url": "https://github.com/NVIDIA-RTX/NRD",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

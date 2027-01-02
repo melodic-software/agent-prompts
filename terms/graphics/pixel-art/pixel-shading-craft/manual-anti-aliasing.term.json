@@ -1,0 +1,31 @@
+{
+  "term": "Manual anti-aliasing",
+  "aka": ["Hand anti-aliasing", "Anti-aliasing", "AA"],
+  "meaning": "The artist personally places a few squares of in-between color at the steps of a slanted or curved edge, so it looks smoother.",
+  "definition": "Hand-placed intermediate-color pixels that smooth the stair steps of lines and edges.",
+  "phrases": [
+    "soften the stair steps in my small drawing without blurring everything",
+    "where do I put in-between shades along a curved edge",
+    "letters in an old game logo look round although made of squares",
+    "the round shield of my knight looks chipped, i want it softer but not blurry",
+    "like the gray dots windows puts around letters, but i place them myself",
+    "i set one medium gray square where the black stair meets the white",
+    "hand placed middle tones smoother curve",
+    "like filling the corner of each step with putty so it feels round"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pixel art (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pixel_art",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Pixel Art Tutorial (Pixel Joint)",
+      "url": "https://pixeljoint.com/forum/forum_posts.asp?TID=11299",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

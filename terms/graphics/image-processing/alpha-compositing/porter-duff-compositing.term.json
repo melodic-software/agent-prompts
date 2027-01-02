@@ -1,0 +1,50 @@
+{
+  "term": "Porter-Duff compositing",
+  "aka": ["Porter-Duff algebra", "Porter-Duff operators"],
+  "meaning": "The classic set of twelve rules for combining two see-through cut-outs: show one on top, only where they overlap, only outside, or only where just one exists.",
+  "definition": "Algebra of alpha compositing operators defined by which input survives in each coverage region.",
+  "phrases": [
+    "all the ways two see-through layers can cover or cut each other",
+    "drawing code offers source, destination, in, out, atop: what are these",
+    "use one layer to cut or mask another in canvas code",
+    "full list of how my paint program can combine two cut-outs",
+    "the 1984 paper by two lucasfilm people about merging see-through pictures",
+    "chart with the same circle and square again and again, other parts missing each time",
+    "complete set of cut-out merging modes",
+    "venn diagrams from math class, but with soft-edged pictures instead of sets"
+  ],
+  "examples": [
+    {
+      "work": "Compositing Digital Images",
+      "kind": "paper",
+      "year": 1984,
+      "how": "The paper by Porter and Duff that defined the system."
+    },
+    {
+      "work": "Android",
+      "kind": "software",
+      "year": null,
+      "how": "Its graphics library names a class after the two authors."
+    },
+    {
+      "work": "HTML Canvas",
+      "kind": "software",
+      "year": null,
+      "how": "Its globalCompositeOperation setting offers these rules by name."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Compositing and Blending Level 1",
+      "url": "https://www.w3.org/TR/compositing-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developer.mozilla.org",
+      "url": "https://developer.mozilla.org/en-US/web/svg/element/fecomposite/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

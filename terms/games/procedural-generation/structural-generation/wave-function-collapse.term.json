@@ -1,0 +1,44 @@
+{
+  "term": "Wave function collapse",
+  "aka": ["WFC"],
+  "meaning": "Filling a grid with tiles that must match their neighbors: settle the spot with the fewest remaining choices, rule out what no longer fits nearby, and repeat.",
+  "definition": "Gumin's constraint-solving algorithm filling grids with tiles whose adjacencies are often learned from an example.",
+  "phrases": [
+    "make a big map that looks like my small sample picture",
+    "fill a grid so neighboring tiles always fit together",
+    "how the tool behind Townscaper chooses matching house pieces",
+    "my random tiles give roads that end in walls, every edge should match",
+    "how are the little islands in bad north built from pieces that always fit",
+    "blurry squares become clear one after another until the whole picture is there",
+    "tile filler where neighbors must match",
+    "like sudoku, but with little landscape pictures instead of numbers"
+  ],
+  "examples": [
+    {
+      "work": "Townscaper",
+      "kind": "game",
+      "year": 2020,
+      "how": "Matching building pieces are chosen around each block the player places."
+    },
+    {
+      "work": "Bad North",
+      "kind": "game",
+      "year": 2018,
+      "how": "Small islands are assembled from matching pieces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wave function collapse (algorithm)",
+      "url": "https://en.wikipedia.org/wiki/Wave_function_collapse_(algorithm)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WaveFunctionCollapse",
+      "url": "https://github.com/mxgmn/WaveFunctionCollapse",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

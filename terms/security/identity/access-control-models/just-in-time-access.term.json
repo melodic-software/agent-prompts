@@ -1,0 +1,38 @@
+{
+  "term": "Just-in-time access",
+  "aka": ["JIT access", "Temporary elevated access"],
+  "meaning": "Administrators have no powerful rights by default; they request them for one task, get them for an hour or so, and the rights then vanish by themselves.",
+  "definition": "Privileged access model granting time-bound elevation on request, often with approval, instead of standing access.",
+  "phrases": [
+    "Why do our admins have full rights all day, every day?",
+    "Give an engineer production rights for one hour, then remove them automatically",
+    "Had to request approval and a time slot before touching the live server",
+    "one hacked admin laptop would give away everything because our admins are always all-powerful",
+    "azure makes me click activate on my admin role and it ends after some hours",
+    "i asked for root, somebody approved it, and at three o'clock it was gone again",
+    "temporary admin rights on request",
+    "like signing out the master key at the front desk, back by noon"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Entra Privileged Identity Management",
+      "kind": "software",
+      "year": null,
+      "how": "Lets eligible administrators activate a powerful role for a limited time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is Privileged Identity Management?",
+      "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporary elevated access",
+      "url": "https://docs.aws.amazon.com/singlesignon/latest/userguide/temporary-elevated-access.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "412 Precondition Failed",
+  "aka": ["HTTP 412", "Precondition Failed"],
+  "meaning": "A program tries to save its edit only if nobody else has altered the item meanwhile, and the online service refuses because the item is no longer the same.",
+  "definition": "HTTP status code reporting that a request precondition, such as If-Match, evaluated false, so nothing was done.",
+  "phrases": [
+    "server refused my update because someone else edited the record first",
+    "how do I stop two people silently overwriting each other's edits online",
+    "upload to cloud storage rejected because the file changed since I read it",
+    "wanted to save the new price, but a colleague was quicker and the server said no",
+    "wikipedia's edit conflict message, only between two programs",
+    "i sent the old version stamp along with my change and got an error number",
+    "update rejected, record changed meanwhile",
+    "sorry, someone else wrote on this card after you looked, says the computer at our library"
+  ],
+  "examples": [
+    {
+      "work": "RFC 9110: HTTP Semantics",
+      "kind": "standard",
+      "year": 2022,
+      "how": "Defines this status code among the client errors."
+    },
+    {
+      "work": "Amazon S3",
+      "kind": "software",
+      "year": null,
+      "how": "Returns it when the condition on a conditional request fails."
+    }
+  ],
+  "sources": [
+    {
+      "title": "412 Precondition Failed - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/412",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "412 Precondition Failed - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTTP_412",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

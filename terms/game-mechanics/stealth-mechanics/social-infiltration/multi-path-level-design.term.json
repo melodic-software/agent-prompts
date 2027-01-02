@@ -1,0 +1,50 @@
+{
+  "term": "Multi-path level design",
+  "aka": ["multiple paths", "multiple routes", "multi-path design"],
+  "meaning": "The same goal can be reached in several ways, for example through the front door, over the roof or through a vent, and you choose.",
+  "definition": "Level design offering several routes to one objective, suited to different playstyles or abilities.",
+  "phrases": [
+    "get into the building by the roof, sewer or front door",
+    "let sneaky and aggressive players each find their own way in",
+    "Dishonored missions where everyone gets in differently",
+    "everybody solves my bank robbery the same way, let them pick how to get inside",
+    "hitman lets me walk in disguised, climb a drainpipe or come through the cellar",
+    "i could pick the lock, crawl through the air duct or shoot my way in",
+    "several ways in, same target",
+    "a burglar takes the window, the chimney or rings the bell, same living room"
+  ],
+  "examples": [
+    {
+      "work": "Hitman",
+      "kind": "game",
+      "year": 2016,
+      "how": "Disguises and many entrances lead to the same target."
+    },
+    {
+      "work": "Dishonored",
+      "kind": "game",
+      "year": 2012,
+      "how": "Rooftops, streets and small passages lead to each target."
+    },
+    {
+      "work": "Deus Ex",
+      "kind": "game",
+      "year": 2000,
+      "how": "Vents, locked doors and open attack lead to the same goals."
+    }
+  ],
+  "sources": [
+    {
+      "title": "par.nsf.gov",
+      "url": "https://par.nsf.gov/servlets/purl/10132604",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/incorporating-level-design-in-melee-combat-systems-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "sRGB",
+  "aka": ["IEC 61966-2-1"],
+  "meaning": "The ordinary color range that computers and web browsers assume when a picture does not say how its colors are meant.",
+  "definition": "IEC 61966-2-1 standard RGB color space with Rec. 709 primaries and D65, default for the web.",
+  "phrases": [
+    "my photo looks different after uploading it to a website",
+    "which color setting is safest for pictures on the web",
+    "the color option to choose when saving a JPEG for everyone",
+    "instagram shows my pictures dull, which range should the export have",
+    "color range that hp and microsoft agreed on in the nineties",
+    "my camera menu offers two, adobe or the other one, i shoot for facebook",
+    "default web picture colors",
+    "plain vanilla of screen colors, every computer has it"
+  ],
+  "examples": [
+    {
+      "work": "CSS Color Module Level 4",
+      "kind": "standard",
+      "year": 2016,
+      "how": "Ordinary web colors such as hex codes are defined in it."
+    },
+    {
+      "work": "IEC 61966-2-1",
+      "kind": "standard",
+      "year": 1999,
+      "how": "The document that defines it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Standard Default Color Space for the Internet: sRGB (W3C)",
+      "url": "https://www.w3.org/Graphics/Color/sRGB.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "glTF 2.0 Specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sRGB (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/SRGB",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

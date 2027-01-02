@@ -1,0 +1,38 @@
+{
+  "term": "Scrim",
+  "aka": ["Scrim overlay"],
+  "meaning": "A see-through, usually dark layer that dims what lies behind it, such as the page behind a pop-up or side menu, so that what is on top stands out.",
+  "definition": "Translucent layer that de-emphasizes content behind a dialog, drawer or overlaid text.",
+  "phrases": [
+    "the page goes dim behind a pop-up window",
+    "dim everything behind my menu so people focus on it",
+    "gray see-through layer when a side menu slides out on Android",
+    "people keep clicking the page behind my open window because it still looks active",
+    "the iphone screen gets darker behind the share menu",
+    "a box opens and everything around it turns gray",
+    "dark see-through sheet behind dialog",
+    "the lights go down in the hall so that you only watch the stage"
+  ],
+  "examples": [
+    {
+      "work": "Android",
+      "kind": "software",
+      "year": null,
+      "how": "Dims the app behind open side menus and dialogs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DrawerLayout (Android Developers)",
+      "url": "https://developer.android.com/reference/androidx/drawerlayout/widget/DrawerLayout",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Considerations: Text on Images (CSS-Tricks)",
+      "url": "https://css-tricks.com/design-considerations-text-images/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

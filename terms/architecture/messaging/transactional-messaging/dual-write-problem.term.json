@@ -1,0 +1,44 @@
+{
+  "term": "Dual-write problem",
+  "aka": ["dual write"],
+  "meaning": "A program must save something in two separate systems, but crashes between the two, so one knows about the change and the other never hears of it.",
+  "definition": "Inconsistency risk when one operation writes to two systems without a shared transaction.",
+  "phrases": [
+    "order is in the database but the warehouse was never told",
+    "save a record and announce it without one of them failing alone",
+    "app crashed between saving the payment and sending the notice",
+    "customer is saved in our database but missing in the search index after a crash",
+    "like when the atm takes the money off my account but no cash comes out",
+    "i save first, then send the event, and if it dies in between one is missing",
+    "database and message broker out of sync",
+    "secretary writes the date in the calendar, gets a call, and forgets to tell the boss"
+  ],
+  "examples": [
+    {
+      "work": "Microservices Patterns",
+      "kind": "book",
+      "year": 2018,
+      "how": "Explains why saving data and sending a message must be one unit."
+    },
+    {
+      "work": "Designing Data-Intensive Applications",
+      "kind": "book",
+      "year": 2017,
+      "how": "Shows how writing to several systems separately makes them disagree."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Transactional outbox pattern - AWS Prescriptive Guidance",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Dual Write Problem (Confluent Developer)",
+      "url": "https://developer.confluent.io/courses/microservices/the-dual-write-problem/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

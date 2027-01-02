@@ -1,0 +1,31 @@
+{
+  "term": "Lollipop chart",
+  "aka": ["lollipop plot"],
+  "meaning": "Like a bar graph, but each bar is only a thin stick with a round dot at its end, which looks lighter when there are many.",
+  "definition": "Bar chart variant replacing each bar with a thin stem ending in a dot.",
+  "phrases": [
+    "bar graph with thin sticks and a round dot at the end",
+    "my 30 bars look heavy, is there a lighter version",
+    "ranking of countries drawn as sticks with circles on top",
+    "so many fat columns, i want something thinner with just the end marked",
+    "news ranking that looked like a row of matches with round heads",
+    "there is a ball on a stick for every country",
+    "thin bars with round heads",
+    "my kid says the graph looks like sweets on sticks, stuck in the ground"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The R Graph Gallery: Lollipop chart",
+      "url": "https://r-graph-gallery.com/lollipop-plot.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "From Data to Viz: Lollipop plot",
+      "url": "https://www.data-to-viz.com/graph/lollipop.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

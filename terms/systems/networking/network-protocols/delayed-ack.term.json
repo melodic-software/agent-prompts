@@ -1,0 +1,38 @@
+{
+  "term": "Delayed ACK",
+  "aka": ["TCP delayed acknowledgment", "delayed acknowledgment"],
+  "meaning": "The receiver holds back its 'got it' for a moment, hoping to confirm two packets at once or attach the note to its own reply.",
+  "definition": "TCP behavior in which the receiver briefly withholds an ACK to cover more segments or piggyback it.",
+  "phrases": [
+    "small messages mysteriously take 40 milliseconds longer",
+    "receiver waits before confirming that data has arrived",
+    "confirm every second packet instead of each one",
+    "switched on nodelay and single requests still stall for a fraction of a second",
+    "tcp_quickack in linux, what does it turn off",
+    "the empty got-it packet always comes a little later than the data",
+    "confirmation held back briefly, tcp",
+    "i don't say thanks for each plate, just once when i pass the salt back"
+  ],
+  "examples": [
+    {
+      "work": "Requirements for Internet Hosts (RFC 1122)",
+      "kind": "standard",
+      "year": 1989,
+      "how": "Recommends the technique and limits the wait to under half a second."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 1122: Requirements for Internet Hosts",
+      "url": "https://www.rfc-editor.org/rfc/rfc1122",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TCP delayed acknowledgment",
+      "url": "https://en.wikipedia.org/wiki/TCP_delayed_acknowledgment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

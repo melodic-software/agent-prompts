@@ -1,0 +1,50 @@
+{
+  "term": "Immutability",
+  "aka": [],
+  "meaning": "Once something is created, nobody can change it; to get a different version, you make a new one and the old stays as it was.",
+  "definition": "Property of a value that cannot change after creation.",
+  "phrases": [
+    "list changes unexpectedly because another function modified it",
+    "make sure nobody can alter this object after it is created",
+    "Python refuses to change one letter inside a string",
+    "settings should be frozen after the start so that no screen can mess with them",
+    "java strings, touppercase gives me a new one and the old one stays",
+    "i tried to set the first item of my tuple and python said no",
+    "read-only forever, new copy instead",
+    "carved in stone, if you want it different you have to carve a second stone"
+  ],
+  "examples": [
+    {
+      "work": "Clojure",
+      "kind": "software",
+      "year": null,
+      "how": "Its standard collections return new versions instead of changing."
+    },
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Commits are never edited; amending one creates a new commit."
+    },
+    {
+      "work": "Python",
+      "kind": "software",
+      "year": null,
+      "how": "Strings and tuples cannot be changed after creation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Immutable object",
+      "url": "https://en.wikipedia.org/wiki/Immutable_object",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Immutable, MDN Glossary",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Immutable",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

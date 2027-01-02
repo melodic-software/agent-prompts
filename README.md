@@ -14,6 +14,7 @@ Browse, configure, and copy prompts at [melodic-software.github.io/agent-prompts
 - **Saved task prompts:** [tasks/README.md](tasks/README.md)
 - **Optional harness adapters:** [adapters/README.md](adapters/README.md)
 - **Human operator playbooks:** [guides/README.md](guides/README.md)
+- **Records of the terms in the vocabularies:** `terms/<domain>/<list>/<section>/<term>.term.json` holds the meaning, everyday search phrases, examples and sources of one term, for people who search the site. A term gets a record only after an opened page was found to use the name for the same concept: one page of an official, academic, reference or trade site, or two independent community sites. Agents get the term alone. A term directly in the folder of a list is not in that list yet.
 
 ### Local CLI & Machine Catalog
 
@@ -46,4 +47,4 @@ Shared terms live in [GLOSSARY.md](GLOSSARY.md).
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE). Records in `terms/` with `"credit": "Mechanics Atlas"` are based on [Mechanics Atlas](https://mechanicsatlas.app/) by Mario Savovski, whose text and data are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the names were checked and the texts written anew.

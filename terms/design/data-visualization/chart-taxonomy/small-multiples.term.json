@@ -1,0 +1,51 @@
+{
+  "term": "Small multiples",
+  "aka": [
+    "trellis plot",
+    "trellis chart",
+    "facet plot",
+    "faceted chart",
+    "lattice plot",
+    "panel chart"
+  ],
+  "meaning": "Instead of one crowded chart, a grid of many little charts that all look alike, one for each group, so that you can compare them quickly.",
+  "definition": "Series of similar charts with shared scales, each showing a different subset of the data.",
+  "phrases": [
+    "grid of tiny identical charts, one per country",
+    "my line chart has twenty tangled lines, how do I split it up",
+    "news page with the same mini map repeated for every year",
+    "i want to compare 16 states without all the curves crossing each other",
+    "Muybridge's horse: many pictures in rows, only one thing changes each time",
+    "the page is full of little graphs that all have the same frame",
+    "many mini charts side by side",
+    "a sheet of passport photos, only each little picture is a graph of another town"
+  ],
+  "examples": [
+    {
+      "work": "Envisioning Information",
+      "kind": "book",
+      "year": 1990,
+      "how": "Edward Tufte devotes a chapter to this design."
+    },
+    {
+      "work": "ggplot2",
+      "kind": "software",
+      "year": null,
+      "how": "Its facet functions split one chart into a grid of panels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data visualisation: charts (Government Analysis Function)",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Small multiple - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Small_multiple",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

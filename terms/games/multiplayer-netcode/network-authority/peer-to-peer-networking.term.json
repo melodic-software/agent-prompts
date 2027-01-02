@@ -1,0 +1,56 @@
+{
+  "term": "Peer-to-peer networking",
+  "aka": ["P2P", "peer-to-peer"],
+  "meaning": "The computers of the participants exchange data straight with each other, as equals, without a central machine in the middle.",
+  "definition": "Network architecture in which participants act as both client and server, exchanging data directly.",
+  "phrases": [
+    "game where players connect directly to each other, no central server",
+    "share files between home computers without uploading them anywhere first",
+    "match ends or stutters when one player's home connection drops",
+    "want to send a huge video to my brother without any cloud in between",
+    "old napster days, songs came straight from strangers' computers",
+    "torrent program shows a list of people i'm downloading from and uploading to",
+    "no server, everyone connects to everyone",
+    "kids swap football cards directly in the yard, no shop needed, for computers"
+  ],
+  "examples": [
+    {
+      "work": "For Honor",
+      "kind": "game",
+      "year": 2017,
+      "how": "Launched with player machines connected to each other, later moved to dedicated servers."
+    },
+    {
+      "work": "Bitcoin",
+      "kind": "software",
+      "year": null,
+      "how": "Nodes pass transactions and blocks to each other without a central server."
+    },
+    {
+      "work": "BitTorrent",
+      "kind": "software",
+      "year": null,
+      "how": "Downloaders pass pieces of a file to each other."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Guide to Integrating Forensic Techniques into Incident Response (NIST SP 800-86)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-86.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Peer-to-peer",
+      "url": "https://en.wikipedia.org/wiki/Peer-to-peer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pcgamer.com",
+      "url": "https://www.pcgamer.com/netcode-explained/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

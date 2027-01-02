@@ -1,0 +1,38 @@
+{
+  "term": "Unlit shading",
+  "aka": ["fullbright", "unlit"],
+  "meaning": "A surface always shows exactly its own color or picture, equally bright everywhere. No lamp brightens it and no side falls into shade.",
+  "definition": "Shading that outputs a surface's color or texture directly, ignoring lights and shadows.",
+  "phrases": [
+    "object looks flat and equally bright even in a dark room",
+    "show a picture in my 3D scene with its exact original colors",
+    "sign in the game stays bright at night but lights nothing around it",
+    "my menu icons in 3d get gray when the sun goes down, leave them alone",
+    "unreal alt 3 view removes all light and shows just the plain colors",
+    "ball looks like a flat circle because no side is darker",
+    "ignore lights plain color material",
+    "sticker that looks the same at noon and in the cellar"
+  ],
+  "examples": [
+    {
+      "work": "Quake",
+      "kind": "game",
+      "year": 1996,
+      "how": "Some texture colors stay fully bright in dark rooms."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Viewport Modes in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/viewport-modes-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "KHR_materials_unlit",
+      "url": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_unlit/README.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Atomicity violation",
+  "aka": [],
+  "meaning": "The programmer assumed that two steps would run together without interruption, but nothing enforces it, and another part of the program sometimes slips in between and breaks things.",
+  "definition": "Concurrency bug in which another thread interleaves with operations that were meant to execute as one atomic unit.",
+  "phrases": [
+    "checked that it was not null, and it was null one line later",
+    "keep other threads from getting in between my check and my use",
+    "each call is safe alone, but two calls in a row fail",
+    "i check the seat is free, then book it, and it still gets sold twice",
+    "the mysql bug in the operating systems textbook, pointer tested and then gone before printing",
+    "i look if the key is in the map, then get it, and get nothing back",
+    "check then act bug threads",
+    "i saw the last cookie, reached for it, my brother had it already, but in code"
+  ],
+  "examples": [
+    {
+      "work": "Learning from Mistakes: A Comprehensive Study on Real World Concurrency Bug Characteristics",
+      "kind": "paper",
+      "year": 2008,
+      "how": "Studies real bugs and finds this pattern very common."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Common Concurrency Problems - Operating Systems: Three Easy Pieces",
+      "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An Empirical Analysis of Flaky Tests",
+      "url": "https://mir.cs.illinois.edu/marinov/publications/LuoETAL14FlakyTestsAnalysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

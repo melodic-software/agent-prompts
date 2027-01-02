@@ -1,0 +1,44 @@
+{
+  "term": "Constant rate factor",
+  "aka": ["CRF"],
+  "meaning": "One number tells the video encoder how good the result should look; it then spends as much data on each scene as needed, and the file size is a surprise.",
+  "definition": "Rate control mode of x264 and x265 targeting constant perceived quality while bitrate varies.",
+  "phrases": [
+    "set one quality number for my video and ignore the file size",
+    "what does the quality slider in HandBrake do",
+    "same visible quality in calm and action scenes of my film",
+    "i don't care about megabytes, all my films should just look equally good",
+    "x264 people say 18 is nearly perfect and 23 is normal",
+    "i type a lower number and the film gets prettier and bigger",
+    "x265 quality number 0 to 51",
+    "tell the painter how nice, not how much paint, but for shrinking videos"
+  ],
+  "examples": [
+    {
+      "work": "HandBrake",
+      "kind": "software",
+      "year": null,
+      "how": "The constant quality slider uses it for the x264 encoder."
+    },
+    {
+      "work": "x264",
+      "kind": "software",
+      "year": null,
+      "how": "The default rate control mode of this encoder."
+    }
+  ],
+  "sources": [
+    {
+      "title": "H.264 Video Encoding Guide - FFmpeg wiki",
+      "url": "https://trac.ffmpeg.org/wiki/Encode/H.264",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CRF Guide",
+      "url": "https://slhck.info/video/2017/02/24/crf-guide.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

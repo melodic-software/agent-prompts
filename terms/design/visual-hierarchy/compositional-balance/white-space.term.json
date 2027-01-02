@@ -1,0 +1,50 @@
+{
+  "term": "White space",
+  "aka": ["Whitespace", "Negative space"],
+  "meaning": "The empty area around and between things in a design, left free on purpose so that it looks calm and the important part stands out.",
+  "definition": "Unmarked space between and around elements of a composition, of any color.",
+  "phrases": [
+    "page looks crowded, everything is too close together",
+    "leave empty room around a product so it stands out",
+    "old car ad with a tiny car on a nearly empty page",
+    "my poster is so full that nobody looks at the important thing",
+    "google start page, just a logo and a search box and nothing else around",
+    "a lot of nothing around the picture and my eye goes straight to it",
+    "empty room around things design",
+    "like pauses in music, but on a poster"
+  ],
+  "examples": [
+    {
+      "work": "Think Small (Volkswagen advertisement)",
+      "kind": "artwork",
+      "year": 1959,
+      "how": "The Volkswagen advertisement shows a small car on a mostly empty page."
+    },
+    {
+      "work": "Google Search",
+      "kind": "website",
+      "year": null,
+      "how": "The start page has little more than a logo and a search field."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Making Content Usable for People with Cognitive and Learning Disabilities",
+      "url": "https://www.w3.org/TR/coga-usable/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "White space (visual arts)",
+      "url": "https://en.wikipedia.org/wiki/White_space_(visual_arts)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Principles: Visual Weight And Direction",
+      "url": "https://www.smashingmagazine.com/2014/12/design-principles-visual-weight-direction/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

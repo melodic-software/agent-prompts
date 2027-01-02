@@ -1,0 +1,44 @@
+{
+  "term": "Model explainability",
+  "aka": ["Explainability"],
+  "meaning": "The computer turned down my loan and nobody can say why. I want reasons for its answers that people can understand.",
+  "definition": "Degree to which a model's behavior or predictions can be given understandable reasons.",
+  "phrases": [
+    "the program said no, which of my details caused that",
+    "make a black box give reasons people can follow",
+    "bank software rejected my application without giving a reason",
+    "customer demands to know why our system refused her and i have no answer",
+    "apple card gave a wife less credit than her husband and nobody could say why",
+    "the computer just spits out yes or no and i cannot see what it was thinking",
+    "understand why ai decided something",
+    "doctor asking how to trust a scan program that will not tell its grounds"
+  ],
+  "examples": [
+    {
+      "work": "A Unified Approach to Interpreting Model Predictions",
+      "kind": "paper",
+      "year": 2017,
+      "how": "Introduced SHAP, which splits one result into contributions."
+    },
+    {
+      "work": "\"Why Should I Trust You?\": Explaining the Predictions of Any Classifier",
+      "kind": "paper",
+      "year": 2016,
+      "how": "Introduced LIME, which explains single results of any classifier."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Uncertainty as a Form of Transparency: Measuring, Communicating, and Using Uncertainty",
+      "url": "https://arxiv.org/abs/2011.07586",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Explainable artificial intelligence - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Explainable_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

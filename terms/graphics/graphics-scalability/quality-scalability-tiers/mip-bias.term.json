@@ -1,0 +1,38 @@
+{
+  "term": "Mip bias",
+  "aka": ["mip LOD bias", "mipmap bias", "texture LOD bias"],
+  "meaning": "A control that makes the images on surfaces, such as floors and walls, sharper or softer at a distance by using larger or smaller prepared copies.",
+  "definition": "Offset added to mip selection, making sampled textures sharper or blurrier.",
+  "phrases": [
+    "floor pattern turns blurry only a few steps away",
+    "surfaces look too soft since the game renders fewer pixels",
+    "sharper road surface in a racing game without larger image files",
+    "since i use dlss the brick walls look washed out, make them crisp again",
+    "NVIDIA Control Panel line with allow or clamp that makes distant ground crisper or calmer",
+    "i type minus one and the faraway gravel gets crisp but starts to flicker",
+    "crisper or calmer faraway surface images",
+    "floor tiles switch to the tiny photo too early, keep the bigger one longer"
+  ],
+  "examples": [
+    {
+      "work": "NVIDIA Control Panel",
+      "kind": "software",
+      "year": null,
+      "how": "An entry permits or prevents negative values for texture filtering."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Texture.mipMapBias",
+      "url": "https://docs.unity3d.com/ScriptReference/Texture-mipMapBias.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FidelityFX Super Resolution 2 documentation",
+      "url": "https://github.com/GPUOpen-Effects/FidelityFX-FSR2",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

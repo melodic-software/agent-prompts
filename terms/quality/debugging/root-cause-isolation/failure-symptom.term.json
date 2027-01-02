@@ -1,0 +1,38 @@
+{
+  "term": "Failure symptom",
+  "aka": ["symptom"],
+  "meaning": "The visible sign that something is wrong, such as an error message or a wrong number, which is not yet the reason behind it.",
+  "definition": "Externally observable sign of a failure, often distant in time and place from its root cause.",
+  "phrases": [
+    "I only see the effect, not the reason behind it",
+    "restarting helps for a day, but the real problem stays",
+    "page is slow, but that is only what users notice",
+    "we keep patching what users complain about, not what makes it happen",
+    "check engine light is on, but that only tells me something is wrong",
+    "the screen flickers, that's all i can see, no idea why",
+    "visible sign of problem, not cause",
+    "the wet spot on the ceiling isn't the broken pipe, what is the wet spot in software"
+  ],
+  "examples": [
+    {
+      "work": "Site Reliability Engineering",
+      "kind": "book",
+      "year": 2016,
+      "how": "Separates what is broken from why it is broken."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Site Reliability Engineering: Effective Troubleshooting",
+      "url": "https://sre.google/sre-book/effective-troubleshooting/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dora.dev",
+      "url": "https://dora.dev/capabilities/monitoring-and-observability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Recursive resolver",
+  "aka": ["recursive DNS server", "DNS recursor", "recursive name server"],
+  "meaning": "The helper that your computer asks for the address behind a website name, and that asks around the internet until it has the answer.",
+  "definition": "DNS server that resolves queries for clients by querying authoritative name servers and caching answers.",
+  "phrases": [
+    "what does 8.8.8.8 actually do when I type a website name",
+    "websites won't open by name until I change the setting to 1.1.1.1",
+    "who looks up the site's address for me and remembers it",
+    "websites open fine by number but my provider's name lookup is down every evening",
+    "pi-hole guide tells me to add unbound so it asks the root servers itself",
+    "router page has two boxes for dns server one and two, who are they",
+    "caching name lookup server for clients",
+    "librarian who runs to all the archives for you and only hands you the final answer"
+  ],
+  "examples": [
+    {
+      "work": "Cloudflare 1.1.1.1",
+      "kind": "software",
+      "year": null,
+      "how": "A public service that looks up names for its users."
+    },
+    {
+      "work": "Google Public DNS",
+      "kind": "software",
+      "year": null,
+      "how": "Answers lookups for anyone, at the address 8.8.8.8."
+    },
+    {
+      "work": "Unbound",
+      "kind": "software",
+      "year": null,
+      "how": "A server program that people run to do such lookups themselves."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RFC 9499: DNS Terminology",
+      "url": "https://www.rfc-editor.org/rfc/rfc9499.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain Name System",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

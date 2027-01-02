@@ -1,0 +1,44 @@
+{
+  "term": "1D blend space",
+  "aka": [],
+  "meaning": "A single slider, such as speed, mixes a few recorded movements placed along a line, so a figure passes smoothly from walking to jogging to running.",
+  "definition": "Blend space with one parameter axis, mixing the two animation clips nearest the current value.",
+  "phrases": [
+    "one slider that goes from walk to jog to run",
+    "my character snaps from walking to running, I want every speed between",
+    "pushing the gamepad stick further gradually turns a stroll into a sprint",
+    "i have a walk and a run and want one number to decide how much of each",
+    "unreal engine thing, a line with idle, walk and run that i drag along",
+    "i pull one bar to the right and the man walks faster and then jogs",
+    "one number mixes walk and run",
+    "light technician wants a dimmer for legs, low is strolling, high is sprinting"
+  ],
+  "examples": [
+    {
+      "work": "Godot",
+      "kind": "software",
+      "year": null,
+      "how": "Its animation tree has a node that mixes clips along one axis."
+    },
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Its animation editor offers blend spaces with a single axis."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blend Spaces in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/blend-spaces-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using AnimationTree, Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

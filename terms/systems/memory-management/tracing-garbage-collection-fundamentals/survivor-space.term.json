@@ -1,0 +1,44 @@
+{
+  "term": "Survivor space",
+  "aka": [],
+  "meaning": "A small waiting area in memory for things that outlasted their first cleanup but are not yet old enough to move to long-term storage.",
+  "definition": "One of two young generation areas between which surviving objects are copied until promotion.",
+  "phrases": [
+    "where do new objects go after they outlast the first cleanup",
+    "too many short-lived objects end up in long-term memory too early",
+    "Java memory chart shows two small areas, one always empty",
+    "short-lived request data slips into the long-term area, the stop in between is too small",
+    "like hollywood week on american idol, through the first cut but not yet safe, for java objects",
+    "jstat prints s0 and s1, and one of the two is always zero",
+    "halfway stop before long-term memory area",
+    "neither baby nor grown-up, where do the teenage objects live"
+  ],
+  "examples": [
+    {
+      "work": "Generation Scavenging: A Non-disruptive High Performance Storage Reclamation Algorithm",
+      "kind": "paper",
+      "year": 1984,
+      "how": "David Ungar's collector copies surviving young objects between two small areas."
+    },
+    {
+      "work": "Java HotSpot VM",
+      "kind": "software",
+      "year": null,
+      "how": "Its young generation has an eden and two such spaces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Garbage Collector Implementation (Java 17)",
+      "url": "https://docs.oracle.com/en/java/javase/17/gctuning/garbage-collector-implementation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tracing garbage collection (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tracing_garbage_collection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

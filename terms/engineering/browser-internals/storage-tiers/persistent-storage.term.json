@@ -1,0 +1,31 @@
+{
+  "term": "Persistent storage",
+  "aka": ["Persistent storage permission"],
+  "meaning": "A website asks the browser to keep what it saved on my device and never clear it by itself when space runs low, only if I delete it.",
+  "definition": "Storage mode in which the browser does not evict an origin's data automatically.",
+  "phrases": [
+    "my offline notes vanished from the browser when the disk got full",
+    "ask the browser not to throw away my web app's saved files",
+    "web drawing app should keep unsynced work safe on a full laptop",
+    "customer came back after weeks and the browser had thrown out all his drafts",
+    "firefox popped up a question whether this site may keep its data for good",
+    "i call persist and get true or false, what did i just ask for",
+    "stop browser deleting offline data",
+    "can a website put a do not throw away sign on its box in my computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Persistent storage",
+      "url": "https://web.dev/articles/persistent-storage",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Storage quotas and eviction criteria",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

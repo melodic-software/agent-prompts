@@ -1,0 +1,31 @@
+{
+  "term": "Size containment",
+  "aka": [],
+  "meaning": "I want a box on a web page to get its dimensions as if it were empty, so nothing inside it can make it grow or shrink.",
+  "definition": "CSS containment sizing an element as if it had no content.",
+  "phrases": [
+    "box collapses to zero height after I set contain to strict",
+    "keep new content from changing how big its box is",
+    "dashboard tiles must keep their dimensions whatever text loads inside",
+    "my card should ignore its text when working out how tall it is",
+    "i switched on container queries and my box vanished until i gave it a height",
+    "long text spills over the edge instead of stretching the box",
+    "css box dimensions independent of children",
+    "a suitcase that keeps its shape however much i stuff in, for a website"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Containment Module Level 2",
+      "url": "https://www.w3.org/TR/css-contain-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using CSS containment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Using_CSS_containment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

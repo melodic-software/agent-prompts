@@ -1,0 +1,44 @@
+{
+  "term": "Radiance",
+  "aka": [],
+  "meaning": "The amount of light traveling along one single line in one direction, as a camera pixel or eye receives it; it stays the same however far away you stand.",
+  "definition": "Radiant flux per unit solid angle per unit projected area, the quantity carried along rays.",
+  "phrases": [
+    "why does a wall look equally bright from near and far",
+    "what does a single ray in a renderer actually carry",
+    "the light quantity a camera pixel measures for one direction",
+    "which value should my ray bring back so the distance to the wall does not matter",
+    "cinema screen looks as bright from the back row as from the front",
+    "i walk toward the white wall, it gets bigger but not brighter",
+    "light per area per angle",
+    "how much flows through one thin straw pointed in one direction, but with light"
+  ],
+  "examples": [
+    {
+      "work": "Physically Based Rendering",
+      "kind": "book",
+      "year": 2004,
+      "how": "The textbook treats it as the central quantity of rendering."
+    },
+    {
+      "work": "Radiance",
+      "kind": "software",
+      "year": null,
+      "how": "A lighting simulation suite for buildings, named after the quantity."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Radiometry - Physically Based Rendering, 4th edition",
+      "url": "https://www.pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Radiometry",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Radiance - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Radiance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

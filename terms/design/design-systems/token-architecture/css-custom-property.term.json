@@ -1,0 +1,38 @@
+{
+  "term": "CSS custom property",
+  "aka": ["CSS variable", "custom property"],
+  "meaning": "A named value in a website's styles, such as the brand color, set once and used everywhere; change it, even while the page is open, and everything follows.",
+  "definition": "Author-defined CSS property prefixed with two dashes, inherited and read through var().",
+  "phrases": [
+    "change one color and the whole site follows",
+    "store the brand color once in my stylesheet",
+    "two dashes in front of a name in the styles",
+    "boss wants a new shade of blue and it's written in 300 places",
+    "wordpress styles are full of --wp--preset--color things",
+    "in the styles it says var and brackets with two minus signs in it",
+    "reusable color value in stylesheet",
+    "named paint bucket, refill it and every wall changes, on a website"
+  ],
+  "examples": [
+    {
+      "work": "Bootstrap",
+      "kind": "software",
+      "year": null,
+      "how": "Exposes its colors and component values under names that start with --bs-."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS Custom Properties for Cascading Variables Module Level 1",
+      "url": "https://www.w3.org/TR/css-variables-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using CSS custom properties",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

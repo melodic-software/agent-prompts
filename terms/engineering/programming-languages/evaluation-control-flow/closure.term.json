@@ -1,0 +1,44 @@
+{
+  "term": "Closure",
+  "aka": ["Lexical closure", "Function closure"],
+  "meaning": "A small piece of code handed on to run later still remembers the local values that were around it when it was created, even though that place is long finished.",
+  "definition": "Function bundled with its lexical environment, retaining access to variables from its defining scope.",
+  "phrases": [
+    "inner function still knows a variable after the outer function returned",
+    "make a counter that keeps its own private number",
+    "why does my JavaScript button handler remember the old value",
+    "i want to preset a discount and get back a little function that still knows it",
+    "lodash debounce gives me a function, where does it keep its timer",
+    "the outer function is long finished but the inner one still prints my name",
+    "function with remembered outer variables",
+    "the function wears a backpack with things from the place where it was born"
+  ],
+  "examples": [
+    {
+      "work": "The Mechanical Evaluation of Expressions",
+      "kind": "paper",
+      "year": 1964,
+      "how": "Peter Landin describes the concept and uses the name."
+    },
+    {
+      "work": "JavaScript",
+      "kind": "software",
+      "year": null,
+      "how": "Every function can keep using variables of its surrounding scope."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Closures, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Closure (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Closure_(Computer_Science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

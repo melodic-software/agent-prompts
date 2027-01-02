@@ -1,0 +1,44 @@
+{
+  "term": "Disengage",
+  "aka": [],
+  "meaning": "You spend your action on stepping back carefully from a hand-to-hand fight, so that nobody gets a free hit at you as you leave.",
+  "definition": "Combat action that lets a unit leave melee reach without provoking opportunity attacks.",
+  "phrases": [
+    "get away from an enemy next to me without being hit for free",
+    "give trapped archers a safe but costly way out of melee",
+    "button in Baldur's Gate 3 that lets me leave a fight safely",
+    "my archer is stuck next to an ogre, how does he back off without getting smacked",
+    "dungeons and dragons rogue, slipping away from the orc as a bonus",
+    "i used my turn to back away slowly and nobody could swing at me",
+    "step back safely instead of attacking",
+    "like backing away slowly from an angry dog so it doesn't bite"
+  ],
+  "examples": [
+    {
+      "work": "Baldur's Gate 3",
+      "kind": "game",
+      "year": 2020,
+      "how": "Characters can leave melee without provoking a free strike."
+    },
+    {
+      "work": "Dungeons & Dragons",
+      "kind": "game",
+      "year": 1974,
+      "how": "The current rules have an action for leaving melee safely."
+    }
+  ],
+  "sources": [
+    {
+      "title": "System Reference Document 5.1",
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Disengage - bg3.wiki",
+      "url": "https://bg3.wiki/wiki/Disengage",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

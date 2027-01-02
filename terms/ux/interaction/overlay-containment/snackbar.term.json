@@ -1,0 +1,44 @@
+{
+  "term": "Snackbar",
+  "aka": [],
+  "meaning": "After you archive something on a phone, a dark strip appears briefly at the bottom saying so, perhaps with one word to tap, and leaves by itself.",
+  "definition": "Brief, self-dismissing message at screen bottom about an app process, with an optional action.",
+  "phrases": [
+    "short dark message bar at the bottom of an Android app",
+    "confirm an action briefly without interrupting, with one optional tap",
+    "email app says Conversation archived at the bottom, then it disappears",
+    "phone users should get a short note down below that their action worked, nothing to close",
+    "google keep on my android says note archived down at the foot of the screen",
+    "i swiped something and a black line with white writing came up from below for a moment",
+    "android bottom message strip brief",
+    "it has something to eat in its name, the small text strip at the bottom of phone apps"
+  ],
+  "examples": [
+    {
+      "work": "Gmail",
+      "kind": "software",
+      "year": null,
+      "how": "The mobile app confirms archiving in a strip at the bottom."
+    },
+    {
+      "work": "Material Design",
+      "kind": "software",
+      "year": null,
+      "how": "Defines this component and when to use it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Snackbar, Android Developers",
+      "url": "https://developer.android.com/develop/ui/compose/components/snackbar",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "React Snackbar component, MUI",
+      "url": "https://mui.com/material-ui/react-snackbar/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Instance segmentation",
+  "aka": [],
+  "meaning": "The computer marks the exact outline of every single thing in a photo and keeps them apart, even two sheep that overlap.",
+  "definition": "Segmentation that detects each object and gives it a separate pixel mask.",
+  "phrases": [
+    "each person in the crowd gets a separate colored shape",
+    "count and cut out every apple, even where apples touch",
+    "robot must tell touching parcels apart by their exact shape",
+    "i must count piglets lying on top of each other, boxes overlap too much",
+    "mask r-cnn pictures where every person has a separate color and shape",
+    "five sheep, five different colors, even where the wool touches",
+    "separate mask per object",
+    "cookies baked together on the tray, which crumbs belong to which cookie"
+  ],
+  "examples": [
+    {
+      "work": "Mask R-CNN",
+      "kind": "paper",
+      "year": 2017,
+      "how": "Presents a widely used neural network for this task."
+    },
+    {
+      "work": "Microsoft COCO: Common Objects in Context",
+      "kind": "paper",
+      "year": 2014,
+      "how": "Presents a dataset with a separate outline for each object."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mask R-CNN - arXiv",
+      "url": "https://arxiv.org/abs/1703.06870",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image segmentation - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Image_segmentation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

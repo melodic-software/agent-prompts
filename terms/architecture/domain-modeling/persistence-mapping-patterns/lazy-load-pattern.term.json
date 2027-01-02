@@ -1,0 +1,50 @@
+{
+  "term": "Lazy load pattern",
+  "aka": ["Lazy load", "Lazy loading"],
+  "meaning": "A loaded object leaves out its bulky or related data at first and fetches it from the database only at the moment someone really uses it.",
+  "definition": "Deferral of loading related or bulky data until it is first accessed.",
+  "phrases": [
+    "opening one customer pulls half the database into memory",
+    "fetch the order lines only when somebody looks at them",
+    "listing a hundred orders suddenly causes a hundred extra queries",
+    "opening a person also pulls in their 5000 photos, though i only want the name",
+    "hibernate error no session when i touch the order lines too late",
+    "i open the order, and only when i click on its items does it ask the database",
+    "load related data only when used",
+    "i only fetch potatoes from the cellar when someone wants to eat them"
+  ],
+  "examples": [
+    {
+      "work": "Patterns of Enterprise Application Architecture",
+      "kind": "book",
+      "year": 2002,
+      "how": "Describes the pattern and four ways to build it"
+    },
+    {
+      "work": "Entity Framework Core",
+      "kind": "software",
+      "year": null,
+      "how": "Can load related data when a property is first read"
+    },
+    {
+      "work": "Hibernate",
+      "kind": "software",
+      "year": null,
+      "how": "Loads related objects on first access through proxies"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hibernate ORM User Guide",
+      "url": "https://docs.jboss.org/hibernate/orm/current/userguide/html_single/Hibernate_User_Guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lazy Load",
+      "url": "https://martinfowler.com/eaaCatalog/lazyLoad.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

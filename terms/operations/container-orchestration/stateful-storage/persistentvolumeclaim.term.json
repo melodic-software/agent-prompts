@@ -1,0 +1,38 @@
+{
+  "term": "PersistentVolumeClaim",
+  "aka": ["PVC", "persistent volume claim"],
+  "meaning": "A program's order form for lasting disk space: it states the size and kind, and the platform finds or creates a matching disk that outlives the program.",
+  "definition": "User's request object for persistent storage of a given size and access mode.",
+  "phrases": [
+    "my data is gone after every restart, how do I request lasting storage",
+    "ask the cluster for ten gigabytes of disk for a database",
+    "Kubernetes storage request stays Pending and the database does not start",
+    "uploaded pictures vanish whenever the pod is replaced, where do i keep them",
+    "that kubernetes yaml with readwriteonce and storage 10gi in it",
+    "i write how many gigabytes i want and mount it under /data in my pod",
+    "ask for disk that survives pod",
+    "fill in a slip for a locker of a certain size, mine even when i change desks"
+  ],
+  "examples": [
+    {
+      "work": "Kubernetes",
+      "kind": "software",
+      "year": null,
+      "how": "Pods refer to one in order to use lasting storage."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Persistent Volumes",
+      "url": "https://kubernetes.io/docs/concepts/storage/persistent-volumes/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "github.com",
+      "url": "https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

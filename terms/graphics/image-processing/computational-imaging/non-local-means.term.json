@@ -1,0 +1,44 @@
+{
+  "term": "Non-local means",
+  "aka": ["NLM", "Non-local means denoising"],
+  "meaning": "Clean the grain from a photo by finding small areas that look alike, even far apart in the picture, and averaging them, so edges and repeating texture survive.",
+  "definition": "Denoising that averages pixels with similar surrounding patches, wherever they lie in the image.",
+  "phrases": [
+    "remove grain from one photo without smearing the brick pattern",
+    "smoothing that uses similar bits from elsewhere in the picture",
+    "grainy microscope image, want it clean but edges kept",
+    "fabric weave gets wiped when i clean up the grain, although it repeats all over the photo",
+    "handbrake denoise list, the slow good one beside hqdn3d",
+    "grain is gone, but the window rows on the tower are all still there",
+    "average similar patches denoise",
+    "comparing many bricks of one dirty wall to learn what a clean brick looks like"
+  ],
+  "examples": [
+    {
+      "work": "A non-local algorithm for image denoising",
+      "kind": "paper",
+      "year": 2005,
+      "how": "Introduced the method, by Buades, Coll and Morel."
+    },
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "Includes ready-made denoising functions based on it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenCV: Image Denoising",
+      "url": "https://docs.opencv.org/4.x/d5/d69/tutorial_py_non_local_means.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Non-local means",
+      "url": "https://en.wikipedia.org/wiki/Non-local_means",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

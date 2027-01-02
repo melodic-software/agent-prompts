@@ -1,0 +1,38 @@
+{
+  "term": "size-adjust",
+  "aka": [],
+  "meaning": "A percentage that scales all letters of a stand-in typeface, so its text takes up as much room as the real one and lines do not jump when that arrives.",
+  "definition": "CSS @font-face descriptor that scales a font's glyph outlines and metrics by a percentage.",
+  "phrases": [
+    "text jumps to new lines when the real lettering arrives",
+    "scale the temporary typeface so it matches the final one",
+    "article moves down a moment after the blog's lettering changes",
+    "switch from arial to our brand font makes the headline wrap to three lines",
+    "next.js makes an adjusted arial so nothing jumps, which css setting is that",
+    "the letters get wider when the real font comes and everything slides down",
+    "css percent scale fallback font",
+    "the stunt double should be as tall as the actor, but for letters"
+  ],
+  "examples": [
+    {
+      "work": "Next.js",
+      "kind": "software",
+      "year": null,
+      "how": "Its font feature creates a matched fallback to avoid text jumps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CSS size-adjust for @font-face - web.dev",
+      "url": "https://web.dev/articles/css-size-adjust",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improved font fallbacks - Chrome for Developers",
+      "url": "https://developer.chrome.com/blog/font-fallbacks",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

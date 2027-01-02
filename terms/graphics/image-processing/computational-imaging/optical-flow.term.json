@@ -1,0 +1,50 @@
+{
+  "term": "Optical flow",
+  "aka": [],
+  "meaning": "For every dot of a video frame, work out which way and how far it moved by the next frame, like a field of tiny arrows.",
+  "definition": "Apparent motion of image points between frames, estimated as a field of displacement vectors.",
+  "phrases": [
+    "work out how every part of the video moves between two frames",
+    "make slow motion from normal video by inventing in-between pictures",
+    "arrows that show which way things move across the camera image",
+    "where and how fast do the leaves drift in my clip, everywhere at once",
+    "premiere setting that makes slowed-down clips smooth but sometimes bends people like jelly",
+    "rainbow picture made from two video frames, the color shows the direction of travel",
+    "pixel movement direction between frames",
+    "like the wind arrows on my weather map, only for a film clip"
+  ],
+  "examples": [
+    {
+      "work": "What Dreams May Come",
+      "kind": "film",
+      "year": 1998,
+      "how": "Used it to make painted brush strokes follow filmed movement."
+    },
+    {
+      "work": "Determining Optical Flow",
+      "kind": "paper",
+      "year": 1981,
+      "how": "Horn and Schunck's classic method for computing it."
+    },
+    {
+      "work": "Adobe After Effects",
+      "kind": "software",
+      "year": null,
+      "how": "Its Pixel Motion retiming uses it to create in-between frames."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenCV: Optical Flow",
+      "url": "https://docs.opencv.org/4.x/d4/dee/tutorial_optical_flow.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Optical flow",
+      "url": "https://en.wikipedia.org/wiki/Optical_flow",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

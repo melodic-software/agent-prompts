@@ -1,0 +1,50 @@
+{
+  "term": "Graph editor",
+  "aka": ["curve editor", "F-curve editor"],
+  "meaning": "The window where you shape a movement by bending lines of value over time, to fix jerks, overshoots and dull, even speed.",
+  "definition": "Editor that plots animated properties as F-curves, with editable keyframes and tangent handles.",
+  "phrases": [
+    "the window with colored lines and handles in animation software",
+    "smooth out a jerk in my movement by dragging handles",
+    "in After Effects, the view where I can bend the speed line",
+    "my clip is jerky, where do i open the speed lines to straighten them",
+    "blender's screen full of coloured squiggles where you pull little handles",
+    "i opened a panel with hills like a roller coaster and dots on them",
+    "window for bending movement lines",
+    "my music program shows volume lines over time, where is that view for moving things"
+  ],
+  "examples": [
+    {
+      "work": "Adobe After Effects",
+      "kind": "software",
+      "year": null,
+      "how": "Shows the value or speed of a property as a curve."
+    },
+    {
+      "work": "Autodesk Maya",
+      "kind": "software",
+      "year": null,
+      "how": "Animators polish movement in its curve window."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "One of its editors shows and changes the animation curves."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Graph Editor, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/editors/graph_editor/introduction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Roto, Nuke documentation",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/draw_nodes/roto.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

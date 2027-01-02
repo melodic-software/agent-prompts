@@ -1,0 +1,44 @@
+{
+  "term": "Jittering",
+  "aka": ["jitter"],
+  "meaning": "Dots that land exactly on top of each other are each nudged a tiny random distance, so you can see how many there really are.",
+  "definition": "Addition of small random offsets to plotted points to reduce overplotting.",
+  "phrases": [
+    "my dots all sit on top of each other, spread them a little",
+    "survey answers 1 to 5 make only a few dots on the graph",
+    "points scattered in a loose column instead of one straight line",
+    "a hundred people answered 4 and i only see one dot",
+    "seaborn's restaurant tips picture, where the dots of each day are shaken sideways",
+    "i shake the dots a little so they don't hide each other",
+    "move equal points slightly apart",
+    "coins stacked in one pile, i push them a bit so i can count them"
+  ],
+  "examples": [
+    {
+      "work": "ggplot2",
+      "kind": "software",
+      "year": null,
+      "how": "A ready-made layer shifts points at random."
+    },
+    {
+      "work": "seaborn",
+      "kind": "software",
+      "year": null,
+      "how": "Its strip plots spread points sideways at random."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ggplot2: Jittered points",
+      "url": "https://ggplot2.tidyverse.org/reference/geom_jitter.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Handling overlapping points, Fundamentals of Data Visualization",
+      "url": "https://clauswilke.com/dataviz/overlapping-points.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

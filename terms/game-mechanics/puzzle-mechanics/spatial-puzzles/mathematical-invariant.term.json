@@ -1,0 +1,31 @@
+{
+  "term": "Mathematical invariant",
+  "aka": ["Invariant"],
+  "meaning": "Something that stays the same no matter which allowed moves you make, so it can prove that a puzzle's goal can never be reached.",
+  "definition": "Property that stays unchanged under every allowed operation or transformation.",
+  "phrases": [
+    "prove that my sliding puzzle can never be solved",
+    "what never changes however I move the pieces",
+    "chessboard missing two corners cannot be covered with dominoes, why",
+    "my random level might be impossible, how do i show that without trying everything",
+    "the 14 and 15 sliding puzzle with the prize nobody could win",
+    "i flip two coins at a time and the number of heads stays even",
+    "stays the same whatever you do",
+    "magician, what is still true about the cards after any number of cuts"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Wikipedia: Invariant (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Invariant_(mathematics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A highly-available move operation for replicated trees",
+      "url": "https://martin.kleppmann.com/papers/move-op.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

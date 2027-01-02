@@ -1,0 +1,44 @@
+{
+  "term": "OBB",
+  "aka": ["oriented bounding box"],
+  "meaning": "A simple box around an object that turns with it, so that it keeps fitting tightly when the object is tilted.",
+  "definition": "Bounding volume in the form of a box rotated to fit the object's orientation.",
+  "phrases": [
+    "box around my object should tilt together with it",
+    "hit box is far too big when the sword is held diagonally",
+    "rotated box check for a parked car at an angle",
+    "when my bus turns 45 degrees the rectangle around it becomes huge and hits everything",
+    "unity's box shape turns with the thing, unlike the renderer bounds",
+    "the frame around the sword leans when the sword leans",
+    "tilted tight box around model",
+    "picture framer: the frame should hang crooked when the painting does, not get bigger"
+  ],
+  "examples": [
+    {
+      "work": "Real-Time Collision Detection",
+      "kind": "book",
+      "year": 2004,
+      "how": "Explains how to build and test such boxes."
+    },
+    {
+      "work": "OBBTree: A Hierarchical Structure for Rapid Interference Detection",
+      "kind": "paper",
+      "year": 1996,
+      "how": "Builds trees of such boxes for fast collision tests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "3D Tiles Specification, Open Geospatial Consortium",
+      "url": "https://docs.ogc.org/cs/22-025r4/22-025r4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bounding volume (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bounding_volume",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

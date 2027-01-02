@@ -1,0 +1,44 @@
+{
+  "term": "Butt cap",
+  "aka": ["flat cap"],
+  "meaning": "A thick drawn line that stops in a straight cut exactly where it was told to end, with nothing rounded or sticking out.",
+  "definition": "Line cap ending a stroke flush at the path endpoint, adding no length.",
+  "phrases": [
+    "my line ends look chopped instead of rounded",
+    "want thick lines to stop exactly at their end point",
+    "dashes in my dotted border run together unless the ends are cut short",
+    "my progress line pokes out past the end, i want it to stop dead there",
+    "illustrator's first button for line ends, the one that adds nothing",
+    "my line ends in a straight edge right at the dot, as if cut with scissors",
+    "line end flat, no extra length",
+    "plumber: cut the pipe straight, exactly at the mark, but for a drawn line"
+  ],
+  "examples": [
+    {
+      "work": "Scalable Vector Graphics",
+      "kind": "standard",
+      "year": 2001,
+      "how": "The default ending for strokes on open paths."
+    },
+    {
+      "work": "Adobe Illustrator",
+      "kind": "software",
+      "year": null,
+      "how": "The stroke settings offer it beside the round and projecting caps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.rs",
+      "url": "https://docs.rs/facett-core/0.1.7/src/facett_core/render/prim.rs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stroke an object in Illustrator",
+      "url": "https://helpx.adobe.com/illustrator/using/stroke-object.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

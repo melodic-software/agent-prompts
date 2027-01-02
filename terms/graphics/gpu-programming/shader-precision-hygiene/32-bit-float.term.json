@@ -1,0 +1,57 @@
+{
+  "term": "32-bit float",
+  "aka": [
+    "Single-precision floating point",
+    "Single precision",
+    "32-bit floating point",
+    "full float",
+    "FP32",
+    "full precision"
+  ],
+  "meaning": "Storing every color value or coordinate in four bytes with a movable decimal point, so tiny fractions and huge brightnesses both survive, at twice the memory of the smaller kind.",
+  "definition": "Floating-point format of 32 bits: one sign, eight exponent and 23 fraction bits; about seven decimal digits.",
+  "phrases": [
+    "smooth gradients turn into stripes when my numbers are stored too small",
+    "store brightness far above white without losing the faint shadows",
+    "which number size to choose when saving a render for later color work",
+    "the dark areas look blotchy with half size numbers, i need the bigger kind",
+    "photoshop's highest bits per channel setting, the one that greys out many filters",
+    "the picker shows 0.0000153 in one corner and 5000 in the sun, both survive",
+    "four bytes per channel hdr texture",
+    "the roomy number with the wandering comma, not the half sized one"
+  ],
+  "examples": [
+    {
+      "work": "IEEE 754",
+      "kind": "standard",
+      "year": 1985,
+      "how": "The standard defines the layout and rounding of this format."
+    },
+    {
+      "work": "OpenEXR",
+      "kind": "software",
+      "year": null,
+      "how": "Image files for film work can store each channel this way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Train With Mixed Precision - NVIDIA",
+      "url": "https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Every Computer Scientist Should Know About Floating-Point Arithmetic",
+      "url": "https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Single-precision floating-point format",
+      "url": "https://en.wikipedia.org/wiki/Single-precision_floating-point_format",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

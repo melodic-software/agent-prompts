@@ -1,0 +1,37 @@
+{
+  "term": "Temporal ghosting",
+  "aka": ["Ghosting"],
+  "meaning": "Moving things drag a faint, smeared copy of themselves behind them, because the smoothing mixes in leftovers from earlier pictures.",
+  "definition": "Faint trails left by temporal accumulation reusing stale history from earlier frames.",
+  "phrases": [
+    "faint trail follows my character when I move in a game",
+    "smeary copies behind moving cars with edge smoothing turned on",
+    "get rid of trails behind thin wires and birds after upscaling",
+    "players hate the smudge behind fast enemies since we added the frame blending",
+    "cyberpunk at night, cars drag a pale second car behind them with dlss on",
+    "i wave the sword and there are three faint swords",
+    "smear trail behind moving object",
+    "old school tv picture where the football pulls a comet tail"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Volumetric fog and fog volumes, Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/volumetric_fog.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal Super Resolution, Unreal Engine documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/temporal-super-resolution-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal anti-aliasing",
+      "url": "https://en.wikipedia.org/wiki/Temporal_anti-aliasing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

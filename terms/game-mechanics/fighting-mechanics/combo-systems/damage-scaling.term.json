@@ -1,0 +1,57 @@
+{
+  "term": "Damage scaling",
+  "aka": ["damage proration", "proration", "combo scaling"],
+  "meaning": "The longer one unbroken series of hits goes on, the less health each further hit takes away, so one mistake does not lose the whole fight.",
+  "definition": "Combo system that progressively lowers each later hit's damage, often depending on the starter.",
+  "phrases": [
+    "why do my last hits barely hurt after a long series",
+    "I want long attack chains to not kill in one go",
+    "my finisher does less when I add it after many hits in Street Fighter",
+    "twenty hits take only a third of his health, i expected much more",
+    "marvel vs. capcom 3, the fiftieth hit takes off practically nothing",
+    "first punch a big chunk, tenth punch barely a crumb",
+    "each extra punch hurts less",
+    "economist: diminishing returns, but for kicks in one long beating"
+  ],
+  "examples": [
+    {
+      "work": "Street Fighter 6",
+      "kind": "game",
+      "year": 2023,
+      "how": "Later hits in a combo take away less health."
+    },
+    {
+      "work": "Guilty Gear Strive",
+      "kind": "game",
+      "year": 2021,
+      "how": "Certain starting moves make the whole combo weaker."
+    },
+    {
+      "work": "Marvel vs. Capcom 3",
+      "kind": "game",
+      "year": 2011,
+      "how": "Very long combos end in hits of little damage."
+    },
+    {
+      "work": "Street Fighter IV",
+      "kind": "game",
+      "year": 2008,
+      "how": "Supers deal less when they end a long combo."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jump to content",
+      "url": "https://en.wiktionary.org/wiki/Appendix:Glossary_of_fighting_games",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - SuperCombo Wiki",
+      "url": "https://wiki.supercombo.gg/w/Glossary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

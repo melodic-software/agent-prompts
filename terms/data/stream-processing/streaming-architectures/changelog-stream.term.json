@@ -1,0 +1,44 @@
+{
+  "term": "Changelog stream",
+  "aka": [],
+  "meaning": "Instead of sending whole tables, a feed delivers every single change to a table in order: row added, old value, new value, row deleted.",
+  "definition": "Stream in which each record is an insert, update or delete to a table.",
+  "phrases": [
+    "feed that lists each row added, changed or deleted in order",
+    "rebuild the current table by replaying every change since the start",
+    "copy a database into a search index by following its edits",
+    "other programs should learn exactly what was edited in my table, without getting a full dump",
+    "debezium shows me before and after for every row somebody touched in postgres",
+    "i see lines marked insert, update and delete scrolling by instead of a normal table",
+    "ordered feed of inserts, updates, deletes",
+    "the shop's notebook where every price correction is written down, not just today's price list"
+  ],
+  "examples": [
+    {
+      "work": "Apache Flink",
+      "kind": "software",
+      "year": null,
+      "how": "Its table queries produce results as streams of changes."
+    },
+    {
+      "work": "Kafka Streams",
+      "kind": "software",
+      "year": null,
+      "how": "Reads a table as a stream of updates per key."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache Flink: Upsert Kafka SQL Connector",
+      "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/connectors/table/upsert-kafka/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kafka Streams Concepts (Confluent)",
+      "url": "https://docs.confluent.io/platform/current/streams/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

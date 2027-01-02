@@ -1,0 +1,50 @@
+{
+  "term": "WebAuthn",
+  "aka": ["Web Authentication API"],
+  "meaning": "The standard browser interface through which a website lets you log in with your fingerprint, face or a hardware key instead of a password.",
+  "definition": "W3C browser API for creating and using public-key credentials held by authenticators.",
+  "phrases": [
+    "Which browser interface lets my website accept fingerprint login?",
+    "Add login by face or USB key to our web page",
+    "Website opened my phone's fingerprint prompt instead of a password field",
+    "want touch id on my own login page, what do i call in javascript",
+    "how does github's page get my browser to ask for my yubikey",
+    "navigator.credentials.create pops up a touch your key window",
+    "browser javascript fingerprint security key login",
+    "web auto-something, it lets a web page ask for my thumb"
+  ],
+  "examples": [
+    {
+      "work": "Web Authentication Level 1",
+      "kind": "standard",
+      "year": 2019,
+      "how": "The first W3C Recommendation of the interface"
+    },
+    {
+      "work": "GitHub",
+      "kind": "website",
+      "year": null,
+      "how": "Accepts passkeys and security keys at sign-in"
+    },
+    {
+      "work": "YubiKey",
+      "kind": "device",
+      "year": null,
+      "how": "Hardware key that can answer a site's sign-in request"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web Authentication Level 2, W3C",
+      "url": "https://www.w3.org/TR/webauthn-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebAuthn",
+      "url": "https://en.wikipedia.org/wiki/WebAuthn",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

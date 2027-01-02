@@ -1,0 +1,44 @@
+{
+  "term": "Stack map",
+  "aka": ["GC map"],
+  "meaning": "A table made by the compiler that tells automatic cleanup which spots in a paused function hold links to data and which hold plain numbers.",
+  "definition": "Compiler-generated table listing which stack slots and registers hold references at given code points.",
+  "phrases": [
+    "how can cleanup tell an address from an ordinary number on the stack",
+    "cleanup must know exactly which local variables hold links",
+    "what extra tables does a Go program carry for cleaning up memory",
+    "my compiler must tell the collector which spots hold pointers at each call",
+    "llvm can write an extra section that lists where live values sit at a call",
+    "i pause a function and want to know which of its slots are links",
+    "compiler table pointer slots per call",
+    "packing list that says which drawers hold keys and which just hold coins"
+  ],
+  "examples": [
+    {
+      "work": "Go",
+      "kind": "software",
+      "year": null,
+      "how": "The compiler emits tables that show which stack slots hold pointers."
+    },
+    {
+      "work": "LLVM",
+      "kind": "software",
+      "year": null,
+      "how": "Can record where values live at chosen points in compiled code."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Garbage Collection Safepoints in LLVM",
+      "url": "https://llvm.org/docs/Statepoints.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HotSpot Glossary of Terms",
+      "url": "https://openjdk.org/groups/hotspot/docs/HotSpotGlossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

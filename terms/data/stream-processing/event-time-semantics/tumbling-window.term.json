@@ -1,0 +1,56 @@
+{
+  "term": "Tumbling window",
+  "aka": ["Fixed window"],
+  "meaning": "Time is cut into equal slots right after each other, such as every five minutes, and each event is counted in exactly one slot.",
+  "definition": "Fixed-size, non-overlapping, contiguous window, so each event belongs to exactly one.",
+  "phrases": [
+    "count visitors for every full five minutes, without overlap",
+    "one total per hour, each event counted only once",
+    "live sales report with a separate figure for each minute",
+    "i have to bill per full quarter hour and nothing may be counted twice",
+    "the hourly step bars in my phone's health app, each step belongs to just one bar",
+    "at the end of each minute the counter goes back to zero and starts over",
+    "equal time blocks, no overlap",
+    "cut the day into same-size slices of bread, every crumb belongs to one slice"
+  ],
+  "examples": [
+    {
+      "work": "Streaming Systems",
+      "kind": "book",
+      "year": 2018,
+      "how": "Presents it under the name fixed windows."
+    },
+    {
+      "work": "Apache Flink",
+      "kind": "software",
+      "year": null,
+      "how": "Offers it as one of its ready-made window types."
+    },
+    {
+      "work": "Azure Stream Analytics",
+      "kind": "software",
+      "year": null,
+      "how": "Has it as a function in its query language."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Windows (Apache Flink)",
+      "url": "https://nightlies.apache.org/flink/flink-docs-release-1.20/docs/dev/datastream/operators/windows/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to Stream Analytics windowing functions",
+      "url": "https://learn.microsoft.com/en-us/azure/stream-analytics/stream-analytics-window-functions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Streaming 101: The world beyond batch",
+      "url": "https://www.oreilly.com/radar/the-world-beyond-batch-streaming-101/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

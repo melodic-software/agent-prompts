@@ -1,0 +1,50 @@
+{
+  "term": "75th percentile",
+  "aka": ["p75"],
+  "meaning": "One number for page speed that three out of four visits match or beat, so the slowest quarter does not decide the result.",
+  "definition": "Percentile at or below which 75 percent of measurements fall, used to assess web performance.",
+  "phrases": [
+    "what speed do three quarters of my visitors get or better",
+    "one fair number for load time that ignores the slowest quarter",
+    "which visit does Google use to grade my website's speed",
+    "boss wants one load time that holds for at least 75 in 100 visitors",
+    "google search console grades my lcp by one visit, which one is it",
+    "i sort all loading times and take the one three quarters down the list",
+    "core web vitals threshold which visitors",
+    "class of 20 lined up by running time, we take number 15"
+  ],
+  "examples": [
+    {
+      "work": "Google Search Console",
+      "kind": "website",
+      "year": null,
+      "how": "Its Core Web Vitals report rates groups of pages by this value."
+    },
+    {
+      "work": "PageSpeed Insights",
+      "kind": "website",
+      "year": null,
+      "how": "Grades a page by the value that three quarters of real visits meet."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web Vitals - web.dev",
+      "url": "https://web.dev/articles/vitals",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/da-dk/azure/architecture/framework/reliability/metrics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Box plot",
+      "url": "https://en.wikipedia.org/wiki/Box_plot",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

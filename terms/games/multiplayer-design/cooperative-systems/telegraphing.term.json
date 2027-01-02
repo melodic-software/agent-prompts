@@ -1,0 +1,62 @@
+{
+  "term": "Telegraphing",
+  "aka": ["telegraph"],
+  "meaning": "Before an enemy strikes, it shows a clear sign, such as raising its arm or a glow, so you have time to dodge.",
+  "definition": "Visual or audio cue announcing an upcoming action, given early enough for the player to react.",
+  "phrases": [
+    "boss raises its weapon for a second before it hits",
+    "players say attacks come out of nowhere, how to warn them",
+    "eyes flash before the punch in Punch-Out!!",
+    "how do i make my enemy's punch dodgeable without slowing the whole thing down",
+    "dark souls knights pull the sword way back before they swing",
+    "he leans back and growls, that's when i roll",
+    "warning move before the attack",
+    "this ogre is a bad poker player, his face gives away the club every time"
+  ],
+  "examples": [
+    {
+      "work": "Slay the Spire",
+      "kind": "game",
+      "year": 2017,
+      "how": "Icons above enemies show what they plan to do next."
+    },
+    {
+      "work": "Final Fantasy XIV: A Realm Reborn",
+      "kind": "game",
+      "year": 2013,
+      "how": "Glowing floor shapes show where many attacks will land."
+    },
+    {
+      "work": "Dark Souls",
+      "kind": "game",
+      "year": 2011,
+      "how": "Bosses draw back their weapons visibly before heavy blows."
+    },
+    {
+      "work": "Punch-Out!!",
+      "kind": "game",
+      "year": 1987,
+      "how": "Opponents give visual cues before they punch."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dl.digra.org",
+      "url": "https://dl.digra.org/index.php/dl/article/download/2805/2789/2848",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crowd control (video games)",
+      "url": "https://en.wikipedia.org/wiki/Crowd_control_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Enemy Attacks and Telegraphing",
+      "url": "https://www.gamedeveloper.com/design/enemy-attacks-and-telegraphing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

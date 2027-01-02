@@ -1,0 +1,31 @@
+{
+  "term": "Cold cache",
+  "aka": [],
+  "meaning": "Right after a restart everything is slow, because the quick store of ready answers is still empty and each request has to fetch its data the long way.",
+  "definition": "Cache not yet populated with useful entries, so most lookups miss.",
+  "phrases": [
+    "site is slow right after a restart, then speeds up by itself",
+    "avoid slow first requests after we deploy a new server",
+    "first run of my database query is slow, second run is instant",
+    "benchmark gives one terrible first number and then good ones, which one is true",
+    "photoshop takes ages to open after booting, the second time only seconds",
+    "redis was just wiped and now every click goes to the database",
+    "empty memory, slow start after reboot",
+    "first customer in the morning waits because no coffee is made yet, same with my site"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Lakehouse: A New Generation of Open Platforms",
+      "url": "https://www.cidrdb.org/cidr2021/papers/cidr2021_paper17.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Addressing Cascading Failures (Google SRE Book)",
+      "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

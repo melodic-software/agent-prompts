@@ -1,0 +1,50 @@
+{
+  "term": "Context switch",
+  "aka": ["Context switching"],
+  "meaning": "The moment when a processor core puts one running program aside, remembers exactly where it was, and continues another where that one had stopped.",
+  "definition": "Saving of one thread's or process's execution state and restoring of another's on a processor core.",
+  "phrases": [
+    "how can one core seem to run many programs at once",
+    "what happens in the processor when another program gets its turn",
+    "system monitor shows thousands of these changes between tasks per second",
+    "exam question: what must be saved before another program may use the processor",
+    "vmstat has a column cs with huge numbers, what is counted there",
+    "computer seems to do everything at once, but one core must be swapping them quickly",
+    "save registers load next process",
+    "i put a bookmark in one book and go on reading another, what's that in a computer"
+  ],
+  "examples": [
+    {
+      "work": "Operating System Concepts",
+      "kind": "book",
+      "year": 1983,
+      "how": "Textbook that explains how the processor changes between processes"
+    },
+    {
+      "work": "Linux",
+      "kind": "software",
+      "year": null,
+      "how": "Counts switches for the system and for each process"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Context switch",
+      "url": "https://en.wikipedia.org/wiki/Context_switch",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "perf sched for Linux CPU scheduler analysis (Brendan Gregg)",
+      "url": "https://www.brendangregg.com/blog/2017-03-16/perf-sched.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introducing Glommio, a thread-per-core crate for Rust and Linux (Datadog)",
+      "url": "https://www.datadoghq.com/blog/engineering/introducing-glommio/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

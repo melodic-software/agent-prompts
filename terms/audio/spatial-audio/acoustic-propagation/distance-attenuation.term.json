@@ -1,0 +1,44 @@
+{
+  "term": "Distance attenuation",
+  "aka": ["distance rolloff", "audio falloff", "distance falloff"],
+  "meaning": "Things in a game get quieter the farther you walk away from them, along a set line, until at some point you no longer hear them.",
+  "definition": "Reduction of a source's level with distance from the audio listener, following a designed rolloff curve.",
+  "phrases": [
+    "campfire should get quieter as I walk away from it",
+    "voice chat where friends fade out when they move off",
+    "set how far away a sound can still be heard",
+    "waterfall is just as loud across the entire map, it drives people mad",
+    "cows in minecraft get softer the more i walk off until they are gone",
+    "there's a small ball and a big ball drawn around my loudspeaker in the editor",
+    "volume fades with distance in game",
+    "at the end of the street i can't hear mum calling, my game should do that too"
+  ],
+  "examples": [
+    {
+      "work": "Lethal Company",
+      "kind": "game",
+      "year": 2023,
+      "how": "The voices of teammates fade as they walk away."
+    },
+    {
+      "work": "Phasmophobia",
+      "kind": "game",
+      "year": 2020,
+      "how": "Nearby speech fades with distance, so players switch to the radio."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam Audio: Steam Audio Source",
+      "url": "https://valvesoftware.github.io/steam-audio/doc/unity/source.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developers.meta.com",
+      "url": "https://developers.meta.com/vr/design/immersive_sound/?locale=en_GB",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}
