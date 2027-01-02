@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "In Search of an Understandable Consensus Algorithm",
-      "kind": "paper",
-      "year": 2014,
-      "how": "The leader sends regular empty messages to keep its role."
-    },
-    {
       "work": "Kubernetes",
       "kind": "software",
       "year": null,

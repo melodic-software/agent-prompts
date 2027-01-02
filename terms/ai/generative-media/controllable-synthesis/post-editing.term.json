@@ -1,0 +1,44 @@
+{
+  "term": "Post-editing",
+  "aka": [],
+  "meaning": "The computer writes a first translation or text, and a person then goes through it and corrects its mistakes until it is good enough to use.",
+  "definition": "Human correction of machine output, originally machine translation, to reach fit-for-purpose quality.",
+  "phrases": [
+    "AI picture is nearly perfect, just want to correct the hand myself",
+    "keep the good parts of a generated song and repair the rest",
+    "cleaning up a machine translation before it goes to the customer",
+    "agency pays me less because i only fix what the machine translated",
+    "i run it through deepl and then go over every sentence by hand",
+    "the program gives me clumsy sentences and i make them sound normal",
+    "person improves robot translation",
+    "teacher with a red pen, but the pupil is a computer"
+  ],
+  "examples": [
+    {
+      "work": "Théâtre D'opéra Spatial",
+      "kind": "artwork",
+      "year": 2022,
+      "how": "Jason Allen reworked his Midjourney image in Photoshop."
+    },
+    {
+      "work": "ISO 18587",
+      "kind": "standard",
+      "year": 2017,
+      "how": "Sets requirements for full human correction of machine translation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Post-editing",
+      "url": "https://en.wikipedia.org/wiki/Post-editing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simplelocalize.io",
+      "url": "https://simplelocalize.io/blog/posts/ai-machine-translation-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

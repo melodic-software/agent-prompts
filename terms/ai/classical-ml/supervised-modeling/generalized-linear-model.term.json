@@ -16,21 +16,9 @@
   "examples": [
     {
       "work": "Generalized Linear Models",
-      "kind": "book",
-      "year": 1983,
-      "how": "The textbook by McCullagh and Nelder explains the whole family."
-    },
-    {
-      "work": "Generalized Linear Models",
       "kind": "paper",
       "year": 1972,
       "how": "Nelder and Wedderburn unite several regression methods under this name."
-    },
-    {
-      "work": "statsmodels",
-      "kind": "software",
-      "year": null,
-      "how": "The Python library fits these models for several outcome distributions."
     }
   ],
   "sources": [

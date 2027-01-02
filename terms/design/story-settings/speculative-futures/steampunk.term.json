@@ -21,12 +21,6 @@
       "how": "A rich city of brass inventions rises above a poor undercity."
     },
     {
-      "work": "Frostpunk",
-      "kind": "game",
-      "year": 2018,
-      "how": "A nineteenth-century city survives the cold around a giant generator."
-    },
-    {
       "work": "Steamboy",
       "kind": "film",
       "year": 2004,
@@ -41,16 +35,34 @@
   ],
   "sources": [
     {
+      "title": "InTrans / Nov 29, 2016",
+      "url": "https://intrans.iastate.edu/news/steampunk-transportation-dystopian-futures",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Perschon Mike 2012",
+      "url": "https://era.library.ualberta.ca/public/view/item/uuid:bbd5ff78-459f-415c-ae2d-e14d6dae01ba/DS1/Perschon_Mike_2012.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
       "title": "Steampunk",
       "url": "https://en.wikipedia.org/wiki/Steampunk",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://www.wikipedia.com/wiki/Role-playing_game_system",
+      "title": "www.ebsco.com",
+      "url": "https://www.ebsco.com/research-starters/literature-and-writing/steampunk",
       "kind": "reference",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Writing Steampunk: Plots, Characters, Settings & More",
+      "url": "https://writersdigest.com/write-better-fiction/writing-steampunk-plots-characters-settings-more",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

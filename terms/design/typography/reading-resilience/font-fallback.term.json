@@ -13,14 +13,7 @@
     "substitute lettering when font missing",
     "theater person: who is the understudy when the star letters don't show up"
   ],
-  "examples": [
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Borrows system fonts for characters that a page's font lacks."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "font-family - MDN",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Fallback font - Wikipedia",
+      "title": "Fallback font",
       "url": "https://en.wikipedia.org/wiki/Fallback_font",
       "kind": "reference",
       "checked": "2027-01-01"

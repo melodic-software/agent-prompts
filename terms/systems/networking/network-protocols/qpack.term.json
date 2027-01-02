@@ -13,14 +13,7 @@
     "header table encoder stream quic",
     "waiter writes the usual for regulars, and a lost note doesn't confuse the other tables"
   ],
-  "examples": [
-    {
-      "work": "RFC 9204",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines the format."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9204: QPACK: Field Compression for HTTP/3",

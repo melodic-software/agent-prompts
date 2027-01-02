@@ -1,0 +1,49 @@
+{
+  "term": "Neural network",
+  "aka": ["artificial neural network", "ANN"],
+  "meaning": "A program loosely modeled on the brain: many small linked units whose connection strengths are adjusted with examples until the answers fit.",
+  "definition": "Machine learning model of connected units in layers, whose weights are learned from data.",
+  "phrases": [
+    "program loosely modeled on brain cells that learns from examples",
+    "circles and lines diagram that explains how AI learns",
+    "how can a computer learn to recognize handwritten digits",
+    "i want a program to learn to tell ripe fruit from unripe by examples",
+    "like the program in the playground demo where coloured dots get separated",
+    "lots of little circles joined by lines that get thicker as it learns",
+    "brain inspired learning weights layers",
+    "a computer brain made of pretend nerve cells"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "12 Advanced forecasting methods – Forecasting: Principles and Practice",
+      "url": "https://otexts.com/fpp3/complexseasonality.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "8.4 Recurrent Neural Networks – Dive into Deep Learning",
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/rnn-scratch.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ai4lt.iar.kit.edu",
+      "url": "https://ai4lt.iar.kit.edu/334.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Learning for Image Processing | Cloudinary",
+      "url": "https://cloudinary.com/glossary/deep-learning-for-image-processing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Phoneme modification for Procedural Name Generation",
+      "url": "https://www.redblobgames.com/x/1645-phoneme-namegen/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

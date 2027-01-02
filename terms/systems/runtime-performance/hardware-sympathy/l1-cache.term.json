@@ -13,23 +13,10 @@
     "smallest fastest memory inside each core",
     "the pencil behind the carpenter's ear, not the toolbox, but in a processor"
   ],
-  "examples": [
-    {
-      "work": "CPU-Z",
-      "kind": "software",
-      "year": null,
-      "how": "Lists the sizes of the processor's caches by level."
-    },
-    {
-      "work": "Windows Task Manager",
-      "kind": "software",
-      "year": null,
-      "how": "The Performance tab lists its total size for the processor."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Cache hierarchy - Wikipedia",
+      "title": "Cache hierarchy",
       "url": "https://en.wikipedia.org/wiki/Cache_hierarchy",
       "kind": "reference",
       "checked": "2027-01-01"

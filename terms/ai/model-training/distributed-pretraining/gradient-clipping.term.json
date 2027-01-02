@@ -13,20 +13,7 @@
     "cap exploding gradients rnn training",
     "speed limiter on a truck, push the pedal hard but it goes no faster"
   ],
-  "examples": [
-    {
-      "work": "On the difficulty of training Recurrent Neural Networks",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Proposes shrinking gradients that are too long."
-    },
-    {
-      "work": "PyTorch",
-      "kind": "software",
-      "year": null,
-      "how": "Has ready-made functions that limit gradients by length or value."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "On the difficulty of training Recurrent Neural Networks",

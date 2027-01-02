@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Crafting Interpreters",
-      "kind": "book",
-      "year": 2021,
-      "how": "The string table does not keep unused strings alive."
-    },
-    {
-      "work": "JavaScript",
-      "kind": "software",
-      "year": null,
-      "how": "WeakRef and WeakMap refer to objects without keeping them."
-    },
-    {
       "work": "Python",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Weak reference (Wikipedia)",
+      "title": "Weak reference",
       "url": "https://en.wikipedia.org/wiki/Weak_reference",
       "kind": "reference",
       "checked": "2027-01-01"

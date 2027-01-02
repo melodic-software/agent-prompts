@@ -13,38 +13,19 @@
     "linux resource limits new single tree",
     "one household book instead of separate ones for power, water and gas, on newer linux"
   ],
-  "examples": [
-    {
-      "work": "Fedora",
-      "kind": "software",
-      "year": null,
-      "how": "Was an early major distribution to use it by default"
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Supports it and builds some memory features on it"
-    },
-    {
-      "work": "systemd",
-      "kind": "software",
-      "year": null,
-      "how": "Manages services in the single tree"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Control group v2",
-      "url": "https://www.kernel.org/doc/html/latest/admin-guide/cgroup-v2.html",
+      "title": "cgroups(7)",
+      "url": "https://man7.org/linux/man-pages/man7/cgroups.7.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "cgroups(7)",
-      "url": "https://man7.org/linux/man-pages/man7/cgroups.7.html",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "About cgroup v2",
+      "url": "https://kubernetes.io/docs/concepts/architecture/cgroups",
+      "kind": "official",
+      "checked": "2027-01-02"
     }
   ]
 }

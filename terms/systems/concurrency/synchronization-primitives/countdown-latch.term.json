@@ -13,20 +13,7 @@
     "wait for n threads once",
     "the guide counts heads and the bus leaves when all are aboard, just one trip"
   ],
-  "examples": [
-    {
-      "work": "C++20 (ISO/IEC 14882:2020)",
-      "kind": "standard",
-      "year": 2020,
-      "how": "Added the type std::latch to the library."
-    },
-    {
-      "work": "Java Concurrency in Practice",
-      "kind": "book",
-      "year": 2006,
-      "how": "Presents latches as one of the basic synchronizers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CountDownLatch (Java Platform SE 8)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Barrier (computer science) (Wikipedia)",
+      "title": "Barrier (computer science)",
       "url": "https://en.wikipedia.org/wiki/Barrier_(computer_science)",
       "kind": "reference",
       "checked": "2027-01-01"

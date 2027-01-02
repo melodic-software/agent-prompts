@@ -13,20 +13,7 @@
     "long lived objects big area java",
     "retirement home for objects that have been around for a long time"
   ],
-  "examples": [
-    {
-      "work": "OpenJDK HotSpot",
-      "kind": "software",
-      "year": null,
-      "how": "Reports young and old generations separately in its collection logs."
-    },
-    {
-      "work": "V8",
-      "kind": "software",
-      "year": null,
-      "how": "Moves JavaScript objects that survive young collections into an old generation."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Garbage Collector Implementation (Java 17)",

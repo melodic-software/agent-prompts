@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "RFC 793",
-      "kind": "standard",
-      "year": 1981,
-      "how": "Defines it as one of the TCP states."
-    },
-    {
       "work": "netstat",
       "kind": "software",
       "year": null,

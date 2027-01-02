@@ -13,20 +13,7 @@
     "points by two measurements",
     "i sell ice cream: one point per day, how hot and how many scoops"
   ],
-  "examples": [
-    {
-      "work": "Graphs in Statistical Analysis",
-      "kind": "paper",
-      "year": 1973,
-      "how": "Anscombe's four data sets share statistics but look completely different when plotted."
-    },
-    {
-      "work": "Microsoft Excel",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as one of its standard chart types."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Scatter Plot - NIST/SEMATECH e-Handbook of Statistical Methods",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Scatter plot - Wikipedia",
+      "title": "Scatter plot",
       "url": "https://en.wikipedia.org/wiki/Scatter_plot",
       "kind": "reference",
       "checked": "2027-01-01"

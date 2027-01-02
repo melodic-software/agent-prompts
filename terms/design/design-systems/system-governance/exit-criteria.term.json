@@ -1,0 +1,31 @@
+{
+  "term": "Exit criteria",
+  "aka": [],
+  "meaning": "Before the work starts, the team agrees on a list of conditions that must be true before a phase counts as finished and the next one may begin.",
+  "definition": "Predefined conditions that must be met before a test phase or process is declared complete.",
+  "phrases": [
+    "how do we decide that we have checked enough and can stop",
+    "agree in advance what must be true before we move to the next phase",
+    "beta keeps dragging on because nobody said when it is over",
+    "client keeps asking are you done testing and we have no clear answer",
+    "like super mario 64, door opens once you have enough stars, for project stages",
+    "we may not move on until every box on the wall chart is ticked",
+    "when is testing finished checklist",
+    "plaster must be dry before i paint, what do programmers call such must-be-true lists"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exit criteria",
+      "url": "https://en.wikipedia.org/wiki/Exit_criteria",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

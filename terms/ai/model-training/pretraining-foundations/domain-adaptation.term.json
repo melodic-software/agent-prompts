@@ -13,30 +13,11 @@
     "transfer model to different camera unlabeled",
     "british nurse starts in texas, knows the job but must get used to the talk"
   ],
-  "examples": [
-    {
-      "work": "Don't Stop Pretraining",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Continues training language models on text from particular fields and tasks."
-    },
-    {
-      "work": "Domain-Adversarial Training of Neural Networks",
-      "kind": "paper",
-      "year": 2015,
-      "how": "Trains features that do not reveal which setting a picture comes from."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
       "url": "https://arxiv.org/pdf/2103.15974.pdf",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "par.nsf.gov",
-      "url": "https://par.nsf.gov//servlets/purl/10297484",
       "kind": "academic",
       "checked": "2027-01-01"
     },

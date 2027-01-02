@@ -1,0 +1,44 @@
+{
+  "term": "Laser scanning",
+  "aka": [],
+  "meaning": "Measuring a real place, car or object with a moving light beam that records millions of exact points, to rebuild it accurately in 3D.",
+  "definition": "3D scanning by a steered laser beam measuring the positions of very many surface points.",
+  "phrases": [
+    "measure a real building exactly with a beam of light",
+    "get the true bumps of a real road into a 3D model",
+    "how do racing games copy real tracks so exactly",
+    "old church has no plans, how do i get every wall measured to the millimeter",
+    "iphone pro measures my living room with invisible light",
+    "a box on a tripod spins and afterwards the whole room is on the computer",
+    "measure building with light beam",
+    "police put up a spinning gadget to record the accident spot in 3d"
+  ],
+  "examples": [
+    {
+      "work": "Assetto Corsa",
+      "kind": "game",
+      "year": 2013,
+      "how": "Racing simulator with tracks measured from the real ones."
+    },
+    {
+      "work": "iRacing",
+      "kind": "game",
+      "year": 2008,
+      "how": "Racing simulator whose real-world tracks are measured on site."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/point-cloud",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Laser scanning",
+      "url": "https://en.wikipedia.org/wiki/Laser_scanning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

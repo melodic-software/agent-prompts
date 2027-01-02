@@ -13,20 +13,7 @@
     "random small requests per second",
     "how many tiny errands can a hard disk run in one second"
   ],
-  "examples": [
-    {
-      "work": "Amazon Elastic Block Store",
-      "kind": "website",
-      "year": null,
-      "how": "Some volume types let customers choose the request rate they pay for."
-    },
-    {
-      "work": "CrystalDiskMark",
-      "kind": "software",
-      "year": null,
-      "how": "Can show results for small random accesses as a request rate."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Ceph documentation: Hardware recommendations",

@@ -13,20 +13,7 @@
     "understand why ai decided something",
     "doctor asking how to trust a scan program that will not tell its grounds"
   ],
-  "examples": [
-    {
-      "work": "A Unified Approach to Interpreting Model Predictions",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Introduced SHAP, which splits one result into contributions."
-    },
-    {
-      "work": "\"Why Should I Trust You?\": Explaining the Predictions of Any Classifier",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Introduced LIME, which explains single results of any classifier."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Uncertainty as a Form of Transparency: Measuring, Communicating, and Using Uncertainty",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Explainable artificial intelligence - Wikipedia",
+      "title": "Explainable artificial intelligence",
       "url": "https://en.wikipedia.org/wiki/Explainable_artificial_intelligence",
       "kind": "reference",
       "checked": "2027-01-01"

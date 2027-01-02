@@ -13,14 +13,7 @@
     "heavier penalty for rare group",
     "like an exam that counts ten times as much as homework, for my few rare examples"
   ],
-  "examples": [
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Many of its classifiers accept a class_weight parameter."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "compute_class_weight, scikit-learn",

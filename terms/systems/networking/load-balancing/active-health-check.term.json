@@ -13,20 +13,7 @@
     "regular ping removes broken servers",
     "night nurse looking into every room each hour, but for computers"
   ],
-  "examples": [
-    {
-      "work": "Envoy",
-      "kind": "software",
-      "year": null,
-      "how": "Can probe upstream hosts at configured intervals."
-    },
-    {
-      "work": "HAProxy",
-      "kind": "software",
-      "year": null,
-      "how": "Tests its servers periodically and removes those that fail."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Health checking (Envoy documentation)",

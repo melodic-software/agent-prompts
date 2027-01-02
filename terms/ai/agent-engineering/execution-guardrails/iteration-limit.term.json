@@ -13,20 +13,7 @@
     "ai only gets twenty tries",
     "three strikes and you're out, but for how often a bot may try"
   ],
-  "examples": [
-    {
-      "work": "Claude Code",
-      "kind": "software",
-      "year": null,
-      "how": "Scripted runs can be given a maximum number of turns."
-    },
-    {
-      "work": "LangChain",
-      "kind": "software",
-      "year": null,
-      "how": "Its classic agent executor stops after a maximum number of iterations."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "How the agent loop works (Claude Agent SDK documentation)",

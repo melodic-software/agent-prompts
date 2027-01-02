@@ -13,20 +13,7 @@
     "longest chain of dependent tasks",
     "the roast decides when we eat, not the salad, which step is my program's roast"
   ],
-  "examples": [
-    {
-      "work": "Bazel",
-      "kind": "software",
-      "year": null,
-      "how": "Its build profile lists the chain of actions that determined the build time."
-    },
-    {
-      "work": "Holistic Trace Analysis",
-      "kind": "software",
-      "year": null,
-      "how": "Finds the longest dependent chain in recordings of neural network training."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Lightweight Critical Path Analysis, Holistic Trace Analysis",

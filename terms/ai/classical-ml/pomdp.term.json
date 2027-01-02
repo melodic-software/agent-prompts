@@ -1,0 +1,37 @@
+{
+  "term": "POMDP",
+  "aka": ["partially observable Markov decision process"],
+  "meaning": "A model for choosing step by step when you cannot see the true situation, only hints, and must act on your best guess.",
+  "definition": "Markov decision process in which the agent receives only incomplete or noisy observations of the state.",
+  "phrases": [
+    "make decisions step by step when sensors only give hints",
+    "robot does not know exactly where it is but must act",
+    "math for playing when the opponent's cards are hidden",
+    "my delivery robot's position readings are shaky but it still has to drive",
+    "like minesweeper or battleship, where you act without seeing what is really there",
+    "the program keeps a list of how likely each hidden situation is before moving",
+    "planning under uncertainty, noisy sensors, belief",
+    "a medic choosing tests and treatment while the real illness stays unseen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Getting stuck in a rut as an emergent feature of a dynamic decision-making system - PMC",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10987986/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1903.10545",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,26 +13,7 @@
     "color fade direction around wheel",
     "from red to blue, do i drive via green street or via purple street"
   ],
-  "examples": [
-    {
-      "work": "CSS Color Module Level 4",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Defines four routes around the color wheel for blending colors."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "The Color Ramp node offers several routes around the color wheel."
-    },
-    {
-      "work": "D3",
-      "kind": "software",
-      "year": null,
-      "how": "Has functions that blend colors along the short or the long route."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",

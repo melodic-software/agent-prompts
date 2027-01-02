@@ -13,20 +13,7 @@
     "https ends at front machine",
     "armored car stops at the gate, inside the money goes on a trolley"
   ],
-  "examples": [
-    {
-      "work": "AWS Elastic Load Balancing",
-      "kind": "software",
-      "year": null,
-      "how": "Can decrypt traffic at the load balancer with a stored certificate."
-    },
-    {
-      "work": "NGINX",
-      "kind": "software",
-      "year": null,
-      "how": "Often decrypts HTTPS in front of application servers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 8705: OAuth 2.0 Mutual-TLS Client Authentication",

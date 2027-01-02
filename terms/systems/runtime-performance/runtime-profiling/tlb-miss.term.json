@@ -13,20 +13,7 @@
     "virtual address lookup slow, page tables",
     "not on my sticky note, so i search the whole phone book, for memory addresses"
   ],
-  "examples": [
-    {
-      "work": "What Every Programmer Should Know About Memory",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Explains address translation and its costs."
-    },
-    {
-      "work": "perf",
-      "kind": "software",
-      "year": null,
-      "how": "The Linux tool can count these events for a program."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The java Command",

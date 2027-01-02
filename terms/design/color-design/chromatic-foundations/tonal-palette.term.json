@@ -1,0 +1,31 @@
+{
+  "term": "Tonal palette",
+  "aka": ["Color ramp", "color scale", "tonal ramp", "tonal scale"],
+  "meaning": "One color laid out as a row of steps from very light to very dark, so designers can pick matching versions for backgrounds, borders and text.",
+  "definition": "Ordered light-to-dark scale of one color's tones, with numbered steps.",
+  "phrases": [
+    "ten versions of the same blue from almost white to almost black",
+    "get matching light and dark steps from my brand color",
+    "numbers like 100, 500 and 900 behind color names in Tailwind",
+    "i only have one brand green, where do i get lighter and darker ones for borders",
+    "paint store cards with one color in seven strips from pale to dark",
+    "a ladder of the same red, top nearly white, bottom nearly black",
+    "one color ten steps light dark",
+    "one wool in every strength from whisper pale to midnight, all numbered"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Material Design 3 in Compose",
+      "url": "https://developer.android.com/develop/ui/compose/designsystems/material3",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "colorandcontrast.com",
+      "url": "https://colorandcontrast.com/tint/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

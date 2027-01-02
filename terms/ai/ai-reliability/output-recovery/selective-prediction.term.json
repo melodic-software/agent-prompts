@@ -17,20 +17,7 @@
     "answer only safe cases, skip others",
     "exam with minus points, i only fill in what i really know"
   ],
-  "examples": [
-    {
-      "work": "Selective Classification for Deep Neural Networks",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Lets image recognizers skip cases to guarantee a chosen error rate."
-    },
-    {
-      "work": "Jeopardy! with IBM Watson",
-      "kind": "show",
-      "year": 2011,
-      "how": "The computer normally buzzed only when sure enough of its answer."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Selective Classification for Deep Neural Networks",

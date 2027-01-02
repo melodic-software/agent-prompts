@@ -13,20 +13,7 @@
     "learn search order from duels",
     "wine tasting, only two glasses at a time, until the whole shelf is in order"
   ],
-  "examples": [
-    {
-      "work": "Learning to Rank using Gradient Descent",
-      "kind": "paper",
-      "year": 2005,
-      "how": "Introduced RankNet, which learns from pairs of search results."
-    },
-    {
-      "work": "Optimizing Search Engines using Clickthrough Data",
-      "kind": "paper",
-      "year": 2002,
-      "how": "Learned from clicks which result users preferred to another."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Learning to Rank",

@@ -13,20 +13,7 @@
     "japanese text running downward",
     "the words fall down the page like rain, is that how grandma in taiwan reads"
   ],
-  "examples": [
-    {
-      "work": "One Piece",
-      "kind": "comic",
-      "year": 1997,
-      "how": "The Japanese edition sets its speech balloons in top-to-bottom lines."
-    },
-    {
-      "work": "Akira",
-      "kind": "comic",
-      "year": 1982,
-      "how": "The original Japanese dialogue runs down the balloons."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Writing Modes Level 4",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Horizontal and vertical writing in East Asian scripts",
+      "title": "Vertical writing",
       "url": "https://en.wikipedia.org/wiki/Vertical_writing",
       "kind": "reference",
       "checked": "2027-01-01"

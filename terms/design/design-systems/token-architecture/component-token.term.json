@@ -13,20 +13,7 @@
     "css variable only for button background",
     "like one light switch just for the kitchen, but for the color of our menus"
   ],
-  "examples": [
-    {
-      "work": "Adobe Spectrum",
-      "kind": "website",
-      "year": null,
-      "how": "Its token documentation separates global, alias and component-specific tokens."
-    },
-    {
-      "work": "Material Design",
-      "kind": "website",
-      "year": null,
-      "how": "Each component has its own tokens that point to system tokens."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Design tokens - Adobe Spectrum",

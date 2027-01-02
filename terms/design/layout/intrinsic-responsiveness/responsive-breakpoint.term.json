@@ -13,14 +13,7 @@
     "screen width where columns change",
     "tipping point in pixels when a site goes from big look to small look"
   ],
-  "examples": [
-    {
-      "work": "Bootstrap",
-      "kind": "software",
-      "year": null,
-      "how": "Its grid changes the column layout at a set of named widths."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Use window size classes",

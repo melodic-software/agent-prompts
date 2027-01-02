@@ -13,14 +13,7 @@
     "publish subscribe row changes, postgres",
     "telling my colleague anna's number is now 5512 so he corrects his list, no photocopying mine"
   ],
-  "examples": [
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Built in, with publications on one side and subscriptions on the other."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Logical replication, PostgreSQL documentation",
@@ -29,10 +22,28 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "dev.to",
-      "url": "https://dev.to/rafacalderon/from-wal-to-wasm-high-performance-local-first-sync-with-postgres-sqlite-50h0",
-      "kind": "community",
-      "checked": "2027-01-01"
+      "title": "logical replication",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/logical-replication.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Logical replication",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/migration-databases-postgresql-ec2/logical-replication-considerations.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "concepts logical",
+      "url": "https://learn.microsoft.com/azure/postgresql/flexible-server/concepts-logical",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Set up logical replication and decoding",
+      "url": "https://docs.cloud.google.com/sql/docs/postgres/replication/configure-logical-replication",
+      "kind": "official",
+      "checked": "2027-01-02"
     }
   ]
 }

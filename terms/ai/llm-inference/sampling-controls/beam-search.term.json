@@ -13,26 +13,7 @@
     "keep top few partial sequences",
     "hikers try five trails at once, and at every fork the worst ones turn back"
   ],
-  "examples": [
-    {
-      "work": "Sequence to Sequence Learning with Neural Networks",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Uses it to produce translations with a neural network"
-    },
-    {
-      "work": "Hugging Face Transformers",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a setting for text generation"
-    },
-    {
-      "work": "Whisper",
-      "kind": "software",
-      "year": null,
-      "how": "Can use it to choose the transcript of speech"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Hugging Face: Generation strategies",
@@ -47,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Beam search",
+      "title": "Beam search",
       "url": "https://en.wikipedia.org/wiki/Beam_search",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "round position to full pixels",
     "on grid paper my lines must fall exactly on the squares, not in between, same on a monitor"
   ],
-  "examples": [
-    {
-      "work": "Figma",
-      "kind": "software",
-      "year": null,
-      "how": "Objects can be made to land on whole pixels when moved."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its pixel-art camera can align images with the pixel grid."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "2D Pixel Perfect (Unity manual)",

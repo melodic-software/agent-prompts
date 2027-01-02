@@ -13,20 +13,7 @@
     "abrupt close flag discards data",
     "boss slams the phone mid sentence, the machine version"
   ],
-  "examples": [
-    {
-      "work": "RFC 793",
-      "kind": "standard",
-      "year": 1981,
-      "how": "Defines when a reset must be sent."
-    },
-    {
-      "work": "Wireshark",
-      "kind": "software",
-      "year": null,
-      "how": "Marks segments that carry the RST flag."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9293: Transmission Control Protocol",

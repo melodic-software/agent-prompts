@@ -13,20 +13,7 @@
     "ai keeps plain facts, no events",
     "quiz champion bot knows the capital of peru but not where it learned it"
   ],
-  "examples": [
-    {
-      "work": "Cognitive Architectures for Language Agents",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Divides the long-term memory of language agents into episodic, semantic and procedural."
-    },
-    {
-      "work": "LangGraph",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation sorts agent memory into semantic, episodic and procedural."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cognitive Architectures for Language Agents",

@@ -13,26 +13,7 @@
     "block shift direction and distance",
     "a treasure map note for each tile, three steps left, two up"
   ],
-  "examples": [
-    {
-      "work": "Evident Utensil",
-      "kind": "music",
-      "year": 2009,
-      "how": "The music video melts one shot into the next with datamoshing."
-    },
-    {
-      "work": "Welcome to Heartbreak",
-      "kind": "music",
-      "year": 2009,
-      "how": "The music video smears shots into each other by misusing stored movement."
-    },
-    {
-      "work": "FFmpeg",
-      "kind": "software",
-      "year": null,
-      "how": "Can draw these arrows over a decoded video."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",
@@ -47,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Motion vector (Wikipedia)",
+      "title": "Motion vector",
       "url": "https://en.wikipedia.org/wiki/Motion_vector",
       "kind": "reference",
       "checked": "2027-01-01"

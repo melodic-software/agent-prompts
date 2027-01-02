@@ -13,20 +13,7 @@
     "postpone counter updates for stack variables",
     "librarian: i only record long loans and look around the reading room once in a while"
   ],
-  "examples": [
-    {
-      "work": "The Garbage Collection Handbook",
-      "kind": "book",
-      "year": 2011,
-      "how": "Explains the method in its chapter on reference counting."
-    },
-    {
-      "work": "An Efficient, Incremental, Automatic Garbage Collector",
-      "kind": "paper",
-      "year": 1976,
-      "how": "Deutsch and Bobrow introduce the idea of leaving out stack references."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PEP 703 - Making the Global Interpreter Lock Optional in CPython",

@@ -13,24 +13,11 @@
     "allocating threads must help collector",
     "whoever dirties many plates at the party has to wash some before getting another"
   ],
-  "examples": [
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Goroutines that allocate during a collection are charged with marking work."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Go runtime source: mgcpacer.go",
       "url": "https://go.dev/src/runtime/mgcpacer.go",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "GC Pacer Redesign (Go design document)",
-      "url": "https://go.googlesource.com/proposal/+/master/design/44167-gc-pacer-redesign.md",
       "kind": "official",
       "checked": "2027-01-01"
     }

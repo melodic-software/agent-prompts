@@ -13,20 +13,7 @@
     "real versus generated clips, motion included",
     "dance judge who grades a whole troupe by how natural it looks and moves"
   ],
-  "examples": [
-    {
-      "work": "Video Diffusion Models",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Reports it among the scores for generated clips."
-    },
-    {
-      "work": "Towards Accurate Generative Models of Video: A New Metric & Challenges",
-      "kind": "paper",
-      "year": 2018,
-      "how": "Introduced the score."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "What is Image-to-Video?",

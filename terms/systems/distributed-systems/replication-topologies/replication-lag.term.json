@@ -13,26 +13,7 @@
     "copy trails main database by seconds",
     "my neighbors cheer before the goal shows on my tv, but with databases"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains the odd effects that users see when copies fall behind."
-    },
-    {
-      "work": "Amazon RDS",
-      "kind": "software",
-      "year": null,
-      "how": "Reports how far a read replica is behind its source."
-    },
-    {
-      "work": "MongoDB",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation tells operators how to check secondaries that fall behind."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "MongoDB manual: Troubleshoot Replica Sets",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Replication (computing) (Wikipedia)",
+      "title": "Replication (computing)",
       "url": "https://en.wikipedia.org/wiki/Replication_(computing)",
       "kind": "reference",
       "checked": "2027-01-01"

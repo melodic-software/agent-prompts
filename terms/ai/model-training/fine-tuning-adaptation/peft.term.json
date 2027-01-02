@@ -13,26 +13,7 @@
     "fine-tune few weights rest frozen",
     "change just the buttons and collar of a finished suit, not the whole suit"
   ],
-  "examples": [
-    {
-      "work": "LoRA: Low-Rank Adaptation of Large Language Models",
-      "kind": "paper",
-      "year": 2021,
-      "how": "Adapts large models through small low-rank weight updates."
-    },
-    {
-      "work": "Parameter-Efficient Transfer Learning for NLP",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Inserts small trainable modules into a frozen language model."
-    },
-    {
-      "work": "Hugging Face PEFT",
-      "kind": "software",
-      "year": null,
-      "how": "Library that collects many methods of this family."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PEFT documentation",

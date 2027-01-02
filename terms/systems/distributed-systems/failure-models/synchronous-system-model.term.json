@@ -13,20 +13,7 @@
     "known upper bound on message delay",
     "if trains were never late, a missing train would have to be broken down"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Lists it among the timing assumptions and calls it unrealistic for most systems."
-    },
-    {
-      "work": "Consensus in the Presence of Partial Synchrony",
-      "kind": "paper",
-      "year": 1988,
-      "how": "Places its own models between this one and the asynchronous one."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",

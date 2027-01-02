@@ -1,0 +1,31 @@
+{
+  "term": "Popover arrow",
+  "aka": ["Beak", "Caret", "Nub"],
+  "meaning": "The little triangle on the edge of a floating box that points at the button or word the box belongs to.",
+  "definition": "Small triangle on a popover's edge pointing to its anchor element.",
+  "phrases": [
+    "small triangle on the edge of a bubble that points at the button",
+    "make clear which icon a floating box belongs to",
+    "the pointed bit on the little boxes in Mac calendar",
+    "the little tip of my bubble points beside the icon instead of at its middle",
+    "like the tail on a speech balloon in asterix that shows who is talking",
+    "the floating box has a tiny spike on its top side",
+    "bubble tip triangle pointing at icon",
+    "a box with a nose, and the nose shows whose box it is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Popover (Carbon Design System)",
+      "url": "https://carbondesignsystem.com/components/popover/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mobbin.com",
+      "url": "https://mobbin.com/glossary/popover",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,14 +13,7 @@
     "someone always finishes, maybe not me",
     "a buffet without a queue, somebody always gets food but i may go hungry"
   ],
-  "examples": [
-    {
-      "work": "The Art of Multiprocessor Programming",
-      "kind": "book",
-      "year": 2008,
-      "how": "Defines the guarantee and compares it with stronger and weaker ones."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Boost.Lockfree documentation",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Non-blocking algorithm (Wikipedia)",
+      "title": "Non-blocking algorithm",
       "url": "https://en.wikipedia.org/wiki/Non-blocking_algorithm",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,26 +13,7 @@
     "teach fast student image model",
     "boil a long lecture down to a cheat sheet that gives the same answers"
   ],
-  "examples": [
-    {
-      "work": "Latent Consistency Models",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Trains students that need only a few steps."
-    },
-    {
-      "work": "Progressive Distillation for Fast Sampling of Diffusion Models",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Halves the number of steps again and again."
-    },
-    {
-      "work": "SDXL Turbo",
-      "kind": "software",
-      "year": null,
-      "how": "A fast version of SDXL that can make a picture in one step."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Adversarial Diffusion Distillation",

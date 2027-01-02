@@ -13,14 +13,7 @@
     "number inside equals arrivals times stay",
     "how many hospital beds if 10 patients come daily and each stays 4 days"
   ],
-  "examples": [
-    {
-      "work": "A Proof for the Queuing Formula: L = λW",
-      "kind": "paper",
-      "year": 1961,
-      "how": "John Little proves the rule in general form."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Scaling Memcache at Facebook - USENIX NSDI 2013",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Little's law - Wikipedia",
+      "title": "Little's law",
       "url": "https://en.wikipedia.org/wiki/Little's_law",
       "kind": "reference",
       "checked": "2027-01-01"

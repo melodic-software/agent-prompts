@@ -13,20 +13,7 @@
     "many models, different row samples, vote",
     "ask a hundred doctors who each saw different patients and take the majority"
   ],
-  "examples": [
-    {
-      "work": "An Introduction to Statistical Learning",
-      "kind": "book",
-      "year": 2013,
-      "how": "Introduces it as a way to lower the variance of trees."
-    },
-    {
-      "work": "Bagging Predictors",
-      "kind": "paper",
-      "year": 1996,
-      "how": "Leo Breiman presents the method and its name."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Ensembles: gradient boosting, random forests, bagging, voting, stacking",

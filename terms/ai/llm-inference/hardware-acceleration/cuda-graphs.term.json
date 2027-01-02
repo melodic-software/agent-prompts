@@ -13,26 +13,7 @@
     "nvidia prerecorded gpu work single launch",
     "instead of shouting each order, the cook gets the whole list once and repeats it on a nod"
   ],
-  "examples": [
-    {
-      "work": "PyTorch",
-      "kind": "software",
-      "year": null,
-      "how": "Lets programs record GPU work and replay it"
-    },
-    {
-      "work": "TensorRT-LLM",
-      "kind": "software",
-      "year": null,
-      "how": "Can replay recorded GPU work in the generation loop"
-    },
-    {
-      "work": "vLLM",
-      "kind": "software",
-      "year": null,
-      "how": "Records model runs for common batch sizes at start"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PyTorch: Accelerating PyTorch with CUDA Graphs",

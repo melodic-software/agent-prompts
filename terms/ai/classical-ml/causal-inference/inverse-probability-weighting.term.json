@@ -13,20 +13,7 @@
     "reweight unlikely treated people",
     "few shy kids got the new book, so their marks must speak for all shy kids"
   ],
-  "examples": [
-    {
-      "work": "Causal Inference: What If",
-      "kind": "book",
-      "year": 2020,
-      "how": "Hernán and Robins explain it with worked medical examples."
-    },
-    {
-      "work": "A Generalization of Sampling Without Replacement from a Finite Universe",
-      "kind": "paper",
-      "year": 1952,
-      "how": "Horvitz and Thompson weight sampled units by their chance of selection."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "scikit-learn.org",

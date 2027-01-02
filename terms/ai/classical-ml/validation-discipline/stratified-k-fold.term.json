@@ -13,20 +13,7 @@
     "equal class mix, rotating test parts",
     "pe teacher forms five teams with equally many girls, and each team referees once"
   ],
-  "examples": [
-    {
-      "work": "A Study of Cross-Validation and Bootstrap for Accuracy Estimation and Model Selection",
-      "kind": "paper",
-      "year": 1995,
-      "how": "Ron Kohavi recommends ten stratified folds for choosing a model."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it by default when cross-validating classifiers with a number of folds."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cross-validation, scikit-learn",

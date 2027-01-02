@@ -19,12 +19,6 @@
       "kind": "standard",
       "year": 2017,
       "how": "Defines version 2 of the algorithm."
-    },
-    {
-      "work": "curl",
-      "kind": "software",
-      "year": null,
-      "how": "Races IPv6 and IPv4 when a host has both."
     }
   ],
   "sources": [

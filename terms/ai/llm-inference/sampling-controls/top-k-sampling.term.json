@@ -13,26 +13,7 @@
     "fixed number of word candidates",
     "casting show: only the ten best get into the final, no matter how close number eleven was"
   ],
-  "examples": [
-    {
-      "work": "Language Models are Unsupervised Multitask Learners",
-      "kind": "paper",
-      "year": 2019,
-      "how": "The GPT-2 paper generated its sample texts with it."
-    },
-    {
-      "work": "Hierarchical Neural Story Generation",
-      "kind": "paper",
-      "year": 2018,
-      "how": "Uses it to write more varied stories."
-    },
-    {
-      "work": "Ollama",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a parameter for local models."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "How to generate text, Hugging Face",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Top-p sampling, Wikipedia",
+      "title": "Top-p sampling",
       "url": "https://en.wikipedia.org/wiki/Top-p_sampling",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,31 @@
+{
+  "term": "Judge prompt",
+  "aka": ["grader prompt"],
+  "meaning": "The written instructions given to an AI whose job is to mark the work of another AI: what to look at, what counts as a pass, and how to reply.",
+  "definition": "Prompt configuring an LLM judge: criteria, output under review and verdict format.",
+  "phrases": [
+    "what do I write so one AI can score the answers of another",
+    "the AI marker is too generous, how should I word its instructions",
+    "template text that tells a chatbot to rate an answer from 1 to 5",
+    "i want one model to mark another, what exactly do i tell it",
+    "the 'please act as an impartial judge' text from the chatbot arena paper",
+    "i paste question and answer into a template that ends with 'reply only pass or fail'",
+    "wording for ai that marks answers",
+    "marking guidelines like the exam board sends teachers, but the teacher is a robot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Evaluation concepts (LangSmith documentation)",
+      "url": "https://docs.langchain.com/langsmith/evaluation-concepts",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developers.redhat.com",
+      "url": "https://developers.redhat.com/articles/2026/10/02/benchmarking-ai-decision-models-against-traditional-guardrails",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

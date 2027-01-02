@@ -13,20 +13,7 @@
     "write barrier flags dirty heap region",
     "like putting a sticky note on a shelf i touched, so the cleaner looks there"
   ],
-  "examples": [
-    {
-      "work": ".NET",
-      "kind": "software",
-      "year": null,
-      "how": "Its garbage collector tracks old-to-young references with cards."
-    },
-    {
-      "work": "OpenJDK",
-      "kind": "software",
-      "year": null,
-      "how": "Several of its garbage collectors flag changed cards on reference writes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "A Unified Theory of Garbage Collection",

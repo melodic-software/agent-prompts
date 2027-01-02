@@ -13,20 +13,7 @@
     "number your mutexes, lowest first",
     "all guests must pick up the lower numbered chopstick first, then nobody starves"
   ],
-  "examples": [
-    {
-      "work": "Java Concurrency in Practice",
-      "kind": "book",
-      "year": 2006,
-      "how": "Explains deadlocks from inconsistent lock order and how a fixed order prevents them."
-    },
-    {
-      "work": "Linux kernel",
-      "kind": "software",
-      "year": null,
-      "how": "A built-in checker warns when code takes locks in conflicting orders."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Process Addresses (Linux kernel documentation)",

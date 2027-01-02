@@ -13,20 +13,7 @@
     "scorer trained on human comparisons",
     "robot juror in a talent show who knows what the audience claps for"
   ],
-  "examples": [
-    {
-      "work": "Learning to summarize from human feedback",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Learns from human comparisons which summaries are better."
-    },
-    {
-      "work": "Deep reinforcement learning from human preferences",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Learns a reward from people's choices between short clips."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Scaling Laws for Reward Model Overoptimization",

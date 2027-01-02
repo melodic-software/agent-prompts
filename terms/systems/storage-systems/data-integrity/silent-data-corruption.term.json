@@ -13,20 +13,7 @@
     "wrong data without any warning",
     "accountant: figures changed by themselves in the computer and nobody got a message"
   ],
-  "examples": [
-    {
-      "work": "Silent Data Corruptions at Scale",
-      "kind": "paper",
-      "year": 2021,
-      "how": "Describes faulty processors giving wrong results across a large server fleet."
-    },
-    {
-      "work": "An Analysis of Data Corruption in the Storage Stack",
-      "kind": "paper",
-      "year": 2008,
-      "how": "Studies checksum mismatches on a large number of production disks."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Silent Data Corruptions at Scale",

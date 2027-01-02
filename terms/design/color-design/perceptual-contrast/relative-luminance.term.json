@@ -13,14 +13,7 @@
     "zero to one color lightness, contrast",
     "how white is this pink on a scale where snow is one and coal is zero"
   ],
-  "examples": [
-    {
-      "work": "Web Content Accessibility Guidelines 2.0",
-      "kind": "standard",
-      "year": 2008,
-      "how": "Its contrast ratio is calculated from this value for text and background."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Understanding Success Criterion 1.4.3: Contrast (Minimum) - W3C",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Relative luminance (Wikipedia)",
+      "title": "Relative luminance",
       "url": "https://en.wikipedia.org/wiki/Relative_luminance",
       "kind": "reference",
       "checked": "2027-01-01"

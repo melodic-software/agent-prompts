@@ -13,20 +13,7 @@
     "one-step image training with critic network",
     "apprentice paints with quick strokes while an inspector throws out every fake-looking canvas"
   ],
-  "examples": [
-    {
-      "work": "Adversarial Diffusion Distillation",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Introduces the method and tests one-step to four-step generation."
-    },
-    {
-      "work": "SDXL Turbo",
-      "kind": "software",
-      "year": null,
-      "how": "Image model trained this way to generate in very few steps."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Adversarial Diffusion Distillation",

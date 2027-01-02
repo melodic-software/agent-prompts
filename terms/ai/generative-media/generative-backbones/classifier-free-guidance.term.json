@@ -13,20 +13,7 @@
     "how strictly ai follows my words",
     "like a dog leash for the painter: short leash, he does exactly what i say"
   ],
-  "examples": [
-    {
-      "work": "Classifier-Free Diffusion Guidance",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Introduces guidance without a separate classifier."
-    },
-    {
-      "work": "Stable Diffusion web UI",
-      "kind": "software",
-      "year": null,
-      "how": "Shows a slider for the strength of this method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Classifier-Free Diffusion Guidance",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Diffusion model - Wikipedia",
+      "title": "Diffusion model",
       "url": "https://en.wikipedia.org/wiki/Diffusion_model",
       "kind": "reference",
       "checked": "2027-01-01"

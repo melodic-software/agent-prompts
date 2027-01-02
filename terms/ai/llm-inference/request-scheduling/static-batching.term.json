@@ -13,14 +13,7 @@
     "fixed group, wait for slowest",
     "tour bus: nobody boards on the way, and it drives home only when the last tourist is back"
   ],
-  "examples": [
-    {
-      "work": "Orca: A Distributed Serving System for Transformer-Based Generative Models",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Shows its waste and replaces it with scheduling at every iteration."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Continuous batching for LLM inference, Anyscale",

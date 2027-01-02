@@ -13,14 +13,7 @@
     "average gap, certainty versus correctness",
     "my husband is a hundred percent sure and right half the time, give me a number"
   ],
-  "examples": [
-    {
-      "work": "On Calibration of Modern Neural Networks",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Uses it to show that modern networks are often overconfident."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Calibration Error",

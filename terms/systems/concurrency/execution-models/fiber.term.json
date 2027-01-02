@@ -1,0 +1,31 @@
+{
+  "term": "Fiber",
+  "aka": [],
+  "meaning": "I want very light strands of work, each keeping its own trail of unfinished steps, that my program switches, pausing only when they choose.",
+  "definition": "Cooperatively scheduled, user-space thread of execution with its own stack, running on an operating-system thread.",
+  "phrases": [
+    "pause a job deep inside nested function calls and continue it later",
+    "thousands of light jobs on a few threads, switched by my own code",
+    "how Naughty Dog ran its engine jobs on all PlayStation 4 cores",
+    "i want to freeze a job with all its open function calls and resume it myself",
+    "windows has threads inside threads that i must switch by hand, what are they",
+    "i call yield inside three nested functions and later it goes on right there",
+    "own stack manual switching lightweight job",
+    "like cooks sharing one stove who step aside only when they decide to"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fiber (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Fiber_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gameprogrammingpatterns.com",
+      "url": "https://gameprogrammingpatterns.com/update-method.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Can stop the regular timer interruption on idle processors."
-    },
-    {
-      "work": "macOS",
-      "kind": "software",
-      "year": null,
-      "how": "Its kernel sets timers on demand rather than at a fixed rate."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Tickless kernel (Wikipedia)",
+      "title": "Tickless kernel",
       "url": "https://en.wikipedia.org/wiki/Tickless_kernel",
       "kind": "reference",
       "checked": "2027-01-01"

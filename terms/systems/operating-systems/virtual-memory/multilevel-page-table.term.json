@@ -13,14 +13,7 @@
     "tree of address lists saves ram",
     "phone book in booklets by country, city and street, but for memory addresses"
   ],
-  "examples": [
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "The kernel describes its address translation as a tree with named levels."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Page Tables - The Linux Kernel documentation",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Page table - Wikipedia",
+      "title": "Multilevel page table",
       "url": "https://en.wikipedia.org/wiki/Multilevel_page_table",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "line for comparing with average",
     "pencil marks on the door frame, plus one line for how tall dad is"
   ],
-  "examples": [
-    {
-      "work": "ggplot2",
-      "kind": "software",
-      "year": null,
-      "how": "Has functions for horizontal, vertical and diagonal lines of this kind."
-    },
-    {
-      "work": "Tableau",
-      "kind": "software",
-      "year": null,
-      "how": "Lets authors add lines for averages, constants and other comparison values."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Reference lines: horizontal, vertical, and diagonal, ggplot2",

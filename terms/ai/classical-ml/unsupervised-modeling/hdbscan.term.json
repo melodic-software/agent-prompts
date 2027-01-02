@@ -13,26 +13,7 @@
     "groups of varying tightness, no distance",
     "astronomer: tight star heaps beside loose ones, and single stars that belong nowhere"
   ],
-  "examples": [
-    {
-      "work": "Density-Based Clustering Based on Hierarchical Density Estimates",
-      "kind": "paper",
-      "year": 2013,
-      "how": "Campello, Moulavi and Sander introduce the method."
-    },
-    {
-      "work": "BERTopic",
-      "kind": "software",
-      "year": null,
-      "how": "The library uses it by default to group similar documents into topics."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "The library includes it among its clustering methods."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Clustering performance evaluation, scikit-learn",

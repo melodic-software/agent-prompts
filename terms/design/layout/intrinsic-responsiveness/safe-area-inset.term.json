@@ -13,14 +13,7 @@
     "notch distance top bottom left right",
     "how far must my words back away from each edge of a phone with a hole"
   ],
-  "examples": [
-    {
-      "work": "iPhone",
-      "kind": "device",
-      "year": null,
-      "how": "The distances keep web and app controls clear of the camera area."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Environment Variables Module Level 1",

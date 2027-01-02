@@ -1,0 +1,43 @@
+{
+  "term": "Attention mechanism",
+  "aka": ["attention"],
+  "meaning": "The part of a language model that lets each word look back at the other words and focus on those that matter most.",
+  "definition": "Neural network operation that weights inputs by their relevance to each output.",
+  "phrases": [
+    "how does the model know which word \"it\" refers to",
+    "network should focus on the important parts of a long sentence",
+    "colored lines linking related words in a translation diagram",
+    "my translator forgets which part of a long sentence each new word comes from",
+    "that google paper saying all you need is this one thing",
+    "a heat map lights up showing which words each word is looking at",
+    "words weigh other words by relevance",
+    "like a highlighter that marks the bits of a page that matter for my question"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2408.07057",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Annotated Diffusion Model",
+      "url": "https://huggingface.co/blog/annotated-diffusion",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mastering LLM Techniques: Inference Optimization | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

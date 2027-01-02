@@ -1,0 +1,31 @@
+{
+  "term": "Kernel method",
+  "aka": [],
+  "meaning": "A family of learning programs that only look at how alike each pair of examples is, and so can find curved boundaries.",
+  "definition": "Machine learning algorithm that uses data only through a kernel function measuring similarity between pairs of examples.",
+  "phrases": [
+    "learning algorithms that work only with similarity between pairs of examples",
+    "separate two groups of points that no straight line can split",
+    "family of algorithms that support vector machines belong to",
+    "my data is curved and i want a linear learner to handle it anyway",
+    "the rbf trick used in svm tutorials",
+    "points in a ring get split after mapping them into more dimensions",
+    "similarity function between example pairs",
+    "the popcorn word, where the computer only compares how alike things are"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "8.3. Preprocessing data — scikit-learn 1.10.0 documentation",
+      "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

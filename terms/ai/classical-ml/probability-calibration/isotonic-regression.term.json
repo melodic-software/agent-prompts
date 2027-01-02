@@ -13,20 +13,7 @@
     "best fitting line, never falls",
     "a child never shrinks but may stay the same height, draw the best such line"
   ],
-  "examples": [
-    {
-      "work": "Transforming Classifier Scores into Accurate Multiclass Probability Estimates",
-      "kind": "paper",
-      "year": 2002,
-      "how": "Zadrozny and Elkan use it to correct classifier scores."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "The library offers it for fitting curves and for calibration."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Isotonic regression",

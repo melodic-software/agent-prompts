@@ -13,26 +13,7 @@
     "words as points similar meaning close",
     "a shelf where happy stands beside glad, but made of numbers"
   ],
-  "examples": [
-    {
-      "work": "Contexto",
-      "kind": "game",
-      "year": 2022,
-      "how": "Ranks each guess by how close it is to the secret word."
-    },
-    {
-      "work": "Semantle",
-      "kind": "game",
-      "year": 2022,
-      "how": "Scores each guess by its similarity in meaning."
-    },
-    {
-      "work": "Efficient Estimation of Word Representations in Vector Space",
-      "kind": "paper",
-      "year": 2013,
-      "how": "Introduces word2vec."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Glossary - Hugging Face Transformers",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Word embedding, Wikipedia",
+      "title": "Word embedding",
       "url": "https://en.wikipedia.org/wiki/Word_embedding",
       "kind": "reference",
       "checked": "2027-01-01"

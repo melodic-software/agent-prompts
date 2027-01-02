@@ -13,14 +13,7 @@
     "underline gaps around letter tails",
     "fence under a word that leaves holes where the roots come through"
   ],
-  "examples": [
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Underlined links usually leave gaps around letter tails."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Text Decoration Module Level 4",

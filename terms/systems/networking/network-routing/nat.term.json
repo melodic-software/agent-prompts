@@ -13,20 +13,7 @@
     "router rewrites private into public address",
     "office switchboard: outside everyone sees one phone number, inside each desk has its own"
   ],
-  "examples": [
-    {
-      "work": "Call of Duty: Modern Warfare 2",
-      "kind": "game",
-      "year": 2009,
-      "how": "Shows players whether their type is open, moderate or strict."
-    },
-    {
-      "work": "PlayStation",
-      "kind": "device",
-      "year": null,
-      "how": "The connection test reports a type from 1 to 3."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 3022: Traditional IP Network Address Translator",

@@ -13,14 +13,7 @@
     "each word depends on previous word",
     "like knitting, you can't do the next stitch before this one, but with computer text"
   ],
-  "examples": [
-    {
-      "work": "ChatGPT",
-      "kind": "website",
-      "year": null,
-      "how": "Answers appear piece by piece while the model is still generating"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Optimization and tuning, vLLM",

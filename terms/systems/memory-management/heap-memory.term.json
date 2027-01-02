@@ -1,0 +1,37 @@
+{
+  "term": "Heap (memory)",
+  "aka": ["heap", "free store"],
+  "meaning": "The part of a program's working space where it can ask for room of any size and keep it as long as needed.",
+  "definition": "Memory region for dynamic allocation, freed manually or by garbage collection.",
+  "phrases": [
+    "where do objects live that outlast the function that made them",
+    "space my program requests while running and must give back",
+    "program keeps asking for more room until the computer runs out",
+    "my program slowly eats all the ram after running for days",
+    "where java objects created with new end up",
+    "i call malloc and must remember to call free later",
+    "memory for on demand allocation",
+    "the big messy toy box where the program grabs space, not the neat pile"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Optimizing Web Text Layout: Reducing Memory Allocations and Main Thread Blocking for Efficient Rendering - DEV Community",
+      "url": "https://dev.to/pavkode/optimizing-web-text-layout-reducing-memory-allocations-and-main-thread-blocking-for-efficient-519b",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Quantum 3 | DSL — Defining Components & State in .qtn Files",
+      "url": "https://doc.photonengine.com/quantum/v3/manual/quantum-ecs/dsl",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JEP 454: Foreign Function & Memory API",
+      "url": "https://openjdk.org/jeps/454",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

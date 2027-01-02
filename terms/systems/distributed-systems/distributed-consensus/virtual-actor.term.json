@@ -13,26 +13,7 @@
     "addressable object, activated on demand",
     "a genie who is there when you say his name and gone when nobody calls"
   ],
-  "examples": [
-    {
-      "work": "Orleans: Distributed Virtual Actors for Programmability and Scalability",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Introduces the concept and its use in Halo services."
-    },
-    {
-      "work": "Dapr",
-      "kind": "software",
-      "year": null,
-      "how": "Offers such objects as a building block for applications."
-    },
-    {
-      "work": "Microsoft Orleans",
-      "kind": "software",
-      "year": null,
-      "how": "Framework built on the concept; it calls the objects grains."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Microsoft Learn: Microsoft Orleans overview",

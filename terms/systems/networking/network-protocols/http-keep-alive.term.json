@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "RFC 2068",
-      "kind": "standard",
-      "year": 1997,
-      "how": "Made persistent connections the default in HTTP/1.1."
-    },
-    {
       "work": "NGINX",
       "kind": "software",
       "year": null,

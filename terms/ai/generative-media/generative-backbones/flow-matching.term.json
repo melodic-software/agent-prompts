@@ -13,20 +13,7 @@
     "learn velocity from noise to picture",
     "like teaching water which way to run from every spot to the sea"
   ],
-  "examples": [
-    {
-      "work": "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Stable Diffusion 3 is trained with straight paths of this kind."
-    },
-    {
-      "work": "Flow Matching for Generative Modeling",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Introduced the training method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Diffusers welcomes Stable Diffusion 3",

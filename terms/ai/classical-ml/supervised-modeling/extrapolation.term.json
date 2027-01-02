@@ -13,14 +13,7 @@
     "predict outside the measured range",
     "baby doubled her weight in five months, so at ten she weighs as much as a whale"
   ],
-  "examples": [
-    {
-      "work": "xkcd: Extrapolating",
-      "kind": "comic",
-      "year": 2009,
-      "how": "Jokes about continuing a trend from far too few points."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Preprocessing data, scikit-learn",

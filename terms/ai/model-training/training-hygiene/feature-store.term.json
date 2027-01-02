@@ -13,20 +13,7 @@
     "shared shelf for model inputs",
     "one central kitchen preps the ingredients for all our restaurants, i want that for predictions"
   ],
-  "examples": [
-    {
-      "work": "Amazon SageMaker",
-      "kind": "software",
-      "year": null,
-      "how": "Cloud platform that includes a managed service of this kind."
-    },
-    {
-      "work": "Feast",
-      "kind": "software",
-      "year": null,
-      "how": "Open-source system of this kind for training and live serving."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Feast documentation",

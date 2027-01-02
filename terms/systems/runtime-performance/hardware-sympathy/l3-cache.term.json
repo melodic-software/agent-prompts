@@ -13,14 +13,7 @@
     "largest shared on-chip memory megabytes",
     "shared office fridge before somebody has to walk to the supermarket, but in a chip"
   ],
-  "examples": [
-    {
-      "work": "AMD Ryzen 7 5800X3D",
-      "kind": "device",
-      "year": null,
-      "how": "Stacks an extra cache chip on the processor, mainly to speed up games."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "docs.nvidia.com",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Cache hierarchy - Wikipedia",
+      "title": "Cache hierarchy",
       "url": "https://en.wikipedia.org/wiki/Cache_hierarchy",
       "kind": "reference",
       "checked": "2027-01-01"

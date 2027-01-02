@@ -13,32 +13,7 @@
     "grid colored by amount",
     "coach wants glowing spots on the field where my player stood most"
   ],
-  "examples": [
-    {
-      "work": "Oxygen Not Included",
-      "kind": "game",
-      "year": 2017,
-      "how": "An overlay colors the colony by temperature."
-    },
-    {
-      "work": "Cities: Skylines",
-      "kind": "game",
-      "year": 2015,
-      "how": "Info views color the city by pollution, land value or traffic."
-    },
-    {
-      "work": "SimCity",
-      "kind": "game",
-      "year": 1989,
-      "how": "City maps show pollution, crime or land value as shades."
-    },
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Profiles show each day of the year as a square colored by activity."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Heat map",

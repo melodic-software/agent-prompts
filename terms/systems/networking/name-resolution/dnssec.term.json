@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Signing of the DNS root zone",
-      "kind": "event",
-      "year": 2010,
-      "how": "The top of the name system was signed, giving validators one trust anchor."
-    },
-    {
       "work": "RFC 4033",
       "kind": "standard",
       "year": 2005,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Domain Name System Security Extensions",
+      "title": "DNSSEC",
       "url": "https://en.wikipedia.org/wiki/DNSSEC",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,14 +13,7 @@
     "SSD address lookup table",
     "front desk inside the flash drive that knows which room each guest was moved to"
   ],
-  "examples": [
-    {
-      "work": "SPDK",
-      "kind": "software",
-      "year": null,
-      "how": "Its flash translation layer library keeps a table from logical to physical addresses."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "SPDK: Flash Translation Layer",

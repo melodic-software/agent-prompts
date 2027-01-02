@@ -13,14 +13,7 @@
     "gap between test and action exploited",
     "mum looked, the cookie jar was full, she turned round and it was empty"
   ],
-  "examples": [
-    {
-      "work": "Common Weakness Enumeration",
-      "kind": "website",
-      "year": null,
-      "how": "Lists it as a software weakness with its own entry, number 367."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CWE-367: Time-of-check Time-of-use (TOCTOU) Race Condition",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Time-of-check to time-of-use (Wikipedia)",
+      "title": "TOCTOU",
       "url": "https://en.wikipedia.org/wiki/TOCTOU",
       "kind": "reference",
       "checked": "2027-01-01"

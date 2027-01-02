@@ -13,29 +13,16 @@
     "whole file lock tied to descriptor",
     "like one bathroom key shared by the family, free once everybody is out, but for files"
   ],
-  "examples": [
-    {
-      "work": "FreeBSD",
-      "kind": "software",
-      "year": null,
-      "how": "Offers the call, which comes from the BSD family of systems"
-    },
-    {
-      "work": "util-linux",
-      "kind": "software",
-      "year": null,
-      "how": "Its flock command wraps the call for shell scripts"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "flock(2)",
       "url": "https://man7.org/linux/man-pages/man2/flock.2.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "File locking - Wikipedia",
+      "title": "File locking",
       "url": "https://en.wikipedia.org/wiki/File_locking",
       "kind": "reference",
       "checked": "2027-01-01"

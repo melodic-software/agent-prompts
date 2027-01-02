@@ -13,14 +13,7 @@
     "calculate network mask hosts ranges",
     "cutting one long street into blocks, each with its own first and last house number"
   ],
-  "examples": [
-    {
-      "work": "RFC 950",
-      "kind": "standard",
-      "year": 1985,
-      "how": "Set the standard procedure for dividing Internet networks."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 950: Internet Standard Subnetting Procedure",

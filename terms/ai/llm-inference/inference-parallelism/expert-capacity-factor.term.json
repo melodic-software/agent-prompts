@@ -13,20 +13,7 @@
     "moe overflow token limit multiplier",
     "how many extra chairs in each doctor's waiting room before patients get sent home"
   ],
-  "examples": [
-    {
-      "work": "Switch Transformers",
-      "kind": "paper",
-      "year": 2021,
-      "how": "Explains the limit for each expert and what happens to overflowing tokens."
-    },
-    {
-      "work": "GShard",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Limits how many tokens each expert may receive."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Mixture of Experts Explained - Hugging Face",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Mixture of experts - Wikipedia",
+      "title": "Mixture of experts",
       "url": "https://en.wikipedia.org/wiki/Mixture_of_experts",
       "kind": "reference",
       "checked": "2027-01-01"

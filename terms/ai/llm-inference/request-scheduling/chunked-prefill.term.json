@@ -13,20 +13,7 @@
     "split long prompt reading between replies",
     "cashier scans ten items of the full cart, serves a quick customer, then scans ten more"
   ],
-  "examples": [
-    {
-      "work": "Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Uses it so that long prompts do not stall running answers"
-    },
-    {
-      "work": "vLLM",
-      "kind": "software",
-      "year": null,
-      "how": "Mixes pieces of long prompts with running generation"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Optimization and tuning, vLLM",

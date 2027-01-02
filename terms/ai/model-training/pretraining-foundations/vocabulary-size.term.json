@@ -13,20 +13,7 @@
     "number of tokens model knows",
     "how many different lego bricks does the ai have to build all its sentences"
   ],
-  "examples": [
-    {
-      "work": "Neural Machine Translation of Rare Words with Subword Units",
-      "kind": "paper",
-      "year": 2015,
-      "how": "Handles rare words with a limited list of word parts."
-    },
-    {
-      "work": "GPT-2",
-      "kind": "software",
-      "year": null,
-      "how": "Uses a fixed list of roughly fifty thousand text pieces."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Tokenization algorithms, Hugging Face Transformers",

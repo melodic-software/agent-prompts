@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Training Language Models to Follow Instructions with Human Feedback",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Hired labelers compare and rate the answers of the InstructGPT models."
-    },
-    {
       "work": "Chatbot Arena",
       "kind": "website",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "LLM-as-a-Judge (Wikipedia)",
+      "title": "LLM-as-a-Judge",
       "url": "https://en.wikipedia.org/wiki/LLM-as-a-Judge",
       "kind": "reference",
       "checked": "2027-01-01"

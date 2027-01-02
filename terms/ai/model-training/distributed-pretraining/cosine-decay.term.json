@@ -13,26 +13,7 @@
     "smooth curved learning rate reduction",
     "sinus thing where the steps shrink until the learner is nearly standing still"
   ],
-  "examples": [
-    {
-      "work": "SGDR: Stochastic Gradient Descent with Warm Restarts",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Introduced cosine-shaped lowering of the learning rate, with restarts."
-    },
-    {
-      "work": "Keras",
-      "kind": "software",
-      "year": null,
-      "how": "Includes it as a ready-made learning-rate schedule."
-    },
-    {
-      "work": "PyTorch",
-      "kind": "software",
-      "year": null,
-      "how": "Includes it as a ready-made learning-rate scheduler."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CosineDecay - Keras documentation",

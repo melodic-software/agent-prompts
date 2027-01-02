@@ -1,0 +1,31 @@
+{
+  "term": "GC read barrier",
+  "aka": ["read barrier", "load barrier"],
+  "meaning": "A tiny check each time a program follows a stored link, so it never gets the old address of something cleanup moved.",
+  "definition": "Compiler-inserted code run on reference loads from the heap, fixing them as the collector requires.",
+  "phrases": [
+    "how can objects move while my program is still using them",
+    "small check on every pointer fetch in a low-pause Java collector",
+    "let the cleanup relocate objects without stopping the program",
+    "my collector moves things while threads run, and they must never see the old copy",
+    "java's zgc tests some colored bits every time the program loads a link",
+    "in the machine code i see an extra test after every object field i fetch",
+    "check when loading moved object address",
+    "each time you look up a phone number, someone quickly checks whether it has changed"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "JEP 333: ZGC: A Scalable Low-Latency Garbage Collector",
+      "url": "https://openjdk.org/jeps/333",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "www-old.cs.utah.edu",
+      "url": "https://www-old.cs.utah.edu/plt/publications/ismm04-wf.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

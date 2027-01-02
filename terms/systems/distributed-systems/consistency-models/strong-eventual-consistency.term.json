@@ -13,23 +13,10 @@
     "same updates, any order, same result",
     "two kids stick the same stickers in their albums, and in the end the albums match"
   ],
-  "examples": [
-    {
-      "work": "Conflict-free Replicated Data Types",
-      "kind": "paper",
-      "year": 2011,
-      "how": "Defines the promise and data types that keep it."
-    },
-    {
-      "work": "Automerge",
-      "kind": "software",
-      "year": null,
-      "how": "Library whose documents merge to the same result on every device."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Strong eventual consistency (Wikipedia)",
+      "title": "Strong eventual consistency",
       "url": "https://en.wikipedia.org/wiki/Strong_eventual_consistency",
       "kind": "reference",
       "checked": "2027-01-01"

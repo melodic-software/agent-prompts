@@ -13,20 +13,7 @@
     "text to ids word pieces program",
     "who chops up my sentence before the computer eats it"
   ],
-  "examples": [
-    {
-      "work": "SentencePiece",
-      "kind": "software",
-      "year": null,
-      "how": "Learns a vocabulary from raw text and cuts text with it."
-    },
-    {
-      "work": "tiktoken",
-      "kind": "software",
-      "year": null,
-      "how": "Cuts text into the tokens of OpenAI models."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Hugging Face Tokenizers",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Lexical analysis (Wikipedia)",
+      "title": "Lexical analysis",
       "url": "https://en.wikipedia.org/wiki/Lexical_analysis",
       "kind": "reference",
       "checked": "2027-01-01"

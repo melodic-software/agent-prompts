@@ -13,20 +13,7 @@
     "gradient in rgb or lab",
     "halfway between red and green depends on which numbers you average, says my math pupil"
   ],
-  "examples": [
-    {
-      "work": "CSS Color Module Level 4",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Describes how colors are blended in different color spaces."
-    },
-    {
-      "work": "Tailwind CSS",
-      "kind": "software",
-      "year": null,
-      "how": "Lets developers choose the color space in which a gradient is blended."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",

@@ -13,20 +13,7 @@
     "compiler table pointer slots per call",
     "packing list that says which drawers hold keys and which just hold coins"
   ],
-  "examples": [
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "The compiler emits tables that show which stack slots hold pointers."
-    },
-    {
-      "work": "LLVM",
-      "kind": "software",
-      "year": null,
-      "how": "Can record where values live at chosen points in compiled code."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Garbage Collection Safepoints in LLVM",

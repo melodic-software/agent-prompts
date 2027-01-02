@@ -13,24 +13,11 @@
     "android picture two layers any shape",
     "like cookie dough, one drawing, and each phone brand uses its own cutter"
   ],
-  "examples": [
-    {
-      "work": "Android",
-      "kind": "software",
-      "year": null,
-      "how": "Home-screen icons share the outline that the device's launcher chooses."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Adaptive icons, Android Developers",
       "url": "https://developer.android.com/develop/ui/views/launch/icon_design_adaptive",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Adaptive icon support in PWAs with maskable icons",
-      "url": "https://web.dev/articles/maskable-icon",
       "kind": "official",
       "checked": "2027-01-01"
     }

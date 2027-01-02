@@ -1,0 +1,38 @@
+{
+  "term": "Local replica",
+  "aka": ["Local copy"],
+  "meaning": "The full or partial duplicate of shared information kept on your own device, which the app reads and changes directly and later matches up with the others.",
+  "definition": "Replica of shared data held on the user's device, read and written directly by the app.",
+  "phrases": [
+    "app keeps the shared data on my phone and edits it there",
+    "open and change shared files instantly without waiting for a server",
+    "team calendar opens on a plane with everything in it",
+    "asking the server each time is slow, i want a duplicate right on the phone",
+    "with git i have the entire project on my laptop and compare with the others later",
+    "i turn off wifi and all the team's entries are still there to change",
+    "on-device duplicate of shared database",
+    "every cook scribbles in a photocopy of the recipe book, we compare on sunday"
+  ],
+  "examples": [
+    {
+      "work": "Git",
+      "kind": "software",
+      "year": null,
+      "how": "Every clone holds the project and its history on your computer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "turso.tech",
+      "url": "https://turso.tech/blog/building-local-first-apps-the-complete-guide-to-offline-first-database-sync",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Interleaving anomalies in collaborative text editors",
+      "url": "https://martin.kleppmann.com/papers/interleaving-papoc19.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

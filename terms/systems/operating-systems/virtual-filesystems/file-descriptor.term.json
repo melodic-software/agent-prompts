@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Bash",
-      "kind": "software",
-      "year": null,
-      "how": "Its redirections can name them by number, such as 2 for errors."
-    },
-    {
       "work": "Linux",
       "kind": "software",
       "year": null,
@@ -29,20 +23,20 @@
   ],
   "sources": [
     {
+      "title": "select(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/select.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Static Analyzer Options, GCC manual",
       "url": "https://gcc.gnu.org/onlinedocs/gcc/Static-Analyzer-Options.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "File descriptor, Wikipedia",
+      "title": "File descriptor",
       "url": "https://en.wikipedia.org/wiki/File_descriptor",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "select(2), Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man2/select.2.html",
       "kind": "reference",
       "checked": "2027-01-01"
     }

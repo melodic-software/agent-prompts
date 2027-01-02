@@ -13,20 +13,7 @@
     "find best power for skewed positives",
     "squash the rich people's incomes, and let the computer pick how hard"
   ],
-  "examples": [
-    {
-      "work": "An Analysis of Transformations",
-      "kind": "paper",
-      "year": 1964,
-      "how": "Box and Cox introduce the family of transformations."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Its PowerTransformer offers the method for positive data."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Transformations and adjustments, Forecasting: Principles and Practice",

@@ -1,0 +1,31 @@
+{
+  "term": "Sankey diagram",
+  "aka": ["Sankey chart"],
+  "meaning": "Bands of different widths run from left to right, split and join, and show how much of something goes where, such as energy or money.",
+  "definition": "Flow diagram whose band widths are proportional to the quantity flowing between nodes.",
+  "phrases": [
+    "wide bands that split up and show where the money goes",
+    "show how much energy goes in and where it is lost",
+    "company results picture with streams from income to costs and profit",
+    "where does our household money end up, from salary to rent, food and savings",
+    "reddit job hunt pictures: 200 applications split into rejections, interviews and one offer",
+    "fat ribbons flow across and get thinner when they divide",
+    "ribbons showing flow and amounts",
+    "thick pipe splits into thin pipes, drawn so a plumber sees how much water goes where"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sankey diagram",
+      "url": "https://en.wikipedia.org/wiki/Sankey_diagram",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "datavizproject.com",
+      "url": "https://datavizproject.com/data-type/sankey-diagram/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

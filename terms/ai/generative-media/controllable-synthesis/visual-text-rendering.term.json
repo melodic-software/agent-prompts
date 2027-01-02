@@ -13,20 +13,7 @@
     "no more gibberish on ai signs",
     "the robot paints lovely pictures but never went to school, it can't write"
   ],
-  "examples": [
-    {
-      "work": "Glyph-ByT5: A Customized Text Encoder for Accurate Visual Text Rendering",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Teaches image generators to spell words correctly in designs."
-    },
-    {
-      "work": "Ideogram",
-      "kind": "software",
-      "year": null,
-      "how": "Known for posters and logos with readable lettering."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "huggingface.co",

@@ -13,14 +13,7 @@
     "evenly changing colors for numbers",
     "piano keys sound equally far apart, i want color steps that look equally far apart"
   ],
-  "examples": [
-    {
-      "work": "Matplotlib",
-      "kind": "software",
-      "year": null,
-      "how": "Uses viridis, a scale of this kind, as its default."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Choosing Colormaps in Matplotlib",

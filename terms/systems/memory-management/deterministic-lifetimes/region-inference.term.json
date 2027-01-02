@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Region-Based Memory Management",
-      "kind": "paper",
-      "year": 1997,
-      "how": "Tofte and Talpin describe inferred regions for a functional language."
-    },
-    {
       "work": "ML Kit",
       "kind": "software",
       "year": null,
@@ -29,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Region-based memory management",
+      "title": "Region inference",
       "url": "https://en.wikipedia.org/wiki/Region_inference",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Jailbroken: How Does LLM Safety Training Fail?",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Explains why safety-trained models still give in to such prompts."
-    },
-    {
-      "work": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Finds text suffixes automatically that make chatbots answer harmful requests."
-    },
-    {
       "work": "ChatGPT",
       "kind": "software",
       "year": null,

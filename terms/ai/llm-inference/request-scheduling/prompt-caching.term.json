@@ -13,26 +13,7 @@
     "cheaper repeated system instructions api",
     "copy shop keeps my first fifty pages on file, i pay full price only for the new sheet"
   ],
-  "examples": [
-    {
-      "work": "Claude API",
-      "kind": "software",
-      "year": null,
-      "how": "Charges less for input that is read from the cache."
-    },
-    {
-      "work": "OpenAI API",
-      "kind": "software",
-      "year": null,
-      "how": "Charges less for repeated beginnings of long prompts."
-    },
-    {
-      "work": "vLLM",
-      "kind": "software",
-      "year": null,
-      "how": "Can reuse cached blocks of matching prompt beginnings."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Prompt caching (Claude documentation)",

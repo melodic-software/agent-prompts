@@ -1,0 +1,38 @@
+{
+  "term": "Work stealing",
+  "aka": ["Work-stealing scheduling"],
+  "meaning": "A helper that has run out of its own jobs quietly takes some from a busy colleague's pile, so everyone stays occupied without a boss handing them out.",
+  "definition": "Scheduling method with per-worker task queues, in which idle workers take tasks from other workers' queues.",
+  "phrases": [
+    "idle threads should grab jobs from threads that have too many",
+    "some cores sit idle while one still has a long to-do list",
+    "split a recursive job over all cores without a central queue",
+    "tasks differ in length, threads that finish early should help out the late ones",
+    "go scheduler lets an idle processor grab half the goroutines of another one",
+    "i put a task into thread 5's queue and see it run on thread 2",
+    "idle thread takes tasks from others",
+    "done with my dishes, so i grab plates from my sister's stack without being told"
+  ],
+  "examples": [
+    {
+      "work": "Tokio",
+      "kind": "software",
+      "year": null,
+      "how": "This Rust runtime moves waiting tasks from busy to idle threads."
+    }
+  ],
+  "sources": [
+    {
+      "title": "doc.photonengine.com",
+      "url": "https://doc.photonengine.com/quantum/v3/concepts-and-patterns/change-worker-thread-count",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Work stealing",
+      "url": "https://en.wikipedia.org/wiki/Work_stealing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

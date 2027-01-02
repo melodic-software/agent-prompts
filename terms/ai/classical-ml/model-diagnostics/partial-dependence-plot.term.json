@@ -13,20 +13,7 @@
     "average effect curve of one input",
     "cook turns only the sugar up and down and watches the typical cake score"
   ],
-  "examples": [
-    {
-      "work": "Greedy Function Approximation: A Gradient Boosting Machine",
-      "kind": "paper",
-      "year": 2001,
-      "how": "Friedman introduced the charts to explain boosted trees."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Can draw these charts for trained models."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Partial Dependence and Individual Conditional Expectation plots - scikit-learn",

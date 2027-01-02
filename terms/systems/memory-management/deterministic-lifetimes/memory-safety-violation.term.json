@@ -1,0 +1,50 @@
+{
+  "term": "Memory safety violation",
+  "aka": ["memory safety bug", "memory error"],
+  "meaning": "A program reads or writes a place in memory that it should not touch, because the place lies outside its data or was already given back, causing crashes or break-ins.",
+  "definition": "Invalid memory access, such as out-of-bounds, use-after-free or uninitialized read.",
+  "phrases": [
+    "program reads past the end of its data and sometimes crashes",
+    "want to rule out the bugs that let attackers take over through memory",
+    "news says a browser hole let websites touch memory they should not",
+    "my c code scribbles over other variables and nobody stops it",
+    "heartbleed let strangers read passwords out of a server, what kind of bug was that",
+    "i read element 12 of an array with 10 and get a random number back",
+    "out of bounds or deleted memory bugs",
+    "lawyer: which mistakes does the government want to avoid when it recommends rust over c"
+  ],
+  "examples": [
+    {
+      "work": "CrowdStrike outage",
+      "kind": "event",
+      "year": 2024,
+      "how": "An out-of-bounds read in a security update crashed millions of Windows computers."
+    },
+    {
+      "work": "Heartbleed",
+      "kind": "event",
+      "year": 2014,
+      "how": "A missing length check let attackers read secrets from server memory."
+    },
+    {
+      "work": "Morris worm",
+      "kind": "event",
+      "year": 1988,
+      "how": "Spread partly through a buffer overflow in a network service."
+    }
+  ],
+  "sources": [
+    {
+      "title": "fuzzingbook.org",
+      "url": "https://www.fuzzingbook.org/html/Fuzzer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory safety",
+      "url": "https://en.wikipedia.org/wiki/Memory_safety",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

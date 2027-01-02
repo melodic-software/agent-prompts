@@ -13,20 +13,7 @@
     "instruction and preference tuning combined reference-free",
     "learn to cook and learn what tastes good in the same class"
   ],
-  "examples": [
-    {
-      "work": "ORPO: Monolithic Preference Optimization without Reference Model",
-      "kind": "paper",
-      "year": 2024,
-      "how": "The paper that introduced the method."
-    },
-    {
-      "work": "Hugging Face TRL",
-      "kind": "software",
-      "year": null,
-      "how": "The training library offers a trainer for this method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ORPO Trainer - TRL",

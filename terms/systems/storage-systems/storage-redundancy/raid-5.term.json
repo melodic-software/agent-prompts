@@ -13,20 +13,7 @@
     "three drives, one may fail",
     "three friends share a secret, any two can work out what the missing one knew, with disks"
   ],
-  "examples": [
-    {
-      "work": "A Case for Redundant Arrays of Inexpensive Disks (RAID)",
-      "kind": "paper",
-      "year": 1988,
-      "how": "Describes it as the fifth level, with check data spread over all disks."
-    },
-    {
-      "work": "mdadm",
-      "kind": "software",
-      "year": null,
-      "how": "Linux tool that can create such arrays."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "zpoolconcepts(7), OpenZFS",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Standard RAID levels (Wikipedia)",
+      "title": "RAID 5",
       "url": "https://en.wikipedia.org/wiki/RAID_5",
       "kind": "reference",
       "checked": "2027-01-01"

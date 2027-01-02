@@ -13,20 +13,7 @@
     "knows old examples, fails on fresh",
     "my son memorized the answer sheet and is lost when the teacher changes the numbers"
   ],
-  "examples": [
-    {
-      "work": "Deep Learning",
-      "kind": "book",
-      "year": 2016,
-      "how": "Explains it with the gap between training and test error."
-    },
-    {
-      "work": "The Signal and the Noise",
-      "kind": "book",
-      "year": 2012,
-      "how": "Explains for general readers how forecasters mistake noise for signal."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Overfitting - Wikipedia",
+      "title": "Overfitting",
       "url": "https://en.wikipedia.org/wiki/Overfitting",
       "kind": "reference",
       "checked": "2027-01-01"

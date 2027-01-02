@@ -13,20 +13,7 @@
     "speed change over time motion",
     "bus driver's drawing of how hard to step on gas and brake between stops"
   ],
-  "examples": [
-    {
-      "work": "After Effects",
-      "kind": "software",
-      "year": null,
-      "how": "The graph editor shapes how values change between keyframes"
-    },
-    {
-      "work": "Figma",
-      "kind": "software",
-      "year": null,
-      "how": "Prototype animations offer preset and custom curves"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "MDN: easing-function",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Easing function",
+      "title": "Easing function",
       "url": "https://en.wikipedia.org/wiki/Easing_function",
       "kind": "reference",
       "checked": "2027-01-01"

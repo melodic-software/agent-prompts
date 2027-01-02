@@ -13,26 +13,7 @@
     "consistent view per user login",
     "during my stay, every shift at the hotel desk should remember what i already told them"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Presents several of them as cures for delayed copies."
-    },
-    {
-      "work": "Session Guarantees for Weakly Consistent Replicated Data",
-      "kind": "paper",
-      "year": 1994,
-      "how": "Defines the four promises for the Bayou storage system."
-    },
-    {
-      "work": "Azure Cosmos DB",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a session level that keeps these promises for each client."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Session Guarantees for Weakly Consistent Replicated Data",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Causal consistency (Wikipedia)",
+      "title": "Causal consistency",
       "url": "https://en.wikipedia.org/wiki/Causal_consistency",
       "kind": "reference",
       "checked": "2027-01-01"

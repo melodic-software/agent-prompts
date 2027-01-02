@@ -13,14 +13,7 @@
     "everyone has received it, purge metadata",
     "village gossip that has reached every house, so nobody must keep a note of it"
   ],
-  "examples": [
-    {
-      "work": "Pure Operation-Based Replicated Data Types",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Uses stable operations to shrink the log that each replica keeps."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Pure Operation-Based Replicated Data Types",

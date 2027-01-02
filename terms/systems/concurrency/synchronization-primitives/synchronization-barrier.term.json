@@ -13,26 +13,7 @@
     "threads meet, then go on together",
     "hiking club rule, nobody walks on from the signpost until the last person is there"
   ],
-  "examples": [
-    {
-      "work": "C++20 (ISO/IEC 14882:2020)",
-      "kind": "standard",
-      "year": 2020,
-      "how": "Added a reusable version to the standard library."
-    },
-    {
-      "work": "MPI",
-      "kind": "standard",
-      "year": 1994,
-      "how": "Has an operation that makes all processes of a group wait for each other."
-    },
-    {
-      "work": "Java SE",
-      "kind": "software",
-      "year": null,
-      "how": "Its concurrency library offers a reusable one for a fixed group of threads."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "learn.microsoft.com",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Barrier (computer science) (Wikipedia)",
+      "title": "Barrier (computer science)",
       "url": "https://en.wikipedia.org/wiki/Barrier_(computer_science)",
       "kind": "reference",
       "checked": "2027-01-01"

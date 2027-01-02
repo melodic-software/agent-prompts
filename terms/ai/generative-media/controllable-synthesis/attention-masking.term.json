@@ -13,20 +13,7 @@
     "hide padding tokens future words",
     "blinkers for a horse so it doesn't look where it shouldn't, but for ai input"
   ],
-  "examples": [
-    {
-      "work": "Attention Is All You Need",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Masks later positions in the decoder, so words cannot see the future."
-    },
-    {
-      "work": "Hugging Face Transformers",
-      "kind": "software",
-      "year": null,
-      "how": "Its models accept a mask that marks real tokens and padding."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Glossary - Hugging Face Transformers",

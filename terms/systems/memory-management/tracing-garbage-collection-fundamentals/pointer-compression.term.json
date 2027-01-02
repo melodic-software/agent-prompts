@@ -13,20 +13,7 @@
     "32 bit offsets instead of addresses",
     "everyone lives in the same town, so leave it out and write only the house number"
   ],
-  "examples": [
-    {
-      "work": "OpenJDK HotSpot",
-      "kind": "software",
-      "year": null,
-      "how": "Uses 32-bit object references for heaps up to about 32 gigabytes."
-    },
-    {
-      "work": "V8",
-      "kind": "software",
-      "year": null,
-      "how": "Stores JavaScript references as 32-bit offsets within a 4-gigabyte area."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Pointer compression in V8",

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The UNIX Time-Sharing System",
-      "kind": "paper",
-      "year": 1974,
-      "how": "Ritchie and Thompson describe the i-node behind each file."
-    },
-    {
       "work": "ext4",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Inode (Wikipedia)",
+      "title": "Inode",
       "url": "https://en.wikipedia.org/wiki/Inode",
       "kind": "reference",
       "checked": "2027-01-01"

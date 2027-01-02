@@ -13,20 +13,7 @@
     "size, hue, shape, place, tilt",
     "on stage i play with brightness, color and direction of light, what does a chart have"
   ],
-  "examples": [
-    {
-      "work": "Visualization Analysis and Design",
-      "kind": "book",
-      "year": 2014,
-      "how": "Tamara Munzner's textbook builds charts from marks and their properties."
-    },
-    {
-      "work": "Semiology of Graphics",
-      "kind": "book",
-      "year": 1967,
-      "how": "Jacques Bertin systematically lists the properties, calling them visual variables."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Encoding - Vega-Lite documentation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Visual variable - Wikipedia",
+      "title": "Visual variable",
       "url": "https://en.wikipedia.org/wiki/Visual_variable",
       "kind": "reference",
       "checked": "2027-01-01"

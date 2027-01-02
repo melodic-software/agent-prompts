@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Regression Shrinkage and Selection via the Lasso",
-      "kind": "paper",
-      "year": 1996,
-      "how": "Robert Tibshirani introduces the name lasso for this kind of regression."
-    },
-    {
       "work": "scikit-learn",
       "kind": "software",
       "year": null,

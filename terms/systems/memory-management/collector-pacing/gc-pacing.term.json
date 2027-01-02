@@ -13,24 +13,11 @@
     "plan cleanup start and effort automatically",
     "runner who chooses his speed to arrive just before the gate closes, for memory cleaning"
   ],
-  "examples": [
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Its runtime has a pacer, which users steer with the GOGC setting."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "A Guide to the Go Garbage Collector",
       "url": "https://go.dev/doc/gc-guide",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "GC Pacer Redesign (Go design document)",
-      "url": "https://go.googlesource.com/proposal/+/master/design/44167-gc-pacer-redesign.md",
       "kind": "official",
       "checked": "2027-01-01"
     }

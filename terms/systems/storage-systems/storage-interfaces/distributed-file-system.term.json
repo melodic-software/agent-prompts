@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The Google File System",
-      "kind": "paper",
-      "year": 2003,
-      "how": "Describes huge files split into chunks on many inexpensive machines."
-    },
-    {
       "work": "Apache Hadoop",
       "kind": "software",
       "year": null,

@@ -13,20 +13,7 @@
     "time range earliest latest error",
     "the coroner says he died between nine and ten, can a computer tell time like that"
   ],
-  "examples": [
-    {
-      "work": "Spanner: Google's Globally-Distributed Database",
-      "kind": "paper",
-      "year": 2012,
-      "how": "TrueTime returns an interval instead of a single time."
-    },
-    {
-      "work": "CockroachDB",
-      "kind": "software",
-      "year": null,
-      "how": "Retries reads that meet values inside their uncertainty interval."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Logical Physical Clocks and Consistent Snapshots in Globally Distributed Databases",

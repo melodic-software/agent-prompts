@@ -13,20 +13,7 @@
     "ai notebook outside the chat",
     "grandpa writes slips because his head is full, the computer should do that too"
   ],
-  "examples": [
-    {
-      "work": "MemGPT: Towards LLMs as Operating Systems",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Moves information between the context window and outside storage."
-    },
-    {
-      "work": "Claude Code",
-      "kind": "software",
-      "year": null,
-      "how": "Reads and writes project files that hold notes for later work."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "How we built our multi-agent research system (Anthropic)",

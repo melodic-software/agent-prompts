@@ -1,0 +1,31 @@
+{
+  "term": "Path morphing",
+  "aka": ["shape morphing", "vector morphing"],
+  "meaning": "One drawn outline flows smoothly into another, such as a play triangle turning into two pause bars, without one picture fading into the other.",
+  "definition": "Animation that interpolates one vector path's points and curves into another shape.",
+  "phrases": [
+    "play triangle that bends into the pause sign",
+    "turn one drawn outline smoothly into another",
+    "my icon twists and crumples while it changes into the other one",
+    "my three menu lines should bend into an x without swapping two pictures",
+    "barbapapa changing from blob into boat, but with my icons",
+    "the heart melts and stretches until it is a star",
+    "star melts into circle icon",
+    "like a balloon artist twisting a dog into a sword, but with flat signs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How SVG Shape Morphing Works, CSS-Tricks",
+      "url": "https://css-tricks.com/svg-shape-morphing-works/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-is-vector-animation-definition-how-it-works-why-it-matters/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

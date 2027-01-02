@@ -13,20 +13,7 @@
     "partial gradient checkpointing attention only",
     "onions i can chop again in a minute, but the sauce that took hours stays"
   ],
-  "examples": [
-    {
-      "work": "Reducing Activation Recomputation in Large Transformer Models",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Introduces it for training large transformers."
-    },
-    {
-      "work": "PyTorch",
-      "kind": "software",
-      "year": null,
-      "how": "Lets developers choose which operations are saved and which are recalculated."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Current and New Activation Checkpointing Techniques in PyTorch",

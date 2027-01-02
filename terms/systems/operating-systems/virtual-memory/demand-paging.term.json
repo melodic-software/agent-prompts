@@ -13,20 +13,7 @@
     "load memory pages only when touched",
     "library fetches a volume from the cellar only once a reader really opens it, for programs"
   ],
-  "examples": [
-    {
-      "work": "Atlas Computer",
-      "kind": "device",
-      "year": null,
-      "how": "Early computer that fetched pages from drum storage when needed."
-    },
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "Loads the pages of a program file when they are first accessed."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Concepts overview - The Linux Kernel documentation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Demand paging, Wikipedia",
+      "title": "Demand paging",
       "url": "https://en.wikipedia.org/wiki/Demand_paging",
       "kind": "reference",
       "checked": "2027-01-01"

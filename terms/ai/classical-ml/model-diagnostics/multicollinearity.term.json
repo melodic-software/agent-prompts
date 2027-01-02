@@ -13,14 +13,7 @@
     "overlapping inputs confuse regression",
     "two cooks always salt the soup together, so i cannot say whose fault it is"
   ],
-  "examples": [
-    {
-      "work": "An Introduction to Statistical Learning",
-      "kind": "book",
-      "year": 2013,
-      "how": "Shows with credit data how related inputs blur their effects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Linear Models",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Multicollinearity - Wikipedia",
+      "title": "Multicollinearity",
       "url": "https://en.wikipedia.org/wiki/Multicollinearity",
       "kind": "reference",
       "checked": "2027-01-01"

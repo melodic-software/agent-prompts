@@ -13,20 +13,7 @@
     "source proportions language model corpus",
     "muesli question, how much oats, nuts and raisins, only for an ai's reading"
   ],
-  "examples": [
-    {
-      "work": "DoReMi",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Uses a small model to find good shares for each source."
-    },
-    {
-      "work": "The Pile",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Combines many text sources, each with a stated weight."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining",

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "RFC 9000",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Builds QUIC on top of it."
-    },
-    {
       "work": "RFC 768",
       "kind": "standard",
       "year": 1980,

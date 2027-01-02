@@ -1,0 +1,31 @@
+{
+  "term": "Damping coefficient",
+  "aka": ["Spring damping", "Damping"],
+  "meaning": "The setting for how strongly friction brakes a springy movement: turn it up and the swinging dies out sooner, turn it down and it wobbles longer.",
+  "definition": "Spring parameter setting resisting force per unit of velocity, which controls how quickly oscillation dies.",
+  "phrases": [
+    "which number makes my springy panel stop wobbling sooner",
+    "popup keeps swinging too long before it comes to rest",
+    "animation library asks for stiffness, mass and a third friction value",
+    "my drawer jiggles like jelly after each drop, which slider calms it",
+    "framer motion example has stiffness 100 and another value 10, what does the 10 do",
+    "i raise the number from 5 to 30 and the card no longer jiggles",
+    "friction value spring jiggle",
+    "where do i fit harder shock absorbers on a window in my app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "React transitions, Motion documentation",
+      "url": "https://motion.dev/docs/react-transitions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "faustlibraries.grame.fr",
+      "url": "https://faustlibraries.grame.fr/libs/mi/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

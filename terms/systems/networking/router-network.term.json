@@ -1,0 +1,55 @@
+{
+  "term": "Router (network)",
+  "aka": ["router"],
+  "meaning": "The box that links your home to the internet and sends each piece of data on toward the right place.",
+  "definition": "Device that forwards packets between networks.",
+  "phrases": [
+    "box from my internet provider with blinking lights",
+    "device that connects our office with the internet",
+    "which box decides where my data goes next",
+    "wifi is dead upstairs and i wonder about the box in the hall",
+    "the linksys box you unplug for ten seconds when netflix stops",
+    "a little box with antennas that every cable in the house goes to",
+    "box forwarding data between networks",
+    "grandma calls it the wifi thing that sends the internet around"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 8900: IP Fragmentation Considered Fragile | RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc8900",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designing Fast-Action for the Internet",
+      "url": "https://gamedeveloper.com/programming/designing-fast-action-for-the-internet",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Challenges with distributed systems | AWS Builder Center",
+      "url": "https://builder.aws.com/content/3F08f7GPFiZMCgXD8gny6OjxR0Z/challenges-with-distributed-systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is WebRTC? | FastPix | FastPix Video Glossary",
+      "url": "https://fastpix.com/video-glossary/webrtc",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Client Server Connection | Gaffer On Games",
+      "url": "https://gafferongames.com/post/client_server_connection/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -19,18 +19,6 @@
       "kind": "website",
       "year": null,
       "how": "Its creator; shared links become cards built from these properties."
-    },
-    {
-      "work": "LinkedIn",
-      "kind": "website",
-      "year": null,
-      "how": "Posts with links read the properties for title and image."
-    },
-    {
-      "work": "Slack",
-      "kind": "software",
-      "year": null,
-      "how": "Links in messages expand into previews that use the properties."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Open Graph protocol",
       "url": "https://en.wikipedia.org/wiki/Open_Graph_protocol",
       "kind": "reference",
       "checked": "2027-01-01"

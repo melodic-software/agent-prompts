@@ -13,24 +13,11 @@
     "http/2 shrinks repeated header lines",
     "regulars at the snack bar just say number four instead of the full order"
   ],
-  "examples": [
-    {
-      "work": "RFC 7541",
-      "kind": "standard",
-      "year": 2015,
-      "how": "Defines the format together with its static table."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 7541: HPACK: Header Compression for HTTP/2",
       "url": "https://www.rfc-editor.org/rfc/rfc7541.html",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "RateLimit header fields for HTTP (IETF draft)",
-      "url": "https://datatracker.ietf.org/doc/draft-ietf-httpapi-ratelimit-headers/",
       "kind": "official",
       "checked": "2027-01-01"
     },

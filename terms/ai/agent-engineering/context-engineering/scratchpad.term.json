@@ -13,14 +13,7 @@
     "place for ai's rough notes",
     "back of an envelope for a computer, thrown in the bin afterwards"
   ],
-  "examples": [
-    {
-      "work": "Show Your Work: Scratchpads for Intermediate Computation with Language Models",
-      "kind": "paper",
-      "year": 2021,
-      "how": "Trains models to write out intermediate steps before the final answer."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",

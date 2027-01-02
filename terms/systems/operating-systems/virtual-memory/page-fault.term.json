@@ -13,20 +13,7 @@
     "touched memory not there, system called",
     "program grabs into empty air in its memory and shouts for help"
   ],
-  "examples": [
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "The kernel counts minor and major faults for every process."
-    },
-    {
-      "work": "Windows",
-      "kind": "software",
-      "year": null,
-      "how": "Its tools show a fault count for each running process."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Page Tables - The Linux Kernel documentation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Page fault - Wikipedia",
+      "title": "Page fault",
       "url": "https://en.wikipedia.org/wiki/Page_fault",
       "kind": "reference",
       "checked": "2027-01-01"

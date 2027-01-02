@@ -19,21 +19,21 @@
       "kind": "game",
       "year": 2015,
       "how": "Gangs fight for control of industrial London in 1868."
-    },
-    {
-      "work": "Penny Dreadful",
-      "kind": "series",
-      "year": 2014,
-      "how": "Monsters from nineteenth-century novels haunt London in the 1890s."
-    },
-    {
-      "work": "Oliver Twist",
-      "kind": "book",
-      "year": 1837,
-      "how": "Charles Dickens follows a poor orphan into London's underworld."
     }
   ],
   "sources": [
+    {
+      "title": "the victorian period",
+      "url": "https://easternct.edu/speichera/understanding-literary-history-all/the-victorian-period.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "victorianweb.org",
+      "url": "https://victorianweb.org/victorian/history/venkateswaran.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
     {
       "title": "Victorian era",
       "url": "https://en.wikipedia.org/wiki/Victorian_era",
@@ -41,10 +41,22 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/Comicbook",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "real victorian history as seen in miss scarlet and the duke season 2",
+      "url": "https://www.pbs.org/wgbh/masterpiece/specialfeatures/real-victorian-history-as-seen-in-miss-scarlet-and-the-duke-season-2",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Discover the Penguin books that shaped us",
+      "url": "https://www.penguin.co.uk/articles/best-victorian-books-era-novels-classics.html",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Victorian London",
+      "url": "https://Allthetropes.org/wiki/Victorian_London",
+      "kind": "community",
+      "checked": "2027-01-02"
     }
   ]
 }

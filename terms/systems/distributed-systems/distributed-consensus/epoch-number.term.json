@@ -13,26 +13,7 @@
     "leadership change counter reject old",
     "letters signed under the previous king no longer count, do machines have that too"
   ],
-  "examples": [
-    {
-      "work": "In Search of an Understandable Consensus Algorithm",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Numbers periods of leadership and calls them terms."
-    },
-    {
-      "work": "Apache Kafka",
-      "kind": "software",
-      "year": null,
-      "how": "Numbers the successive leaders of each partition."
-    },
-    {
-      "work": "ZooKeeper",
-      "kind": "software",
-      "year": null,
-      "how": "Puts the leader's period into every transaction number."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "In Search of an Understandable Consensus Algorithm (Extended Version)",

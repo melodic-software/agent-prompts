@@ -1,0 +1,44 @@
+{
+  "term": "IPv4",
+  "aka": ["Internet Protocol version 4"],
+  "meaning": "The older, still common way of numbering machines online, with four numbers from 0 to 255 separated by dots, of which the world has run out of fresh ones.",
+  "definition": "Internet Protocol version with 32-bit addresses, still widely deployed.",
+  "phrases": [
+    "address with four numbers and dots, like 192.168.0.1",
+    "get an old-style numeric address for my home server",
+    "router settings page asks for four numbers between dots",
+    "provider wants extra money for a public address because the short ones are sold out",
+    "minecraft join box, my friend sent me something like 203.0.113.7",
+    "typed ipconfig and got a row of numbers with points in between",
+    "classic internet address four billion limit",
+    "phone number of a computer, the short kind without letters"
+  ],
+  "examples": [
+    {
+      "work": "RFC 791",
+      "kind": "standard",
+      "year": 1981,
+      "how": "Defines this version of the Internet Protocol."
+    }
+  ],
+  "sources": [
+    {
+      "title": "learn.foundry.com",
+      "url": "https://learn.foundry.com/nuke/17.1/content/reference_guide/preface/getting_help.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IPv4",
+      "url": "https://en.wikipedia.org/wiki/IPv4",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bloggeek.me",
+      "url": "https://bloggeek.me/webrtcglossary/ipv4/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

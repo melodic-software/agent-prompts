@@ -13,20 +13,7 @@
     "small extra module, picture as input",
     "travel plug for the text-only drawing machine, so that it understands photos as well"
   ],
-  "examples": [
-    {
-      "work": "IP-Adapter: Text Compatible Image Prompt Adapter for Text-to-Image Diffusion Models",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Introduces the add-on with separate attention layers for images."
-    },
-    {
-      "work": "ComfyUI",
-      "kind": "software",
-      "year": null,
-      "how": "Community nodes add it to image workflows."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "What is Image-to-Image?",

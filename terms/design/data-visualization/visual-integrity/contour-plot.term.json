@@ -13,20 +13,7 @@
     "lines through points of equal value",
     "like growth rings of a tree seen from above, and the middle one is the summit"
   ],
-  "examples": [
-    {
-      "work": "MATLAB",
-      "kind": "software",
-      "year": null,
-      "how": "Has built-in functions that draw lines of equal value."
-    },
-    {
-      "work": "Matplotlib",
-      "kind": "software",
-      "year": null,
-      "how": "Draws lines of equal value, with labels or filled bands."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Contour plots in Python",

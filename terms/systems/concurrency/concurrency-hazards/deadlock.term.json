@@ -13,14 +13,7 @@
     "both stuck holding what other needs",
     "four cars at a crossing, each blocked by the next, nobody can move"
   ],
-  "examples": [
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Detects deadlocks between transactions and aborts one of them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Glossary - Python documentation",

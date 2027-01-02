@@ -1,0 +1,31 @@
+{
+  "term": "CPU cache hierarchy",
+  "aka": [],
+  "meaning": "The processor keeps data in several stores, from tiny and extremely fast beside each core to larger and slower ones, before it has to ask main memory.",
+  "definition": "Memory hierarchy of progressively larger, slower caches between processor cores and main memory.",
+  "phrases": [
+    "what do the L1, L2 and L3 numbers on a processor mean",
+    "why do processors have several small memories instead of one big one",
+    "my program suddenly slows down once the data exceeds a few megabytes",
+    "why does one chip have a 32 kb, a 1 mb and a 32 mb store",
+    "96 mb on my ryzen x3d, and what are the smaller ones above it",
+    "my speed graph has steps at 32 kb, 1 mb and 30 mb",
+    "small fast to big slow memory levels",
+    "trouser pocket, backpack, locker, cellar, that's where the chip keeps its things"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cache hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Cache_hierarchy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "brooker.co.za",
+      "url": "https://brooker.co.za/blog/2025/09/18/firecracker.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

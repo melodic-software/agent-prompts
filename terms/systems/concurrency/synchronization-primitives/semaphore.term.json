@@ -1,0 +1,37 @@
+{
+  "term": "Semaphore",
+  "aka": [],
+  "meaning": "A counter of free places: take one before you enter, give it back when you leave, and wait if none is left, so only so many get in together.",
+  "definition": "Synchronization primitive holding a permit count: threads acquire permits, block when none remain, and release them.",
+  "phrases": [
+    "allow at most five downloads at the same time",
+    "too many tasks hit the database at once, limit how many",
+    "let a fixed number of threads in and make the rest wait",
+    "the website blocks me when i send more than three requests together",
+    "dijkstra's p and v operations, what are they used on",
+    "i set it to four, each thread takes one off, and the fifth stands waiting",
+    "permit counter limit parallel threads",
+    "car park with a display of free spaces and a barrier, in software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/using_multiple_threads.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "chomsky.uni-trier.de",
+      "url": "https://chomsky.uni-trier.de/Lehre/Sommer-2021/Seminar-Sommer2021/Diehl/Programming%20in%20Game%20Space.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Semaphore (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Semaphore_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,31 +13,18 @@
     "counters instead of wall time",
     "archaeologists know which layer is older without knowing the year, same for computers"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains how to order events without relying on the time of day."
-    },
-    {
-      "work": "Time, Clocks, and the Ordering of Events in a Distributed System",
-      "kind": "paper",
-      "year": 1978,
-      "how": "Introduces the idea with counters that travel along with messages."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "Time, Clocks, and the Ordering of Events in a Distributed System",
+      "url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
     {
       "title": "Logical clock",
       "url": "https://en.wikipedia.org/wiki/Logical_clock",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Time, Clocks, and the Ordering of Events in a Distributed System",
-      "url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

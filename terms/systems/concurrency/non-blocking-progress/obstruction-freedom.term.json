@@ -13,14 +13,7 @@
     "finishes only when left alone",
     "i can finish my tower if my little sisters leave me be for a minute"
   ],
-  "examples": [
-    {
-      "work": "Obstruction-Free Synchronization: Double-Ended Queues as an Example",
-      "kind": "paper",
-      "year": 2003,
-      "how": "Introduces the guarantee and shows it with a double-ended queue."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Boost.Lockfree documentation",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Non-blocking algorithm (Wikipedia)",
+      "title": "Non-blocking algorithm",
       "url": "https://en.wikipedia.org/wiki/Non-blocking_algorithm",
       "kind": "reference",
       "checked": "2027-01-01"

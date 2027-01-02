@@ -13,26 +13,7 @@
     "take the detour around color wheel",
     "don't use the shortcut between the two colors, hike the whole loop"
   ],
-  "examples": [
-    {
-      "work": "CSS Color Module Level 4",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Defines it as one of four ways around the color wheel."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "The Color Ramp node has a \"Far\" option for the long way."
-    },
-    {
-      "work": "D3",
-      "kind": "software",
-      "year": null,
-      "how": "Has blending functions that do not take the shortest way around the wheel."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",

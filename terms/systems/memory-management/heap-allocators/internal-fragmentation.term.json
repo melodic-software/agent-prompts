@@ -13,20 +13,7 @@
     "wasted space inside allocated block",
     "post clerk: small thing in a much too big box, you pay for the air"
   ],
-  "examples": [
-    {
-      "work": "jemalloc",
-      "kind": "software",
-      "year": null,
-      "how": "Chooses its block sizes so that little is lost to rounding."
-    },
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "Memory comes in whole pages, so the last one is often partly empty."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Memory Management Reference: Glossary I",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Internal fragmentation (Wikipedia)",
+      "title": "Internal fragmentation",
       "url": "https://en.wikipedia.org/wiki/Internal_fragmentation",
       "kind": "reference",
       "checked": "2027-01-01"

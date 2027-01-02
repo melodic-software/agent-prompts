@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Discusses how long to wait before declaring a node dead."
-    },
-    {
       "work": "curl",
       "kind": "software",
       "year": null,
       "how": "Lets the user limit how long a transfer may take."
-    },
-    {
-      "work": "NGINX",
-      "kind": "software",
-      "year": null,
-      "how": "Reports an error when a server behind it does not answer in time."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Timeout (computing) (Wikipedia)",
+      "title": "Timeout (computing)",
       "url": "https://en.wikipedia.org/wiki/Timeout_(computing)",
       "kind": "reference",
       "checked": "2027-01-01"

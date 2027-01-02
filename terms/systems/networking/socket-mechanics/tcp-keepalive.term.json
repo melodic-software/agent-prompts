@@ -19,12 +19,6 @@
       "kind": "standard",
       "year": 1989,
       "how": "Allows the feature and requires it to be off by default."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Has settings for these probes on client connections."
     }
   ],
   "sources": [

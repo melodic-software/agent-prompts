@@ -13,20 +13,7 @@
     "training on own output generations degrade",
     "is there something like inbreeding when computers only learn from each other"
   ],
-  "examples": [
-    {
-      "work": "AI models collapse when trained on recursively generated data",
-      "kind": "paper",
-      "year": 2024,
-      "how": "The Nature study shows language models decaying over generations."
-    },
-    {
-      "work": "The Curse of Recursion",
-      "kind": "paper",
-      "year": 2023,
-      "how": "The earlier preprint that made the name known."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Model collapse - Wikipedia",
+      "title": "Model collapse",
       "url": "https://en.wikipedia.org/wiki/Model_collapse",
       "kind": "reference",
       "checked": "2027-01-01"

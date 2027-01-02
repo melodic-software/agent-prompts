@@ -13,20 +13,7 @@
     "guaranteed agreement cannot exist one crash",
     "friends who only send slow letters can never be certain of a date if one may be dead"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Discusses the result in its chapter on consensus."
-    },
-    {
-      "work": "Impossibility of Distributed Consensus with One Faulty Process",
-      "kind": "paper",
-      "year": 1985,
-      "how": "The paper that contains the proof."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",

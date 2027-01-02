@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "The kernel has a setting that chooses how generous it is."
-    },
-    {
-      "work": "Redis",
-      "kind": "software",
-      "year": null,
-      "how": "Warns at startup when the Linux setting for this is off."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Memory overcommitment - Wikipedia",
+      "title": "Memory overcommitment",
       "url": "https://en.wikipedia.org/wiki/Memory_overcommitment",
       "kind": "reference",
       "checked": "2027-01-01"

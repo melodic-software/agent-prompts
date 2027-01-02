@@ -13,17 +13,10 @@
     "modified in ram, stale on disk",
     "blackboard already has the correction but nobody copied it into the exercise book yet"
   ],
-  "examples": [
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "Reports the amount of unwritten memory in its memory statistics."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Page cache - Wikipedia",
+      "title": "Page cache",
       "url": "https://en.wikipedia.org/wiki/Page_cache",
       "kind": "reference",
       "checked": "2027-01-01"

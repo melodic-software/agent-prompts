@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Monitors: An Operating System Structuring Concept",
-      "kind": "paper",
-      "year": 1974,
-      "how": "Tony Hoare describes the idea with waiting conditions."
-    },
-    {
       "work": "Java",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Monitor (synchronization) - Wikipedia",
+      "title": "Monitor (synchronization)",
       "url": "https://en.wikipedia.org/wiki/Monitor_(synchronization)",
       "kind": "reference",
       "checked": "2027-01-01"

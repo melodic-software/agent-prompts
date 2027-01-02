@@ -13,20 +13,7 @@
     "select here, marked everywhere",
     "like underlining a name in one list and it's underlined in every other list"
   ],
-  "examples": [
-    {
-      "work": "Brushing Scatterplots",
-      "kind": "paper",
-      "year": 1987,
-      "how": "Becker and Cleveland describe marking points across a grid of scatter plots."
-    },
-    {
-      "work": "Bokeh",
-      "kind": "software",
-      "year": null,
-      "how": "Plots that share a data source share their selection."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Bokeh: Linked behavior",

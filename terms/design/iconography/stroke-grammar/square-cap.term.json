@@ -1,0 +1,31 @@
+{
+  "term": "Square cap",
+  "aka": ["projecting cap"],
+  "meaning": "The loose end of a drawn line is flat but reaches past the end point by half the thickness of the line.",
+  "definition": "Line cap extending a stroke past its endpoint by half the stroke width, ending flat.",
+  "phrases": [
+    "my line is a little longer than I drew it, with flat ends",
+    "close the missing notch where two separate lines meet at a corner",
+    "which line ending in Illustrator is flat but sticks out",
+    "my box is made of four thick lines and the outer corners have bites missing",
+    "illustrator's third button for line ends, blocky and a bit too long",
+    "the line starts at the dot but a blocky piece sticks out behind it",
+    "flat line end, bit longer",
+    "carpenter: let the beam stick out half its width past the post, but for drawn lines"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Stroke an object in Illustrator",
+      "url": "https://helpx.adobe.com/illustrator/using/stroke-object.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "opentoonz.readthedocs.io",
+      "url": "https://opentoonz.readthedocs.io/en/latest/drawing_animation_levels.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

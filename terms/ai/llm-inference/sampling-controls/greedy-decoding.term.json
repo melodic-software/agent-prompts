@@ -13,20 +13,7 @@
     "always pick highest probability word",
     "child who always grabs the biggest candy and never looks what comes after"
   ],
-  "examples": [
-    {
-      "work": "Hugging Face Transformers",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it for text generation unless set otherwise"
-    },
-    {
-      "work": "vLLM",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it when the temperature is set to zero"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "How to generate text, Hugging Face",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Top-p sampling, Wikipedia",
+      "title": "Top-p sampling",
       "url": "https://en.wikipedia.org/wiki/Top-p_sampling",
       "kind": "reference",
       "checked": "2027-01-01"

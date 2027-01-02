@@ -13,20 +13,7 @@
     "per thread slot protects one node",
     "slip on the shelf: reader at table four has this, do not throw it out"
   ],
-  "examples": [
-    {
-      "work": "Hazard Pointers: Safe Memory Reclamation for Lock-Free Objects",
-      "kind": "paper",
-      "year": 2004,
-      "how": "Maged Michael describes the method in full."
-    },
-    {
-      "work": "Folly",
-      "kind": "software",
-      "year": null,
-      "how": "The C++ library includes an implementation for lock-free structures."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Practical lock-freedom (Technical Report UCAM-CL-TR-579)",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Hazard pointer (Wikipedia)",
+      "title": "Hazard pointer",
       "url": "https://en.wikipedia.org/wiki/Hazard_pointer",
       "kind": "reference",
       "checked": "2027-01-01"

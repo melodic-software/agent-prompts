@@ -13,20 +13,7 @@
     "left side stays while scrolling sideways",
     "nurse chart, patient names must stay put while i slide across to thursday's values"
   ],
-  "examples": [
-    {
-      "work": "Google Sheets",
-      "kind": "software",
-      "year": null,
-      "how": "Columns can be fixed so that they stay visible while scrolling."
-    },
-    {
-      "work": "Microsoft Excel",
-      "kind": "software",
-      "year": null,
-      "how": "Freeze Panes keeps chosen columns visible while scrolling."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Column Pinning, AG Grid",

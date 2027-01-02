@@ -13,14 +13,7 @@
     "rater agreement missing data ordinal scale",
     "film critics gave stars but nobody saw every film, how much do they agree anyway"
   ],
-  "examples": [
-    {
-      "work": "Content Analysis: An Introduction to Its Methodology",
-      "kind": "book",
-      "year": 1980,
-      "how": "Textbook by Klaus Krippendorff on coding texts reliably."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Krippendorff's alpha (Wikipedia)",
+      "title": "Krippendorff's alpha",
       "url": "https://en.wikipedia.org/wiki/Krippendorff's_alpha",
       "kind": "reference",
       "checked": "2027-01-01"

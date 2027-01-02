@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "A whole chapter explains the ways to keep copies in step."
-    },
-    {
-      "work": "The Google File System",
-      "kind": "paper",
-      "year": 2003,
-      "how": "Describes storing each chunk of a file on several servers."
-    },
-    {
       "work": "PostgreSQL",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Replication (computing) (Wikipedia)",
+      "title": "Replication (computing)",
       "url": "https://en.wikipedia.org/wiki/Replication_(computing)",
       "kind": "reference",
       "checked": "2027-01-01"

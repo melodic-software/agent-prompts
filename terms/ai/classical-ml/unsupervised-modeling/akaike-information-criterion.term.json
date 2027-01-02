@@ -13,20 +13,7 @@
     "lower wins, flat fee per parameter",
     "like golf for formulas: lowest score wins and every extra club costs you two strokes"
   ],
-  "examples": [
-    {
-      "work": "An Introduction to Statistical Learning",
-      "kind": "book",
-      "year": 2013,
-      "how": "Presents it among the criteria for choosing between linear models."
-    },
-    {
-      "work": "A New Look at the Statistical Model Identification",
-      "kind": "paper",
-      "year": 1974,
-      "how": "Hirotugu Akaike presents the criterion for choosing statistical models."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Replication and Analysis of Ebbinghaus' Forgetting Curve",

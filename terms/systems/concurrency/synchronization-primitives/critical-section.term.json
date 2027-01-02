@@ -13,20 +13,7 @@
     "one thread inside code block",
     "a single-track railway stretch where only one train may be, but in a program"
   ],
-  "examples": [
-    {
-      "work": "Solution of a Problem in Concurrent Programming Control",
-      "kind": "paper",
-      "year": 1965,
-      "how": "Dijkstra's paper on letting only one computer enter it at a time."
-    },
-    {
-      "work": "Windows API",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a lock object that is itself called a critical section."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",

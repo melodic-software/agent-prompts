@@ -13,26 +13,7 @@
     "step-level scorer for ai math",
     "driving examiner who notes every mistake on the way, not just whether we arrived"
   ],
-  "examples": [
-    {
-      "work": "The Lessons of Developing Process Reward Models in Mathematical Reasoning",
-      "kind": "paper",
-      "year": 2025,
-      "how": "Describes difficulties in labeling steps and evaluating such graders."
-    },
-    {
-      "work": "Let's Verify Step by Step",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Compares feedback on steps with feedback on final answers in math."
-    },
-    {
-      "work": "Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Labels the steps automatically instead of by hand."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Lessons of Developing Process Reward Models in Mathematical Reasoning",

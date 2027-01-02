@@ -13,26 +13,7 @@
     "strongest single copy behavior guarantee",
     "one notice board in the village square: once it is pinned up, nobody reads the old one"
   ],
-  "examples": [
-    {
-      "work": "Linearizability: A Correctness Condition for Concurrent Objects",
-      "kind": "paper",
-      "year": 1990,
-      "how": "Herlihy and Wing define the guarantee."
-    },
-    {
-      "work": "etcd",
-      "kind": "software",
-      "year": null,
-      "how": "Reads return the latest confirmed value by default."
-    },
-    {
-      "work": "Jepsen",
-      "kind": "software",
-      "year": null,
-      "how": "Tests whether databases keep this promise under failures."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Linearizability",

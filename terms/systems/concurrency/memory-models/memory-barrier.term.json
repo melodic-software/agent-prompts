@@ -13,20 +13,7 @@
     "stop cpu reordering at this line",
     "a line on the floor: everything before it must be finished before anyone steps over"
   ],
-  "examples": [
-    {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Programs state barriers so that later GPU work sees earlier writes."
-    },
-    {
-      "work": "Linux kernel",
-      "kind": "software",
-      "year": null,
-      "how": "Provides barrier functions for code shared between processors."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Linux kernel memory barriers",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Memory barrier - Wikipedia",
+      "title": "Memory barrier",
       "url": "https://en.wikipedia.org/wiki/Memory_barrier",
       "kind": "reference",
       "checked": "2027-01-01"

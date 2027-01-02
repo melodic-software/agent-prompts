@@ -13,20 +13,7 @@
     "pointer plus size, no free list",
     "like parking cars in a row, each new one simply goes behind the last"
   ],
-  "examples": [
-    {
-      "work": "bumpalo",
-      "kind": "software",
-      "year": null,
-      "how": "A Rust library that offers fast allocation into a growing area."
-    },
-    {
-      "work": "OpenJDK",
-      "kind": "software",
-      "year": null,
-      "how": "Java threads place new objects this way in their own buffers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "bumpalo documentation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Region-based memory management (Wikipedia)",
+      "title": "Region-based memory management",
       "url": "https://en.wikipedia.org/wiki/Region-based_memory_management",
       "kind": "reference",
       "checked": "2027-01-01"

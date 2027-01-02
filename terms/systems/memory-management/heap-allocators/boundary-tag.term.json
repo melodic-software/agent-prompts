@@ -13,20 +13,7 @@
     "chunk size in header and footer",
     "like train wagons with a sign on the front and the back, readable from either side"
   ],
-  "examples": [
-    {
-      "work": "The Art of Computer Programming, Volume 1",
-      "kind": "book",
-      "year": 1968,
-      "how": "Donald Knuth describes the method for managing memory blocks."
-    },
-    {
-      "work": "dlmalloc",
-      "kind": "software",
-      "year": null,
-      "how": "Doug Lea's allocator marks blocks this way to merge them quickly."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "A Memory Allocator",

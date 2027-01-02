@@ -13,20 +13,7 @@
     "how far may corner spike stick out",
     "like a barber, how long may the tip get before it is snipped, for drawn corners"
   ],
-  "examples": [
-    {
-      "work": "SVG 1.0",
-      "kind": "standard",
-      "year": 2001,
-      "how": "Defines it as a property of strokes."
-    },
-    {
-      "work": "Adobe Illustrator",
-      "kind": "software",
-      "year": null,
-      "how": "The stroke settings have a number field for it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "W3C: SVG 2, Painting",

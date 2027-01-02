@@ -13,20 +13,7 @@
     "train model on demonstration replies",
     "first graders trace the teacher's handwriting, the chatbot version of that"
   ],
-  "examples": [
-    {
-      "work": "Training Language Models to Follow Instructions with Human Feedback",
-      "kind": "paper",
-      "year": 2022,
-      "how": "The first training stage uses answers that people wrote."
-    },
-    {
-      "work": "Hugging Face TRL",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a ready-made trainer for this stage."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "SFT Trainer, Hugging Face TRL",

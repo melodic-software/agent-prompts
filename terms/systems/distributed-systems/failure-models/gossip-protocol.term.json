@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Epidemic Algorithms for Replicated Database Maintenance",
-      "kind": "paper",
-      "year": 1987,
-      "how": "Models the spread of updates on the spread of diseases."
-    },
-    {
       "work": "Apache Cassandra",
       "kind": "software",
       "year": null,
       "how": "Nodes exchange state information with a few others every second."
-    },
-    {
-      "work": "Bitcoin",
-      "kind": "software",
-      "year": null,
-      "how": "Passes new transactions from peer to peer through the network."
     }
   ],
   "sources": [

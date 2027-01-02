@@ -13,20 +13,7 @@
     "tuning loop inside testing loop",
     "russian dolls, a small practice exam hidden in every big exam, for a computer"
   ],
-  "examples": [
-    {
-      "work": "Bias in error estimation when using cross-validation for model selection",
-      "kind": "paper",
-      "year": 2006,
-      "how": "Showed the rosy error of one loop and tested two."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Its examples compare this with the usual single loop."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Nested versus non-nested cross-validation - scikit-learn",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Cross-validation (statistics) - Wikipedia",
+      "title": "Nested cross-validation",
       "url": "https://en.wikipedia.org/wiki/Nested_cross-validation",
       "kind": "reference",
       "checked": "2027-01-01"

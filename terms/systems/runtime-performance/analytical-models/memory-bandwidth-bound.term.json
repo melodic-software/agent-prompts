@@ -13,20 +13,7 @@
     "limited by ram speed, not computing",
     "ten bricklayers stand idle because only one truck brings bricks, in a computer"
   ],
-  "examples": [
-    {
-      "work": "Roofline: An Insightful Visual Performance Model for Multicore Architectures",
-      "kind": "paper",
-      "year": 2009,
-      "how": "The sloped part of its chart marks this limit."
-    },
-    {
-      "work": "STREAM",
-      "kind": "software",
-      "year": null,
-      "how": "Benchmark of simple array loops whose speed is set by memory."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Train With Mixed Precision - NVIDIA",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Roofline model - Wikipedia",
+      "title": "Roofline model",
       "url": "https://en.wikipedia.org/wiki/Roofline_model",
       "kind": "reference",
       "checked": "2027-01-01"

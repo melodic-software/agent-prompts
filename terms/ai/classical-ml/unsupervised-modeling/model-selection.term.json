@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "A New Look at the Statistical Model Identification",
-      "kind": "paper",
-      "year": 1974,
-      "how": "Akaike proposed his criterion to choose between models."
-    },
-    {
       "work": "scikit-learn",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Model selection - Wikipedia",
+      "title": "Model selection",
       "url": "https://en.wikipedia.org/wiki/Model_selection",
       "kind": "reference",
       "checked": "2027-01-01"

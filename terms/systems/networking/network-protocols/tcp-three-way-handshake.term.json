@@ -13,20 +13,7 @@
     "syn ack connection setup steps",
     "hello can you hear me, yes can you hear me, yes, then we talk"
   ],
-  "examples": [
-    {
-      "work": "RFC 793",
-      "kind": "standard",
-      "year": 1981,
-      "how": "Describes the three opening messages of TCP."
-    },
-    {
-      "work": "Wireshark",
-      "kind": "software",
-      "year": null,
-      "how": "Shows the three opening segments of captured connections."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9293: Transmission Control Protocol",

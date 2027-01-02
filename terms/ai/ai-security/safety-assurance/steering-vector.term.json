@@ -13,14 +13,7 @@
     "add numbers inside model, change tone",
     "a pinch of salt in the robot's pot and every spoonful tastes of it"
   ],
-  "examples": [
-    {
-      "work": "Steering Llama 2 via Contrastive Activation Addition",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Adds averaged differences between contrasting examples to shift behavior"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Steering Language Models With Activation Engineering",

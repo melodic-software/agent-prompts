@@ -13,19 +13,12 @@
     "half open connections table limit",
     "prank callers ring and hang up until the receptionist's notepad is full"
   ],
-  "examples": [
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "The kernel tracks unfinished handshakes for each listening socket."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "tcp(7): Linux manual page",
       "url": "https://man7.org/linux/man-pages/man7/tcp.7.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {

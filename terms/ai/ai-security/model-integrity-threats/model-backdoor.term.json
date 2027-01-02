@@ -13,20 +13,7 @@
     "hidden switch built into ai",
     "the builder kept a second key to our house, but the house is an ai"
   ],
-  "examples": [
-    {
-      "work": "Sleeper Agents",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Shows planted behavior that survives safety training in language models."
-    },
-    {
-      "work": "BadNets",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Shows an image classifier misreading a stop sign with a special sticker."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Targeted Backdoor Attacks on Deep Learning Systems Using Data Poisoning",

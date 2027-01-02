@@ -13,26 +13,7 @@
     "shrink change history keep state",
     "my bank book is full, the clerk starts a new one with just the balance"
   ],
-  "examples": [
-    {
-      "work": "In Search of an Understandable Consensus Algorithm",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Replaces old entries with a snapshot."
-    },
-    {
-      "work": "Apache Kafka",
-      "kind": "software",
-      "year": null,
-      "how": "Can keep at least the latest message for each key."
-    },
-    {
-      "work": "etcd",
-      "kind": "software",
-      "year": null,
-      "how": "Discards old revisions to limit the size of its history."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Kafka Log Compaction",

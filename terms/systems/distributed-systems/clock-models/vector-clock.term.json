@@ -13,20 +13,7 @@
     "counter per process, causality between events",
     "everyone in the rumor chain notes how much they have heard from each person"
   ],
-  "examples": [
-    {
-      "work": "Dynamo: Amazon's Highly Available Key-value Store",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Uses such lists to tell versions of an item apart."
-    },
-    {
-      "work": "Timestamps in Message-Passing Systems That Preserve the Partial Ordering",
-      "kind": "paper",
-      "year": 1988,
-      "how": "Colin Fidge describes the method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Vector clock (Wikipedia)",
+      "title": "Vector clock",
       "url": "https://en.wikipedia.org/wiki/Vector_clock",
       "kind": "reference",
       "checked": "2027-01-01"

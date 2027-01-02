@@ -13,20 +13,7 @@
     "uneven photo columns without holes",
     "tetris wall of photos where each one drops into the next free spot"
   ],
-  "examples": [
-    {
-      "work": "Masonry",
-      "kind": "software",
-      "year": null,
-      "how": "David DeSandro's script library arranges web page items this way."
-    },
-    {
-      "work": "Pinterest",
-      "kind": "website",
-      "year": null,
-      "how": "Shows pictures of different heights in packed, equal-width columns."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Grid Layout Module Level 3, W3C",

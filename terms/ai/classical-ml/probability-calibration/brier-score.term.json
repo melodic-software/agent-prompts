@@ -13,20 +13,7 @@
     "squared error for yes-no chances",
     "my buddy gives chances for every football match, i want fair points for him"
   ],
-  "examples": [
-    {
-      "work": "Superforecasting: The Art and Science of Prediction",
-      "kind": "book",
-      "year": 2015,
-      "how": "Explains how forecasters in a tournament were graded with it."
-    },
-    {
-      "work": "Verification of Forecasts Expressed in Terms of Probability",
-      "kind": "paper",
-      "year": 1950,
-      "how": "Glenn Brier proposes the score for weather forecasts."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Metrics and scoring",

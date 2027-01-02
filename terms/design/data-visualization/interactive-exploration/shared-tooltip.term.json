@@ -13,20 +13,7 @@
     "one hover box, all lines",
     "one look at 9 o'clock on the board shows all trains, i want that for curves"
   ],
-  "examples": [
-    {
-      "work": "Grafana",
-      "kind": "software",
-      "year": null,
-      "how": "Time series panels can list all series in one hover box."
-    },
-    {
-      "work": "Highcharts",
-      "kind": "software",
-      "year": null,
-      "how": "An option puts all series into one hover box."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Tooltip - ApexCharts documentation",

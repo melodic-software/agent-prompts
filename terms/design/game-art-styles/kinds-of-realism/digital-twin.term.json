@@ -1,0 +1,38 @@
+{
+  "term": "Digital twin",
+  "aka": [],
+  "meaning": "An exact computer copy of one particular real car, factory or city, measured from the original and kept matching it, so that things can be tried there first.",
+  "definition": "Virtual model of a specific physical object or system, kept matching it, ideally through live data.",
+  "phrases": [
+    "virtual factory that shows what the real machines are doing now",
+    "test changes on an exact computer copy before touching the real building",
+    "racing game track measured by laser down to the bumps",
+    "want to try a new conveyor layout without stopping our plant, on a live copy",
+    "apollo 13 engineers trying fixes on a matched simulator on the ground, but as software",
+    "the wind turbine on my screen turns and heats up just like the one outside",
+    "live virtual copy of real machine",
+    "i am a farmer and want my barn on screen exactly as it is right now"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft Flight Simulator",
+      "kind": "game",
+      "year": 2020,
+      "how": "Rebuilds the real Earth from aerial images and map data."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/digital-twin",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Digital twin",
+      "url": "https://en.wikipedia.org/wiki/Digital_twin",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

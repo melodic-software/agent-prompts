@@ -12,14 +12,7 @@
     "model size versus tokens fixed budget",
     "same money, a bigger school or more years of lessons, what makes smarter pupils"
   ],
-  "examples": [
-    {
-      "work": "Training Compute-Optimal Large Language Models",
-      "kind": "paper",
-      "year": 2022,
-      "how": "The Chinchilla paper: a smaller model with more data beat larger ones."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Training Compute-Optimal Large Language Models",
@@ -28,7 +21,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Neural scaling law - Wikipedia",
+      "title": "Neural scaling law",
       "url": "https://en.wikipedia.org/wiki/Neural_scaling_law",
       "kind": "reference",
       "checked": "2027-01-01"

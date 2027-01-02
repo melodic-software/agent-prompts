@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Docker",
-      "kind": "software",
-      "year": null,
-      "how": "Its command-line tool talks to the background service this way."
-    },
-    {
       "work": "PostgreSQL",
       "kind": "software",
       "year": null,
@@ -37,11 +31,11 @@
     {
       "title": "unix(7), Linux manual page",
       "url": "https://man7.org/linux/man-pages/man7/unix.7.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Unix domain socket (Wikipedia)",
+      "title": "Unix domain socket",
       "url": "https://en.wikipedia.org/wiki/Unix_domain_socket",
       "kind": "reference",
       "checked": "2027-01-01"

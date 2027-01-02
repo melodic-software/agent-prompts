@@ -13,26 +13,7 @@
     "cut points depend on file contents",
     "cut the sausage at every peppercorn instead of every two centimeters"
   ],
-  "examples": [
-    {
-      "work": "FastCDC",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Presents a faster way to find the cut points."
-    },
-    {
-      "work": "casync",
-      "kind": "software",
-      "year": null,
-      "how": "Cuts disk images this way so that updates reuse old pieces."
-    },
-    {
-      "work": "restic",
-      "kind": "software",
-      "year": null,
-      "how": "Cuts backup files this way to store repeated parts once."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Foundation: Introducing Content Defined Chunking",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Data deduplication (Wikipedia)",
+      "title": "Data deduplication",
       "url": "https://en.wikipedia.org/wiki/Data_deduplication",
       "kind": "reference",
       "checked": "2027-01-01"

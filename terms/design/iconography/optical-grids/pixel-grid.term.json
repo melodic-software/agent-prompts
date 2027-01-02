@@ -13,20 +13,7 @@
     "line up with screen squares",
     "cross stitch lady: every line must sit on the little squares or it looks fuzzy"
   ],
-  "examples": [
-    {
-      "work": "Adobe Illustrator",
-      "kind": "software",
-      "year": null,
-      "how": "Can align artwork to it for sharp edges."
-    },
-    {
-      "work": "Figma",
-      "kind": "software",
-      "year": null,
-      "how": "Shows it when you zoom in closely."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Create pixel-perfect art in Illustrator",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Font hinting - Wikipedia",
+      "title": "Font hinting",
       "url": "https://en.wikipedia.org/wiki/Font_hinting",
       "kind": "reference",
       "checked": "2027-01-01"

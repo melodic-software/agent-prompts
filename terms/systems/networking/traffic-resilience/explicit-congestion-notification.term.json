@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "L4S architecture (RFC 9330)",
-      "kind": "standard",
-      "year": 2023,
-      "how": "Uses frequent congestion marks to keep queues very short."
-    },
-    {
-      "work": "Data Center TCP (DCTCP)",
-      "kind": "paper",
-      "year": 2010,
-      "how": "Senders slow down in proportion to the share of marked packets."
-    },
-    {
       "work": "RFC 3168",
       "kind": "standard",
       "year": 2001,

@@ -13,20 +13,7 @@
     "safe to interrupt and call again",
     "interrupted cook starts the same recipe for another table, both dishes come out right"
   ],
-  "examples": [
-    {
-      "work": "The DAO attack",
-      "kind": "event",
-      "year": 2016,
-      "how": "An attacker repeatedly called back into a contract's withdrawal before it updated balances."
-    },
-    {
-      "work": "POSIX",
-      "kind": "standard",
-      "year": 1988,
-      "how": "Defines which functions may safely be called from a signal handler."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Glossary - Python documentation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Reentrancy (Wikipedia)",
+      "title": "Reentrancy (computing)",
       "url": "https://en.wikipedia.org/wiki/Reentrancy_(computing)",
       "kind": "reference",
       "checked": "2027-01-01"

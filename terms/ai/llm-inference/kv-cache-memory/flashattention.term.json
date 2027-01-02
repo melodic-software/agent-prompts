@@ -13,26 +13,7 @@
     "exact transformer speedup memory tiling gpu",
     "like tiling a bathroom patch by patch so i never carry all tiles at once, tri dao's trick"
   ],
-  "examples": [
-    {
-      "work": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Introduces the algorithm"
-    },
-    {
-      "work": "Hugging Face Transformers",
-      "kind": "software",
-      "year": null,
-      "how": "Lets users select it as the attention implementation"
-    },
-    {
-      "work": "PyTorch",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a backend of its built-in attention function"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Optimizing LLMs for Speed and Memory (Hugging Face Transformers)",

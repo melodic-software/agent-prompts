@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Crafting Interpreters",
-      "kind": "book",
-      "year": 2021,
-      "how": "Readers build a mark-sweep collector for a small language."
-    },
-    {
-      "work": "Recursive Functions of Symbolic Expressions and Their Computation by Machine",
-      "kind": "paper",
-      "year": 1960,
-      "how": "John McCarthy describes reclaiming unreachable list cells for Lisp."
-    },
-    {
       "work": "Java",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Tracing garbage collection (Wikipedia)",
+      "title": "Tracing garbage collection",
       "url": "https://en.wikipedia.org/wiki/Tracing_garbage_collection",
       "kind": "reference",
       "checked": "2027-01-01"

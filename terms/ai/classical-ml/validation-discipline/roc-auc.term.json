@@ -13,14 +13,7 @@
     "one number, bow shaped curve, classifier",
     "my doctor friend says the test has a rock of 0.8, what is a rock"
   ],
-  "examples": [
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Provides it as a standard score for comparing classifiers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Classification: ROC and AUC",

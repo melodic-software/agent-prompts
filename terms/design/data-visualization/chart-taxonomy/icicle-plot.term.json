@@ -1,0 +1,31 @@
+{
+  "term": "Icicle plot",
+  "aka": ["icicle chart", "icicle diagram"],
+  "meaning": "Rows of blocks show things within things: one wide block for the whole, and under it its parts, each split again below, like something hanging from a roof.",
+  "definition": "Hierarchy chart of stacked rectangle rows, with children aligned beneath their parents and sized by value.",
+  "phrases": [
+    "graph with a wide bar on top that splits into smaller blocks below",
+    "show folders and subfolders as straight rows of blocks by size",
+    "like the ring graph of nested categories, but straight",
+    "rings are hard to label, i want the folder levels as straight rows from the top",
+    "speed test picture of a program that looks like flames hanging upside down",
+    "big block at the ceiling, smaller blocks hang under it, and smaller under those",
+    "stacked blocks hanging from top",
+    "like frozen drips on the gutter, but it's my computer's folders"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Plotly: Icicle charts in Python",
+      "url": "https://plotly.com/python/icicle-charts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "datavizproject.com",
+      "url": "https://datavizproject.com/data-type/partition-layer-chart/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

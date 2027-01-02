@@ -13,14 +13,7 @@
     "input mix changed, same rules",
     "the cook's recipes are still right, but pensioners come now instead of students"
   ],
-  "examples": [
-    {
-      "work": "Improving Predictive Inference Under Covariate Shift by Weighting the Log-Likelihood Function",
-      "kind": "paper",
-      "year": 2000,
-      "how": "Hidetoshi Shimodaira analyzes the problem and corrects it with weights."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Environment and Distribution Shift",

@@ -13,14 +13,7 @@
     "keep logo in the middle, cropping",
     "printer: keep the text away from where we cut, but for a phone picture"
   ],
-  "examples": [
-    {
-      "work": "Android",
-      "kind": "software",
-      "year": null,
-      "how": "Adaptive icons must keep their key content in the central zone."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Web Application Manifest",

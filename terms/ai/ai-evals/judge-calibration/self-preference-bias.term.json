@@ -13,20 +13,7 @@
     "model favors own writing when scoring",
     "never let the baker judge his own bread, does that go for robots too"
   ],
-  "examples": [
-    {
-      "work": "LLM Evaluators Recognize and Favor Their Own Generations",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Links the preference of models for their own text to self-recognition."
-    },
-    {
-      "work": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Names it as a possible bias of model judges."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Self-Preference Bias in LLM-as-a-Judge",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "LLM-as-a-Judge (Wikipedia)",
+      "title": "LLM-as-a-Judge",
       "url": "https://en.wikipedia.org/wiki/LLM-as-a-Judge",
       "kind": "reference",
       "checked": "2027-01-01"

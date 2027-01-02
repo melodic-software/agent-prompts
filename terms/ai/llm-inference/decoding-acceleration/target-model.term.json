@@ -13,20 +13,7 @@
     "big checker in guess-ahead pair",
     "the chief physician who signs what the intern wrote, in ai terms"
   ],
-  "examples": [
-    {
-      "work": "Accelerating Large Language Model Decoding with Speculative Sampling",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Pairs a large model with a faster drafting one."
-    },
-    {
-      "work": "Fast Inference from Transformers via Speculative Decoding",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Names the large model whose output must stay unchanged."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Accelerating Large Language Model Decoding with Speculative Sampling",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Speculative decoding, Wikipedia",
+      "title": "Speculative decoding",
       "url": "https://en.wikipedia.org/wiki/Speculative_decoding",
       "kind": "reference",
       "checked": "2027-01-01"

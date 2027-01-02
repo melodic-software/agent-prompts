@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Docker",
-      "kind": "software",
-      "year": null,
-      "how": "Images can be fixed to one exact digest."
-    },
-    {
-      "work": "GitHub Actions",
-      "kind": "software",
-      "year": null,
-      "how": "Workflows can refer to an action by its exact commit."
-    },
-    {
       "work": "pip",
       "kind": "software",
       "year": null,

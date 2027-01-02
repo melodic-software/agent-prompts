@@ -13,14 +13,7 @@
     "fake leaning letters font lacks cursive",
     "tower of pisa: built straight and then tipped, that's how my leaning words look"
   ],
-  "examples": [
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "Its Character panel has a button for it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Fonts Module Level 4 (W3C)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Oblique type (Wikipedia)",
+      "title": "Oblique type",
       "url": "https://en.wikipedia.org/wiki/Oblique_type",
       "kind": "reference",
       "checked": "2027-01-01"

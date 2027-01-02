@@ -13,14 +13,7 @@
     "http 1.1 requests back to back",
     "ordering five drinks in one breath, barman serves them strictly first to last"
   ],
-  "examples": [
-    {
-      "work": "RFC 2068",
-      "kind": "standard",
-      "year": 1997,
-      "how": "Allows clients to send requests without waiting for each response."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9112: HTTP/1.1",

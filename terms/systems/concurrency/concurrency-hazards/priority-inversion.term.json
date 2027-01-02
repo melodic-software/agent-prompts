@@ -13,14 +13,7 @@
     "urgent thread blocked by unimportant one",
     "ambulance stuck behind a parked van whose driver is held up by chatting neighbors, in computers"
   ],
-  "examples": [
-    {
-      "work": "Mars Pathfinder landing",
-      "kind": "event",
-      "year": 1997,
-      "how": "The lander's computer reset repeatedly on Mars because of this fault."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Concurrent marking in V8",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Priority inversion - Wikipedia",
+      "title": "Priority inversion",
       "url": "https://en.wikipedia.org/wiki/Priority_inversion",
       "kind": "reference",
       "checked": "2027-01-01"

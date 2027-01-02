@@ -1,0 +1,37 @@
+{
+  "term": "Text style",
+  "aka": ["typography style"],
+  "meaning": "A saved, named set of font, size, thickness and line spacing, such as Title or Body, that you apply everywhere and change once.",
+  "definition": "Named, reusable set of typographic properties for one role in a design or document.",
+  "phrases": [
+    "change all headings in my document at once",
+    "save font, size and spacing together under one name",
+    "menu in my document editor offering Title, Heading and Body",
+    "i reformat forty headings by hand every time the boss changes his mind",
+    "figma lets me store font settings and reuse them by name",
+    "i click heading 1 and size, color and boldness all change together",
+    "reusable saved font settings",
+    "recipe card for letters: write it down once, cook every title from it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Material Design 3 in Compose",
+      "url": "https://developer.android.com/develop/ui/compose/designsystems/material3",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/adjust-titles-ver4e32ca5/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "figma.com",
+      "url": "https://www.figma.com/resource-library/typography-in-design/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

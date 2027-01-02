@@ -13,25 +13,18 @@
     "kernel network memory rmem_max size",
     "letterbox in the door: postman drops it, i empty it later, too small and mail falls out"
   ],
-  "examples": [
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "Lets administrators and programs set the sizes for network connections."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "tcp(7): Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/tcp.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
     {
       "title": "Open Versus Closed: A Cautionary Tale (paper)",
       "url": "https://www.usenix.org/legacy/event/nsdi06/tech/full_papers/schroeder/schroeder.pdf",
       "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "tcp(7): Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man7/tcp.7.html",
-      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

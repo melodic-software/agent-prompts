@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Make-A-Video: Text-to-Video Generation without Text-Video Data",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Extends an image generator to make clips from sentences."
-    },
-    {
       "work": "Runway",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Text-to-video model - Wikipedia",
+      "title": "Text-to-video",
       "url": "https://en.wikipedia.org/wiki/Text-to-video",
       "kind": "reference",
       "checked": "2027-01-01"

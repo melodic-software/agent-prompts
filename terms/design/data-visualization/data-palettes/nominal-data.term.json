@@ -13,14 +13,7 @@
     "just labels, no ranking",
     "apples, pears, plums, how do i sort the shelf if no sequence is right"
   ],
-  "examples": [
-    {
-      "work": "On the Theory of Scales of Measurement",
-      "kind": "paper",
-      "year": 1946,
-      "how": "S. S. Stevens introduces the four classic levels of measurement."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Encoding - Vega-Lite documentation",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Level of measurement: nominal data",
+      "title": "Nominal data",
       "url": "https://en.wikipedia.org/wiki/Nominal_data",
       "kind": "reference",
       "checked": "2027-01-01"

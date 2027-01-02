@@ -13,14 +13,7 @@
     "same picture travels between screens",
     "the actor stays on stage while the scenery behind him is swapped"
   ],
-  "examples": [
-    {
-      "work": "Photos (Apple)",
-      "kind": "software",
-      "year": null,
-      "how": "A tapped thumbnail grows into the full picture."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Shared element transitions in Compose, Android Developers",

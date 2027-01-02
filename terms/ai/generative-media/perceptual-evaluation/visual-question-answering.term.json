@@ -13,20 +13,7 @@
     "image plus question short answer benchmark",
     "kindergarten game, show a page and ask where the ball is, but for computers"
   ],
-  "examples": [
-    {
-      "work": "VizWiz Grand Challenge: Answering Visual Questions from Blind People",
-      "kind": "paper",
-      "year": 2018,
-      "how": "Collects photos and spoken questions from blind people."
-    },
-    {
-      "work": "VQA: Visual Question Answering",
-      "kind": "paper",
-      "year": 2015,
-      "how": "Defines the task and provides pictures, questions and answers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "VQA: Visual Question Answering",

@@ -13,26 +13,7 @@
     "text web protocol keep alive 1997",
     "one question, one answer, next question, just like at the town hall counter"
   ],
-  "examples": [
-    {
-      "work": "RFC 9112",
-      "kind": "standard",
-      "year": 2022,
-      "how": "The current definition of its message format."
-    },
-    {
-      "work": "RFC 2068",
-      "kind": "standard",
-      "year": 1997,
-      "how": "The first published specification of this version."
-    },
-    {
-      "work": "curl",
-      "kind": "software",
-      "year": null,
-      "how": "Prints the text request and response in verbose mode."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9112: HTTP/1.1",

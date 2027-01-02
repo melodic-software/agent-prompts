@@ -13,20 +13,7 @@
     "overloaded, backlog of waiting work",
     "the sink is full, the tap still runs and it spills over, but a server"
   ],
-  "examples": [
-    {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Names it as one of four golden signals for monitoring a service."
-    },
-    {
-      "work": "Systems Performance",
-      "kind": "book",
-      "year": 2013,
-      "how": "One of the three checks for every resource in the USE method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RateLimit header fields for HTTP (IETF draft)",

@@ -13,20 +13,7 @@
     "skips, undos, watch time as signal",
     "the waiter sees the plate come back half full, nobody has to complain"
   ],
-  "examples": [
-    {
-      "work": "Collaborative Filtering for Implicit Feedback Datasets",
-      "kind": "paper",
-      "year": 2008,
-      "how": "Recommends television shows from viewing behavior instead of ratings."
-    },
-    {
-      "work": "YouTube",
-      "kind": "website",
-      "year": null,
-      "how": "Recommendations draw on what people watch and for how long."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Collaborative Filtering, Spark documentation",

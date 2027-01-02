@@ -13,14 +13,7 @@
     "one sender one receiver address type",
     "whispering to one pupil instead of talking to the class, computer word for it"
   ],
-  "examples": [
-    {
-      "work": "RFC 4291",
-      "kind": "standard",
-      "year": 2006,
-      "how": "Defines unicast, anycast and multicast addresses for IPv6."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 4291: IP Version 6 Addressing Architecture",

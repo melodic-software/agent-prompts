@@ -13,14 +13,7 @@
     "bytes in flight speed times ping",
     "how much water sits inside the garden hose while the tap is running"
   ],
-  "examples": [
-    {
-      "work": "TCP Extensions for High Performance (RFC 7323)",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Adds larger windows for long, fast paths."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 8289: Controlled Delay Active Queue Management",

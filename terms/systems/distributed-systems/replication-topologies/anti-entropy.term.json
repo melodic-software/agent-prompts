@@ -13,26 +13,7 @@
     "sync drifted copies in background",
     "two librarians check their catalogs against each other every month, even for the dusty books"
   ],
-  "examples": [
-    {
-      "work": "Dynamo: Amazon's Highly Available Key-value Store",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Describes replica synchronization with Merkle trees."
-    },
-    {
-      "work": "Epidemic Algorithms for Replicated Database Maintenance",
-      "kind": "paper",
-      "year": 1987,
-      "how": "Introduces anti-entropy as one way to spread updates."
-    },
-    {
-      "work": "Apache Cassandra",
-      "kind": "software",
-      "year": null,
-      "how": "Its repair operation compares replicas with Merkle trees and streams the differences."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Riak KV documentation: Glossary",

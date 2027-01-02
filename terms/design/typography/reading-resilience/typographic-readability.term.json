@@ -1,0 +1,37 @@
+{
+  "term": "Typographic readability",
+  "aka": ["readability"],
+  "meaning": "How easily and comfortably people get through long passages of text, thanks to line length, line distance, size and layout, not whether single letters can be recognized.",
+  "definition": "Ease of reading running text comfortably, shaped by size, measure, leading, spacing and layout.",
+  "phrases": [
+    "my eyes get tired and I lose my place in long articles",
+    "make this long page more comfortable to read for an hour",
+    "e-reader settings for margins and line distance that make reading easier",
+    "visitors leave my blog after two paragraphs because the text is a strain",
+    "reader mode in safari makes a cluttered article pleasant to get through",
+    "the lines are so long that i keep starting the same one twice",
+    "long text easy on the eyes",
+    "grandpa gives up on this leaflet halfway, how should i lay it out so he keeps going"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 1.4.12: Text Spacing",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "figma.com",
+      "url": "https://www.figma.com/resource-library/typography-in-design/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gameaccessibilityguidelines.com",
+      "url": "https://gameaccessibilityguidelines.com/use-simple-clear-text-formatting/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

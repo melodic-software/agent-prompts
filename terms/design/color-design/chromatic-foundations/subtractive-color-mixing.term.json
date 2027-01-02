@@ -13,14 +13,7 @@
     "paint ink filter mixing darker",
     "i wear my red and my green sunglasses together and see almost nothing"
   ],
-  "examples": [
-    {
-      "work": "Inkjet printer",
-      "kind": "device",
-      "year": null,
-      "how": "Builds its colors from cyan, magenta, yellow and black inks."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Media Queries Level 5, W3C",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Subtractive color (Wikipedia)",
+      "title": "Subtractive color",
       "url": "https://en.wikipedia.org/wiki/Subtractive_color",
       "kind": "reference",
       "checked": "2027-01-01"

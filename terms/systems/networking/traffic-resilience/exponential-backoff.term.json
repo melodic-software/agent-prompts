@@ -13,14 +13,7 @@
     "double waiting time between retries",
     "kid hears no to ice cream and waits twice as long each time before asking again"
   ],
-  "examples": [
-    {
-      "work": "IEEE 802.3 (Ethernet)",
-      "kind": "standard",
-      "year": 1983,
-      "how": "Devices lengthen the possible random wait after repeated collisions on a shared cable."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Exponential Backoff And Jitter (AWS Architecture Blog)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Exponential backoff (Wikipedia)",
+      "title": "Exponential backoff",
       "url": "https://en.wikipedia.org/wiki/Exponential_backoff",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "load balancer that knows saved prompts",
     "barber shop: go to the one who already did half of your hair, not to whoever is free"
   ],
-  "examples": [
-    {
-      "work": "Ray Serve",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a request router that looks at matching prompt beginnings."
-    },
-    {
-      "work": "SGLang",
-      "kind": "software",
-      "year": null,
-      "how": "Its router prefers workers that hold a matching cache."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Prefix-aware routing (Ray Serve LLM documentation)",

@@ -13,20 +13,7 @@
     "delay limit holds after unknown time",
     "trains are late for who knows how long, but some day the timetable holds again"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Names it as the most realistic assumption for many real systems."
-    },
-    {
-      "work": "Consensus in the Presence of Partial Synchrony",
-      "kind": "paper",
-      "year": 1988,
-      "how": "Introduces the idea and algorithms for reaching agreement under it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Consensus in the Presence of Partial Synchrony",

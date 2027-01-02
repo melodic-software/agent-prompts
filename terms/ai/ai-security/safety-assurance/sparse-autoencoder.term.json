@@ -13,26 +13,7 @@
     "sort ai's mixed thoughts into labels",
     "prism for the computer's brain, muddy light goes in and clean colours come out"
   ],
-  "examples": [
-    {
-      "work": "Scaling Monosemanticity",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Extracts millions of features from a commercial language model"
-    },
-    {
-      "work": "Towards Monosemanticity",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Splits a small model's activity into mostly understandable features"
-    },
-    {
-      "work": "Neuronpedia",
-      "kind": "website",
-      "year": null,
-      "how": "Lets visitors browse features and the texts that activate them"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Mechanistic interpretability",

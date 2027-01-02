@@ -13,20 +13,7 @@
     "does reply fit the question, score",
     "teacher wrote off topic under my essay, i need that mark for a chatbot"
   ],
-  "examples": [
-    {
-      "work": "Ragas: Automated Evaluation of Retrieval Augmented Generation",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Defines it as one of its measures that need no reference answer."
-    },
-    {
-      "work": "TruLens",
-      "kind": "software",
-      "year": null,
-      "how": "Scores it as one of the three checks in its RAG triad."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Ragas: Response Relevancy",

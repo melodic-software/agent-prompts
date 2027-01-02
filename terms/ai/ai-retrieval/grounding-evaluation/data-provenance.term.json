@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "C2PA technical specification",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines signed records of how a photo or video was made and edited."
-    },
-    {
       "work": "W3C PROV",
       "kind": "standard",
       "year": 2013,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Data provenance - Wikipedia",
+      "title": "Data provenance",
       "url": "https://en.wikipedia.org/wiki/Data_provenance",
       "kind": "reference",
       "checked": "2027-01-01"

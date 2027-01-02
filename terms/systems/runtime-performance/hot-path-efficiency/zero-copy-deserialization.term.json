@@ -25,12 +25,6 @@
       "kind": "software",
       "year": null,
       "how": "Format whose fields can be read without unpacking the message."
-    },
-    {
-      "work": "rkyv",
-      "kind": "software",
-      "year": null,
-      "how": "Rust library that reads stored data in place."
     }
   ],
   "sources": [

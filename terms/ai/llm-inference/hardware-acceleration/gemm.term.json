@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Anatomy of High-Performance Matrix Multiplication",
-      "kind": "paper",
-      "year": 2008,
-      "how": "Goto and van de Geijn explain how to make this routine fast."
-    },
-    {
-      "work": "A Set of Level 3 Basic Linear Algebra Subprograms",
-      "kind": "paper",
-      "year": 1990,
-      "how": "Defines the routine as part of a standard library interface."
-    },
-    {
       "work": "OpenBLAS",
       "kind": "software",
       "year": null,

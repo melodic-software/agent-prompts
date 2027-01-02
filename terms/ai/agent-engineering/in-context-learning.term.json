@@ -1,0 +1,36 @@
+{
+  "term": "In-context learning",
+  "aka": ["ICL"],
+  "meaning": "Showing a chatbot a few worked examples in your message, after which it handles the next case the same way, without being retrained.",
+  "definition": "Ability of a language model to perform a task from examples in its prompt, without weight updates.",
+  "phrases": [
+    "chatbot copies the pattern after I paste a few examples",
+    "teach an AI a new task without retraining it",
+    "why does giving sample answers in my message improve the reply",
+    "i have no training budget and want the model to follow my format",
+    "i paste three review and label pairs, then it labels the fourth",
+    "learning from examples inside prompt",
+    "like showing a new temp two filled forms and they do the third"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TeleAI-Safety: A comprehensive LLM jailbreaking benchmark towards attacks, defenses, and evaluations",
+      "url": "https://arxiv.org/html/2512.05485v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aclanthology.org",
+      "url": "https://aclanthology.org/2024.emnlp-main.520.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

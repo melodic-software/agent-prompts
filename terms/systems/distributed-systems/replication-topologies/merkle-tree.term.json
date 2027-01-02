@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Bitcoin: A Peer-to-Peer Electronic Cash System",
-      "kind": "paper",
-      "year": 2008,
-      "how": "Each block summarizes its payments in one root hash."
-    },
-    {
       "work": "Git",
       "kind": "software",
       "year": null,

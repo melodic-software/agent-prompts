@@ -13,23 +13,16 @@
     "kernel code mapped into every process",
     "they hung a clock in the waiting room so nobody has to knock and ask"
   ],
-  "examples": [
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "Maps it into programs, mainly for fast clock reading."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "vdso(7), Linux manual page",
       "url": "https://man7.org/linux/man-pages/man7/vdso.7.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "vDSO (Wikipedia)",
+      "title": "VDSO",
       "url": "https://en.wikipedia.org/wiki/VDSO",
       "kind": "reference",
       "checked": "2027-01-01"

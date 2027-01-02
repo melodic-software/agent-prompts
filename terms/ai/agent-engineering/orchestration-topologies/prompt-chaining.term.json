@@ -13,14 +13,7 @@
     "one answer feeds the next question",
     "bucket brigade at a fire, each ai question hands on its bucket"
   ],
-  "examples": [
-    {
-      "work": "LangChain",
-      "kind": "software",
-      "year": null,
-      "how": "Developers connect prompts and models so that outputs flow into the next step."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Building effective agents (Anthropic)",

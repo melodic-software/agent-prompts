@@ -13,20 +13,7 @@
     "single key value set, all heads",
     "whole orchestra plays from one sheet of music instead of everybody having a copy"
   ],
-  "examples": [
-    {
-      "work": "PaLM: Scaling Language Modeling with Pathways",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Uses it to make generation cheaper."
-    },
-    {
-      "work": "Fast Transformer Decoding: One Write-Head is All You Need",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Introduces the idea."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",

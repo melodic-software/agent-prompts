@@ -13,20 +13,7 @@
     "cpu wrong guess if statement penalty",
     "waiter brings the usual, i wanted soup, all back to the kitchen, but in a chip"
   ],
-  "examples": [
-    {
-      "work": "Computer Architecture: A Quantitative Approach",
-      "kind": "book",
-      "year": 1990,
-      "how": "Explains what wrong guesses cost a pipelined processor."
-    },
-    {
-      "work": "Stack Overflow",
-      "kind": "website",
-      "year": null,
-      "how": "A famous question asks why processing a sorted array is faster."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Branch misprediction",

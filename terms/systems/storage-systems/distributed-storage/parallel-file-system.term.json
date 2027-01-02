@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Formerly GPFS; many nodes access the same files at once."
-    },
-    {
-      "work": "Lustre",
-      "kind": "software",
-      "year": null,
-      "how": "Widely used on supercomputers, with files striped over many servers."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Parallel file system (Wikipedia)",
+      "title": "Parallel file system",
       "url": "https://en.wikipedia.org/wiki/Parallel_file_system",
       "kind": "reference",
       "checked": "2027-01-01"

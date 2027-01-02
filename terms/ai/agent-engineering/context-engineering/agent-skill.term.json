@@ -13,20 +13,7 @@
     "folder of instructions ai opens itself",
     "recipe card box for a robot, it only takes out today's dish"
   ],
-  "examples": [
-    {
-      "work": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
-      "kind": "paper",
-      "year": 2023,
-      "how": "A Minecraft-playing agent builds a library of reusable code for abilities."
-    },
-    {
-      "work": "Claude Code",
-      "kind": "software",
-      "year": null,
-      "how": "Loads folders of instructions when a request matches their description."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Agent Skills",

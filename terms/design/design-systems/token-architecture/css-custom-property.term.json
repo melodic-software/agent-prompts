@@ -13,14 +13,7 @@
     "reusable color value in stylesheet",
     "named paint bucket, refill it and every wall changes, on a website"
   ],
-  "examples": [
-    {
-      "work": "Bootstrap",
-      "kind": "software",
-      "year": null,
-      "how": "Exposes its colors and component values under names that start with --bs-."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Custom Properties for Cascading Variables Module Level 1",

@@ -13,20 +13,7 @@
     "which number becomes which look",
     "i translate languages, here a table becomes a picture, what stands for what"
   ],
-  "examples": [
-    {
-      "work": "Tableau",
-      "kind": "software",
-      "year": null,
-      "how": "Users drag data fields onto color, size, label and position."
-    },
-    {
-      "work": "Vega-Lite",
-      "kind": "software",
-      "year": null,
-      "how": "Each chart description states which field sets which property."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Encoding - Vega-Lite documentation",

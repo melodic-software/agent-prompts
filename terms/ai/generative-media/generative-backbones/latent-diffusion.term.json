@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "High-Resolution Image Synthesis with Latent Diffusion Models",
-      "kind": "paper",
-      "year": 2021,
-      "how": "Introduces the method and shows its lower computing cost."
-    },
-    {
       "work": "Stable Diffusion",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Latent diffusion model, Wikipedia",
+      "title": "Latent diffusion model",
       "url": "https://en.wikipedia.org/wiki/Latent_diffusion_model",
       "kind": "reference",
       "checked": "2027-01-01"

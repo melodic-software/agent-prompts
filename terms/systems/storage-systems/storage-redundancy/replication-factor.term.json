@@ -13,26 +13,7 @@
     "number of copies per item",
     "how many spare keys should i have cut, but for data"
   ],
-  "examples": [
-    {
-      "work": "Apache Cassandra",
-      "kind": "software",
-      "year": null,
-      "how": "Set for each keyspace to choose how many nodes hold a row."
-    },
-    {
-      "work": "Apache Kafka",
-      "kind": "software",
-      "year": null,
-      "how": "Set for each topic to choose how many brokers hold a partition."
-    },
-    {
-      "work": "Hadoop Distributed File System",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps several copies of each file block, three by default."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Apache Cassandra documentation: Dynamo",

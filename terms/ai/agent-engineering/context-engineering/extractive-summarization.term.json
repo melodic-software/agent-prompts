@@ -1,0 +1,43 @@
+{
+  "term": "Extractive summarization",
+  "aka": [],
+  "meaning": "Shortening a long text by picking out its most important sentences and keeping them word for word, instead of rewording them.",
+  "definition": "Summarization that selects the most important source sentences and copies them verbatim.",
+  "phrases": [
+    "shorten an article using only its original sentences",
+    "I want a short version that does not change any wording",
+    "news app shows three key sentences copied straight from the article",
+    "i have to quote and not paraphrase, just give me the five lines that matter",
+    "reddit's autotldr bot posting the top sentences of an article",
+    "it's shorter, but every line in it is also in the long one",
+    "shorten text, keep original sentences",
+    "going over a book with a yellow marker and copying out only the yellow bits"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2403.02901v2.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "www.osti.gov",
+      "url": "https://www.osti.gov/servlets/purl/2462994",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Automatic summarization",
+      "url": "https://en.wikipedia.org/wiki/Automatic_summarization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is text summarization?",
+      "url": "https://www.ibm.com/topics/text-summarization",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

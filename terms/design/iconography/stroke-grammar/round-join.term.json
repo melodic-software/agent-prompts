@@ -1,0 +1,31 @@
+{
+  "term": "Round join",
+  "aka": [],
+  "meaning": "Where two thick lines meet, the outside of the corner is a smooth curve instead of a point or a flat cut.",
+  "definition": "Line join rounding the outer corner with a circular arc as wide as the stroke.",
+  "phrases": [
+    "corners of my line drawing should look soft",
+    "get rid of the spikes where two lines meet",
+    "friendly line symbols whose bends are soft on the outside",
+    "my logo's bends look aggressive, i want them gentle where two lines meet",
+    "illustrator's middle corner button, which makes a bent line look like a pipe",
+    "i drew a thick letter l and the outside of the bend is curved",
+    "curved outside corner, thick lines",
+    "like a bent garden hose or an elbow, no sharp edge at the bend"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shape attributes, paint operations and path operations, After Effects, Adobe",
+      "url": "https://helpx.adobe.com/after-effects/using/shape-attributes-paint-operations-path.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "opentoonz.readthedocs.io",
+      "url": "https://opentoonz.readthedocs.io/en/latest/drawing_animation_levels.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

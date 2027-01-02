@@ -13,14 +13,7 @@
     "new training wipes old knowledge",
     "learned italian and now all my french is gone, does that happen to computers too"
   ],
-  "examples": [
-    {
-      "work": "Overcoming catastrophic forgetting in neural networks",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Protects important weights so a network can learn several tasks in turn."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Overcoming catastrophic forgetting in neural networks",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Catastrophic interference - Wikipedia",
+      "title": "Catastrophic forgetting",
       "url": "https://en.wikipedia.org/wiki/Catastrophic_forgetting",
       "kind": "reference",
       "checked": "2027-01-01"

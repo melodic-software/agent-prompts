@@ -13,20 +13,7 @@
     "fake entry in assistant's notebook",
     "somebody wrote in the robot's diary at night and in the morning it believes it"
   ],
-  "examples": [
-    {
-      "work": "OWASP Top 10 for Agentic Applications",
-      "kind": "standard",
-      "year": 2025,
-      "how": "Lists memory and context poisoning among the main risks."
-    },
-    {
-      "work": "AgentPoison",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Attacks agents by poisoning their memory or knowledge base."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "AgentLAB: Benchmarking LLM Agents against Long-Horizon Attacks",

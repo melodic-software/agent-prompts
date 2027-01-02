@@ -1,0 +1,31 @@
+{
+  "term": "object-fit: contain",
+  "aka": ["contain", "aspect fit"],
+  "meaning": "The whole picture is shown inside its box without cutting or stretching anything, even if that leaves empty strips at the sides or above and below.",
+  "definition": "CSS value that scales replaced content to fit wholly inside its box, preserving aspect ratio.",
+  "phrases": [
+    "show the entire picture in its box, empty strips are fine",
+    "my logo gets cut off at the edges of its frame",
+    "black bars beside an upright video in a wide player",
+    "customers complain that the top of the bottle is missing in our product pictures",
+    "a cinema film on my tv with black strips above and below",
+    "the picture gets smaller until all of it fits and some blank space is left over",
+    "entire image visible, gaps allowed",
+    "i frame prints, shrink it until it fits the frame and never trim it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "renpy.org",
+      "url": "https://www.renpy.org/doc/html/transform_properties.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "object-fit (MDN Web Docs)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

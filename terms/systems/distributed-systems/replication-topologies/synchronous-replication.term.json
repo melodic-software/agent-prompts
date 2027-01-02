@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Compares waiting for followers with not waiting."
-    },
-    {
-      "work": "Spanner: Google's Globally-Distributed Database",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Describes a database that copies data synchronously across data centers."
-    },
-    {
       "work": "PostgreSQL",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Replication (computing) (Wikipedia)",
+      "title": "Replication (computing)",
       "url": "https://en.wikipedia.org/wiki/Replication_(computing)",
       "kind": "reference",
       "checked": "2027-01-01"

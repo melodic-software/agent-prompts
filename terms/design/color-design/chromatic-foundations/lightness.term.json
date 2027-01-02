@@ -13,20 +13,7 @@
     "how pale or dark color",
     "hair goes from level one black to level ten blond, is there that for colors"
   ],
-  "examples": [
-    {
-      "work": "CSS Color Module Level 4",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Several of its color notations have a number for it."
-    },
-    {
-      "work": "A Color Notation",
-      "kind": "book",
-      "year": 1905,
-      "how": "Munsell orders colors from dark to light and calls this value."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color HDR Module Level 1",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Lightness - Wikipedia",
+      "title": "Lightness",
       "url": "https://en.wikipedia.org/wiki/Lightness",
       "kind": "reference",
       "checked": "2027-01-01"

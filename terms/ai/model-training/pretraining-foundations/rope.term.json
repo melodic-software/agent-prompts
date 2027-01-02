@@ -13,26 +13,7 @@
     "rotate query key vectors by position",
     "every word does a bigger spin the later it stands in line"
   ],
-  "examples": [
-    {
-      "work": "LLaMA: Open and Efficient Foundation Language Models",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Uses it in every layer instead of fixed position vectors."
-    },
-    {
-      "work": "PaLM: Scaling Language Modeling with Pathways",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Uses it to represent positions in long texts."
-    },
-    {
-      "work": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
-      "kind": "paper",
-      "year": 2021,
-      "how": "Introduces the method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Utilities for Rotary Embedding, Transformers documentation",

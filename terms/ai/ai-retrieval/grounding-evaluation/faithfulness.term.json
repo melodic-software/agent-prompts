@@ -13,20 +13,7 @@
     "reply true to my documents",
     "court interpreter must say exactly what was said, no more and no less"
   ],
-  "examples": [
-    {
-      "work": "Ragas: Automated Evaluation of Retrieval Augmented Generation",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Defines it as the share of answer statements supported by the context."
-    },
-    {
-      "work": "Vectara Hallucination Leaderboard",
-      "kind": "website",
-      "year": null,
-      "how": "Ranks language models by how often their summaries stray from the source."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Ragas: Faithfulness",

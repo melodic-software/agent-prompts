@@ -13,26 +13,7 @@
     "ai creativity randomness dial",
     "how hot is the robot's head, cold he is strict, hot he babbles"
   ],
-  "examples": [
-    {
-      "work": "Google AI Studio",
-      "kind": "website",
-      "year": null,
-      "how": "Lists it among the run settings of a prompt."
-    },
-    {
-      "work": "Ollama",
-      "kind": "software",
-      "year": null,
-      "how": "Lets users set it for each local model."
-    },
-    {
-      "work": "OpenAI Playground",
-      "kind": "website",
-      "year": null,
-      "how": "Shows it as a slider next to the prompt."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "How to generate text, Hugging Face",

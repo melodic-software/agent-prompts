@@ -13,20 +13,7 @@
     "compress trained model afterwards, no retraining",
     "like saving a photo as a smaller jpeg, nobody takes the picture again, but for a chatbot"
   ],
-  "examples": [
-    {
-      "work": "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Protects the weights that matter most while it rounds."
-    },
-    {
-      "work": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Rounds the weights of very large models after training."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Hugging Face: Quantization concepts",

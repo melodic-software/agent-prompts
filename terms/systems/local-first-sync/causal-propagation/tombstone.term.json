@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Writes such markers for deletions and removes them during compaction."
-    },
-    {
-      "work": "Apache Kafka",
-      "kind": "software",
-      "year": null,
-      "how": "A record without a value marks its key as deleted in compacted topics."
     }
   ],
   "sources": [
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Tombstone (data store) (Wikipedia)",
+      "title": "Tombstone (data store)",
       "url": "https://en.wikipedia.org/wiki/Tombstone_(data_store)",
       "kind": "reference",
       "checked": "2027-01-01"

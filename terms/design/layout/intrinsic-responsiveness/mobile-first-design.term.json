@@ -13,20 +13,7 @@
     "plan for phones before computers",
     "pack the small suitcase before the big one, but for websites"
   ],
-  "examples": [
-    {
-      "work": "Mobile First",
-      "kind": "book",
-      "year": 2011,
-      "how": "Luke Wroblewski's book argues for this way of working."
-    },
-    {
-      "work": "Bootstrap",
-      "kind": "software",
-      "year": null,
-      "how": "Its styles start from small screens and add rules for larger ones."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Mobile First (MDN Glossary)",

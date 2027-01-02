@@ -13,20 +13,7 @@
     "move equal points slightly apart",
     "coins stacked in one pile, i push them a bit so i can count them"
   ],
-  "examples": [
-    {
-      "work": "ggplot2",
-      "kind": "software",
-      "year": null,
-      "how": "A ready-made layer shifts points at random."
-    },
-    {
-      "work": "seaborn",
-      "kind": "software",
-      "year": null,
-      "how": "Its strip plots spread points sideways at random."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ggplot2: Jittered points",

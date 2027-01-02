@@ -13,20 +13,7 @@
     "delay until response begins",
     "how long the comedian waits before he opens his mouth, how fast he talks after is another matter"
   ],
-  "examples": [
-    {
-      "work": "MLPerf Inference",
-      "kind": "standard",
-      "year": 2019,
-      "how": "Limits it in the server tests for language models."
-    },
-    {
-      "work": "Artificial Analysis",
-      "kind": "website",
-      "year": null,
-      "how": "Compares AI providers by this delay and by output speed."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Metrics, NVIDIA NIM LLM benchmarking",

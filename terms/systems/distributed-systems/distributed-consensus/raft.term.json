@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "In Search of an Understandable Consensus Algorithm",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Diego Ongaro and John Ousterhout present the algorithm."
-    },
-    {
       "work": "CockroachDB",
       "kind": "software",
       "year": null,
       "how": "Keeps the copies of each data range in agreement with it."
-    },
-    {
-      "work": "Consul",
-      "kind": "software",
-      "year": null,
-      "how": "Its servers use it to agree on the stored state."
     },
     {
       "work": "etcd",

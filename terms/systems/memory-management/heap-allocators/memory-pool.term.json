@@ -13,14 +13,7 @@
     "preallocated equal blocks fast reuse",
     "towel stack at the swimming bath: borrow one, give it back, for a program's memory"
   ],
-  "examples": [
-    {
-      "work": "Boost C++ Libraries",
-      "kind": "software",
-      "year": null,
-      "how": "Include a Pool library for fast allocation of equal-sized blocks."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Boost.Lockfree documentation",

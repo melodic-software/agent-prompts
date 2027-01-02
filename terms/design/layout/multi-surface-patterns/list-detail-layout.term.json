@@ -13,20 +13,7 @@
     "pick left, read right app screen",
     "like pointing at a dish on the menu and the recipe lies beside it"
   ],
-  "examples": [
-    {
-      "work": "Apple Mail",
-      "kind": "software",
-      "year": null,
-      "how": "On a computer, selecting a message in the list shows it alongside."
-    },
-    {
-      "work": "Microsoft Outlook",
-      "kind": "software",
-      "year": null,
-      "how": "The message list can sit beside a reading pane."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Canonical layouts",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Master–detail interface, Wikipedia",
+      "title": "Master-detail interface",
       "url": "https://en.wikipedia.org/wiki/Master-detail_interface",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "clipped updates reinforcement learning",
     "with horses i change only a little each day, do robots learn that way"
   ],
-  "examples": [
-    {
-      "work": "Dota 2 with Large Scale Deep Reinforcement Learning",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Trains the OpenAI Five bots with it through self-play."
-    },
-    {
-      "work": "Proximal Policy Optimization Algorithms",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Introduces the algorithm."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Proximal policy optimization",

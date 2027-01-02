@@ -1,0 +1,37 @@
+{
+  "term": "Activation function",
+  "aka": [],
+  "meaning": "The small bending step inside each unit of a brain-like network that decides how strongly the unit passes on its signal.",
+  "definition": "Function, usually nonlinear, applied to a neuron's weighted input to produce its output.",
+  "phrases": [
+    "what decides how strongly a neuron in the network fires",
+    "my stacked layers act like one straight line, what is missing",
+    "S-shaped or hinge-shaped curve drawn inside a neuron diagram",
+    "my network only learns straight boundaries however many layers i add",
+    "relu, sigmoid and tanh in the playground demo, what are they collectively",
+    "each circle sums its inputs and then squashes the total through a curve",
+    "nonlinear curve on neuron output",
+    "is it the on off switch thing that makes the brain cell fire"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Random Feature Representation Boosting",
+      "url": "https://arxiv.org/html/2501.18283v3",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real-Time Volume-Rendering Image Denoising Based on Spatiotemporal Weighted Kernel Prediction - PMC",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12028196/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "redo logged changes at boot",
     "like a bookkeeper re-entering last night's receipts after the lights went out, on a disk"
   ],
-  "examples": [
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "The ext4 file system does this when mounted after a crash."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Applies its write-ahead log again when starting after a crash."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ext4 General Information, Linux kernel",

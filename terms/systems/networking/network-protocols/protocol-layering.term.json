@@ -13,20 +13,7 @@
     "each level serves the one above",
     "letter in envelope in mailbag in truck, nobody needs to know the others' work, but networks"
   ],
-  "examples": [
-    {
-      "work": "RFC 1122",
-      "kind": "standard",
-      "year": 1989,
-      "how": "Describes the layers of internet hosts."
-    },
-    {
-      "work": "Wireshark",
-      "kind": "software",
-      "year": null,
-      "how": "Shows each captured packet broken down by layer."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 793: Transmission Control Protocol",

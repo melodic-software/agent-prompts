@@ -13,26 +13,7 @@
     "distance penalty attention scores slopes",
     "that thing a suspect needs, but about how far apart words are"
   ],
-  "examples": [
-    {
-      "work": "BLOOM",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Multilingual open language model that uses it for word order."
-    },
-    {
-      "work": "Train Short, Test Long",
-      "kind": "paper",
-      "year": 2021,
-      "how": "The paper that introduced the method."
-    },
-    {
-      "work": "MPT-7B",
-      "kind": "software",
-      "year": null,
-      "how": "Open language model that uses this method instead of position embeddings."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Optimizing LLMs for Speed and Memory (Hugging Face Transformers)",

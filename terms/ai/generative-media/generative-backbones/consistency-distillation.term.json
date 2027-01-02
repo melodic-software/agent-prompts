@@ -13,20 +13,7 @@
     "jump from any noise to result",
     "pupil who can finish the master's half-done drawing from any point in one stroke"
   ],
-  "examples": [
-    {
-      "work": "Consistency Models",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Introduces models that map any noise level straight to the result."
-    },
-    {
-      "work": "Latent Consistency Models",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Applies the idea to fast, high-resolution image generation."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Consistency Models",

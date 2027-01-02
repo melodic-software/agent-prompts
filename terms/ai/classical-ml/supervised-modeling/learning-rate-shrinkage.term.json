@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Greedy Function Approximation: A Gradient Boosting Machine",
-      "kind": "paper",
-      "year": 2001,
-      "how": "Friedman shows that small steps improve predictions on new data."
-    },
-    {
       "work": "XGBoost",
       "kind": "software",
       "year": null,

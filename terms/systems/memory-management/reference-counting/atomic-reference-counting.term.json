@@ -13,20 +13,7 @@
     "thread-safe owner count shared pointer",
     "like two doormen with clickers at two doors who never miscount a guest"
   ],
-  "examples": [
-    {
-      "work": "Rust",
-      "kind": "software",
-      "year": null,
-      "how": "Its Arc type shares a value between threads this way."
-    },
-    {
-      "work": "Swift",
-      "kind": "software",
-      "year": null,
-      "how": "Counts references to class instances with atomic operations by default."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Shared-State Concurrency - The Rust Programming Language",

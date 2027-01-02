@@ -13,20 +13,7 @@
     "merge adjacent free chunks",
     "like taking out the wall between two empty rooms to make one big hall"
   ],
-  "examples": [
-    {
-      "work": "GNU C Library",
-      "kind": "software",
-      "year": null,
-      "how": "Its malloc merges neighboring free chunks."
-    },
-    {
-      "work": "Linux kernel",
-      "kind": "software",
-      "year": null,
-      "how": "Its page allocator merges free neighbors into larger blocks."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physical Page Allocation",

@@ -13,20 +13,7 @@
     "virus inside downloaded model weights",
     "took the lid off the jar with the robot's brain and something jumped out"
   ],
-  "examples": [
-    {
-      "work": "Hugging Face Hub",
-      "kind": "website",
-      "year": null,
-      "how": "Scans uploaded model files and flags suspicious pickle imports"
-    },
-    {
-      "work": "PyTorch",
-      "kind": "software",
-      "year": null,
-      "how": "Its traditional model files use pickle, so its documentation warns about untrusted files"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "pickle: Python object serialization",

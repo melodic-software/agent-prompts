@@ -13,20 +13,7 @@
     "old position, new position, javascript slide",
     "warehouse worker: note old shelf, note new shelf, then roll the box over"
   ],
-  "examples": [
-    {
-      "work": "GSAP",
-      "kind": "software",
-      "year": null,
-      "how": "Has a plugin named after the technique"
-    },
-    {
-      "work": "Vue",
-      "kind": "software",
-      "year": null,
-      "how": "TransitionGroup uses it to move list items to new places"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Paul Lewis: FLIP Your Animations",

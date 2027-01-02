@@ -13,14 +13,7 @@
     "mpi border rows swap",
     "quilters show each other the rim of their square so the pattern fits, but for computers"
   ],
-  "examples": [
-    {
-      "work": "Weather Research and Forecasting Model (WRF)",
-      "kind": "software",
-      "year": null,
-      "how": "Neighboring processors swap the edges of their map patches during a forecast."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "MPI - PyOP2 documentation",

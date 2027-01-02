@@ -13,20 +13,7 @@
     "mix of zeroing and shrinking penalty",
     "stretchy fishing mesh for statistics that keeps all the big fish together"
   ],
-  "examples": [
-    {
-      "work": "Regularization and variable selection via the elastic net",
-      "kind": "paper",
-      "year": 2005,
-      "how": "Introduces the method and tests it on gene data."
-    },
-    {
-      "work": "glmnet",
-      "kind": "software",
-      "year": null,
-      "how": "Fits linear models with a mix of both penalties."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Linear Models",

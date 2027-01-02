@@ -13,26 +13,7 @@
     "story told with graphs",
     "i write screenplays, can a row of diagrams have a hero and an ending"
   ],
-  "examples": [
-    {
-      "work": "The Fallen of World War II",
-      "kind": "film",
-      "year": 2015,
-      "how": "Animated charts tell the human cost of the war."
-    },
-    {
-      "work": "Narrative Visualization: Telling Stories with Data",
-      "kind": "paper",
-      "year": 2010,
-      "how": "Maps out the genres and structures of such stories."
-    },
-    {
-      "work": "An Inconvenient Truth",
-      "kind": "film",
-      "year": 2006,
-      "how": "Al Gore builds his climate argument around projected charts."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Narrative Visualization: Telling Stories with Data (PDF)",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Data storytelling - Wikipedia",
+      "title": "Data storytelling",
       "url": "https://en.wikipedia.org/wiki/Data_storytelling",
       "kind": "reference",
       "checked": "2027-01-01"

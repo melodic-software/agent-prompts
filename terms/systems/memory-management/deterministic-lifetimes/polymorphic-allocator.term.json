@@ -13,14 +13,7 @@
     "runtime chosen memory source c++ containers",
     "one plug for every socket, so that a list can draw memory from anywhere"
   ],
-  "examples": [
-    {
-      "work": "C++17",
-      "kind": "standard",
-      "year": 2017,
-      "how": "Adds std::pmr with polymorphic_allocator and ready-made memory resources."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "N3916: Polymorphic Memory Resources",

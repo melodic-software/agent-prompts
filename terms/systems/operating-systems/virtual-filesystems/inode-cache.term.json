@@ -13,14 +13,7 @@
     "file sizes and dates kept in ram",
     "clerk keeps the index cards of files on his desk, no walk to the cellar"
   ],
-  "examples": [
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "The tool slabtop shows memory used by cached inodes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Documentation for /proc/sys/vm/ (Linux kernel documentation)",

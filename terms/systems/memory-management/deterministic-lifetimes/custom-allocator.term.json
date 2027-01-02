@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Its containers accept an allocator as a template parameter."
-    },
-    {
-      "work": "Zig",
-      "kind": "software",
-      "year": null,
-      "how": "Functions that need memory conventionally receive an allocator as an argument."
     }
   ],
   "sources": [

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Stores keys and values in two bits with different groupings."
-    },
-    {
       "work": "llama.cpp",
       "kind": "software",
       "year": null,

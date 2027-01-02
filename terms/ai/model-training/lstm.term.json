@@ -1,0 +1,37 @@
+{
+  "term": "LSTM",
+  "aka": ["long short-term memory"],
+  "meaning": "A program that reads a sequence step by step and decides at each step what to remember, what to forget and what to pass on.",
+  "definition": "RNN with gated memory cells that retain information across long sequences.",
+  "phrases": [
+    "network that remembers things from much earlier in a sequence",
+    "step-by-step sequence model with gates for forgetting and remembering",
+    "older AI for handwriting and speech that keeps a memory",
+    "my sequence predictor forgets what happened a hundred steps ago",
+    "what google translate and phone voice typing ran on in the mid 2010s",
+    "boxes in a chain, each with little valves letting information through or not",
+    "gated memory for long sequences",
+    "a network with a notepad it can write in and rub out as it reads"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "[2012.13392] Deep Learning-Based Human Pose Estimation: A Survey",
+      "url": "https://ar5iv.labs.arxiv.org/html/2012.13392",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ai4lt.iar.kit.edu",
+      "url": "https://ai4lt.iar.kit.edu/334.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

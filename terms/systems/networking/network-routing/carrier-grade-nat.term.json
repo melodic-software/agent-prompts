@@ -13,14 +13,7 @@
     "isp shares public ip between homes",
     "whole apartment block has one doorbell, so visitors never find my flat"
   ],
-  "examples": [
-    {
-      "work": "Starlink",
-      "kind": "device",
-      "year": null,
-      "how": "Standard home service places customers behind shared public IPv4 addresses."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 6888: Common Requirements for Carrier-Grade NATs",

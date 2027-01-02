@@ -1,0 +1,56 @@
+{
+  "term": "Vibe coding",
+  "aka": [],
+  "meaning": "Someone builds an app just by telling an AI what they want, never reads the program text, and judges only whether it seems to run.",
+  "definition": "AI-assisted programming by natural-language prompting, accepting generated code without careful review.",
+  "phrases": [
+    "I built an app with AI and have no idea how it works inside",
+    "make a small app by just describing it, without programming",
+    "weekend project: accept everything the AI writes and paste errors back",
+    "i can't program but i want a working website just by chatting",
+    "that thing andrej karpathy tweeted about, where you forget the code even exists",
+    "i say 'make the button blue', it does it, i never look at the files",
+    "build app by chatting, code unread",
+    "my nephew makes games by talking to the computer and can't write a single line himself"
+  ],
+  "examples": [
+    {
+      "work": "Lovable",
+      "kind": "software",
+      "year": null,
+      "how": "Builds web apps from descriptions in a chat."
+    },
+    {
+      "work": "Replit",
+      "kind": "software",
+      "year": null,
+      "how": "Its agent builds and runs apps from a described wish."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vibe coding",
+      "url": "https://en.wikipedia.org/wiki/Vibe_coding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "martinfowler.com",
+      "url": "https://martinfowler.com/bliki/VibeCoding.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "kromatic.com",
+      "url": "https://kromatic.com/real-startup-book/4-evaluative-product-experiments/product-prototyping/vibe-coded-disposable-mvp/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "thedesignsystem.guide",
+      "url": "https://thedesignsystem.guide/agentic-design-systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

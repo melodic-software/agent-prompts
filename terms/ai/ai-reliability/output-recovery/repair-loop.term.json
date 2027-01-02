@@ -13,14 +13,7 @@
     "wrong format, send back, try again",
     "like the clerk who hands my form back with a note until every box is right"
   ],
-  "examples": [
-    {
-      "work": "Instructor",
-      "kind": "software",
-      "year": null,
-      "how": "Sends validation errors back to the model and asks again."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Title: Is Three the Magic Number? An Empirical Evaluation of LLM-Based Repair Loops",

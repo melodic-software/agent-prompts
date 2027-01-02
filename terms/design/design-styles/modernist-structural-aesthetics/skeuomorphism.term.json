@@ -1,0 +1,44 @@
+{
+  "term": "Skeuomorphism",
+  "aka": ["Skeuomorphic design"],
+  "meaning": "App that looks like the real object it replaces: a notes page with torn yellow paper, a bookshelf in wood, knobs that turn like those on a radio.",
+  "definition": "Design approach giving digital objects the appearance and behavior of their physical counterparts.",
+  "phrases": [
+    "app with leather, wood and paper textures like real things",
+    "I want my music app to have knobs and dials like real equipment",
+    "the old iPhone apps with a wooden bookshelf and yellow notepad",
+    "my grandparents get lost in plain apps, make it look like their paper diary",
+    "game center on the old iphone with green felt like a casino table",
+    "the calendar has leather stitching and the pages curl when i swipe",
+    "app imitates leather felt and metal",
+    "as a guitarist i want the amp on my laptop to look exactly like my amp"
+  ],
+  "examples": [
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "Cards are played on a wooden box full of moving details"
+    }
+  ],
+  "sources": [
+    {
+      "title": "figma.com",
+      "url": "https://www.figma.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nielsen Norman Group: Flat Design, Its Origins, Its Problems",
+      "url": "https://www.nngroup.com/articles/flat-design/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ixdf.org",
+      "url": "https://ixdf.org/literature/topics/iconography",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

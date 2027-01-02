@@ -13,20 +13,7 @@
     "single answer good bad label tuning",
     "only a smile or a frown after each dish, no comparing plates, the cook improves"
   ],
-  "examples": [
-    {
-      "work": "KTO: Model Alignment as Prospect Theoretic Optimization",
-      "kind": "paper",
-      "year": 2024,
-      "how": "The paper that introduced the method."
-    },
-    {
-      "work": "Hugging Face TRL",
-      "kind": "software",
-      "year": null,
-      "how": "The training library offers a trainer for this method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "KTO Trainer - TRL",

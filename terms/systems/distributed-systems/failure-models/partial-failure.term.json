@@ -13,20 +13,7 @@
     "some servers down, others fine",
     "one bulb in the chain is out and the others still shine, what now"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Presents it as what sets distributed systems apart from single computers."
-    },
-    {
-      "work": "A Note on Distributed Computing",
-      "kind": "paper",
-      "year": 1994,
-      "how": "Argues that it makes remote calls fundamentally different from local ones."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Handle partial failure",

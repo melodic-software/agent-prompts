@@ -1,0 +1,55 @@
+{
+  "term": "Feature (machine learning)",
+  "aka": ["Feature", "predictor", "input variable"],
+  "meaning": "One piece of information about each example, such as size or age, that the computer looks at to make its guess.",
+  "definition": "Measurable input property that a machine learning model uses to predict.",
+  "phrases": [
+    "which column of my table does the model use to predict",
+    "house size and number of rooms as inputs for a price guess",
+    "what are the facts called that a model looks at",
+    "i need to decide what information about each patient to feed the model",
+    "the petal length and width columns in the iris dataset",
+    "each column in my spreadsheet except the answer goes into training",
+    "input column used for prediction",
+    "the clues the computer gets before guessing, a detective would say"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "19 Partial Dependence Plot (PDP) – Interpretable Machine Learning",
+      "url": "https://christophm.github.io/interpretable-ml-book/pdp.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exploring Context-aware and LLM-driven Locomotion for Immersive Virtual Reality",
+      "url": "https://arxiv.org/html/2504.17331v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Data Leakage in Machine Learning? | IBM",
+      "url": "https://www.ibm.com/think/topics/data-leakage-machine-learning",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "diglib.eg.org",
+      "url": "https://diglib.eg.org/server/api/core/bitstreams/42cb32af-1047-4413-83e4-7dea7f446bdb/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "independent steps overlap inside one core",
     "while the water boils the same cook already chops onions, but in a processor"
   ],
-  "examples": [
-    {
-      "work": "Computer Architecture: A Quantitative Approach",
-      "kind": "book",
-      "year": 1990,
-      "how": "Hennessy and Patterson's textbook treats it as a main source of processor speed."
-    },
-    {
-      "work": "Intel Pentium",
-      "kind": "device",
-      "year": null,
-      "how": "Its two pipelines could run two simple instructions at the same time."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Auto-Vectorization in LLVM",

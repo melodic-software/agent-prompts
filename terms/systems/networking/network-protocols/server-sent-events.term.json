@@ -13,14 +13,7 @@
     "one way push server to browser",
     "like a radio: switch it on once and just listen, for a website"
   ],
-  "examples": [
-    {
-      "work": "OpenAI API",
-      "kind": "software",
-      "year": null,
-      "how": "Can stream generated text in this format while it is written."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HTML Standard: Server-sent events",

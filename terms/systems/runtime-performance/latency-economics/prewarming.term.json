@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Provisioned concurrency keeps function instances initialized and ready to answer."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "The pg_prewarm module loads table data into memory before queries need it."
     }
   ],
   "sources": [

@@ -13,20 +13,7 @@
     "avoid divergence large model training",
     "keep the ship from rolling over on a trip of many weeks, for computer learning"
   ],
-  "examples": [
-    {
-      "work": "2 OLMo 2 Furious",
-      "kind": "paper",
-      "year": 2025,
-      "how": "Describes architecture choices that keep the run smooth."
-    },
-    {
-      "work": "Small-scale proxies for large-scale Transformer training instabilities",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Recreates the failures of large runs in small models."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Mixture of Experts Explained - Hugging Face",

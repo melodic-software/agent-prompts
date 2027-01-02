@@ -13,26 +13,7 @@
     "dots, checks, waves inside areas",
     "like wallpaper glued into each piece of the diagram"
   ],
-  "examples": [
-    {
-      "work": "Highcharts",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a module for filling chart areas with designs."
-    },
-    {
-      "work": "Microsoft Excel",
-      "kind": "software",
-      "year": null,
-      "how": "Can fill bars and slices with dots, lines and checks."
-    },
-    {
-      "work": "Trello",
-      "kind": "software",
-      "year": null,
-      "how": "Its colorblind mode adds textures to the colored labels."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Pattern fills, Highcharts documentation",

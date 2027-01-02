@@ -19,17 +19,11 @@
       "kind": "software",
       "year": null,
       "how": "Frees all memory of a request together when the request ends."
-    },
-    {
-      "work": "Protocol Buffers",
-      "kind": "software",
-      "year": null,
-      "how": "Its C++ library can place whole messages in an arena."
     }
   ],
   "sources": [
     {
-      "title": "Region-based memory management",
+      "title": "Arena allocator",
       "url": "https://en.wikipedia.org/wiki/Arena_allocator",
       "kind": "reference",
       "checked": "2027-01-01"

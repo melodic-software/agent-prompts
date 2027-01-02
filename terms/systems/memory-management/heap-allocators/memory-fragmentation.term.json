@@ -13,20 +13,7 @@
     "ram full of small unusable gaps",
     "my wardrobe has space everywhere, just never enough in one spot for the winter coat"
   ],
-  "examples": [
-    {
-      "work": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Stores a language model's cache in small blocks to cut this waste."
-    },
-    {
-      "work": "Redis",
-      "kind": "software",
-      "year": null,
-      "how": "Reports a fragmentation ratio and can defragment its memory while running."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physical Page Allocation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Fragmentation (computing)",
+      "title": "Memory fragmentation",
       "url": "https://en.wikipedia.org/wiki/Memory_fragmentation",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,23 +13,16 @@
     "pass socket list, sleep, check list",
     "teacher reads the whole register every time until somebody says here, with sockets in c"
   ],
-  "examples": [
-    {
-      "work": "The Linux Programming Interface",
-      "kind": "book",
-      "year": 2010,
-      "how": "Compares it with select and epoll, with example programs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "poll(2) - Linux manual page",
       "url": "https://man7.org/linux/man-pages/man2/poll.2.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "poll (Unix) - Wikipedia",
+      "title": "Poll (Unix)",
       "url": "https://en.wikipedia.org/wiki/Poll_(Unix)",
       "kind": "reference",
       "checked": "2027-01-01"

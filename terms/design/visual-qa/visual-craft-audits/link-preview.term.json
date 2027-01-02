@@ -1,0 +1,31 @@
+{
+  "term": "Link preview",
+  "aka": ["link unfurl", "URL preview", "unfurl"],
+  "meaning": "You paste a web address into a chat, and a small card with a picture, title and short description of the page appears by itself.",
+  "definition": "Card a chat or social app generates from a URL, showing title, description and image.",
+  "phrases": [
+    "wrong picture appears when I share my website in a chat",
+    "make my page look good when people paste its address",
+    "card with picture and title under an address in WhatsApp",
+    "when i send my shop address to friends, no picture shows, only blue text",
+    "on discord a youtube address turns into a little box with title and picture",
+    "i pasted an address and a card popped up below it by itself",
+    "picture card when sharing url",
+    "can i choose the little business card my website hands out in chats"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unfurling links in messages",
+      "url": "https://docs.slack.dev/messaging/unfurling-links-in-messages",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WhatsApp Business Platform",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/link-previews/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

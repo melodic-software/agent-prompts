@@ -13,20 +13,7 @@
     "copes with unseen examples",
     "my dog only sits in the kitchen, not in the park, is my program like that"
   ],
-  "examples": [
-    {
-      "work": "Do ImageNet Classifiers Generalize to ImageNet?",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Tests image classifiers on newly collected photos and finds lower accuracy."
-    },
-    {
-      "work": "Understanding deep learning requires rethinking generalization",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Asks why large networks do well on new data."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Machine Learning Basics - Deep Learning",

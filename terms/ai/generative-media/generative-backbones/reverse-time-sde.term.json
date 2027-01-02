@@ -13,20 +13,7 @@
     "undo noise formula with random part",
     "spilled milk film played in reverse, by someone with a shaky hand"
   ],
-  "examples": [
-    {
-      "work": "Score-Based Generative Modeling through Stochastic Differential Equations",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Describes generation as solving this equation."
-    },
-    {
-      "work": "Reverse-time diffusion equation models",
-      "kind": "paper",
-      "year": 1982,
-      "how": "Brian Anderson's mathematical result on which it rests."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Score-Based Generative Modeling through Stochastic Differential Equations",

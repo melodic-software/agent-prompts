@@ -16,15 +16,9 @@
   "examples": [],
   "sources": [
     {
-      "title": "futex2 (Linux kernel documentation)",
-      "url": "https://docs.kernel.org/userspace-api/futex2.html",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "futex(2), Linux manual page",
       "url": "https://man7.org/linux/man-pages/man2/futex.2.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     }
   ]

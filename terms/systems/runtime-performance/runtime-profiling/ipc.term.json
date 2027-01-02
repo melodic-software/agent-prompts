@@ -1,0 +1,38 @@
+{
+  "term": "IPC",
+  "aka": [],
+  "meaning": "How many commands a processor completes on average in each tick of its clock; it explains why one chip beats another that runs at the same gigahertz.",
+  "definition": "Average number of instructions a core retires per clock cycle.",
+  "phrases": [
+    "two processors with the same gigahertz, yet one is much faster",
+    "number that shows how much a chip gets done per tick",
+    "new processor generation promises more speed at the same clock rate",
+    "newer 4 ghz chip or older 5 ghz one, clock speed isn't everything",
+    "the 19 percent amd bragged about for zen 3 without raising the clock",
+    "perf shows a figure like 0.8 or 3.2 beside the number of instructions",
+    "commands finished each clock tick",
+    "two cyclists pedal equally fast but one gets farther with every turn, for processors"
+  ],
+  "examples": [
+    {
+      "work": "AMD Ryzen",
+      "kind": "device",
+      "year": null,
+      "how": "AMD advertises new generations with the gain in this number."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Instructions per cycle",
+      "url": "https://en.wikipedia.org/wiki/Instructions_per_cycle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "brooker.co.za",
+      "url": "https://brooker.co.za/blog/2014/12/06/random.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

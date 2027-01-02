@@ -13,20 +13,7 @@
     "delete removed node while others read",
     "how does the demolition crew know the last tenant is out if nobody signs out"
   ],
-  "examples": [
-    {
-      "work": "Hazard Pointers: Safe Memory Reclamation for Lock-Free Objects",
-      "kind": "paper",
-      "year": 2004,
-      "how": "Maged Michael's paper presents a well-known method for it."
-    },
-    {
-      "work": "FreeBSD",
-      "kind": "software",
-      "year": null,
-      "how": "Its kernel has a facility of this name for lock-free data structures."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",

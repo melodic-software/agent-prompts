@@ -13,20 +13,7 @@
     "shorten old chat, keep going",
     "'previously on' recap like in a tv series, but for my endless ai chat"
   ],
-  "examples": [
-    {
-      "work": "Claude Code",
-      "kind": "software",
-      "year": null,
-      "how": "Summarizes earlier conversation when the session gets too long."
-    },
-    {
-      "work": "Codex CLI",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a command that condenses a long conversation."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Effective context engineering for AI agents (Anthropic)",
@@ -35,10 +22,22 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Compaction (Claude documentation)",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/compaction",
-      "kind": "official",
-      "checked": "2027-01-01"
+      "title": "www.deeplearning.ai",
+      "url": "https://www.deeplearning.ai/courses/context-engineering/lesson/qj78xk/compaction",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "# Context compaction",
+      "url": "https://arize.com/glossary/context-compaction.md",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Agent Architecture",
+      "url": "https://www.langchain.com/blog/autonomous-context-compression",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

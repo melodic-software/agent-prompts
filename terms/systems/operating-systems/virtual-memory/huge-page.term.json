@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Offers them through a reserved pool or automatically."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Can place its shared memory in them through a server setting."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Page (computer memory) (Wikipedia)",
+      "title": "Page (computer memory)",
       "url": "https://en.wikipedia.org/wiki/Page_(computer_memory)",
       "kind": "reference",
       "checked": "2027-01-01"

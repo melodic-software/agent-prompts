@@ -13,26 +13,7 @@
     "prepare vote, then commit across databases",
     "the priest asks both first, and only after two yeses are they married"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains it with its weakness when the coordinator fails."
-    },
-    {
-      "work": "Spanner: Google's Globally-Distributed Database",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Uses it for transactions that span several groups of data."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Can prepare a transaction first and commit it later."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PostgreSQL documentation: Two-Phase Transactions",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Two-phase commit protocol (Wikipedia)",
+      "title": "Two-phase commit",
       "url": "https://en.wikipedia.org/wiki/Two-phase_commit",
       "kind": "reference",
       "checked": "2027-01-01"

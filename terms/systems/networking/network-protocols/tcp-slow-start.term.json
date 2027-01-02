@@ -19,12 +19,6 @@
       "kind": "standard",
       "year": 2009,
       "how": "Specifies the phase as part of TCP congestion control."
-    },
-    {
-      "work": "Congestion Avoidance and Control",
-      "kind": "paper",
-      "year": 1988,
-      "how": "Van Jacobson introduced the method to stop network collapses."
     }
   ],
   "sources": [

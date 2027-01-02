@@ -13,14 +13,7 @@
     "used before created thread bug",
     "two helpers dress the child, one is too quick, shoes go on before socks"
   ],
-  "examples": [
-    {
-      "work": "Learning from Mistakes: A Comprehensive Study on Real World Concurrency Bug Characteristics",
-      "kind": "paper",
-      "year": 2008,
-      "how": "Counts this bug type among real faults in large open-source programs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Common Concurrency Problems - Operating Systems: Three Easy Pieces",

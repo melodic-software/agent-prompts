@@ -13,26 +13,7 @@
     "color name describes role, not shade",
     "in theater we say villain's cloak, not red cloak, do colors in code have such names"
   ],
-  "examples": [
-    {
-      "work": "Material Design 3",
-      "kind": "standard",
-      "year": 2021,
-      "how": "System tokens name color roles such as primary and on-surface."
-    },
-    {
-      "work": "Adobe Spectrum",
-      "kind": "website",
-      "year": null,
-      "how": "Documents alias tokens that point to global tokens by purpose."
-    },
-    {
-      "work": "Chakra UI",
-      "kind": "software",
-      "year": null,
-      "how": "Lets teams define tokens with different values for light and dark."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Design tokens - Adobe Spectrum",

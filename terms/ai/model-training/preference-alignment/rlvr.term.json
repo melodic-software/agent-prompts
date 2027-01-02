@@ -13,20 +13,7 @@
     "reinforcement learning checkable math code",
     "robot practices alone with a puzzle book that has the solutions at the back"
   ],
-  "examples": [
-    {
-      "work": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
-      "kind": "paper",
-      "year": 2025,
-      "how": "Rewards correct math and code results with rule-based checks."
-    },
-    {
-      "work": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Uses the method under this name in an open training recipe."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?",

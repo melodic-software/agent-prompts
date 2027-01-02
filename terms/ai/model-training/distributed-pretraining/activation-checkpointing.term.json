@@ -13,20 +13,7 @@
     "recompute forward values save vram",
     "i don't write down all my sums, i keep a few and redo the rest"
   ],
-  "examples": [
-    {
-      "work": "Training Deep Nets with Sublinear Memory Cost",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Popularized trading extra computation for memory when training deep networks."
-    },
-    {
-      "work": "PyTorch",
-      "kind": "software",
-      "year": null,
-      "how": "Provides a checkpoint function that recomputes parts of a model on demand."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Current and New Activation Checkpointing Techniques in PyTorch",

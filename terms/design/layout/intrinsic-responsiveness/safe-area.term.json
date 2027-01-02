@@ -13,14 +13,7 @@
     "screen region that is never covered",
     "like the part of a photo you still see after putting it in a frame"
   ],
-  "examples": [
-    {
-      "work": "iPhone",
-      "kind": "device",
-      "year": null,
-      "how": "Apps keep controls clear of the camera area and rounded corners."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "env() CSS function",

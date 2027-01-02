@@ -13,20 +13,7 @@
     "css only for paper output",
     "teacher here, i want my worksheet page on paper without the colorful frame"
   ],
-  "examples": [
-    {
-      "work": "Bootstrap",
-      "kind": "software",
-      "year": null,
-      "how": "It has utility classes that show or hide elements in print."
-    },
-    {
-      "work": "Wikipedia",
-      "kind": "website",
-      "year": null,
-      "how": "Printed articles leave out the sidebar and navigation."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Printing, MDN",

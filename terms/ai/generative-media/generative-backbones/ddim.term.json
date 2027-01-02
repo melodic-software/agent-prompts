@@ -13,20 +13,7 @@
     "skip steps, no new randomness",
     "like taking the stairs twenty at a time and always landing on the same floor"
   ],
-  "examples": [
-    {
-      "work": "Denoising Diffusion Implicit Models",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Introduced the method and its faster sampling."
-    },
-    {
-      "work": "Hugging Face Diffusers",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as one of its interchangeable schedulers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DDIMScheduler",
@@ -35,13 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Denoising Diffusion Implicit Models",
-      "url": "https://arxiv.org/abs/2010.02502",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Diffusion model - Wikipedia",
+      "title": "Diffusion model",
       "url": "https://en.wikipedia.org/wiki/Diffusion_model",
       "kind": "reference",
       "checked": "2027-01-01"

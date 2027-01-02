@@ -13,20 +13,7 @@
     "windows queue of finished transfers, workers",
     "windows server run like a kitchen: finished plates on one counter, any free waiter takes them"
   ],
-  "examples": [
-    {
-      "work": ".NET",
-      "kind": "software",
-      "year": null,
-      "how": "Its socket operations on Windows finish through them."
-    },
-    {
-      "work": "Node.js",
-      "kind": "software",
-      "year": null,
-      "how": "Its library libuv uses them for network input and output on Windows."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "I/O Completion Ports (Microsoft Learn)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Input/output completion port (Wikipedia)",
+      "title": "I/O completion port",
       "url": "https://en.wikipedia.org/wiki/I%2FO_completion_port",
       "kind": "reference",
       "checked": "2027-01-01"

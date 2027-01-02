@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "The central generation node asks for one."
-    },
-    {
-      "work": "Stable Diffusion web UI",
-      "kind": "software",
-      "year": null,
-      "how": "A menu offers many of them by name."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Diffusion model - Wikipedia",
+      "title": "Diffusion model",
       "url": "https://en.wikipedia.org/wiki/Diffusion_model",
       "kind": "reference",
       "checked": "2027-01-01"

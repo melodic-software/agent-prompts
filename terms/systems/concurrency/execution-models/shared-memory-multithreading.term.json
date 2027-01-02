@@ -19,12 +19,6 @@
       "kind": "standard",
       "year": 1997,
       "how": "Spreads loops over threads that work on the same arrays."
-    },
-    {
-      "work": "Java SE",
-      "kind": "software",
-      "year": null,
-      "how": "Its threads share objects on one common heap."
     }
   ],
   "sources": [

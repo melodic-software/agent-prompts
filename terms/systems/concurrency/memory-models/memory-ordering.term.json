@@ -13,14 +13,7 @@
     "cpu core write visibility rules",
     "postcards mailed on monday and tuesday can arrive swapped, do computer cores do that too"
   ],
-  "examples": [
-    {
-      "work": "C++11 (ISO/IEC 14882:2011)",
-      "kind": "standard",
-      "year": 2011,
-      "how": "Lets programmers choose an ordering for each atomic operation."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LLVM Language Reference Manual",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Memory ordering - Wikipedia",
+      "title": "Memory ordering",
       "url": "https://en.wikipedia.org/wiki/Memory_ordering",
       "kind": "reference",
       "checked": "2027-01-01"

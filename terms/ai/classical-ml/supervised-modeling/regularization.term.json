@@ -13,14 +13,7 @@
     "keep model simple on purpose",
     "a leash for a dog that runs after every smell, but for a computer program"
   ],
-  "examples": [
-    {
-      "work": "Dropout: A Simple Way to Prevent Neural Networks from Overfitting",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Switches off random units in training to restrain a neural network."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks",

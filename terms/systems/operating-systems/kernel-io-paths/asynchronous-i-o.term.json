@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "NGINX",
-      "kind": "software",
-      "year": null,
-      "how": "Can read files asynchronously while it serves other connections"
-    },
-    {
       "work": "Node.js",
       "kind": "software",
       "year": null,
@@ -31,7 +25,7 @@
     {
       "title": "aio(7)",
       "url": "https://man7.org/linux/man-pages/man7/aio.7.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {

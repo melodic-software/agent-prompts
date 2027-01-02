@@ -1,0 +1,37 @@
+{
+  "term": "Signal-to-noise ratio",
+  "aka": ["SNR"],
+  "meaning": "How much louder the wanted sound is than the hiss and hum behind it, given as one number; a higher number means a cleaner recording.",
+  "definition": "Ratio of wanted signal power to background noise power, usually in decibels.",
+  "phrases": [
+    "my voice recording is buried in hiss, how do I measure that",
+    "what number tells me how quiet a microphone is",
+    "compare wanted sound with background hiss in a spec sheet",
+    "which microphone hisses least, what figure do i compare in the shop",
+    "cassettes with dolby hissed less, which number says how much better they were",
+    "talking is far up on the meter, hiss far down, how do i name that distance",
+    "voice versus background hiss number",
+    "how much louder is my friend than the crowd at the party, as one number"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "dpamicrophones.com",
+      "url": "https://www.dpamicrophones.com/mic-university/background-knowledge/getting-from-a-to-d-and-back-on-digital-conversion/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Signal-to-noise ratio",
+      "url": "https://en.wikipedia.org/wiki/Signal-to-noise_ratio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "theatrecrafts.com",
+      "url": "https://theatrecrafts.com/pages/home/topics/sound/glossary/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

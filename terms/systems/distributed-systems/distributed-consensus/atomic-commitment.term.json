@@ -13,26 +13,7 @@
     "all or nothing across databases",
     "swapping football cards: either we both let go or nobody does"
   ],
-  "examples": [
-    {
-      "work": "Spanner: Google's Globally-Distributed Database",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Runs two-phase commit across groups of replicas."
-    },
-    {
-      "work": "Consensus on Transaction Commit",
-      "kind": "paper",
-      "year": 2006,
-      "how": "Solves the problem with Paxos instead of a single coordinator."
-    },
-    {
-      "work": "Concurrency Control and Recovery in Database Systems",
-      "kind": "book",
-      "year": 1987,
-      "how": "Devotes a chapter to distributed recovery and commit protocols."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Two-phase commit protocol (Wikipedia)",
+      "title": "Two-phase commit",
       "url": "https://en.wikipedia.org/wiki/Two-phase_commit",
       "kind": "reference",
       "checked": "2027-01-01"

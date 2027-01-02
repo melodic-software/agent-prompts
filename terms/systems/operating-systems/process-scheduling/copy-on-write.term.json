@@ -25,30 +25,18 @@
       "kind": "software",
       "year": null,
       "how": "A forked process shares its parent's memory pages until one writes"
-    },
-    {
-      "work": "Redis",
-      "kind": "software",
-      "year": null,
-      "how": "Forks itself to save a snapshot while the original keeps serving"
-    },
-    {
-      "work": "Swift",
-      "kind": "software",
-      "year": null,
-      "how": "Its standard arrays and dictionaries share storage until one copy changes"
     }
   ],
   "sources": [
     {
-      "title": "Copy-on-write",
-      "url": "https://en.wikipedia.org/wiki/Copy-on-write",
-      "kind": "reference",
+      "title": "fork(2)",
+      "url": "https://man7.org/linux/man-pages/man2/fork.2.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "fork(2)",
-      "url": "https://man7.org/linux/man-pages/man2/fork.2.html",
+      "title": "Copy-on-write",
+      "url": "https://en.wikipedia.org/wiki/Copy-on-write",
       "kind": "reference",
       "checked": "2027-01-01"
     }

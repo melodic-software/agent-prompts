@@ -13,20 +13,7 @@
     "static to image without extra chance",
     "a marble in a groove: let go at the same spot, it always lands in the same cup"
   ],
-  "examples": [
-    {
-      "work": "Consistency Models",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Learns to jump along its paths in one step."
-    },
-    {
-      "work": "Score-Based Generative Modeling through Stochastic Differential Equations",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Introduced it beside the random version."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Consistency Models",

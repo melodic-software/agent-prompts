@@ -1,0 +1,43 @@
+{
+  "term": "Video-to-video generation",
+  "aka": ["Video-to-video", "V2V"],
+  "meaning": "You give the AI footage you filmed, and it repaints it, for example as clay animation, while the movements and the layout stay the same.",
+  "definition": "Translation of a source video into a new look or content, largely preserving motion, timing and layout.",
+  "phrases": [
+    "turn my phone footage into a cartoon but keep my movements",
+    "film myself with cardboard and have AI make it a spaceship",
+    "clips where dancers become clay figures with exactly the same moves",
+    "i filmed my kids in the garden and want it to look like anime",
+    "a scanner darkly, real actors painted over, but ai does it",
+    "i walk through my kitchen, and in the new clip i walk that way through a castle",
+    "own footage, new look, same moves",
+    "i rent out costumes, can a computer dress everybody in the film as robots afterwards"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "lumalabs.ai",
+      "url": "https://lumalabs.ai/news/hybrid-production",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video-to-Video Synthesis",
+      "url": "https://arxiv.org/abs/1808.06601",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "studiobinder.com",
+      "url": "https://www.studiobinder.com/blog/best-ai-video-generator/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/ai-filmmaking/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

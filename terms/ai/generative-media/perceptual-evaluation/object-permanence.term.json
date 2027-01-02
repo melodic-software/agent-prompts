@@ -13,20 +13,7 @@
     "covered things must not vanish",
     "my toy car drove into the tunnel and another car came out"
   ],
-  "examples": [
-    {
-      "work": "Oasis",
-      "kind": "game",
-      "year": 2024,
-      "how": "The AI-generated block world can change when the player looks away."
-    },
-    {
-      "work": "Genie 3",
-      "kind": "software",
-      "year": null,
-      "how": "Generated worlds keep off-screen places for a limited time."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Video generation models as world simulators",

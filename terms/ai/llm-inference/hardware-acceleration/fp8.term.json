@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "DeepSeek-V3 Technical Report",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Describes training a very large model mostly in this format"
-    },
-    {
-      "work": "FP8 Formats for Deep Learning",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Proposes the two common layouts"
-    },
-    {
       "work": "NVIDIA H100",
       "kind": "device",
       "year": null,

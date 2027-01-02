@@ -13,20 +13,7 @@
     "secret starting text behind chatbot",
     "is there a job description the robot reads each morning before the customers come in"
   ],
-  "examples": [
-    {
-      "work": "Claude",
-      "kind": "software",
-      "year": null,
-      "how": "Anthropic publishes the system prompts of its chat apps."
-    },
-    {
-      "work": "OpenAI API",
-      "kind": "software",
-      "year": null,
-      "how": "Developers can put instructions ahead of the user's messages."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "System prompts (Claude documentation)",

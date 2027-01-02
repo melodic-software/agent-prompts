@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Effective Java",
-      "kind": "book",
-      "year": 2001,
-      "how": "Advises programmers to avoid them."
-    },
-    {
       "work": "Java",
       "kind": "software",
       "year": null,
@@ -47,7 +41,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Finalizer (Wikipedia)",
+      "title": "Finalizer",
       "url": "https://en.wikipedia.org/wiki/Finalizer",
       "kind": "reference",
       "checked": "2027-01-01"

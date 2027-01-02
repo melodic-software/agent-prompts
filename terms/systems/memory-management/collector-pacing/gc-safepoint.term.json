@@ -13,20 +13,7 @@
     "allowed stopping places for threads",
     "bus driver: where may a running program be halted so that no passenger gets lost"
   ],
-  "examples": [
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "The runtime stops goroutines at points where their pointers are known."
-    },
-    {
-      "work": "Java HotSpot VM",
-      "kind": "software",
-      "year": null,
-      "how": "Stops threads at such points for collections and other internal work."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HotSpot Glossary of Terms",

@@ -13,26 +13,7 @@
     "website text gives my ai orders",
     "my computer helper obeys whoever wrote the letter it is reading to me"
   ],
-  "examples": [
-    {
-      "work": "AgentDojo",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Tests agents with attacks planted in the data that their tools return."
-    },
-    {
-      "work": "OWASP Top 10 for LLM Applications 2025",
-      "kind": "standard",
-      "year": 2024,
-      "how": "Describes the indirect form under prompt injection, its first risk."
-    },
-    {
-      "work": "Not what you've signed up for",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Describes the attack against applications that build on language models."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Prompt injection",
+      "title": "Indirect prompt injection",
       "url": "https://en.wikipedia.org/wiki/Indirect_prompt_injection",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,14 +13,7 @@
     "guess hidden labels, refit, repeat",
     "chicken and egg: groups need the averages and the averages need the groups"
   ],
-  "examples": [
-    {
-      "work": "Maximum Likelihood from Incomplete Data via the EM Algorithm",
-      "kind": "paper",
-      "year": 1977,
-      "how": "Gives the method its name and general form."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Gaussian mixture models",

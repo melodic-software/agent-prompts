@@ -13,26 +13,7 @@
     "private block stash per thread",
     "each bricklayer has a small pile of bricks beside him so he need not walk over"
   ],
-  "examples": [
-    {
-      "work": "GNU C Library",
-      "kind": "software",
-      "year": null,
-      "how": "Its malloc keeps recently freed small chunks for each thread."
-    },
-    {
-      "work": "jemalloc",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps small allocations for each thread to avoid locks."
-    },
-    {
-      "work": "TCMalloc",
-      "kind": "software",
-      "year": null,
-      "how": "The name itself stands for thread-caching malloc."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "MallocInternals (glibc wiki)",

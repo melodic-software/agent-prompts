@@ -13,14 +13,7 @@
     "time waiting before processing starts",
     "two hours in the waiting room, five minutes with the doctor, i mean the first part"
   ],
-  "examples": [
-    {
-      "work": "Controlling Queue Delay",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Nichols and Jacobson present CoDel, which keeps waiting lines in network devices short."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Request collapsing (Fastly Documentation)",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Queuing delay - Wikipedia",
+      "title": "Queuing delay",
       "url": "https://en.wikipedia.org/wiki/Queuing_delay",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "small parts build bigger parts method",
     "like chemistry class with lego: tiny bits join up until there is a website"
   ],
-  "examples": [
-    {
-      "work": "Atomic Design",
-      "kind": "book",
-      "year": 2016,
-      "how": "Brad Frost explains the five levels and how teams work with them."
-    },
-    {
-      "work": "Pattern Lab",
-      "kind": "software",
-      "year": null,
-      "how": "The tool was built around nesting small interface patterns into larger ones."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Feature-Sliced Design",

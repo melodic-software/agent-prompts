@@ -13,14 +13,7 @@
     "math operations per loaded byte",
     "how much chopping per trip to the fridge, but the cook is a processor"
   ],
-  "examples": [
-    {
-      "work": "Roofline: An Insightful Visual Performance Model for Multicore Architectures",
-      "kind": "paper",
-      "year": 2009,
-      "how": "Plots attainable speed against operations per byte, called operational intensity there."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "All About Rooflines, How to Scale Your Model",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Roofline model - Wikipedia",
+      "title": "Roofline model",
       "url": "https://en.wikipedia.org/wiki/Roofline_model",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,31 @@
+{
+  "term": "Markov chain",
+  "aka": [],
+  "meaning": "A chain of random steps in which the chance of what comes next depends only on where you are now, not on how you got there.",
+  "definition": "Stochastic process in which the next state depends only on the current state.",
+  "phrases": [
+    "random steps where only the present matters, not the past",
+    "generate funny fake sentences from which word follows which",
+    "weather model where tomorrow depends only on today",
+    "i want to model customers hopping between plans based only on current plan",
+    "phone keyboard suggestions from just the last word typed, the old style",
+    "circles with arrows and percentages showing chance of moving to each next",
+    "next state depends on current",
+    "a board game where your next square depends only on this one and dice"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ciir.cs.umass.edu",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

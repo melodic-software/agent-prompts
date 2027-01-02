@@ -13,26 +13,7 @@
     "measure duration ignore date changes",
     "i want an egg timer, not a wall clock that somebody can turn back"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Compares it with time-of-day clocks and explains when to use which."
-    },
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it to programs as a separate system clock."
-    },
-    {
-      "work": "Python",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a function for it in the standard time module."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "time: Time access and conversions",

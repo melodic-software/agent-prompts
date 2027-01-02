@@ -13,14 +13,7 @@
     "busy retrying no progress both threads",
     "my two robot vacuums keep making way for each other and the floor stays dirty"
   ],
-  "examples": [
-    {
-      "work": "Eliminating Receive Livelock in an Interrupt-Driven Kernel",
-      "kind": "paper",
-      "year": 1996,
-      "how": "Shows a system so busy receiving network packets that it processes none."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Common Concurrency Problems - Operating Systems: Three Easy Pieces",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Livelock - Wikipedia",
+      "title": "Livelock",
       "url": "https://en.wikipedia.org/wiki/Livelock",
       "kind": "reference",
       "checked": "2027-01-01"

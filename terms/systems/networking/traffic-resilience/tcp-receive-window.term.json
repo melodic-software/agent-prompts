@@ -13,20 +13,7 @@
     "flow control free space advertised",
     "holding up my hand to the person pouring: this much more fits in the glass"
   ],
-  "examples": [
-    {
-      "work": "RFC 793",
-      "kind": "standard",
-      "year": 1981,
-      "how": "Defines the window field in the TCP header."
-    },
-    {
-      "work": "Wireshark",
-      "kind": "software",
-      "year": null,
-      "how": "Shows the announced size for each captured TCP segment."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 5681: TCP Congestion Control",

@@ -13,20 +13,7 @@
     "do items fit their group",
     "what was that shadow outline number for checking clusters"
   ],
-  "examples": [
-    {
-      "work": "Silhouettes: a graphical aid to the interpretation and validation of cluster analysis",
-      "kind": "paper",
-      "year": 1987,
-      "how": "Peter Rousseeuw introduces the measure and its plot."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Offers the score as a ready function for judging clusterings."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Clustering performance evaluation, scikit-learn",

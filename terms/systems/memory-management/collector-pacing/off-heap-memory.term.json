@@ -13,20 +13,7 @@
     "java memory beyond collector control",
     "storage unit across town that the house cleaner never enters, for a program's data"
   ],
-  "examples": [
-    {
-      "work": "Java",
-      "kind": "software",
-      "year": null,
-      "how": "Direct byte buffers keep their contents outside the garbage-collected heap."
-    },
-    {
-      "work": "Netty",
-      "kind": "software",
-      "year": null,
-      "how": "Uses direct buffers outside the Java heap for network data."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "JEP 454: Foreign Function & Memory API",

@@ -13,26 +13,7 @@
     "button types primary secondary ghost",
     "the same jacket in the catalog in three cuts, but for our buttons"
   ],
-  "examples": [
-    {
-      "work": "Bootstrap",
-      "kind": "software",
-      "year": null,
-      "how": "Buttons come in named versions such as primary, success and danger."
-    },
-    {
-      "work": "Figma",
-      "kind": "software",
-      "year": null,
-      "how": "Designers group versions of a component and switch them by property."
-    },
-    {
-      "work": "Material UI",
-      "kind": "software",
-      "year": null,
-      "how": "Buttons come in text, contained and outlined versions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Create and use variants – Figma",

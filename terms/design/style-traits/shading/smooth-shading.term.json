@@ -13,20 +13,7 @@
     "blend light across flat faces",
     "like sanding the edges off a disco ball, but only with light"
   ],
-  "examples": [
-    {
-      "work": "Super Mario 64",
-      "kind": "game",
-      "year": 1996,
-      "how": "Simple models look rounded because light blends across their polygons."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Objects can be switched between flat and smooth shading."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "cs.princeton.edu",

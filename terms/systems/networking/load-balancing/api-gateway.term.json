@@ -13,26 +13,7 @@
     "single front door for backend services",
     "a hotel reception that checks your id and sends you to the right floor, for programs"
   ],
-  "examples": [
-    {
-      "work": "Building Microservices",
-      "kind": "book",
-      "year": 2015,
-      "how": "Discusses its use, and its dangers, in front of microservices"
-    },
-    {
-      "work": "Amazon API Gateway",
-      "kind": "software",
-      "year": null,
-      "how": "Cloud service that publishes, secures and throttles APIs"
-    },
-    {
-      "work": "Kong Gateway",
-      "kind": "software",
-      "year": null,
-      "how": "Forwards API requests to services and applies plugins such as rate limiting"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Microsoft: Web API design best practices",

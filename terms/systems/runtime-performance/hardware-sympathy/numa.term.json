@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "AMD EPYC",
-      "kind": "device",
-      "year": null,
-      "how": "Servers with two of these processors have separate near and far memory."
-    },
-    {
       "work": "Linux",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Non-uniform memory access - Wikipedia",
+      "title": "Non-uniform memory access",
       "url": "https://en.wikipedia.org/wiki/Non-uniform_memory_access",
       "kind": "reference",
       "checked": "2027-01-01"

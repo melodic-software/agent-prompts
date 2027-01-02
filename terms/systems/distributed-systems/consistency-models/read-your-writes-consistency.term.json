@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Shows a user whose own comment is missing after saving."
-    },
-    {
-      "work": "Session Guarantees for Weakly Consistent Replicated Data",
-      "kind": "paper",
-      "year": 1994,
-      "how": "Defines it as one of four guarantees for a session."
-    },
-    {
       "work": "Azure Cosmos DB",
       "kind": "software",
       "year": null,

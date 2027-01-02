@@ -13,20 +13,7 @@
     "upgrade instructions between major versions",
     "moving-house checklist, but for going from version 4 to version 5 of a program"
   ],
-  "examples": [
-    {
-      "work": "React 19 Upgrade Guide",
-      "kind": "website",
-      "year": null,
-      "how": "Explains breaking changes and the steps to adopt the release"
-    },
-    {
-      "work": "Vue 3 Migration Guide",
-      "kind": "website",
-      "year": null,
-      "how": "Lists the changes from Vue 2 and how to adapt"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Vue 3 Migration Guide",

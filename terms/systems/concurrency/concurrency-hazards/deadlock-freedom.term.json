@@ -13,14 +13,7 @@
     "proof system never gets stuck",
     "a board game where some player can always make a move, never a total standstill"
   ],
-  "examples": [
-    {
-      "work": "The Art of Multiprocessor Programming",
-      "kind": "book",
-      "year": 2008,
-      "how": "Defines it as a basic property of a good lock."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Common Concurrency Problems - Operating Systems: Three Easy Pieces",

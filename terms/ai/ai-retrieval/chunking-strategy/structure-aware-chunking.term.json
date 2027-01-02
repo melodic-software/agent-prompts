@@ -13,20 +13,7 @@
     "respect titles and lists when cutting",
     "break the chocolate along its grooves and not straight through the pieces"
   ],
-  "examples": [
-    {
-      "work": "LangChain",
-      "kind": "software",
-      "year": null,
-      "how": "Includes splitters that follow Markdown and HTML headings."
-    },
-    {
-      "work": "Unstructured",
-      "kind": "software",
-      "year": null,
-      "how": "Splits documents by recognized elements such as titles and tables."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Chunk and vectorize by document layout (Azure AI Search)",

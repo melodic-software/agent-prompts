@@ -13,20 +13,7 @@
     "allowed props and events of button",
     "like the knobs on a washing machine: i may turn those, not open the back"
   ],
-  "examples": [
-    {
-      "work": "Material UI",
-      "kind": "software",
-      "year": null,
-      "how": "Reference pages list the properties that each component accepts."
-    },
-    {
-      "work": "React",
-      "kind": "software",
-      "year": null,
-      "how": "Components receive their settings from outside as props."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "API design approach – Material UI",

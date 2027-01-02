@@ -19,17 +19,11 @@
       "kind": "book",
       "year": 2011,
       "how": "Ethan Marcotte presents proportional columns as one of three core ingredients."
-    },
-    {
-      "work": "Bootstrap",
-      "kind": "software",
-      "year": null,
-      "how": "Its columns take proportional shares of the width of their container."
     }
   ],
   "sources": [
     {
-      "title": "Responsive web design, Wikipedia",
+      "title": "Mobile-first design",
       "url": "https://en.wikipedia.org/wiki/Mobile-first_design",
       "kind": "reference",
       "checked": "2027-01-01"

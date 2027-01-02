@@ -13,20 +13,7 @@
     "holes between used blocks too small",
     "parking attendant: little spaces between all the cars, but the bus fits nowhere"
   ],
-  "examples": [
-    {
-      "work": "The Art of Computer Programming, Volume 1",
-      "kind": "book",
-      "year": 1968,
-      "how": "Analyzes how free gaps build up in dynamic storage allocation."
-    },
-    {
-      "work": "Redis",
-      "kind": "software",
-      "year": null,
-      "how": "Reports a fragmentation ratio and can move data to reduce it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Memory Management Reference: glossary",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "External fragmentation (Wikipedia)",
+      "title": "External fragmentation",
       "url": "https://en.wikipedia.org/wiki/External_fragmentation",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "A Method for Overlapping and Erasure of Lists",
-      "kind": "paper",
-      "year": 1960,
-      "how": "George Collins proposes counting references to shared lists."
-    },
-    {
-      "work": "CPython",
-      "kind": "software",
-      "year": null,
-      "how": "Counts references to every object and adds a collector for cycles."
-    },
-    {
       "work": "Swift",
       "kind": "software",
       "year": null,

@@ -13,26 +13,7 @@
     "each node swaps distinct chunks pairwise",
     "secret santa where everybody buys a different present for every single other person"
   ],
-  "examples": [
-    {
-      "work": "GShard",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Uses it to send tokens to experts on other devices and back."
-    },
-    {
-      "work": "Message Passing Interface (MPI)",
-      "kind": "standard",
-      "year": 1994,
-      "how": "Defines it as a collective operation, called MPI_Alltoall."
-    },
-    {
-      "work": "NVIDIA NCCL",
-      "kind": "software",
-      "year": null,
-      "how": "Communication library for graphics cards that supports this exchange."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Switch Transformers",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "All-to-all (parallel pattern) - Wikipedia",
+      "title": "All-to-all (parallel pattern)",
       "url": "https://en.wikipedia.org/wiki/All-to-all_(parallel_pattern)",
       "kind": "reference",
       "checked": "2027-01-01"

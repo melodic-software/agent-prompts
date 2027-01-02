@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Mad Max: Fury Road",
-      "kind": "film",
-      "year": 2015,
-      "how": "Intense orange desert and blue night scenes were shaped after filming."
-    },
-    {
-      "work": "Amélie",
-      "kind": "film",
-      "year": 2001,
-      "how": "Warm greens, reds and golds give Paris a storybook mood."
-    },
-    {
       "work": "O Brother, Where Art Thou?",
       "kind": "film",
       "year": 2000,
@@ -35,16 +23,22 @@
   ],
   "sources": [
     {
+      "title": "color grading",
+      "url": "https://www.figma.com/resource-library/color-grading/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Color grading",
       "url": "https://en.wikipedia.org/wiki/Color_grading",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "cloudinary.com",
-      "url": "https://cloudinary.com/glossary/color-grading",
+      "title": "What is colour grading? Everything you need to know",
+      "url": "https://creativebloq.com/features/colour-grading",
       "kind": "trade",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
     }
   ]
 }

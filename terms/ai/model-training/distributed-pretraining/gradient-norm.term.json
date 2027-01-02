@@ -13,14 +13,7 @@
     "length of whole gradient vector",
     "meter that shows how hard the teacher tugs the pupil's sleeve at every lesson"
   ],
-  "examples": [
-    {
-      "work": "Deep Learning Tuning Playbook",
-      "kind": "website",
-      "year": null,
-      "how": "Advises logging this number to find unstable training."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "KTO Trainer - TRL",

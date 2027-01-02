@@ -13,14 +13,7 @@
     "too many threads one mutex slow",
     "one bathroom for ten flatmates in the morning, as a computer problem"
   ],
-  "examples": [
-    {
-      "work": "CPython",
-      "kind": "software",
-      "year": null,
-      "how": "Threads traditionally compete for one global interpreter lock."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "jemalloc manual page",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Lock (computer science) - Wikipedia",
+      "title": "Lock (computer science)",
       "url": "https://en.wikipedia.org/wiki/Lock_(computer_science)",
       "kind": "reference",
       "checked": "2027-01-01"

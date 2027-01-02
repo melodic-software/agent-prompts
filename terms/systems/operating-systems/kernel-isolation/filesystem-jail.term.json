@@ -19,23 +19,17 @@
       "kind": "software",
       "year": null,
       "how": "Can confine file transfer users to one directory."
-    },
-    {
-      "work": "vsftpd",
-      "kind": "software",
-      "year": null,
-      "how": "File server that can lock users into their home folders."
     }
   ],
   "sources": [
     {
       "title": "chroot(2), Linux manual page",
       "url": "https://man7.org/linux/man-pages/man2/chroot.2.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "chroot, Wikipedia",
+      "title": "Chroot",
       "url": "https://en.wikipedia.org/wiki/Chroot",
       "kind": "reference",
       "checked": "2027-01-01"

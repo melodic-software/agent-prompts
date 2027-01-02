@@ -13,20 +13,7 @@
     "end of data flag tcp header",
     "the word at the end of french films, but my network tool shows it"
   ],
-  "examples": [
-    {
-      "work": "RFC 793",
-      "kind": "standard",
-      "year": 1981,
-      "how": "Defines the flag among the control bits of TCP."
-    },
-    {
-      "work": "Wireshark",
-      "kind": "software",
-      "year": null,
-      "how": "Labels segments that carry this flag in a capture."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9293: Transmission Control Protocol",

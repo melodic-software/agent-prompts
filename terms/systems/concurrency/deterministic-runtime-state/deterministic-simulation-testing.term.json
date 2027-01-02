@@ -13,20 +13,7 @@
     "fake clock, fake network, repeatable failure",
     "same number in, same minecraft world out, can i have that for server trouble"
   ],
-  "examples": [
-    {
-      "work": "FoundationDB",
-      "kind": "software",
-      "year": null,
-      "how": "Runs its real database code in a simulated cluster to find bugs."
-    },
-    {
-      "work": "TigerBeetle",
-      "kind": "software",
-      "year": null,
-      "how": "Replays a failing cluster run from its seed."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Simulation and Testing, FoundationDB documentation",

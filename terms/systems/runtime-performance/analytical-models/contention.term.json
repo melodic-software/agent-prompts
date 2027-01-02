@@ -13,14 +13,7 @@
     "many threads fighting one shared resource",
     "one bathroom, five kids, school starts at eight, but the kids are programs"
   ],
-  "examples": [
-    {
-      "work": "Systems Performance: Enterprise and the Cloud",
-      "kind": "book",
-      "year": 2013,
-      "how": "Shows how to find competition for locks and other resources."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Practical lock-freedom (Technical Report UCAM-CL-TR-579)",

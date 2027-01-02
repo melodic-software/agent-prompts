@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Star Fox",
-      "kind": "game",
-      "year": 1993,
-      "how": "Ships and scenery consist of evenly colored faces."
-    },
-    {
       "work": "Virtua Fighter",
       "kind": "game",
       "year": 1993,
       "how": "Fighters are built from visible flat-toned faces."
-    },
-    {
-      "work": "Virtua Racing",
-      "kind": "game",
-      "year": 1992,
-      "how": "Cars and tracks show untextured, evenly toned faces."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Flat shading",
+      "title": "Flat shading",
       "url": "https://en.wikipedia.org/wiki/Flat_shading",
       "kind": "reference",
       "checked": "2027-01-01"

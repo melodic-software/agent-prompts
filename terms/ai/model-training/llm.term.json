@@ -1,0 +1,61 @@
+{
+  "term": "LLM",
+  "aka": ["large language model"],
+  "meaning": "The kind of huge program behind modern chatbots: it has read enormous amounts of text and writes answers one piece at a time.",
+  "definition": "Neural language model with billions of parameters, pretrained on very large text corpora.",
+  "phrases": [
+    "what kind of AI is behind chatbots that write essays",
+    "huge text AI trained on much of the internet",
+    "AI that can summarize, translate and code from plain instructions",
+    "i want a program that answers customer emails in ordinary language",
+    "what powers claude, gemini and chatgpt underneath",
+    "i type a question and the reply appears a few words at a time",
+    "huge text trained language program",
+    "the giant talking computer brain that has read nearly every book"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mastering LLM Techniques: Inference Optimization | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "[2507.20534] Kimi K2: Open Agentic Intelligence",
+      "url": "https://arxiv.org/abs/2507.20534",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary · Hugging Face",
+      "url": "https://huggingface.co/docs/transformers/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ai4lt.iar.kit.edu",
+      "url": "https://ai4lt.iar.kit.edu/334.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI and machine translation for software localization: The complete guide | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/ai-machine-translation-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

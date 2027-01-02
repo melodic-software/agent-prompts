@@ -13,20 +13,7 @@
     "marker text that ends generation",
     "safe word for a chatterbox robot, when it comes up he shuts his mouth"
   ],
-  "examples": [
-    {
-      "work": "Claude API",
-      "kind": "software",
-      "year": null,
-      "how": "Accepts custom strings that end the response and reports which one matched."
-    },
-    {
-      "work": "OpenAI Playground",
-      "kind": "website",
-      "year": null,
-      "how": "Has offered a field for strings that end the output."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Generation, Hugging Face Transformers",

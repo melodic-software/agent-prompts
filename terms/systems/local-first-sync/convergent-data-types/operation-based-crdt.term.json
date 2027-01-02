@@ -13,20 +13,7 @@
     "share the actions, any order works",
     "tell me each deposit, adding them in any sequence gives the same balance"
   ],
-  "examples": [
-    {
-      "work": "Pure Operation-Based Replicated Data Types",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Studies types that send nothing but operations."
-    },
-    {
-      "work": "Conflict-free Replicated Data Types",
-      "kind": "paper",
-      "year": 2011,
-      "how": "Defines this style beside the state-based one."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Pure Operation-Based Replicated Data Types",

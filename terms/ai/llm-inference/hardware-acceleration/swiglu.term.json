@@ -13,26 +13,7 @@
     "gated silu feed-forward layer",
     "every lamp has its own dimmer and a second cable turns it"
   ],
-  "examples": [
-    {
-      "work": "LLaMA: Open and Efficient Foundation Language Models",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Uses it in the feed-forward layers."
-    },
-    {
-      "work": "PaLM: Scaling Language Modeling with Pathways",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Uses it in the feed-forward layers."
-    },
-    {
-      "work": "GLU Variants Improve Transformer",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Introduces it and compares it with related gates."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "SwiGLU, Wikipedia",
+      "title": "SwiGLU",
       "url": "https://en.wikipedia.org/wiki/SwiGLU",
       "kind": "reference",
       "checked": "2027-01-01"

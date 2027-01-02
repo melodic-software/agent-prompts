@@ -13,14 +13,7 @@
     "kernel disk request queue merging",
     "mail room between offices and trucks that bundles parcels for the same street, for drives"
   ],
-  "examples": [
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "Queues and merges storage requests between file systems and drivers"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Multi-queue block IO queueing mechanism",

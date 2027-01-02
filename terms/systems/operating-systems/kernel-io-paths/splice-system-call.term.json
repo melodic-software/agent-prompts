@@ -13,23 +13,16 @@
     "linux socket to pipe without copying",
     "plumber: join two lines behind the wall, no linux data through my kitchen"
   ],
-  "examples": [
-    {
-      "work": "HAProxy",
-      "kind": "software",
-      "year": null,
-      "how": "Can forward traffic between connections on Linux this way."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "splice(2), Linux manual page",
       "url": "https://man7.org/linux/man-pages/man2/splice.2.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "splice (system call) (Wikipedia)",
+      "title": "Splice (system call)",
       "url": "https://en.wikipedia.org/wiki/Splice_(system_call)",
       "kind": "reference",
       "checked": "2027-01-01"

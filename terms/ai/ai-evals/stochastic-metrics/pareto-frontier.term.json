@@ -1,0 +1,31 @@
+{
+  "term": "Pareto frontier",
+  "aka": ["Pareto front"],
+  "meaning": "Among many options, show only those where nothing else is better in every respect: to gain in one, you must give up something in another.",
+  "definition": "Set of non-dominated solutions: none can improve one objective without worsening another.",
+  "phrases": [
+    "which options are not beaten on both price and speed",
+    "curve of best compromises between quality and cost",
+    "compare AI models by price and quality and drop the clearly worse",
+    "forty laptops, i want to throw out each one that another beats in everything",
+    "mario kart charts of karts where no other has both more speed and more acceleration",
+    "on my dot chart i draw a line along the outermost dots, cheap and good",
+    "best trade-offs only, no dominated options",
+    "sweeter melons cost more, show me only the ones no other melon beats"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pareto front",
+      "url": "https://en.wikipedia.org/wiki/Pareto_front",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simscale.com",
+      "url": "https://www.simscale.com/docs/simwiki/general/what-is-multi-objective-optimization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

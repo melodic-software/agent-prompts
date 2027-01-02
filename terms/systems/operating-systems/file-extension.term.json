@@ -1,0 +1,49 @@
+{
+  "term": "File extension",
+  "aka": ["filename extension"],
+  "meaning": "The letters after the dot at the end of a file name that show what kind of file it is.",
+  "definition": "Suffix of a file name, usually after a dot, that indicates the file format.",
+  "phrases": [
+    "letters after the dot in a file name",
+    "my computer does not know which program opens this file",
+    "how to show .txt or .jpg at the end of names",
+    "windows asks which app to open this with and i am lost",
+    "the .mp3 or .pdf bit at the end of downloads",
+    "i renamed photo.jpg to photo.txt and the icon changed",
+    "letters after dot show type",
+    "the last name of a file, says my daughter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AV1 Image File Format (AVIF)",
+      "url": "https://aomediacodec.github.io/av1-avif/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "esbuild - API",
+      "url": "https://esbuild.github.io/api/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Editing Animation Levels — OpenToonz 1.7.1 documentation",
+      "url": "https://opentoonz.readthedocs.io/en/latest/editing_animation_levels.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image Transformations for Developers | Documentation",
+      "url": "https://cloudinary.com/documentation/image_transformations",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

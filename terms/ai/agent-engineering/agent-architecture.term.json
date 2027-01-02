@@ -1,0 +1,31 @@
+{
+  "term": "Agent architecture",
+  "aka": ["agentic architecture"],
+  "meaning": "The overall plan of an AI helper that works on its own: what it remembers, what it can use, and what decides its next move.",
+  "definition": "Structure of an agent's model, memory, tools and control flow.",
+  "phrases": [
+    "how are the parts of an AI assistant that acts alone connected",
+    "my AI helper forgets things and loops, how should I structure it",
+    "diagram showing an AI with memory, tools and a decision loop",
+    "i am designing an assistant that plans, uses tools and remembers, how to wire it",
+    "coding helpers like claude code that read files and run commands, their inner setup",
+    "i see boxes for planner, memory and tool calls looping around",
+    "agent memory tools control loop design",
+    "a builder asks for the blueprint of a self directed ai helper"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "url": "https://arxiv.org/html/2304.03442",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI Agents Are Here. So Are the Threats.",
+      "url": "https://unit42.paloaltonetworks.com/agentic-ai-threats/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

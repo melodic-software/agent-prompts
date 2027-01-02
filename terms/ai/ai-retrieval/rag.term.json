@@ -1,0 +1,55 @@
+{
+  "term": "RAG",
+  "aka": ["retrieval-augmented generation"],
+  "meaning": "Before a chatbot answers, it looks up matching passages in a document collection and bases its reply on them.",
+  "definition": "Grounded generation in which retrieved documents are added to an LLM's prompt before it answers.",
+  "phrases": [
+    "chatbot that answers from our own company documents",
+    "make an AI look things up before it replies",
+    "AI does not know recent facts, give it files to read",
+    "our assistant makes up policy answers and should quote our handbook instead",
+    "the ask your pdf feature that pulls passages then answers",
+    "the bot shows source snippets next to its reply from our files",
+    "search documents then generate answer",
+    "the cloth duster word, where the ai reads our folder before talking"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2602.07525",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OWASP LLM04: 2025 Data and Model Poisoning",
+      "url": "https://genai.owasp.org/llmrisk/llm042025-data-and-model-poisoning/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Document retrieval (IEKO)",
+      "url": "https://www.isko.org/cyclo/document_retrieval.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Video RAG? | FastPix | FastPix Video Glossary",
+      "url": "https://fastpix.com/video-glossary/video-rag",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI in Product Development: What It Is, Use Cases, and Best Practices (2026)",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/artificial-intelligence-in-product-development/ai-in-product-development/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

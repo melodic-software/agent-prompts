@@ -1,0 +1,31 @@
+{
+  "term": "Fluid typography",
+  "aka": ["fluid type", "fluid type scaling"],
+  "meaning": "Words on a web page grow and shrink smoothly as the window gets wider or narrower, instead of jumping between a few fixed sizes.",
+  "definition": "Font sizing that scales continuously with viewport or container width between set limits.",
+  "phrases": [
+    "headline gets bigger smoothly as I drag the browser window wider",
+    "make text size adapt to any screen without sudden jumps",
+    "website title is huge on my monitor but fits perfectly on my phone",
+    "tired of writing five breakpoints just so my heading isn't giant on phones",
+    "that css trick with clamp and vw so headings resize gradually",
+    "i pull the corner of the browser and the words breathe in and out with it",
+    "text scales gradually with screen width",
+    "my letters should be made of rubber and stretch along with the window"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "figma.com",
+      "url": "https://www.figma.com/resource-library/responsive-website-design/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Modern Fluid Typography Using CSS Clamp - Smashing Magazine",
+      "url": "https://www.smashingmagazine.com/2022/01/modern-fluid-typography-css-clamp/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

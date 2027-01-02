@@ -13,20 +13,7 @@
     "remembers me in a new chat",
     "i want an elephant and not a goldfish as my ai"
   ],
-  "examples": [
-    {
-      "work": "Generative Agents: Interactive Simulacra of Human Behavior",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Simulated characters store experiences and recall them on later days."
-    },
-    {
-      "work": "ChatGPT",
-      "kind": "software",
-      "year": null,
-      "how": "Its memory feature carries details about the user into new chats."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Subagents (Claude Code documentation)",

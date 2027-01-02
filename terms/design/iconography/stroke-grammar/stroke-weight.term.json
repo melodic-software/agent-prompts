@@ -13,20 +13,7 @@
     "how fat should lines be",
     "tattoo artist: fine needle or thick one, but for little screen symbols"
   ],
-  "examples": [
-    {
-      "work": "Material Symbols",
-      "kind": "software",
-      "year": null,
-      "how": "Line thickness can be adjusted from thin to bold."
-    },
-    {
-      "work": "SF Symbols",
-      "kind": "software",
-      "year": null,
-      "how": "Symbols come in weights that match the text beside them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "W3C: SVG 2, Painting",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Typeface anatomy (Wikipedia)",
+      "title": "Typeface anatomy",
       "url": "https://en.wikipedia.org/wiki/Typeface_anatomy",
       "kind": "reference",
       "checked": "2027-01-01"

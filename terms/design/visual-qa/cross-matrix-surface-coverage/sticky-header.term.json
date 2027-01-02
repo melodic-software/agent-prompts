@@ -13,20 +13,7 @@
     "website top strip won't scroll away",
     "the head of the page is glued on and only the body moves"
   ],
-  "examples": [
-    {
-      "work": "Facebook",
-      "kind": "website",
-      "year": null,
-      "how": "The top bar remains visible while the feed scrolls."
-    },
-    {
-      "work": "YouTube",
-      "kind": "website",
-      "year": null,
-      "how": "The bar with the search field stays while the videos scroll."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Table, U.S. Web Design System",

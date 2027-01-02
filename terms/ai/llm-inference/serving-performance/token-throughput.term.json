@@ -13,20 +13,7 @@
     "total generated words per second server",
     "bakery: rolls per hour for the whole shop, not how long one customer waits"
   ],
-  "examples": [
-    {
-      "work": "MLPerf Inference",
-      "kind": "standard",
-      "year": 2019,
-      "how": "Ranks systems running language models by generated tokens per second."
-    },
-    {
-      "work": "vLLM",
-      "kind": "software",
-      "year": null,
-      "how": "Logs it while serving and reports it in benchmarks."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Metrics, NVIDIA NIM LLM benchmarking",

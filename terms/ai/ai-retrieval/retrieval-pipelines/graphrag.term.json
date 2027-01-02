@@ -13,20 +13,7 @@
     "answers from web of linked facts",
     "a family tree of everything in my archive that i can ask questions"
   ],
-  "examples": [
-    {
-      "work": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Answers questions about whole collections from summaries of graph communities."
-    },
-    {
-      "work": "Microsoft GraphRAG",
-      "kind": "software",
-      "year": null,
-      "how": "Open-source toolkit that builds the graph and answers questions from it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Microsoft GraphRAG documentation",

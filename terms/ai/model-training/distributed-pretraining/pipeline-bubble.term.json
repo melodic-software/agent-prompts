@@ -13,20 +13,7 @@
     "idle time filling draining layer stages",
     "car wash where the first and last car leave most stations empty"
   ],
-  "examples": [
-    {
-      "work": "Zero Bubble Pipeline Parallelism",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Presents a schedule that nearly removes this idle time."
-    },
-    {
-      "work": "GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism",
-      "kind": "paper",
-      "year": 2018,
-      "how": "Splits batches into smaller pieces, which shortens the idle time."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Zero Bubble Pipeline Parallelism",

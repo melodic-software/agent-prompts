@@ -13,29 +13,16 @@
     "linux ready list for many sockets",
     "night porter for thousands of doors on linux, wakes only for those that open"
   ],
-  "examples": [
-    {
-      "work": "NGINX",
-      "kind": "software",
-      "year": null,
-      "how": "Web server that uses it on Linux to serve many connections."
-    },
-    {
-      "work": "Node.js",
-      "kind": "software",
-      "year": null,
-      "how": "Its event loop waits for network activity with it on Linux."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "epoll(7), Linux manual page",
       "url": "https://man7.org/linux/man-pages/man7/epoll.7.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "epoll, Wikipedia",
+      "title": "Epoll",
       "url": "https://en.wikipedia.org/wiki/Epoll",
       "kind": "reference",
       "checked": "2027-01-01"

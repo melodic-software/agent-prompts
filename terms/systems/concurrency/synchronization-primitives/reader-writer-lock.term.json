@@ -19,18 +19,6 @@
       "kind": "standard",
       "year": 2017,
       "how": "Its standard library includes a shared mutex with both modes."
-    },
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Its standard library offers a mutex with a separate mode for readers."
-    },
-    {
-      "work": "Java SE",
-      "kind": "software",
-      "year": null,
-      "how": "Its concurrency library has a lock pair for reading and writing."
     }
   ],
   "sources": [
@@ -47,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Readers-writer lock (Wikipedia)",
+      "title": "Reader-writer lock",
       "url": "https://en.wikipedia.org/wiki/Reader-writer_lock",
       "kind": "reference",
       "checked": "2027-01-01"

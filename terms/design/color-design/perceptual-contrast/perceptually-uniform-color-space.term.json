@@ -1,0 +1,37 @@
+{
+  "term": "Perceptually uniform color space",
+  "aka": ["perceptual color space", "uniform color space"],
+  "meaning": "A way of arranging colors by numbers so that equal number steps look like equally big changes to the eye, whichever color you start from.",
+  "definition": "Color space in which equal distances correspond approximately to equal perceived color differences.",
+  "phrases": [
+    "same lightness number but yellow looks far brighter than blue",
+    "color scale where every step looks equally different",
+    "make a palette for a website with evenly spaced shades",
+    "heat map of my measurements shows a fake edge at the yellow band",
+    "why matplotlib dropped the rainbow map for viridis, what property did they want",
+    "i add ten each time, sometimes i see a jump, sometimes nothing",
+    "number gap matches seen color difference",
+    "like a ruler for colors where every centimeter really is a centimeter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "docs.darktable.org",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/satcurve-rgb/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Uniform color space",
+      "url": "https://en.wikipedia.org/wiki/Uniform_color_space",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "colorandcontrast.com",
+      "url": "https://colorandcontrast.com/color-interpolation/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

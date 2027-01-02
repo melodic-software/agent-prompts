@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The Linux Programming Interface",
-      "kind": "book",
-      "year": 2010,
-      "how": "A chapter on pipes builds a client and server with them."
-    },
-    {
       "work": "Windows",
       "kind": "software",
       "year": null,
@@ -31,11 +25,11 @@
     {
       "title": "fifo(7) - Linux manual page",
       "url": "https://man7.org/linux/man-pages/man7/fifo.7.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Named pipe - Wikipedia",
+      "title": "Named pipe",
       "url": "https://en.wikipedia.org/wiki/Named_pipe",
       "kind": "reference",
       "checked": "2027-01-01"

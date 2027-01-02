@@ -13,20 +13,7 @@
     "do found passages match question",
     "like asking in the hardware store for nails and being shown nail polish"
   ],
-  "examples": [
-    {
-      "work": "ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Trains small judge models to rate it."
-    },
-    {
-      "work": "TruLens",
-      "kind": "software",
-      "year": null,
-      "how": "Scores it as one of the three checks in its RAG triad."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "TruLens: The RAG Triad",

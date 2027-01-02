@@ -13,14 +13,7 @@
     "placeholder for custom content inside card",
     "like the picture frame from the shop, i put in my own photo, but for a popup"
   ],
-  "examples": [
-    {
-      "work": "Vue",
-      "kind": "software",
-      "year": null,
-      "how": "Parts mark places that the surrounding template fills with content."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Slots – Vue.js",

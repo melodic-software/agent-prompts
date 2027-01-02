@@ -13,14 +13,7 @@
     "every character same width font",
     "egg carton writing: one letter per hollow and all hollows alike"
   ],
-  "examples": [
-    {
-      "work": "Visual Studio Code",
-      "kind": "software",
-      "year": null,
-      "how": "The editor shows code in equal-width characters by default."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Improved font fallbacks - Chrome for Developers",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Monospaced font (Wikipedia)",
+      "title": "Monospaced font",
       "url": "https://en.wikipedia.org/wiki/Monospaced_font",
       "kind": "reference",
       "checked": "2027-01-01"

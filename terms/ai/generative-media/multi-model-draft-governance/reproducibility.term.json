@@ -1,0 +1,31 @@
+{
+  "term": "Reproducibility",
+  "aka": [],
+  "meaning": "Whether someone else, or you next month, gets the same result again when following the same recipe with the same settings.",
+  "definition": "Degree to which repeating a run with the same data, code and settings yields the same result.",
+  "phrases": [
+    "cannot get the same AI picture again with the same prompt",
+    "record everything needed so others get our published result too",
+    "another lab ran the same experiment and got different numbers",
+    "my numbers from march look different today although i touched nothing",
+    "cold fusion in 1989, no other lab could get it to work",
+    "i wrote down the seed and all settings and the numbers came out identical",
+    "repeat experiment identical outcome",
+    "grandma's cake turns out different at my place although i do everything like her"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/model/groups.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reproducibility",
+      "url": "https://en.wikipedia.org/wiki/Reproducibility",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

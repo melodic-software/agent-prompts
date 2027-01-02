@@ -13,25 +13,18 @@
     "linux wake up counter, readable",
     "doorbell between linux threads that counts how often it was pressed"
   ],
-  "examples": [
-    {
-      "work": "QEMU",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it to exchange notifications between virtual machines and device helpers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "kqueue(2), FreeBSD manual page",
-      "url": "https://man.freebsd.org/cgi/man.cgi?query=kqueue&sektion=2",
+      "title": "eventfd(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/eventfd.2.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "eventfd(2), Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man2/eventfd.2.html",
-      "kind": "reference",
+      "title": "kqueue(2), FreeBSD manual page",
+      "url": "https://man.freebsd.org/cgi/man.cgi?query=kqueue&sektion=2",
+      "kind": "official",
       "checked": "2027-01-01"
     }
   ]

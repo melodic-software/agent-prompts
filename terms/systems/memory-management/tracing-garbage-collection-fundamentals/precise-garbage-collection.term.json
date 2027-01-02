@@ -13,20 +13,7 @@
     "collector knows real pointers, no guessing",
     "cleaner who never mistakes a price for a phone number and keeps the wrong paper"
   ],
-  "examples": [
-    {
-      "work": "The Garbage Collection Handbook",
-      "kind": "book",
-      "year": 2011,
-      "how": "Contrasts exact and conservative ways of finding references."
-    },
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Its collector uses type and stack information to know which words are pointers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LLVM Language Reference Manual",

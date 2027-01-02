@@ -13,26 +13,7 @@
     "refill finished slots every step gpu",
     "ski lift: a seat gets empty, the next person sits down, no waiting for the whole group"
   ],
-  "examples": [
-    {
-      "work": "Orca: A Distributed Serving System for Transformer-Based Generative Models",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Introduces scheduling at the level of single generation steps"
-    },
-    {
-      "work": "Hugging Face Text Generation Inference",
-      "kind": "software",
-      "year": null,
-      "how": "Lets requests join and leave the running group"
-    },
-    {
-      "work": "vLLM",
-      "kind": "software",
-      "year": null,
-      "how": "Lets requests join and leave the running group"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "USENIX OSDI 22: Orca",

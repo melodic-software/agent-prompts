@@ -13,14 +13,7 @@
     "percent of spread kept",
     "how much of the kids' height differences comes down to the parents, as a percent"
   ],
-  "examples": [
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Reports this share for every principal component."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PCA",

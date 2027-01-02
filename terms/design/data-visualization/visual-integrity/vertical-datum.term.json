@@ -1,0 +1,31 @@
+{
+  "term": "Vertical datum",
+  "aka": ["height datum", "datum"],
+  "meaning": "The agreed zero level from which heights and depths are measured, so that a mountain's height means the same on every map.",
+  "definition": "Reference surface taken as zero for heights or depths.",
+  "phrases": [
+    "height above sea level, but which sea level exactly",
+    "two maps give different heights for the same hill",
+    "depths on a sailing chart are counted from low water, why",
+    "my GPS says 250 meters, the map says 203, from where do they count",
+    "bridge at Laufenburg where the german and swiss halves didn't match in height",
+    "the summit sign says 2,962 m and i wonder where the zero is",
+    "zero point for heights",
+    "sailor and hiker argue whose zero is right, low tide or the middle of the sea"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vertical datum",
+      "url": "https://en.wikipedia.org/wiki/Vertical_datum",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "support.esri.com",
+      "url": "https://support.esri.com/en-us/gis-dictionary/vertical-geodetic-datum",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

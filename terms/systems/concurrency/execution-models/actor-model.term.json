@@ -19,18 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Provides actors for programs in Java and Scala."
-    },
-    {
-      "work": "Erlang",
-      "kind": "software",
-      "year": null,
-      "how": "Its lightweight processes share nothing and exchange messages."
-    },
-    {
-      "work": "Microsoft Orleans",
-      "kind": "software",
-      "year": null,
-      "how": "Offers virtual actors, called grains, for cloud services."
     }
   ],
   "sources": [

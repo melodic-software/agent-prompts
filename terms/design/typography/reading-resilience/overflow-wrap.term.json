@@ -13,14 +13,7 @@
     "css chop long url inside box",
     "only saw the plank if it won't go through the door, same for giant words"
   ],
-  "examples": [
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "The browser splits overlong strings when a page's styles ask for it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Text Module Level 3",

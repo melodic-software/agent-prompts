@@ -13,26 +13,7 @@
     "learning from examples with solutions",
     "flash cards with the solution on the back, for a computer"
   ],
-  "examples": [
-    {
-      "work": "Silicon Valley",
-      "kind": "series",
-      "year": 2014,
-      "how": "An app is trained on food photos to recognize hot dogs."
-    },
-    {
-      "work": "ImageNet Classification with Deep Convolutional Neural Networks",
-      "kind": "paper",
-      "year": 2012,
-      "how": "A neural network learns from over a million labeled photos."
-    },
-    {
-      "work": "Teachable Machine",
-      "kind": "website",
-      "year": null,
-      "how": "Visitors record examples for each class and train a classifier with them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Glossary - Hugging Face Transformers",

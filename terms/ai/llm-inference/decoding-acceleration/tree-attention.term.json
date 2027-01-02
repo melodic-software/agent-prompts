@@ -13,14 +13,7 @@
     "ancestor-only mask for branching candidates",
     "genealogist: each person may ask parents and grandparents, never the cousins"
   ],
-  "examples": [
-    {
-      "work": "Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Checks combinations of guesses from its extra heads in one pass."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Medusa: Simple framework for accelerating LLM generation, Together AI",

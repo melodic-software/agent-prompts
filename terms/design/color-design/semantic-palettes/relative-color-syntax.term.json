@@ -13,14 +13,7 @@
     "css derive new color from variable",
     "like a spreadsheet formula that points at another cell, but for website colors"
   ],
-  "examples": [
-    {
-      "work": "CSS Color Module Level 5",
-      "kind": "standard",
-      "year": 2020,
-      "how": "Defines the syntax for deriving one color from another."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 5",

@@ -1,0 +1,31 @@
+{
+  "term": "Range of motion",
+  "aka": ["ROM"],
+  "meaning": "How far a shoulder, knee or machine arm can move from one end to the other.",
+  "definition": "Distance or angle through which a joint can move between its extremes.",
+  "phrases": [
+    "how far can a shoulder turn before it stops",
+    "armor should not stop the character from raising its arms",
+    "physiotherapist measures how far my knee bends",
+    "since my frozen shoulder i lift the arm only halfway, what do they measure",
+    "how many degrees the elbow of our kuka robot can turn, where is that stated",
+    "i lift my arm sideways and at my ear it will not go on",
+    "how many degrees joint bends",
+    "how much room upward does an arm need in a jacket, i cut patterns"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/crowds/ragdoll.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Range of motion",
+      "url": "https://en.wikipedia.org/wiki/Range_of_motion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

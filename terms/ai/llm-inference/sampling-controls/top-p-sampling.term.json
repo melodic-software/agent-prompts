@@ -13,26 +13,7 @@
     "cumulative chance cutoff random words",
     "shopkeeper stocks just the bestsellers that together make up nine tenths of sales"
   ],
-  "examples": [
-    {
-      "work": "The Curious Case of Neural Text Degeneration",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Introduces the method under the name nucleus sampling."
-    },
-    {
-      "work": "Google AI Studio",
-      "kind": "website",
-      "year": null,
-      "how": "Lists it among the advanced run settings."
-    },
-    {
-      "work": "OpenAI Playground",
-      "kind": "website",
-      "year": null,
-      "how": "Shows it as a slider among the model settings."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Curious Case of Neural Text Degeneration",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Top-p sampling, Wikipedia",
+      "title": "Top-p sampling",
       "url": "https://en.wikipedia.org/wiki/Top-p_sampling",
       "kind": "reference",
       "checked": "2027-01-01"

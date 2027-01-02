@@ -13,26 +13,7 @@
     "cheap finetuning small file frozen model",
     "clip-on lens, the camera stays what it is but the pictures look different"
   ],
-  "examples": [
-    {
-      "work": "LoRA: Low-Rank Adaptation of Large Language Models",
-      "kind": "paper",
-      "year": 2021,
-      "how": "The paper that introduced the method."
-    },
-    {
-      "work": "Civitai",
-      "kind": "website",
-      "year": null,
-      "how": "People share add-ons for image generators there."
-    },
-    {
-      "work": "Hugging Face PEFT",
-      "kind": "software",
-      "year": null,
-      "how": "The library trains and loads these adapters."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LoRA - Hugging Face PEFT",

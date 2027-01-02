@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "A model that labels prompts and replies as safe or unsafe."
-    },
-    {
-      "work": "NeMo Guardrails",
-      "kind": "software",
-      "year": null,
-      "how": "Lets developers add programmable rules around chatbots built on language models."
     }
   ],
   "sources": [

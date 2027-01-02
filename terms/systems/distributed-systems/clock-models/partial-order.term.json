@@ -13,27 +13,14 @@
     "only some pairs comparable",
     "socks before shoes, but the hat can go on whenever you like"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Contrasts the order of causality with one single sequence of everything."
-    },
-    {
-      "work": "Time, Clocks, and the Ordering of Events in a Distributed System",
-      "kind": "paper",
-      "year": 1978,
-      "how": "Describes the events of a distributed system in this way."
-    },
-    {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "Commits on separate branches have no before and after between them."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "Time, Clocks, and the Ordering of Events in a Distributed System",
+      "url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
     {
       "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
       "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
@@ -44,12 +31,6 @@
       "title": "Partially ordered set",
       "url": "https://en.wikipedia.org/wiki/Partially_ordered_set",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Time, Clocks, and the Ordering of Events in a Distributed System",
-      "url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

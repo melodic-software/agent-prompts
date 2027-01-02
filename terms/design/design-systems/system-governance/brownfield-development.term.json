@@ -13,25 +13,18 @@
     "new work inside existing old software",
     "builder says the land had a factory on it before, what do programmers call that"
   ],
-  "examples": [
-    {
-      "work": "Brownfield Application Development in .NET",
-      "kind": "book",
-      "year": 2010,
-      "how": "A whole book about taking over existing projects."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "dora.dev",
+      "url": "https://dora.dev/capabilities/test-automation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
     {
       "title": "Brownfield (software development)",
       "url": "https://en.wikipedia.org/wiki/Brownfield_(software_development)",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "dora.dev",
-      "url": "https://dora.dev/capabilities/test-automation/",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

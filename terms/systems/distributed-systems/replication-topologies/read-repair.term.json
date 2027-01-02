@@ -13,26 +13,7 @@
     "lookup fixes outdated replica",
     "librarian notices an old edition while fetching my book and swaps it right away"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Describes it as a repair method for replication without a leader."
-    },
-    {
-      "work": "Dynamo: Amazon's Highly Available Key-value Store",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Updates outdated copies that show up while reading."
-    },
-    {
-      "work": "Apache Cassandra",
-      "kind": "software",
-      "year": null,
-      "how": "Updates differing copies that it notices while answering a request."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Read repair (Apache Cassandra documentation)",

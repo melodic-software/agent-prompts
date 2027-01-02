@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Super Mario Bros.",
-      "kind": "game",
-      "year": 1985,
-      "how": "Characters and scenery are small grids of colored squares."
-    },
-    {
       "work": "Adobe Photoshop",
       "kind": "software",
       "year": null,
@@ -29,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Raster graphics",
+      "title": "Raster image",
       "url": "https://en.wikipedia.org/wiki/Raster_image",
       "kind": "reference",
       "checked": "2027-01-01"

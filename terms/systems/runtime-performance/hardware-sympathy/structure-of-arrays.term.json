@@ -13,20 +13,7 @@
     "separate list for every field",
     "sort laundry into socks, shirts, trousers, not one pile per family member, for data"
   ],
-  "examples": [
-    {
-      "work": "Data-Oriented Design",
-      "kind": "book",
-      "year": 2018,
-      "how": "Richard Fabian's book discusses arranging game data by use."
-    },
-    {
-      "work": "Unity Entities",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps each component type in its own array within a memory chunk."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "AoS and SoA",
+      "title": "Structure of arrays",
       "url": "https://en.wikipedia.org/wiki/Structure_of_arrays",
       "kind": "reference",
       "checked": "2027-01-01"

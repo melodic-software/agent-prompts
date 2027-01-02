@@ -19,12 +19,6 @@
       "kind": "paper",
       "year": 2001,
       "how": "Breiman shuffles one variable at a time to measure its importance."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a ready-made inspection function for any fitted model."
     }
   ],
   "sources": [

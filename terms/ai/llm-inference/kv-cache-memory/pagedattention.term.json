@@ -13,20 +13,7 @@
     "chat memory in small scattered blocks",
     "hotel gives out rooms one by one as guests arrive, instead of blocking a whole floor per family"
   ],
-  "examples": [
-    {
-      "work": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Introduces the method."
-    },
-    {
-      "work": "vLLM",
-      "kind": "software",
-      "year": null,
-      "how": "Was built around this way of storing the cache."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "vLLM: Easy, Fast, and Cheap LLM Serving with PagedAttention",

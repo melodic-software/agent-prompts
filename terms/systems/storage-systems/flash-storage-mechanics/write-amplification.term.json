@@ -13,20 +13,7 @@
     "extra internal copies per saved byte",
     "for each letter I post the office recopies five others, same inside my drive"
   ],
-  "examples": [
-    {
-      "work": "WiscKey: Separating Keys from Values in SSD-Conscious Storage",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Separates keys from values to reduce repeated rewriting."
-    },
-    {
-      "work": "RocksDB",
-      "kind": "software",
-      "year": null,
-      "how": "Its tuning trades extra writes against extra reads and space."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Apache Cassandra documentation: Storage Engine",

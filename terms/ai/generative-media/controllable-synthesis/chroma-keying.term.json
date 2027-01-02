@@ -19,18 +19,6 @@
       "kind": "film",
       "year": 2006,
       "how": "Actors were filmed mostly before colored screens, with digital backgrounds."
-    },
-    {
-      "work": "Sin City",
-      "kind": "film",
-      "year": 2005,
-      "how": "Actors were filmed before a green backdrop with digital sets added."
-    },
-    {
-      "work": "OBS Studio",
-      "kind": "software",
-      "year": null,
-      "how": "A filter makes a colored backdrop transparent in live video."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Chroma key (Wikipedia)",
+      "title": "Chroma key",
       "url": "https://en.wikipedia.org/wiki/Chroma_key",
       "kind": "reference",
       "checked": "2027-01-01"

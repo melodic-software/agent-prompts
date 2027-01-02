@@ -13,20 +13,7 @@
     "split work parallel merge results",
     "everyone in the kitchen chops one vegetable and it all goes into one pot, for computers"
   ],
-  "examples": [
-    {
-      "work": "Azure Durable Functions",
-      "kind": "software",
-      "year": null,
-      "how": "Lists this pattern among its typical uses."
-    },
-    {
-      "work": "Go Concurrency Patterns: Pipelines and cancellation",
-      "kind": "website",
-      "year": null,
-      "how": "The Go blog article shows it with goroutines and channels."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Go Concurrency Patterns: Pipelines and cancellation",

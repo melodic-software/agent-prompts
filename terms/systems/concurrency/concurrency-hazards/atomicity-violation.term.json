@@ -13,14 +13,7 @@
     "check then act bug threads",
     "i saw the last cookie, reached for it, my brother had it already, but in code"
   ],
-  "examples": [
-    {
-      "work": "Learning from Mistakes: A Comprehensive Study on Real World Concurrency Bug Characteristics",
-      "kind": "paper",
-      "year": 2008,
-      "how": "Studies real bugs and finds this pattern very common."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Common Concurrency Problems - Operating Systems: Three Easy Pieces",

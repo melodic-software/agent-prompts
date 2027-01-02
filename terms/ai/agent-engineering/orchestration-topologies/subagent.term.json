@@ -13,24 +13,11 @@
     "ai delegates errand to second ai",
     "the chef sends the kitchen boy to the cellar and only wants the wine, same with computers"
   ],
-  "examples": [
-    {
-      "work": "Claude Code",
-      "kind": "software",
-      "year": null,
-      "how": "Can start helper agents with their own context for searches and side jobs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Effective context engineering for AI agents (Anthropic)",
       "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Agent teams (Claude Code documentation)",
-      "url": "https://code.claude.com/docs/en/agent-teams",
       "kind": "official",
       "checked": "2027-01-01"
     },

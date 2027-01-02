@@ -1,0 +1,44 @@
+{
+  "term": "Visual reference",
+  "aka": ["reference image"],
+  "meaning": "A photo or real object that an artist looks at while working, to get a shape, pose, light or material right.",
+  "definition": "Image, object or live model studied while creating artwork, as a guide.",
+  "phrases": [
+    "animators brought real lions into the studio to draw them",
+    "I cannot draw a horse from memory, is it cheating to look",
+    "picture I give an artist or image generator to show what I mean",
+    "folds in my drawn jacket look like noodles, should i put a real one on a chair",
+    "norman rockwell painted from photos of his neighbors posing for him",
+    "i take a selfie with an angry face and draw from that",
+    "photo to copy pose from",
+    "my dad carves apples and always puts a real one on the bench first"
+  ],
+  "examples": [
+    {
+      "work": "The Lion King",
+      "kind": "film",
+      "year": 1994,
+      "how": "Animators studied live lions to draw how they move."
+    },
+    {
+      "work": "Snow White and the Seven Dwarfs",
+      "kind": "film",
+      "year": 1937,
+      "how": "Actors were filmed so that animators could study their movement."
+    }
+  ],
+  "sources": [
+    {
+      "title": "color grading",
+      "url": "https://www.figma.com/resource-library/color-grading/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-is-concept-art-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

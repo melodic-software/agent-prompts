@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Meltdown: Reading Kernel Memory from User Space",
-      "kind": "paper",
-      "year": 2018,
-      "how": "Presents the attack and recommends this kind of defense, named KAISER."
-    },
-    {
       "work": "Linux",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Kernel page-table isolation (Wikipedia)",
+      "title": "Kernel page-table isolation",
       "url": "https://en.wikipedia.org/wiki/Kernel_page-table_isolation",
       "kind": "reference",
       "checked": "2027-01-01"

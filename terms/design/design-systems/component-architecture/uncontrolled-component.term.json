@@ -13,26 +13,7 @@
     "input stores its own text react",
     "a guest book i only read in the evening, but it's a text field in react"
   ],
-  "examples": [
-    {
-      "work": "Radix Primitives",
-      "kind": "software",
-      "year": null,
-      "how": "Many parts can manage their own open or selected state."
-    },
-    {
-      "work": "React",
-      "kind": "software",
-      "year": null,
-      "how": "Form inputs work this way when given only a default value."
-    },
-    {
-      "work": "React Hook Form",
-      "kind": "software",
-      "year": null,
-      "how": "Builds on native inputs that keep their own values."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Sharing State Between Components - React",
@@ -41,10 +22,16 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Uncontrolled Components - React",
-      "url": "https://legacy.reactjs.org/docs/uncontrolled-components.html",
+      "title": "packages ui",
+      "url": "https://developer.wordpress.org/block-editor/reference-guide/packages/packages-ui/",
       "kind": "official",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Cloudscape Design System",
+      "url": "https://cloudscape.design/get-started/dev-guides/state-management/",
+      "kind": "official",
+      "checked": "2027-01-02"
     }
   ]
 }

@@ -13,20 +13,7 @@
     "headings stay visible when scrolling down",
     "teacher with a long class list, test one and test two should stay up there"
   ],
-  "examples": [
-    {
-      "work": "Google Sheets",
-      "kind": "software",
-      "year": null,
-      "how": "People can freeze rows so that they stay visible."
-    },
-    {
-      "work": "Microsoft Excel",
-      "kind": "software",
-      "year": null,
-      "how": "Freezing the top row keeps the column titles in view."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "React Table component, Material UI",

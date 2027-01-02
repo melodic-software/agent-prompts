@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "In Search of an Understandable Consensus Algorithm",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Uses a replicated log to keep the machines in step."
-    },
-    {
       "work": "Implementing Fault-Tolerant Services Using the State Machine Approach",
       "kind": "paper",
       "year": 1990,
       "how": "Fred Schneider's tutorial on the method."
-    },
-    {
-      "work": "etcd",
-      "kind": "software",
-      "year": null,
-      "how": "Every member applies the same agreed log to its store."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "State machine replication (Wikipedia)",
+      "title": "State machine replication",
       "url": "https://en.wikipedia.org/wiki/State_machine_replication",
       "kind": "reference",
       "checked": "2027-01-01"

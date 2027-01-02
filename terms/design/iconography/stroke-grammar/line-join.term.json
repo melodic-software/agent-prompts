@@ -13,20 +13,7 @@
     "thick line corners pointy or round",
     "like a picture frame corner but for drawn lines, should it be sharp or softened"
   ],
-  "examples": [
-    {
-      "work": "Scalable Vector Graphics",
-      "kind": "standard",
-      "year": 2001,
-      "how": "Defines pointed, round and cut-off corners for strokes."
-    },
-    {
-      "work": "Adobe Illustrator",
-      "kind": "software",
-      "year": null,
-      "how": "The stroke panel offers three shapes for corners."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "W3C: SVG 2, Painting",

@@ -13,20 +13,7 @@
     "lora variant separate magnitude direction",
     "sounds like the explorer girl with the backpack, but it's for teaching ai cheaply"
   ],
-  "examples": [
-    {
-      "work": "DoRA: Weight-Decomposed Low-Rank Adaptation",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Introduces the method and compares it with LoRA."
-    },
-    {
-      "work": "Hugging Face PEFT",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as an option of its LoRA adapters."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LoRA developer guide (Hugging Face PEFT)",

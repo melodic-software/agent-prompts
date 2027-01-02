@@ -19,18 +19,6 @@
       "kind": "standard",
       "year": 2011,
       "how": "Defines the protocol."
-    },
-    {
-      "work": "Discord",
-      "kind": "software",
-      "year": null,
-      "how": "Its gateway delivers live events to clients this way."
-    },
-    {
-      "work": "Slack",
-      "kind": "software",
-      "year": null,
-      "how": "Receives new messages over such an open connection."
     }
   ],
   "sources": [

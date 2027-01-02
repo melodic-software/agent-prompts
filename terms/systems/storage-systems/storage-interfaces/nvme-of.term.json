@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "NVM Express over Fabrics specification",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Defines how drive commands travel over networks."
-    },
-    {
       "work": "Linux",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "NVMe over Fabrics (Wikipedia)",
+      "title": "NVMe over Fabrics",
       "url": "https://en.wikipedia.org/wiki/NVMe_over_Fabrics",
       "kind": "reference",
       "checked": "2027-01-01"

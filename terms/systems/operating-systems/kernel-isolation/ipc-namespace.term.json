@@ -13,29 +13,16 @@
     "separate message queues per container",
     "neighbors on one linux machine, each family with a private pinboard for messages"
   ],
-  "examples": [
-    {
-      "work": "Docker",
-      "kind": "software",
-      "year": null,
-      "how": "Gives containers their own, or lets them share one."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Containers in the same pod share one."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ipc_namespaces(7), Linux manual page",
       "url": "https://man7.org/linux/man-pages/man7/ipc_namespaces.7.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Linux namespaces (Wikipedia)",
+      "title": "Linux namespaces",
       "url": "https://en.wikipedia.org/wiki/Linux_namespaces",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "regreSSHion disclosure",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Describes an OpenSSH server flaw caused by unsafe calls in a signal handler"
-    },
-    {
       "work": "POSIX",
       "kind": "standard",
       "year": 1988,
@@ -31,11 +25,11 @@
     {
       "title": "signal-safety(7)",
       "url": "https://man7.org/linux/man-pages/man7/signal-safety.7.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Signal (IPC)",
       "url": "https://en.wikipedia.org/wiki/Signal_(IPC)",
       "kind": "reference",
       "checked": "2027-01-01"

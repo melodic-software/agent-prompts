@@ -13,20 +13,7 @@
     "red cones completely missing",
     "my son painted the fire engine nearly black, doctor says he lacks the red sensors entirely"
   ],
-  "examples": [
-    {
-      "work": "Fortnite",
-      "kind": "game",
-      "year": 2017,
-      "how": "Offers a color-blind mode for this type."
-    },
-    {
-      "work": "Overwatch",
-      "kind": "game",
-      "year": 2016,
-      "how": "Offers color-blind options that include this type."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Color blindness",
+      "title": "Protanopia",
       "url": "https://en.wikipedia.org/wiki/Protanopia",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "The compiler framework can convert suitable loops automatically."
-    },
-    {
-      "work": "simdjson",
-      "kind": "software",
-      "year": null,
-      "how": "Library that reads JSON text in blocks of bytes."
     }
   ],
   "sources": [

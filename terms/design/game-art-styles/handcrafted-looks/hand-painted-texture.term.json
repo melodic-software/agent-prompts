@@ -1,0 +1,44 @@
+{
+  "term": "Hand-painted texture",
+  "aka": ["Hand-painted texturing", "hand-painted diffuse"],
+  "meaning": "The coloring of a 3D model is brushed on by an artist, with shadows, highlights and scratches as visible strokes instead of photographed material.",
+  "definition": "Color texture painted by an artist, often with lighting, shading and wear painted in.",
+  "phrases": [
+    "3D game where everything looks brushed on by an artist",
+    "add shadows and highlights with a brush right on the model's colors",
+    "chunky fantasy armor with drawn scratches like in World of Warcraft",
+    "i do not want photo materials, my barrel should look like an illustration",
+    "league of legends characters look like someone drew the light onto their clothes",
+    "even with all lamps off, the sword still has shadow and shine drawn on it",
+    "brushed-on colors and shadows for models",
+    "i paint warhammer miniatures, can i do those highlights on a computer figure"
+  ],
+  "examples": [
+    {
+      "work": "Torchlight",
+      "kind": "game",
+      "year": 2009,
+      "how": "Fantasy world with painterly surfaces on simple shapes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "adobe.com",
+      "url": "https://www.adobe.com/products/substance3d/magazine/hanging-gardens-creating-a-semi-stylized-environment.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "eprints.bournemouth.ac.uk",
+      "url": "https://eprints.bournemouth.ac.uk/35717/8/NESTOROVA%2C%20Viktoria_M.Res._2020.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "80.lv",
+      "url": "https://80.lv/articles/breakdown-making-3d-landscape-look-like-painting",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

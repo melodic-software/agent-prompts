@@ -1,0 +1,31 @@
+{
+  "term": "Turing test",
+  "aka": ["imitation game"],
+  "meaning": "Someone chats with a hidden person and a hidden computer; if they cannot tell which is which, the computer wins.",
+  "definition": "Test of machine intelligence in which a judge tries to distinguish a machine from a human by conversation.",
+  "phrases": [
+    "can people tell whether they are chatting with a computer",
+    "experiment where a judge guesses human or machine from text",
+    "famous old idea to check if a computer can think",
+    "how would we judge whether an ai can pass as human",
+    "the interview in ex machina builds on this idea of judging a machine",
+    "a person types questions to two hidden players and guesses which is human",
+    "machine fools human judge conversation",
+    "the pretend to be a person exam for robots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods",
+      "url": "https://arxiv.org/html/2412.05579",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

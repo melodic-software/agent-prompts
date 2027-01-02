@@ -13,20 +13,7 @@
     "one pass per step, not two",
     "apprentice cooks the chef's strongly seasoned soup right away, without making the bland one first"
   ],
-  "examples": [
-    {
-      "work": "On Distillation of Guided Diffusion Models",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Trains one model to match the combined output of two passes."
-    },
-    {
-      "work": "FLUX.1 [dev]",
-      "kind": "software",
-      "year": null,
-      "how": "An openly available image model trained this way from a larger one."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Efficient Distillation of Classifier-Free Guidance using Adapters",

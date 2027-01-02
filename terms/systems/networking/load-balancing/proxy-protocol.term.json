@@ -13,26 +13,7 @@
     "original client address for raw tcp",
     "secretary puts calls through but first says who is really on the line"
   ],
-  "examples": [
-    {
-      "work": "AWS Network Load Balancer",
-      "kind": "software",
-      "year": null,
-      "how": "Can add the header to connections it passes to servers."
-    },
-    {
-      "work": "HAProxy",
-      "kind": "software",
-      "year": null,
-      "how": "Its developers created the format; it can send and accept it."
-    },
-    {
-      "work": "NGINX",
-      "kind": "software",
-      "year": null,
-      "how": "Can read the header to learn the client's address."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HAProxy: The PROXY protocol",

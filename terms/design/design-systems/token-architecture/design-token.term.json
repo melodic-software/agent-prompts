@@ -13,26 +13,7 @@
     "named color variable shared across platforms",
     "like paint numbers at the shop: everyone says number 12, we can swap what's in the can"
   ],
-  "examples": [
-    {
-      "work": "Design Tokens Format Module",
-      "kind": "standard",
-      "year": 2025,
-      "how": "Defines a common file format for exchanging them between tools."
-    },
-    {
-      "work": "Salesforce Lightning Design System",
-      "kind": "website",
-      "year": null,
-      "how": "The system for which the idea was named and made known."
-    },
-    {
-      "work": "Style Dictionary",
-      "kind": "software",
-      "year": null,
-      "how": "Turns one set of named values into files for several platforms."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Design Tokens Format Module",

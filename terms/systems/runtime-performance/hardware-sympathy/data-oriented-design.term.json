@@ -13,26 +13,7 @@
     "plan code around memory layout",
     "factory planner: arrange by what goes down the belt, not by product name, for software"
   ],
-  "examples": [
-    {
-      "work": "Data-Oriented Design",
-      "kind": "book",
-      "year": 2018,
-      "how": "Richard Fabian's book explains the approach with examples from game development."
-    },
-    {
-      "work": "CppCon 2014",
-      "kind": "event",
-      "year": 2014,
-      "how": "Mike Acton's talk argued for the approach to C++ programmers."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its Data-Oriented Technology Stack handles very large numbers of game objects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Data-oriented design",

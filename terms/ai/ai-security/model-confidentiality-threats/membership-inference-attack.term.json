@@ -13,20 +13,7 @@
     "check if ai learned my data",
     "teachers can tell who saw the exam beforehand, can you tell with a computer"
   ],
-  "examples": [
-    {
-      "work": "Membership Inference Attacks From First Principles",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Presents a stronger attack and a stricter way to evaluate it."
-    },
-    {
-      "work": "Membership Inference Attacks Against Machine Learning Models",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Shows the attack against commercial machine learning services."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Membership Inference Attacks against Machine Learning Models",

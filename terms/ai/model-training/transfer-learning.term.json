@@ -1,0 +1,37 @@
+{
+  "term": "Transfer learning",
+  "aka": [],
+  "meaning": "Taking a program that already learned one job and adapting it to a similar one, so it needs far fewer examples.",
+  "definition": "Machine learning approach that reuses a model trained on one task as the starting point for another.",
+  "phrases": [
+    "train an image recognizer with only a few hundred photos",
+    "reuse an already trained AI for my own similar task",
+    "do I have to start from zero to recognize plant diseases",
+    "i only have eighty pictures of each defect, too few to train from scratch",
+    "like downloading an imagenet model and teaching it my own flower types",
+    "i freeze the early layers and swap the last one for my classes",
+    "reuse pretrained model for new task",
+    "like a pianist learning the organ much faster than a beginner would"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2305.00644",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary · Hugging Face",
+      "url": "https://huggingface.co/docs/transformers/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,14 +13,7 @@
     "hidden character to break long url",
     "a ghost between two letters that takes no seat but lets the line split there"
   ],
-  "examples": [
-    {
-      "work": "The Unicode Standard",
-      "kind": "standard",
-      "year": 1991,
-      "how": "Defines it as the character U+200B."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unicode Line Breaking Algorithm (UAX #14)",

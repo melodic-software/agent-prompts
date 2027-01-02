@@ -13,31 +13,18 @@
     "could influence or unrelated events",
     "as a detective i ask: could he have known about the letter when he acted"
   ],
-  "examples": [
-    {
-      "work": "Java Language Specification",
-      "kind": "standard",
-      "year": 1996,
-      "how": "Defines which writes a thread is guaranteed to see."
-    },
-    {
-      "work": "Time, Clocks, and the Ordering of Events in a Distributed System",
-      "kind": "paper",
-      "year": 1978,
-      "how": "Introduces the relation between events and messages."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "Time, Clocks, and the Ordering of Events in a Distributed System",
+      "url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
     {
       "title": "Happened-before",
       "url": "https://en.wikipedia.org/wiki/Happened-before",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Time, Clocks, and the Ordering of Events in a Distributed System",
-      "url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

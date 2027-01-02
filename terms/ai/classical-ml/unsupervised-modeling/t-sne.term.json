@@ -13,20 +13,7 @@
     "clumpy dot map, distances meaningless",
     "somebody said tea snee, the thing that makes dots clump on a map"
   ],
-  "examples": [
-    {
-      "work": "Visualizing Data using t-SNE",
-      "kind": "paper",
-      "year": 2008,
-      "how": "Van der Maaten and Hinton introduce the method."
-    },
-    {
-      "work": "Embedding Projector",
-      "kind": "website",
-      "year": null,
-      "how": "Arranges word or image embeddings into a map in the browser."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Manifold learning, scikit-learn",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "t-distributed stochastic neighbor embedding",
+      "title": "T-distributed stochastic neighbor embedding",
       "url": "https://en.wikipedia.org/wiki/T-distributed_stochastic_neighbor_embedding",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,49 @@
+{
+  "term": "Convolutional neural network",
+  "aka": ["CNN", "ConvNet"],
+  "meaning": "A network that slides the same small pattern detectors over a whole picture, finding edges first and then shapes and objects.",
+  "definition": "Neural network that applies shared learned filters across grid data such as images.",
+  "phrases": [
+    "network that slides small filters over a picture",
+    "recognize handwritten digits wherever they are in the image",
+    "layers that find edges first, then eyes, then faces",
+    "i want my app to tell cats from dogs in photos",
+    "how a post office machine reads handwritten postcodes",
+    "a little square window moves across the picture and lights up on edges",
+    "image network with sliding filters",
+    "the picture-looking brain that checks one small patch at a time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real-Time Volume-Rendering Image Denoising Based on Spatiotemporal Weighted Kernel Prediction - PMC",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12028196/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "[2012.13392] Deep Learning-Based Human Pose Estimation: A Survey",
+      "url": "https://ar5iv.labs.arxiv.org/html/2012.13392",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "creol.ucf.edu",
+      "url": "https://creol.ucf.edu/wp-content/uploads/sites/2/2025/12/2025_Fall_G8_SD2_Design_Doc.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Learning for Image Processing | Cloudinary",
+      "url": "https://cloudinary.com/glossary/deep-learning-for-image-processing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "GenEval",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Tests images for the right objects, counts, colors and positions."
-    },
-    {
-      "work": "DrawBench",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Prompt list from the Imagen paper, rated by people."
-    },
-    {
       "work": "DALL-E 3",
       "kind": "software",
       "year": null,

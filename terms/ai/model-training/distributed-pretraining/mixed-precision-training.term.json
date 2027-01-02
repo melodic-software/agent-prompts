@@ -13,26 +13,7 @@
     "float16 and float32 together faster training",
     "coarse saw for the boards, fine saw for the joints, but for computer sums"
   ],
-  "examples": [
-    {
-      "work": "DeepSeek-V3 Technical Report",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Describes training with many calculations in an 8-bit format."
-    },
-    {
-      "work": "Mixed Precision Training",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Shows that networks can be trained with mostly 16-bit numbers."
-    },
-    {
-      "work": "PyTorch",
-      "kind": "software",
-      "year": null,
-      "how": "Chooses a suitable number format for each operation automatically."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Train With Mixed Precision - NVIDIA",

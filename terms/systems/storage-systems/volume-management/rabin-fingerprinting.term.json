@@ -13,20 +13,7 @@
     "sliding window polynomial checksum",
     "something that sounds like rabbit and cuts files into pieces so copies are found"
   ],
-  "examples": [
-    {
-      "work": "A Low-bandwidth Network File System",
-      "kind": "paper",
-      "year": 2001,
-      "how": "Uses these fingerprints to cut files into chunks by content."
-    },
-    {
-      "work": "Fingerprinting by Random Polynomials",
-      "kind": "paper",
-      "year": 1981,
-      "how": "Michael Rabin's report that introduced the method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Foundation: Introducing Content Defined Chunking",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Rabin fingerprint (Wikipedia)",
+      "title": "Rabin fingerprint",
       "url": "https://en.wikipedia.org/wiki/Rabin_fingerprint",
       "kind": "reference",
       "checked": "2027-01-01"

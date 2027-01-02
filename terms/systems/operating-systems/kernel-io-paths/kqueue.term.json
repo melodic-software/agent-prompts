@@ -25,12 +25,6 @@
       "kind": "software",
       "year": null,
       "how": "Offers it to programs for watching sockets and files."
-    },
-    {
-      "work": "NGINX",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it on FreeBSD and macOS."
     }
   ],
   "sources": [
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Kqueue (Wikipedia)",
+      "title": "Kqueue",
       "url": "https://en.wikipedia.org/wiki/Kqueue",
       "kind": "reference",
       "checked": "2027-01-01"

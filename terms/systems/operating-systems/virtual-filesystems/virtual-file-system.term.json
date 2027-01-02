@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Quake",
-      "kind": "game",
-      "year": 1996,
-      "how": "Presents packed archives and loose files as one tree."
-    },
-    {
       "work": "Linux",
       "kind": "software",
       "year": null,
       "how": "Serves disk, network and special file systems through one interface."
-    },
-    {
-      "work": "SQLite",
-      "kind": "software",
-      "year": null,
-      "how": "Uses a replaceable layer of this name for its file access."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Virtual file system (Wikipedia)",
+      "title": "Virtual file system",
       "url": "https://en.wikipedia.org/wiki/Virtual_file_system",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "normal file access through page cache",
     "cook fetches a whole crate from the cellar and serves the next orders from the shelf"
   ],
-  "examples": [
-    {
-      "work": "fio",
-      "kind": "software",
-      "year": null,
-      "how": "Lets testers compare runs with and without the page cache"
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Traditionally reads and writes its data files through the system's page cache"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Supported file operations",

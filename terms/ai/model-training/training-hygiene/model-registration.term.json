@@ -13,20 +13,7 @@
     "record new model name version origin",
     "librarian's question, how does a fresh ai get its shelf number"
   ],
-  "examples": [
-    {
-      "work": "Azure Machine Learning",
-      "kind": "software",
-      "year": null,
-      "how": "Models are registered in a workspace before teams use them."
-    },
-    {
-      "work": "MLflow",
-      "kind": "software",
-      "year": null,
-      "how": "A trained model can be added to its registry as a new version."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ML Model Registry - MLflow",

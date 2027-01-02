@@ -13,20 +13,7 @@
     "ai maximum text length limit",
     "how big is the robot's desk, how many pages fit on it before some fall off"
   ],
-  "examples": [
-    {
-      "work": "ChatGPT",
-      "kind": "website",
-      "year": null,
-      "how": "Very long conversations exceed what the model can see"
-    },
-    {
-      "work": "Claude",
-      "kind": "software",
-      "year": null,
-      "how": "Long conversations can reach the limit of what fits"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Claude Docs: Context windows",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Context window",
+      "title": "Context window",
       "url": "https://en.wikipedia.org/wiki/Context_window",
       "kind": "reference",
       "checked": "2027-01-01"

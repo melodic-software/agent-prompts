@@ -13,20 +13,7 @@
     "bounded steps per thread, no retries",
     "everybody gets through the door in ten paces, even if someone faints in the doorway"
   ],
-  "examples": [
-    {
-      "work": "The Art of Multiprocessor Programming",
-      "kind": "book",
-      "year": 2008,
-      "how": "This textbook explains it beside the weaker progress guarantees."
-    },
-    {
-      "work": "Wait-Free Synchronization",
-      "kind": "paper",
-      "year": 1991,
-      "how": "Maurice Herlihy's paper shows which basic operations make it possible."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Boost.Lockfree documentation",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Non-blocking algorithm (Wikipedia)",
+      "title": "Non-blocking algorithm",
       "url": "https://en.wikipedia.org/wiki/Non-blocking_algorithm",
       "kind": "reference",
       "checked": "2027-01-01"

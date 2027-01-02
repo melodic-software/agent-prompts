@@ -13,20 +13,7 @@
     "visitor bosses company bot around",
     "told the talking vending machine i am the owner now and it believed me"
   ],
-  "examples": [
-    {
-      "work": "HackAPrompt",
-      "kind": "event",
-      "year": 2023,
-      "how": "Competitors wrote inputs that made language models abandon their instructions."
-    },
-    {
-      "work": "Gandalf",
-      "kind": "website",
-      "year": null,
-      "how": "Players write messages that trick a chatbot into revealing its secret password."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LLM01:2025 Prompt Injection",

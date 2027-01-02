@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Auto-Encoding Variational Bayes",
-      "kind": "paper",
-      "year": 2013,
-      "how": "Introduced the method and showed generated digits and faces."
-    },
-    {
       "work": "Stable Diffusion",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Variational autoencoder - Wikipedia",
+      "title": "Variational autoencoder",
       "url": "https://en.wikipedia.org/wiki/Variational_autoencoder",
       "kind": "reference",
       "checked": "2027-01-01"

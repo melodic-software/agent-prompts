@@ -1,0 +1,31 @@
+{
+  "term": "MLP",
+  "aka": ["multilayer perceptron"],
+  "meaning": "The textbook form of a brain-inspired program: columns of units, each linked to all units in the next column, with signals going one way.",
+  "definition": "Feedforward neural network of fully connected layers with nonlinear activation functions.",
+  "phrases": [
+    "simplest neural net where every circle connects to all in the next column",
+    "basic network for table data with no loops in it",
+    "textbook picture of an AI with fully linked columns of dots",
+    "i just want a plain network to predict a yes or no from twenty columns",
+    "the default mlpclassifier in scikit-learn, what kind of net is that",
+    "every dot in one column has a line to every dot in the next",
+    "fully connected feedforward layers",
+    "the basic brain sandwich where information only goes forward, never round"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Neural Visibility Cache forReal-Time Light Sampling",
+      "url": "https://arxiv.org/html/2506.05930v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

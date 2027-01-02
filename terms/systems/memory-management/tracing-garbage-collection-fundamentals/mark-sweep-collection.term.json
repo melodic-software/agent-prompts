@@ -13,26 +13,7 @@
     "flag reachable, free unflagged, two passes",
     "put a sticker on every toy you still play with, toys without one go away"
   ],
-  "examples": [
-    {
-      "work": "Crafting Interpreters",
-      "kind": "book",
-      "year": 2021,
-      "how": "Builds such a collector for a small language, step by step."
-    },
-    {
-      "work": "Recursive Functions of Symbolic Expressions",
-      "kind": "paper",
-      "year": 1960,
-      "how": "John McCarthy describes the idea for reclaiming Lisp memory."
-    },
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Its collector marks and sweeps while the program runs, without moving objects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Memory Management Reference: glossary",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Tracing garbage collection (Wikipedia)",
+      "title": "Tracing garbage collection",
       "url": "https://en.wikipedia.org/wiki/Tracing_garbage_collection",
       "kind": "reference",
       "checked": "2027-01-01"

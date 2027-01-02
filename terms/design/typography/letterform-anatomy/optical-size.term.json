@@ -13,14 +13,7 @@
     "separate cuts for small and big",
     "baby shoes aren't shrunken adult shoes, and the same goes for little letters"
   ],
-  "examples": [
-    {
-      "work": "Sitka",
-      "kind": "software",
-      "year": null,
-      "how": "This Windows font family has separate versions from Small to Banner."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Fonts Module Level 4 (W3C)",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Optical size (Wikipedia)",
+      "title": "Optical size",
       "url": "https://en.wikipedia.org/wiki/Optical_size",
       "kind": "reference",
       "checked": "2027-01-01"

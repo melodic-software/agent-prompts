@@ -13,20 +13,7 @@
     "combine short samples avoid padding",
     "why send a bus with three passengers when small groups could ride together"
   ],
-  "examples": [
-    {
-      "work": "Efficient Sequence Packing without Cross-contamination",
-      "kind": "paper",
-      "year": 2021,
-      "how": "Packs short examples for BERT and keeps them separate."
-    },
-    {
-      "work": "Hugging Face TRL",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as an option for supervised fine-tuning."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "SFT Trainer, Hugging Face TRL",

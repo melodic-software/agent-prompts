@@ -12,14 +12,7 @@
     "ai runs several lookups together",
     "waiter takes the table's order in one trip, my ai runs for each drink"
   ],
-  "examples": [
-    {
-      "work": "Claude Code",
-      "kind": "software",
-      "year": null,
-      "how": "Can read or search several files in the same step."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Parallel tool use (Claude documentation)",

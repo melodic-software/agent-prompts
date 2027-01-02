@@ -13,14 +13,7 @@
     "prompt reading phase before writing",
     "the musician looks over the entire sheet once before playing, what is that for ai"
   ],
-  "examples": [
-    {
-      "work": "LM Studio",
-      "kind": "software",
-      "year": null,
-      "how": "Shows progress while it processes a long prompt."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LoRA developer guide (Hugging Face PEFT)",

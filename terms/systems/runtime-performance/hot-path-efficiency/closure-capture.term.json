@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "C++",
-      "kind": "software",
-      "year": null,
-      "how": "Lambdas list what they take in and how."
-    },
-    {
       "work": "Rust",
       "kind": "software",
       "year": null,
       "how": "Closures take variables by reference, mutable reference or move."
-    },
-    {
-      "work": "Swift",
-      "kind": "software",
-      "year": null,
-      "how": "Capture lists control which references a closure keeps strongly."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Closure (computer science)",
+      "title": "Closure (Computer Science)",
       "url": "https://en.wikipedia.org/wiki/Closure_(Computer_Science)",
       "kind": "reference",
       "checked": "2027-01-01"

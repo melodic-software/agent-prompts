@@ -13,20 +13,7 @@
     "percentage of correct ahead guesses",
     "teacher here: what percent of the assistant's answers can the professor leave uncorrected"
   ],
-  "examples": [
-    {
-      "work": "Fast Inference from Transformers via Speculative Decoding",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Derives the speedup from how often proposals are accepted"
-    },
-    {
-      "work": "vLLM",
-      "kind": "software",
-      "year": null,
-      "how": "Reports how many proposed tokens were kept"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Generation, Hugging Face Transformers",

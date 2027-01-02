@@ -13,31 +13,18 @@
     "every pair comparable, one sequence",
     "kids line up by height and no two may stand side by side"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Contrasts it with the looser order of cause and effect."
-    },
-    {
-      "work": "Time, Clocks, and the Ordering of Events in a Distributed System",
-      "kind": "paper",
-      "year": 1978,
-      "how": "Leslie Lamport extends a partial order of events to this one."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Total order (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Total_order",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "Time, Clocks, and the Ordering of Events in a Distributed System",
       "url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf",
-      "kind": "trade",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Total order",
+      "url": "https://en.wikipedia.org/wiki/Total_order",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

@@ -13,20 +13,7 @@
     "reading released memory c bug",
     "moved out but still walked in with the old key, and strangers live there now"
   ],
-  "examples": [
-    {
-      "work": "Operation Aurora",
-      "kind": "event",
-      "year": 2010,
-      "how": "Attackers used such a flaw in Internet Explorer against several companies."
-    },
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Its security release notes often list fixed flaws of this kind."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CWE-416: Use After Free",

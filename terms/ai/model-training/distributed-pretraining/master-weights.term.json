@@ -13,30 +13,11 @@
     "fp32 duplicate parameters for updates",
     "photographer here, where does the ai keep its raw file while it edits small jpegs"
   ],
-  "examples": [
-    {
-      "work": "Mixed Precision Training",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Keeps a 32-bit copy of the weights for the updates."
-    },
-    {
-      "work": "NVIDIA Apex",
-      "kind": "software",
-      "year": null,
-      "how": "Its mixed-precision options include these weights."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "apex.amp - NVIDIA Apex documentation",
       "url": "https://nvidia.github.io/apex/amp.html",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Train With Mixed Precision - NVIDIA",
-      "url": "https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html",
       "kind": "official",
       "checked": "2027-01-01"
     },

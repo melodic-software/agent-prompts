@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "llama.cpp",
-      "kind": "software",
-      "year": null,
-      "how": "Can load language model files this way."
-    },
-    {
       "work": "LMDB",
       "kind": "software",
       "year": null,
@@ -31,11 +25,11 @@
     {
       "title": "mmap(2), Linux manual page",
       "url": "https://man7.org/linux/man-pages/man2/mmap.2.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Memory-mapped file (Wikipedia)",
+      "title": "Memory-mapped file",
       "url": "https://en.wikipedia.org/wiki/Memory-mapped_file",
       "kind": "reference",
       "checked": "2027-01-01"

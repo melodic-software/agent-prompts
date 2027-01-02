@@ -13,20 +13,7 @@
     "scorer rewards long answers unfairly",
     "the cake contest judge always picks the biggest cake, not the tastiest"
   ],
-  "examples": [
-    {
-      "work": "Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Corrects model rankings for the advantage of longer answers."
-    },
-    {
-      "work": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Tests whether padded answers fool model judges."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "LLM-as-a-Judge (Wikipedia)",
+      "title": "LLM-as-a-Judge",
       "url": "https://en.wikipedia.org/wiki/LLM-as-a-Judge",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -19,12 +19,6 @@
       "kind": "book",
       "year": 2005,
       "how": "Vovk, Gammerman and Shafer lay out the theory."
-    },
-    {
-      "work": "MAPIE",
-      "kind": "software",
-      "year": null,
-      "how": "This Python library adds conformal intervals and sets to existing models."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Conformal prediction - Wikipedia",
+      "title": "Conformal prediction",
       "url": "https://en.wikipedia.org/wiki/Conformal_prediction",
       "kind": "reference",
       "checked": "2027-01-01"

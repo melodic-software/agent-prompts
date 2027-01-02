@@ -13,20 +13,7 @@
     "weight shrinking outside gradient update",
     "trim the hedge a bit every week no matter how much you watered it"
   ],
-  "examples": [
-    {
-      "work": "Decoupled Weight Decay Regularization",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Introduces the rule and the optimizers SGDW and AdamW."
-    },
-    {
-      "work": "PyTorch",
-      "kind": "software",
-      "year": null,
-      "how": "Its AdamW optimizer applies the shrinking apart from the gradient."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Decoupled Weight Decay Regularization",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Stochastic gradient descent - Wikipedia",
+      "title": "AdamW",
       "url": "https://en.wikipedia.org/wiki/AdamW",
       "kind": "reference",
       "checked": "2027-01-01"

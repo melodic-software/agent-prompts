@@ -13,20 +13,7 @@
     "react input value from state",
     "like a puppet: the text box shows only what the hand above tells it"
   ],
-  "examples": [
-    {
-      "work": "Radix Primitives",
-      "kind": "software",
-      "year": null,
-      "how": "Parts can keep their own state or take it from the parent."
-    },
-    {
-      "work": "React",
-      "kind": "software",
-      "year": null,
-      "how": "Form fields can take their value from the surrounding code."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Sharing State Between Components - React",
@@ -35,10 +22,16 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Forms – React (legacy docs)",
-      "url": "https://legacy.reactjs.org/docs/forms.html",
+      "title": "ds.shadcn.com",
+      "url": "https://ds.shadcn.com/docs/reference/designer.md",
       "kind": "official",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "2026 11 20 design system",
+      "url": "https://langfuse.com/blog/2026-11-20-design-system.md",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

@@ -13,14 +13,7 @@
     "seconds to wait for unreachable server",
     "how many rings before i hang up when nobody comes to the phone"
   ],
-  "examples": [
-    {
-      "work": "curl",
-      "kind": "software",
-      "year": null,
-      "how": "Offers an option that limits the time for connecting."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Requests: Advanced Usage, Timeouts",

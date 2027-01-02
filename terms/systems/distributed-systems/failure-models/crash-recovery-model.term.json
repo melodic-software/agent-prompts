@@ -13,20 +13,7 @@
     "nodes fail restart keep disk",
     "a patient wakes up without memory and has only his diary, as an assumption about servers"
   ],
-  "examples": [
-    {
-      "work": "In Search of an Understandable Consensus Algorithm",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Raft servers keep their term, vote and log on stable storage."
-    },
-    {
-      "work": "Introduction to Reliable and Secure Distributed Programming",
-      "kind": "book",
-      "year": 2011,
-      "how": "Describes it among the process failure models."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",

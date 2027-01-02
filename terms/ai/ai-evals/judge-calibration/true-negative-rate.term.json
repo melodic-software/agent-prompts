@@ -13,14 +13,7 @@
     "harmless cases correctly left alone",
     "guard dog that does not bark at the mailman, how often does it rightly stay quiet"
   ],
-  "examples": [
-    {
-      "work": "imbalanced-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a metric under the name specificity."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Metrics and scoring",

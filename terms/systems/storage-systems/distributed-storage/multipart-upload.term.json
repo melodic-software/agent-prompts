@@ -1,0 +1,50 @@
+{
+  "term": "Multipart upload",
+  "aka": ["MPU"],
+  "meaning": "Sending one very large file to cloud storage in numbered pieces, several at once, resending only failed pieces, until a final request joins them into one.",
+  "definition": "Object upload in independently retryable parts that the service assembles into one object.",
+  "phrases": [
+    "large file transfer to the cloud fails at 90 percent and starts over",
+    "send a huge video to a bucket in pieces at the same time",
+    "bucket bill includes leftover pieces of files that never finished",
+    "wifi drops and I have to begin sending my 80 GB backup from zero again",
+    "what the Amazon command line does by itself when I copy a big file to S3",
+    "I send piece 1 to 200, then say done, and it is one file",
+    "send big file in parallel chunks",
+    "mover's way: carry the wardrobe up in numbered boards and screw it together in the cloud"
+  ],
+  "examples": [
+    {
+      "work": "Amazon S3",
+      "kind": "software",
+      "year": null,
+      "how": "Large objects can be sent in parts and then completed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Amazon S3 User Guide: Uploading and copying objects using multipart upload",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpuoverview.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multipart Uploads",
+      "url": "https://docs.oracle.com/en/engineered-systems/private-cloud-appliance/3.0-latest/concept/concept-multipart-uploads.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "operations for multipart uploads",
+      "url": "https://docs.netapp.com/us-en/storagegrid-118/s3/operations-for-multipart-uploads.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Stay organized with collections",
+      "url": "https://cloud.google.com/storage/docs/multipart-uploads?authuser=4",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

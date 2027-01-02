@@ -1,0 +1,38 @@
+{
+  "term": "Speech prosody",
+  "aka": ["Prosody", "vocal prosody"],
+  "meaning": "The melody of talking: where the voice rises, slows, pauses or leans on a word, which can turn the same sentence into a question, a joke or a threat.",
+  "definition": "Pitch, stress, rhythm, loudness and pausing of speech, conveying meaning beyond the words.",
+  "phrases": [
+    "computer voice says the right words but sounds flat and lifeless",
+    "same sentence sounds like a question or an insult depending on the voice",
+    "make the narrator voice pause and stress the right words",
+    "my text to speech reads like a train announcement, i want ups and downs",
+    "siri in the early years, the words were right but the tune was wrong",
+    "my voice goes up at the end and suddenly it's a question",
+    "rise and fall of the voice",
+    "hum the sentence without words and you still hear whether mum is angry"
+  ],
+  "examples": [
+    {
+      "work": "Speech Synthesis Markup Language",
+      "kind": "standard",
+      "year": 2004,
+      "how": "Includes an element to control pitch, rate and volume of synthetic speech."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Taboo Group L",
+      "url": "https://sites.rutgers.edu/kristen-syrett/wp-content/uploads/sites/40/2022/08/Taboo-Group-L.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prosody (linguistics)",
+      "url": "https://en.wikipedia.org/wiki/Prosody_(linguistics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

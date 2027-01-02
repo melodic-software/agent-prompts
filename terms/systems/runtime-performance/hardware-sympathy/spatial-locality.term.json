@@ -13,17 +13,10 @@
     "neighbors in memory used next",
     "i fetch one egg and take the whole carton because the next one is beside it"
   ],
-  "examples": [
-    {
-      "work": "What Every Programmer Should Know About Memory",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Explains how access order and data layout affect caches."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Locality of reference - Wikipedia",
+      "title": "Locality of reference",
       "url": "https://en.wikipedia.org/wiki/Locality_of_reference",
       "kind": "reference",
       "checked": "2027-01-01"

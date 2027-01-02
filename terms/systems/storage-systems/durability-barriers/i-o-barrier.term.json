@@ -13,14 +13,7 @@
     "force strict save sequence on disk",
     "like a stop line on a conveyor belt: nothing behind may overtake what is in front"
   ],
-  "examples": [
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "File systems such as ext4 use write barriers to protect their journal."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Crash Consistency: FSCK and Journaling",

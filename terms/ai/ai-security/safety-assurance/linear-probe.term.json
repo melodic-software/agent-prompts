@@ -13,20 +13,7 @@
     "tiny reader for hidden layer contents",
     "a dipstick for the neural network to see if the oil reaches that depth"
   ],
-  "examples": [
-    {
-      "work": "Learning Transferable Visual Models From Natural Language Supervision",
-      "kind": "paper",
-      "year": 2021,
-      "how": "Evaluates the image features of CLIP with linear classifiers."
-    },
-    {
-      "work": "Understanding intermediate layers using linear classifier probes",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Measures how well each layer of a network separates the classes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Understanding intermediate layers using linear classifier probes",

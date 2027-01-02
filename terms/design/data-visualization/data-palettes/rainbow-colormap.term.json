@@ -13,20 +13,7 @@
     "all colors from violet to red",
     "why is the brain scan so colorful, is there really a border between green and yellow"
   ],
-  "examples": [
-    {
-      "work": "Rainbow Color Map (Still) Considered Harmful",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Borland and Taylor explain why such scales mislead."
-    },
-    {
-      "work": "MATLAB",
-      "kind": "software",
-      "year": null,
-      "how": "Its former default scale, jet, spread this look widely."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Color Map Advice for Scientific Visualization, Kenneth Moreland",

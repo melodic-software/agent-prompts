@@ -1,0 +1,44 @@
+{
+  "term": "Batching",
+  "aka": [],
+  "meaning": "Collecting many small jobs and handling them together in one go, because every separate trip has a fixed price no matter how little it carries.",
+  "definition": "Grouping of operations into one unit to amortize fixed per-operation overhead.",
+  "phrases": [
+    "saving ten thousand rows one at a time takes forever",
+    "send many small messages together instead of one by one",
+    "the graphics card is idle while my game draws thousands of tiny objects separately",
+    "each little call to the server costs 50 ms and i make thousands of them",
+    "unity stats window shows 3000 draw calls, how do i get them down",
+    "i gather 500 rows first and then save them with one command",
+    "group small requests into one trip",
+    "the mail carrier doesn't drive back for each letter, why does my program"
+  ],
+  "examples": [
+    {
+      "work": "Apache Kafka",
+      "kind": "software",
+      "year": null,
+      "how": "Groups messages before sending them and writing them to disk."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hibernate ORM User Guide",
+      "url": "https://docs.jboss.org/hibernate/orm/current/userguide/html_single/Hibernate_User_Guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/gpu_optimization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sre.google",
+      "url": "https://sre.google/sre-book/managing-critical-state/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

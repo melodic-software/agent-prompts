@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Redpanda",
-      "kind": "software",
-      "year": null,
-      "how": "This streaming platform runs one pinned thread on each core."
-    },
-    {
       "work": "ScyllaDB",
       "kind": "software",
       "year": null,
       "how": "This database gives each processor core its own share of the data."
-    },
-    {
-      "work": "Seastar",
-      "kind": "software",
-      "year": null,
-      "how": "A C++ framework for servers built around this design."
     }
   ],
   "sources": [

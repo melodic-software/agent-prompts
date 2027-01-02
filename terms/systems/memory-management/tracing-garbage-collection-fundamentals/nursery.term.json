@@ -13,20 +13,7 @@
     "small area for newborn objects",
     "where do the baby objects sleep before they are big enough to move out"
   ],
-  "examples": [
-    {
-      "work": "Generation Scavenging",
-      "kind": "paper",
-      "year": 1984,
-      "how": "David Ungar collects new objects often and apart from old ones."
-    },
-    {
-      "work": "V8",
-      "kind": "software",
-      "year": null,
-      "how": "The JavaScript engine of Chrome splits its young generation into nursery and intermediate."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Trash talk: the Orinoco garbage collector",

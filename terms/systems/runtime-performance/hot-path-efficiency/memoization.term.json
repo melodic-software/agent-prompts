@@ -13,20 +13,7 @@
     "store function results by input",
     "i wrote 17 times 23 on my hand so i needn't work it out again"
   ],
-  "examples": [
-    {
-      "work": "Memo Functions and Machine Learning",
-      "kind": "paper",
-      "year": 1968,
-      "how": "Donald Michie introduces functions that remember their results."
-    },
-    {
-      "work": "React",
-      "kind": "software",
-      "year": null,
-      "how": "The useMemo hook keeps a computed value until its inputs change."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Deriving Data with Selectors, Redux",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Memoization - Wikipedia",
+      "title": "Memoization",
       "url": "https://en.wikipedia.org/wiki/Memoization",
       "kind": "reference",
       "checked": "2027-01-01"

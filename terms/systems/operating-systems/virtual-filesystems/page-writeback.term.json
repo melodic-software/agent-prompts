@@ -13,14 +13,7 @@
     "changed data goes to disk later",
     "waiter keeps my orders in his head and goes to the kitchen later, saving files too"
   ],
-  "examples": [
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "Settings decide how much unsaved data may collect before writing starts."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Documentation for /proc/sys/vm/ (Linux kernel documentation)",

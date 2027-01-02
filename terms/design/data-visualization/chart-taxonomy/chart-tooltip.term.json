@@ -13,20 +13,7 @@
     "number appears on mouse over",
     "waiter who whispers the price when i point at a dish, but for graphs"
   ],
-  "examples": [
-    {
-      "work": "Grafana",
-      "kind": "software",
-      "year": null,
-      "how": "Hovering over a time graph shows the values at that moment."
-    },
-    {
-      "work": "Our World in Data",
-      "kind": "website",
-      "year": null,
-      "how": "Pointing at a country or line opens a box with its values."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Tooltip | Chart.js",

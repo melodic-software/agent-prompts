@@ -13,20 +13,7 @@
     "check incoming json against rules",
     "baby toy where the square block will not go in the round hole, for data"
   ],
-  "examples": [
-    {
-      "work": "Ajv",
-      "kind": "software",
-      "year": null,
-      "how": "Checks data against JSON Schema in JavaScript programs."
-    },
-    {
-      "work": "Visual Studio Code",
-      "kind": "software",
-      "year": null,
-      "how": "Underlines entries in known JSON files that break their schema."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "JSON Schema Validation",

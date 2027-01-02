@@ -13,20 +13,7 @@
     "make ai reason before it answers",
     "teacher always said show your work, does that help the computer too"
   ],
-  "examples": [
-    {
-      "work": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Introduced the technique with worked examples in the prompt."
-    },
-    {
-      "work": "Large Language Models are Zero-Shot Reasoners",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Showed that asking for step-by-step thinking helps without any examples."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Prompt engineering (Wikipedia)",
+      "title": "Chain-of-thought prompting",
       "url": "https://en.wikipedia.org/wiki/Chain-of-thought_prompting",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,29 +13,16 @@
     "linux sleep and wake on integer",
     "toilet door sign for threads: look yourself first, call the attendant only if occupied"
   ],
-  "examples": [
-    {
-      "work": "Fuss, Futexes and Furwocks: Fast Userlevel Locking in Linux",
-      "kind": "paper",
-      "year": 2002,
-      "how": "Introduces the mechanism and its use for fast locks."
-    },
-    {
-      "work": "GNU C Library",
-      "kind": "software",
-      "year": null,
-      "how": "Builds its thread locks on it on Linux."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "futex(2), Linux manual page",
       "url": "https://man7.org/linux/man-pages/man2/futex.2.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Futex, Wikipedia",
+      "title": "Futex",
       "url": "https://en.wikipedia.org/wiki/Futex",
       "kind": "reference",
       "checked": "2027-01-01"

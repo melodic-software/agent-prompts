@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "k-means++: The Advantages of Careful Seeding",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Arthur and Vassilvitskii introduce the method."
-    },
-    {
       "work": "scikit-learn",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "k-means++",
+      "title": "K-means++",
       "url": "https://en.wikipedia.org/wiki/K-means%2B%2B",
       "kind": "reference",
       "checked": "2027-01-01"

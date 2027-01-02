@@ -1,0 +1,43 @@
+{
+  "term": "Image generation model",
+  "aka": ["image generator", "image model"],
+  "meaning": "The trained program behind a tool that draws new pictures from your description; each one has its own look, strengths and weaknesses.",
+  "definition": "Generative model that produces pictures from text, images or other conditions.",
+  "phrases": [
+    "which AI engine is best at drawing readable text in pictures",
+    "the trained file that turns my description into a picture",
+    "two drawing tools give different looks for the same words",
+    "which one should i download to draw anime characters on my own computer",
+    "stable diffusion, flux or midjourney, what kind of thing is each of them",
+    "there is a dropdown of different painters to pick before i type my description",
+    "trained program that draws from text",
+    "as a print shop owner, which engine behind these art tools suits product photos"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GitHub - NovelAI/novelai-aspect-ratio-bucketing: Implementation of aspect ratio bucketing for training generative image models as described in: https://blog.novelai.net/novelai-improvements-on-stable-diffusion-e10d38db82ac · GitHub",
+      "url": "https://github.com/NovelAI/novelai-aspect-ratio-bucketing",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2602.12133",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bura.brunel.ac.uk",
+      "url": "https://bura.brunel.ac.uk/bitstream/2438/30775/1/FulltextThesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI Tools for Filmmaking | Database by Job, Price and Rights | FilmDaft",
+      "url": "https://filmdaft.com/ai-tools-for-filmmaking-models-workflows-choices/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

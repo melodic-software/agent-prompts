@@ -13,20 +13,7 @@
     "round numbers in drawing file",
     "machinist asks whether a hundredth is enough or the outline gets rough"
   ],
-  "examples": [
-    {
-      "work": "SVGO",
-      "kind": "software",
-      "year": null,
-      "how": "A setting decides how many decimals remain in the optimized file."
-    },
-    {
-      "work": "SVGOMG",
-      "kind": "website",
-      "year": null,
-      "how": "A slider changes the precision while a preview shows the result."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "geojson coordinate precision",

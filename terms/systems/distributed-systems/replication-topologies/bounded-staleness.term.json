@@ -19,18 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Offers it as one of its selectable consistency levels."
-    },
-    {
-      "work": "CockroachDB",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it for reads from nearby replicas."
-    },
-    {
-      "work": "Google Cloud Spanner",
-      "kind": "software",
-      "year": null,
-      "how": "Lets reads choose data within a maximum staleness."
     }
   ],
   "sources": [

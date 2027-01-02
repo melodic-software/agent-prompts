@@ -1,0 +1,49 @@
+{
+  "term": "User agent",
+  "aka": [],
+  "meaning": "The program that fetches and shows web pages for you, and tells each website what kind of program it is.",
+  "definition": "Client that initiates requests on a user's behalf and typically presents the responses.",
+  "phrases": [
+    "how does a website know which browser I use",
+    "the program that fetches web pages for a person",
+    "site says my browser is not supported but it is",
+    "a site blocks my script and i think it looks at who is asking",
+    "the setting you change to make chrome pretend to be an iphone",
+    "server logs show a long string starting mozilla/5.0",
+    "browser identifying itself to websites",
+    "is it the spy that fetches pages for me"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding Success Criterion 3.3.8: Accessible Authentication (Minimum) | WAI | W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Client hints - HTTP | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Client_hints",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 6749: The OAuth 2.0 Authorization Framework | RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTML Standard",
+      "url": "https://html.spec.whatwg.org/multipage/server-sent-events.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

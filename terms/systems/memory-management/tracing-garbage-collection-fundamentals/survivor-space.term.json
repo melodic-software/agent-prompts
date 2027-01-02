@@ -13,20 +13,7 @@
     "halfway stop before long-term memory area",
     "neither baby nor grown-up, where do the teenage objects live"
   ],
-  "examples": [
-    {
-      "work": "Generation Scavenging: A Non-disruptive High Performance Storage Reclamation Algorithm",
-      "kind": "paper",
-      "year": 1984,
-      "how": "David Ungar's collector copies surviving young objects between two small areas."
-    },
-    {
-      "work": "Java HotSpot VM",
-      "kind": "software",
-      "year": null,
-      "how": "Its young generation has an eden and two such spaces."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Garbage Collector Implementation (Java 17)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Tracing garbage collection (Wikipedia)",
+      "title": "Tracing garbage collection",
       "url": "https://en.wikipedia.org/wiki/Tracing_garbage_collection",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "no black to white pointers ever",
     "board game rule: a finished square may never touch a square nobody has visited"
   ],
-  "examples": [
-    {
-      "work": "The Garbage Collection Handbook",
-      "kind": "book",
-      "year": 2011,
-      "how": "States both rules and the barriers that keep them."
-    },
-    {
-      "work": "Barrier Techniques for Incremental Tracing",
-      "kind": "paper",
-      "year": 1998,
-      "how": "Pekka Pirinen sorts barrier techniques by the rule that they preserve."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Concurrent marking in V8",

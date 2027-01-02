@@ -13,19 +13,12 @@
     "read kill notices through file number",
     "shouting neighbor should put his stop complaints in my linux letterbox with the other mail"
   ],
-  "examples": [
-    {
-      "work": "systemd",
-      "kind": "software",
-      "year": null,
-      "how": "Its event loop receives signals through such descriptors."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "signalfd(2), Linux manual page",
       "url": "https://man7.org/linux/man-pages/man2/signalfd.2.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {

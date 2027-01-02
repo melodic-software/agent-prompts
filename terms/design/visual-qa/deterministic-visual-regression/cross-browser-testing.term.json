@@ -1,0 +1,44 @@
+{
+  "term": "Cross-browser testing",
+  "aka": ["cross-browser compatibility testing"],
+  "meaning": "A website looks fine in Chrome but breaks in Safari or Firefox, so you want to try the same pages in all of them before visitors complain.",
+  "definition": "Compatibility testing of a website or web app across different browsers.",
+  "phrases": [
+    "my page works in Chrome but the layout is broken in Safari",
+    "check that my website works the same in Firefox, Safari and Edge",
+    "customer on an iPhone sees a broken checkout button that I cannot see",
+    "grandma's ipad shows our shop all squashed, on my laptop it's fine",
+    "browserstack lets me look at my page in old edge and on iphones",
+    "i open the same page in three programs and look whether it's the same",
+    "website chrome safari firefox compare",
+    "flower shop owner, my site is right on one internet and wrong on the other internet"
+  ],
+  "examples": [
+    {
+      "work": "Playwright",
+      "kind": "software",
+      "year": null,
+      "how": "Runs one test script in Chromium, Firefox and WebKit."
+    },
+    {
+      "work": "Selenium",
+      "kind": "software",
+      "year": null,
+      "how": "Drives different browsers through one common interface."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cross-browser testing",
+      "url": "https://en.wikipedia.org/wiki/Cross-browser_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "browserstack.com",
+      "url": "https://www.browserstack.com/percy/visual-regression-testing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

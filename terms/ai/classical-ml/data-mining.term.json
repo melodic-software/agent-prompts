@@ -1,0 +1,43 @@
+{
+  "term": "Data mining",
+  "aka": [],
+  "meaning": "Digging through huge piles of records to find hidden connections nobody knew about, such as products people often buy together.",
+  "definition": "Discovery of previously unknown patterns in large datasets with statistical and machine learning methods.",
+  "phrases": [
+    "find hidden patterns in years of sales records",
+    "discover which products people buy together",
+    "how did the store guess what I need from purchases",
+    "we sit on a warehouse of records and suspect useful trends hide in it",
+    "the beer and diapers story about shopping baskets",
+    "software sifts millions of rows and reports items that appear together",
+    "uncover unknown patterns in big datasets",
+    "panning for gold but in company records, says a geologist"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ai.stanford.edu",
+      "url": "https://ai.stanford.edu/~ronnyk/2009controlledExperimentsOnTheWebSurvey.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "exp-platform.com",
+      "url": "https://www.exp-platform.com/Documents/GuideControlledExperiments.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Business Intelligence: Definition, Examples and Process",
+      "url": "https://learningloop.io/glossary/business-intelligence",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

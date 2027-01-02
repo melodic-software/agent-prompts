@@ -13,20 +13,7 @@
     "ordered command list copied to servers",
     "the captain dictates the ship's diary and every officer writes the same numbered line"
   ],
-  "examples": [
-    {
-      "work": "In Search of an Understandable Consensus Algorithm",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Treats it as one of the main parts of Raft."
-    },
-    {
-      "work": "etcd",
-      "kind": "software",
-      "year": null,
-      "how": "Copies each change to the cluster members as a log entry."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "In Search of an Understandable Consensus Algorithm (Extended Version)",

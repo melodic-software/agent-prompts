@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "GNU Coreutils",
-      "kind": "software",
-      "year": null,
-      "how": "Its cp command can use the call to copy files"
-    },
-    {
       "work": "Linux",
       "kind": "software",
       "year": null,
@@ -29,19 +23,13 @@
   ],
   "sources": [
     {
-      "title": "Overview of the Linux Virtual File System (Linux kernel documentation)",
-      "url": "https://docs.kernel.org/filesystems/vfs.html",
+      "title": "copy_file_range(2)",
+      "url": "https://man7.org/linux/man-pages/man2/copy_file_range.2.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "copy_file_range(2)",
-      "url": "https://man7.org/linux/man-pages/man2/copy_file_range.2.html",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Zero-copy (Wikipedia)",
+      "title": "Zero-copy",
       "url": "https://en.wikipedia.org/wiki/Zero-copy",
       "kind": "reference",
       "checked": "2027-01-01"

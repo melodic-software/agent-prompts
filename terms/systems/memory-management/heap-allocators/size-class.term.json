@@ -13,26 +13,7 @@
     "fixed steps for block sizes",
     "t-shirts only come in s, m and l, what is that for chunks of memory"
   ],
-  "examples": [
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "The runtime rounds small objects up to fixed sizes."
-    },
-    {
-      "work": "jemalloc",
-      "kind": "software",
-      "year": null,
-      "how": "Its manual lists the block sizes that requests are rounded to."
-    },
-    {
-      "work": "TCMalloc",
-      "kind": "software",
-      "year": null,
-      "how": "Maps small requests to a fixed set of sizes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "TCMalloc: Thread-Caching Malloc design",

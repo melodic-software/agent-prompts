@@ -13,20 +13,7 @@
     "eject failing host consecutive errors temporarily",
     "football coach benches the player who keeps losing the ball, later gives him another go"
   ],
-  "examples": [
-    {
-      "work": "Envoy",
-      "kind": "software",
-      "year": null,
-      "how": "Ejects servers that return repeated errors."
-    },
-    {
-      "work": "Istio",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a traffic setting for services."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Outlier detection: Envoy documentation",

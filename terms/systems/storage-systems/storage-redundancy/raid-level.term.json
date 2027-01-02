@@ -13,30 +13,17 @@
     "disk array types comparison",
     "is a higher number better for disk groups, like belts in karate"
   ],
-  "examples": [
-    {
-      "work": "A Case for Redundant Arrays of Inexpensive Disks (RAID)",
-      "kind": "paper",
-      "year": 1988,
-      "how": "Introduced the numbered levels one to five."
-    },
-    {
-      "work": "Synology DiskStation Manager",
-      "kind": "software",
-      "year": null,
-      "how": "Asks for a RAID type when a storage pool is created."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Standard RAID levels (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/RAID_levels",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "mdadm(8) Linux manual page",
       "url": "https://man7.org/linux/man-pages/man8/mdadm.8.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RAID levels",
+      "url": "https://en.wikipedia.org/wiki/RAID_levels",
       "kind": "reference",
       "checked": "2027-01-01"
     }

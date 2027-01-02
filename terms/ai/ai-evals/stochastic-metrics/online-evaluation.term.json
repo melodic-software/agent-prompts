@@ -13,14 +13,7 @@
     "measure ai quality in live use",
     "the test kitchen was happy, now i want to know how it tastes to paying guests"
   ],
-  "examples": [
-    {
-      "work": "LangSmith",
-      "kind": "software",
-      "year": null,
-      "how": "Runs evaluators on traces from production."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Evaluation concepts (LangSmith documentation)",

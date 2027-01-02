@@ -13,20 +13,7 @@
     "overshoot yes or no number",
     "saloon doors swing through, good doors close just right, one figure for that"
   ],
-  "examples": [
-    {
-      "work": "Android",
-      "kind": "software",
-      "year": null,
-      "how": "Spring animations take it together with stiffness"
-    },
-    {
-      "work": "SwiftUI",
-      "kind": "software",
-      "year": null,
-      "how": "Springs can be set by response time and this fraction"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Animate movement using spring physics, Android Developers",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Damping, Wikipedia",
+      "title": "Damping",
       "url": "https://en.wikipedia.org/wiki/Damping",
       "kind": "reference",
       "checked": "2027-01-01"

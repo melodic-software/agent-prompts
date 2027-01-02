@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Its documentation warns about it for the parity profiles."
-    },
-    {
-      "work": "OpenZFS",
-      "kind": "software",
-      "year": null,
-      "how": "RAID-Z was designed to avoid it with full-stripe writes."
     }
   ],
   "sources": [
@@ -38,12 +32,6 @@
       "title": "zpoolconcepts(7), OpenZFS",
       "url": "https://openzfs.github.io/openzfs-docs/man/master/7/zpoolconcepts.7.html",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "md(4) Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man4/md.4.html",
-      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

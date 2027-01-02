@@ -13,14 +13,7 @@
     "reply only after original is there",
     "no echo before the shout, please, for our message servers"
   ],
-  "examples": [
-    {
-      "work": "Session Guarantees for Weakly Consistent Replicated Data",
-      "kind": "paper",
-      "year": 1994,
-      "how": "Defines it as one of four promises to a client."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Session Guarantees for Weakly Consistent Replicated Data",

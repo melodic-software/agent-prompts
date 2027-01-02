@@ -15,27 +15,15 @@
   ],
   "examples": [
     {
-      "work": "The Sonification Handbook",
-      "kind": "book",
-      "year": 2011,
-      "how": "A textbook on theory, methods and uses of data in sound."
-    },
-    {
       "work": "Geiger counter",
       "kind": "device",
       "year": null,
       "how": "Clicks come faster as radiation increases."
-    },
-    {
-      "work": "Pulse oximeter",
-      "kind": "device",
-      "year": null,
-      "how": "On patient monitors, the beep's pitch falls with blood oxygen."
     }
   ],
   "sources": [
     {
-      "title": "Sonification - Wikipedia",
+      "title": "Sonification",
       "url": "https://en.wikipedia.org/wiki/Sonification",
       "kind": "reference",
       "checked": "2027-01-01"

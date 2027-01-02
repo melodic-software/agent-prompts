@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Lends database connections to Java applications."
-    },
-    {
-      "work": "PgBouncer",
-      "kind": "software",
-      "year": null,
-      "how": "Shares a small set of PostgreSQL connections among many clients."
     }
   ],
   "sources": [

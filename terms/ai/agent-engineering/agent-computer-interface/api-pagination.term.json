@@ -13,20 +13,7 @@
     "long list in portions service",
     "nobody carries two hundred plates at once, so the server should bring the records in rounds"
   ],
-  "examples": [
-    {
-      "work": "GitHub REST API",
-      "kind": "software",
-      "year": null,
-      "how": "Returns long lists in portions and links to the next one."
-    },
-    {
-      "work": "Slack Web API",
-      "kind": "software",
-      "year": null,
-      "how": "Returns long lists with a cursor for the following portion."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "AIP-158: Pagination",

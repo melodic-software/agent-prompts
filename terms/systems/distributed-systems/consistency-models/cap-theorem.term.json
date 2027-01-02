@@ -13,26 +13,7 @@
     "network split exact or online",
     "two shops with a dead phone line: stop selling or risk selling the last chair twice"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Discusses what it does and does not say."
-    },
-    {
-      "work": "Brewer's Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
-      "kind": "paper",
-      "year": 2002,
-      "how": "Gives the formal proof."
-    },
-    {
-      "work": "ACM Symposium on Principles of Distributed Computing",
-      "kind": "event",
-      "year": 2000,
-      "how": "Eric Brewer presented the conjecture in his keynote."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Microsoft Learn: Caching guidance",
@@ -47,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "CAP theorem (Wikipedia)",
+      "title": "CAP theorem",
       "url": "https://en.wikipedia.org/wiki/CAP_theorem",
       "kind": "reference",
       "checked": "2027-01-01"

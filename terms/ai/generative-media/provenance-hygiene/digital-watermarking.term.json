@@ -1,0 +1,50 @@
+{
+  "term": "Digital watermarking",
+  "aka": ["Invisible watermarking", "Watermarking", "Imperceptible watermarking"],
+  "meaning": "A hidden signal woven into a picture, sound or video that people do not notice but a detector can read, to show who owns it or that AI made it.",
+  "definition": "Imperceptible embedding of a machine-detectable message in media content, for ownership, authentication or AI disclosure.",
+  "phrases": [
+    "hide a mark in my photos that nobody can see",
+    "can a computer tell that an AI made this song",
+    "find out who leaked an early copy of our film",
+    "people steal my pictures and crop out my name, i need a sign they can't see",
+    "google synthid puts something invisible into generated images",
+    "picture looks totally normal, but the checking tool beeps",
+    "invisible ownership mark in files",
+    "like the hidden figure in a banknote, but inside a song"
+  ],
+  "examples": [
+    {
+      "work": "Stable Diffusion",
+      "kind": "software",
+      "year": null,
+      "how": "The original release script added a hidden mark to its pictures."
+    },
+    {
+      "work": "SynthID",
+      "kind": "software",
+      "year": null,
+      "how": "Google's tool marks AI-made images, sound, video and text."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ai watermarking a watershed for multimedia authenticity",
+      "url": "https://www.itu.int/hub/2024/05/ai-watermarking-a-watershed-for-multimedia-authenticity/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "SoK: Watermarking for AI-Generated Content",
+      "url": "https://arxiv.org/html/2411.18479v2",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Digital watermarking",
+      "url": "https://en.wikipedia.org/wiki/Digital_watermarking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

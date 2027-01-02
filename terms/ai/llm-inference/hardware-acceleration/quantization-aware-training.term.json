@@ -13,20 +13,7 @@
     "simulate low precision during training",
     "runner trains in the same heavy shoes he must wear in the race, but for a shrunken network"
   ],
-  "examples": [
-    {
-      "work": "Gemma 3",
-      "kind": "software",
-      "year": null,
-      "how": "Google released versions trained this way, for running on consumer graphics cards."
-    },
-    {
-      "work": "TensorFlow Model Optimization Toolkit",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a ready-made way to prepare models for small devices."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Quantization aware training, TensorFlow Model Optimization",

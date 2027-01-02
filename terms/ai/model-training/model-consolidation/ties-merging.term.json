@@ -13,20 +13,7 @@
     "majority sign fuse several models",
     "family decides on dinner, shrugs don't count and the bigger camp wins"
   ],
-  "examples": [
-    {
-      "work": "TIES-Merging: Resolving Interference When Merging Models",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Introduces the method and its three steps."
-    },
-    {
-      "work": "mergekit",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a merge method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Merge Large Language Models with mergekit - Hugging Face",

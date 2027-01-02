@@ -13,26 +13,7 @@
     "process algebra synchronized handover math",
     "like relay runners who only meet to pass the baton, but as a math theory"
   ],
-  "examples": [
-    {
-      "work": "Communicating Sequential Processes (Hoare's book)",
-      "kind": "book",
-      "year": 1985,
-      "how": "Develops the model as a mathematical theory."
-    },
-    {
-      "work": "Communicating Sequential Processes (Hoare's article)",
-      "kind": "paper",
-      "year": 1978,
-      "how": "The article that introduced the idea."
-    },
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Its goroutines and channels are based on CSP ideas."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Effective Go",

@@ -13,14 +13,7 @@
     "solid objects when ai camera turns",
     "architect: your walk-through video has walls that no longer meet at right angles"
   ],
-  "examples": [
-    {
-      "work": "Novel View Synthesis with Diffusion Models",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Proposes a score for how well generated views fit one object."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Video generation models as world simulators",

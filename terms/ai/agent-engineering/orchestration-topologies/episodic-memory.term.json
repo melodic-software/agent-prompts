@@ -13,20 +13,7 @@
     "ai remembers what happened when",
     "a diary for the robot, not an encyclopedia, monday tried this, tuesday it broke"
   ],
-  "examples": [
-    {
-      "work": "Generative Agents: Interactive Simulacra of Human Behavior",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Simulated characters store observations of events and recall them later."
-    },
-    {
-      "work": "Reflexion: Language Agents with Verbal Reinforcement Learning",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Agents store reflections on failed attempts and use them when retrying."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cognitive Architectures for Language Agents",

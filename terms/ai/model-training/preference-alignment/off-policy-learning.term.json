@@ -13,20 +13,7 @@
     "learn from another agent's behavior",
     "can a robot learn chess by studying games that grandpa once played"
   ],
-  "examples": [
-    {
-      "work": "Human-level control through deep reinforcement learning",
-      "kind": "paper",
-      "year": 2015,
-      "how": "An Atari-playing network learns from stored earlier experience."
-    },
-    {
-      "work": "Reinforcement Learning: An Introduction",
-      "kind": "book",
-      "year": 1998,
-      "how": "The standard textbook explains both approaches."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Experience Replay for Continual Learning",

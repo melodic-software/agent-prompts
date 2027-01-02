@@ -13,20 +13,7 @@
     "keep everything alive at cycle start",
     "counting guests from the group photo at the door, even if some have left since"
   ],
-  "examples": [
-    {
-      "work": "Real-Time Garbage Collection on General-Purpose Machines",
-      "kind": "paper",
-      "year": 1990,
-      "how": "Taiichi Yuasa's collector records references before they are overwritten."
-    },
-    {
-      "work": "Java HotSpot VM",
-      "kind": "software",
-      "year": null,
-      "how": "The G1 collector marks live objects this way."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Garbage-First (G1) Garbage Collector (Oracle)",

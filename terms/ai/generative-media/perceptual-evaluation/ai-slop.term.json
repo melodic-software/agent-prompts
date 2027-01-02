@@ -13,21 +13,20 @@
     "low effort machine junk flooding feed",
     "librarian: we keep getting books that nobody seems to have written or read"
   ],
-  "examples": [
+  "examples": [],
+  "sources": [
     {
-      "work": "Merriam-Webster Word of the Year",
-      "kind": "event",
-      "year": 2025,
-      "how": "The dictionary chose the word slop in this sense."
+      "title": "AI%20Slop%20and%20the%20Information%20Ecosystem IGP%20Report",
+      "url": "https://igp.sipa.columbia.edu/sites/igp/files/2026-06/AI%20Slop%20and%20the%20Information%20Ecosystem_IGP%20Report.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
     },
     {
-      "work": "Shrimp Jesus",
-      "kind": "artwork",
-      "year": 2024,
-      "how": "Surreal generated pictures that spread widely on Facebook."
-    }
-  ],
-  "sources": [
+      "title": "tired of ai slop me too",
+      "url": "https://observatory.tec.mx/edu-news/tired-of-ai-slop-me-too/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
     {
       "title": "AI slop",
       "url": "https://en.wikipedia.org/wiki/AI_slop",
@@ -35,10 +34,10 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.com",
-      "url": "https://en.wikipedia.com/wiki/Game_AI",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "New Issue: Orbital Catastrophe Ahead? Read Now",
+      "url": "https://www.scientificamerican.com/article/ai-slop-how-every-media-revolution-breeds-rubbish-and-art/",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

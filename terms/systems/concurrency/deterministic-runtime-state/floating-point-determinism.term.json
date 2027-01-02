@@ -13,14 +13,7 @@
     "cross platform bit exact decimals",
     "two offices add up the same list and the last digit differs by machine"
   ],
-  "examples": [
-    {
-      "work": "Java",
-      "kind": "software",
-      "year": null,
-      "how": "Its language rules define strict floating-point results that match across machines."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Floating-Point Determinism - Random ASCII",

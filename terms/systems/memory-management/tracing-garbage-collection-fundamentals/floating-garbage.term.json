@@ -13,20 +13,7 @@
     "trash missed until next cycle",
     "someone drops a wrapper behind the street sweeper, it lies there until tomorrow's round"
   ],
-  "examples": [
-    {
-      "work": "The Garbage Collection Handbook",
-      "kind": "book",
-      "year": 2011,
-      "how": "Uses the term when it compares concurrent collectors."
-    },
-    {
-      "work": "Java HotSpot VM",
-      "kind": "software",
-      "year": null,
-      "how": "Its concurrent collectors can leave such objects for the next cycle."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Concurrent Mark Sweep (CMS) Collector",

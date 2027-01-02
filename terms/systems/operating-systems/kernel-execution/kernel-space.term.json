@@ -13,21 +13,14 @@
     "memory area for system core, drivers",
     "what is behind the staff only door in the computer's memory"
   ],
-  "examples": [
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "Its kernel, loadable modules and most drivers run there."
-    },
-    {
-      "work": "Windows",
-      "kind": "software",
-      "year": null,
-      "how": "Many drivers run there; their faults can cause a blue screen."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "io_uring(7) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/io_uring.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
     {
       "title": "PEP 418",
       "url": "https://peps.python.org/pep-0418/",
@@ -35,14 +28,8 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "User space and kernel space (Wikipedia)",
+      "title": "User space and kernel space",
       "url": "https://en.wikipedia.org/wiki/User_space_and_kernel_space",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "io_uring(7) Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man7/io_uring.7.html",
       "kind": "reference",
       "checked": "2027-01-01"
     }

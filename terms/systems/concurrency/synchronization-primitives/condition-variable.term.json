@@ -13,14 +13,7 @@
     "thread sleep until signalled",
     "the cook rings a bell and the waiter comes, until then he dozes, in code"
   ],
-  "examples": [
-    {
-      "work": "POSIX threads (IEEE Std 1003.1c-1995)",
-      "kind": "standard",
-      "year": 1995,
-      "how": "Defines condition variables for waiting and signaling between threads."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "C++ Core Guidelines",

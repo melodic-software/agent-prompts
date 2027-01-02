@@ -13,20 +13,7 @@
     "named group of style values, switchable",
     "one crayon box for the forest, one for the sea, and i choose which to draw with"
   ],
-  "examples": [
-    {
-      "work": "Design Tokens Resolver Module",
-      "kind": "standard",
-      "year": 2025,
-      "how": "Defines sets as token groups that a resolver merges."
-    },
-    {
-      "work": "Tokens Studio",
-      "kind": "software",
-      "year": null,
-      "how": "Users group tokens and turn the groups on or off per theme."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Token Sets - Tokens Studio",

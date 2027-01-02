@@ -13,20 +13,7 @@
     "bottom strip line column encoding",
     "like the ticker under the tv news, but it tells me facts about my document"
   ],
-  "examples": [
-    {
-      "work": "Microsoft Word",
-      "kind": "software",
-      "year": null,
-      "how": "The bottom strip shows the page and word count."
-    },
-    {
-      "work": "Visual Studio Code",
-      "kind": "software",
-      "year": null,
-      "how": "The bottom strip shows problems, language and cursor position."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Status Bars - Win32 apps",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Status bar - Wikipedia",
+      "title": "Status bar",
       "url": "https://en.wikipedia.org/wiki/Status_bar",
       "kind": "reference",
       "checked": "2027-01-01"

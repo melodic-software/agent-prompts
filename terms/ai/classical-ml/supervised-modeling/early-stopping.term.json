@@ -13,20 +13,7 @@
     "quit training when score stalls",
     "take the cake out before it burns, but for teaching a computer"
   ],
-  "examples": [
-    {
-      "work": "Keras",
-      "kind": "software",
-      "year": null,
-      "how": "Provides a callback that ends training when a monitored value stalls."
-    },
-    {
-      "work": "XGBoost",
-      "kind": "software",
-      "year": null,
-      "how": "Can stop adding trees when the validation score no longer improves."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Time-related feature engineering, scikit-learn",

@@ -13,20 +13,7 @@
     "incoming links list per memory area",
     "caretaker keeps a list of who outside has keys to this floor before clearing it"
   ],
-  "examples": [
-    {
-      "work": "The Garbage Collection Handbook",
-      "kind": "book",
-      "year": 2011,
-      "how": "Explains how collectors record pointers between generations."
-    },
-    {
-      "work": "Java HotSpot VM",
-      "kind": "software",
-      "year": null,
-      "how": "The G1 collector keeps track of references into its regions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Garbage-First (G1) Garbage Collector (Oracle)",

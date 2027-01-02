@@ -13,14 +13,7 @@
     "scoring table one row per criterion",
     "wine taster gives points for smell, colour and taste apart, can i do that with texts"
   ],
-  "examples": [
-    {
-      "work": "HealthBench: Evaluating Large Language Models Towards Improved Human Health",
-      "kind": "paper",
-      "year": 2025,
-      "how": "Health answers are graded against many separate, weighted criteria written by physicians."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Types of Rubrics",

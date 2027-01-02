@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Beautiful Evidence",
-      "kind": "book",
-      "year": 2006,
-      "how": "Edward Tufte presents these word-sized graphics in a chapter."
-    },
-    {
-      "work": "CoinMarketCap",
-      "kind": "website",
-      "year": null,
-      "how": "The price table shows a tiny seven-day line for each coin."
-    },
-    {
       "work": "Microsoft Excel",
       "kind": "software",
       "year": null,
@@ -35,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Sparkline - Wikipedia",
+      "title": "Sparkline",
       "url": "https://en.wikipedia.org/wiki/Sparkline",
       "kind": "reference",
       "checked": "2027-01-01"

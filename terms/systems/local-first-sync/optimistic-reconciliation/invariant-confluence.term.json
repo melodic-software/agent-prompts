@@ -13,14 +13,7 @@
     "merged copies still satisfy rule",
     "two secretaries book rooms without talking to each other, when can that go wrong"
   ],
-  "examples": [
-    {
-      "work": "Coordination Avoidance in Database Systems",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Introduces the test and applies it to database workloads."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Coordination Avoidance in Database Systems",

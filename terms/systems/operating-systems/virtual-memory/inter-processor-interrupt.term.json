@@ -13,17 +13,10 @@
     "core to core signal, stop now",
     "one half of the computer's brain pokes the other half to drop everything"
   ],
-  "examples": [
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "The file /proc/interrupts lists rescheduling and function call interrupts per core."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Inter-processor interrupt (Wikipedia)",
+      "title": "Inter-processor interrupt",
       "url": "https://en.wikipedia.org/wiki/Inter-processor_interrupt",
       "kind": "reference",
       "checked": "2027-01-01"

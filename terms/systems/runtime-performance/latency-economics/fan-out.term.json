@@ -13,20 +13,7 @@
     "one message many receivers",
     "one letter comes in and is photocopied for every department, but with computers"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains how posts on Twitter reach the timelines of followers."
-    },
-    {
-      "work": "The Tail at Scale",
-      "kind": "paper",
-      "year": 2013,
-      "how": "Shows how requests to many servers suffer from the slowest one."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Fan-out (software)",

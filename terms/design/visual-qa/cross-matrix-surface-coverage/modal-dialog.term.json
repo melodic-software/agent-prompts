@@ -13,14 +13,7 @@
     "popup that blocks the page",
     "like a bouncer at the door, no way past until i've answered him"
   ],
-  "examples": [
-    {
-      "work": "Microsoft Word",
-      "kind": "software",
-      "year": null,
-      "how": "Closing an unsaved document opens a question that must be answered first."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Dialog (Modal) Pattern, W3C ARIA Authoring Practices Guide",

@@ -13,14 +13,7 @@
     "test answers leaked into training",
     "my parrot wins the quiz because it has heard the show already, is the computer like that"
   ],
-  "examples": [
-    {
-      "work": "LiveBench: A Challenging, Contamination-Limited LLM Benchmark",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Adds new questions regularly so that models cannot have seen them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Large-scale Near-deduplication Behind BigCode (Hugging Face)",

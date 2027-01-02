@@ -1,0 +1,31 @@
+{
+  "term": "Serialization",
+  "aka": ["marshalling"],
+  "meaning": "Turning the live information inside a running program into a flat file or message that can be saved or sent, then rebuilt later.",
+  "definition": "Conversion of in-memory data into a byte or text format for storage or transmission.",
+  "phrases": [
+    "turn objects in my program into something I can save to a file",
+    "how to send a whole data object to another computer",
+    "how does a game write its current state into a save file",
+    "my settings vanish on exit and i want to write objects to disk",
+    "what python's pickle or json.dumps does",
+    "my nested list turns into one long string with braces and quotes",
+    "convert data structure to bytes",
+    "like flat packing furniture to post it, but for program data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "repositum.tuwien.at",
+      "url": "https://repositum.tuwien.at/bitstream/20.500.12708/202228/1/Senn%20Nicholas%20-%202024%20-%20Analysis%20Design%20and%20Development%20of%20a%20Serious%20Game%20to...pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

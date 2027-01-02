@@ -13,14 +13,7 @@
     "blurry bar for unsure value",
     "breath on a mirror, strong in the middle and gone at the rim, for guessed numbers"
   ],
-  "examples": [
-    {
-      "work": "Error Bars Considered Harmful",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Tests fading strips and violin shapes as replacements for bars with error bars."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ggdist: Slab + interval stats and geoms",

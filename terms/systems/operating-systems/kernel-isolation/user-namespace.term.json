@@ -13,21 +13,14 @@
     "fake root in its own world",
     "king of the sandpit: the kid rules in there, but outside mom decides"
   ],
-  "examples": [
-    {
-      "work": "Flatpak",
-      "kind": "software",
-      "year": null,
-      "how": "Its sandbox tool can use it to isolate desktop applications."
-    },
-    {
-      "work": "Podman",
-      "kind": "software",
-      "year": null,
-      "how": "Relies on it to run containers as an ordinary user."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "user_namespaces(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/user_namespaces.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
     {
       "title": "Bazel: Sandboxing",
       "url": "https://bazel.build/docs/sandboxing",
@@ -35,13 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "user_namespaces(7), Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man7/user_namespaces.7.html",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Linux namespaces (Wikipedia)",
+      "title": "Linux namespaces",
       "url": "https://en.wikipedia.org/wiki/Linux_namespaces",
       "kind": "reference",
       "checked": "2027-01-01"

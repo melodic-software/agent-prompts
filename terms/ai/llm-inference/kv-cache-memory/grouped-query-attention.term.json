@@ -13,26 +13,7 @@
     "fewer key value heads than queries",
     "four pupils per textbook, instead of one each or a single one for the class"
   ],
-  "examples": [
-    {
-      "work": "The Llama 3 Herd of Models",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Describes models that use this design"
-    },
-    {
-      "work": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Introduces the design"
-    },
-    {
-      "work": "Mistral 7B",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Describes a model that uses it for faster inference"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",

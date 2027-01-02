@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Generation Scavenging",
-      "kind": "paper",
-      "year": 1984,
-      "how": "David Ungar describes a collector for Smalltalk that separates objects by age."
-    },
-    {
-      "work": "Java HotSpot VM",
-      "kind": "software",
-      "year": null,
-      "how": "Its standard collector keeps young and old objects apart."
-    },
-    {
       "work": ".NET",
       "kind": "software",
       "year": null,
@@ -47,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Generational garbage collection (Wikipedia)",
+      "title": "Generational garbage collection",
       "url": "https://en.wikipedia.org/wiki/Generational_garbage_collection",
       "kind": "reference",
       "checked": "2027-01-01"

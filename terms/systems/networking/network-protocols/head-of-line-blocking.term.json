@@ -13,14 +13,7 @@
     "first item stuck, rest waits",
     "granny counts coins at the till and ten of us stand behind her with one apple"
   ],
-  "examples": [
-    {
-      "work": "HTTP/3 (RFC 9114)",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Uses QUIC streams so that one loss does not stall other responses."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9330: L4S Internet Service: Architecture",

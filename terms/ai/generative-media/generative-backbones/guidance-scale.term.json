@@ -13,20 +13,7 @@
     "strictness number for ai drawing",
     "is there a knob for how bossy i am with the drawing robot"
   ],
-  "examples": [
-    {
-      "work": "ComfyUI",
-      "kind": "software",
-      "year": null,
-      "how": "The sampler node has a field for it."
-    },
-    {
-      "work": "Stable Diffusion web UI",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a slider beside the prompt."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Text-to-image, Diffusers documentation",

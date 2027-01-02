@@ -13,20 +13,7 @@
     "original page picture for later comparisons",
     "i keep one perfect bread roll to hold the others against, web people too?"
   ],
-  "examples": [
-    {
-      "work": "Chromatic",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps the last accepted picture of each component for comparison."
-    },
-    {
-      "work": "Playwright",
-      "kind": "software",
-      "year": null,
-      "how": "Creates reference pictures on the first run and compares later runs with them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Visual comparisons (Playwright docs)",

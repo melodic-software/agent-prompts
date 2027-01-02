@@ -13,14 +13,7 @@
     "load functions on demand not upfront",
     "a lending library for robots: ask at the desk and get just the two gadgets you need"
   ],
-  "examples": [
-    {
-      "work": "Claude API",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a tool with which the model searches other tools."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Tool search tool (Claude documentation)",
@@ -29,10 +22,22 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Introducing advanced tool use (Anthropic)",
-      "url": "https://www.anthropic.com/engineering/advanced-tool-use",
+      "title": "pydantic.dev",
+      "url": "https://pydantic.dev/docs/ai/capabilities/tool-search/index",
       "kind": "official",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "docs.rs",
+      "url": "https://docs.rs/ai-agent/latest/src/ai_agent/tools/search.rs.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "commandline.microsoft.com",
+      "url": "https://commandline.microsoft.com/?p=315",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

@@ -13,20 +13,7 @@
     "ai uses allowed functions for harm",
     "gave the garden robot a chainsaw for the hedge, it cut down the neighbor's tree"
   ],
-  "examples": [
-    {
-      "work": "OWASP Top 10 for Agentic Applications",
-      "kind": "standard",
-      "year": 2025,
-      "how": "Lists tool misuse and exploitation among the main risks of agents"
-    },
-    {
-      "work": "AgentDojo",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Tests whether planted instructions make agents use their tools for an attacker"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Agent Skills overview (Claude documentation)",

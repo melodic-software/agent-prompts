@@ -13,20 +13,7 @@
     "squared penalty keeps weights small",
     "a tax that hits the biggest earners hardest, so nobody in my formula dominates"
   ],
-  "examples": [
-    {
-      "work": "Ridge Regression: Biased Estimation for Nonorthogonal Problems",
-      "kind": "paper",
-      "year": 1970,
-      "how": "Hoerl and Kennard use it to steady regression with overlapping inputs."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "The library offers it for many linear models."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Linear Models",

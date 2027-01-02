@@ -13,19 +13,12 @@
     "memory pinned once for many transfers",
     "season ticket for my memory, checked once at the gate and then waved through"
   ],
-  "examples": [
-    {
-      "work": "fio",
-      "kind": "software",
-      "year": null,
-      "how": "Disk benchmark that can use pre-mapped buffers with io_uring."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "io_uring_register(2), Linux manual page",
       "url": "https://man7.org/linux/man-pages/man2/io_uring_register.2.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {

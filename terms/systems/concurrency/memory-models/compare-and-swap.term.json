@@ -13,20 +13,7 @@
     "expected value new value swap instruction",
     "like a wiki edit that is refused because the page changed while i was typing"
   ],
-  "examples": [
-    {
-      "work": "Java Concurrency in Practice",
-      "kind": "book",
-      "year": 2006,
-      "how": "Explains nonblocking algorithms built on this operation."
-    },
-    {
-      "work": "IBM System/370",
-      "kind": "device",
-      "year": null,
-      "how": "The mainframe family that introduced the instruction."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",

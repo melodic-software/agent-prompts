@@ -13,14 +13,7 @@
     "hour as sine and cosine",
     "put the months on a clock face so new year's eve touches new year's day"
   ],
-  "examples": [
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "An example about bike rentals compares encodings of hours, days and months."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Time-related feature engineering, scikit-learn",

@@ -13,31 +13,12 @@
     "virtual disk grows on demand",
     "a disk that says it is big but only gets fat when you feed it"
   ],
-  "examples": [
-    {
-      "work": "VirtualBox",
-      "kind": "software",
-      "year": null,
-      "how": "Dynamically allocated disk images grow as the guest saves data."
-    },
-    {
-      "work": "VMware vSphere",
-      "kind": "software",
-      "year": null,
-      "how": "Virtual disks can be created in a thin format that grows."
-    },
-    {
-      "work": "Windows Server Storage Spaces",
-      "kind": "software",
-      "year": null,
-      "how": "Virtual disks can be created with thin or fixed provisioning."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "lvmthin(7) Linux manual page",
       "url": "https://man7.org/linux/man-pages/man7/lvmthin.7.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {

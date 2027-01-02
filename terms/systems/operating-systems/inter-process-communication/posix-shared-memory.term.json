@@ -13,21 +13,14 @@
     "named ram block for several programs",
     "whiteboard in the hallway with a name, any program that knows it can write there"
   ],
-  "examples": [
-    {
-      "work": "The Linux Programming Interface",
-      "kind": "book",
-      "year": 2010,
-      "how": "A chapter shows how to create, size and map these objects."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Can use it for memory shared between parallel worker processes."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "shm_overview(7) - Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/shm_overview.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
     {
       "title": "Pods - Kubernetes documentation",
       "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
@@ -35,13 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "shm_overview(7) - Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man7/shm_overview.7.html",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Page replacement algorithm (Wikipedia)",
+      "title": "Page replacement algorithm",
       "url": "https://en.wikipedia.org/wiki/Page_replacement_algorithm",
       "kind": "reference",
       "checked": "2027-01-01"

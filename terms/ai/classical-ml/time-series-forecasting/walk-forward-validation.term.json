@@ -13,20 +13,7 @@
     "learn past, guess next, repeat",
     "reading a crime story and guessing the next chapter before turning each page"
   ],
-  "examples": [
-    {
-      "work": "Prophet",
-      "kind": "software",
-      "year": null,
-      "how": "Measures forecast error by replaying history from several cutoff dates."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Includes a splitter whose test data always comes after the training data."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Time series cross-validation, Forecasting: Principles and Practice",

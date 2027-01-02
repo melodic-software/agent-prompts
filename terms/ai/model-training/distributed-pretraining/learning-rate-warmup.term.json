@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Uses a gradual start to make very large batches work."
-    },
-    {
       "work": "Attention Is All You Need",
       "kind": "paper",
       "year": 2017,

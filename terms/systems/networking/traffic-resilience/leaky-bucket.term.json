@@ -13,20 +13,7 @@
     "constant output rate queue overflow drop",
     "funnel with oil: pour as much as you like, it comes out in the same thin stream"
   ],
-  "examples": [
-    {
-      "work": "NGINX",
-      "kind": "software",
-      "year": null,
-      "how": "Its request-limiting module uses this method."
-    },
-    {
-      "work": "Shopify",
-      "kind": "website",
-      "year": null,
-      "how": "Its developer interface limits requests with this method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Sampling (Jaeger documentation)",

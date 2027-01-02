@@ -13,20 +13,7 @@
     "commit with extra round, no blocking",
     "ready, steady, go for databases, not just ready and go"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Mentions it as a nonblocking alternative that assumes limited delays."
-    },
-    {
-      "work": "Nonblocking Commit Protocols",
-      "kind": "paper",
-      "year": 1981,
-      "how": "Dale Skeen introduces commit protocols that do not get stuck."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Three-phase commit protocol (Wikipedia)",
+      "title": "Three-phase commit",
       "url": "https://en.wikipedia.org/wiki/Three-phase_commit",
       "kind": "reference",
       "checked": "2027-01-01"

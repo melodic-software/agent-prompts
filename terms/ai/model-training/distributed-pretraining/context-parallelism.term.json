@@ -13,20 +13,7 @@
     "split sequence dimension across gpus",
     "four people read one chapter each of a thick book and keep whispering what matters"
   ],
-  "examples": [
-    {
-      "work": "Context Parallelism for Scalable Million-Token Inference",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Spreads a million-token prompt over many graphics cards."
-    },
-    {
-      "work": "Megatron-LM",
-      "kind": "software",
-      "year": null,
-      "how": "Training library that can split long sequences over devices in this way."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Context parallelism - Hugging Face Accelerate",

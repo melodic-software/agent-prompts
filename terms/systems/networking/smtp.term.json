@@ -1,0 +1,31 @@
+{
+  "term": "SMTP",
+  "aka": ["Simple Mail Transfer Protocol"],
+  "meaning": "The common rules by which mail programs hand over an outgoing message and other computers pass it along.",
+  "definition": "Internet protocol for sending and relaying email.",
+  "phrases": [
+    "which setting does my mail program need for outgoing mail",
+    "how does an email get from my server to theirs",
+    "my app should send emails, what do I connect to",
+    "my website contact form should deliver messages to my inbox",
+    "the outgoing server box when adding an account in outlook",
+    "i can receive mail but sending fails on port 587",
+    "sending email between servers rules",
+    "the postman language computers use to pass letters along"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of internet-related terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_internet-related_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

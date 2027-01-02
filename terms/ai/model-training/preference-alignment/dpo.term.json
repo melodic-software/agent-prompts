@@ -13,26 +13,7 @@
     "preference pairs finetuning no reward model",
     "show the pupil two essays, say this one's better, and he learns without any marks"
   ],
-  "examples": [
-    {
-      "work": "The Llama 3 Herd of Models",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Uses the method to align the chat models with human preferences."
-    },
-    {
-      "work": "Zephyr: Direct Distillation of LM Alignment",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Trains a small chat model on answer pairs ranked by another AI."
-    },
-    {
-      "work": "Hugging Face TRL",
-      "kind": "software",
-      "year": null,
-      "how": "Includes a ready-made trainer for the method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DPO Trainer (Hugging Face TRL)",

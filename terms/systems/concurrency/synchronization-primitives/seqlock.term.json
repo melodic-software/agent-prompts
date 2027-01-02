@@ -13,14 +13,7 @@
     "odd number means write in progress",
     "i look at the departure board, and if it flips while i read, i start again"
   ],
-  "examples": [
-    {
-      "work": "Linux kernel",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it for timekeeping data that is read very often."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Sequence counters and sequential locks (Linux kernel documentation)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Seqlock (Wikipedia)",
+      "title": "Seqlock",
       "url": "https://en.wikipedia.org/wiki/Seqlock",
       "kind": "reference",
       "checked": "2027-01-01"

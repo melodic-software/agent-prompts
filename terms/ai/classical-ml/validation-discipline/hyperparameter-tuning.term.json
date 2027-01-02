@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Random Search for Hyper-Parameter Optimization",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Bergstra and Bengio show that random trials can beat a grid."
-    },
-    {
       "work": "Optuna",
       "kind": "software",
       "year": null,

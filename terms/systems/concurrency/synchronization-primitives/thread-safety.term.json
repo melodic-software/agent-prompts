@@ -13,26 +13,7 @@
     "class okay to share across threads",
     "is this okay for many hands at once, or do two cooks salt the same soup"
   ],
-  "examples": [
-    {
-      "work": "Java Concurrency in Practice",
-      "kind": "book",
-      "year": 2006,
-      "how": "Explains how to design classes that threads can share."
-    },
-    {
-      "work": "Java SE",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation states for many classes whether threads may share them."
-    },
-    {
-      "work": "Rust",
-      "kind": "software",
-      "year": null,
-      "how": "The compiler rejects programs that share unsuitable data between threads."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "C++ Core Guidelines",
@@ -47,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Thread safety (Wikipedia)",
+      "title": "Thread safety",
       "url": "https://en.wikipedia.org/wiki/Thread_safety",
       "kind": "reference",
       "checked": "2027-01-01"

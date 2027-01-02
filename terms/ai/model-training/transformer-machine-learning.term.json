@@ -1,0 +1,49 @@
+{
+  "term": "Transformer (machine learning)",
+  "aka": ["transformer"],
+  "meaning": "The design behind modern chatbots: it looks at all words of a text at once and weighs how much each matters to every other.",
+  "definition": "Neural network architecture built on self-attention, which relates elements of a sequence to one another.",
+  "phrases": [
+    "design behind modern chatbots that looks at all words at once",
+    "what does the T in GPT stand for",
+    "network type that replaced step-by-step reading of text",
+    "i want to know why chatbots got so much better after 2017",
+    "the architecture from the paper attention is all you need",
+    "a diagram of stacked blocks with every word connected to every other word",
+    "architecture behind modern language chatbots",
+    "the robot car movie word, but for the thing inside chatbots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FlexQuant: A Flexible and Efficient Dynamic Precision Switching Framework for LLM Quantization",
+      "url": "https://arxiv.org/html/2506.12024v3",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "মেশিন লার্নিং শব্দকোষ,মেশিন লার্নিং শব্দকোষ | Machine Learning | Google for Developers",
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ai4lt.iar.kit.edu",
+      "url": "https://ai4lt.iar.kit.edu/334.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bura.brunel.ac.uk",
+      "url": "https://bura.brunel.ac.uk/bitstream/2438/30775/1/FulltextThesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI and machine translation for software localization: The complete guide | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/ai-machine-translation-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

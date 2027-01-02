@@ -13,20 +13,7 @@
     "slow because of disk or network",
     "the cook is quick but stands around until the delivery van comes"
   ],
-  "examples": [
-    {
-      "work": "Node.js",
-      "kind": "software",
-      "year": null,
-      "how": "Built to serve many connections that mostly wait for network or disk."
-    },
-    {
-      "work": "Python",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation recommends asyncio for programs that mostly wait for input and output."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Glossary - Python documentation",

@@ -13,20 +13,7 @@
     "duplicate yourself, then become other program",
     "biologist: a program splits like a cell and one half becomes a different animal"
   ],
-  "examples": [
-    {
-      "work": "A fork() in the road",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Criticizes the copying step and recommends other ways to start programs."
-    },
-    {
-      "work": "Bash",
-      "kind": "software",
-      "year": null,
-      "how": "Starts external commands this way."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "posix_spawn - The Open Group Base Specifications",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Fork-exec, Wikipedia",
+      "title": "Fork-exec",
       "url": "https://en.wikipedia.org/wiki/Fork-exec",
       "kind": "reference",
       "checked": "2027-01-01"

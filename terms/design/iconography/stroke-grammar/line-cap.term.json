@@ -13,20 +13,7 @@
     "rounded line ends setting",
     "sign painter asking how a brush mark finishes on a computer, blunt or round"
   ],
-  "examples": [
-    {
-      "work": "Scalable Vector Graphics",
-      "kind": "standard",
-      "year": 2001,
-      "how": "Defines flat, round and square ends for strokes."
-    },
-    {
-      "work": "Adobe Illustrator",
-      "kind": "software",
-      "year": null,
-      "how": "The stroke panel offers three shapes for the ends."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "W3C: SVG 2, Painting",

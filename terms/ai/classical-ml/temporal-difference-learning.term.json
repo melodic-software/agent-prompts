@@ -1,0 +1,31 @@
+{
+  "term": "Temporal difference learning",
+  "aka": ["TD learning"],
+  "meaning": "Learning from each step how promising a situation is by correcting the old guess with the next guess, before the end is known.",
+  "definition": "Reinforcement learning that updates value estimates from later estimates, without waiting for the final outcome.",
+  "phrases": [
+    "improve a guess at every step instead of waiting for the end",
+    "game program learns during the match, not only from the result",
+    "correct earlier predictions with later predictions",
+    "my agent only hears at the end whether it won, learning is painfully slow",
+    "the backgammon program from the nineties that got expert by playing itself",
+    "after every move the score for the position shifts toward the next score",
+    "update guess from next guess, no waiting",
+    "like revising your arrival time at each junction instead of only when you get home"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1906.00317",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

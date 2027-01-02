@@ -13,14 +13,7 @@
     "confirmation held back briefly, tcp",
     "i don't say thanks for each plate, just once when i pass the salt back"
   ],
-  "examples": [
-    {
-      "work": "Requirements for Internet Hosts (RFC 1122)",
-      "kind": "standard",
-      "year": 1989,
-      "how": "Recommends the technique and limits the wait to under half a second."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 1122: Requirements for Internet Hosts",

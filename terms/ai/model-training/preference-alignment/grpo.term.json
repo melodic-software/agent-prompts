@@ -13,20 +13,7 @@
     "reasoning reward training sampled answer groups",
     "whole class solves one riddle and whoever did better than average gets a star"
   ],
-  "examples": [
-    {
-      "work": "DeepSeek-R1",
-      "kind": "paper",
-      "year": 2025,
-      "how": "Trains reasoning with this method and automatically checked answers."
-    },
-    {
-      "work": "DeepSeekMath",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Introduces the method for mathematical reasoning."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "GRPO Trainer (Hugging Face TRL)",

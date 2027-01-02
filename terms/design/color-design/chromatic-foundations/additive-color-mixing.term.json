@@ -13,15 +13,26 @@
     "red plus green light gives yellow",
     "my son gets brown from red and green paint but yellow from two torches"
   ],
-  "examples": [
-    {
-      "work": "Tartan Ribbon",
-      "kind": "photo",
-      "year": 1861,
-      "how": "Three filtered pictures, projected together in colored light, form one color image."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "Additive Color Mixing",
+      "url": "https://www.physics.wisc.edu/ingersollmuseum/?p=499",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Additive Color Mixing",
+      "url": "https://hyperphysics.gsu.edu/hbase/vision/addcol.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Colour mixing and colour vision",
+      "url": "https://animations.physics.unsw.edu.au/jw/light/colour-mixing.htm",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
     {
       "title": "Additive color",
       "url": "https://en.wikipedia.org/wiki/Additive_color",
@@ -29,10 +40,10 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://Wikipedia.com/wiki/White",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "www.spie.org",
+      "url": "https://www.spie.org/x33087.xml",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "term": "Gamut boundary",
+  "aka": ["color gamut boundary"],
+  "meaning": "The outer edge of all colors that a screen or printer can make: for each hue and lightness, the strongest version that is still possible.",
+  "definition": "Outer surface of a color gamut in color space, beyond which colors are out of gamut.",
+  "phrases": [
+    "how vivid can this blue get before the screen gives up",
+    "I want the strongest yellow my screen can show at this lightness",
+    "curved edge in a color picker beyond which colors are not available",
+    "how far can i push this pink before nothing changes anymore",
+    "the thin line drawn across the color picker in chrome devtools",
+    "the chart in the picker is a hill and outside the hill everything is blank",
+    "outer shell of all showable colors",
+    "where is the fence around all the paints my screen owns"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.darktable.org",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/filmic-rgb/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -25,12 +25,6 @@
       "kind": "software",
       "year": null,
       "how": "Freezes running Linux programs to files and restores them."
-    },
-    {
-      "work": "PyTorch",
-      "kind": "software",
-      "year": null,
-      "how": "Training scripts save model and optimizer state to resume later."
     }
   ],
   "sources": [
@@ -47,7 +41,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Application checkpointing (Wikipedia)",
+      "title": "Application checkpointing",
       "url": "https://en.wikipedia.org/wiki/Application_checkpointing",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "scrolling past the end of page",
     "scroll of parchment, read to the last line, and i still tug at it"
   ],
-  "examples": [
-    {
-      "work": "Android",
-      "kind": "software",
-      "year": null,
-      "how": "Pulling beyond the end of a list shows a visual edge effect."
-    },
-    {
-      "work": "iOS",
-      "kind": "software",
-      "year": null,
-      "how": "Lists pulled beyond their end stretch away and spring back."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Overscroll Behavior Module Level 1",

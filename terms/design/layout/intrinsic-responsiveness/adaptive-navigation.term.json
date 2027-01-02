@@ -1,0 +1,31 @@
+{
+  "term": "Adaptive navigation",
+  "aka": ["responsive navigation"],
+  "meaning": "The same app shows its main menu as a bar along the bottom on a phone, but as a strip or panel down the side on a tablet or desktop.",
+  "definition": "Navigation whose form and placement change with window size or device, keeping the same destinations.",
+  "phrases": [
+    "menu moves from bottom to side when I make the window wider",
+    "make the site menu fit both phones and big monitors",
+    "app on my tablet has a side menu, on my phone a bottom bar",
+    "bottom buttons look silly on a big monitor, where should they go there",
+    "gmail has mail and meet below on my phone, but on the left on my computer",
+    "i fold my phone open and the buttons jump from below to the left edge",
+    "bottom bar becomes sidebar, screen size",
+    "dad says it's a different program on the big computer, the buttons moved to the side"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "figma.com",
+      "url": "https://www.figma.com/resource-library/responsive-website-design/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Responsive Navigation Patterns, Brad Frost",
+      "url": "https://bradfrost.com/blog/post/responsive-nav-patterns/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "live cases differ from training cases",
     "i studied for the old driving test and now all the signs are new, computer version"
   ],
-  "examples": [
-    {
-      "work": "WILDS: A Benchmark of in-the-Wild Distribution Shifts",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Collects real datasets in which training and test conditions differ."
-    },
-    {
-      "work": "Dataset Shift in Machine Learning",
-      "kind": "book",
-      "year": 2008,
-      "how": "Treats the differences between training and test conditions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Environment and Distribution Shift",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Dataset shift",
       "url": "https://en.wikipedia.org/wiki/Dataset_shift",
       "kind": "reference",
       "checked": "2027-01-01"

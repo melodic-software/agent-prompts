@@ -13,14 +13,7 @@
     "oversized opening letter text wraps around",
     "monks painted a gigantic letter at the top of the page, can word do that"
   ],
-  "examples": [
-    {
-      "work": "The Kelmscott Chaucer",
-      "kind": "book",
-      "year": 1896,
-      "how": "Large ornamental first letters are set into the text."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Inline Layout Module Level 3",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Initial - Wikipedia",
+      "title": "Drop cap",
       "url": "https://en.wikipedia.org/wiki/Drop_cap",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,31 @@
+{
+  "term": "Conservation of mass",
+  "aka": ["Mass conservation"],
+  "meaning": "Nothing appears from nowhere or vanishes: water poured from a jug into a glass is the same amount afterward, only in another place or form.",
+  "definition": "Law that a closed system's mass stays constant, however its matter moves or changes form.",
+  "phrases": [
+    "water in generated video grows while it is being poured",
+    "liquid slowly disappears in my simulation, how do I stop it",
+    "glass fills up but the jug never gets emptier",
+    "the bathtub in my game slowly empties although the plug is in",
+    "two buckets make endless water in minecraft, i want the exact opposite",
+    "i pour juice from cup to cup and the total has to match",
+    "same amount before and after",
+    "little brother thinks the tall glass got more juice, but nobody added any"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Conservation of mass",
+      "url": "https://en.wikipedia.org/wiki/Conservation_of_mass",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simscale.com",
+      "url": "https://www.simscale.com/docs/simwiki/cfd-computational-fluid-dynamics/large-eddy-simulation-les/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

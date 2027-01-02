@@ -13,20 +13,7 @@
     "change values but keep order",
     "tallest kid stays tallest even when measured with a rubber ruler, what is that"
   ],
-  "examples": [
-    {
-      "work": "An Analysis of Transformations",
-      "kind": "paper",
-      "year": 1964,
-      "how": "Box and Cox proposed a family of power transformations."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Offers power and quantile transformers that keep the order."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Preprocessing data, scikit-learn",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Monotonic function - Wikipedia",
+      "title": "Monotonic transformation",
       "url": "https://en.wikipedia.org/wiki/Monotonic_transformation",
       "kind": "reference",
       "checked": "2027-01-01"

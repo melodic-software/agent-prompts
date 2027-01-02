@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Introduces the three stages."
-    },
-    {
       "work": "DeepSpeed",
       "kind": "software",
       "year": null,

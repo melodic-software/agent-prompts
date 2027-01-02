@@ -13,14 +13,7 @@
     "program address to ram location list",
     "seating chart from the program's numbers to the real chairs in ram"
   ],
-  "examples": [
-    {
-      "work": "xv6",
-      "kind": "software",
-      "year": null,
-      "how": "This teaching system builds one for each process in readable code."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Page Tables - The Linux Kernel documentation",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Page table - Wikipedia",
+      "title": "Page table",
       "url": "https://en.wikipedia.org/wiki/Page_table",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,30 +13,11 @@
     "take turns servers equal rotation",
     "kids on the swing: everybody once, then the first kid again, but with servers"
   ],
-  "examples": [
-    {
-      "work": "HAProxy",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it among its balancing methods."
-    },
-    {
-      "work": "NGINX",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it unless another balancing method is chosen."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "NGINX: Using nginx as HTTP load balancer",
       "url": "https://nginx.org/en/docs/http/load_balancing.html",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "HTTP Load Balancing, NGINX documentation",
-      "url": "https://docs.nginx.com/nginx/admin-guide/load-balancer/http-load-balancer/",
       "kind": "official",
       "checked": "2027-01-01"
     },

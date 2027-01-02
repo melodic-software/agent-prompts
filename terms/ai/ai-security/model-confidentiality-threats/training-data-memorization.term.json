@@ -13,20 +13,7 @@
     "ai copies instead of creating",
     "robot pupil knows the textbook by heart but can't say it in his own words"
   ],
-  "examples": [
-    {
-      "work": "Extracting Training Data from Diffusion Models",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Shows image generators reproducing individual training pictures"
-    },
-    {
-      "work": "Quantifying Memorization Across Neural Language Models",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Measures how model size, repetition and prompt length increase it"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Quantifying Memorization Across Neural Language Models",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Mode collapse - Wikipedia",
+      "title": "Mode collapse",
       "url": "https://en.wikipedia.org/wiki/Mode_collapse",
       "kind": "reference",
       "checked": "2027-01-01"

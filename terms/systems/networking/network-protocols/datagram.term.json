@@ -13,14 +13,7 @@
     "single message no connection no guarantee",
     "message in a bottle with the address on it, may never get there"
   ],
-  "examples": [
-    {
-      "work": "User Datagram Protocol (RFC 768)",
-      "kind": "standard",
-      "year": 1980,
-      "how": "Lets programs send single messages with minimal overhead."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9147: The Datagram Transport Layer Security (DTLS) Protocol Version 1.3",

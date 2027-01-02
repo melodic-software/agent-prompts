@@ -1,0 +1,31 @@
+{
+  "term": "k-nearest neighbors",
+  "aka": ["k-NN"],
+  "meaning": "To judge something new, look up the handful of most similar known cases and go with what most of them are.",
+  "definition": "Supervised learning method that predicts from the labels or values of the k most similar training examples.",
+  "phrases": [
+    "guess a label by looking at the most similar known examples",
+    "simple classifier that just lets the closest data points vote",
+    "predict a house price from the five most similar houses",
+    "i want to price my used bike by comparing it with the most alike ones sold",
+    "like shop pages saying people with taste like yours enjoyed this",
+    "a new dot looks at the closest dots around it and copies their colour",
+    "classify by most similar examples, majority vote",
+    "tell me who your friends are and i will guess who you are, as a computer method"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "deeplearningbook.org",
+      "url": "https://www.deeplearningbook.org/contents/ml.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "odd compared to nearby points",
     "a house two kilometers from the next is normal in alaska but weird in a suburb"
   ],
-  "examples": [
-    {
-      "work": "LOF: Identifying Density-Based Local Outliers",
-      "kind": "paper",
-      "year": 2000,
-      "how": "Breunig and colleagues introduce the score."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "The library includes it among its outlier detection tools."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Novelty and Outlier Detection",

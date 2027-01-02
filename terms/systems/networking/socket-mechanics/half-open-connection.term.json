@@ -13,14 +13,7 @@
     "dead peer, other side still waiting",
     "still talking into the tin can phone though my friend went home"
   ],
-  "examples": [
-    {
-      "work": "RFC 9293",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Describes how TCP discovers and resets such connections."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9293: Transmission Control Protocol",

@@ -13,20 +13,7 @@
     "quick flat layout from closest friends",
     "sounds like you map, those colored clouds of cells from my biology class"
   ],
-  "examples": [
-    {
-      "work": "UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction",
-      "kind": "paper",
-      "year": 2018,
-      "how": "McInnes, Healy and Melville introduce the method."
-    },
-    {
-      "work": "Embedding Projector",
-      "kind": "website",
-      "year": null,
-      "how": "Offers it as one of the ways to map embeddings."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "UMAP documentation",

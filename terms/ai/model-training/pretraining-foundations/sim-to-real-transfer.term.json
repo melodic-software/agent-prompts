@@ -13,20 +13,7 @@
     "robot virtual training reality gap",
     "pilots start in the flight simulator, what if the pupil is a robot"
   ],
-  "examples": [
-    {
-      "work": "Solving Rubik's Cube with a Robot Hand",
-      "kind": "paper",
-      "year": 2019,
-      "how": "A robot hand trained only in simulation handles a real cube."
-    },
-    {
-      "work": "Sim-to-Real Transfer of Robotic Control with Dynamics Randomization",
-      "kind": "paper",
-      "year": 2017,
-      "how": "A robot arm learns to push objects in simulation first."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Sim-to-Real Transfer of Robotic Control with Dynamics Randomization",

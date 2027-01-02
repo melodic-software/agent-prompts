@@ -13,14 +13,7 @@
     "all misses as share of sales",
     "greengrocer ordered 30 crates wrong across 600 sold, how bad is that overall"
   ],
-  "examples": [
-    {
-      "work": "Amazon Forecast",
-      "kind": "software",
-      "year": null,
-      "how": "Reports it among the accuracy metrics of a trained predictor."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Evaluating Predictor Accuracy, Amazon Forecast",

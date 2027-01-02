@@ -13,20 +13,7 @@
     "product of two columns as input",
     "milk is fine, lemon is fine, both together curdle, how do i tell my spreadsheet"
   ],
-  "examples": [
-    {
-      "work": "Wide & Deep Learning for Recommender Systems",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Its wide part uses crossed columns for app recommendations."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "A preprocessing step can create products of the input columns."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Categorical data: Feature crosses",

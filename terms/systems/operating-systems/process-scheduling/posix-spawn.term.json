@@ -13,31 +13,18 @@
     "start program in one unix call",
     "boss: hire a new program directly instead of cloning myself and retraining the clone"
   ],
-  "examples": [
-    {
-      "work": "macOS",
-      "kind": "software",
-      "year": null,
-      "how": "Provides it as a system service for launching programs."
-    },
-    {
-      "work": "Python",
-      "kind": "software",
-      "year": null,
-      "how": "Offers the call in its os module and uses it for some subprocesses."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "posix_spawn - The Open Group Base Specifications",
-      "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/posix_spawn.html",
+      "title": "posix_spawn(3) - Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man3/posix_spawn.3.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "posix_spawn(3) - Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man3/posix_spawn.3.html",
-      "kind": "reference",
+      "title": "posix_spawn - The Open Group Base Specifications",
+      "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/posix_spawn.html",
+      "kind": "official",
       "checked": "2027-01-01"
     }
   ]

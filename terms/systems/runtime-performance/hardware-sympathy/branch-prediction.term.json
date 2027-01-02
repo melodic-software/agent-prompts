@@ -13,20 +13,7 @@
     "cpu guesses if outcome ahead",
     "my dog runs to the door because it's usually walk time, do processors do that"
   ],
-  "examples": [
-    {
-      "work": "Spectre Attacks: Exploiting Speculative Execution",
-      "kind": "paper",
-      "year": 2018,
-      "how": "Shows how trained guesses of the processor can leak secrets."
-    },
-    {
-      "work": "Computer Architecture: A Quantitative Approach",
-      "kind": "book",
-      "year": 1990,
-      "how": "Covers the hardware schemes that guess the next path."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Branch predictor",

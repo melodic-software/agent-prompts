@@ -13,20 +13,7 @@
     "gap between action and response",
     "i shout into the canyon and count until the echo comes, but with computers"
   ],
-  "examples": [
-    {
-      "work": "Counter-Strike 2",
-      "kind": "game",
-      "year": 2023,
-      "how": "The scoreboard shows each player's ping, the round trip to the server."
-    },
-    {
-      "work": "Xbox Cloud Gaming",
-      "kind": "software",
-      "year": null,
-      "how": "Every button press travels to a data center before the picture changes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Consistency levels in Azure Cosmos DB (Microsoft Learn)",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Latency (engineering) - Wikipedia",
+      "title": "Latency (computing)",
       "url": "https://en.wikipedia.org/wiki/Latency_(computing)",
       "kind": "reference",
       "checked": "2027-01-01"

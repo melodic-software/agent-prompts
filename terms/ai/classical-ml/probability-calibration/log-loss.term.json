@@ -13,20 +13,7 @@
     "punish confident wrong chances hard",
     "quiz where you say how sure you are and get crushed if cocky and wrong"
   ],
-  "examples": [
-    {
-      "work": "Kaggle",
-      "kind": "website",
-      "year": null,
-      "how": "Many of its contests have ranked entries by this score."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "The library provides it as a metric for classifiers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Metrics and scoring",

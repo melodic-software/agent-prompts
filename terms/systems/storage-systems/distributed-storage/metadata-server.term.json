@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Daemons called MDS manage the directory tree of the file system."
-    },
-    {
-      "work": "Lustre",
-      "kind": "software",
-      "year": null,
-      "how": "Separate servers handle file names and file contents."
     }
   ],
   "sources": [

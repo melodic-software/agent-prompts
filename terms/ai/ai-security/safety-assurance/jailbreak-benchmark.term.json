@@ -13,26 +13,7 @@
     "shared exam of forbidden questions",
     "same obstacle course full of sausages for every dog, but the dogs are chatbots"
   ],
-  "examples": [
-    {
-      "work": "HarmBench",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Compares automated red-teaming methods and model defenses in one framework."
-    },
-    {
-      "work": "JailbreakBench",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Offers a shared dataset, stored attacks and a leaderboard."
-    },
-    {
-      "work": "StrongREJECT",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Scores how useful a jailbroken response really is to an attacker."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "TeleAI-Safety: A comprehensive LLM jailbreaking benchmark towards attacks, defenses, and evaluations",

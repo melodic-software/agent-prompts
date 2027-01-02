@@ -13,20 +13,7 @@
     "svg fill same as text",
     "chameleon icon that copies the letters it sits beside"
   ],
-  "examples": [
-    {
-      "work": "Bootstrap Icons",
-      "kind": "software",
-      "year": null,
-      "how": "Its SVG icons are filled with the color of the surrounding text."
-    },
-    {
-      "work": "Feather",
-      "kind": "software",
-      "year": null,
-      "how": "Its line icons draw their strokes in the surrounding text color."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",

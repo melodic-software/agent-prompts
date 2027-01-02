@@ -21,12 +21,6 @@
       "how": "Sends each token to a single expert."
     },
     {
-      "work": "DeepSeek-V3",
-      "kind": "software",
-      "year": null,
-      "how": "Uses only a small share of its parameters for each token."
-    },
-    {
       "work": "Mixtral 8x7B",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Mixture of experts - Wikipedia",
+      "title": "Mixture of experts",
       "url": "https://en.wikipedia.org/wiki/Mixture_of_experts",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,26 +13,7 @@
     "speckle amount per step, curve",
     "brewer's view: a timetable for how cloudy it may still be each minute"
   ],
-  "examples": [
-    {
-      "work": "Common Diffusion Noise Schedules and Sample Steps Are Flawed",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Shows why some models cannot make very bright or dark images."
-    },
-    {
-      "work": "Improved Denoising Diffusion Probabilistic Models",
-      "kind": "paper",
-      "year": 2021,
-      "how": "Introduced the cosine version."
-    },
-    {
-      "work": "ComfyUI",
-      "kind": "software",
-      "year": null,
-      "how": "Sampler nodes offer a choice of named schedules."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DPMSolverMultistepScheduler",
@@ -47,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Latent diffusion model, Wikipedia",
+      "title": "Latent diffusion model",
       "url": "https://en.wikipedia.org/wiki/Latent_diffusion_model",
       "kind": "reference",
       "checked": "2027-01-01"

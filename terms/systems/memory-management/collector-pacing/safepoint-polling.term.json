@@ -13,20 +13,7 @@
     "thread regularly checks stop request",
     "swimmer who lifts his head every few strokes to hear if the whistle was blown"
   ],
-  "examples": [
-    {
-      "work": "Java HotSpot VM",
-      "kind": "software",
-      "year": null,
-      "how": "Compiled code contains checks where threads can stop for the collector."
-    },
-    {
-      "work": "LLVM",
-      "kind": "software",
-      "year": null,
-      "how": "Its garbage collection support describes inserting such checks into code."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Garbage Collection Safepoints in LLVM",

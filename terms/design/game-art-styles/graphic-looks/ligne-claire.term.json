@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Sable",
-      "kind": "game",
-      "year": 2021,
-      "how": "Thin clean outlines and flat colors shape a desert world."
-    },
-    {
       "work": "Blake and Mortimer",
       "kind": "comic",
       "year": 1946,
@@ -41,10 +35,16 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/Comic",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "www.europecomics.com",
+      "url": "https://www.europecomics.com/?p=51318",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Ligne claire",
+      "url": "https://worldsbiggestcomicdatabase.shoutwiki.com/wiki/Ligne_claire",
+      "kind": "community",
+      "checked": "2027-01-02"
     }
   ]
 }

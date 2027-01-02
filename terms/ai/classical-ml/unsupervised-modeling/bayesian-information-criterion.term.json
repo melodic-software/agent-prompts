@@ -13,20 +13,7 @@
     "strict model score, favors fewer parameters",
     "biologist here, which of the two lowest-is-best scores is the stingy one"
   ],
-  "examples": [
-    {
-      "work": "An Introduction to Statistical Learning",
-      "kind": "book",
-      "year": 2013,
-      "how": "Presents it among the criteria for choosing between linear models."
-    },
-    {
-      "work": "Estimating the Dimension of a Model",
-      "kind": "paper",
-      "year": 1978,
-      "how": "Gideon Schwarz derives the criterion."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Gaussian mixture models",

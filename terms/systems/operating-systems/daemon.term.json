@@ -1,0 +1,49 @@
+{
+  "term": "Daemon",
+  "aka": ["background service"],
+  "meaning": "A program that keeps running unseen, without a window, and waits to do its job whenever it is needed.",
+  "definition": "Long-running background process that serves requests or performs tasks without direct user interaction.",
+  "phrases": [
+    "program that always runs on the server without a window",
+    "why do so many Linux programs have names ending in d",
+    "keep my script running after I log out",
+    "i need my sync program to keep working with nobody logged in",
+    "things like sshd or cron quietly sitting on linux",
+    "ps lists processes i never opened and they have no window",
+    "program running unseen in background",
+    "the invisible butler inside the computer waiting to be called"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.nvidia.com",
+      "url": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Persistence, Tactic TA0003 - Enterprise | MITRE ATT&CK®",
+      "url": "https://attack.mitre.org/tactics/TA0003/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Single Command IDE Setup | Block Engineering Blog",
+      "url": "https://engineering.block.xyz/blog/single-command-ide-setup",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary | Kubernetes",
+      "url": "https://kubernetes.io/docs/reference/glossary/?all=true",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

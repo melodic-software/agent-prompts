@@ -13,14 +13,7 @@
     "minimum flash wipe size",
     "i can put eggs into the carton one by one but only throw away the entire carton"
   ],
-  "examples": [
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "Its subsystem for raw flash handles devices in units of erase blocks."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "fio documentation",

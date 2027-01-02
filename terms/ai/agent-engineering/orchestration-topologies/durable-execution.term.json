@@ -13,20 +13,7 @@
     "crash proof long running code",
     "a bookmark for programs: read on at the right page even after a power cut"
   ],
-  "examples": [
-    {
-      "work": "Azure Durable Functions",
-      "kind": "software",
-      "year": null,
-      "how": "Resumes long workflows by replaying their recorded history."
-    },
-    {
-      "work": "Temporal",
-      "kind": "software",
-      "year": null,
-      "how": "Runs workflows that continue after the failure of a worker."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Temporal documentation",

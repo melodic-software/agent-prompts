@@ -13,20 +13,7 @@
     "benefit size for given traits",
     "farmer asking: does this fertilizer help on sandy soil as much as on clay"
   ],
-  "examples": [
-    {
-      "work": "Metalearners for Estimating Heterogeneous Treatment Effects using Machine Learning",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Compares ways to estimate it with ordinary prediction models."
-    },
-    {
-      "work": "EconML",
-      "kind": "software",
-      "year": null,
-      "how": "Estimates how treatment effects vary with the characteristics of people."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Meta-learners for Estimating Heterogeneous Treatment Effects using Machine Learning",

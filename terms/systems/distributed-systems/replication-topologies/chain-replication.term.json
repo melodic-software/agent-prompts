@@ -13,20 +13,7 @@
     "head middle tail storage servers",
     "a bucket line at a fire, and only the last person shouts done"
   ],
-  "examples": [
-    {
-      "work": "Object Storage on CRAQ",
-      "kind": "paper",
-      "year": 2009,
-      "how": "Extends it so that every replica can answer reads."
-    },
-    {
-      "work": "Chain Replication for Supporting High Throughput and Availability",
-      "kind": "paper",
-      "year": 2004,
-      "how": "Introduces the scheme."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Chain Replication for Supporting High Throughput and Availability (van Renesse and Schneider)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Replication (computing) (Wikipedia)",
+      "title": "Replication (computing)",
       "url": "https://en.wikipedia.org/wiki/Replication_(computing)",
       "kind": "reference",
       "checked": "2027-01-01"

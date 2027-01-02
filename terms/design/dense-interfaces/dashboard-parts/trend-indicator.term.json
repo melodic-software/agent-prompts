@@ -1,0 +1,31 @@
+{
+  "term": "Trend indicator",
+  "aka": ["differential indicator", "delta indicator"],
+  "meaning": "A small sign beside a number, such as plus 5 percent or a colored symbol, that tells how it changed compared with an earlier period.",
+  "definition": "Mark beside a value showing direction, often magnitude, of change from an earlier value.",
+  "phrases": [
+    "small plus or minus percent beside the main number",
+    "I want to show whether a figure got better since last month",
+    "the green plus 3 percent under the total in a sales overview",
+    "a bare number means nothing to my boss, he asks compared to what",
+    "google analytics writes a green percentage beside users versus the last seven days",
+    "under 3,400 visitors it says 12 percent more than last week in green",
+    "change versus previous period label",
+    "as a nurse i want a mark beside each weight saying better or worse than last visit"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Status indicators, Carbon Design System",
+      "url": "https://carbondesignsystem.com/patterns/status-indicator-pattern/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.pagerduty.com",
+      "url": "https://docs.pagerduty.com/incident-management/analytics/event-analytics",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,14 +13,7 @@
     "minimum score for saying yes",
     "how sour must milk smell before mum throws it away, same for my spam program"
   ],
-  "examples": [
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Lets users tune the cutoff that turns classifier scores into class labels."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Tuning the decision threshold for class prediction, scikit-learn",

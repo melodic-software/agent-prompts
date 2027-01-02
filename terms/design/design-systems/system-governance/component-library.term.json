@@ -13,26 +13,7 @@
     "npm package ready ui parts",
     "like a hardware store for app makers, with doors and handles off the shelf"
   ],
-  "examples": [
-    {
-      "work": "Ant Design",
-      "kind": "software",
-      "year": null,
-      "how": "Offers React parts aimed at business applications."
-    },
-    {
-      "work": "Bootstrap",
-      "kind": "software",
-      "year": null,
-      "how": "Offers ready-made buttons, navigation bars and dialogs for websites."
-    },
-    {
-      "work": "Material UI",
-      "kind": "software",
-      "year": null,
-      "how": "Gives React developers ready-made buttons, forms and dialogs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Introduction - Radix Primitives",
@@ -44,12 +25,6 @@
       "title": "Design Systems 101 - Nielsen Norman Group",
       "url": "https://www.nngroup.com/articles/design-systems-101/",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "dev.to",
-      "url": "https://dev.to/aatrishin/how-to-test-40-ui-components-in-under-a-minute-speeding-up-screenshot-tests-35p8",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

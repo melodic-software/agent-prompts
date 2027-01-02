@@ -13,20 +13,7 @@
     "create artificial examples for training",
     "can a robot make its own homework to get smarter"
   ],
-  "examples": [
-    {
-      "work": "Textbooks Are All You Need",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Trains a small code model partly on generated textbooks and exercises."
-    },
-    {
-      "work": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
-      "kind": "paper",
-      "year": 2022,
-      "how": "A language model writes new instructions and answers from a few seeds."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Synthetic data (Wikipedia)",
+      "title": "Synthetic data",
       "url": "https://en.wikipedia.org/wiki/Synthetic_data",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "GitHub outage of October 2018",
-      "kind": "event",
-      "year": 2018,
-      "how": "A short loss of connection between sites led to diverging databases."
-    },
-    {
       "work": "Internet Relay Chat",
       "kind": "software",
       "year": null,
       "how": "Users vanish in groups when two servers lose their connection."
-    },
-    {
-      "work": "Jepsen",
-      "kind": "software",
-      "year": null,
-      "how": "Cuts connections between database servers on purpose to test them."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "CAP theorem (Wikipedia)",
+      "title": "CAP theorem",
       "url": "https://en.wikipedia.org/wiki/CAP_theorem",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,14 +13,7 @@
     "zero when safe, then straight up",
     "parking fine: nothing well inside the lines, more the further you stick out"
   ],
-  "examples": [
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Its linear classifiers offer this penalty as a training option."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Metrics and scoring",

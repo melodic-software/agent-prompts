@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "In Search of an Understandable Consensus Algorithm",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Introduces Raft."
-    },
-    {
-      "work": "The Part-Time Parliament",
-      "kind": "paper",
-      "year": 1998,
-      "how": "Introduces Paxos through a fictional Greek parliament."
-    },
-    {
       "work": "etcd",
       "kind": "software",
       "year": null,

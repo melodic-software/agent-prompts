@@ -13,30 +13,11 @@
     "java heap first stop new objects",
     "part of java memory named after the garden where adam and eve began"
   ],
-  "examples": [
-    {
-      "work": "Java HotSpot VM",
-      "kind": "software",
-      "year": null,
-      "how": "Its generational collectors create most new objects there."
-    },
-    {
-      "work": "VisualVM",
-      "kind": "software",
-      "year": null,
-      "how": "The Visual GC plugin draws its fill level as a live graph."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HotSpot Glossary of Terms",
       "url": "https://openjdk.org/groups/hotspot/docs/HotSpotGlossary.html",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Garbage Collector Implementation (Java 17)",
-      "url": "https://docs.oracle.com/en/java/javase/17/gctuning/garbage-collector-implementation.html",
       "kind": "official",
       "checked": "2027-01-01"
     }

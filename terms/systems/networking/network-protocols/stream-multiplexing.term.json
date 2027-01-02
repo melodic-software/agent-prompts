@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "RFC 9000",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Defines QUIC, which carries many independent streams in one connection."
-    },
-    {
       "work": "RFC 7540",
       "kind": "standard",
       "year": 2015,

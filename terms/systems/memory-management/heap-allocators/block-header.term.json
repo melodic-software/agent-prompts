@@ -13,14 +13,7 @@
     "size info stored before malloc pointer",
     "like the label on a moving box, how big it is and if it's taken"
   ],
-  "examples": [
-    {
-      "work": "GNU C Library",
-      "kind": "software",
-      "year": null,
-      "how": "Its malloc stores size and flags in front of each chunk."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "MallocInternals (glibc wiki)",

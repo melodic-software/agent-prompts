@@ -13,14 +13,7 @@
     "random cells pattern by nearest dot",
     "every cat owns the ground closest to its own house, draw the borders"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "It has a texture that builds cells around scattered points."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Voronoi diagram",

@@ -13,26 +13,7 @@
     "choose http version during encryption setup",
     "two people agree to speak french while they are still shaking hands"
   ],
-  "examples": [
-    {
-      "work": "HTTP/3 (RFC 9114)",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Selects the protocol with the token h3 during the handshake."
-    },
-    {
-      "work": "HTTP/2 (RFC 7540)",
-      "kind": "standard",
-      "year": 2015,
-      "how": "Selects the protocol with the token h2 over TLS."
-    },
-    {
-      "work": "ALPN (RFC 7301)",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Defines the extension."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 7301: TLS Application-Layer Protocol Negotiation Extension",

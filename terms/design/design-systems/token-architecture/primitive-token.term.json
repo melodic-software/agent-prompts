@@ -13,26 +13,7 @@
     "raw palette names without a purpose",
     "painter: the tube says ochre, not 'for the roof', are there color settings like that"
   ],
-  "examples": [
-    {
-      "work": "Material Design 3",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Calls this layer reference tokens, below system and component tokens."
-    },
-    {
-      "work": "Adobe Spectrum",
-      "kind": "website",
-      "year": null,
-      "how": "Documents global tokens as the named base values of the system."
-    },
-    {
-      "work": "Microsoft Fluent 2",
-      "kind": "website",
-      "year": null,
-      "how": "Separates global tokens with raw values from alias tokens."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Design tokens - Adobe Spectrum",

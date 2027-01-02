@@ -13,20 +13,7 @@
     "half saved block after crash",
     "like a letter ripped out of the typewriter: new beginning, old ending, but on disk"
   ],
-  "examples": [
-    {
-      "work": "MySQL InnoDB",
-      "kind": "software",
-      "year": null,
-      "how": "Uses a doublewrite buffer to recover pages that were partly written."
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Logs full page images so that partly written pages can be restored."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Atomic Block Writes, Linux kernel documentation",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Journaling file system (Wikipedia)",
+      "title": "Journaling file system",
       "url": "https://en.wikipedia.org/wiki/Journaling_file_system",
       "kind": "reference",
       "checked": "2027-01-01"

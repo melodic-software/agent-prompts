@@ -13,43 +13,18 @@
     "prepare, promise, accept, numbered ballots",
     "is it called paxus or praxis, that hard server voting thing"
   ],
-  "examples": [
-    {
-      "work": "Spanner: Google's Globally-Distributed Database",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Google's database uses it to keep copies in step."
-    },
-    {
-      "work": "The Chubby Lock Service for Loosely-Coupled Distributed Systems",
-      "kind": "paper",
-      "year": 2006,
-      "how": "Google's lock service relies on it for agreement."
-    },
-    {
-      "work": "Paxos Made Simple",
-      "kind": "paper",
-      "year": 2001,
-      "how": "Leslie Lamport explains his method again in plain English."
-    },
-    {
-      "work": "The Part-Time Parliament",
-      "kind": "paper",
-      "year": 1998,
-      "how": "Tells the method as a story about a Greek island's parliament."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "Paxos Made Simple",
+      "url": "https://lamport.azurewebsites.net/pubs/paxos-simple.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
     {
       "title": "Paxos (computer science)",
       "url": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Paxos Made Simple",
-      "url": "https://lamport.azurewebsites.net/pubs/paxos-simple.pdf",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

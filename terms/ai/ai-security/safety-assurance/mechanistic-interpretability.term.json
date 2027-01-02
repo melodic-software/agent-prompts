@@ -13,26 +13,7 @@
     "understand ai insides piece by piece",
     "biologists cut up frogs to learn how they work, who does that with computer brains"
   ],
-  "examples": [
-    {
-      "work": "On the Biology of a Large Language Model",
-      "kind": "paper",
-      "year": 2025,
-      "how": "Traces internal steps of a chatbot, such as planning rhymes."
-    },
-    {
-      "work": "Golden Gate Claude",
-      "kind": "event",
-      "year": 2024,
-      "how": "A demo whose strengthened internal feature made it talk about the bridge."
-    },
-    {
-      "work": "Zoom In: An Introduction to Circuits",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Describes features and circuits found in an image recognition network."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Mechanistic interpretability",

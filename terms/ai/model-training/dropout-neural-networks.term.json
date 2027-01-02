@@ -1,0 +1,37 @@
+{
+  "term": "Dropout (neural networks)",
+  "aka": ["Dropout"],
+  "meaning": "Switching off random parts of a network while it learns, so that it cannot lean too much on any single part.",
+  "definition": "Regularization that randomly disables neural network units during training.",
+  "phrases": [
+    "randomly switch off neurons while the network learns",
+    "my network memorizes the training examples, make it less dependent",
+    "diagram of a network with random crossed-out circles",
+    "my model aces the training set but flops on new pictures",
+    "the p equals 0.5 setting that switches units off in keras",
+    "each training step some circles are greyed out and a different set next time",
+    "randomly disable neurons, stop memorising",
+    "like a football team practising with random players missing so nobody carries it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2410.14602",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "8.4 Recurrent Neural Networks – Dive into Deep Learning",
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/rnn-scratch.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

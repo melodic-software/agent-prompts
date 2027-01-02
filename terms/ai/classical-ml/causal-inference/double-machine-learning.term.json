@@ -13,20 +13,7 @@
     "effect from leftovers of two predictions",
     "wash the same dirt off cause and result, then see if they still move together"
   ],
-  "examples": [
-    {
-      "work": "Double/Debiased Machine Learning for Treatment and Causal Parameters",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Introduces the method under this name."
-    },
-    {
-      "work": "EconML",
-      "kind": "software",
-      "year": null,
-      "how": "Offers estimators of this kind for treatment effects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DoubleML documentation",

@@ -1,0 +1,37 @@
+{
+  "term": "Staggered animation",
+  "aka": ["Stagger", "Stagger animation", "staggering"],
+  "meaning": "List items do not appear all at once; each starts its movement a split second after the one before, like a row of dominoes.",
+  "definition": "Group animation in which each item starts a set delay after the previous one.",
+  "phrases": [
+    "menu items come in one after another with tiny delays",
+    "make a list appear like falling dominoes",
+    "cards on a dashboard that pop up one by one",
+    "twelve tiles appear in one lump and it looks heavy, let them trickle in",
+    "wave in a football stadium, each row gets up right after the last",
+    "first line, tick, second line, tick, third line, until the menu is complete",
+    "trickling entries, short gaps",
+    "ducklings hopping into the pond behind their mother, only they are menu entries"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "figma.com",
+      "url": "https://www.figma.com/resource-library/what-is-motion-design/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Animated Transitions in Statistical Data Graphics (Heer and Robertson, 2007)",
+      "url": "https://vis.stanford.edu/files/2007-AnimatedTransitions-InfoVis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "derek-lieu.com",
+      "url": "https://www.derek-lieu.com/blog/2014/04/26/25-simple-tricks-for-better-motion-graphics",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

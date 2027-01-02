@@ -13,20 +13,7 @@
     "raw sound or image to few numbers",
     "like a police sketch: nose, eyes, scar, not the entire film of the man"
   ],
-  "examples": [
-    {
-      "work": "librosa",
-      "kind": "software",
-      "year": null,
-      "how": "Computes tempo, pitch and timbre values from audio files."
-    },
-    {
-      "work": "OpenCV",
-      "kind": "software",
-      "year": null,
-      "how": "Finds and describes key points in images."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Feature extraction",

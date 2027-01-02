@@ -13,20 +13,7 @@
     "no timing assumptions message passing",
     "pen friends by ship mail: no letter does not mean he is gone, same with computers"
   ],
-  "examples": [
-    {
-      "work": "Introduction to Reliable and Secure Distributed Programming",
-      "kind": "book",
-      "year": 2011,
-      "how": "Presents it beside the synchronous and partially synchronous models."
-    },
-    {
-      "work": "Impossibility of Distributed Consensus with One Faulty Process",
-      "kind": "paper",
-      "year": 1985,
-      "how": "Proves its impossibility result under these assumptions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",

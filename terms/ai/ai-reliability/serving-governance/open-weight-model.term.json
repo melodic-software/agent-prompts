@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "DeepSeek-R1",
-      "kind": "software",
-      "year": null,
-      "how": "A reasoning model whose files anyone can download."
-    },
-    {
       "work": "Hugging Face",
       "kind": "website",
       "year": null,
       "how": "Hosts downloadable models from many makers."
-    },
-    {
-      "work": "Llama",
-      "kind": "software",
-      "year": null,
-      "how": "Meta publishes the trained files under its own license."
     }
   ],
   "sources": [

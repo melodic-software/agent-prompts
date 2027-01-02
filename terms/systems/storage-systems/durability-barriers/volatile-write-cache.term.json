@@ -13,20 +13,7 @@
     "drive buffer lost on blackout",
     "waiter nods but keeps my order only in his head, then he faints, with disks"
   ],
-  "examples": [
-    {
-      "work": "hdparm",
-      "kind": "software",
-      "year": null,
-      "how": "A Linux tool that can switch a drive's write cache off."
-    },
-    {
-      "work": "Windows Device Manager",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a setting for write caching on a disk."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Explicit volatile write back cache control, Linux kernel documentation",

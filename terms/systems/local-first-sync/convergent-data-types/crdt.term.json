@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Conflict-free Replicated Data Types",
-      "kind": "paper",
-      "year": 2011,
-      "how": "Introduces the name and the conditions that guarantee convergence."
-    },
-    {
       "work": "Automerge",
       "kind": "software",
       "year": null,
       "how": "Library that merges JSON-like documents edited on different devices."
-    },
-    {
-      "work": "Yjs",
-      "kind": "software",
-      "year": null,
-      "how": "Library that gives apps shared text, lists and maps."
     }
   ],
   "sources": [

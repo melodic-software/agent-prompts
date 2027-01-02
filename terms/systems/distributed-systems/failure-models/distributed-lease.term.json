@@ -13,32 +13,7 @@
     "temporary exclusive right with renewal",
     "library book: yours for two weeks, extend it or somebody else gets it"
   ],
-  "examples": [
-    {
-      "work": "The Chubby Lock Service for Loosely-Coupled Distributed Systems",
-      "kind": "paper",
-      "year": 2006,
-      "how": "Uses leases for its master and for client sessions."
-    },
-    {
-      "work": "Leases: An Efficient Fault-Tolerant Mechanism for Distributed File Cache Consistency",
-      "kind": "paper",
-      "year": 1989,
-      "how": "Introduces leases to keep file caches consistent."
-    },
-    {
-      "work": "etcd",
-      "kind": "software",
-      "year": null,
-      "how": "Keys attached to a lease disappear when it expires."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Components elect a leader through Lease objects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Google File System",
@@ -47,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Lease (computer science) (Wikipedia)",
+      "title": "Lease (computer science)",
       "url": "https://en.wikipedia.org/wiki/Lease_(computer_science)",
       "kind": "reference",
       "checked": "2027-01-01"

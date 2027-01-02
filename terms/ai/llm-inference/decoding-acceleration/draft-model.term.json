@@ -13,26 +13,7 @@
     "tiny companion model for faster big one",
     "the apprentice who writes in pencil first so that the master only goes over it"
   ],
-  "examples": [
-    {
-      "work": "Accelerating Large Language Model Decoding with Speculative Sampling",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Pairs a small model with a large one to speed it up"
-    },
-    {
-      "work": "llama.cpp",
-      "kind": "software",
-      "year": null,
-      "how": "Can load a small second model that proposes tokens"
-    },
-    {
-      "work": "vLLM",
-      "kind": "software",
-      "year": null,
-      "how": "Can run a small proposing model beside the main one"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Accelerating Large Language Model Decoding with Speculative Sampling",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Speculative decoding, Wikipedia",
+      "title": "Speculative decoding",
       "url": "https://en.wikipedia.org/wiki/Speculative_decoding",
       "kind": "reference",
       "checked": "2027-01-01"

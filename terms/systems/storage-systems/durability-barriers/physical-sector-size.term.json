@@ -13,14 +13,7 @@
     "true internal write unit of disk",
     "baker's view: the disk only bakes full trays, how many bytes fit on one tray"
   ],
-  "examples": [
-    {
-      "work": "OpenZFS",
-      "kind": "software",
-      "year": null,
-      "how": "Its ashift property should match this size of the drives."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Linux kernel ABI: sysfs-block",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Advanced Format (Wikipedia)",
+      "title": "Advanced Format",
       "url": "https://en.wikipedia.org/wiki/Advanced_Format",
       "kind": "reference",
       "checked": "2027-01-01"

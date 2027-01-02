@@ -13,26 +13,7 @@
     "ai sound compression into tokens",
     "is there shorthand for noises and singing, which a machine can turn back into sound"
   ],
-  "examples": [
-    {
-      "work": "EnCodec",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Meta's codec, also used by the music generator MusicGen."
-    },
-    {
-      "work": "SoundStream",
-      "kind": "paper",
-      "year": 2021,
-      "how": "Google's codec for speech, music and general sound."
-    },
-    {
-      "work": "Lyra",
-      "kind": "software",
-      "year": null,
-      "how": "Google's speech codec for very low data rates."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "SoundStream: An End-to-End Neural Audio Codec",

@@ -13,26 +13,7 @@
     "outline or skeleton fixes placement",
     "on stage we tape marks on the floor for the actors, can i do that in ai images"
   ],
-  "examples": [
-    {
-      "work": "Adding Conditional Control to Text-to-Image Diffusion Models",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Introduced ControlNet, which follows edges, depth and poses."
-    },
-    {
-      "work": "T2I-Adapter",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Small add-on networks that follow sketches, poses and depth."
-    },
-    {
-      "work": "ComfyUI",
-      "kind": "software",
-      "year": null,
-      "how": "Nodes feed pose, edge or depth maps into a generator."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "huggingface.co",

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Compares it with synchronous replication in the chapter on replication."
-    },
-    {
       "work": "MySQL",
       "kind": "software",
       "year": null,
@@ -31,12 +25,6 @@
       "kind": "software",
       "year": null,
       "how": "Streaming replication to standby servers is asynchronous by default."
-    },
-    {
-      "work": "Redis",
-      "kind": "software",
-      "year": null,
-      "how": "Replicas receive writes after the client has its answer."
     }
   ],
   "sources": [
@@ -53,7 +41,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Asynchronous replication (Wikipedia)",
+      "title": "Asynchronous replication",
       "url": "https://en.wikipedia.org/wiki/Asynchronous_replication",
       "kind": "reference",
       "checked": "2027-01-01"

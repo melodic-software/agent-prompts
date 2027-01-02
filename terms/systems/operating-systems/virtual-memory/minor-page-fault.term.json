@@ -13,14 +13,7 @@
     "memory fault fixed without disk",
     "memory fault, but the book was already in the house, just not on my desk"
   ],
-  "examples": [
-    {
-      "work": "GNU Time",
-      "kind": "software",
-      "year": null,
-      "how": "Its detailed report counts these faults separately from the major ones."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "jemalloc manual page",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Page fault - Wikipedia",
+      "title": "Page fault",
       "url": "https://en.wikipedia.org/wiki/Page_fault",
       "kind": "reference",
       "checked": "2027-01-01"

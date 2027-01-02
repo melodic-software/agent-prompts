@@ -13,20 +13,7 @@
     "two raters agreement minus chance",
     "two referees call the same fouls, are they any good or just flipping coins"
   ],
-  "examples": [
-    {
-      "work": "A Coefficient of Agreement for Nominal Scales",
-      "kind": "paper",
-      "year": 1960,
-      "how": "Jacob Cohen's article that introduced the measure."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Includes a ready-made function that calculates it from two lists of labels."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods",

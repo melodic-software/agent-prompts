@@ -13,20 +13,7 @@
     "cheap slower space seldom used data",
     "winter clothes in the attic, i can get them any time but i have to climb up"
   ],
-  "examples": [
-    {
-      "work": "Azure Blob Storage",
-      "kind": "website",
-      "year": null,
-      "how": "Offers a cheaper online tier for data that is rarely read."
-    },
-    {
-      "work": "Google Cloud Storage",
-      "kind": "website",
-      "year": null,
-      "how": "Its Coldline class is meant for data read a few times yearly."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Access tiers for blob data",

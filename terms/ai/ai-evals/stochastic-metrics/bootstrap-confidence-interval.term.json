@@ -13,20 +13,7 @@
     "error range by redrawing own data",
     "as a cook i taste many spoonfuls from one pot to see how flavor varies"
   ],
-  "examples": [
-    {
-      "work": "An Introduction to the Bootstrap",
-      "kind": "book",
-      "year": 1993,
-      "how": "Textbook by Efron and Tibshirani that explains such intervals"
-    },
-    {
-      "work": "seaborn",
-      "kind": "software",
-      "year": null,
-      "how": "Draws resampled intervals as error bars around averages"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "scipy.stats.bootstrap - SciPy Manual",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Bootstrapping (statistics) - Wikipedia",
+      "title": "Bootstrapping (statistics)",
       "url": "https://en.wikipedia.org/wiki/Bootstrapping_(statistics)",
       "kind": "reference",
       "checked": "2027-01-01"

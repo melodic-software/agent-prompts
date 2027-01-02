@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The Last of Us Part II",
-      "kind": "game",
-      "year": 2020,
-      "how": "Menus and on-screen text can be read aloud."
-    },
-    {
       "work": "The Theory of Everything",
       "kind": "film",
       "year": 2014,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Speech synthesis",
       "url": "https://en.wikipedia.org/wiki/Speech_synthesis",
       "kind": "reference",
       "checked": "2027-01-01"

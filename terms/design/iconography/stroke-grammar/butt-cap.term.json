@@ -13,20 +13,7 @@
     "line end flat, no extra length",
     "plumber: cut the pipe straight, exactly at the mark, but for a drawn line"
   ],
-  "examples": [
-    {
-      "work": "Scalable Vector Graphics",
-      "kind": "standard",
-      "year": 2001,
-      "how": "The default ending for strokes on open paths."
-    },
-    {
-      "work": "Adobe Illustrator",
-      "kind": "software",
-      "year": null,
-      "how": "The stroke settings offer it beside the round and projecting caps."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "docs.rs",

@@ -13,20 +13,7 @@
     "extra dimensions without computing them",
     "a magician makes flat dots stand up in 3d without touching them, maths version"
   ],
-  "examples": [
-    {
-      "work": "A Training Algorithm for Optimal Margin Classifiers",
-      "kind": "paper",
-      "year": 1992,
-      "how": "Boser, Guyon and Vapnik apply it to maximum-margin classifiers."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Its support vector machines let users choose the similarity function."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Support Vector Machines, scikit-learn",

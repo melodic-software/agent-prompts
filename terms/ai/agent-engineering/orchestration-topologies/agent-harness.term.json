@@ -19,18 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Wraps a language model with file, search and command-line tools."
-    },
-    {
-      "work": "Codex CLI",
-      "kind": "software",
-      "year": null,
-      "how": "Runs a model that reads, edits and executes code on your computer."
-    },
-    {
-      "work": "SWE-agent",
-      "kind": "software",
-      "year": null,
-      "how": "Connects a language model to a code repository to fix issues."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Agent harness",
       "url": "https://en.wikipedia.org/wiki/Agent_harness",
       "kind": "reference",
       "checked": "2027-01-01"

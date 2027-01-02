@@ -13,20 +13,7 @@
     "go pipe capacity full send hangs",
     "a sushi counter with six spots, the cook stops when all are taken"
   ],
-  "examples": [
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Channels can be created with a fixed buffer size."
-    },
-    {
-      "work": "Tokio",
-      "kind": "software",
-      "year": null,
-      "how": "Its standard multi-producer channel takes a capacity and makes senders wait."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Channels - .NET",

@@ -13,14 +13,7 @@
     "preordered transactions, no commit vote",
     "orchestra playing from one score, so nobody has to ask whether the others are finished"
   ],
-  "examples": [
-    {
-      "work": "Calvin: Fast Distributed Transactions for Partitioned Database Systems",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Presents a layer that orders transactions before they are executed."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",

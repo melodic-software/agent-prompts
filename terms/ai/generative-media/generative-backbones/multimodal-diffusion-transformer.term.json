@@ -13,26 +13,7 @@
     "two streams, words and patches, joined",
     "two interpreters at one table, each with own notes, both listening all the time"
   ],
-  "examples": [
-    {
-      "work": "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Introduced the design with Stable Diffusion 3."
-    },
-    {
-      "work": "Qwen-Image",
-      "kind": "software",
-      "year": null,
-      "how": "Uses this design as its image-generating backbone."
-    },
-    {
-      "work": "Stable Diffusion 3",
-      "kind": "software",
-      "year": null,
-      "how": "Uses this network to turn noise into images."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Stable Diffusion 3: Research Paper",

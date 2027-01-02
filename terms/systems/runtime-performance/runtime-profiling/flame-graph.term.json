@@ -13,29 +13,10 @@
     "wide bars function time summary stacked",
     "a city skyline where the fattest building wastes the most electricity, for programs"
   ],
-  "examples": [
-    {
-      "work": "The Flame Graph",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Brendan Gregg's article explains the picture and how to read it."
-    },
-    {
-      "work": "Systems Performance",
-      "kind": "book",
-      "year": 2013,
-      "how": "Brendan Gregg's book uses it to analyze processor use."
-    },
-    {
-      "work": "Firefox Profiler",
-      "kind": "software",
-      "year": null,
-      "how": "One tab sums up a recording as merged stacks of functions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "en.wikipedia.org",
+      "title": "Flame graph",
       "url": "https://en.wikipedia.org/wiki/Flame_graph",
       "kind": "reference",
       "checked": "2027-01-01"

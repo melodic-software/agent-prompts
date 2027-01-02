@@ -13,26 +13,7 @@
     "hook on pointer store for collector",
     "whenever the librarian moves a card, she has to ring the cleaner's bell"
   ],
-  "examples": [
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Switches it on while its collector marks."
-    },
-    {
-      "work": "Java HotSpot VM",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it to track references from old to young objects."
-    },
-    {
-      "work": "V8",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it for both young collections and concurrent marking."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LLVM Language Reference Manual",

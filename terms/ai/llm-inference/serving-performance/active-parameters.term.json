@@ -13,20 +13,7 @@
     "weights used per word mixture model",
     "a firm with a thousand staff, but only thirty handle my letter, same thing in ai"
   ],
-  "examples": [
-    {
-      "work": "Kimi K2: Open Agentic Intelligence",
-      "kind": "paper",
-      "year": 2025,
-      "how": "States 32 billion activated parameters out of one trillion in total"
-    },
-    {
-      "work": "DeepSeek-V3 Technical Report",
-      "kind": "paper",
-      "year": 2024,
-      "how": "States 671 billion parameters in total, 37 billion activated per token"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "huggingface.co",

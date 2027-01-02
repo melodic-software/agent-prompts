@@ -13,26 +13,7 @@
     "list live objects by size, leak",
     "who in my code is the hoarder that never throws anything away"
   ],
-  "examples": [
-    {
-      "work": "Chrome DevTools",
-      "kind": "software",
-      "year": null,
-      "how": "The Memory panel shows what a web page keeps in memory."
-    },
-    {
-      "work": "pprof",
-      "kind": "software",
-      "year": null,
-      "how": "Shows which functions of a Go program hold memory."
-    },
-    {
-      "work": "Valgrind",
-      "kind": "software",
-      "year": null,
-      "how": "Its Massif tool records how a program's memory grows and who requested it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Gperftools Heap Profiler",

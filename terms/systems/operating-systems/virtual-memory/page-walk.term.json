@@ -13,14 +13,7 @@
     "cpu climbs down address tables",
     "processor asks town hall, then district, then street office where the memory lives"
   ],
-  "examples": [
-    {
-      "work": "Linux perf",
-      "kind": "software",
-      "year": null,
-      "how": "On many processors it can count the time spent on these lookups."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Page Tables - The Linux Kernel documentation",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Page table - Wikipedia",
+      "title": "Page walk",
       "url": "https://en.wikipedia.org/wiki/Page_walk",
       "kind": "reference",
       "checked": "2027-01-01"

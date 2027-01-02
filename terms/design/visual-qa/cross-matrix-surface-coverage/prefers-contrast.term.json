@@ -13,20 +13,7 @@
     "media query stronger or softer colors",
     "can my shoe shop notice that a customer's computer is set to bold and clear"
   ],
-  "examples": [
-    {
-      "work": "Firefox",
-      "kind": "software",
-      "year": null,
-      "how": "Lets pages respond to the user's contrast setting."
-    },
-    {
-      "work": "Safari",
-      "kind": "software",
-      "year": null,
-      "how": "Lets pages respond to the system's increased contrast setting."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Media Queries Level 5, W3C",

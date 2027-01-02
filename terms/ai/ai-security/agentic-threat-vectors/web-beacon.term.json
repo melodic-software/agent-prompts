@@ -1,0 +1,44 @@
+{
+  "term": "Web beacon",
+  "aka": ["Tracking pixel", "Web bug"],
+  "meaning": "An invisible, tiny picture in an email or page quietly tells the sender that you opened it, when, and roughly where you were.",
+  "definition": "Tiny, usually invisible web or email element whose loading reports that content was viewed.",
+  "phrases": [
+    "how does the sender know that I opened the email",
+    "invisible one-by-one image in a newsletter that reports back",
+    "block hidden images that tell advertisers which pages I visit",
+    "salesman called one minute after i opened his mail, how did he know",
+    "apple mail hides from senders whether i looked, what trick is it blocking",
+    "my mail program says it did not load remote images, what are those for",
+    "invisible image reports email opened",
+    "tiny spy dot in a letter that rings home when you look at it"
+  ],
+  "examples": [
+    {
+      "work": "Apple Mail",
+      "kind": "software",
+      "year": null,
+      "how": "Its privacy protection hides from senders whether a message was opened."
+    },
+    {
+      "work": "Meta Pixel",
+      "kind": "software",
+      "year": null,
+      "how": "Website code that reports visitors' actions to Meta for advertising."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Web beacon",
+      "url": "https://en.wikipedia.org/wiki/Web_beacon",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/cookie-policy/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

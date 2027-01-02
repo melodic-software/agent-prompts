@@ -13,14 +13,7 @@
     "one grade, adjustable, misses versus false alarms",
     "lifeguard: better ten needless jumps than one missed swimmer, mark my alarm that way"
   ],
-  "examples": [
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Includes a function for this score with a free choice of beta."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "fbeta_score",

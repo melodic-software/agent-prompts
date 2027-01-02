@@ -13,32 +13,25 @@
     "pc turned off without closing down",
     "mum pulled the plug while the computer was still thinking"
   ],
-  "examples": [
-    {
-      "work": "Linux software RAID",
-      "kind": "software",
-      "year": null,
-      "how": "Resynchronizes an array that was not stopped properly."
-    },
-    {
-      "work": "Windows",
-      "kind": "software",
-      "year": null,
-      "how": "Records in its event log that the previous shutdown was unexpected."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Linux kernel documentation: Partial Parity Log",
-      "url": "https://docs.kernel.org/driver-api/md/raid5-ppl.html",
+      "title": "md(4) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man4/md.4.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "md(4) Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man4/md.4.html",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "Unclean shutdowns",
+      "url": "https://docs.unraid.net/unraid-os/troubleshooting/common-issues/unclean-shutdowns/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "AWS cloud file system damaged or not unmounted cleanly",
+      "url": "https://helpdesk.kaseya.com/hc/en-gb/articles/4407594050577",
+      "kind": "official",
+      "checked": "2027-01-02"
     }
   ]
 }

@@ -13,20 +13,7 @@
     "empty cells, nobody measured",
     "we forgot to write down three blood pressures, can i still make the patient's graph"
   ],
-  "examples": [
-    {
-      "work": "Inference and Missing Data",
-      "kind": "paper",
-      "year": 1976,
-      "how": "Donald Rubin's classic paper on why values are absent."
-    },
-    {
-      "work": "Our World in Data",
-      "kind": "website",
-      "year": null,
-      "how": "World maps mark countries without figures differently from low values."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Monotonic Constraints - scikit-learn",

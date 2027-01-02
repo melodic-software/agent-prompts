@@ -13,20 +13,7 @@
     "number of outstanding disk requests",
     "supermarket question: how many customers may stand at the drive's checkout at one time"
   ],
-  "examples": [
-    {
-      "work": "CrystalDiskMark",
-      "kind": "software",
-      "year": null,
-      "how": "Labels its drive tests with the number of queued requests."
-    },
-    {
-      "work": "fio",
-      "kind": "software",
-      "year": null,
-      "how": "The iodepth option sets how many requests stay open."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "fio documentation",

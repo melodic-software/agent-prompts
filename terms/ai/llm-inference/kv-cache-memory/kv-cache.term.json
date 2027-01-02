@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Hugging Face Transformers",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps past keys and values while it generates text."
-    },
-    {
       "work": "llama.cpp",
       "kind": "software",
       "year": null,

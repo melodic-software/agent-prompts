@@ -13,24 +13,11 @@
     "single score for rare event detectors",
     "gold digger wants one grade for how much dirt comes along as he collects more nuggets"
   ],
-  "examples": [
-    {
-      "work": "The Relationship Between Precision-Recall and ROC Curves",
-      "kind": "paper",
-      "year": 2006,
-      "how": "Explains how both curves relate and why their areas can disagree."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Machine Learning Glossary - Google",
       "url": "https://developers.google.com/machine-learning/glossary",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Classification on imbalanced data, TensorFlow",
-      "url": "https://www.tensorflow.org/tutorials/structured_data/imbalanced_data",
       "kind": "official",
       "checked": "2027-01-01"
     },

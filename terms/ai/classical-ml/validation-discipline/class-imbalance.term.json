@@ -13,20 +13,7 @@
     "lopsided training data, too few positives",
     "looking for a needle, but my photos teach the computer nothing but hay"
   ],
-  "examples": [
-    {
-      "work": "Focal Loss for Dense Object Detection",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Tackles the imbalance between background and objects in image detection."
-    },
-    {
-      "work": "imbalanced-learn",
-      "kind": "software",
-      "year": null,
-      "how": "This library offers resampling methods for imbalanced data sets."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Classification on imbalanced data, TensorFlow",

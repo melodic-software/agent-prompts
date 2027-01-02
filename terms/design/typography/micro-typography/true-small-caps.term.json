@@ -1,0 +1,37 @@
+{
+  "term": "True small caps",
+  "aka": ["real small caps", "small caps", "small capitals"],
+  "meaning": "Capital-shaped letters about as tall as lowercase ones, specially drawn so their strokes look as thick as the surrounding text instead of thin and shrunken.",
+  "definition": "Designer-drawn capitals near x-height, matched to lowercase in weight and spacing.",
+  "phrases": [
+    "little capitals the height of lowercase that match the text's thickness",
+    "my shrunken capitals look too thin next to the other letters",
+    "the first words of a book chapter in mini capitals",
+    "nato and unesco shouldn't shout in my text, but still look equally dark",
+    "the word lord in many bibles is in little capitals",
+    "they're capitals, only as high as an x, and just as dark as everything else",
+    "specially drawn mini capitals",
+    "clothes cut for kids, not shrunken adult ones: i want little capitals like that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Registered features: 'tnum', Tabular Figures",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "figma.com",
+      "url": "https://www.figma.com/resource-library/typography-in-design/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "raw.githubusercontent.com",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/cc-by-sa/knowledge/glossary/terms/small_caps/content.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

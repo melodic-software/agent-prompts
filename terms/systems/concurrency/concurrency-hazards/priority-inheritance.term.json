@@ -13,30 +13,17 @@
     "temporary boost for lock holder",
     "the junior gets the director's fast lane pass until he hands over the file she needs"
   ],
-  "examples": [
-    {
-      "work": "Mars Pathfinder landing",
-      "kind": "event",
-      "year": 1997,
-      "how": "Engineers stopped the lander's repeated resets by switching this method on."
-    },
-    {
-      "work": "Priority Inheritance Protocols: An Approach to Real-Time Synchronization",
-      "kind": "paper",
-      "year": 1990,
-      "how": "Analyzes the method and its limits."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Priority inheritance - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Priority_inheritance",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "futex(2), Linux manual page",
       "url": "https://man7.org/linux/man-pages/man2/futex.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Priority inheritance",
+      "url": "https://en.wikipedia.org/wiki/Priority_inheritance",
       "kind": "reference",
       "checked": "2027-01-01"
     }

@@ -13,24 +13,17 @@
     "one number for whole pipeline",
     "call the whole school class off the playground, not each child, but with programs"
   ],
-  "examples": [
-    {
-      "work": "Bash",
-      "kind": "software",
-      "year": null,
-      "how": "Puts the commands of each pipeline into a group for job control."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Process group (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Process_group",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "credentials(7), Linux manual page",
       "url": "https://man7.org/linux/man-pages/man7/credentials.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Process group",
+      "url": "https://en.wikipedia.org/wiki/Process_group",
       "kind": "reference",
       "checked": "2027-01-01"
     }

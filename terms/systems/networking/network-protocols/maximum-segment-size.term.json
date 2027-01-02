@@ -13,14 +13,7 @@
     "largest tcp payload announced in syn",
     "tell the cook beforehand how big a bite you can chew, plate not included"
   ],
-  "examples": [
-    {
-      "work": "RFC 9293",
-      "kind": "standard",
-      "year": 2022,
-      "how": "The current TCP specification defines this option."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 5681: TCP Congestion Control",
@@ -29,14 +22,14 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Maximum segment size",
-      "url": "https://en.wikipedia.org/wiki/Maximum_segment_size",
-      "kind": "reference",
+      "title": "tcp(7): Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/tcp.7.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "tcp(7): Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man7/tcp.7.html",
+      "title": "Maximum segment size",
+      "url": "https://en.wikipedia.org/wiki/Maximum_segment_size",
       "kind": "reference",
       "checked": "2027-01-01"
     }

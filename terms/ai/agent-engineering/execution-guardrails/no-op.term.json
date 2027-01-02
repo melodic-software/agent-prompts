@@ -25,12 +25,6 @@
       "kind": "software",
       "year": null,
       "how": "The pass statement does nothing where a statement is required."
-    },
-    {
-      "work": "x86 processors",
-      "kind": "device",
-      "year": null,
-      "how": "The NOP instruction advances to the next instruction without other effect."
     }
   ],
   "sources": [
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "NOP (code)",
+      "title": "NOOP (code)",
       "url": "https://en.wikipedia.org/wiki/NOOP_(code)",
       "kind": "reference",
       "checked": "2027-01-01"

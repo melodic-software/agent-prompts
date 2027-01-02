@@ -13,20 +13,7 @@
     "hop between buttons using arrows",
     "i'm a pianist, can my fingers stay on the keys while i get around a page"
   ],
-  "examples": [
-    {
-      "work": "Microsoft Excel",
-      "kind": "software",
-      "year": null,
-      "how": "Arrow keys move the selection from cell to cell."
-    },
-    {
-      "work": "Windows",
-      "kind": "software",
-      "year": null,
-      "how": "Tab and arrow keys move through dialogs and menus."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Developing a Keyboard Interface (W3C ARIA Authoring Practices Guide)",

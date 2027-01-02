@@ -13,20 +13,7 @@
     "understands question, ignores exact wording",
     "like a bookseller who knows the book when i say 'the sad one with the whale'"
   ],
-  "examples": [
-    {
-      "work": "Google Search",
-      "kind": "website",
-      "year": null,
-      "how": "Often finds pages that answer a question in different words."
-    },
-    {
-      "work": "Semantic Scholar",
-      "kind": "website",
-      "year": null,
-      "how": "Searches research papers with the help of language understanding."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Retrieve and re-rank, Sentence Transformers documentation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Semantic search - Wikipedia",
+      "title": "Semantic search",
       "url": "https://en.wikipedia.org/wiki/Semantic_search",
       "kind": "reference",
       "checked": "2027-01-01"

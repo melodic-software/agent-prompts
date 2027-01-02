@@ -13,14 +13,7 @@
     "exchange whole copies, combine, same result",
     "two birdwatchers swap full notebooks, keep the higher number per bird, and always agree"
   ],
-  "examples": [
-    {
-      "work": "Conflict-free Replicated Data Types",
-      "kind": "paper",
-      "year": 2011,
-      "how": "Defines this style and why its copies converge."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Delta State Replicated Data Types",

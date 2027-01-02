@@ -13,17 +13,10 @@
     "unfair lock, one thread always loses",
     "polite man at the bakery lets everybody go ahead and never gets any bread"
   ],
-  "examples": [
-    {
-      "work": "Java Concurrency in Practice",
-      "kind": "book",
-      "year": 2006,
-      "how": "Discusses it among the hazards that keep threads from making progress."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "en.wikipedia.org",
+      "title": "Resource starvation",
       "url": "https://en.wikipedia.org/wiki/Resource_starvation",
       "kind": "reference",
       "checked": "2027-01-01"

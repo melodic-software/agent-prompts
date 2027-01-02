@@ -13,26 +13,7 @@
     "teacher student network compression",
     "old professor coaches a quick young assistant who then takes the calls for him"
   ],
-  "examples": [
-    {
-      "work": "DeepSeek-R1",
-      "kind": "paper",
-      "year": 2025,
-      "how": "Smaller models are trained on reasoning examples written by the large one."
-    },
-    {
-      "work": "DistilBERT",
-      "kind": "paper",
-      "year": 2019,
-      "how": "A smaller language model learns from the larger BERT."
-    },
-    {
-      "work": "Distilling the Knowledge in a Neural Network",
-      "kind": "paper",
-      "year": 2015,
-      "how": "The paper that made the name widely known."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Open-vocabulary Object Detection via Vision and Language Knowledge Distillation",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Knowledge distillation - Wikipedia",
+      "title": "Knowledge distillation",
       "url": "https://en.wikipedia.org/wiki/Knowledge_distillation",
       "kind": "reference",
       "checked": "2027-01-01"

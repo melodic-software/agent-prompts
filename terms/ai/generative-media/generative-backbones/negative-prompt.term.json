@@ -13,26 +13,7 @@
     "list of things ai should avoid",
     "pizza without onions, please, but for a drawing: where do i say that"
   ],
-  "examples": [
-    {
-      "work": "ComfyUI",
-      "kind": "software",
-      "year": null,
-      "how": "Sampler nodes take a positive and a negative input."
-    },
-    {
-      "work": "Midjourney",
-      "kind": "software",
-      "year": null,
-      "how": "The \"--no\" parameter names things to leave out."
-    },
-    {
-      "work": "Stable Diffusion web UI",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a separate text box for it below the main prompt."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Understanding the Impact of Negative Prompts: When and How Do They Take Effect?",

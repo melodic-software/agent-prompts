@@ -13,20 +13,7 @@
     "angle of what i can see",
     "how much a horse sees to the sides with and without blinkers"
   ],
-  "examples": [
-    {
-      "work": "Overwatch",
-      "kind": "game",
-      "year": 2016,
-      "how": "Looking through a sniper scope narrows the visible angle."
-    },
-    {
-      "work": "Vertigo",
-      "kind": "film",
-      "year": 1958,
-      "how": "The stairwell shot changes the lens angle while the camera travels."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",

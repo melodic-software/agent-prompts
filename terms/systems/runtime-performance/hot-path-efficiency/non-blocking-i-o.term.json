@@ -1,0 +1,38 @@
+{
+  "term": "Non-blocking I/O",
+  "aka": [],
+  "meaning": "A program asks for data from the network or disk; if none is there yet, it is told so at once and does other work instead of standing still.",
+  "definition": "Input/output mode in which calls return immediately, even when not ready, instead of blocking the thread.",
+  "phrases": [
+    "server freezes while it waits for one slow connection",
+    "handle thousands of network connections with a single thread",
+    "read from a socket but return immediately if nothing has arrived",
+    "my chat program hangs in recv until the other person types something",
+    "i get ewouldblock from linux when reading a socket, what does that mode mean",
+    "i ask the socket for data, it says nothing yet, i carry on drawing the screen",
+    "read returns right away empty",
+    "peeking into the mailbox and walking on instead of standing there until the postman comes"
+  ],
+  "examples": [
+    {
+      "work": "Node.js",
+      "kind": "software",
+      "year": null,
+      "how": "Serves many connections on one main thread without waiting for each."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Non-blocking I/O",
+      "url": "https://en.wikipedia.org/wiki/Non-blocking_I/O",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "builder.aws.com",
+      "url": "https://builder.aws.com/content/3EuRcgkTP1MI0c7zM8W6HL3WIqA/avoiding-insurmountable-queue-backlogs",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

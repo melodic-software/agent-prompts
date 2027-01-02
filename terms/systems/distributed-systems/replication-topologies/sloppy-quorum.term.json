@@ -13,26 +13,7 @@
     "substitute servers count toward the vote",
     "jury members are missing, so we grab people from the hallway to reach the number"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains it with a discussion of writing to unusual nodes during outages."
-    },
-    {
-      "work": "Dynamo: Amazon's Highly Available Key-value Store",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Introduces it to keep writes possible during failures."
-    },
-    {
-      "work": "Riak KV",
-      "kind": "software",
-      "year": null,
-      "how": "Lets fallback nodes answer when primary nodes are unavailable."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Riak KV documentation: Glossary",

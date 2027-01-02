@@ -13,20 +13,7 @@
     "how lifelike are generated photo sets",
     "like comparing two crowds by their overall looks, not person by person"
   ],
-  "examples": [
-    {
-      "work": "Denoising Diffusion Probabilistic Models",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Reports it to compare image quality with other models."
-    },
-    {
-      "work": "GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Introduced the score."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium",

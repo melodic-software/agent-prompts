@@ -13,14 +13,7 @@
     "hover press overlay opacity button",
     "tinted foil on a window, thin when i point at it, thicker when i push"
   ],
-  "examples": [
-    {
-      "work": "Material Design 3",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Uses overlays to show hover, focus, press and drag."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Ripple, Material Web",
@@ -29,10 +22,16 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Ripple - Material Web",
-      "url": "https://github.com/material-components/material-web/blob/main/docs/components/ripple.md",
-      "kind": "community",
-      "checked": "2027-01-01"
+      "title": "Interaction states",
+      "url": "https://playbook.ebay.com/foundations/interaction-states",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "jkguidaven.github.io",
+      "url": "https://jkguidaven.github.io/tessera-ui/design-language/color",
+      "kind": "official",
+      "checked": "2027-01-02"
     }
   ]
 }

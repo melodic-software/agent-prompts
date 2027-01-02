@@ -13,20 +13,7 @@
     "default optimizer transformers weight decay",
     "that man's name with a w behind it that makes the network learn"
   ],
-  "examples": [
-    {
-      "work": "Decoupled Weight Decay Regularization",
-      "kind": "paper",
-      "year": 2017,
-      "how": "The paper that introduced this variant of Adam."
-    },
-    {
-      "work": "PyTorch",
-      "kind": "software",
-      "year": null,
-      "how": "Includes it as a built-in optimizer class."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Stochastic gradient descent - Wikipedia",
+      "title": "AdamW",
       "url": "https://en.wikipedia.org/wiki/AdamW",
       "kind": "reference",
       "checked": "2027-01-01"

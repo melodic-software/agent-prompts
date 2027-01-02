@@ -13,26 +13,7 @@
     "all threads frozen during cleanup",
     "shop closes for ten minutes to mop the floor, then everyone goes on shopping"
   ],
-  "examples": [
-    {
-      "work": "Minecraft: Java Edition",
-      "kind": "game",
-      "year": 2009,
-      "how": "Cleanup of Java memory can cause short, recurring stutters."
-    },
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Its collector mostly runs alongside the program, with brief full stops."
-    },
-    {
-      "work": "Java HotSpot VM",
-      "kind": "software",
-      "year": null,
-      "how": "Its garbage collection log reports how long each pause lasted."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "A Guide to the Go Garbage Collector",

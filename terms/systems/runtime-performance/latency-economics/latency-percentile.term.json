@@ -13,26 +13,7 @@
     "95 of 100 answered faster than",
     "growth chart says my kid is taller than 90 of 100, but for web pages"
   ],
-  "examples": [
-    {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains response times with the median, p95, p99 and p999."
-    },
-    {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Recommends percentiles over averages for service targets."
-    },
-    {
-      "work": "The Tail at Scale",
-      "kind": "paper",
-      "year": 2013,
-      "how": "Uses high percentiles to show how rare slow answers hurt large services."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",

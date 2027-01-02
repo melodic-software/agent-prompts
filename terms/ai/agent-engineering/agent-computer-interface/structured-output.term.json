@@ -13,20 +13,7 @@
     "ai reply json set fields",
     "bookkeeper here, the robot should fill in my columns and not tell me a story"
   ],
-  "examples": [
-    {
-      "work": "OpenAI API",
-      "kind": "software",
-      "year": null,
-      "how": "Lets developers supply a JSON schema that the answer must follow."
-    },
-    {
-      "work": "Pydantic AI",
-      "kind": "software",
-      "year": null,
-      "how": "Checks model answers against Python types."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Structured outputs (Claude documentation)",

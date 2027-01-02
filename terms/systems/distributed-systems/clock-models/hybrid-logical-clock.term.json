@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Logical Physical Clocks and Consistent Snapshots in Globally Distributed Databases",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Introduces the technique."
-    },
-    {
-      "work": "CockroachDB",
-      "kind": "software",
-      "year": null,
-      "how": "Uses these clocks to put transactions in order."
-    },
-    {
       "work": "YugabyteDB",
       "kind": "software",
       "year": null,

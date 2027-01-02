@@ -13,26 +13,7 @@
     "random pair compare load choose lower",
     "supermarket: glance at two tills only and take the shorter, works almost as well"
   ],
-  "examples": [
-    {
-      "work": "The Power of Two Choices in Randomized Load Balancing",
-      "kind": "paper",
-      "year": 2001,
-      "how": "Michael Mitzenmacher analyzes why a second random choice helps so much."
-    },
-    {
-      "work": "Envoy",
-      "kind": "software",
-      "year": null,
-      "how": "Its least-request balancer compares randomly chosen hosts."
-    },
-    {
-      "work": "NGINX",
-      "kind": "software",
-      "year": null,
-      "how": "Offers random selection of two servers as a balancing method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Finagle: Clients, load balancing",

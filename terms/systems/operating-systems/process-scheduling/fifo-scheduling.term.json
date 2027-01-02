@@ -13,29 +13,16 @@
     "arrival order, no time slices, processor",
     "like at my butcher's, whoever came first is served until finished, can a processor do that"
   ],
-  "examples": [
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a real-time policy for tasks with fixed priority."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "NO_HZ: Reducing Scheduling-Clock Ticks (Linux kernel documentation)",
-      "url": "https://docs.kernel.org/timers/no_hz.html",
+      "title": "sched(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/sched.7.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "sched(7), Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man7/sched.7.html",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Scheduling (computing) (Wikipedia)",
+      "title": "Scheduling (computing)",
       "url": "https://en.wikipedia.org/wiki/Scheduling_(computing)",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,55 @@
+{
+  "term": "Client (networking)",
+  "aka": ["client"],
+  "meaning": "The side that asks: the app or machine on your desk that sends requests to a distant computer and shows what comes back.",
+  "definition": "Program or device that requests services or data from a server.",
+  "phrases": [
+    "what do you call the app that asks the distant computer for data",
+    "the user's side of an online service, not the central machine",
+    "is my browser the one asking or the one answering",
+    "i need a name for the part of my system that does the asking",
+    "like the discord app on your phone talking to discord's computers",
+    "i tap refresh and my phone sends a request then draws the answer",
+    "requesting side of a service",
+    "is it the customer in the restaurant, for computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MQTT Version 3.1.1",
+      "url": "https://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pattern: API Gateway / Backends for Frontends",
+      "url": "https://microservices.io/patterns/apigateway.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE - Product SRE, improving reliability of services",
+      "url": "https://sre.google/resources/practices-and-processes/product-focused-reliability-for-sre/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fairness in multi-tenant systems | AWS Builder Center",
+      "url": "https://builder.aws.com/content/3Eupj3d2bo4fEvlzYbICMZNhQ3B/fairness-in-multi-tenant-systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

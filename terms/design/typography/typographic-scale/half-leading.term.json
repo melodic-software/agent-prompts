@@ -13,14 +13,7 @@
     "css line height surplus above below",
     "butter on both sides of the slice: why does every line get some up and down"
   ],
-  "examples": [
-    {
-      "work": "Cascading Style Sheets, level 1",
-      "kind": "standard",
-      "year": 1996,
-      "how": "Describes how extra line space is divided above and below."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Inline Layout Module Level 3",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Leading - Wikipedia",
+      "title": "Leading",
       "url": "https://en.wikipedia.org/wiki/Leading",
       "kind": "reference",
       "checked": "2027-01-01"

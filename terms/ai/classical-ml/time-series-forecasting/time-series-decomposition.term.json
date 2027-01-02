@@ -13,20 +13,7 @@
     "pull climb and waves apart",
     "sound man splits a song into bass, beat and hiss, can i do so with sales figures"
   ],
-  "examples": [
-    {
-      "work": "STL: A Seasonal-Trend Decomposition Procedure Based on Loess",
-      "kind": "paper",
-      "year": 1990,
-      "how": "Introduces a widely used method and applies it to carbon dioxide data."
-    },
-    {
-      "work": "statsmodels",
-      "kind": "software",
-      "year": null,
-      "how": "Plots a series with its trend, seasonal and residual parts below each other."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Time series decomposition, Forecasting: Principles and Practice",

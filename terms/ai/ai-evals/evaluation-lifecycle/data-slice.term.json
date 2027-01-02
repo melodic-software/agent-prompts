@@ -13,20 +13,7 @@
     "score for one subgroup only",
     "a baker tastes each corner of the tray, same idea for my test cases"
   ],
-  "examples": [
-    {
-      "work": "Gender Shades",
-      "kind": "paper",
-      "year": 2018,
-      "how": "Compares commercial gender classifiers across groups of skin type and gender."
-    },
-    {
-      "work": "TensorFlow Model Analysis",
-      "kind": "software",
-      "year": null,
-      "how": "Computes evaluation metrics separately for chosen parts of the data."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Slice Finder: Automated Data Slicing for Model Validation",

@@ -13,20 +13,7 @@
     "cut text every 500 characters",
     "bread slicing machine, every slice the same, never mind the raisins"
   ],
-  "examples": [
-    {
-      "work": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Splits Wikipedia articles into separate pieces of 100 words."
-    },
-    {
-      "work": "Amazon Bedrock Knowledge Bases",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as one of the ways to split documents."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "How content chunking works for knowledge bases (Amazon Bedrock)",

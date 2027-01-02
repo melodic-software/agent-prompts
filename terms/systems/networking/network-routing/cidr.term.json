@@ -13,20 +13,7 @@
     "ip address slash number range",
     "saying the whole street instead of listing every house number, for computers"
   ],
-  "examples": [
-    {
-      "work": "Classless Inter-domain Routing (RFC 4632)",
-      "kind": "standard",
-      "year": 2006,
-      "how": "Describes the address plan and its notation."
-    },
-    {
-      "work": "Amazon VPC",
-      "kind": "software",
-      "year": null,
-      "how": "Asks for an address range in this notation for each network."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 4632: Classless Inter-domain Routing (CIDR)",

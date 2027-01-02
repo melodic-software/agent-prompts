@@ -1,0 +1,31 @@
+{
+  "term": "Double descent",
+  "aka": [],
+  "meaning": "Making the model bigger first helps, then hurts, and then surprisingly helps again on examples it has not seen.",
+  "definition": "Phenomenon in which test error falls, rises, then falls again as model capacity grows.",
+  "phrases": [
+    "error went up with a bigger model, then down again",
+    "curve with a hump in the middle as the network grows",
+    "why do huge networks not simply memorize and fail",
+    "my test score got worse and then better as i kept widening the model",
+    "the surprising graph that upset the textbook story of the u-shaped overfitting curve",
+    "the error line dips, shoots up near perfect training fit, then sinks again",
+    "test error falls rises falls, model size",
+    "bigger was worse and then bigger was better, which makes no sense to me"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2605.09189.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

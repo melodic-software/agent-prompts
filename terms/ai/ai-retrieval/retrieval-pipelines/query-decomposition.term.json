@@ -13,14 +13,7 @@
     "one complicated question, many little lookups",
     "nobody swallows a roast whole, so carve up my question too"
   ],
-  "examples": [
-    {
-      "work": "LlamaIndex",
-      "kind": "software",
-      "year": null,
-      "how": "Its sub-question query engine splits complex questions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Advanced RAG: Query Decomposition and Reasoning (Haystack)",

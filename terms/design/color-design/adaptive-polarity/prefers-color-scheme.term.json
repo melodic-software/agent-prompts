@@ -13,20 +13,7 @@
     "css follow system dark setting",
     "does the web page know that my laptop is set to the night look"
   ],
-  "examples": [
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Its appearance setting can follow the system's light or dark choice."
-    },
-    {
-      "work": "MDN Web Docs",
-      "kind": "website",
-      "year": null,
-      "how": "Its theme setting offers to follow the operating system."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Media Queries Level 5, W3C",

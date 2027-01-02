@@ -13,14 +13,7 @@
     "share of alarms that are true",
     "mushroom picker, of all those i called edible how many truly were"
   ],
-  "examples": [
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Its classification report lists it for every class."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Classification: Accuracy, recall, precision, and related metrics",

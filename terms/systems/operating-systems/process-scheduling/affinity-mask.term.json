@@ -13,25 +13,12 @@
     "core selection as hexadecimal bit number",
     "row of light switches, one per cook, saying who may work on this dish, for processors"
   ],
-  "examples": [
-    {
-      "work": "Microsoft Windows",
-      "kind": "software",
-      "year": null,
-      "how": "Its start command and programming interface accept a mask of allowed processors"
-    },
-    {
-      "work": "util-linux",
-      "kind": "software",
-      "year": null,
-      "how": "Its taskset command shows and sets the mask of a process"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "sched_setaffinity(2)",
       "url": "https://man7.org/linux/man-pages/man2/sched_setaffinity.2.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {

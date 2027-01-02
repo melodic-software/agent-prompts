@@ -19,12 +19,6 @@
       "kind": "paper",
       "year": 2017,
       "how": "The learning rate rises first, then falls as training continues."
-    },
-    {
-      "work": "PyTorch",
-      "kind": "software",
-      "year": null,
-      "how": "Ready-made schedulers change the learning rate during training."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Learning rate - Wikipedia",
+      "title": "Learning rate",
       "url": "https://en.wikipedia.org/wiki/Learning_rate",
       "kind": "reference",
       "checked": "2027-01-01"

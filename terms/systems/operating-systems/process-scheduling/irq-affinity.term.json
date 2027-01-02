@@ -13,20 +13,7 @@
     "choose core that serves network card",
     "doorbell of the network card should ring in the caretaker's room, not the surgeon's"
   ],
-  "examples": [
-    {
-      "work": "irqbalance",
-      "kind": "software",
-      "year": null,
-      "how": "A Linux service that distributes interrupts over the cores."
-    },
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "Each interrupt has an editable smp_affinity file."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "SMP IRQ affinity (Linux kernel documentation)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Interrupt (Wikipedia)",
+      "title": "Interrupt",
       "url": "https://en.wikipedia.org/wiki/Interrupt",
       "kind": "reference",
       "checked": "2027-01-01"

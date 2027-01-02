@@ -13,14 +13,7 @@
     "color strength compared to gray",
     "is the color mild or spicy, i don't mean how light it is"
   ],
-  "examples": [
-    {
-      "work": "A Color Notation",
-      "kind": "book",
-      "year": 1905,
-      "how": "Albert Munsell describes colors by hue, value and chroma."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 5",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Colorfulness",
+      "title": "Chroma (color)",
       "url": "https://en.wikipedia.org/wiki/Chroma_(color)",
       "kind": "reference",
       "checked": "2027-01-01"

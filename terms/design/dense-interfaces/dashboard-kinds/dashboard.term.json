@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Dashboard Design Patterns (Bach et al.)",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Collects recurring patterns from many real examples."
-    },
-    {
-      "work": "Information Dashboard Design",
-      "kind": "book",
-      "year": 2006,
-      "how": "Teaches how to design displays for at-a-glance monitoring."
-    },
-    {
       "work": "Grafana",
       "kind": "software",
       "year": null,
@@ -35,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "en.wikipedia.org",
+      "title": "Dashboard",
       "url": "https://en.wikipedia.org/wiki/Dashboard",
       "kind": "reference",
       "checked": "2027-01-01"

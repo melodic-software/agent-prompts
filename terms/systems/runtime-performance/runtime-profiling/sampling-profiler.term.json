@@ -13,20 +13,7 @@
     "periodic stack snapshots, low overhead",
     "boss looks into the workshop every minute and notes who does what, but for code"
   ],
-  "examples": [
-    {
-      "work": "perf",
-      "kind": "software",
-      "year": null,
-      "how": "The Linux tool records call stacks at a chosen frequency."
-    },
-    {
-      "work": "py-spy",
-      "kind": "software",
-      "year": null,
-      "how": "Looks into a running Python program without changing its code."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Accurately Profiling Direct3D API Calls",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Profiling (computer programming)",
+      "title": "Statistical profiler",
       "url": "https://en.wikipedia.org/wiki/Statistical_profiler",
       "kind": "reference",
       "checked": "2027-01-01"

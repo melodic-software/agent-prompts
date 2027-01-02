@@ -13,20 +13,7 @@
     "bridge between sum and average",
     "adapter plug between socket and shaver, but between a sum and a percentage"
   ],
-  "examples": [
-    {
-      "work": "Generalized Linear Models",
-      "kind": "book",
-      "year": 1983,
-      "how": "McCullagh and Nelder treat it as a core part of the model."
-    },
-    {
-      "work": "statsmodels",
-      "kind": "software",
-      "year": null,
-      "how": "Users choose the function together with the outcome distribution."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Linear Models",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Generalized linear model, Link function",
+      "title": "Generalized linear model",
       "url": "https://en.wikipedia.org/wiki/Generalized_linear_model#Link_function",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,17 +13,10 @@
     "forgot to remove event handler memory",
     "i quit the gym but never told them, so they still keep my file and send letters"
   ],
-  "examples": [
-    {
-      "work": "Game Programming Patterns",
-      "kind": "book",
-      "year": 2014,
-      "how": "The Observer chapter warns of it with a game's status screen."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Lapsed listener problem (Wikipedia)",
+      "title": "Lapsed listener problem",
       "url": "https://en.wikipedia.org/wiki/Lapsed_listener_problem",
       "kind": "reference",
       "checked": "2027-01-01"

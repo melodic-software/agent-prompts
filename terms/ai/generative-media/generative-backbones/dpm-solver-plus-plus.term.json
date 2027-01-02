@@ -13,20 +13,7 @@
     "quick step method using earlier steps",
     "like a hiker who remembers his last steps and so dares bigger ones"
   ],
-  "examples": [
-    {
-      "work": "DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Introduced the solver for strongly guided generation."
-    },
-    {
-      "work": "Stable Diffusion web UI",
-      "kind": "software",
-      "year": null,
-      "how": "Several entries in its sampling menu are based on it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DPMSolverMultistepScheduler",

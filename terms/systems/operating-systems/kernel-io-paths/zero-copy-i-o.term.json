@@ -13,30 +13,17 @@
     "disk to network without app buffer",
     "crates go straight from the truck to the train, not through my living room"
   ],
-  "examples": [
-    {
-      "work": "Apache Kafka",
-      "kind": "software",
-      "year": null,
-      "how": "Sends stored messages to consumers with little copying."
-    },
-    {
-      "work": "NGINX",
-      "kind": "software",
-      "year": null,
-      "how": "Can send static files directly from the kernel."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Zero-copy (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Zero-copy",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "io_uring_register(2), Linux manual page",
       "url": "https://man7.org/linux/man-pages/man2/io_uring_register.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zero-copy",
+      "url": "https://en.wikipedia.org/wiki/Zero-copy",
       "kind": "reference",
       "checked": "2027-01-01"
     },

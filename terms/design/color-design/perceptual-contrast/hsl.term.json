@@ -13,14 +13,7 @@
     "color wheel, strength, lightness sliders",
     "like rgb but for humans, h something l, for my homepage"
   ],
-  "examples": [
-    {
-      "work": "CSS Color Module Level 3",
-      "kind": "standard",
-      "year": 2011,
-      "how": "Lets web pages write colors with the hsl() notation."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "HSL and HSV",
+      "title": "HSL",
       "url": "https://en.wikipedia.org/wiki/HSL",
       "kind": "reference",
       "checked": "2027-01-01"

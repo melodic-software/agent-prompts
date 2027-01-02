@@ -19,12 +19,6 @@
       "kind": "standard",
       "year": 1988,
       "how": "Requires that renaming over an existing file leaves no gap for others"
-    },
-    {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "Writes a lock file, then renames it over the old index or reference"
     }
   ],
   "sources": [

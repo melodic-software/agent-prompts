@@ -13,26 +13,7 @@
     "fuse weights of two models",
     "cross two chatbots like dog breeds and get one puppy with both talents"
   ],
-  "examples": [
-    {
-      "work": "Evolutionary Optimization of Model Merging Recipes",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Searches automatically for good ways to combine existing models."
-    },
-    {
-      "work": "Model soups",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Averages several tuned models into one more accurate model."
-    },
-    {
-      "work": "mergekit",
-      "kind": "software",
-      "year": null,
-      "how": "An open-source tool made for this purpose."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Merge Large Language Models with mergekit - Hugging Face",

@@ -13,20 +13,7 @@
     "guess hidden personal detail using model",
     "nosy neighbor gets my salary out of the bank's computer by knowing my age and job"
   ],
-  "examples": [
-    {
-      "work": "Privacy Risk in Machine Learning: Analyzing the Connection to Overfitting",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Analyzes how overfitting relates to the leakage of personal details."
-    },
-    {
-      "work": "Adversarial Robustness Toolbox",
-      "kind": "software",
-      "year": null,
-      "how": "Includes such attacks for testing the privacy of trained models."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Privacy Risk in Machine Learning: Analyzing the Connection to Overfitting",

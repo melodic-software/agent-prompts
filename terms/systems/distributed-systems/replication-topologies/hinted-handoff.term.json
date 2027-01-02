@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Dynamo: Amazon's Highly Available Key-value Store",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Uses it to accept writes while a node is unreachable."
-    },
-    {
       "work": "Apache Cassandra",
       "kind": "software",
       "year": null,

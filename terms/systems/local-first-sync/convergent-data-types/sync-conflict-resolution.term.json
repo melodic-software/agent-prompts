@@ -13,20 +13,7 @@
     "two devices disagree, pick final version",
     "mom wrote dinner at six, dad wrote seven on his calendar, who is right"
   ],
-  "examples": [
-    {
-      "work": "CouchDB",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps conflicting revisions so that the app can settle them."
-    },
-    {
-      "work": "Dropbox",
-      "kind": "software",
-      "year": null,
-      "how": "Saves a conflicted copy when two people change the same file."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Replication and conflict model",

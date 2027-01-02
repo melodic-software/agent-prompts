@@ -13,20 +13,7 @@
     "fake sender number internet packets",
     "like writing the neighbour's return address on an envelope, only with computers"
   ],
-  "examples": [
-    {
-      "work": "GitHub denial-of-service attack",
-      "kind": "event",
-      "year": 2018,
-      "how": "Forged requests made many memcached servers send their replies to GitHub."
-    },
-    {
-      "work": "Kevin Mitnick's attack on Tsutomu Shimomura",
-      "kind": "event",
-      "year": 1994,
-      "how": "The intruder posed as a trusted computer by forging its address."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Guide to Integrating Forensic Techniques into Incident Response (NIST SP 800-86)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "IP address spoofing (Wikipedia)",
+      "title": "IP address spoofing",
       "url": "https://en.wikipedia.org/wiki/IP_address_spoofing",
       "kind": "reference",
       "checked": "2027-01-01"

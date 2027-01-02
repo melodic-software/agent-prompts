@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "RFC 9001",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Uses its handshake to secure QUIC."
-    },
-    {
       "work": "RFC 8446",
       "kind": "standard",
       "year": 2018,

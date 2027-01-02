@@ -13,26 +13,7 @@
     "4-bit frozen base trainable adapters",
     "pack the thick book very small and write only on sticky notes"
   ],
-  "examples": [
-    {
-      "work": "QLoRA: Efficient Finetuning of Quantized LLMs",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Introduces the method and the Guanaco models tuned with it."
-    },
-    {
-      "work": "bitsandbytes",
-      "kind": "software",
-      "year": null,
-      "how": "Library that supplies the 4-bit layers commonly used for it."
-    },
-    {
-      "work": "Unsloth",
-      "kind": "software",
-      "year": null,
-      "how": "Fine-tuning tool that supports this method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LoRA developer guide (Hugging Face PEFT)",

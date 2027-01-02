@@ -13,20 +13,7 @@
     "force curve to only go up",
     "cook here, longer in the oven can never mean less done, tell the computer that"
   ],
-  "examples": [
-    {
-      "work": "LightGBM",
-      "kind": "software",
-      "year": null,
-      "how": "Lets users set a rising or falling direction per feature."
-    },
-    {
-      "work": "XGBoost",
-      "kind": "software",
-      "year": null,
-      "how": "Lets users set a rising or falling direction per feature."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Monotonic Constraints - XGBoost",

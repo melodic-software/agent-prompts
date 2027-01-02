@@ -13,26 +13,7 @@
     "adjust space between two letters",
     "the w and the a won't cuddle, there's a hole between them"
   ],
-  "examples": [
-    {
-      "work": "xkcd: Kerning",
-      "kind": "comic",
-      "year": 2012,
-      "how": "Jokes that people who learn to spot bad spacing suffer forever."
-    },
-    {
-      "work": "Adobe Illustrator",
-      "kind": "software",
-      "year": null,
-      "how": "Lets designers adjust the gap between two letters."
-    },
-    {
-      "work": "Kern Type",
-      "kind": "website",
-      "year": null,
-      "how": "A game: drag letters until the spacing looks right."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Registered features: 'liga', Standard Ligatures",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Kerning - Wikipedia",
+      "title": "Kerning",
       "url": "https://en.wikipedia.org/wiki/Kerning",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,26 +13,7 @@
     "photo evidence lab examination",
     "my son wants to be a detective for pictures, what do you study for that"
   ],
-  "examples": [
-    {
-      "work": "Fake Photos",
-      "kind": "book",
-      "year": 2019,
-      "how": "Hany Farid explains to general readers how doctored photos are exposed."
-    },
-    {
-      "work": "Photo Forensics",
-      "kind": "book",
-      "year": 2016,
-      "how": "Hany Farid's textbook on techniques for authenticating digital photographs."
-    },
-    {
-      "work": "Amped Authenticate",
-      "kind": "software",
-      "year": null,
-      "how": "Investigators use it to examine the origin and authenticity of photos."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Image forgery detection: a survey, Hany Farid",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Digital image forensics, Wikipedia",
+      "title": "Digital image forensics",
       "url": "https://en.wikipedia.org/wiki/Digital_image_forensics",
       "kind": "reference",
       "checked": "2027-01-01"

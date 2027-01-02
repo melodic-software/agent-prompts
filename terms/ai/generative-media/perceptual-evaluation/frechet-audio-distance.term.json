@@ -13,20 +13,7 @@
     "realism number for generated sound sets",
     "like a taster comparing two whole wine cellars, but for noises"
   ],
-  "examples": [
-    {
-      "work": "MusicLM: Generating Music From Text",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Uses it to compare music generators."
-    },
-    {
-      "work": "Fréchet Audio Distance: A Metric for Evaluating Music Enhancement Algorithms",
-      "kind": "paper",
-      "year": 2018,
-      "how": "Introduced the score."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Fréchet Audio Distance: A Metric for Evaluating Music Enhancement Algorithms",

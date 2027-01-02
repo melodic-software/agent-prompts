@@ -13,20 +13,7 @@
     "split ratings table into two small ones",
     "everyone has a secret taste recipe, match it with the film's recipe"
   ],
-  "examples": [
-    {
-      "work": "Matrix Factorization Techniques for Recommender Systems",
-      "kind": "paper",
-      "year": 2009,
-      "how": "Explains the method with lessons from the Netflix Prize."
-    },
-    {
-      "work": "Netflix Prize",
-      "kind": "event",
-      "year": 2006,
-      "how": "Leading teams used it to predict film ratings."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Collaborative Filtering, Spark documentation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Matrix factorization (recommender systems) - Wikipedia",
+      "title": "Matrix factorization (recommender systems)",
       "url": "https://en.wikipedia.org/wiki/Matrix_factorization_(recommender_systems)",
       "kind": "reference",
       "checked": "2027-01-01"

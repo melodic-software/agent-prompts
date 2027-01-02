@@ -13,26 +13,7 @@
     "zigzag curve over time",
     "nurse's sheet at the end of the bed with the fever going up and down"
   ],
-  "examples": [
-    {
-      "work": "RollerCoaster Tycoon",
-      "kind": "game",
-      "year": 1999,
-      "how": "Windows plot park rating and guest numbers over time."
-    },
-    {
-      "work": "The Commercial and Political Atlas",
-      "kind": "book",
-      "year": 1786,
-      "how": "William Playfair plots trade between countries over the years."
-    },
-    {
-      "work": "Google Trends",
-      "kind": "website",
-      "year": null,
-      "how": "Plots how interest in a search changes over time."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Line chart",

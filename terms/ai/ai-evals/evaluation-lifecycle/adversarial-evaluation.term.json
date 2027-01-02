@@ -13,20 +13,7 @@
     "hostile trick inputs robustness test",
     "boxing coach: don't pat the thing, hit it where it hurts and see if it stays up"
   ],
-  "examples": [
-    {
-      "work": "Adversarial NLI: A New Benchmark for Natural Language Understanding",
-      "kind": "paper",
-      "year": 2019,
-      "how": "People wrote examples specifically to fool the current best model."
-    },
-    {
-      "work": "Adversarial Examples for Evaluating Reading Comprehension Systems",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Distracting sentences added to passages mislead question-answering systems."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Adversarial Testing for Generative AI",

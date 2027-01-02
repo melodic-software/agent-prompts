@@ -19,23 +19,17 @@
       "kind": "software",
       "year": null,
       "how": "Can use the call to make its write-ahead log durable."
-    },
-    {
-      "work": "SQLite",
-      "kind": "software",
-      "year": null,
-      "how": "Can be built to use it instead of the fuller call."
     }
   ],
   "sources": [
     {
       "title": "fdatasync(2), Linux manual page",
       "url": "https://man7.org/linux/man-pages/man2/fdatasync.2.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "fsync",
+      "title": "Fsync",
       "url": "https://en.wikipedia.org/wiki/Fsync",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "helper sketch input, not shown later",
     "like pencil lines under a watercolor that you rub out at the end"
   ],
-  "examples": [
-    {
-      "work": "ControlNet",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Steers image generation with edges, poses, depth and other maps."
-    },
-    {
-      "work": "ComfyUI",
-      "kind": "software",
-      "year": null,
-      "how": "Feeds pose, depth or edge pictures into image generation."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ControlNet, Diffusers documentation",

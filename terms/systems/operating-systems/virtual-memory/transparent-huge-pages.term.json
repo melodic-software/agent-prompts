@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Offers it as a system-wide memory setting."
-    },
-    {
-      "work": "Redis",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation warns that the setting can cause delays."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Page (computer memory) (Wikipedia)",
+      "title": "Page (computer memory)",
       "url": "https://en.wikipedia.org/wiki/Page_(computer_memory)",
       "kind": "reference",
       "checked": "2027-01-01"

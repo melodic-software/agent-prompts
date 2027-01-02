@@ -13,20 +13,7 @@
     "model inventory versions lineage",
     "is there a land register where i can look up a firm's ai models"
   ],
-  "examples": [
-    {
-      "work": "Amazon SageMaker",
-      "kind": "software",
-      "year": null,
-      "how": "Offers one that groups and approves model versions."
-    },
-    {
-      "work": "MLflow",
-      "kind": "software",
-      "year": null,
-      "how": "Includes one with versions, aliases and tags."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ML Model Registry - MLflow",

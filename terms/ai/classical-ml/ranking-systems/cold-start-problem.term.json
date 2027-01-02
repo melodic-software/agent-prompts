@@ -13,14 +13,7 @@
     "no history yet, bad recommendations",
     "a new waiter doesn't know the regulars yet, how does a website handle that"
   ],
-  "examples": [
-    {
-      "work": "Methods and Metrics for Cold-Start Recommendations",
-      "kind": "paper",
-      "year": 2002,
-      "how": "Studies recommending items that nobody has rated yet."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Collaborative Filtering, Spark documentation",

@@ -19,18 +19,6 @@
       "kind": "paper",
       "year": 2001,
       "how": "Combines random choice of variables at each split with bagging."
-    },
-    {
-      "work": "The Random Subspace Method for Constructing Decision Forests",
-      "kind": "paper",
-      "year": 1998,
-      "how": "Trains each tree on randomly chosen variables."
-    },
-    {
-      "work": "XGBoost",
-      "kind": "software",
-      "year": null,
-      "how": "Has settings for the share of columns that trees may use."
     }
   ],
   "sources": [

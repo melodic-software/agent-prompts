@@ -1,0 +1,31 @@
+{
+  "term": "Device pixel ratio",
+  "aka": ["DPR", "device scale factor"],
+  "meaning": "A number that says how many tiny physical screen dots fill one unit of layout width, and so why a picture looks blurry on a sharp phone.",
+  "definition": "Ratio of physical device pixels to CSS pixels along one axis.",
+  "phrases": [
+    "my drawing looks blurry on a phone but fine on my monitor",
+    "which image size do I need for a Retina screen",
+    "screenshot is twice as wide as the page's layout width",
+    "logo looks fuzzy on new phones though it's exactly as wide as the layout says",
+    "iphone 4 came out and every picture on the web suddenly looked soft",
+    "the browser says my phone is 390 wide but the box said 1170",
+    "real dots per layout dot phone",
+    "print shop here, is there something like dpi that tells me 2x or 3x images"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "> Documentation index: https://web.dev/articles/llms.txt",
+      "url": "https://web.dev/articles/codelab-density-descriptors.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Window: devicePixelRatio property",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/devicePixelRatio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

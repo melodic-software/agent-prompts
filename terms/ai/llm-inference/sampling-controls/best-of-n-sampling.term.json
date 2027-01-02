@@ -13,20 +13,7 @@
     "many answers, score, keep winner",
     "as a photographer i shoot thirty frames and deliver one, can a chatbot work like that"
   ],
-  "examples": [
-    {
-      "work": "BOND: Aligning LLMs with Best-of-N Distillation",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Trains a model to imitate the results of this method"
-    },
-    {
-      "work": "WebGPT: Browser-assisted question-answering with human feedback",
-      "kind": "paper",
-      "year": 2021,
-      "how": "Picks among sampled answers with a reward model"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "BOND: Aligning LLMs with Best-of-N Distillation",

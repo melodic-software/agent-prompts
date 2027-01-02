@@ -13,20 +13,7 @@
     "boss ai with several helper ais",
     "robot foreman hands out work on the building site as it comes up"
   ],
-  "examples": [
-    {
-      "work": "Claude Code",
-      "kind": "software",
-      "year": null,
-      "how": "The main agent can delegate parts of a task to subagents."
-    },
-    {
-      "work": "Claude Research",
-      "kind": "software",
-      "year": null,
-      "how": "A lead agent sends subagents to search and combines their findings."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Building effective agents (Anthropic)",

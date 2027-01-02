@@ -13,20 +13,7 @@
     "matching input and target dataset",
     "flash cards for a computer, question on the front, solution on the back"
   ],
-  "examples": [
-    {
-      "work": "Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Explains image translation for cases where matching examples do not exist."
-    },
-    {
-      "work": "Image-to-Image Translation with Conditional Adversarial Networks",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Learns from matched images, such as label maps and photos."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks",

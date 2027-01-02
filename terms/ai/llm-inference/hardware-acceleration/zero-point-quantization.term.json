@@ -13,20 +13,7 @@
     "lopsided range integer scale offset",
     "slide the strip on the thermometer until every mark is used, even if nought sits off center"
   ],
-  "examples": [
-    {
-      "work": "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Compares it with a scheme that has no offset."
-    },
-    {
-      "work": "ONNX Runtime",
-      "kind": "software",
-      "year": null,
-      "how": "Stores a scale and an offset with compressed values."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Quantization, Hugging Face Optimum",

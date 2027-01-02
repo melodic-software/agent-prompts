@@ -13,20 +13,7 @@
     "cutoff as fraction of best word",
     "only runners with at least a tenth of the winner's points may enter the raffle"
   ],
-  "examples": [
-    {
-      "work": "Turning Up the Heat: Min-p Sampling for Creative and Coherent LLM Outputs",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Describes the method and compares it with top-p."
-    },
-    {
-      "work": "llama.cpp",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it among the sampling settings."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Generation, Hugging Face Transformers",

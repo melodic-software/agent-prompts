@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Google Cloud TPU",
-      "kind": "device",
-      "year": null,
-      "how": "Google's AI chips use this number format for matrix math."
-    },
-    {
-      "work": "NVIDIA A100",
-      "kind": "device",
-      "year": null,
-      "how": "Data center graphics processor that supports the format in hardware."
-    },
-    {
       "work": "PyTorch",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "bfloat16 floating-point format - Wikipedia",
+      "title": "Bfloat16",
       "url": "https://en.wikipedia.org/wiki/Bfloat16",
       "kind": "reference",
       "checked": "2027-01-01"

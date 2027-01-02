@@ -13,20 +13,7 @@
     "append only sections, hard disk, flash",
     "like tapes on a shelf: record to the end or erase the whole one, for big drives"
   ],
-  "examples": [
-    {
-      "work": "Btrfs",
-      "kind": "software",
-      "year": null,
-      "how": "Has a zoned mode for devices that need sequential writes."
-    },
-    {
-      "work": "Linux kernel",
-      "kind": "software",
-      "year": null,
-      "how": "Its block layer supports zoned hard disks and solid-state drives."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ZoneFS, Linux kernel documentation",

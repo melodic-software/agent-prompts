@@ -23,20 +23,14 @@
   ],
   "sources": [
     {
-      "title": "Overview of the Linux Virtual File System (Linux kernel documentation)",
-      "url": "https://docs.kernel.org/filesystems/vfs.html",
+      "title": "clone(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/clone.2.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "File descriptor, Wikipedia",
+      "title": "File descriptor",
       "url": "https://en.wikipedia.org/wiki/File_descriptor",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "clone(2), Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man2/clone.2.html",
       "kind": "reference",
       "checked": "2027-01-01"
     }

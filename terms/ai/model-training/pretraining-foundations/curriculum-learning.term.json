@@ -13,20 +13,7 @@
     "training examples ordered by difficulty",
     "piano teacher gives scales before chopin, should a computer pupil get that too"
   ],
-  "examples": [
-    {
-      "work": "Solving Rubik's Cube with a Robot Hand",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Simulated training grows harder automatically as the robot hand improves."
-    },
-    {
-      "work": "Curriculum Learning",
-      "kind": "paper",
-      "year": 2009,
-      "how": "Paper by Yoshua Bengio and colleagues that made the idea popular."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Self-Improvement Can Self-Regress: The Rise-and-Collapse Failure Mode of LLM Self-Training",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Curriculum learning - Wikipedia",
+      "title": "Curriculum learning",
       "url": "https://en.wikipedia.org/wiki/Curriculum_learning",
       "kind": "reference",
       "checked": "2027-01-01"

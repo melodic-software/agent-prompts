@@ -13,26 +13,7 @@
     "automatic page photos after code change",
     "my dentist compares this year's x-ray with last year's, same for our website"
   ],
-  "examples": [
-    {
-      "work": "BackstopJS",
-      "kind": "software",
-      "year": null,
-      "how": "Compares screenshots of web pages with approved references."
-    },
-    {
-      "work": "Chromatic",
-      "kind": "software",
-      "year": null,
-      "how": "Compares images of interface components after each code change."
-    },
-    {
-      "work": "Playwright",
-      "kind": "software",
-      "year": null,
-      "how": "Tests can compare a page with a saved screenshot."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "vitest.dev",

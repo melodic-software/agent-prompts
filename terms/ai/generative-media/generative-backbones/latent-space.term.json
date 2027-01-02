@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Unsupervised",
-      "kind": "artwork",
-      "year": 2022,
-      "how": "Refik Anadol's installation drifts through a model trained on a museum's collection."
-    },
-    {
       "work": "StyleGAN",
       "kind": "paper",
       "year": 2018,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Latent space, Wikipedia",
+      "title": "Latent space",
       "url": "https://en.wikipedia.org/wiki/Latent_space",
       "kind": "reference",
       "checked": "2027-01-01"

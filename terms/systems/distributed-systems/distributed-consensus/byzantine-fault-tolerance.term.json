@@ -1,0 +1,44 @@
+{
+  "term": "Byzantine fault tolerance",
+  "aka": ["BFT"],
+  "meaning": "A group of machines keeps giving the right result although some members lie, are hacked or send contradictory messages, as long as those are a small enough share.",
+  "definition": "Fault tolerance that keeps a distributed system correct despite a bounded number of Byzantine faults.",
+  "phrases": [
+    "keep the system correct even if some servers are hacked and lie",
+    "how blockchains agree when some participants cheat",
+    "how many honest machines are needed to outvote lying ones",
+    "our partners' servers vote together and i cannot trust every partner",
+    "ethereum stays safe as long as fewer than a third of the stakers cheat",
+    "one of the four gives wrong answers on purpose and the result is still right",
+    "survive lying or hacked nodes",
+    "like a jury that still gets it right although two members were bribed"
+  ],
+  "examples": [
+    {
+      "work": "Practical Byzantine Fault Tolerance",
+      "kind": "paper",
+      "year": 1999,
+      "how": "Shows that it can be fast enough for real services."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Byzantine fault",
+      "url": "https://en.wikipedia.org/wiki/Byzantine_fault",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "brooker.co.za",
+      "url": "https://brooker.co.za/blog/2014/09/21/liskov-pub.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sre.google",
+      "url": "https://sre.google/sre-book/managing-critical-state/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "linked chain of unused blocks",
     "cloakroom where every empty hook has a note saying where the next empty hook is"
   ],
-  "examples": [
-    {
-      "work": "The C Programming Language",
-      "kind": "book",
-      "year": 1978,
-      "how": "Builds a storage allocator around a chain of unused blocks."
-    },
-    {
-      "work": "CPython",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps lists of released objects, such as floats, for quick reuse."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physical Page Allocation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Free list (Wikipedia)",
+      "title": "Free list",
       "url": "https://en.wikipedia.org/wiki/Free_list",
       "kind": "reference",
       "checked": "2027-01-01"

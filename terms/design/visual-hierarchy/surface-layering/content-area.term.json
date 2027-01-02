@@ -13,20 +13,7 @@
     "main part of screen without menus",
     "newspaper man asking: what's the printed part inside the margins on a website"
   ],
-  "examples": [
-    {
-      "work": "Google Docs",
-      "kind": "software",
-      "year": null,
-      "how": "The document page sits below the menus and the toolbar."
-    },
-    {
-      "work": "Wikipedia",
-      "kind": "website",
-      "year": null,
-      "how": "The article fills the middle, with menus and tools around it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "UI shell header, Carbon Design System",

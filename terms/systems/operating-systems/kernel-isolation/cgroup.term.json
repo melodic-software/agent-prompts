@@ -35,14 +35,14 @@
   ],
   "sources": [
     {
-      "title": "cgroups",
-      "url": "https://en.wikipedia.org/wiki/Cgroups",
-      "kind": "reference",
+      "title": "cgroups(7)",
+      "url": "https://man7.org/linux/man-pages/man7/cgroups.7.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "cgroups(7)",
-      "url": "https://man7.org/linux/man-pages/man7/cgroups.7.html",
+      "title": "Cgroups",
+      "url": "https://en.wikipedia.org/wiki/Cgroups",
       "kind": "reference",
       "checked": "2027-01-01"
     }

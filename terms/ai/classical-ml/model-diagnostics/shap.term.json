@@ -13,20 +13,7 @@
     "fair credit per input, one case",
     "football coach asks how much each player added to this one win"
   ],
-  "examples": [
-    {
-      "work": "A Unified Approach to Interpreting Model Predictions",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Introduces the method and links it to earlier explanation methods."
-    },
-    {
-      "work": "SHAP",
-      "kind": "software",
-      "year": null,
-      "how": "Python library that draws how each feature pushed a prediction up or down."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "SHAP documentation",

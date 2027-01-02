@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "On the Effectiveness of Address-Space Randomization",
-      "kind": "paper",
-      "year": 2004,
-      "how": "Shows that too little randomness can be defeated by repeated guessing."
-    },
-    {
       "work": "Android",
       "kind": "software",
       "year": null,
@@ -47,7 +41,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Address space layout randomization, Wikipedia",
+      "title": "Address space layout randomization",
       "url": "https://en.wikipedia.org/wiki/Address_space_layout_randomization",
       "kind": "reference",
       "checked": "2027-01-01"

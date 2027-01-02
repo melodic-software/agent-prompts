@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Adobe Illustrator",
-      "kind": "software",
-      "year": null,
-      "how": "The Pathfinder panel combines overlapping shapes in these ways."
-    },
-    {
-      "work": "Figma",
-      "kind": "software",
-      "year": null,
-      "how": "Toolbar commands unite, subtract, intersect or exclude selected shapes."
-    },
-    {
       "work": "Inkscape",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Boolean operations on polygons, Wikipedia",
+      "title": "Boolean operations on polygons",
       "url": "https://en.wikipedia.org/wiki/Boolean_operations_on_polygons",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,31 @@
+{
+  "term": "Representation learning",
+  "aka": ["feature learning"],
+  "meaning": "Letting the computer find out by itself which traits of raw pictures, sounds or text matter, instead of a person listing them.",
+  "definition": "Machine learning that discovers useful features from raw data automatically.",
+  "phrases": [
+    "model finds out by itself what matters in raw photos",
+    "stop hand-picking the traits that my model looks at",
+    "turn raw sound into useful numbers without expert rules",
+    "i am tired of designing measurements by hand for every new kind of picture",
+    "like word2vec putting king and queen close together without being told",
+    "first layers end up detecting edges although nobody asked them to",
+    "automatic features learned from raw data",
+    "the computer makes up its own checklist of what to look for"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary · Hugging Face",
+      "url": "https://huggingface.co/docs/transformers/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

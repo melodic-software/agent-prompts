@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "AddressSanitizer: A Fast Address Sanity Checker",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Describes the compact notes that the error detector keeps for memory."
-    },
-    {
-      "work": "Linux kernel",
-      "kind": "software",
-      "year": null,
-      "how": "KASAN uses it to find memory errors in the kernel."
-    },
-    {
       "work": "Valgrind",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Shadow memory (Wikipedia)",
+      "title": "Shadow memory",
       "url": "https://en.wikipedia.org/wiki/Shadow_memory",
       "kind": "reference",
       "checked": "2027-01-01"

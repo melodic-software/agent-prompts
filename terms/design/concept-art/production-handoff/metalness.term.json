@@ -13,26 +13,7 @@
     "iron or not iron slider",
     "make my robot real clanky stuff instead of toy stuff, which knob"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Its main material has a slider for it."
-    },
-    {
-      "work": "three.js",
-      "kind": "software",
-      "year": null,
-      "how": "Its standard material has a number for it."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Its standard material has an input for it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unity HDRP: StackLit master stack",

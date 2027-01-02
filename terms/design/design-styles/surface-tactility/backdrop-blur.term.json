@@ -13,20 +13,7 @@
     "css smear content under transparent panel",
     "like breathing on the glass in front of a picture, only under the menu"
   ],
-  "examples": [
-    {
-      "work": "iOS",
-      "kind": "software",
-      "year": null,
-      "how": "Control Center softens the screen that lies behind it."
-    },
-    {
-      "work": "Windows 11",
-      "kind": "software",
-      "year": null,
-      "how": "Its acrylic surfaces soften what lies behind menus and flyouts."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Tailwind CSS: backdrop-filter: blur()",

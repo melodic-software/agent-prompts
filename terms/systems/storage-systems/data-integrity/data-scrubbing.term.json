@@ -21,12 +21,6 @@
       "how": "A scrub reads all data and repairs bad copies from good ones."
     },
     {
-      "work": "Ceph",
-      "kind": "software",
-      "year": null,
-      "how": "Storage daemons regularly compare the copies of their objects."
-    },
-    {
       "work": "ZFS",
       "kind": "software",
       "year": null,
@@ -35,14 +29,14 @@
   ],
   "sources": [
     {
-      "title": "Data scrubbing",
-      "url": "https://en.wikipedia.org/wiki/Data_scrubbing",
-      "kind": "reference",
+      "title": "md(4) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man4/md.4.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "md(4) Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man4/md.4.html",
+      "title": "Data scrubbing",
+      "url": "https://en.wikipedia.org/wiki/Data_scrubbing",
       "kind": "reference",
       "checked": "2027-01-01"
     }

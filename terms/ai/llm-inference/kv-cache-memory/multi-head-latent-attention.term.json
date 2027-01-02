@@ -13,20 +13,7 @@
     "squeezed key value storage inside model",
     "vacuum-packed winter clothes that you fluff up again when you need them, inside deepseek"
   ],
-  "examples": [
-    {
-      "work": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Introduces this form of attention."
-    },
-    {
-      "work": "DeepSeek-V3 Technical Report",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Uses it as the attention of a large open model."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Game Boy Advance",
-      "kind": "device",
-      "year": null,
-      "how": "Has channels that copy graphics and sound data without the processor."
-    },
-    {
       "work": "Sound Blaster",
       "kind": "device",
       "year": null,
@@ -29,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Direct memory access, Wikipedia",
+      "title": "Direct memory access",
       "url": "https://en.wikipedia.org/wiki/Direct_memory_access",
       "kind": "reference",
       "checked": "2027-01-01"

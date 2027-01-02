@@ -13,20 +13,7 @@
     "bend raw scores into chances",
     "is it called plate scaling, the thing that turns classifier points into odds"
   ],
-  "examples": [
-    {
-      "work": "Predicting Good Probabilities with Supervised Learning",
-      "kind": "paper",
-      "year": 2005,
-      "how": "Compares it with isotonic regression across many kinds of classifier."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Offered as the sigmoid method for correcting a classifier's probabilities."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Support Vector Machines, scikit-learn",

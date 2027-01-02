@@ -13,20 +13,7 @@
     "fewest active users gets next",
     "hairdresser: next customer goes to the chair with nobody waiting behind it, for servers"
   ],
-  "examples": [
-    {
-      "work": "HAProxy",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it under the name leastconn."
-    },
-    {
-      "work": "NGINX",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as one of its balancing methods."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HTTP Load Balancing, NGINX documentation",

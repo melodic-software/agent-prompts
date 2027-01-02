@@ -13,20 +13,7 @@
     "ai thinking text before reply",
     "can i read what the robot mumbles in its head"
   ],
-  "examples": [
-    {
-      "work": "s1: Simple test-time scaling",
-      "kind": "paper",
-      "year": 2025,
-      "how": "Fine-tunes a model on 1,000 questions with written-out solution paths."
-    },
-    {
-      "work": "DeepSeek",
-      "kind": "software",
-      "year": null,
-      "how": "Its chat can show the model's thinking before the answer."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "s1: Simple test-time scaling",

@@ -19,12 +19,6 @@
       "kind": "event",
       "year": 2003,
       "how": "A timing bug silenced the alarm system in a power company's control room."
-    },
-    {
-      "work": "Therac-25 accidents",
-      "kind": "event",
-      "year": 1985,
-      "how": "Fast operator input exposed timing bugs in a radiation therapy machine."
     }
   ],
   "sources": [
@@ -35,14 +29,14 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Race condition (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Race_condition",
-      "kind": "reference",
+      "title": "open(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/open.2.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "open(2), Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man2/open.2.html",
+      "title": "Race condition",
+      "url": "https://en.wikipedia.org/wiki/Race_condition",
       "kind": "reference",
       "checked": "2027-01-01"
     }

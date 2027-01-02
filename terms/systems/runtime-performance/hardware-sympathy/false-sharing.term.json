@@ -13,20 +13,7 @@
     "neighboring variables slow down threads",
     "two kids draw in different corners of one sheet and still tug it back and forth"
   ],
-  "examples": [
-    {
-      "work": "Linux perf",
-      "kind": "software",
-      "year": null,
-      "how": "Its c2c tool finds cache lines that several cores fight over."
-    },
-    {
-      "work": "LMAX Disruptor",
-      "kind": "software",
-      "year": null,
-      "how": "This Java library pads its counters so that they do not share cache lines."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "False Sharing, Linux kernel documentation",

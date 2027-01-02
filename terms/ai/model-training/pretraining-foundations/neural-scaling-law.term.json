@@ -12,20 +12,7 @@
     "more compute more data predictable improvement",
     "you can tell a dog's size from the puppy's paws, same with ai brains?"
   ],
-  "examples": [
-    {
-      "work": "Training Compute-Optimal Large Language Models",
-      "kind": "paper",
-      "year": 2022,
-      "how": "The Chinchilla paper balances model size against the amount of text."
-    },
-    {
-      "work": "Scaling Laws for Neural Language Models",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Shows regular curves for language models over a wide range of sizes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Scaling Laws for Neural Language Models",
@@ -34,7 +21,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Neural scaling law - Wikipedia",
+      "title": "Neural scaling law",
       "url": "https://en.wikipedia.org/wiki/Neural_scaling_law",
       "kind": "reference",
       "checked": "2027-01-01"

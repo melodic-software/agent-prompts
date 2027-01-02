@@ -21,12 +21,6 @@
       "how": "The image format can store transparency for every pixel."
     },
     {
-      "work": "Compositing Digital Images",
-      "kind": "paper",
-      "year": 1984,
-      "how": "Porter and Duff describe combining pictures with a stored coverage value."
-    },
-    {
       "work": "Photoshop",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Alpha compositing (Wikipedia)",
+      "title": "Alpha compositing",
       "url": "https://en.wikipedia.org/wiki/Alpha_compositing",
       "kind": "reference",
       "checked": "2027-01-01"

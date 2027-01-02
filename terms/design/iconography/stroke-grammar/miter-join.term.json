@@ -13,20 +13,7 @@
     "pointed corners on thick lines",
     "my mountain needs a pointy top, not a round one, and the line is thick"
   ],
-  "examples": [
-    {
-      "work": "SVG 1.0",
-      "kind": "standard",
-      "year": 2001,
-      "how": "Defines miter as one of the corner styles for strokes."
-    },
-    {
-      "work": "Adobe Illustrator",
-      "kind": "software",
-      "year": null,
-      "how": "The stroke settings offer it as a corner style."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "W3C: SVG 2, Painting",

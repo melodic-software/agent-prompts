@@ -1,0 +1,25 @@
+{
+  "term": "Text clipping",
+  "aka": ["clipped text"],
+  "meaning": "Letters or words are sliced off at the edge of their box, so part of the writing is missing.",
+  "definition": "Layout defect in which text overflows its container and the excess is hidden, often mid-glyph.",
+  "phrases": [
+    "the bottoms of the letters g and y are cut off in my button",
+    "stop my heading from being chopped at the edge of its box",
+    "the last line disappears when I make the font bigger on my phone",
+    "german translation is longer and half the last word vanished from the button",
+    "old windows programs on a sharp new screen, where labels were chopped in half",
+    "i only see the upper half of the words, the rest is gone",
+    "writing chopped off by its frame",
+    "our sign painter ran out of board, my app does that with names"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Get started with Dynamic Type",
+      "url": "https://developer.apple.com/videos/play/wwdc2024/10074/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

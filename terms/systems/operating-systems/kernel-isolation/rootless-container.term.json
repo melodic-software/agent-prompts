@@ -1,0 +1,38 @@
+{
+  "term": "Rootless container",
+  "aka": [],
+  "meaning": "Running boxed-up programs as an ordinary user without administrator rights, so that even someone who breaks out of the box has no power over the machine.",
+  "definition": "Container whose runtime and processes run as an unprivileged host user.",
+  "phrases": [
+    "Run packaged programs on a shared server where I have no administrator password",
+    "If someone escapes the box, they must not own the whole computer",
+    "Starting boxed programs at university, where nobody gets admin rights",
+    "the docker daemon has full power over our machine and the it department won't allow that",
+    "podman works without sudo, how does it do that",
+    "i run podman as me, inside i am root, but on the host i am just me",
+    "docker without sudo, user namespaces",
+    "pretend king inside the play castle, ordinary kid as soon as he steps outside"
+  ],
+  "examples": [
+    {
+      "work": "Podman",
+      "kind": "software",
+      "year": null,
+      "how": "Lets normal users run containers without a central root service."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rootless Containers",
+      "url": "https://rootlesscontaine.rs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "kubernetes.io",
+      "url": "https://kubernetes.io/docs/reference/glossary/?all=true",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "In Search of an Understandable Consensus Algorithm",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Servers vote after random waiting times."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Redundant controllers choose one active instance."
-    },
-    {
       "work": "MongoDB",
       "kind": "software",
       "year": null,

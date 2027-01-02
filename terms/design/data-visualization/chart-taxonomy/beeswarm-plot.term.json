@@ -1,0 +1,31 @@
+{
+  "term": "Beeswarm plot",
+  "aka": ["swarm plot", "beeswarm"],
+  "meaning": "Every single value is a dot, and dots with nearly the same value are pushed sideways so none overlap, which makes a bulging cloud where many values lie.",
+  "definition": "Categorical scatter plot that shifts points sideways so none overlap, revealing the distribution's shape.",
+  "phrases": [
+    "dots pushed aside so they do not cover each other, like insects",
+    "show every person's result as a point without overlap",
+    "chart where each player is a dot and crowded values bulge out",
+    "only 14 patients, i'd rather show each one than a box, without them piling up",
+    "shap pictures in machine learning with red and blue dots bulging in each row",
+    "lots of little balls along a line, and where it gets full they spread out",
+    "jittered points, side by side, unhidden",
+    "people at a bus stop stepping aside so everybody can be seen, but with dots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "seaborn.swarmplot",
+      "url": "https://seaborn.pydata.org/generated/seaborn.swarmplot.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "datavizproject.com",
+      "url": "https://datavizproject.com/data-type/beeswarm-blot/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

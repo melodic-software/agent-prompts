@@ -1,0 +1,55 @@
+{
+  "term": "Decision boundary",
+  "aka": ["decision surface"],
+  "meaning": "The invisible line on a chart of examples where the computer changes its answer from one group to the other.",
+  "definition": "Surface in feature space where a classifier switches its predicted class.",
+  "phrases": [
+    "line that separates red dots from blue dots on the chart",
+    "where exactly does the model flip from yes to no",
+    "wiggly border around single points in my two-group plot",
+    "i need to see where my model's answer changes from approve to reject",
+    "the tensorflow playground picture where orange and blue regions meet",
+    "the plot is shaded in two colors with an edge between them",
+    "where predicted class switches",
+    "the fence between the cats side and dogs side of the chart"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ciir.cs.umass.edu",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "1.4. Support Vector Machines — scikit-learn 1.10.0 documentation",
+      "url": "https://scikit-learn.org/stable/modules/svm.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2410.14602",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3.6 Environment and Distribution Shift – Dive into Deep Learning",
+      "url": "https://d2l.ai/chapter_linear-classification/environment-and-distribution-shift.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "par.nsf.gov",
+      "url": "https://par.nsf.gov/servlets/purl/10496637",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

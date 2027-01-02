@@ -13,20 +13,7 @@
     "uneven penalty for over and under",
     "forecast error named after that arcade table with the flippers, or something"
   ],
-  "examples": [
-    {
-      "work": "M5 forecasting competition",
-      "kind": "event",
-      "year": 2020,
-      "how": "Its uncertainty track ranked sales forecasts with a scaled form of it."
-    },
-    {
-      "work": "scikit-learn",
-      "kind": "software",
-      "year": null,
-      "how": "Includes it as a metric and as a training objective for percentiles."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Metrics and scoring",

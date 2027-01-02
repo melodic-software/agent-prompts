@@ -13,20 +13,7 @@
     "words in, solid model out",
     "i'm a potter, can i describe a vase and get a shape for the printer"
   ],
-  "examples": [
-    {
-      "work": "DreamFusion: Text-to-3D using 2D Diffusion",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Uses an image generator to shape 3D objects from a sentence."
-    },
-    {
-      "work": "Meshy",
-      "kind": "software",
-      "year": null,
-      "how": "Builds textured 3D models from a written description."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DreamFusion: Text-to-3D using 2D Diffusion",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "3D computer graphics",
       "url": "https://en.wikipedia.org/wiki/3D_computer_graphics",
       "kind": "reference",
       "checked": "2027-01-01"

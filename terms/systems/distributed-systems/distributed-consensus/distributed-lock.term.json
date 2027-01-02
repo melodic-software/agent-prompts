@@ -13,26 +13,7 @@
     "one server at a time access",
     "one key for the toilet at the gas station, but for computers"
   ],
-  "examples": [
-    {
-      "work": "The Chubby Lock Service for Loosely-Coupled Distributed Systems",
-      "kind": "paper",
-      "year": 2006,
-      "how": "Describes Google's lock service for its data centers."
-    },
-    {
-      "work": "Redis",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation describes a lock pattern called Redlock."
-    },
-    {
-      "work": "ZooKeeper",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation gives a recipe for locks shared by many machines."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Distributed Locks with Redis",

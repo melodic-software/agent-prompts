@@ -13,20 +13,7 @@
     "limited look-back fixed recent words",
     "driver whose mirror shows the last kilometer but not the start of the trip"
   ],
-  "examples": [
-    {
-      "work": "Mistral 7B",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Uses it to handle longer texts at lower cost."
-    },
-    {
-      "work": "Longformer: The Long-Document Transformer",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Combines it with global attention for long documents."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FlexAttention: The Flexibility of PyTorch with the Performance of FlashAttention",

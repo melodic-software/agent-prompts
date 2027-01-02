@@ -13,32 +13,19 @@
     "forbid moving data out of ram",
     "can i nail a box of data to the desk so it never goes to the cellar"
   ],
-  "examples": [
-    {
-      "work": "Elasticsearch",
-      "kind": "software",
-      "year": null,
-      "how": "Has a setting that locks its memory to avoid swapping."
-    },
-    {
-      "work": "GnuPG",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps secret keys in locked memory where the system allows it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "The /proc Filesystem - The Linux Kernel documentation",
-      "url": "https://docs.kernel.org/filesystems/proc.html",
+      "title": "mlock(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/mlock.2.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "mlock(2), Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man2/mlock.2.html",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "chap7rt 64092",
+      "url": "https://docs.oracle.com/cd/E26502_01/html/E35299/chap7rt-64092.html",
+      "kind": "official",
+      "checked": "2027-01-02"
     }
   ]
 }

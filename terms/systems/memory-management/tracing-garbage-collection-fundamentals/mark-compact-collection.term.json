@@ -13,20 +13,7 @@
     "tag live objects then slide together",
     "throw out the junk first, then push all remaining books to the left of the shelf"
   ],
-  "examples": [
-    {
-      "work": "The Garbage Collection Handbook",
-      "kind": "book",
-      "year": 2011,
-      "how": "Devotes a chapter to this family of algorithms."
-    },
-    {
-      "work": "OpenJDK HotSpot",
-      "kind": "software",
-      "year": null,
-      "how": "Its serial collector marks and compacts the old generation."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Memory Management Reference: glossary",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Mark-compact algorithm",
+      "title": "Mark–compact algorithm",
       "url": "https://en.wikipedia.org/wiki/Mark%E2%80%93compact_algorithm",
       "kind": "reference",
       "checked": "2027-01-01"

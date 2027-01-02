@@ -13,20 +13,7 @@
     "glossy or chalky, one number",
     "from freshly waxed to faded, same car paint, what do i dial"
   ],
-  "examples": [
-    {
-      "work": "Physically-Based Shading at Disney",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Lists it among the few simple controls of a material"
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "A slider in its main material changes it from mirror to matte"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Godot Docs: Standard Material 3D",

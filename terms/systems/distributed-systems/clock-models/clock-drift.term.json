@@ -13,20 +13,7 @@
     "computer time slowly gets wrong",
     "grandfather's pocket watch loses a minute a day, do servers do that too"
   ],
-  "examples": [
-    {
-      "work": "Spanner: Google's Globally-Distributed Database",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Counts assumed drift between synchronizations in its time uncertainty."
-    },
-    {
-      "work": "Network Time Protocol Version 4",
-      "kind": "standard",
-      "year": 2010,
-      "how": "Estimates and corrects the frequency error of the local clock."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Distributed Locks with Redis",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Clock drift (Wikipedia)",
+      "title": "Clock drift",
       "url": "https://en.wikipedia.org/wiki/Clock_drift",
       "kind": "reference",
       "checked": "2027-01-01"

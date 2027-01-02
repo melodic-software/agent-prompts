@@ -19,20 +19,7 @@
     "properties sidebar for selected item",
     "the place where you look inside a thing and turn its knobs, next to the drawing"
   ],
-  "examples": [
-    {
-      "work": "Figma",
-      "kind": "software",
-      "year": null,
-      "how": "The right side shows the properties of the selected layer."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "The Inspector window lists the components and values of the selected object."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Inspector window - Unity Manual",

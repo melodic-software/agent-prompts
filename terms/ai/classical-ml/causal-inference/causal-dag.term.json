@@ -19,12 +19,6 @@
       "kind": "book",
       "year": 2018,
       "how": "Judea Pearl explains cause and effect with arrow diagrams throughout."
-    },
-    {
-      "work": "DoWhy",
-      "kind": "software",
-      "year": null,
-      "how": "Users state their causal assumptions as a graph before estimating an effect."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Causal model",
       "url": "https://en.wikipedia.org/wiki/Causal_model",
       "kind": "reference",
       "checked": "2027-01-01"

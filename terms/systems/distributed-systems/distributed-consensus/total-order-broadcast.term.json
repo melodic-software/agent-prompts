@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Designing Data-Intensive Applications",
-      "kind": "book",
-      "year": 2017,
-      "how": "Explains it and its close relation to consensus."
-    },
-    {
       "work": "Apache ZooKeeper",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Atomic broadcast (Wikipedia)",
+      "title": "Atomic broadcast",
       "url": "https://en.wikipedia.org/wiki/Atomic_broadcast",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "fixed list of font sizes",
     "like spanners in a toolbox: 10, 13, 17 and nothing in between, but for text"
   ],
-  "examples": [
-    {
-      "work": "Carbon Design System",
-      "kind": "website",
-      "year": null,
-      "how": "IBM's guidelines publish a fixed set of text sizes."
-    },
-    {
-      "work": "Material Design",
-      "kind": "website",
-      "year": null,
-      "how": "Defines text roles from display down to label, each with set sizes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Font size tokens, U.S. Web Design System",

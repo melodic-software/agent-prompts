@@ -13,20 +13,7 @@
     "receiver tells sender how much fits",
     "say when, while someone is pouring your juice, only for computers"
   ],
-  "examples": [
-    {
-      "work": "RFC 9293",
-      "kind": "standard",
-      "year": 2022,
-      "how": "TCP's receiver announces a window that limits the sender."
-    },
-    {
-      "work": "HTTP/2 (RFC 7540)",
-      "kind": "standard",
-      "year": 2015,
-      "how": "Applies windows to each stream and to the whole connection."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 793: Transmission Control Protocol",

@@ -13,20 +13,7 @@
     "make confidence numbers honest",
     "my buddy is sure of everything and often wrong, how to fix a machine like that"
   ],
-  "examples": [
-    {
-      "work": "On Calibration of Modern Neural Networks",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Shows that modern neural networks are often too sure of themselves."
-    },
-    {
-      "work": "Superforecasting",
-      "kind": "book",
-      "year": 2015,
-      "how": "Explains how good forecasters make their stated chances match reality."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Probability calibration",

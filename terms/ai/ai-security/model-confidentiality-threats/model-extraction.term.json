@@ -13,20 +13,7 @@
     "clone paid ai through its answers",
     "he ate at our robot restaurant every night until he could cook the whole menu"
   ],
-  "examples": [
-    {
-      "work": "Stealing Part of a Production Language Model",
-      "kind": "paper",
-      "year": 2024,
-      "how": "Recovers a layer of commercial language models through their public interface."
-    },
-    {
-      "work": "Stealing Machine Learning Models via Prediction APIs",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Copies models from online prediction services by querying them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Stealing Machine Learning Models via Prediction APIs",

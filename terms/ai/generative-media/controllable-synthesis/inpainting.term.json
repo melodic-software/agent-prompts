@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Image Inpainting",
-      "kind": "paper",
-      "year": 2000,
-      "how": "Early paper that fills scratches and removes objects from photos automatically."
-    },
-    {
       "work": "Adobe Photoshop",
       "kind": "software",
       "year": null,
       "how": "Generative Fill replaces a selected area, with or without a prompt."
-    },
-    {
-      "work": "Stable Diffusion web UI",
-      "kind": "software",
-      "year": null,
-      "how": "Lets people brush a mask and regenerate only that area."
     }
   ],
   "sources": [

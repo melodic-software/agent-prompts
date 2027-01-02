@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "An extra collector finds loops that reference counting misses."
-    },
-    {
-      "work": "Swift",
-      "kind": "software",
-      "year": null,
-      "how": "Its language guide teaches how closures and class instances keep each other alive."
     }
   ],
   "sources": [
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Circular reference",
       "url": "https://en.wikipedia.org/wiki/Circular_reference",
       "kind": "reference",
       "checked": "2027-01-01"

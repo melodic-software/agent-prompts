@@ -13,37 +13,12 @@
     "block setuid gain for children forever",
     "can a linux program swear that it and its kids never get to be boss"
   ],
-  "examples": [
-    {
-      "work": "Docker",
-      "kind": "software",
-      "year": null,
-      "how": "A security option starts containers with the flag."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Forbidding privilege escalation for a container sets this flag."
-    },
-    {
-      "work": "systemd",
-      "kind": "software",
-      "year": null,
-      "how": "A service option sets the flag for the service and its children."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "No New Privileges Flag - The Linux Kernel documentation",
       "url": "https://docs.kernel.org/userspace-api/no_new_privs.html",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "PR_SET_NO_NEW_PRIVS(2const) - Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man2/PR_SET_NO_NEW_PRIVS.2const.html",
-      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

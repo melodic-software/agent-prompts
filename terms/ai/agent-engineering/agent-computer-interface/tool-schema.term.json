@@ -13,20 +13,7 @@
     "function parameters types required json",
     "electrician here: which plug goes in which socket, written down so the robot can't get it wrong"
   ],
-  "examples": [
-    {
-      "work": "Model Context Protocol",
-      "kind": "standard",
-      "year": 2024,
-      "how": "Every tool states its inputs as a JSON Schema."
-    },
-    {
-      "work": "OpenAI API",
-      "kind": "software",
-      "year": null,
-      "how": "Developers describe functions to the model with JSON Schema."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Tool use overview (Claude documentation)",

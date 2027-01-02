@@ -13,20 +13,7 @@
     "one-byte whole number model",
     "a staircase with 256 equally high steps instead of a ramp"
   ],
-  "examples": [
-    {
-      "work": "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Runs very large language models with 8-bit matrix multiplication"
-    },
-    {
-      "work": "TensorFlow Lite",
-      "kind": "software",
-      "year": null,
-      "how": "Runs models in this format on phones and small devices"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Hugging Face: Quantization concepts",

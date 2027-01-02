@@ -13,20 +13,7 @@
     "reusable workspace for intermediate results",
     "carpenter's notepad for quick sums, wiped after each job, but for a program"
   ],
-  "examples": [
-    {
-      "work": "Odin",
-      "kind": "software",
-      "year": null,
-      "how": "The language passes a temporary allocator along with every call."
-    },
-    {
-      "work": "Zig",
-      "kind": "software",
-      "year": null,
-      "how": "Functions receive allocators explicitly, so temporary memory can be supplied separately."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Odin overview",

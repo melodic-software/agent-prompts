@@ -13,20 +13,7 @@
     "limited by calculation speed not memory",
     "vegetables pile up at the door, the cooks can't chop any faster, inside a chip"
   ],
-  "examples": [
-    {
-      "work": "Roofline: An Insightful Visual Performance Model for Multicore Architectures",
-      "kind": "paper",
-      "year": 2009,
-      "how": "Separates programs limited by calculation from those limited by memory."
-    },
-    {
-      "work": "High-Performance Linpack",
-      "kind": "software",
-      "year": null,
-      "how": "Supercomputer benchmark that spends most of its time on matrix arithmetic."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "All About Rooflines, How to Scale Your Model",

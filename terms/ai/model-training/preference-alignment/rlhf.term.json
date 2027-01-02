@@ -14,18 +14,6 @@
   ],
   "examples": [
     {
-      "work": "Training Language Models to Follow Instructions with Human Feedback",
-      "kind": "paper",
-      "year": 2022,
-      "how": "Describes the InstructGPT models, trained with rankings by people."
-    },
-    {
-      "work": "Deep reinforcement learning from human preferences",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Teaches simulated robots and game agents through human choices."
-    },
-    {
       "work": "ChatGPT",
       "kind": "software",
       "year": null,
