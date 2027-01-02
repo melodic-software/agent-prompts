@@ -8,7 +8,7 @@ add_cards_fixture() {
 
 | Stage | Card | Title | When to Use | Background |
 | :--- | :--- | :--- | :--- | :--- |
-| `0 Discover` | [ground-truth.md](ground-truth.md) | Empirical grounding | Decisions and research | [ROOT.md](../ROOT.md) |
+| `0 Discover` | [ground-truth.md](ground-truth.md) | Grounding | Decisions and research | [ROOT.md](../ROOT.md) |
 EOF
   cat >"$dir/prompts/cards/ground-truth.md" <<'EOF'
 Ground every decision in verifiable evidence:
