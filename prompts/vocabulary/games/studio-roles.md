@@ -2,7 +2,7 @@
 
 ## Production Leadership
 
-- Game director: owns the whole game; elsewhere creative director or lead designer (includes schedule and budget; the title that holds this authority differs, so confirm)
+- Game director: owns the whole game; elsewhere creative director or lead designer (holds vision and quality, often schedule and budget too; the title differs, so confirm)
 - Self-managing teams vs. ladder of producers (teams choose their work and may stop their own game vs. producers of several ranks plan and lead; two schools)
 - Discipline lead vs. strike team lead (keeps the quality of one craft and helps its people grow vs. plans one feature and answers for the whole of it)
 - Competency team (specialists of one craft who advise the feature groups and keep standards the same; they own no feature)

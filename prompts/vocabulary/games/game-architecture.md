@@ -72,6 +72,7 @@
 - Cell loading / unloading
 - Blocking vs. background loading (the game freezes until a file is read vs. loading goes on in another thread while the game keeps responding)
 - Asset reference counting / async handles
+- Hard vs. soft reference (the target loads together with whatever points to it vs. only on request; careless hard ones can load every asset at startup)
 - Cooked binary VFS / archive packs
 - Fidelity-upgradeable asset and pipeline contracts (decoupling simulation entities from visual tiers through versioned asset manifests)
 

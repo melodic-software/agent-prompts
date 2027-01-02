@@ -59,7 +59,7 @@
 - Orthogonal unit and ability differentiation
 - Reskin / retheme (a new look over the same rules and numbers; nothing plays differently, so ask whether new behavior is wanted too)
 - Synergy vs. anti-synergy design
-- Information horizon (perfect, imperfect, hidden)
+- Information horizon (how far ahead the player can see or work out what will happen; too near feels random, too far turns into calculation)
 
 ## Motivation Dynamics
 

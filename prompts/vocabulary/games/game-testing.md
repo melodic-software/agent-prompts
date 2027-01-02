@@ -5,6 +5,7 @@
 - Build smoke test (a short run from end to end, for each new build, that shows whether deeper testing is worth it; not the demand test of the same name)
 - Blocker (a fault that makes further testing of this build pointless; others say it for a fault that stops the release)
 - Clean machine (a computer without the maker's tools and libraries, so that a missing part shows up)
+- Play in editor vs. packaged build (a quick try inside the engine's editor vs. the game built to run on its own; judge speed only in the second)
 - Golden-path test (tries one feature the way it should go; what can go wrong gets smaller, cheaper tests)
 - Still frame vs. live build proof (a single static render never proves live execution, frame pacing, input response, or playable loop health)
 
@@ -24,7 +25,7 @@
 
 ## Machines That Play
 
-- Monkey test (a program sends random button presses to see whether the game breaks; the same seed repeats the same run)
+- Monkey test (a program sends random button presses to see whether the game breaks; the same seed repeats the presses, not always the result)
 - Automated reachability testing (a computer player goes back to places it has reached and searches on from there, to learn which places can be reached at all)
 - Curiosity-driven test agent (a learning program that is rewarded for finding something new, so that it covers more of the map)
 - Sync test (one computer steps back, plays the same moment again, and compares; a difference warns that two players' matches would drift apart)

@@ -3,6 +3,7 @@
 ## Network Authority
 
 - Authoritative server
+- Network authority vs. object ownership (who decides an object's true state vs. which player controls it; in some setups they are one, so check the engine)
 - Listen server vs. dedicated server
 - Peer-to-peer / P2P lockstep
 - State synchronization vs. input synchronization
@@ -33,6 +34,7 @@
 
 ## State Replication
 
+- Remote procedure call / RPC vs. replicated state (a function called once on another machine, missed by whoever joins later, vs. a value kept in step, which late joiners also get)
 - Snapshot compression
 - Delta encoding / baseline acknowledgment
 - Bit packing
@@ -48,6 +50,7 @@
 - Encrypted UDP transport (DTLS / QUIC datagrams)
 - Packet coalescing / fragmentation / MTU budgeting
 - NAT traversal and relay fallback (STUN, TURN, ICE)
+- Relay vs. dedicated server (only passes packets on vs. runs the game and its rules; with a relay, the players' own machines still do that)
 - Spectator and replay broadcast streaming
 - Bandwidth budget
 

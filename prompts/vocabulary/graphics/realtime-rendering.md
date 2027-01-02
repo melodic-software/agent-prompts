@@ -7,6 +7,7 @@
 - Frame pacing
 - Percentile frame times (p99 / 1% lows)
 - Hitches / stutter
+- Shader-compilation stutter vs. traversal stutter (a pause at the first use of a shader, so compile it ahead, vs. on moving into an area whose data must load)
 - Pareto-frontier quality-vs.-frame-time exploration (perceptual fidelity vs. GPU cost)
 - Closed-loop dynamic quality governors (hysteresis thresholds, PID scaling)
 

@@ -42,7 +42,7 @@
 - Facial rigging (FACS: a system that describes every visible face movement as action units, the smallest movements, made by one or a few muscles)
 - Viseme vs. phoneme (the mouth shape that several speech sounds share vs. one speech sound; map many to one, and always close the lips on M, B, and P)
 - Coarticulation (neighboring speech sounds change each other's mouth shape, so fixed shapes in a row look wrong)
-- Shared skeleton (the same bone names in the same order for all who move alike, so one clip plays on each; different proportions still need retargeting)
+- Shared skeleton (the same bone names, order, and rest pose for all who move alike, so one clip plays on each; different proportions still need retargeting)
 - Animation retargeting (motion moved to a skeleton with other joints or proportions; if these differ much, feet slide and hands miss targets, so check contacts)
 - Motion-capture cleanup (filling gaps, removing jitter, and fixing swapped marker labels in a recording; takes time, and too much smoothing dulls sharp moves)
 - Curve quantization
@@ -73,7 +73,7 @@
 - Foot planting / foot locking / counter-animation (a planted foot is pinned to its spot, or moved back exactly as far as the body moves forward, for the whole contact)
 - Foot sliding / foot skate (a planted foot drifts over the ground: travel and steps disagree, often after editing or retargeting; pin it until it should lift)
 - Terrain adaptation
-- Look-at / aim-offset constraints
+- Look-at constraint vs. aim offset (a bone is turned by calculation to face a target vs. ready-made aiming poses are blended on top of a clip)
 - Empirical kinematic reconstruction (fitting motion from measured tracking data)
 - Phase-integrated cyclic animation (order-independent frequency integration)
 - Gait duty factor and alternating tripod gait (stance-cycle fraction and multi-legged stability)

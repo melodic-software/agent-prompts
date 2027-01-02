@@ -6,7 +6,7 @@
 - Navigation mesh / NavMesh (a simplified map of the surfaces that characters can walk on)
 - Off-mesh links
 - Traversal nav-links (vault, climb, drop)
-- Dynamic carving / obstacle cutting
+- Dynamic carving / obstacle cutting vs. local avoidance (cuts a hole in the NavMesh, so paths lead around a thing at rest, vs. steers around a moving thing nearby; the path stays the same)
 - Nav-tile streaming and rebuilds
 - `A*` search (finds the cheapest way between two places and looks toward the goal first)
 - Jump Point Search / JPS for uniform-cost grids

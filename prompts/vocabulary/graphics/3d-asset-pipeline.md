@@ -17,6 +17,7 @@
 - Smoothing groups, hard-edge splits, and face-area weighted normals
 - Primary, secondary, and tertiary forms (the order of sculpting: large masses, then folds and features, then fine wrinkles and pores)
 - High-poly sculpt-to-retopology vs. auto-remeshing for base game meshes
+- Retopology vs. decimation (a clean new surface laid over a dense or messy one vs. triangles merely removed by a program, which leaves an unplanned edge flow)
 - Soft selection / proportional editing (moving a few points pulls their neighbors along, less with distance; state the falloff radius to avoid spikes)
 - Attribute transfer (copies colors, normals, or texture coordinates from the nearest points of one model to another, such as to restore what a remesh dropped)
 - Beveled edges (few real edges are razor-sharp; a bevel, or support loops on a subdivided model, catches a line of light; models without one often look fake)

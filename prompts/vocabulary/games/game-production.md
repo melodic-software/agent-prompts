@@ -22,8 +22,9 @@
 
 - Production vs. live (the phase that builds most of the game vs. the released game that players use; web teams call the second one production, so state which)
 - Alpha milestone: feature-complete vs. content-complete vs. any early build (all features work vs. all content is in too; contracts use both of these and some people the third, so state which)
-- Beta milestone (inside: content complete, faults and perhaps tuning left; outside: closed technical or public load test; state criteria and audience)
+- Beta milestone (inside: content complete, faults and perhaps tuning left; outside: a test with players, for faults, balance, or load; state which)
 - Closing gate (one studio's name for a last phase before release that allows repairs and polish but no new content or features)
+- Feature lock / feature freeze vs. code freeze (no new features, but repairs go on, vs. only approved repairs, or no code change at all; state which)
 - Release candidate / RC and Gold Master / GM submission
 - Cross-discipline runtime budgets (frame time, VRAM, RAM, disk, and audio limits for the weakest target device, set before production and measured from then on)
 - Scope triage, cut-lists, and kill-criteria gates (at a planned point, find what the game could ship without, and cut whole units, not quality)
