@@ -176,9 +176,9 @@ describe("the ranking", () => {
   test("finds things by a part of the name, by another name and by words of the text", () => {
     const expected = [
       ["blast radius", "prompt: Audit Blast Radius"],
-      ["socratic", "card: Socratic teaching"],
-      ["overnight", "card: Unattended overnight run"],
-      ["ground-truth", "card: Empirical grounding"],
+      ["socratic", "card: Socratic method"],
+      ["unattended", "card: Unattended run"],
+      ["ground-truth", "card: Grounding"],
       ["frontend qa", "preset: Frontend QA Audit"],
       ["web application", "flow: Web Application"],
       ["human error prevention", "section: Human Error Prevention"],

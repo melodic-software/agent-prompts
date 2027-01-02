@@ -24,7 +24,7 @@ const PARTS = [
   {
     kind: "cards",
     items: [
-      { slug: "a", title: "Empirical grounding" },
+      { slug: "a", title: "Grounding" },
       { slug: "b", title: "Clean cutover" },
     ],
   },
@@ -48,7 +48,7 @@ describe("the parts of the bar", () => {
         ["Scope: services/orders", "normal", "reset-value"],
         ["Max page size: 50", "normal", "reset-value"],
         ["Task: Fix the login", "normal", "clear-task"],
-        ["Empirical grounding", "normal", "card-off"],
+        ["Grounding", "normal", "card-off"],
         ["Clean cutover", "normal", "card-off"],
         ["Usability, 10 terms", "normal", "list-off"],
         ["Coding agent Codex", "normal", "reset-setting"],
@@ -74,7 +74,7 @@ describe("the parts of the bar", () => {
       ["Set back: Scope: services/orders", "Set back"],
       ["Set back: Max page size: 50", "Set back"],
       ["Leave out: Task: Fix the login", "Leave out"],
-      ["Leave out: Empirical grounding", "Leave out"],
+      ["Leave out: Grounding", "Leave out"],
       ["Leave out: Clean cutover", "Leave out"],
       ["Leave out: Usability, 10 terms", "Leave out"],
       ["Set back: Coding agent Codex", "Set back"],
@@ -108,7 +108,7 @@ describe("the parts of the bar", () => {
     const signs = new Map(
       listBarParts([...PARTS, own]).map(({ id, words, tone }) => [words, signOf(id, tone)]),
     );
-    assert.deepEqual(signs.get("Empirical grounding"), KIND.cards);
+    assert.deepEqual(signs.get("Grounding"), KIND.cards);
     assert.deepEqual(signs.get("Usability, 10 terms"), KIND.vocabulary);
     assert.deepEqual(signs.get("Your rules, 3 lines"), KIND.own);
     assert.deepEqual(signs.get("Your rules left out"), { icon: "warn" });

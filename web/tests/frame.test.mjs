@@ -51,16 +51,16 @@ describe("the bar", () => {
   test("names what is on, on every page that can take it", async () => {
     const page = await open("#/cards");
     await page.change(({ cards }) => cards.toggleSelect("ground-truth"));
-    assert.match(page.bar(), /For a running session.*Empirical grounding.*Copy without prompt/);
+    assert.match(page.bar(), /For a running session.*Grounding.*Copy without prompt/);
     assert.match(page.bar(), /For a new one, choose a prompt/);
     await page.change(({ go }) => go({ kind: "prompt", slug: "audit-unbounded-queries" }));
-    assert.match(page.bar(), /Audit Unbounded Queries.*Empirical grounding.*Copy prompt/);
+    assert.match(page.bar(), /Audit Unbounded Queries.*Grounding.*Copy prompt/);
   });
 
   test("offers Undo for a switch and takes it back", async () => {
     const page = await open("#/cards");
     await page.change(({ cards }) => cards.toggleSelect("ground-truth"));
-    assert.match(page.bar(), /Switched on “Empirical grounding” Undo/);
+    assert.match(page.bar(), /Switched on “Grounding” Undo/);
     await page.change(({ undoLastStep }) => undoLastStep());
     assert.doesNotMatch(page.bar(), /For a running session/);
   });
