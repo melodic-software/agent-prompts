@@ -23,7 +23,7 @@ jobs:
     steps:
       - name: Detect relevant jobs
         id: detect
-        uses: melodic-software/ci-workflows/.github/actions/detect-changes@main
+        uses: melodic-software/ci-workflows/.github/actions/detect-changes@v1
         with:
           merge-queue-selective-ci: ${{ vars.MERGE_QUEUE_SELECTIVE_CI_ENABLED }}
           filters: |
@@ -81,7 +81,7 @@ jobs:
       contents: read
     steps:
       - name: Check out repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - parallel:
@@ -102,19 +102,19 @@ jobs:
       contents: read
     steps:
       - name: Check out repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 1
           persist-credentials: false
       - name: Set up Node
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: package.json
           cache: npm
       - name: Install workspace dependencies
         run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Fetch shared files
-        uses: melodic-software/ci-workflows/.github/actions/download-shared-files@main
+        uses: melodic-software/ci-workflows/.github/actions/download-shared-files@v1
       - name: Build prompt manifest
         run: npm run manifest
       - parallel:
@@ -142,12 +142,12 @@ jobs:
       contents: read
     steps:
       - name: Check out repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 1
           persist-credentials: false
       - name: Set up Node
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: package.json
       - name: Run zero-dependency eval tests
