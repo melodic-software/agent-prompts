@@ -16,27 +16,15 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "In-product word list",
       "url": "https://spectrum.adobe.com/page/in-product-word-list",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Content Credentials : C2PA Technical Specification :: C2PA Specifications",
+      "title": "C2PA Technical Specification",
       "url": "https://spec.c2pa.org/specifications/specifications/2.1/specs/C2PA_Specification.html",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "[2303.04226] A Comprehensive Survey of AI-Generated Content (AIGC): A History of Generative AI from GAN to ChatGPT",
-      "url": "https://arxiv.org/abs/2303.04226",
-      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
@@ -46,16 +34,28 @@
       "checked": "2027-01-01"
     },
     {
+      "title": "Experimentation in Generative AI: C++ Team’s Practices for Continuous Improvement",
+      "url": "https://www.microsoft.com/en-us/research/articles/experimentation-in-genai-c-teams-practices-for-continuous-improvement/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Comprehensive Survey of AI-Generated Content (AIGC)",
+      "url": "https://arxiv.org/abs/2303.04226",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Document retrieval (IEKO)",
       "url": "https://www.isko.org/cyclo/document_retrieval.htm",
       "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "Experimentation in Generative AI: C++ Team’s Practices for Continuous Improvement",
-      "url": "https://www.microsoft.com/en-us/research/articles/experimentation-in-genai-c-teams-practices-for-continuous-improvement/",
-      "kind": "official",
-      "checked": "2027-01-01"
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
     }
   ]
 }

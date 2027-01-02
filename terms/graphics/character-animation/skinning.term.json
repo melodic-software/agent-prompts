@@ -1,0 +1,49 @@
+{
+  "term": "Skinning",
+  "aka": ["vertex skinning"],
+  "meaning": "The outer surface of a character is attached to its inner joints so it bends and stretches with them when they move.",
+  "definition": "Binding of each mesh vertex to weighted bones so the surface deforms with them.",
+  "phrases": [
+    "attach the character surface to its bones",
+    "mesh does not follow when I move the skeleton",
+    "elbow looks pinched when the arm bends",
+    "connect my 3D model to the joints so it bends",
+    "parts of the body get left behind when posing",
+    "how does flesh follow the skeleton in games",
+    "the step after adding bones so the model moves",
+    "shoulder deforms weirdly and drags the chest"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dem Bones Skinning Converter",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/dembones_skinningconverter.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Layered accessories | Documentation - Roblox Creator Hub",
+      "url": "https://create.roblox.com/docs/avatar/layered-accessories",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Editor tools and shortcuts | 2D Animation | 7.0.13",
+      "url": "https://docs.unity3d.com/Packages/com.unity.2d.animation@7.0/manual/SkinEdToolsShortcuts.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skinning: Real-time Shape Deformation (SIGGRAPH course)",
+      "url": "https://skinning.org/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

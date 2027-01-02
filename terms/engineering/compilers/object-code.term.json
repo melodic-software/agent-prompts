@@ -16,25 +16,7 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "An Introduction to Speculative Optimization in V8 · Benedikt Meurer",
-      "url": "https://benediktmeurer.de/2017/12/13/an-introduction-to-speculative-optimization-in-v8/",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "The Baseline Interpreter: a faster JS interpreter in Firefox 70 - Mozilla Hacks - the Web developer blog",
-      "url": "https://hacks.mozilla.org/2019/08/the-baseline-interpreter-a-faster-js-interpreter-in-firefox-70/",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "User Guide for AMDGPU Backend - LLVM",
+      "title": "LLVM: User guide for the AMDGPU backend",
       "url": "https://llvm.org/docs/AMDGPUUsage.html",
       "kind": "official",
       "checked": "2027-01-01"
@@ -55,6 +37,24 @@
       "title": "Nuke Third Party Libraries and Fonts",
       "url": "https://learn.foundry.com/nuke/17.1/content/resources/index.html",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An Introduction to Speculative Optimization in V8",
+      "url": "https://benediktmeurer.de/2017/12/13/an-introduction-to-speculative-optimization-in-v8/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Baseline Interpreter: a faster JS interpreter in Firefox 70",
+      "url": "https://hacks.mozilla.org/2019/08/the-baseline-interpreter-a-faster-js-interpreter-in-firefox-70/",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

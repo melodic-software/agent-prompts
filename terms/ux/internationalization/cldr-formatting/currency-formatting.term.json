@@ -11,7 +11,8 @@
     "amazon writes 12,99 € in germany and $12.99 in the usa",
     "on one site the dollar sign is in front, on another the euro is behind",
     "money amounts correct style per country",
-    "my till prints €5.00 but in our bakery in berlin we write 5,00 €"
+    "my till prints €5.00 but in our bakery in berlin we write 5,00 €",
+    "currency format"
   ],
   "examples": [],
   "sources": [
@@ -22,7 +23,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "simplelocalize.io",
+      "title": "Handling dates, times, numbers, and currencies in i18n | SimpleLocalize",
       "url": "https://simplelocalize.io/blog/posts/handling-dates-times-numbers-localization/",
       "kind": "trade",
       "checked": "2027-01-01"

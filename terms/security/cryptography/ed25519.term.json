@@ -1,0 +1,43 @@
+{
+  "term": "Ed25519",
+  "aka": [],
+  "meaning": "A modern, fast signature method with tiny keys, popular for logging into servers and signing code.",
+  "definition": "EdDSA digital signature scheme using the edwards25519 curve.",
+  "phrases": [
+    "what key type should I make for SSH",
+    "small fast modern signing key",
+    "ssh-keygen suggests a curve with numbers, what is it",
+    "sign releases without the pitfalls of random numbers",
+    "newer choice than RSA for server login",
+    "deterministic signatures with 32 byte public keys",
+    "Edwards curve signing method",
+    "proving a file is from me with very short keys"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9420: The Messaging Layer Security (MLS) Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc9420.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Update Framework Specification",
+      "url": "https://theupdateframework.github.io/specification/latest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "C2PA Technical Specification",
+      "url": "https://spec.c2pa.org/specifications/specifications/2.1/specs/C2PA_Specification.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "X.509",
+      "url": "https://en.wikipedia.org/wiki/X.509",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

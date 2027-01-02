@@ -16,6 +16,12 @@
   "examples": [],
   "sources": [
     {
+      "title": "SentencePiece training options",
+      "url": "https://github.com/google/sentencepiece/blob/master/doc/options.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Membership Inference Attacks against Machine Learning Models",
       "url": "https://arxiv.org/abs/1610.05820",
       "kind": "academic",
@@ -25,12 +31,6 @@
       "title": "Membership inference attack",
       "url": "https://en.wikipedia.org/wiki/Membership_inference_attack",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "SentencePiece training options",
-      "url": "https://github.com/google/sentencepiece/blob/master/doc/options.md",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

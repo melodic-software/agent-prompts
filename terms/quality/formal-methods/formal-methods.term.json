@@ -16,6 +16,24 @@
   "examples": [],
   "sources": [
     {
+      "title": "Design by Contract and Assertions",
+      "url": "https://www.eiffel.org/doc/solutions/Design_by_Contract_and_Assertions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tutorial on Static Inference of Numeric Invariants by Abstract Interpretation",
+      "url": "https://hal.science/hal-01657536/document",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Writings of Leslie Lamport",
+      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Glossary of computer science",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
       "kind": "reference",
@@ -24,24 +42,6 @@
     {
       "title": "Formal Methods: Just Good Engineering Practice? - Marc's Blog",
       "url": "https://brooker.co.za/blog/2024/04/17/formal.html",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Design by Contract and Assertions",
-      "url": "https://www.eiffel.org/doc/solutions/Design_by_Contract_and_Assertions",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "hal.science",
-      "url": "https://hal.science/hal-01657536/document",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "The Writings of Leslie Lamport",
-      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
       "kind": "trade",
       "checked": "2027-01-01"
     }

@@ -16,33 +16,27 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary - Blender 5.3 Manual",
+      "title": "Glossary - Blender Manual",
       "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "research.nvidia.com",
-      "url": "https://research.nvidia.com/sites/default/files/pubs/2017-02_Real-Time-Global-Illumination/light-field-probes-final.pdf",
-      "kind": "academic",
+      "title": "Unity HDRP: Screen Space Reflection",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Override-Screen-Space-Reflection.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Screen Space Reflection | High Definition RP | 14.0.12",
-      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Override-Screen-Space-Reflection.html",
-      "kind": "official",
+      "title": "Light field probes final",
+      "url": "https://research.nvidia.com/sites/default/files/pubs/2017-02_Real-Time-Global-Illumination/light-field-probes-final.pdf",
+      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
       "title": "Caustic Lighting in 3D: Types and Rendering Methods | RebusFarm",
       "url": "https://rebusfarm.net/blog/what-are-caustics-in-3d-rendering-types-methods-and-how-to-render-them",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Computer graphics - VR & AR Wiki - Virtual Reality & Augmented Reality Wiki",
-      "url": "https://vrarwiki.com/wiki/Computer_graphics",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

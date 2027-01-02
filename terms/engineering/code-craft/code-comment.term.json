@@ -1,0 +1,43 @@
+{
+  "term": "Code comment",
+  "aka": ["comment"],
+  "meaning": "A note written inside a program for people to read, which the computer skips over when running it.",
+  "definition": "Text in source code that the compiler or interpreter ignores, written for human readers.",
+  "phrases": [
+    "How do I leave a note inside my program?",
+    "Lines starting with // that do nothing",
+    "I want the AI to explain tricky parts right in the file",
+    "text in grey in my editor that never runs",
+    "What is the hash sign line in a Python script?",
+    "Write explanations next to the code for the next person",
+    "the computer ignores this part, what is it?",
+    "too many useless notes cluttering the source"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Koka language documentation",
+      "url": "https://koka-lang.github.io/koka/doc/book.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 6: Specifications",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/06-specifications/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tokenization (lexical analysis)",
+      "url": "https://en.wikipedia.org/wiki/Tokenization_(lexical_analysis)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

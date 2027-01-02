@@ -1,0 +1,43 @@
+{
+  "term": "Discrete collision detection",
+  "aka": ["DCD"],
+  "meaning": "Checking for hits only at the spot where objects are on each update, which can miss fast things passing through thin walls.",
+  "definition": "Collision detection that tests for overlap only at each time step's positions.",
+  "phrases": [
+    "Fast bullets pass through thin walls",
+    "Collision checked only at each frame's position",
+    "The default cheap way physics notices hits",
+    "Ball teleports past the paddle at high speed",
+    "Why is a hit missed between two updates?",
+    "Setting in the body options that is not continuous",
+    "Overlap test done once per physics tick",
+    "Which collision mode is cheapest for slow objects?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Continuous collision detection",
+      "url": "https://docs.unity3d.com/Manual/ContinuousCollisionDetection.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Box2D: Ghost Collisions",
+      "url": "https://box2d.org/posts/2020/06/ghost-collisions/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Collision Detect CL",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/collisiondetectcl.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Soft-body dynamics",
+      "url": "https://en.wikipedia.org/wiki/Soft-body_dynamics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

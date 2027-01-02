@@ -1,0 +1,37 @@
+{
+  "term": "Adversarial training",
+  "aka": [],
+  "meaning": "Teaching the AI with examples designed to fool it, so it stops falling for them.",
+  "definition": "Training on adversarial examples with correct labels to make a model robust against them.",
+  "phrases": [
+    "make my model harder to fool",
+    "train on the trick examples too",
+    "harden an image classifier against tiny noise",
+    "teach the chatbot using attacks against it",
+    "feed failures from hackers back into learning",
+    "improve robustness to manipulated inputs",
+    "vaccinate the network against deception",
+    "practice fights so the robot learns the tricks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal",
+      "url": "https://arxiv.org/html/2402.04249",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models",
+      "url": "https://par.nsf.gov/biblio/10596555/media/xml",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data poisoning",
+      "url": "https://en.wikipedia.org/wiki/Data_poisoning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

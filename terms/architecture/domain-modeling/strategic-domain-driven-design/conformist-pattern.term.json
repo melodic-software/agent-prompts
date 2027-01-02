@@ -1,0 +1,43 @@
+{
+  "term": "Conformist pattern",
+  "aka": ["Conformist"],
+  "meaning": "The team whose system we depend on will not adjust to us, so we give up translating and simply take over their concepts and names as they are.",
+  "definition": "Context mapping pattern in which the downstream team adopts the upstream model without translation.",
+  "phrases": [
+    "The other team ignores our wishes, and we depend on their system",
+    "Is it fine to just use the supplier's data structure everywhere?",
+    "We build on a big vendor's interface and copy its structure",
+    "they will never change their format for us, and translating costs more than it helps",
+    "we build on salesforce and simply call everything what they call it",
+    "i use their classes and field names one to one in my own program",
+    "adopt supplier's model without translation",
+    "when in rome do as the romans do, but for software teams"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Domain-driven design",
+      "url": "https://en.wikipedia.org/wiki/Domain-driven_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain-Driven Design Reference",
+      "url": "https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gateway Pattern",
+      "url": "https://martinfowler.com/articles/gateway-pattern.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context Mapping (DDD Crew)",
+      "url": "https://github.com/ddd-crew/context-mapping",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

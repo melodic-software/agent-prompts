@@ -1,0 +1,43 @@
+{
+  "term": "Verbose mode",
+  "aka": ["verbose output"],
+  "meaning": "A switch that makes a command tell you much more about what it is doing while it runs.",
+  "definition": "Program mode that prints extra detail about each step, beyond the normal messages.",
+  "phrases": [
+    "The command runs silently and I cannot tell what it is doing",
+    "I want my tool to print every step when someone asks",
+    "What is that -v flag for on so many commands?",
+    "The installer hangs and shows nothing, how do I see more?",
+    "switch for more detailed messages in terminal program",
+    "A flag that makes the program chatty",
+    "My script fails and gives almost no information about why",
+    "loud mode command line extra printing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "doctest, Python documentation",
+      "url": "https://docs.python.org/3/library/doctest.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cargo vendor - The Cargo Book",
+      "url": "https://doc.rust-lang.org/cargo/commands/cargo-vendor.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Driving Compilers",
+      "url": "https://fabiensanglard.net/dc/index.php",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

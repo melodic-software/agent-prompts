@@ -1,0 +1,37 @@
+{
+  "term": "Effect size",
+  "aka": [],
+  "meaning": "How big the change actually is, not just whether it is real, such as two percent more sign-ups.",
+  "definition": "Magnitude of a difference or relationship, expressed in original or standardized units.",
+  "phrases": [
+    "result is real but is it big enough to matter",
+    "how much did the new button move sign-ups",
+    "number describing how large a difference between groups is",
+    "study says significant but the gain looks tiny",
+    "compare strength of results across different experiments",
+    "what is Cohen's d measuring",
+    "beginner: the size of the win, not the proof of it",
+    "should we ship for a lift of half a percent"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "One Goal, Many Commands: Characterizing Denylist Fragility in AI Agents",
+      "url": "https://arxiv.org/pdf/2606.15549",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "EFFECT SIZE | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/effect-size",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Effect size",
+      "url": "https://en.wikipedia.org/wiki/Effect_size",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

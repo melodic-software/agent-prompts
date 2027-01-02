@@ -1,0 +1,37 @@
+{
+  "term": "Ray march step size",
+  "aka": ["step length", "step size"],
+  "meaning": "Clouds or fog show stripes or miss thin details because the renderer checks the air at points too far apart along each line of sight.",
+  "definition": "Distance a ray advances between successive samples in ray marching.",
+  "phrases": [
+    "my clouds have rings and stripes, which setting makes them smoother",
+    "fog looks sliced into layers when I move the camera",
+    "thin parts of the smoke disappear in my shader",
+    "how far the shader jumps between each check along the view line",
+    "make volumetric effect faster by checking fewer spots, what is that distance",
+    "shader loop skips over small objects, what do I shrink",
+    "spacing between points sampled through the cloud",
+    "beginner: the cloud quality number where bigger means blurrier bands"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rasterize Volume",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/cop/rasterizevolume.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improved Persistent Grid Mapping",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2020/houska-2020-IPGM/houska-2020-IPGM-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "GPU Gems 3, Chapter 30: Real-Time Simulation and Rendering of 3D Fluids",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-v-physics-simulation/chapter-30-real-time-simulation-and-rendering-3d-fluids",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

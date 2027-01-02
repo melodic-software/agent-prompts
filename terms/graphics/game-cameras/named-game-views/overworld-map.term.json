@@ -1,0 +1,68 @@
+{
+  "term": "Overworld map",
+  "aka": ["overworld", "world map"],
+  "meaning": "Between stages, towns or dungeons you move a small figure across a shrunken land, where one little symbol stands for a whole place.",
+  "definition": "Scaled-down map linking a game's towns, dungeons or levels, across which players travel.",
+  "phrases": [
+    "tiny figure walks past little castles between the stages",
+    "connect my towns and dungeons without building everything full size",
+    "the screen in Super Mario World where you choose the next stage",
+    "my hero travels for days between cities, i can't build all that countryside",
+    "leaving midgar in final fantasy vii and suddenly being as big as a town",
+    "i walk out of the village and stand on a miniature country",
+    "miniature land walk between towns",
+    "pushing my pawn across a board game country until it steps onto a city"
+  ],
+  "examples": [
+    {
+      "work": "Super Mario Bros. Wonder",
+      "kind": "game",
+      "year": 2023,
+      "how": "You walk between courses on themed maps."
+    },
+    {
+      "work": "Final Fantasy VII",
+      "kind": "game",
+      "year": 1997,
+      "how": "A figure crosses continents between towns and dungeons."
+    },
+    {
+      "work": "Super Mario World",
+      "kind": "game",
+      "year": 1990,
+      "how": "Paths on an island map connect the levels."
+    },
+    {
+      "work": "Super Mario Bros. 3",
+      "kind": "game",
+      "year": 1988,
+      "how": "Each world is a map with levels to enter."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aalborg University Copenhagen",
+      "url": "https://projekter.aau.dk/projekter/files/260122451/Adaptive_Tutorials_for_Complex_Mechanics_in_Video_Games.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RavenGuard: The Design and Evaluation of Combining Disparate Gameplay Systems",
+      "url": "https://digital.wpi.edu/downloads/jd473172q?locale=de",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Team killing",
+      "url": "https://en.wikipedia.org/wiki/Team_killing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Super Mario 3D World - Super Mario Wiki, the Mario encyclopedia",
+      "url": "https://www.mariowiki.com/Super_Mario_3D_World",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

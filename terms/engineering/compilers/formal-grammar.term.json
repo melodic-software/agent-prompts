@@ -1,0 +1,49 @@
+{
+  "term": "Formal grammar",
+  "aka": ["grammar"],
+  "meaning": "An exact rulebook saying which sequences of symbols count as valid in a language.",
+  "definition": "Set of production rules that defines which strings belong to a language.",
+  "phrases": [
+    "How do I define what my mini language allows?",
+    "exact rules for which sentences are valid in code",
+    "the syntax rulebook a parser follows",
+    "rules that rewrite symbols into strings",
+    "spelling out the structure of commands for a machine",
+    "Chomsky hierarchy, what are those rule sets?",
+    "grammer for programming not for English",
+    "make output follow strict structure rules"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GraphQL specification: introspection",
+      "url": "https://spec.graphql.org/October2021/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Specifying Systems: The TLA+ Language and Tools for Hardware and Software Engineers",
+      "url": "https://lamport.azurewebsites.net/tla/book-21-07-04.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fuzzing with Grammars - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/Grammars.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Formal grammar",
+      "url": "https://en.wikipedia.org/wiki/Formal_grammar",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Procedural Content Generation in Games, Chapter 5: Grammars and L-systems",
+      "url": "https://pcgbook.com/wp-content/uploads/chapter05.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

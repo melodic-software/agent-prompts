@@ -1,0 +1,37 @@
+{
+  "term": "Game asset",
+  "aka": ["asset"],
+  "meaning": "Any single piece of art, audio or other content that goes into making a game.",
+  "definition": "Content file or engine object that goes into a game, as distinct from program code.",
+  "phrases": [
+    "What do you call all the art and sound files in games?",
+    "I need the pictures, models and sounds for my project",
+    "things I can buy and drop into my game",
+    "artist says they are done with the files for the level",
+    "a tree model, is that a thing with a name?",
+    "loading screen says loading something for every file",
+    "one word for textures, music and 3D objects together",
+    "beginner: game stuff files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Creator Store | Documentation - Roblox Creator Hub",
+      "url": "https://create.roblox.com/docs/production/creator-store",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pixelblog - 20 - Top Down Tiles — SLYNYRD",
+      "url": "https://www.slynyrd.com/blog/2019/8/27/pixelblog-20-top-down-tiles",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

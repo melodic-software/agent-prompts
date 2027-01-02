@@ -1,0 +1,37 @@
+{
+  "term": "Virtual private cloud",
+  "aka": ["VPC", "VNet"],
+  "meaning": "Your own walled-off private network inside a rented cloud, where you decide addresses and who can reach what.",
+  "definition": "Logically isolated virtual network inside a public cloud, with its own address ranges, routes and access rules.",
+  "phrases": [
+    "make a private network for my servers in the cloud",
+    "keep my database unreachable from the open internet",
+    "fence off our resources from other customers online",
+    "setting up networking before launching cloud machines",
+    "two cloud projects need to talk privately",
+    "own address space inside a hosting provider",
+    "why can my function not reach the database in there",
+    "isolated section of a provider for our company only"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Network Architecture Guidance for Azure - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/design/design-patterns/network-architecture-guidance-for-azure/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecting disaster recovery for cloud infrastructure outages | Cloud Architecture Center | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/architecture/disaster-recovery",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

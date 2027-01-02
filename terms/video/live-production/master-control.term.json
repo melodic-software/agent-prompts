@@ -1,0 +1,31 @@
+{
+  "term": "Master control",
+  "aka": ["MCR"],
+  "meaning": "The room that decides what actually leaves the station: it plays programs and ads in order and watches that the signal is fine.",
+  "definition": "Broadcast facility room that assembles and monitors a channel's final output before transmission.",
+  "phrases": [
+    "the room that sends the TV channel out to viewers",
+    "who makes sure the ads play at the right time on air",
+    "control room with screens that runs the whole station overnight",
+    "where a channel's final signal gets checked before transmitting",
+    "my game needs the broadcast hub that can shut off a channel",
+    "place that switches between programs and commercials automatically",
+    "the TV station nerve center, not the studio control room",
+    "the boss room for the signal going out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Guidelines for Production of Programmes in accordance with EBU R 128",
+      "url": "https://tech.ebu.ch/docs/tech/tech3343.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Production control room",
+      "url": "https://en.wikipedia.org/wiki/Production_control_room",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

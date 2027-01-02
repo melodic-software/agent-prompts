@@ -16,15 +16,15 @@
   "examples": [],
   "sources": [
     {
-      "title": "ColPali (Hugging Face)",
-      "url": "https://huggingface.co/blog/manu/colpali",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "MUVERA: Multi-Vector Retrieval via Fixed Dimensional Encodings",
       "url": "https://arxiv.org/abs/2405.19504",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ColPali (Hugging Face)",
+      "url": "https://huggingface.co/blog/manu/colpali",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

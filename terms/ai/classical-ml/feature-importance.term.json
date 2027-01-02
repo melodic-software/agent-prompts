@@ -1,0 +1,37 @@
+{
+  "term": "Feature importance",
+  "aka": [],
+  "meaning": "A ranking that shows which pieces of information the computer relied on most when making its guesses.",
+  "definition": "Score ranking how much each feature contributes to a model's predictions.",
+  "phrases": [
+    "Which columns matter most to my model?",
+    "why does the model care so much about zip code",
+    "bar chart of what drives the predictions",
+    "find useless inputs I can drop",
+    "show the client what influences the score",
+    "rank the factors behind churn predictions",
+    "what is the AI looking at to decide",
+    "weight of each variable in a forest of trees"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Permutation feature importance",
+      "url": "https://scikit-learn.org/stable/modules/permutation_importance.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bitrate Ladder Prediction Methods for Adaptive Video Streaming: A Review and Benchmark",
+      "url": "https://ar5iv.labs.arxiv.org/html/2310.15163",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is data leakage in machine learning?, IBM",
+      "url": "https://www.ibm.com/think/topics/data-leakage-machine-learning",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

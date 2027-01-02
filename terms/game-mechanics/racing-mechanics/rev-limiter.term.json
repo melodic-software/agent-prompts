@@ -1,0 +1,31 @@
+{
+  "term": "Rev limiter",
+  "aka": ["engine speed limiter"],
+  "meaning": "The engine stops speeding up and stutters or bangs when pushed too high in one gear.",
+  "definition": "Engine control that cuts fuel or ignition to stop engine speed exceeding a set maximum.",
+  "phrases": [
+    "car sound that stutters and bounces at the very top",
+    "engine goes brap-brap-brap when you hold the gas in neutral",
+    "my car game engine should stop climbing at max revs",
+    "needle hits the red and the sound starts chopping",
+    "vehicle stops accelerating until I shift up",
+    "popping noise while waiting at the start line, throttle flat",
+    "safety cut so the motor doesn't spin too fast",
+    "what makes that machine gun noise from a revving sports car"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rev limiter",
+      "url": "https://en.wikipedia.org/wiki/Rev_limiter",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Rev Matching: How to Blip the Throttle on Downshifts | drivingfast.net",
+      "url": "https://www.drivingfast.net/rev-matching/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

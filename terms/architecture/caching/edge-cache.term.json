@@ -1,0 +1,31 @@
+{
+  "term": "Edge cache",
+  "aka": [],
+  "meaning": "A nearby server holding copies of content so visitors far from the main server get it quickly.",
+  "definition": "Shared cache at a network location near users that answers requests without reaching the origin.",
+  "phrases": [
+    "Site is slow for visitors on other continents",
+    "serve files from a server close to the user",
+    "changed content but other countries still see the old one",
+    "keep copies around the world",
+    "reduce hits on our main server using nearby copies",
+    "response header says HIT from some city",
+    "video loads faster because a local server has it",
+    "Cloudflare stores my pages somewhere near visitors"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fastly: Shielding",
+      "url": "https://www.fastly.com/documentation/guides/concepts/shielding/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adaptive bitrate streaming",
+      "url": "https://en.wikipedia.org/wiki/Adaptive_bitrate_streaming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Update method",
+  "aka": ["update", "tick"],
+  "meaning": "The bit of code on each thing that runs again and again to move it forward a little.",
+  "definition": "Method the game loop calls on each object every frame or step to advance its behavior.",
+  "phrases": [
+    "function that runs every frame on my character",
+    "where do I put code that happens continuously",
+    "each object needs a chance to act repeatedly",
+    "the thing the engine calls over and over",
+    "make the enemy move a bit each frame",
+    "my script runs sixty times a second, what is it",
+    "per-object code called by the main loop",
+    "the repeating function where I check for input"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Fusion 2 | Shared Mode Basics 4 - Network Properties",
+      "url": "https://doc.photonengine.com/fusion/v2/tutorials/shared-mode-basics/4-network-properties",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Update Method · Sequencing Patterns · Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/update-method.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

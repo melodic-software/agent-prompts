@@ -1,0 +1,31 @@
+{
+  "term": "Delta Lake",
+  "aka": ["Delta"],
+  "meaning": "A layer over plain data files that keeps a change log, so updates are safe and you can look at older versions.",
+  "definition": "Open table format adding a transaction log over Parquet files for atomic, versioned changes.",
+  "phrases": [
+    "Make updates and deletes safe on files in cloud storage",
+    "Query yesterday's version of a big data table",
+    "Half-finished jobs leave broken data in our file store",
+    "Folder of data files with a log directory beside them",
+    "database-like guarantees on top of plain files",
+    "Databricks tables use which storage layer?",
+    "Is it a lake that only stores the changes?",
+    "Two jobs writing the same files corrupt each other"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What are deletion vectors? - Delta Lake Documentation",
+      "url": "https://docs.delta.io/latest/delta-deletion-vectors.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lakehouse: A New Generation of Open Platforms",
+      "url": "https://www.cidrdb.org/cidr2021/papers/cidr2021_paper17.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

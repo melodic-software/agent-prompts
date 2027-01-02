@@ -1,0 +1,49 @@
+{
+  "term": "RMSE",
+  "aka": ["Root mean squared error"],
+  "meaning": "One number for how far off number guesses are, in the same units, where large misses count much more than small ones.",
+  "definition": "Regression metric taking the square root of the mean squared prediction error.",
+  "phrases": [
+    "score my forecasts and punish big mistakes harder",
+    "what is the usual metric for predicting house prices",
+    "error measure with squares and then a square root",
+    "how far off are my predicted ratings",
+    "one huge miss should hurt the score a lot",
+    "compare two models that predict temperatures",
+    "lower is better number on a prediction leaderboard",
+    "like average error but squaring first"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Evaluating Predictor Accuracy, Amazon Forecast",
+      "url": "https://docs.aws.amazon.com/forecast/latest/dg/metrics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Metrics and scoring",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quantifying Point-Prediction Uncertainty in Neural Networks via Residual Estimation with an I/O Kernel",
+      "url": "https://arxiv.org/pdf/1906.00588",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding Game Balance with Quantitative Methods",
+      "url": "https://digital.lib.washington.edu/bitstreams/9817c1be-4389-4a4d-8f6f-8a5077d78330/download",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "How Far Behind Are Open Models?",
+      "url": "https://epoch.ai/blog/open-models-report",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

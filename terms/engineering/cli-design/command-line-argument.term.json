@@ -1,0 +1,43 @@
+{
+  "term": "Command-line argument",
+  "aka": ["arg"],
+  "meaning": "The extra words you type after a command, such as file names, that tell it what to act on.",
+  "definition": "String passed to a program on its command line after the command name.",
+  "phrases": [
+    "the words typed after a command name",
+    "how does my script get the file name I typed",
+    "what is sys.argv giving me",
+    "pass values into a program when starting it",
+    "copy takes source and destination, what are those",
+    "items after the command that are not options",
+    "launch a game with extra text settings",
+    "read what the user typed after the program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Static Analysis Results Interchange Format (SARIF) Version 2.1.0, OASIS",
+      "url": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "shm_open(3) - Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man3/shm_open.3.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command-line interface",
+      "url": "https://en.wikipedia.org/wiki/Command-line_interface",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

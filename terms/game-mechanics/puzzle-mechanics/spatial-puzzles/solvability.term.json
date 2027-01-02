@@ -11,7 +11,9 @@
     "windows freecell, game 11982, supposedly nobody can win it",
     "i moved everything everywhere and it never ends, maybe there is no end",
     "can this level be won",
-    "locksmith asks if there is any key for this lock or if it was built wrong"
+    "locksmith asks if there is any key for this lock or if it was built wrong",
+    "playability",
+    "solvability"
   ],
   "examples": [
     {
@@ -23,13 +25,13 @@
   ],
   "sources": [
     {
-      "title": "arxiv.org",
+      "title": "Playing Games with Algorithms: Algorithmic Combinatorial Game Theory",
       "url": "https://arxiv.org/pdf/cs/0106019",
       "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "ceur-ws.org",
+      "title": "Grammar Based Modular Level Generator for a Programming Puzzle Game",
       "url": "https://ceur-ws.org/Vol-2862/paper12.pdf",
       "kind": "academic",
       "checked": "2027-01-01"

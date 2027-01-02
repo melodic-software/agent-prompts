@@ -11,7 +11,9 @@
     "spark streaming cuts the live feed into small chunks, what is that style",
     "nothing happens for two seconds, then a bunch of records gets handled all together",
     "small chunks every second, nearly live",
-    "an elevator that waits a moment to fill up instead of taking each person alone"
+    "an elevator that waits a moment to fill up instead of taking each person alone",
+    "micro-batch",
+    "micro-batching"
   ],
   "examples": [],
   "sources": [

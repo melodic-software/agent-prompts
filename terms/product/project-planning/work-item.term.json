@@ -1,0 +1,37 @@
+{
+  "term": "Work item",
+  "aka": [],
+  "meaning": "One piece of work that gets its own card and moves along until it is finished.",
+  "definition": "Single unit of work tracked through a workflow from start to finish.",
+  "phrases": [
+    "generic name for tickets cards tasks and bugs",
+    "one thing on the board, whatever type it is",
+    "what do you call a single entry in the tracker",
+    "unit of work moving across columns",
+    "Azure DevOps calls them something",
+    "collective word for stories and defects",
+    "the individual jobs we count per week",
+    "a card on our kanban, formally"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Kanban Guide",
+      "url": "https://kanbanguides.org/english/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Define, capture, triage, and manage bugs in Azure Boards - Azure Boards | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/devops/boards/backlogs/manage-bugs",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Metrics for Understanding Flow",
+      "url": "https://agilealliance.org/wp-content/uploads/2015/12/ExperienceReport.2014.Power_.pdf",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

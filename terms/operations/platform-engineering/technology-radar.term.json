@@ -1,0 +1,37 @@
+{
+  "term": "Technology radar",
+  "aka": ["tech radar"],
+  "meaning": "A circle-shaped chart showing which tools a company recommends, is trying, is watching or wants to stop using.",
+  "definition": "Periodically updated chart sorting technologies into adopt, trial, assess and hold.",
+  "phrases": [
+    "chart of which tools we should and should not use",
+    "circle diagram with rings adopt and hold",
+    "tell developers which frameworks are approved",
+    "keep track of new technology we are evaluating",
+    "teams pick random languages, we need guidance",
+    "poster with dots for tools in four quarters",
+    "how to announce a library is being phased out",
+    "shared list of recommended and experimental tech"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Micro Frontends, Martin Fowler",
+      "url": "https://martinfowler.com/articles/micro-frontends.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Progressive context disclosure | Technology Radar | Thoughtworks Brazil",
+      "url": "https://www.thoughtworks.com/en-br/radar/techniques/progressive-context-disclosure",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The Testing Trophy and Testing Classifications - Kent C. Dodds",
+      "url": "https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

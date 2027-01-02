@@ -1,0 +1,43 @@
+{
+  "term": "CWE",
+  "aka": ["Common Weakness Enumeration"],
+  "meaning": "A numbered public list of the kinds of mistakes that make software unsafe, so tools and people can name them alike.",
+  "definition": "Community catalog of software and hardware weakness types, each with a numbered identifier.",
+  "phrases": [
+    "Scanner report shows a number for the type of flaw",
+    "What is the standard ID for a kind of coding mistake?",
+    "I want findings grouped by category of bug",
+    "list of common programming errors that cause security holes",
+    "number 79 next to a cross site scripting warning",
+    "catalog of flaw types, not individual product bugs",
+    "how do tools agree on naming weaknesses",
+    "top dangerous software mistakes list with numbers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CWE-409: Improper Handling of Highly Compressed Data",
+      "url": "https://cwe.mitre.org/data/definitions/409.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSIRT Services Framework (FIRST)",
+      "url": "https://www.first.org/standards/frameworks/csirts/csirt_services_framework_v2.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Program Analysis",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Off-by-one error",
+      "url": "https://en.wikipedia.org/wiki/Off-by-one_error",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

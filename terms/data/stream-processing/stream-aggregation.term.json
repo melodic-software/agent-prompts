@@ -1,0 +1,31 @@
+{
+  "term": "Stream aggregation",
+  "aka": ["aggregation"],
+  "meaning": "Continuously adding up, counting or averaging data as it flows in, keeping a running result.",
+  "definition": "Stateful operator that combines many stream events into summary values, often per key or window.",
+  "phrases": [
+    "Keep a running total of sales as events arrive",
+    "Count clicks per minute from a live feed",
+    "Average sensor readings continuously",
+    "Live dashboard needs totals updated with each event",
+    "roll many incoming records into one summary",
+    "Memory grows because sums per user are kept forever",
+    "Is it collecting all the streams into one pipe?",
+    "Sum each player's score from the live match feed"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Spark Structured Streaming Programming Guide",
+      "url": "https://spark.apache.org/docs/3.5.1/structured-streaming-programming-guide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kafka Streams Concepts (Confluent)",
+      "url": "https://docs.confluent.io/platform/current/streams/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

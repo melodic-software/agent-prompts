@@ -1,0 +1,37 @@
+{
+  "term": "Write model",
+  "aka": ["command model"],
+  "meaning": "The side of a system that takes requests to change things and checks the rules before saving them.",
+  "definition": "Model that handles commands and enforces invariants, kept separate from the read model.",
+  "phrases": [
+    "the part that processes changes, not the reading part",
+    "where business rules run before data is saved",
+    "split saving and viewing into two designs",
+    "what handles the commands in a split read write system",
+    "model used only for updates",
+    "the side aggregates live on",
+    "one design for changing data, another for showing it",
+    "changing side of the app in that event setup"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CQRS pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marten: Projections",
+      "url": "https://martendb.io/events/projections/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CQRS (Martin Fowler)",
+      "url": "https://martinfowler.com/bliki/CQRS.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

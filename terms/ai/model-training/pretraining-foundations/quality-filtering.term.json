@@ -1,0 +1,31 @@
+{
+  "term": "Quality filtering",
+  "aka": ["data quality filtering"],
+  "meaning": "Before an AI learns from web pages, spam, gibberish and badly written pages are sorted out, so that only worthwhile text remains.",
+  "definition": "Data filtering that removes low-quality examples using heuristics or classifier scores.",
+  "phrases": [
+    "AI learned from junk pages and now writes like an advertisement",
+    "throw out spam and nonsense from scraped web text",
+    "how do they choose which web pages a chatbot learns from",
+    "half of my crawl is cookie banners and keyword soup, what should stay in",
+    "fineweb-edu kept only pages that look like teaching material, how",
+    "each web page gets a score from 0 to 5, under 3 is binned",
+    "remove low-grade web text pretraining",
+    "sorting out rotten apples before making juice, but it is reading for a chatbot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Large-scale Near-deduplication Behind BigCode (Hugging Face)",
+      "url": "https://huggingface.co/blog/dedup",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How Far Behind Are Open Models?",
+      "url": "https://epoch.ai/blog/open-models-report",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

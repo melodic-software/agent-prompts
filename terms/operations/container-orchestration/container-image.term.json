@@ -1,0 +1,43 @@
+{
+  "term": "Container image",
+  "aka": ["Docker image", "image"],
+  "meaning": "A sealed bundle holding a program and everything it needs, which can be copied anywhere and started.",
+  "definition": "Immutable package of an application, its dependencies and filesystem, from which containers are started.",
+  "phrases": [
+    "the packaged app I push and pull from a registry",
+    "what do containers actually start from",
+    "bundle of program plus libraries that runs anywhere",
+    "download the ready-made box then run it",
+    "it works on my laptop, ship the whole setup",
+    "snapshot used to launch many identical copies",
+    "the thing docker build produces",
+    "docker picture versus running one, which is which"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for selecting the right services - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/select-services",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Simplify Local Development and Testing with Docker and Testcontainers",
+      "url": "https://www.docker.com/resources/testcontainers-on-demand-training/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The Distributed System ToolKit: Patterns for Composite Containers",
+      "url": "https://kubernetes.io/blog/2015/06/the-distributed-system-toolkit-patterns/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Open Policy Agent: Bundles",
+      "url": "https://www.openpolicyagent.org/docs/management-bundles",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

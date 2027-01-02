@@ -11,7 +11,9 @@
     "the resample option in photoshop that says smoother gradients next to it",
     "in the scale window the choice after linear makes my enlarged picture look crisper",
     "4x4 pixel curve photo enlargement",
-    "cubist something, for blowing up pictures, my photo teacher said it"
+    "cubist something, for blowing up pictures, my photo teacher said it",
+    "bicubic",
+    "cubic"
   ],
   "examples": [],
   "sources": [
@@ -22,7 +24,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "docs.blender.org",
+      "title": "GPU Compositor - Blender 4.2 LTS Manual",
       "url": "https://docs.blender.org/manual/sl/4.2/compositing/realtime_compositor.html",
       "kind": "official",
       "checked": "2027-01-01"

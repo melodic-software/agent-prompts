@@ -1,0 +1,50 @@
+{
+  "term": "Head-mounted camera",
+  "aka": ["HMC", "head-mounted camera rig"],
+  "meaning": "A small device on an arm in front of an actor's face, fixed to a helmet, that films every expression while the actor moves around freely.",
+  "definition": "Helmet-mounted camera rig facing the performer's face, capturing facial performance while they move freely.",
+  "phrases": [
+    "helmet with a little arm that films the actor's face",
+    "record my facial expressions while I run and jump",
+    "what actors wear on their heads in making-of clips of Avatar",
+    "need faces close up while the performers fight, a tripod can't keep up",
+    "making of planet of the apes, andy serkis with a gadget dangling before his nose",
+    "bike helmet with a stick, and at the end something is filming my mouth",
+    "helmet rig filming actor's expressions",
+    "miner's lamp the wrong way round, it points back at your own mouth"
+  ],
+  "examples": [
+    {
+      "work": "Hellblade: Senua's Sacrifice",
+      "kind": "game",
+      "year": 2017,
+      "how": "The lead actor's face was filmed from a helmet while she performed."
+    },
+    {
+      "work": "Avatar",
+      "kind": "film",
+      "year": 2009,
+      "how": "Actors wore small cameras that recorded their expressions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Is Face Tracking? How It Works and Uses",
+      "url": "https://unity.com/glossary/face-tracking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Action unit intensity regression for facial MoCap aimed towards digital humans",
+      "url": "https://link.springer.com/article/10.1007/s11042-024-19400-8",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Head-mounted camera (HMC) - The Virtual Production Glossary",
+      "url": "https://vpglossary.com/vpglossary/head-mounted-camera-hmc/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

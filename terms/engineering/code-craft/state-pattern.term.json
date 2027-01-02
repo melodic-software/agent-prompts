@@ -1,0 +1,31 @@
+{
+  "term": "State pattern",
+  "aka": [],
+  "meaning": "Giving each mode of a thing its own piece of code and swapping them, instead of many if checks.",
+  "definition": "Behavioral design pattern in which an object delegates behavior to interchangeable objects representing its current state.",
+  "phrases": [
+    "my character code is a mess of if flags",
+    "each mode like jumping or swimming should be its own class",
+    "object behaves differently depending on what it is doing",
+    "clean up a giant switch statement about modes",
+    "swap behavior when the thing changes condition",
+    "the classic programming recipe for changing behavior by mode",
+    "hero can jump twice because booleans conflict",
+    "door code for open, closed and locked without spaghetti"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "State pattern",
+      "url": "https://en.wikipedia.org/wiki/State_pattern",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "State - Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/state.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

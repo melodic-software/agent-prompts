@@ -1,0 +1,37 @@
+{
+  "term": "MCP server",
+  "aka": [],
+  "meaning": "A small program that offers your service to AI assistants, so they can look things up and carry out actions in it.",
+  "definition": "Program that exposes tools, resources and prompts to AI applications over the Model Context Protocol.",
+  "phrases": [
+    "make my database usable from an AI chat app",
+    "small program that gives the assistant new abilities",
+    "what do I install so the AI can read my tickets",
+    "wrap our API so coding agents can call it",
+    "the add-on in the settings that gives Claude more actions",
+    "service that publishes actions for language models to use",
+    "I need a backend the chatbot plugs into",
+    "where does the code for the assistant connector actually live"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture overview (Model Context Protocol)",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PagerDuty Documentation",
+      "url": "https://docs.pagerduty.com/llms-full.txt",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Model Context Protocol (MCP)? | IBM",
+      "url": "https://www.ibm.com/think/topics/model-context-protocol",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

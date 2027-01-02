@@ -1,0 +1,49 @@
+{
+  "term": "DevOps",
+  "aka": [],
+  "meaning": "The people who write software and those who keep it running working as one, with lots of automation.",
+  "definition": "Culture and practices in which development and operations share responsibility for building, releasing and running software.",
+  "phrases": [
+    "developers throw code over the wall to the server people",
+    "one team that both builds and runs the software",
+    "what is the job mixing coding and server administration",
+    "faster releases by breaking down walls between departments",
+    "automate the path from programmer to production",
+    "I want coders to care about what happens after release",
+    "way of working where nobody says it is another team's job",
+    "role posting asking for pipelines, cloud and scripting"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is DevOps? Culture, Workflow and Tools",
+      "url": "https://unity.com/glossary/devops",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Operational Excellence cloud design principles - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/principles",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is DevOps? | Octopus",
+      "url": "https://octopus.com/devops/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE - SRE vs DevOps, Similarity and Difference",
+      "url": "https://sre.google/workbook/how-sre-relates/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is DevSecOps? A Guide to Building Secure Software - Jama Software",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/meeting-regulatory-compliance-and-industry-standards/what-is-devsecops-a-guide-to-building-secure-software/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

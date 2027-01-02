@@ -1,0 +1,49 @@
+{
+  "term": "Scrollbar",
+  "aka": [],
+  "meaning": "The thin strip at the side of a page or box that shows how far down you are and can be dragged.",
+  "definition": "Control showing the viewport’s position within longer content and letting the user scroll it.",
+  "phrases": [
+    "the thin strip on the right I drag to move down",
+    "hide that ugly gray slider next to the text",
+    "how can people tell there is more below",
+    "style the sliding thing beside a long list",
+    "the bar that shrinks when the page is long",
+    "my box has two of those up and down strips",
+    "drag a little handle to get to the bottom",
+    "sideways slider appears and the page wobbles"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.2",
+      "url": "https://www.w3.org/TR/wai-aria-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Screens and Screen Language — Ren'Py Documentation",
+      "url": "https://www.renpy.org/doc/html/screens.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ScrollTrigger, GSAP",
+      "url": "https://gsap.com/docs/v3/Plugins/ScrollTrigger/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "View, Android API reference",
+      "url": "https://developer.android.com/reference/android/view/View",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using container scroll-state queries",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_conditional_rules/Container_scroll-state_queries",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "F1 score",
+  "aka": ["F1", "F1 measure"],
+  "meaning": "One number for how good a yes or no detector is, balancing false alarms against misses.",
+  "definition": "Classification metric: harmonic mean of precision and recall, weighting both equally.",
+  "phrases": [
+    "one number combining false alarms and misses",
+    "accuracy looks great but my model misses everything rare",
+    "score that balances catching things and being right",
+    "metric for spam detector with unbalanced data",
+    "average of precision and recall but the special kind",
+    "compare two classifiers with a single figure",
+    "the number between 0 and 1 in my classification report",
+    "how good is my yes no model overall"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Metrics and scoring",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Domain-Region Based Evaluation of ML Performance Robustness to Covariate Shift",
+      "url": "https://arxiv.org/pdf/2304.08855v1.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "User Awareness and Defenses Against Sockpuppet Friend Invitations in Facebook",
+      "url": "https://par.nsf.gov/servlets/purl/10394734",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Precision and recall",
+      "url": "https://en.wikipedia.org/wiki/Precision_and_recall",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is a confusion matrix? | IBM",
+      "url": "https://www.ibm.com/think/topics/confusion-matrix",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

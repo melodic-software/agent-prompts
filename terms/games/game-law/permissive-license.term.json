@@ -1,0 +1,37 @@
+{
+  "term": "Permissive license",
+  "aka": [],
+  "meaning": "Free code that you may use in a paid, closed product, as long as you keep the credit and notice that came with it.",
+  "definition": "Open-source license that allows reuse, change and redistribution with few conditions, without requiring derivatives to stay open.",
+  "phrases": [
+    "Which free code can I put in a game I sell?",
+    "I found a library; must I publish my own source if I use it?",
+    "Open code rules that only ask me to credit the author",
+    "Need dependencies that will not force my project to be public",
+    "What kind of free software terms are the least strict?",
+    "The file at the top says MIT, what does that let me do?",
+    "I thought all free code made my whole game free too",
+    "Check my libraries and keep only ones safe for closed products"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Legal Side of Open Source",
+      "url": "https://opensource.guide/legal/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "StepMania",
+      "url": "https://en.wikipedia.org/wiki/StepMania",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dow from FOLDOC",
+      "url": "https://foldoc.org/dow",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

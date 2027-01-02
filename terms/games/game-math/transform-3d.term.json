@@ -1,0 +1,37 @@
+{
+  "term": "Transform (3D)",
+  "aka": ["transform", "transformation"],
+  "meaning": "Where an object is, which way it is turned and how big it is, stored together.",
+  "definition": "Position, rotation and scale placing an object relative to a parent or the world.",
+  "phrases": [
+    "the position, turn and size values of an object",
+    "move rotate and resize a thing in my game",
+    "inspector box with X Y Z for place and angle",
+    "child object follows the parent but shrinks oddly",
+    "copy where one object is and how it is oriented",
+    "what combines placement and scale in a 3D engine",
+    "reset my model to zero location and normal size",
+    "order of scaling, turning and moving gives different results"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Transforms - Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/class-Transform.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skeletal Mesh Sockets in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/skeletal-mesh-sockets-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Retargeting 3D Skeletons — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/retargeting_3d_skeletons.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

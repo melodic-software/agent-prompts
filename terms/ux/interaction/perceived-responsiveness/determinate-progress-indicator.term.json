@@ -11,7 +11,8 @@
     "windows update screen counting up to 100 percent before the restart",
     "the number goes 10, 20, 30 while the line gets longer",
     "loading with percentage and time left",
-    "like the sat nav telling me how many miles remain, but for saving a file"
+    "like the sat nav telling me how many miles remain, but for saving a file",
+    "determinate progress"
   ],
   "examples": [],
   "sources": [
@@ -22,7 +23,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "mobbin.com",
+      "title": "Progress Indicator UI Design: Best practices, Design variants & Examples",
       "url": "https://mobbin.com/glossary/progress-indicator",
       "kind": "reference",
       "checked": "2027-01-01"

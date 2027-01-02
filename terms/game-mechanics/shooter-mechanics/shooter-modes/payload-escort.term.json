@@ -1,0 +1,57 @@
+{
+  "term": "Payload escort",
+  "aka": ["payload", "payload mode", "Escort the payload"],
+  "meaning": "One team moves a cart along a fixed track by staying close to it, while the other team tries to stop it before time runs out.",
+  "definition": "Team mode in which attackers push a payload along a fixed route while defenders block it.",
+  "phrases": [
+    "mode where you stand next to a cart to make it move",
+    "one team pushes a bomb on rails to the enemy base",
+    "the slow vehicle that my Overwatch team has to walk beside",
+    "one side should have something slow to protect while the others keep holding it up",
+    "the little mine cart with a bomb in tf2 that rolls as long as blue players are near",
+    "when i stand by the car it drives, when i leave it stops",
+    "push cart, rails, attack and defend",
+    "removal man here, my team walks beside the wagon to its address and the others block the road"
+  ],
+  "examples": [
+    {
+      "work": "Marvel Rivals",
+      "kind": "game",
+      "year": 2024,
+      "how": "One mode has attackers move a vehicle past defenders."
+    },
+    {
+      "work": "Overwatch",
+      "kind": "game",
+      "year": 2016,
+      "how": "Attackers walk beside a vehicle to move it along a street."
+    },
+    {
+      "work": "Team Fortress 2",
+      "kind": "game",
+      "year": 2007,
+      "how": "One team pushes a bomb cart along rails into a base."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Team Fortress 2",
+      "url": "https://en.wikipedia.org/wiki/Team_Fortress_2",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Circulation | The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/layout/flow/circulation",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Payload, Official Team Fortress Wiki",
+      "url": "https://wiki.teamfortress.com/wiki/Payload",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

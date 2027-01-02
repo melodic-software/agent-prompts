@@ -1,0 +1,49 @@
+{
+  "term": "RTMP",
+  "aka": ["Real-Time Messaging Protocol"],
+  "meaning": "The usual way streaming software sends your live picture up to a platform, using a server address and a secret key.",
+  "definition": "TCP-based protocol long used for live ingest from an encoder to a streaming server.",
+  "phrases": [
+    "Streaming site gives me a server address and key, what protocol?",
+    "How does my broadcast software send live video to the platform?",
+    "Old Flash era way of pushing live video",
+    "I want to go live from my encoder to a server",
+    "send live video up using server address and key",
+    "Is it what viewers use to watch the stream?",
+    "My camera can push live to a custom server, how?",
+    "Connection drops between my computer and the streaming service"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Custom Production Virtual Event Playbook: During the event – Microsoft Adoption",
+      "url": "https://adoption.microsoft.com/virtual-event-playbook/custom-production/during-the-event",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Encoders | Dolby OptiView Documentation",
+      "url": "https://optiview.dolby.com/docs/millicast/software-encoders/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Live Streaming",
+      "url": "https://en.wikipedia.org/wiki/HTTP_Live_Streaming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is RTMP pass-through | Video Glossary | Mux",
+      "url": "https://www.mux.com/video-glossary/rtmp-pass-through",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

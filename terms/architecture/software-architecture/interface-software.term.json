@@ -16,15 +16,15 @@
   "examples": [],
   "sources": [
     {
-      "title": "arxiv.org",
-      "url": "https://arxiv.org/pdf/1709.00084",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "REL04-BP02 Implement loosely coupled dependencies - AWS Well-Architected Framework",
       "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/rel04-bp02.html",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Behavior Trees in Robotics and AI: An Introduction",
+      "url": "https://arxiv.org/pdf/1709.00084",
+      "kind": "academic",
       "checked": "2027-01-01"
     }
   ]

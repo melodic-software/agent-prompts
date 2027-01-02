@@ -1,0 +1,37 @@
+{
+  "term": "Contact point",
+  "aka": ["contact"],
+  "meaning": "The exact spot where two objects are touching in a physics simulation.",
+  "definition": "Position where two colliders touch or overlap, at which the solver applies impulses.",
+  "phrases": [
+    "Where exactly did these two objects touch?",
+    "Spawn sparks at the spot of the crash",
+    "Get the position of a hit from the collision event",
+    "Box wobbles on the floor with only one touching spot",
+    "Draw little dots where bodies meet in debug view",
+    "Decal should appear where the bullet object struck",
+    "The place where the push from a crash is applied",
+    "Sound should come from the spot of impact"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Speculative CCD (Unity Manual)",
+      "url": "https://docs.unity3d.com/Manual/speculative-ccd.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bullet Solver",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/bulletrbdsolver.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Advanced Collision Detection — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/AdvancedCollisionDetection.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Reframing in post",
+  "aka": ["reframing", "repositioning"],
+  "meaning": "Changing which part of the recorded image is visible after filming, by enlarging and shifting it, for example to center a person or remove a microphone.",
+  "definition": "Recropping a shot in post by scaling, repositioning or rotating it within the frame.",
+  "phrases": [
+    "microphone visible at the top, can I crop it out later",
+    "turn a wide video into a vertical one and keep the person visible",
+    "filmed bigger than needed so the framing can be chosen later",
+    "i filmed her too far left and we can't shoot it again",
+    "insta360 app lets me pick afterward where the camera was looking",
+    "can i move the picture over a bit so his head isn't chopped off",
+    "zoom and shift shot after filming",
+    "i crop my photos at home later, what is that with moving pictures"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is a Megapixel? | Cropping, Print Size and Sharpness | FilmDaft",
+      "url": "https://filmdaft.com/what-is-a-megapixel-definition-resolution-cropping-print-size-and-real-world-sharpness/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

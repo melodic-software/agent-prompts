@@ -1,0 +1,43 @@
+{
+  "term": "Unit (strategy games)",
+  "aka": ["unit"],
+  "meaning": "One of the soldiers, vehicles or groups that you command and move around the battlefield.",
+  "definition": "Individually selectable or movable game entity that acts on the map under a player's command.",
+  "phrases": [
+    "each little soldier or tank I can order around",
+    "what do you call the pieces I control on the map",
+    "things built in the barracks that move and fight",
+    "I want one thing players select and send somewhere",
+    "generic word for troops and vehicles together",
+    "the guys I box select with the mouse",
+    "single playable pawn in a battle game",
+    "workers and fighters, what covers them all"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Newbie Guide - Zero-K",
+      "url": "https://zero-k.info/mediawiki/Newbie_Guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Patterns for Voice Interaction in Games",
+      "url": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/ec0a989c-f586-5d01-b847-8f10fbd3cde8/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Negative optimization on Moon Base Callisto",
+      "url": "https://www.skeletoncodemachine.com/p/undaunted-callisto",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Implementing Coordinated Movement (Game Developer)",
+      "url": "https://www.gamedeveloper.com/programming/implementing-coordinated-movement",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

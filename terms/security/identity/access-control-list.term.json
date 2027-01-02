@@ -1,0 +1,31 @@
+{
+  "term": "Access control list",
+  "aka": ["ACL"],
+  "meaning": "A list on each item saying who is allowed to do what with it.",
+  "definition": "List attached to a resource stating which principals may perform which operations.",
+  "phrases": [
+    "share this folder with these people only",
+    "table of who can read or edit each file",
+    "permissions listed on the object itself",
+    "the sharing dialog with viewer and editor names",
+    "block certain addresses with a rule list on the router",
+    "per item list of allowed users",
+    "alternative to giving roles for permissions",
+    "who has access to this bucket, where is that stored"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Overlay Filesystem - The Linux Kernel documentation",
+      "url": "https://docs.kernel.org/filesystems/overlayfs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Computer security",
+      "url": "https://en.wikipedia.org/wiki/Computer_security",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

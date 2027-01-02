@@ -16,25 +16,19 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Type system concepts — typing documentation",
+      "title": "Type system concepts, Python typing specification",
       "url": "https://typing.python.org/en/latest/spec/concepts.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Introduction to Debugging - The Debugging Book",
-      "url": "https://www.debuggingbook.org/html/Intro_Debugging.html",
-      "kind": "trade",
+      "title": "Python scripting",
+      "url": "https://www.sidefx.com/docs/houdini/hom/index.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "arxiv.org",
+      "title": "A Python Engine for Teaching Artificial Intelligence in Games",
       "url": "https://arxiv.org/pdf/1511.07714",
       "kind": "academic",
       "checked": "2027-01-01"
@@ -46,14 +40,20 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Python scripting",
-      "url": "https://www.sidefx.com/docs/houdini/hom/index.html",
-      "kind": "official",
+      "title": "Introduction to Software Testing - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/Intro_Testing.html",
+      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "Introduction to Software Testing - The Fuzzing Book",
-      "url": "https://www.fuzzingbook.org/html/Intro_Testing.html",
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Introduction to Debugging, The Debugging Book",
+      "url": "https://www.debuggingbook.org/html/Intro_Debugging.html",
       "kind": "trade",
       "checked": "2027-01-01"
     }

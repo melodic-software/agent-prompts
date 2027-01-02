@@ -16,33 +16,33 @@
   "examples": [],
   "sources": [
     {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Protection of Information in Computer Systems",
+      "url": "https://web.mit.edu/Saltzer/www/publications/protection/Basic.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Protection of Information in Computer Systems, University of Virginia copy",
+      "url": "https://www.cs.virginia.edu/~evans/cs551/saltzer/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Glossary of computer science",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "Basic Principles Of Information Protection",
-      "url": "https://web.mit.edu/Saltzer/www/publications/protection/Basic.html",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Saltzer and Schroeder, The Protection of Information in Computer Systems",
-      "url": "https://www.cs.virginia.edu/~evans/cs551/saltzer/",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Local-first software: You own your data, in spite of the cloud",
       "url": "https://www.inkandswitch.com/essay/local-first/",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "AWS Glossary - AWS Glossary",
-      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
-      "kind": "official",
       "checked": "2027-01-01"
     }
   ]

@@ -1,0 +1,49 @@
+{
+  "term": "Context engineering",
+  "aka": [],
+  "meaning": "Choosing what an AI gets to read before it answers, so it has what it needs and nothing that distracts it.",
+  "definition": "Design of everything a model receives at each step: instructions, examples, tools, retrieved data and history.",
+  "phrases": [
+    "how do I decide what the model gets to see",
+    "my agent gets dumber when the chat gets long",
+    "feed the AI only the information that matters",
+    "bigger skill than writing one good instruction",
+    "managing what goes into the memory window of the model",
+    "the model has too much junk to read",
+    "curating files, history and examples for each request",
+    "new word people use instead of writing clever instructions"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Context Engineering for AI Agents: How to Build Better Agent Context",
+      "url": "https://www.jetbrains.com/pages/ai-agents/architecture/context-engineering/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Search tools for context engineering | Elasticsearch Labs",
+      "url": "https://www.elastic.co/search-labs/blog/search-tools-context-engineering",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "GraphRAG",
+      "url": "https://en.wikipedia.org/wiki/GraphRAG",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Context Engineering? | IBM",
+      "url": "https://www.ibm.com/think/topics/context-engineering",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Context engineering for agents (LangChain)",
+      "url": "https://blog.langchain.com/context-engineering-for-agents/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

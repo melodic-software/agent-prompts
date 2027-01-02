@@ -1,0 +1,49 @@
+{
+  "term": "Identity matrix",
+  "aka": ["identity"],
+  "meaning": "The starting grid of numbers for transforms that changes nothing: ones from corner to corner and zeros everywhere else.",
+  "definition": "Square matrix with ones on the diagonal and zeros elsewhere, leaving any vector unchanged.",
+  "phrases": [
+    "What do I set a transform to so nothing changes?",
+    "Grid with ones on the diagonal and zeros elsewhere",
+    "Reset an object's position, turn and size matrix",
+    "Default value before applying any movement to points",
+    "My object vanished because the matrix was all zeros",
+    "The do-nothing version of a transform",
+    "What is the number one but for grids of numbers?",
+    "Initialize bone transforms to neutral"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DirectX Raytracing (DXR) Functional Spec",
+      "url": "https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Matrices and transforms — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/math/matrices_and_transforms.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Paint Servers: Gradients and Patterns - SVG 2 Working Draft, 2015",
+      "url": "https://www.w3.org/TR/2015/WD-SVG2-20150915/pservers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Invertible matrix",
+      "url": "https://en.wikipedia.org/wiki/Invertible_matrix",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

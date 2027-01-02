@@ -1,0 +1,49 @@
+{
+  "term": "Process (operating system)",
+  "aka": ["process"],
+  "meaning": "A program that is currently running, kept in its own walled-off space by the computer.",
+  "definition": "Running instance of a program with its own address space and resources, containing threads.",
+  "phrases": [
+    "what is each entry in Task Manager",
+    "kill the stuck program that is still running in the background",
+    "one app crashes but the others keep working, why",
+    "running copy of a program with its own memory",
+    "my server starts several separate copies of itself",
+    "what has a PID number in Linux",
+    "browser shows many entries for one window",
+    "difference between a program on disk and a running one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "mlock(2), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man2/mlock.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 21: Concurrency",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/21-concurrency/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Process Definition - What is a computer process?",
+      "url": "https://techterms.com/definition/process",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Memory paging",
+      "url": "https://en.wikipedia.org/wiki/Memory_paging",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

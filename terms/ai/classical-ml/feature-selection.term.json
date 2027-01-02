@@ -16,21 +16,9 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "12. Common pitfalls and recommended practices — scikit-learn 1.10.0 documentation",
+      "title": "Common pitfalls and recommended practices",
       "url": "https://scikit-learn.org/stable/common_pitfalls.html",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "ciir.cs.umass.edu",
-      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
-      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
@@ -38,6 +26,18 @@
       "url": "https://ch.mathworks.com/help/stats/train-regression-models-in-regression-learner-app.html",
       "kind": "official",
       "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
     }
   ]
 }

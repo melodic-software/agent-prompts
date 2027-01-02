@@ -1,0 +1,37 @@
+{
+  "term": "Version vector",
+  "aka": [],
+  "meaning": "Each stored copy of an item carries a count of changes per machine, which shows whether one copy is newer or both were changed separately and clash.",
+  "definition": "Per-replica update counters that show whether one data version supersedes another or they conflict.",
+  "phrases": [
+    "phone and laptop both changed the same file, which copy is newer",
+    "notice that two copies were edited separately instead of overwriting one",
+    "sync tool created a conflict file after I edited offline on two computers",
+    "my sync app cannot tell if the laptop file is newer or just different",
+    "riak hands me two siblings because neither copy came after the other",
+    "each copy of the file has little counters, like laptop 3 and phone 5",
+    "edit counters per device detect conflict",
+    "two cooks scribbled in copies of one recipe, is one later or do they clash"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Session Guarantees for Weakly Consistent Replicated Data",
+      "url": "https://www.cs.cornell.edu/courses/cs734/2000FA/cached%20papers/SessionGuaranteesPDIS_1.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Version vector",
+      "url": "https://en.wikipedia.org/wiki/Version_vector",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Essential Barbara Liskov - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2014/09/21/liskov-pub.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "H.264",
+  "aka": ["AVC", "Advanced Video Coding", "MPEG-4 Part 10"],
+  "meaning": "The most common way video is compressed, which plays on nearly every phone, browser and television.",
+  "definition": "Block-based video coding standard, widely decoded in hardware, balancing quality and file size.",
+  "phrases": [
+    "Which video format plays on basically everything?",
+    "My video will not open on old phones, what safe compression?",
+    "The usual compression inside ordinary MP4 files",
+    "Upload site asks for the most compatible video encoding",
+    "standard video compression works everywhere",
+    "Is MP4 the compression or is there another name inside it?",
+    "I need the safe default for sharing clips with clients",
+    "Camera records in a common format, what is it called?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bitrate Ladder Prediction Methods for Adaptive Video Streaming: A Review and Benchmark",
+      "url": "https://ar5iv.labs.arxiv.org/html/2310.15163",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Discrete cosine transform",
+      "url": "https://en.wikipedia.org/wiki/Discrete_cosine_transform",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web video codec guide - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "5 Value-Packed 5K and 6K Video Cameras for Quality Productions | FilmDaft",
+      "url": "https://filmdaft.com/5k-and-6k-affordable-video-cameras/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "H.264 (AVC) Explained: Profiles, Hardware and WebRTC Support",
+      "url": "https://bloggeek.me/webrtcglossary/h-264/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

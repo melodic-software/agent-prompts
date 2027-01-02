@@ -11,24 +11,26 @@
     "premiere saves a file named after apple's old editing program",
     "i open it in a text editor and see sequence, track, clipitem in brackets",
     "apple edit exchange text file",
-    "an interpreter between two video programs, somehow from apple"
+    "an interpreter between two video programs, somehow from apple",
+    "XML",
+    "AAF"
   ],
   "examples": [],
   "sources": [
     {
-      "title": "developer.apple.com",
+      "title": "Elements Catalog",
       "url": "https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/FinalCutPro_XML/Elements/Elements.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "helpx.adobe.com",
+      "title": "Export projects as Final Cut Pro XML in Premiere | Premiere",
       "url": "https://helpx.adobe.com/premiere/desktop/render-and-export/export-files/export-a-project-as-a-final-cut-pro-xml-file.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "learn.foundry.com",
+      "title": "Exporting Sequences as EDL, OTIO, and XML",
       "url": "https://learn.foundry.com/nuke/17.1/content/timeline_environment/exporting/exporting_edls_and_xmls.html",
       "kind": "official",
       "checked": "2027-01-01"

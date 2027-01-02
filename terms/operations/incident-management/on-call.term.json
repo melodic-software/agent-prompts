@@ -1,0 +1,43 @@
+{
+  "term": "On-call",
+  "aka": [],
+  "meaning": "It is your turn to have the phone and jump in if something breaks, even at night.",
+  "definition": "Duty of being reachable to respond to urgent problems during an assigned period.",
+  "phrases": [
+    "I have to carry the pager this week",
+    "who gets woken up when the server dies",
+    "set up a schedule for night emergencies",
+    "being reachable outside office hours for breakages",
+    "paid to wait in case the system fails",
+    "my phone rings at 3am for work alerts",
+    "whose turn is it to fix urgent stuff",
+    "the duty shift engineers complain about"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Group alert notifications (Grafana documentation)",
+      "url": "https://grafana.com/docs/grafana/latest/alerting/fundamentals/notifications/group-alert-notifications/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "On-Call, The Site Reliability Workbook",
+      "url": "https://sre.google/workbook/on-call/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Operational Reviews (in-product) | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/incident-management/analytics/operational-reviews",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incident Response Roles & Responsibilities | Atlassian",
+      "url": "https://www.atlassian.com/incident-management/incident-response/roles-responsibilities",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

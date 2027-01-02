@@ -16,14 +16,8 @@
   "examples": [],
   "sources": [
     {
-      "title": "developer.apple.com",
+      "title": "Elements Catalog",
       "url": "https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/FinalCutPro_XML/Elements/Elements.html",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "docs.rs",
-      "url": "https://docs.rs/oximedia-edit/0.1.8/src/oximedia_edit/export.rs.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
@@ -31,6 +25,12 @@
       "title": "SMPTE timecode",
       "url": "https://en.wikipedia.org/wiki/SMPTE_timecode",
       "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "export.rs - source",
+      "url": "https://docs.rs/oximedia-edit/0.1.8/src/oximedia_edit/export.rs.html",
+      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

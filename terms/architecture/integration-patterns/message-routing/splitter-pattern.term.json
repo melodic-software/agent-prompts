@@ -1,0 +1,31 @@
+{
+  "term": "Splitter pattern",
+  "aka": ["splitter", "message splitter"],
+  "meaning": "One notice contains a whole list, such as an order with many items. It is broken into separate notices so that each item can be handled by itself.",
+  "definition": "Filter that breaks a composite message into separate messages, typically one per element.",
+  "phrases": [
+    "an order has ten items, and each must go to a different warehouse",
+    "break one big message into one message per line",
+    "a single faulty row blocks the whole uploaded list",
+    "one wrong line in the upload should not stop the other 499",
+    "amazon makes three parcels out of one order, our program should do that with messages",
+    "a list with twenty lines goes in and twenty little messages come out",
+    "one message into many, per item",
+    "the cook tears the order slip into starter, main and dessert and hands out the bits"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Spring Framework",
+      "url": "https://en.wikipedia.org/wiki/Spring_Framework",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Splitter",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/Sequencer.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

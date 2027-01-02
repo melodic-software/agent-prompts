@@ -11,7 +11,9 @@
     "google gke adds nodes to my pool on its own when pods don't fit",
     "i deploy something big and two minutes later a new node shows up in the list",
     "automatic node count, pending pods trigger",
-    "hotel opens another floor when all rooms are taken and closes it in the off season"
+    "hotel opens another floor when all rooms are taken and closes it in the off season",
+    "cluster autoscaler",
+    "node autoscaling"
   ],
   "examples": [],
   "sources": [
@@ -28,7 +30,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "github.com",
+      "title": "autoscaler/cluster-autoscaler/FAQ.md at master · kubernetes/autoscaler · GitHub",
       "url": "https://github.com/kubernetes/autoscaler/blob/master/cluster-autoscaler/FAQ.md",
       "kind": "community",
       "checked": "2027-01-01"

@@ -1,0 +1,37 @@
+{
+  "term": "Proof tactic",
+  "aka": ["tactic"],
+  "meaning": "The short commands you type to a proof program to break what you must show into easier pieces.",
+  "definition": "Proof assistant command that transforms a proof goal into simpler subgoals.",
+  "phrases": [
+    "What are commands like intro and simp in Lean?",
+    "How do I tell the prover what to do next?",
+    "Commands that split a goal into smaller goals",
+    "Automate repetitive proof steps in Coq",
+    "Which instruction finishes this arithmetic goal?",
+    "The script lines inside a machine-checked proof",
+    "proof moves you type",
+    "My agent needs to pick the next step in Lean"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mathematics in the Age of the Turing Machine",
+      "url": "https://arxiv.org/pdf/1302.2898",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Coq Cheatsheet - CS 3110 Spring 2019",
+      "url": "https://www.cs.cornell.edu/courses/cs3110/2019sp/lec/24-coq/cheatsheet.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Dependent type",
+      "url": "https://en.wikipedia.org/wiki/Dependent_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

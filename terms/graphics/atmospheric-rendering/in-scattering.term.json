@@ -1,0 +1,49 @@
+{
+  "term": "In-scattering",
+  "aka": [],
+  "meaning": "Glow that fog or air adds between you and an object, from light bouncing off particles toward your eye.",
+  "definition": "Light scattered into the viewing direction by a participating medium, adding radiance along the view ray.",
+  "phrases": [
+    "distant things turn bluish and brighter from the air",
+    "light beams visible in dusty air",
+    "fog itself glows near a street lamp",
+    "the added glow from haze between camera and mountain",
+    "volumetric light term for light bouncing toward the eye",
+    "my fog only darkens, it never lights up",
+    "aerial haze color that builds up with distance",
+    "shafts of sunlight through a window in smoke"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Real-time rendering of underwater scenes based on data and an approximation to multiple scattering",
+      "url": "https://zaguan.unizar.es/record/128657/files/TAZ-TFM-2022-1369.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Based Rendering: Volume Scattering Processes",
+      "url": "https://www.pbr-book.org/3ed-2018/Volume_Scattering/Volume_Scattering_Processes",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SeaThru-NeRF: Neural Radiance Fields in Scattering Media",
+      "url": "https://arxiv.org/pdf/2304.07743",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Scalable and Production Ready Sky and Atmosphere Rendering Technique",
+      "url": "https://sebh.github.io/publications/egsr2020.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 2, Chapter 16: Accurate Atmospheric Scattering",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-ii-shading-lighting-and-shadows/chapter-16-accurate-atmospheric-scattering",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Ordinal data",
+  "aka": ["ordinal variable"],
+  "meaning": "Information that has a rank, like small, medium, large, though the gaps between steps are not measurable.",
+  "definition": "Categorical data whose values have a meaningful order but no defined intervals between them.",
+  "phrases": [
+    "ratings like poor, okay, good, great",
+    "data with an order but unknown spacing",
+    "sizes small medium large, what kind of data",
+    "survey answers from disagree to agree",
+    "first, second, third place type of values",
+    "colors for a chart where groups have a ranking",
+    "can I average star ratings",
+    "education level listed from lowest to highest"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Deriving and Evaluating a Detailed Taxonomy of Game Bugs",
+      "url": "https://arxiv.org/pdf/2311.16645.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nominal data",
+      "url": "https://en.wikipedia.org/wiki/Nominal_data",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Grader (evals)",
+  "aka": ["evaluator", "scorer"],
+  "meaning": "The checker that looks at each AI answer and decides how good it is.",
+  "definition": "Evaluation component, whether code, model or human, that judges outputs against criteria and assigns scores or verdicts.",
+  "phrases": [
+    "what decides if the AI answer passes",
+    "the part of my test setup that gives scores",
+    "function that checks each model reply",
+    "use another model or code to mark outputs",
+    "who or what marks the answers in my test run",
+    "plug a custom scoring rule into the test tool",
+    "the judge piece, whether human or program",
+    "the teacher that marks the robot homework"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Demystifying evals for AI agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Apodex Discovery: Reality Benchmarks and Environments for Evaluating and Building Discoverative Artificial Intelligence",
+      "url": "https://arxiv.org/pdf/2608.11341",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM-as-a-Judge",
+      "url": "https://en.wikipedia.org/wiki/LLM-as-a-Judge",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

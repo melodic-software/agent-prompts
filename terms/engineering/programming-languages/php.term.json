@@ -16,27 +16,27 @@
   "examples": [],
   "sources": [
     {
+      "title": "W3C: ESI Language Specification 1.0",
+      "url": "https://www.w3.org/TR/esi-lang/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebAssembly Garbage Collection (WasmGC) now enabled by default in Chrome",
+      "url": "https://developer.chrome.com/blog/wasmgc",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Glossary of internet-related terms",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_internet-related_terms",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "ESI Language Specification 1.0",
-      "url": "https://www.w3.org/TR/esi-lang/",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Cross Site Scripting (XSS) | OWASP Foundation",
+      "title": "Cross Site Scripting, OWASP",
       "url": "https://owasp.org/www-community/attacks/xss/",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "WebAssembly Garbage Collection (WasmGC) now enabled by default in Chrome | Blog | Chrome for Developers",
-      "url": "https://developer.chrome.com/blog/wasmgc",
-      "kind": "official",
       "checked": "2027-01-01"
     }
   ]

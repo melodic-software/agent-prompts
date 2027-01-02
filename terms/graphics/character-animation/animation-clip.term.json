@@ -1,0 +1,43 @@
+{
+  "term": "Animation clip",
+  "aka": ["clip"],
+  "meaning": "One saved piece of movement for a character, like a single jump or wave, that the game can play whenever needed.",
+  "definition": "Self-contained segment of animation data that an engine plays and blends.",
+  "phrases": [
+    "what do I call one single saved movement of my character",
+    "file holds walk, jump and wave, how to split them",
+    "the game should play the attack movement when I press a button",
+    "piece of motion I drag onto the timeline in the engine",
+    "imported model has several movements listed inside it",
+    "beginner: the video of the character moving, but not a video",
+    "need a separate movement asset for opening a door",
+    "unit that gets mixed together when walking turns into running"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary • Unity 6.7 User Manual • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Setting up a crowd simulation",
+      "url": "https://www.sidefx.com/docs/houdini/crowds/setup.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Fusion 2 | Sync Idle, Run & Attack Animations in Fusion 2",
+      "url": "https://doc.photonengine.com/fusion/v2/video-tutorials/sync-animations",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Active Learning for Real-Time Motion Controllers",
+      "url": "https://grail.cs.washington.edu/wp-content/uploads/2015/08/cooper2007alf.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

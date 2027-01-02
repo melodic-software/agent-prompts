@@ -1,0 +1,49 @@
+{
+  "term": "Softmax",
+  "aka": [],
+  "meaning": "The math step that converts a list of raw scores into percentages that add up to a hundred.",
+  "definition": "Function that turns a vector of scores into probabilities that sum to one.",
+  "phrases": [
+    "turn scores into probabilities that add to 1",
+    "last layer of a classifier, what function",
+    "bigger scores get much bigger share",
+    "math behind the confidence percentages",
+    "why do all the class chances sum to 100",
+    "formula with e to the power over the sum",
+    "soft version of picking the maximum",
+    "normalize network outputs into chances"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FlexAttention: The Flexibility of PyTorch with the Performance of FlashAttention",
+      "url": "https://pytorch.org/blog/flexattention/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "signals - Faust Libraries",
+      "url": "https://faustlibraries.grame.fr/libs/signals/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Learning, Machine Learning - Digital Signal and Image Processing: From Theory to Application",
+      "url": "https://arxiv.org/pdf/2410.20304",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Getting stuck in a rut as an emergent feature of a dynamic decision-making system",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10987986/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Logistic function",
+      "url": "https://en.wikipedia.org/wiki/Logistic_function",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

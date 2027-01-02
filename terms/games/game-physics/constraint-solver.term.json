@@ -1,0 +1,43 @@
+{
+  "term": "Constraint solver",
+  "aka": ["solver"],
+  "meaning": "The part of a physics engine that repeatedly adjusts objects until they stop overlapping and stay properly connected.",
+  "definition": "Physics engine component that computes impulses or position corrections satisfying contacts and joints.",
+  "phrases": [
+    "Stacked boxes jitter and never settle",
+    "Ragdoll limbs stretch when pulled hard",
+    "Setting for how many iterations physics runs",
+    "What part of the engine keeps things from overlapping?",
+    "Chain with heavy weight at the end comes apart",
+    "Raise accuracy of connected bodies at a performance cost",
+    "The step that works out all the pushes at once",
+    "Towers of blocks slowly sink into each other"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Solver2D (Box2D blog)",
+      "url": "https://box2d.org/posts/2024/02/solver2d/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Quantum 3 | What's New in SDK 3.1",
+      "url": "https://doc.photonengine.com/quantum/v3/getting-started/whats-new/whats-new-3.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Simulation — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Dynamics",
+      "url": "https://matthias-research.github.io/pages/publications/posBasedDyn.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

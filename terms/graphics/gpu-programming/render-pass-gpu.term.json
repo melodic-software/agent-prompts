@@ -1,0 +1,37 @@
+{
+  "term": "Render pass (GPU)",
+  "aka": [],
+  "meaning": "One round of drawing on the graphics card into a chosen canvas, before moving on to the next round or canvas.",
+  "definition": "Group of GPU draw commands rendering into one set of render targets, with load and store actions.",
+  "phrases": [
+    "the game draws the scene several times before showing it",
+    "how to group drawing commands that write to the same image",
+    "Vulkan and Metal make me begin and end something before drawing",
+    "mobile game is slow because the screen is reloaded from memory",
+    "draw shadows first, then the world, then the interface on top",
+    "what is one round of painting into an off-screen picture",
+    "GPU profiler lists many blocks of draws with their own outputs",
+    "do I clear or keep the old picture before drawing again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebGPU",
+      "url": "https://www.w3.org/TR/webgpu/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Custom Renderer Features | Cyanilux Shader Tutorials",
+      "url": "https://www.cyanilux.com/tutorials/custom-renderer-features/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sdf.rs",
+      "url": "https://docs.rs/arcane-core/0.23.1/src/arcane_core/renderer/sdf.rs.html",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

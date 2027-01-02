@@ -1,0 +1,37 @@
+{
+  "term": "Pause (game)",
+  "aka": ["pause", "pause function"],
+  "meaning": "You have to answer the door, press a button and everything freezes until you come back and continue.",
+  "definition": "Function that suspends gameplay and game time at the player's request until play is resumed.",
+  "phrases": [
+    "freeze the game while I answer the door",
+    "let players stop for a moment without losing",
+    "button that makes everything stand still until I return",
+    "the doorbell rang mid boss and i cannot lose this run",
+    "pressing start in super mario and hearing that little jingle",
+    "the screen dims, everything stops and a resume option shows",
+    "freeze gameplay until player continues",
+    "toddler asking you to hold the game still while we eat"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Undo Redo - Accessible Games",
+      "url": "https://accessible.games/accessible-player-experiences/challenge-patterns/undo-redo/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tournament rulesets (SSBB) - SmashWiki, the Super Smash Bros. wiki",
+      "url": "https://www.ssbwiki.com/Tournament_legal_(SSBB)",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

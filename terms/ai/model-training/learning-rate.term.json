@@ -1,0 +1,49 @@
+{
+  "term": "Learning rate",
+  "aka": ["LR"],
+  "meaning": "The setting for how big a correction the computer makes each time it learns from a mistake.",
+  "definition": "Hyperparameter setting the size of each weight update during training.",
+  "phrases": [
+    "my training loss jumps around and explodes",
+    "learning is painfully slow, which knob",
+    "the 3e-4 number in training scripts",
+    "how big each update step should be",
+    "model forgets everything when I finetune too hard",
+    "speed dial for how fast it learns",
+    "step size in neural network training",
+    "loss becomes NaN after a few steps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Latent Consistency Distillation",
+      "url": "https://huggingface.co/docs/diffusers/training/lcm_distill",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unveiling Downstream Performance Scaling of LLMs: A Clustering-Based Perspective",
+      "url": "https://arxiv.org/pdf/2502.17262v3",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learning rate",
+      "url": "https://en.wikipedia.org/wiki/Learning_rate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Fine-Tuning? | IBM",
+      "url": "https://www.ibm.com/think/topics/fine-tuning",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet",
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Row selection",
+  "aka": ["selection"],
+  "meaning": "Marking lines in a list so that they light up and the next command applies to them.",
+  "definition": "Table or list behavior of marking one or more items as the target of subsequent actions.",
+  "phrases": [
+    "click a line and it should stay highlighted",
+    "choose some items then press delete for all of them",
+    "how does picking entries in a table work",
+    "shift click to mark a whole range of lines",
+    "the highlighted rows that the toolbar acts on",
+    "let users pick one record to see its details",
+    "keep my picked items when I change the page",
+    "marking things in a list before doing something"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data table: usage, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/data-table/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "List view and grid view",
+      "url": "https://learn.microsoft.com/en-us/windows/apps/design/controls/listview-and-gridview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

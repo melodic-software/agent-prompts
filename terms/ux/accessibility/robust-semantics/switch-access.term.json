@@ -1,0 +1,37 @@
+{
+  "term": "Switch access",
+  "aka": ["Switch control", "Switch input"],
+  "meaning": "Someone who can barely move runs a whole phone or computer with one or a few big buttons, pressed by hand, head, foot or breath.",
+  "definition": "Alternative input using one or more switches instead of keyboard, mouse or touchscreen.",
+  "phrases": [
+    "my brother can only move his head, how can he use a tablet",
+    "use a whole computer with just one big button",
+    "big round button plugged into a game controller for a disabled player",
+    "after her stroke my wife can only press with one foot, can she still write mails",
+    "android setting where a volume key runs the entire phone for someone who can't touch",
+    "he puffs into a straw and the computer does something",
+    "operate tablet with one big buzzer",
+    "i'm a care worker, a resident can only nod, which buzzer runs a tablet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "XBOX Accessibility Guideline 107 - Microsoft Game Dev | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/107",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding Redundant Entry",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Switch access",
+      "url": "https://en.wikipedia.org/wiki/Switch_access",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

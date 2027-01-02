@@ -1,0 +1,37 @@
+{
+  "term": "Data observability",
+  "aka": [],
+  "meaning": "Keeping constant watch over the health of all tables and the jobs that fill them, to notice, trace and fix broken data before its users do.",
+  "definition": "Practice of monitoring pipeline and data health to detect, diagnose and resolve data quality incidents.",
+  "phrases": [
+    "our boss finds the broken numbers before we do",
+    "keep an eye on the health of all tables and their jobs",
+    "when a report is wrong, we need hours to find out why",
+    "pipelines finish green but the tables are wrong, and we hear it from customers",
+    "like datadog for servers, but it watches our warehouse tables",
+    "a screen shows each table's age, row count and which load failed, with red lights",
+    "monitor health of tables and pipelines",
+    "bedside monitor in a hospital, only the patient is our reporting system"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Datadog",
+      "url": "https://en.wikipedia.org/wiki/Datadog",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is data observability?",
+      "url": "https://www.ibm.com/think/topics/data-observability",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is schema drift? How to detect and handle it | Datadog",
+      "url": "https://www.datadoghq.com/knowledge-center/schema-drift/?lang_pref=en",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

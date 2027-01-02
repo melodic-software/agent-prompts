@@ -1,0 +1,43 @@
+{
+  "term": "Consistency model",
+  "aka": [],
+  "meaning": "The promise a system makes about how up to date and in what order data looks when several copies or users read and write it.",
+  "definition": "Contract specifying which values reads may return after writes to shared or replicated data.",
+  "phrases": [
+    "after I save, another screen still shows the old value",
+    "what guarantees does my database give about reading fresh data",
+    "rules for what readers see when data has many copies",
+    "choosing between always correct and fast but slightly old",
+    "my friend sees my comment before the post it answers",
+    "database docs talk about guarantees like read your writes",
+    "how strict is the ordering of writes and reads across servers",
+    "the level of sameness between database copies"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CockroachDB's consistency model",
+      "url": "https://www.cockroachlabs.com/blog/consistency-model/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory ordering",
+      "url": "https://en.wikipedia.org/wiki/Memory_ordering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Testing Distributed Systems for Linearizability",
+      "url": "https://anishathalye.com/testing-distributed-systems-for-linearizability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

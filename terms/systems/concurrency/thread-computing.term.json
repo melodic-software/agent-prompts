@@ -1,0 +1,49 @@
+{
+  "term": "Thread (computing)",
+  "aka": ["thread of execution", "thread"],
+  "meaning": "One line of work inside a running program; several can go at once and share the same data.",
+  "definition": "Independently scheduled sequence of instructions within a process, sharing its memory with other threads.",
+  "phrases": [
+    "let my program do two things at the same time",
+    "app freezes while saving, move the work aside",
+    "what runs in parallel inside one program",
+    "processor box says sixteen of these for eight cores",
+    "workers that share the same memory in a program",
+    "crash log lists many numbered stacks in one app",
+    "not a forum conversation, the programming kind",
+    "lighter than starting another whole program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reading 21: Concurrency",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/21-concurrency/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory barrier",
+      "url": "https://en.wikipedia.org/wiki/Memory_barrier",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Thread Definition - What is a thread in computing?",
+      "url": "https://techterms.com/definition/thread",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Memory Management Reference: Glossary T",
+      "url": "https://www.memorymanagement.org/glossary/t.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

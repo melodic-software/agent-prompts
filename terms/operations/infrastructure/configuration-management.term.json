@@ -1,0 +1,37 @@
+{
+  "term": "Configuration management",
+  "aka": [],
+  "meaning": "Setting up many computers the same way automatically and keeping them that way.",
+  "definition": "Practice and tooling that keep systems in a known, consistent configuration by automated, tracked changes.",
+  "phrases": [
+    "set up fifty servers identically without doing it by hand",
+    "every machine has slightly different settings",
+    "tool that installs packages and edits files on all hosts",
+    "keep servers from wandering away from the intended setup",
+    "playbooks or recipes for server setup",
+    "track who changed what on our machines",
+    "Ansible and Puppet are what kind of thing",
+    "automate the setup of computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Infrastructure as code",
+      "url": "https://en.wikipedia.org/wiki/Infrastructure_as_code",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DevOps: The Complete Guide To Culture, Technology, And Tools | Octopus",
+      "url": "https://octopus.com/devops/devops-approach/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Configuration Synchronization",
+      "url": "https://martinfowler.com/bliki/ConfigurationSynchronization.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

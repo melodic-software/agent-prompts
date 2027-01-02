@@ -16,6 +16,12 @@
   "examples": [],
   "sources": [
     {
+      "title": "KHR_materials_volume (Khronos glTF extension)",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/main/extensions/2.0/Khronos/KHR_materials_volume/README.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Nested dielectrics - Houdini documentation",
       "url": "https://www.sidefx.com/docs/houdini/render/nested.html",
       "kind": "official",
@@ -25,12 +31,6 @@
       "title": "OpenPBR Surface specification",
       "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "KHR_materials_volume (Khronos glTF extension)",
-      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/main/extensions/2.0/Khronos/KHR_materials_volume/README.md",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

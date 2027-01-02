@@ -16,21 +16,21 @@
   "examples": [],
   "sources": [
     {
+      "title": "Fidelity-Diversity Metrics for Text",
+      "url": "https://arxiv.org/pdf/2607.04563",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Glossary of artificial intelligence",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
       "kind": "reference",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
     },
     {
-      "title": "Medusa: Simple framework for accelerating LLM generation with multiple decoding heads",
+      "title": "Medusa: Simple framework for accelerating LLM generation, Together AI",
       "url": "https://www.together.ai/blog/medusa",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "arxiv.org",
-      "url": "https://arxiv.org/pdf/2607.04563",
-      "kind": "academic",
       "checked": "2027-01-01"
     }
   ]

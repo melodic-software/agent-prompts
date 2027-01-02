@@ -1,0 +1,55 @@
+{
+  "term": "Compiler back end",
+  "aka": ["back end"],
+  "meaning": "The final part of a translator of programs, which produces the instructions for a specific processor.",
+  "definition": "Compiler stages that turn intermediate representation into machine code for a particular target.",
+  "phrases": [
+    "Which part of a compiler produces the actual machine instructions?",
+    "I want my new language to run on a new chip",
+    "the last stage that depends on the processor type",
+    "How is the same language built for ARM and Intel?",
+    "where registers get assigned and instructions chosen",
+    "compiler rear part, not the server side",
+    "plug my language into LLVM to generate native programs",
+    "stage after optimizing that emits assembly"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The LLVM Target-Independent Code Generator",
+      "url": "https://llvm.org/docs/CodeGenerator.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tiny Compiler: Back End",
+      "url": "https://cs.wellesley.edu/~cs301/s19/project/tiny/tiny-back.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "A formally verified compiler back-end",
+      "url": "https://arxiv.org/pdf/0902.2137v1",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Backend overview",
+      "url": "https://cs.ucf.edu/~gazzillo/teaching/cop5621spring22/lectures/13.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Compile",
+      "url": "https://en.wikipedia.org/wiki/Compile",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "back-end from FOLDOC",
+      "url": "https://foldoc.org/back+end",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

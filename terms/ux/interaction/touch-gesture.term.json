@@ -1,0 +1,43 @@
+{
+  "term": "Touch gesture",
+  "aka": ["gesture"],
+  "meaning": "A movement of your fingers on a screen, like swiping or pinching, that makes something happen.",
+  "definition": "Finger movement or contact pattern on a touch surface, recognized as a command.",
+  "phrases": [
+    "finger movements on a phone screen that do things",
+    "swipe, pinch and hold, what are they called together",
+    "control the app without buttons by sliding fingers",
+    "user does not know they can drag the card away",
+    "add finger shortcuts to my mobile game",
+    "zoom a photo with two fingers",
+    "the screen reacts to how I move my thumb",
+    "list of finger moves the tablet app should recognize"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "XBOX Accessibility Guideline 107 - Microsoft Game Dev | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/107",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Taps, drags, and other gestures (Flutter documentation)",
+      "url": "https://docs.flutter.dev/ui/interactivity/gestures",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Pattern Language for Interactive Tabletops in Collaborative Workspaces",
+      "url": "https://almeida.informatik.rwth-aachen.de/publications/remy2010b.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Pinch zoom gestures",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events/Pinch_zoom_gestures",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

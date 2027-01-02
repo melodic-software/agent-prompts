@@ -1,0 +1,31 @@
+{
+  "term": "Stretched billboard",
+  "aka": ["velocity-stretched particle"],
+  "meaning": "Sparks or raindrops look like long streaks in the direction they fly, and the faster they go, the longer they get.",
+  "definition": "Billboard particle aligned to and elongated along its velocity.",
+  "phrases": [
+    "make fast sparks look like long lines, not dots",
+    "raindrops should be drawn out along the way they fall",
+    "round dots look wrong when they shoot away quickly",
+    "my rain looks like falling snow balls, i need thin lines",
+    "sparks from grinding cars in burnout that look like glowing needles",
+    "dots turn into thin lines when i raise their speed",
+    "elongated speed lines for flying sparks",
+    "welder here, grinding sparks are streaks, yours are little balls"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Particle System Renderer module",
+      "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/PartSysRendererModule.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rain Effects Breakdown | Cyanilux Shader Tutorials",
+      "url": "https://www.cyanilux.com/tutorials/rain-effects-breakdown/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

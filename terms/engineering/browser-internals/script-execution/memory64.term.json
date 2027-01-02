@@ -1,0 +1,31 @@
+{
+  "term": "Memory64",
+  "aka": ["WebAssembly Memory64", "wasm64"],
+  "meaning": "Compiled programs in the browser hit a wall at four gigabytes of data. This extension uses longer addresses, so one program can reach far beyond that.",
+  "definition": "WebAssembly extension for 64-bit memory addressing, lifting the 4 GiB limit.",
+  "phrases": [
+    "my compiled web app crashes when its data passes 4 GB",
+    "let a browser program use more than four gigabytes",
+    "porting a 64-bit desktop program with huge files to the web",
+    "our browser scan viewer dies on big hospital scans, 4 gigabytes is the end",
+    "large llama model in the browser, but the module cannot address that much",
+    "i ask for more pages and growing stops at 65536",
+    "wasm beyond 4gb address space",
+    "city ran out of phone numbers and added digits, can web programs get longer ones"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Memory64 proposal for WebAssembly",
+      "url": "https://github.com/WebAssembly/memory64",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Is Memory64 actually worth using?",
+      "url": "https://spidermonkey.dev/blog/2025/01/15/is-memory64-actually-worth-using.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

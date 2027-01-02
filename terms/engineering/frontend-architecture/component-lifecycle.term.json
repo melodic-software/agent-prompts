@@ -1,0 +1,31 @@
+{
+  "term": "Component lifecycle",
+  "aka": ["Lifecycle"],
+  "meaning": "The moments when a piece of a screen appears, changes and disappears, where you can run code at each one.",
+  "definition": "Sequence of phases a user interface component passes through: mounting, updating and unmounting.",
+  "phrases": [
+    "run some code right when a widget first appears",
+    "timer keeps running after I closed that part of screen",
+    "when does my component get created and destroyed",
+    "do something every time this box changes",
+    "clean up a connection when the panel goes away",
+    "born, updated, removed stages of a UI piece",
+    "my setup code runs twice when the screen loads",
+    "hooks for before and after something shows on page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "React: Component",
+      "url": "https://react.dev/reference/react/Component",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to use the useEffect hook in React: A complete guide - LogRocket Blog",
+      "url": "https://blog.logrocket.com/?p=28214",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

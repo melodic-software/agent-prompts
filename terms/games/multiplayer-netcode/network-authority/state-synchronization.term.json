@@ -1,0 +1,31 @@
+{
+  "term": "State synchronization",
+  "aka": ["state sync"],
+  "meaning": "Keeping everyone's game alike by regularly sending where things are and how they move, instead of only sending which buttons were pressed.",
+  "definition": "Synchronization model in which the authority sends object state, such as position and velocity, and others adopt it.",
+  "phrases": [
+    "send positions and speeds so that everyone's world stays alike",
+    "keep physics objects matching between players when computers calculate slightly differently",
+    "late joiners should simply receive the current world",
+    "crates fall differently on both pcs, so just keep telling everyone where they lie",
+    "garry's mod, someone throws a barrel and it lies in the same spot for everyone",
+    "my pc says to his, ball here, this fast, over and over",
+    "broadcast object movement keep worlds equal",
+    "two dollhouses on the phone, sofa is left now, lamp fell over, please do the same"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Fusion 2 | Forecast Physics for Smooth Networked Rigidbodies",
+      "url": "https://doc.photonengine.com/fusion/v2/video-tutorials/forecast-physics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "State Synchronization - Gaffer On Games",
+      "url": "https://gafferongames.com/post/state_synchronization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

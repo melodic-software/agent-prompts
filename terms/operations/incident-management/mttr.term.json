@@ -1,0 +1,54 @@
+{
+  "term": "MTTR",
+  "aka": [
+    "mean time to recovery",
+    "mean time to restore",
+    "mean time to repair",
+    "mean time to resolve"
+  ],
+  "meaning": "On average, how long it takes to get things working again after they break.",
+  "definition": "Incident metric: average time from a failure to recovery; the R also denotes repair, resolve or respond.",
+  "phrases": [
+    "how long do outages take us to fix",
+    "average time from broken to working again",
+    "number to show we recover faster this year",
+    "measure of how quickly we bounce back",
+    "monthly report on time spent getting service back",
+    "compare teams on speed of fixing failures",
+    "downtime length averaged over all breakages",
+    "the R metric for repairs after a crash"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for defining reliability targets - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/da-dk/azure/architecture/framework/reliability/metrics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Common Incident Management Metrics | Atlassian",
+      "url": "https://www.atlassian.com/incident-management/kpis/common-metrics",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DevOps: The Complete Guide To Culture, Technology, And Tools | Octopus",
+      "url": "https://octopus.com/devops/devops-approach/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Analytics Dashboard | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/incident-management/analytics/dashboard",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE - Improve and Optimize Data Processing Pipelines",
+      "url": "https://sre.google/workbook/data-processing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

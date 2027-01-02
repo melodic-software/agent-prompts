@@ -1,0 +1,31 @@
+{
+  "term": "AWQ",
+  "aka": ["activation-aware weight quantization"],
+  "meaning": "Shrinking a model to tiny numbers by first running sample text through it, to find the few weights that meet the strongest signals, and protecting those from rounding damage.",
+  "definition": "Post-training weight-only quantization that protects salient weight channels, identified from activations, by scaling them.",
+  "phrases": [
+    "shrink a model to 4 bits but protect its most important weights",
+    "which compressed model file keeps quality by watching typical signals first",
+    "three letters in the name of a compressed model download",
+    "i want a four-bit version for my card that spares the few numbers that really matter",
+    "compression trick from mit that got llama chatting on a little jetson board",
+    "the tool feeds in example sentences, then treats about one percent of the weights as precious",
+    "four-bit shrinking guided by activations",
+    "moving house: wrap the fragile one percent well and squash everything else, but for ai files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hugging Face: Quantization concepts",
+      "url": "https://huggingface.co/docs/transformers/quantization/concept_guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration",
+      "url": "https://arxiv.org/abs/2306.00978",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Cache expiration",
+  "aka": ["expiration", "expiry"],
+  "meaning": "A saved copy is only trusted for a set time, then it counts as too old and is fetched again.",
+  "definition": "End of a cache entry's freshness lifetime, after which it is stale.",
+  "phrases": [
+    "saved copy should only be trusted for ten minutes",
+    "old page stays until some time passes, then updates",
+    "make stored answers time out automatically",
+    "why did the saved result vanish after an hour",
+    "putting a use-by date on saved data",
+    "browser keeps old file until a date in headers",
+    "cache goes bad after a while, what is that",
+    "automatically refresh stored data after a set time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9111: HTTP Caching",
+      "url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microsoft Learn: Caching guidance",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/caching",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tackling the Cache Invalidation and Cache Stampede Problem in Valkey with Debezium Platform - Percona",
+      "url": "https://www.percona.com/?p=35288",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

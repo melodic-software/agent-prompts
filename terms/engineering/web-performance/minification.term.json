@@ -1,0 +1,37 @@
+{
+  "term": "Minification",
+  "aka": [],
+  "meaning": "Squeezing script and style files to be as small as possible, making them unreadable to people but quicker to download.",
+  "definition": "Size reduction of source code by stripping redundant characters and shortening names, without changing behavior.",
+  "phrases": [
+    "shrink my JavaScript file before publishing",
+    "website code is all on one line with tiny names",
+    "remove spaces and comments to load faster",
+    "files ending in .min.js, what was done",
+    "make CSS smaller without changing how it works",
+    "production code looks scrambled and unreadable",
+    "speed tool says reduce script file size",
+    "compress code by stripping what browsers ignore"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "web.dev",
+      "url": "https://web.dev/articles/optimizing-content-efficiency-optimize-encoding-and-transfer.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Debug symbol",
+      "url": "https://en.wikipedia.org/wiki/Debug_symbol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Minification Definition",
+      "url": "https://techterms.com/definition/minification",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

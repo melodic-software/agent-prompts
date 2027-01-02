@@ -1,0 +1,49 @@
+{
+  "term": "Test suite",
+  "aka": ["suite"],
+  "meaning": "The whole set of automatic checks for a program, run as one group.",
+  "definition": "Collection of test cases run together to check a program or component.",
+  "phrases": [
+    "all the automatic checks of my project together",
+    "run everything that verifies the app still works",
+    "the folder full of test files",
+    "Agent should make the whole set pass",
+    "what do you call a group of tests?",
+    "test sweet",
+    "our checks take an hour to finish",
+    "bundle of verification cases for one component"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "unittest — Unit testing framework — Python 3.15.3 documentation",
+      "url": "https://docs.python.org/3/library/unittest.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Automated Testing — Ren'Py Documentation",
+      "url": "https://www.renpy.org/doc/html/testcases.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 3: Testing",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/03-testing/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mutation Analysis - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/MutationAnalysis.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software testing",
+      "url": "https://en.wikipedia.org/wiki/Software_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

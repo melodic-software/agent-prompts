@@ -1,0 +1,43 @@
+{
+  "term": "Alternative hypothesis",
+  "aka": ["H1", "Ha"],
+  "meaning": "The claim you are hoping to find support for: that the new version really does behave differently from the old one.",
+  "definition": "Hypothesis that an effect or difference exists, supported when data reject the null hypothesis.",
+  "phrases": [
+    "what do you call the claim I am trying to prove",
+    "the statement that the new design does make a difference",
+    "stats homework: opposite of the nothing-happens assumption",
+    "how to write what my experiment expects to find",
+    "the H with a one next to it",
+    "beginner: the yes-there-is-an-effect side of a test",
+    "should my prediction say higher, or just different",
+    "which statement wins if results are unlikely by chance"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Minimizing Animal Numbers: The Variable-Criteria Sequential Stopping Rule - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3123753",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Streaming of rendered content with adaptive frame rate and resolution",
+      "url": "https://arxiv.org/pdf/2605.10995",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Power (statistics)",
+      "url": "https://en.wikipedia.org/wiki/Power_(statistics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Statsig Glossary - Significance Level",
+      "url": "https://www.statsig.com/glossary/significance-level",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

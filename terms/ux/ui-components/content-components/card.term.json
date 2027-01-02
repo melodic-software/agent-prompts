@@ -1,0 +1,37 @@
+{
+  "term": "Card",
+  "aka": ["tile"],
+  "meaning": "Each product or article sits in its own framed box with a picture, a title and a few facts, and all the boxes line up.",
+  "definition": "Container grouping related content and actions about one subject.",
+  "phrases": [
+    "each item in its own box with picture, title and price",
+    "show a mix of articles as neat boxes people can click",
+    "vacation rental site where each home has a box with photo and price",
+    "my recipe list is a wall of text, each dish needs its own little frame with photo",
+    "pinterest is a wall of separate pictures, each with a title below",
+    "lots of rectangles with rounded corners, photo on top and words below",
+    "product picture title price in frame",
+    "like my football stickers laid out in rows, each with picture, name and team"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tile (Carbon Design System)",
+      "url": "https://carbondesignsystem.com/components/tile/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Card UI Design: Best practices, Design variants & Examples",
+      "url": "https://mobbin.com/glossary/card",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cards: UI-Component Definition, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/cards-component/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

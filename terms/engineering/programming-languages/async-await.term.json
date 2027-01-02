@@ -1,0 +1,43 @@
+{
+  "term": "Async/await",
+  "aka": [],
+  "meaning": "A way to write code that waits for slow things without freezing, while still reading top to bottom.",
+  "definition": "Syntax for writing asynchronous code sequentially: async functions suspend at await until a result is ready.",
+  "phrases": [
+    "wait for a download without freezing the whole program",
+    "code runs before the server answer arrives, make it wait",
+    "replace nested callbacks with lines that read in order",
+    "keyword that pauses a function until data comes back",
+    "my function returns a pending thing instead of the value",
+    "let the interface stay responsive while loading files",
+    "JavaScript, Python and C# tutorials both have these two keywords",
+    "do several slow requests in order, written like normal code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fetching Data, Next.js",
+      "url": "https://nextjs.org/docs/app/getting-started/fetching-data",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PEP 492",
+      "url": "https://peps.python.org/pep-0492/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Suspense for Data Fetching, React 17",
+      "url": "https://17.reactjs.org/docs/concurrent-mode-suspense.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 22: Promises",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/22-promises/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Task shader",
+  "aka": ["amplification shader"],
+  "meaning": "A small program on the graphics card that first decides which chunks of a model are worth drawing and how many workers to start.",
+  "definition": "Optional shader stage before the mesh shader that culls work and sets mesh shader group counts.",
+  "phrases": [
+    "graphics card should decide how much geometry work to launch",
+    "skip whole pieces of a model before building their triangles",
+    "what runs before the stage that emits little triangle clusters",
+    "step that multiplies or drops work on the GPU before drawing",
+    "DirectX and Vulkan call this new optional geometry stage differently",
+    "let the GPU pick detail per chunk without asking the processor",
+    "is there a booster program that spawns more drawing programs",
+    "millions of grass blades, decide on the card which groups to draw"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mesh Shader, DirectX Specs",
+      "url": "https://microsoft.github.io/DirectX-Specs/d3d/MeshShader.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulkan specification: Shaders",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/shaders.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to Turing Mesh Shaders, NVIDIA",
+      "url": "https://developer.nvidia.com/blog/introduction-turing-mesh-shaders/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

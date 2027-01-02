@@ -1,0 +1,49 @@
+{
+  "term": "Rate control",
+  "aka": [],
+  "meaning": "How a video compressor shares out its data budget, giving busy scenes more and calm scenes less.",
+  "definition": "Encoder logic that allocates bits across frames to meet a bitrate or quality target.",
+  "phrases": [
+    "How does the encoder decide how much data each moment gets?",
+    "Fast action looks blocky while still scenes look great",
+    "I need the stream to stay under my upload speed",
+    "Settings offer constant or changing data rate, what is that category?",
+    "video encoder bit budget setting",
+    "Is it the thing that limits how fast it uploads?",
+    "File size comes out much bigger than I planned",
+    "Agent must keep quality steady without blowing the size limit"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg Codecs Documentation",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "x265 command line options",
+      "url": "https://x265.readthedocs.io/en/master/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Two Pass Encoding for Live Video Streaming BEIT25",
+      "url": "https://athena.itec.aau.at/wp-content/uploads/sites/12/2025/01/Two_Pass_Encoding_for_Live_Video_Streaming_BEIT25.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Bitrate Ladder Prediction Methods for Adaptive Video Streaming: A Review and Benchmark",
+      "url": "https://ar5iv.labs.arxiv.org/html/2310.15163",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Understanding Rate Control Modes",
+      "url": "https://slhck.info/video/2017/03/01/rate-control.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

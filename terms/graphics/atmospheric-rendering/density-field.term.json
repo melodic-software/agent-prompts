@@ -1,0 +1,31 @@
+{
+  "term": "Density field",
+  "aka": [],
+  "meaning": "A value at every point in space saying how thick the smoke, cloud or fog is there.",
+  "definition": "Function over 3D space giving the amount of participating medium at each point.",
+  "phrases": [
+    "how thick the cloud is at each point in 3D",
+    "grid of values that defines the shape of smoke",
+    "what ray marching samples at every step",
+    "describe fog shape with a math function",
+    "voxel data saying where the vapor is denser",
+    "volume renderer input for clouds",
+    "lumpy mist that is thicker in some spots",
+    "turn noise into a 3D cloud body"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Flames",
+      "url": "https://www.sidefx.com/docs/houdini/pyro/flames.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Volume Rendering of a 3D Density Field",
+      "url": "https://scratchapixel.com/lessons/3d-basic-rendering/volume-rendering-for-developers/volume-rendering-3D-density-field.html",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

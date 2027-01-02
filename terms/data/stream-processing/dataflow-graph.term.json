@@ -1,0 +1,43 @@
+{
+  "term": "Dataflow graph",
+  "aka": ["job graph", "processor topology"],
+  "meaning": "The map of processing steps and the arrows showing how data passes from one step to the next.",
+  "definition": "Graph of operators connected by data streams that defines a processing job.",
+  "phrases": [
+    "Diagram of boxes and arrows showing my streaming job",
+    "How does the engine see the steps of my pipeline?",
+    "Web console shows operators connected by lines",
+    "Find which step in the pipeline is the bottleneck",
+    "plan of processing steps that data flows through",
+    "Node-based editor where data passes along wires, model behind it?",
+    "Is it a flowchart of if statements?",
+    "Print the structure of my stream application"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Kafka Streams Architecture (Confluent)",
+      "url": "https://docs.confluent.io/platform/current/streams/architecture.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "State Management in Apache Flink (VLDB 2017)",
+      "url": "https://www.vldb.org/pvldb/vol10/p1718-carbone.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stream processing",
+      "url": "https://en.wikipedia.org/wiki/Stream_processing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

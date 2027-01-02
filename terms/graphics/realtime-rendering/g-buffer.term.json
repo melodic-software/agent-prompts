@@ -16,19 +16,7 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer graphics",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "LearnOpenGL - Deferred Shading",
-      "url": "https://learnopengl.com/Advanced-Lighting/Deferred-Shading",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "cse.chalmers.se",
+      "title": "Tiled Shading",
       "url": "https://www.cse.chalmers.se/~uffe/tiled_shading_preprint.pdf",
       "kind": "academic",
       "checked": "2027-01-01"
@@ -40,15 +28,27 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Intro to the Shader Pipeline | Cyanilux Shader Tutorials",
-      "url": "https://www.cyanilux.com/tutorials/intro-to-the-shader-pipeline",
+      "title": "Real-time rendering of underwater scenes based on data and an approximation to multiple scattering",
+      "url": "https://zaguan.unizar.es/record/128657/files/TAZ-TFM-2022-1369.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL: Deferred shading",
+      "url": "https://learnopengl.com/Advanced-Lighting/Deferred-Shading",
       "kind": "trade",
       "checked": "2027-01-01"
     },
     {
-      "title": "zaguan.unizar.es",
-      "url": "https://zaguan.unizar.es/record/128657/files/TAZ-TFM-2022-1369.pdf",
-      "kind": "academic",
+      "title": "Intro to the Shader Pipeline | Cyanilux Shader Tutorials",
+      "url": "https://www.cyanilux.com/tutorials/intro-to-the-shader-pipeline",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

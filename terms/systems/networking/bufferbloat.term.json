@@ -1,0 +1,31 @@
+{
+  "term": "Bufferbloat",
+  "aka": [],
+  "meaning": "The connection turns laggy whenever someone is downloading or uploading, because too much data waits in queues along the way.",
+  "definition": "Excess latency caused by oversized, persistently full buffers in network equipment.",
+  "phrases": [
+    "game lags whenever someone else uploads a video",
+    "ping jumps to hundreds while downloading",
+    "video call freezes when my backup runs",
+    "fast internet but everything feels slow under load",
+    "speed test shows high latency during transfer",
+    "router holding too many packets in a queue",
+    "Waveform test graded my connection badly",
+    "bloated buffer lag"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 8289: Controlled Delay Active Queue Management",
+      "url": "https://www.rfc-editor.org/rfc/rfc8289",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CoDel",
+      "url": "https://en.wikipedia.org/wiki/CoDel",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

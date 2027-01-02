@@ -1,0 +1,37 @@
+{
+  "term": "Database lock",
+  "aka": ["lock"],
+  "meaning": "The database holding a record for one user’s change so that others must wait their turn.",
+  "definition": "Reservation on a row, table or other resource that makes conflicting database transactions wait.",
+  "phrases": [
+    "My update hangs until another user finishes saving",
+    "Stop two people changing the same record at once",
+    "Queries pile up waiting behind one long operation",
+    "Database says it timed out waiting for another session",
+    "reserve a row while editing it",
+    "Two bookings grabbed the same seat, how to prevent it?",
+    "Is it the password protection on a database?",
+    "Adding a column froze the whole site"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PostgreSQL documentation: Transaction Isolation",
+      "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microsoft Learn: Transaction locking and row versioning guide",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transaction Layer",
+      "url": "https://www.cockroachlabs.com/docs/stable/architecture/transaction-layer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

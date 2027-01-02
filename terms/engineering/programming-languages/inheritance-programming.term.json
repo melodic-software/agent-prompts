@@ -16,19 +16,13 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "CGAL 6.2.1 - Halfedge Data Structures: User Manual",
+      "title": "Halfedge Data Structures - CGAL",
       "url": "https://doc.cgal.org/latest/HalfedgeDS/index.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "TypeScript: Documentation - Type Compatibility",
+      "title": "Type Compatibility - TypeScript documentation",
       "url": "https://www.typescriptlang.org/docs/handbook/type-compatibility.html",
       "kind": "official",
       "checked": "2027-01-01"
@@ -42,7 +36,13 @@
     {
       "title": "Testing Graphical User Interfaces - The Fuzzing Book",
       "url": "https://www.fuzzingbook.org/html/GUIFuzzer.html",
-      "kind": "trade",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

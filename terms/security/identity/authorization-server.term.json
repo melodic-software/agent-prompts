@@ -1,0 +1,49 @@
+{
+  "term": "Authorization server",
+  "aka": [],
+  "meaning": "The service that signs people in, asks their permission and hands out access passes to apps.",
+  "definition": "OAuth server that authenticates the resource owner, obtains authorization and issues tokens.",
+  "phrases": [
+    "which part of OAuth gives out the tokens",
+    "the login screen server that asks allow or deny",
+    "where does my app send users to get permission",
+    "Keycloak or Auth0 plays which role",
+    "server with the /authorize and /token endpoints",
+    "who issues access passes for my API",
+    "separate login service from the data service",
+    "the box in the OAuth diagram that approves apps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 6749: The OAuth 2.0 Authorization Framework",
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenID Connect Core 1.0",
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Authorization code grant",
+      "url": "https://oauth.net/2/grant-types/authorization-code/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OAuth",
+      "url": "https://en.wikipedia.org/wiki/OAuth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Refreshing Access Tokens, OAuth 2.0 Simplified",
+      "url": "https://www.oauth.com/oauth2-servers/access-tokens/refreshing-access-tokens/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

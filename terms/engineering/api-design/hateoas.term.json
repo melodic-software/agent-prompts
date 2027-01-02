@@ -1,0 +1,37 @@
+{
+  "term": "HATEOAS",
+  "aka": ["hypermedia as the engine of application state"],
+  "meaning": "The server’s replies include links telling the app what it can do next, so the app does not hardcode addresses.",
+  "definition": "REST constraint that clients discover available actions from links and forms in server responses.",
+  "phrases": [
+    "responses include links to the next actions",
+    "client should not hardcode every URL",
+    "API that you can browse like web pages",
+    "the strict rule of REST most APIs skip",
+    "server tells the app what is allowed now",
+    "links inside JSON showing what to do next",
+    "hypermedia driven API, long odd acronym",
+    "navigate an API from one starting address"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft: Web API design best practices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "REST API Best Practices for Design",
+      "url": "https://techdocs.akamai.com/tutorials/docs/development",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "HATEOAS",
+      "url": "https://en.wikipedia.org/wiki/HATEOAS",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -16,25 +16,7 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "arxiv.org",
-      "url": "https://arxiv.org/pdf/1802.08232",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Introduction to the A* Algorithm",
-      "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "2.2. Manifold learning — scikit-learn 1.10.0 documentation",
+      "title": "Manifold learning, scikit-learn",
       "url": "https://scikit-learn.org/stable/modules/manifold.html",
       "kind": "official",
       "checked": "2027-01-01"
@@ -43,6 +25,24 @@
       "title": "Attribute Fill",
       "url": "https://www.sidefx.com/docs/houdini/nodes/sop/attribfill.html",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks",
+      "url": "https://arxiv.org/pdf/1802.08232",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Introduction to the A* Algorithm (Red Blob Games)",
+      "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

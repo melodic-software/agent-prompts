@@ -1,0 +1,31 @@
+{
+  "term": "Roving tabindex",
+  "aka": ["roving focus"],
+  "meaning": "Tab enters a group of buttons only once, arrow keys move within it, and coming back lands on the button I used last.",
+  "definition": "Focus management in which one element of a composite widget has tabindex 0, moved by arrow keys.",
+  "phrases": [
+    "Pressing Tab through every toolbar button takes forever",
+    "Arrow keys should move inside my tab bar, Tab should leave it",
+    "How do I code a menu that remembers the last selected item?",
+    "twelve icons in a row and people without a mouse must visit every one",
+    "in windows i tab to a set of round options once and then use the arrows",
+    "one press takes me past the whole row, the arrows walk through it",
+    "whole toolbar costs one key press",
+    "like a lift that halts once per floor, and then i walk to the rooms myself"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Developing a Keyboard Interface (W3C ARIA Authoring Practices Guide)",
+      "url": "https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Managing Focus of Page Elements",
+      "url": "https://www.telerik.com/design-system/docs/foundation/guides/accessibility/manage-focus/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

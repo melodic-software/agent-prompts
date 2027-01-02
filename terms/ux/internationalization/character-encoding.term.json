@@ -1,0 +1,43 @@
+{
+  "term": "Character encoding",
+  "aka": ["charset", "encoding"],
+  "meaning": "The rule for turning letters into stored numbers and back; if the wrong rule is used, text turns into gibberish.",
+  "definition": "Mapping between characters and the byte sequences that store or transmit them.",
+  "phrases": [
+    "my file opens full of strange symbols",
+    "what is the charset setting for",
+    "how are letters stored as numbers in a file",
+    "CSV from Excel has broken umlauts",
+    "convert text files so characters display correctly",
+    "garbled names after importing data",
+    "the scheme that turns text into bytes",
+    "apostrophes became black diamonds with question marks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 3986",
+      "url": "https://www.rfc-editor.org/rfc/rfc3986",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "UTS #35: Unicode Locale Data Markup Language",
+      "url": "https://www.unicode.org/reports/tr35/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Verse Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/fortnite/verse-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

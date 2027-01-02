@@ -1,0 +1,43 @@
+{
+  "term": "Bare metal",
+  "aka": ["bare-metal server"],
+  "meaning": "Renting or using a real whole computer, with no pretend machines in between.",
+  "definition": "Physical server run directly, without a hypervisor, and dedicated to a single tenant.",
+  "phrases": [
+    "run straight on the physical server without virtual machines",
+    "I want the whole hardware to myself",
+    "virtual servers feel slow, what is the alternative",
+    "hosting that gives you an actual machine",
+    "install the cluster on our own boxes",
+    "no hypervisor between my software and hardware",
+    "real computer rather than a cloud slice",
+    "naked server option"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 7365: Framework for Data Center (DC) Network Virtualization | RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc7365",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Firecracker",
+      "url": "https://firecracker-microvm.github.io/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Fusion 2 | Multiplayer Without a Dedicated Game Server",
+      "url": "https://doc.photonengine.com/fusion/v2/video-tutorials/kill-your-servers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

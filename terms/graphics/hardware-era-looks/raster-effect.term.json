@@ -1,0 +1,37 @@
+{
+  "term": "Raster effect",
+  "aka": ["raster trick"],
+  "meaning": "A trick that changes the picture settings partway down the screen, making waves, splits or color bands.",
+  "definition": "Visual effect made by changing video hardware registers between scanlines during a frame.",
+  "phrases": [
+    "wavy underwater distortion in old 16-bit games",
+    "sky with more colors than the console should manage",
+    "status bar stays still while the rest scrolls on NES",
+    "fake heat shimmer by shifting each screen row",
+    "demo scene color bands moving down the screen",
+    "how old games bent the screen line by line",
+    "change the palette halfway down a retro picture",
+    "rows of the screen wobbling separately"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "List of video game console palettes",
+      "url": "https://en.wikipedia.org/wiki/List_of_video_game_console_palettes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lou's Pseudo 3d Page",
+      "url": "https://www.extentofthejam.com/pseudo/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SNES: Sprites and backgrounds rendering",
+      "url": "https://fabiensanglard.net/snes_ppus_why/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

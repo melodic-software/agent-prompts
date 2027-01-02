@@ -1,0 +1,55 @@
+{
+  "term": "Command-line interface",
+  "aka": ["CLI", "command line"],
+  "meaning": "A plain window where you type instructions to the computer and it answers in text, instead of clicking buttons.",
+  "definition": "Text-based user interface where typed commands control programs and output returns as text.",
+  "phrases": [
+    "black window where you type instructions to the computer",
+    "the screen with text that hackers type into in movies",
+    "control my computer by typing instead of clicking",
+    "i need to rename hundreds of files without clicking each one",
+    "like ms-dos before windows had any pictures",
+    "a blinking cursor after a dollar sign, waiting for me",
+    "type commands text screen no mouse",
+    "the hacker box on grandpa's computer where you only write"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rendering as part of a workflow",
+      "url": "https://www.sidefx.com/docs/houdini/render/batch.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 20: Callbacks and Graphical User Interfaces",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/20-callbacks-guis/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DOS Definition - What is the DOS operating system?",
+      "url": "https://techterms.com/definition/dos",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "UI designer",
+      "url": "https://en.wikipedia.org/wiki/UI_designer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Private rules - Semgrep",
+      "url": "https://docs.semgrep.dev/writing-rules/private-rules",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Console - Official TF2 Wiki | Official Team Fortress Wiki",
+      "url": "https://wiki.teamfortress.com/wiki/Console",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

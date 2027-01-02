@@ -11,7 +11,9 @@
     "lemmings, too few of them reach the exit and the level does not count",
     "red letters say mission not completed, and back to the last save i go",
     "condition that counts as losing",
-    "red card, the exact moment the rules say you are out"
+    "red card, the exact moment the rules say you are out",
+    "fail",
+    "fail-out"
   ],
   "examples": [
     {
@@ -23,13 +25,13 @@
   ],
   "sources": [
     {
-      "title": "eprints.whiterose.ac.uk",
+      "title": "'The game doesn’t judge you': game designers’ perspectives on implementing failure in video games",
       "url": "https://eprints.whiterose.ac.uk/192938/1/Designers_paper_Charline_Foch_AUTHORS_VERSION.pdf",
       "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "gamedeveloper.com",
+      "title": "The Balance of Fail States in Game Design",
       "url": "https://gamedeveloper.com/design/the-balance-of-fail-states-in-game-design",
       "kind": "trade",
       "checked": "2027-01-01"

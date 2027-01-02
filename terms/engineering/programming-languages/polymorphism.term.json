@@ -1,0 +1,43 @@
+{
+  "term": "Polymorphism",
+  "aka": [],
+  "meaning": "The same command works on different kinds of things, each behaving in its own way.",
+  "definition": "Ability of one interface, name or piece of code to work with values of different types.",
+  "phrases": [
+    "calling speak on a dog or cat gives different sounds",
+    "one function name that works for many kinds of objects",
+    "stop writing if type is this then that everywhere",
+    "interview question about the four pillars of objects",
+    "treat circles and squares the same way but draw differently",
+    "child class does its own version of the parent's action",
+    "same code handles numbers and text, how",
+    "many forms thing in object oriented programming"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Build Systems à la Carte",
+      "url": "https://www.microsoft.com/en-us/research/uploads/prod/2018/03/build-systems.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Traits",
+      "url": "https://mojolang.org/docs/manual/traits.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Existential type",
+      "url": "https://en.wikipedia.org/wiki/Existential_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data Locality, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/data-locality.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

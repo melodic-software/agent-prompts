@@ -11,12 +11,14 @@
     "that slider in minecraft that decides how far around me the land exists",
     "i walk off and the village is gone, i come back and it's there, how far",
     "loaded distance around hero, setting",
-    "like a flashlight circle, only what's inside is real, how big should it be"
+    "like a flashlight circle, only what's inside is real, how big should it be",
+    "load radius",
+    "view distance"
   ],
   "examples": [],
   "sources": [
     {
-      "title": "dev.epicgames.com",
+      "title": "Spatial Profiler in Unreal Editor for Fortnite | Fortnite Documentation | Epic Developer Community",
       "url": "https://dev.epicgames.com/documentation/fortnite/spatial-profiler-in-unreal-editor-for-fortnite",
       "kind": "official",
       "checked": "2027-01-01"

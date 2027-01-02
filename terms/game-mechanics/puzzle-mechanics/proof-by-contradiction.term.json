@@ -1,0 +1,49 @@
+{
+  "term": "Proof by contradiction",
+  "aka": ["reductio ad absurdum"],
+  "meaning": "Pretend something is true, follow what must happen, and if it breaks the rules you know it is false.",
+  "definition": "Proof that assumes the opposite of a statement and derives a contradiction from it.",
+  "phrases": [
+    "guess a cell and see if it breaks the puzzle",
+    "assume it is true until something impossible happens",
+    "solve sudoku when no simple step is left",
+    "prove something by showing the opposite cannot be",
+    "what if this square were a mine, then check",
+    "logic trick of trying and ruling out",
+    "elimination by following a wrong assumption to nonsense",
+    "does my puzzle require supposing and backing up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Specifying Systems: The TLA+ Language and Tools for Hardware and Software Engineers",
+      "url": "https://lamport.azurewebsites.net/tla/book-21-07-04.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Consensus in the Presence of Partial Synchrony",
+      "url": "https://groups.csail.mit.edu/tds/papers/Lynch/jacm88.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Efficient Job Allocation",
+      "url": "https://economics.sas.upenn.edu/sites/default/files/filevault/00-17.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Population stability index",
+      "url": "https://en.wikipedia.org/wiki/Population_stability_index",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

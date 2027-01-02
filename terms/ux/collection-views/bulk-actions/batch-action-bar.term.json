@@ -1,0 +1,31 @@
+{
+  "term": "Batch action bar",
+  "aka": ["bulk action bar"],
+  "meaning": "After I tick a few lines in a list, a strip appears saying \"3 selected\" with buttons such as delete and move, and a way to cancel.",
+  "definition": "Toolbar shown on selection, with the selected count and available bulk actions.",
+  "phrases": [
+    "strip with delete and move buttons pops up after ticking several lines",
+    "show what can be done with the ticked items, and how many",
+    "ticking emails makes a row of buttons appear above the inbox",
+    "after picking several rows, people don't find what they can do with them",
+    "google photos shows a number plus share and delete on top once i pick pictures",
+    "i tick two rows and a strip says 2 and offers a trash can",
+    "toolbar that appears after ticking rows",
+    "i point at cakes and the baker asks, three chosen, wrap or cut, on screen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data table: usage, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/data-table/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Navigate the Incidents Page | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/incident-management/incidents/navigate-incidents-page",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

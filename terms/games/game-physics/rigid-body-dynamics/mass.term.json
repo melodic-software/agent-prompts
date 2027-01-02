@@ -1,0 +1,55 @@
+{
+  "term": "Mass",
+  "aka": [],
+  "meaning": "How much stuff an object contains, which decides how hard it is to shove and how much it knocks others around. It stays the same on the Moon.",
+  "definition": "Measure of a body's inertia, in kilograms, setting how much force a given acceleration requires.",
+  "phrases": [
+    "make one crate much harder to shove than another",
+    "light box sends a heavy one flying when they crash",
+    "what stays the same on the Moon although you weigh less",
+    "my paper box and my iron safe fly equally far when kicked",
+    "astronauts float, yet a big satellite is still hard to get going, what has it much of",
+    "same size balls, the lead one barely budges when the other rolls into it",
+    "kilograms of object not weight",
+    "butcher: the scale shows less up there, yet there is as much meat, what stayed equal"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rigid Body Dynamics (NVIDIA PhysX documentation)",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.1.0/docs/RigidBodyDynamics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mechanics 2: Linear and Rotational Dynamics - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/dynamics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "1 Introduction to Units, Geometry, Math and Calculus",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch2.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mass",
+      "url": "https://en.wikipedia.org/wiki/Mass",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MASS Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/mass",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "M : Sound and Vibration Terms and Definitions",
+      "url": "https://www.acoustic-glossary.co.uk/definitions-m.htm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

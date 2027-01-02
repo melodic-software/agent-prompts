@@ -1,0 +1,37 @@
+{
+  "term": "Attack range",
+  "aka": ["reach", "weapon reach"],
+  "meaning": "How far away an enemy can stand and still be hit by your weapon: a spear touches them from farther off than a dagger does.",
+  "definition": "Greatest distance at which an attack can connect.",
+  "phrases": [
+    "my dagger keeps missing because I have to stand so close",
+    "I want spears to hit from farther away than swords",
+    "why does that Soulcalibur fighter hit me from across the arena",
+    "he can hit me but i can't hit him, i am always one step too far",
+    "dhalsim's stretching arms in street fighter touch me from far across the screen",
+    "i swing and the blade ends just in front of his nose",
+    "how far a weapon can touch",
+    "his arms are longer than mine, so in the ring he lands punches and i don't"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Design of a tactical turn-based game for mobile devices",
+      "url": "https://scholar.tecnico.ulisboa.pt/api/records/NUQb-aXN9X8QtEozB9WK6BCl4ILd1ZahurDA/file/de2f3f2ef180f63e206b1e8dcc3db0b02b7363f79ca8c8b232de2cc8d1a5033a.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designing Dexterity-based Melee Combat for an Action-RPG",
+      "url": "https://gamedeveloper.com/design/designing-dexterity-based-melee-combat-for-an-action-rpg",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Life steal - League of Legends Wiki",
+      "url": "https://wiki.leagueoflegends.com/en-us/Life_steal",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

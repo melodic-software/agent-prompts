@@ -1,0 +1,49 @@
+{
+  "term": "Stack trace",
+  "aka": ["backtrace", "traceback", "stack dump"],
+  "meaning": "The list printed with an error that shows which function called which, down to where it blew up.",
+  "definition": "Listing of the active stack frames at a given moment, usually at a failure.",
+  "phrases": [
+    "What is the long list of file names under my error?",
+    "How do I see which code led to the crash?",
+    "Copy the whole error with all the at lines",
+    "Python prints many lines before the actual error message",
+    "Find who called this function",
+    "Crash report shows nested function names with line numbers",
+    "the error waterfall text",
+    "I want my error reports to include the path of calls"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Crashes (Android Developers)",
+      "url": "https://developer.android.com/topic/performance/vitals/crash",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebDriver - W3C",
+      "url": "https://www.w3.org/TR/webdriver2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mallopt(3), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man3/mallopt.3.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fuzzing in the Large - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/FuzzingInTheLarge.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Off-CPU Analysis - Brendan Gregg",
+      "url": "https://www.brendangregg.com/offcpuanalysis.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

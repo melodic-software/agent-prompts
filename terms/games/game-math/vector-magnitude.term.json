@@ -1,0 +1,31 @@
+{
+  "term": "Vector magnitude",
+  "aka": ["magnitude", "length", "norm"],
+  "meaning": "How long an arrow of numbers is, such as how fast something moves regardless of which way.",
+  "definition": "Length of a vector, computed as the square root of the sum of its squared components.",
+  "phrases": [
+    "How do I get speed from x and y velocity?",
+    "Length of the arrow between two points",
+    "Moving diagonally is faster, how do I measure that?",
+    "Size of a push without its direction",
+    "Square root of x squared plus y squared, what is it?",
+    "How hard is the stick pushed, ignoring direction?",
+    "Limit my character's top speed in any direction",
+    "The number saying how strong a direction arrow is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Every Computer Scientist Should Know About Floating-Point Arithmetic",
+      "url": "https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Attribute Adjust Vector",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/attribadjustvector.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Emergent behavior",
+  "aka": ["emergence"],
+  "meaning": "Surprising, organized things happen on their own when many simple parts follow simple rules.",
+  "definition": "Complex system-wide behavior arising from many simple local rules, not scripted directly.",
+  "phrases": [
+    "simple rules create surprisingly complex things nobody programmed",
+    "ants find food paths without any leader",
+    "I want my world to surprise me",
+    "characters do unplanned clever things when systems mix",
+    "flocks, jams and markets forming by themselves",
+    "stories happen in the colony sim that no one wrote",
+    "not scripted, it just comes out of the rules",
+    "the whole does things no single unit was told to"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Boids (Craig Reynolds)",
+      "url": "https://www.red3d.com/cwr/boids/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Integrating Emergence and Progression",
+      "url": "https://dl.digra.org/index.php/dl/article/download/593/593",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Review of Agency Architectures in Interactive Drama Systems",
+      "url": "https://opus.lib.uts.edu.au/bitstream/10453/149471/2/Binder1.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boids",
+      "url": "https://en.wikipedia.org/wiki/Boids",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

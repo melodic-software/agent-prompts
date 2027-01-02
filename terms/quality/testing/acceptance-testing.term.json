@@ -1,0 +1,37 @@
+{
+  "term": "Acceptance testing",
+  "aka": ["acceptance test"],
+  "meaning": "Checking that the finished thing does what was asked for, so that it can be signed off.",
+  "definition": "Testing that decides whether a system meets its acceptance criteria and can be accepted.",
+  "phrases": [
+    "How do we decide the feature is done and can ship?",
+    "Tests written from what the customer asked for",
+    "Check the delivery against the agreed conditions",
+    "Final yes or no before paying the contractor",
+    "Write end checks before the agent builds the feature",
+    "Does it do what the story said it should?",
+    "the sign-off exam for software",
+    "Given when then checks that the business can read"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DORA | Capabilities: Test automation",
+      "url": "https://dora.dev/capabilities/test-automation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "When is the Best Time to Start Performance Testing? | Abstracta",
+      "url": "https://abstracta.us/blog/wp-json/wp/v2/posts/8333",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User acceptance testing",
+      "url": "https://en.wikipedia.org/wiki/User_acceptance_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -16,27 +16,27 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer graphics",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "The OpenGL® Shading Language, Version 4.60.8",
+      "title": "The OpenGL Shading Language 4.60 Specification",
       "url": "https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Mesh Shader | DirectX-Specs",
+      "title": "Mesh Shader, DirectX Specs",
       "url": "https://microsoft.github.io/DirectX-Specs/d3d/MeshShader.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "eprints.bournemouth.ac.uk",
+      "title": "Video Game Graphics and Players’ Perception of Subjective Realism",
       "url": "https://eprints.bournemouth.ac.uk/35717/8/NESTOROVA%2C%20Viktoria_M.Res._2020.pdf",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

@@ -1,0 +1,61 @@
+{
+  "term": "Collider",
+  "aka": ["Collision proxy", "Collision volume", "collision shape", "collision geometry"],
+  "meaning": "The simple invisible shape that decides where a game object can be touched, stood on or bumped into, whatever its visible model looks like.",
+  "definition": "Invisible shape that stands in for an object's visible model in collision detection and physics simulation.",
+  "phrases": [
+    "I bump into thin air next to a rock",
+    "objects fall through the floor because nothing makes it solid",
+    "invisible simple shape that makes a detailed model solid",
+    "my imported castle looks great but the player walks right through it",
+    "the green wire outlines around models in unity, what are they for",
+    "the barrel i see is round but what i run into is a box",
+    "invisible outline that stops player",
+    "stage builder: props have a hidden solid core you can lean on, what is that in games"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Introduction to colliders, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/CollidersOverview.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Node type customization using name suffixes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_3d_scenes/node_type_customization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rigid body dynamics",
+      "url": "https://www.sidefx.com/docs/houdini/dyno/rbd.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Quantum 3 | Physics Basics: Colliders, Bodies, Materials & Layer Matrix",
+      "url": "https://doc.photonengine.com/quantum/v3/video-tutorials/physics-colliders",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Soft Bodies — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/SoftBodies.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mechanics 2: Linear and Rotational Dynamics - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/dynamics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "easymunk/docs/overview.rst at main · fabiommendes/easymunk · GitHub",
+      "url": "https://github.com/fabiommendes/easymunk/blob/main/docs/overview.rst",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "On-premises",
+  "aka": ["on-prem"],
+  "meaning": "Software that runs on machines in your own building or server room instead of being rented over the internet.",
+  "definition": "Deployment model in which an organization runs software on hardware in facilities it controls.",
+  "phrases": [
+    "install it on our own servers, not online",
+    "customer refuses to put data on the internet",
+    "software running in the server closet at the office",
+    "opposite of renting computers from a hosting company",
+    "we need a version clients can host themselves",
+    "keep everything inside the company building",
+    "old style setup with our own racks of machines",
+    "does this product work without any outside hosting"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is a database migration?",
+      "url": "https://cloud.google.com/discover/what-is-database-migration",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Microsoft uses a scream test to silence its unused servers",
+      "url": "https://www.microsoft.com/insidetrack/blog/microsoft-uses-a-scream-test-to-silence-its-unused-servers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Database Migration?",
+      "url": "https://www.mongodb.com/de-de/resources/basics/databases/database-migration",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What Is CI/CD? Complete 2026 Guide | Octopus",
+      "url": "https://octopus.com/devops/ci-cd/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Data Ingestion? | IBM",
+      "url": "https://www.ibm.com/think/topics/data-ingestion",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

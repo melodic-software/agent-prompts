@@ -1,0 +1,37 @@
+{
+  "term": "Standardization (statistics)",
+  "aka": ["Z-score normalization", "Z-score scaling"],
+  "meaning": "Putting columns measured in very different units on a common footing, centered on zero with a similar spread.",
+  "definition": "Feature scaling that subtracts the mean and divides by the standard deviation.",
+  "phrases": [
+    "Salary numbers drown out age in my model",
+    "put all inputs on the same scale",
+    "make data have mean zero before training",
+    "how many standard deviations from average",
+    "my distance-based method ignores small-valued columns",
+    "rescale measurements with different units",
+    "should I shrink the big numbers first",
+    "normalize data but not between 0 and 1"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Preprocessing data, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Normalization processor - OpenSearch documentation",
+      "url": "https://docs.opensearch.org/latest/search-plugins/search-pipelines/normalization-processor/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Feature scaling",
+      "url": "https://en.wikipedia.org/wiki/Feature_scaling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

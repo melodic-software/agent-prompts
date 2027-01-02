@@ -1,0 +1,49 @@
+{
+  "term": "Terms of service",
+  "aka": ["ToS", "terms of use"],
+  "meaning": "The long rules page you must accept before using an online game, site or app, saying what is allowed and when you can be banned.",
+  "definition": "Agreement setting the conditions under which users may use a service, including conduct, liability and termination.",
+  "phrases": [
+    "The long text people click accept on before playing online",
+    "I need rules that let me ban cheaters from my server",
+    "Draft the legal page for my new app sign-up",
+    "Where does it say what players are not allowed to do?",
+    "A site closed my account and points to its rules",
+    "Do I need a legal agreement for users of my website?",
+    "Is the privacy page the same as the rules page?",
+    "What protects my online service if a user sues?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GitHub Terms of Service",
+      "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spotify: Design and Branding Guidelines",
+      "url": "https://developer.spotify.com/documentation/design",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "XR-015: Managing player communication",
+      "url": "https://learn.microsoft.com/en-us/gaming/gdk/_content/gc/policies/xr/xr015",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Trust, Play, and Platforms: Sharing Lessons for Safer Digital Spaces",
+      "url": "https://bhr.stern.nyu.edu/wp-content/uploads/2026/05/NYU-Digital-Safe-Spaces_Apr-27-FINAL-cover-date-UPDATED-MAY-12.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dark pattern",
+      "url": "https://en.wikipedia.org/wiki/Dark_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

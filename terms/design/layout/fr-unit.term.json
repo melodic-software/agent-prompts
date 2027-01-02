@@ -1,0 +1,31 @@
+{
+  "term": "fr unit",
+  "aka": ["fr", "flexible length"],
+  "meaning": "In a web grid, a column size written as a share of the remaining room, so one column can be twice as big as another.",
+  "definition": "CSS grid unit that gives a grid track a proportional share of leftover space.",
+  "phrases": [
+    "split leftover width into two parts and one part",
+    "columns that divide remaining space by ratio in css",
+    "what does 1f r mean in grid columns",
+    "one fixed sidebar and the rest shared equally",
+    "percentages overflow because of the gaps, better way",
+    "css grid column sizes like one two one",
+    "give the middle column twice as much room",
+    "weird two letter unit in a stylesheet for columns"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Grid Layout Module Level 2",
+      "url": "https://www.w3.org/TR/css-grid-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Responsive web design",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

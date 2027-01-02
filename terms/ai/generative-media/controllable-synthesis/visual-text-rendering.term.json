@@ -16,14 +16,14 @@
   "examples": [],
   "sources": [
     {
-      "title": "huggingface.co",
-      "url": "https://huggingface.co/papers/2605.19378.md",
-      "kind": "official",
+      "title": "Glyph-ByT5: A Customized Text Encoder for Accurate Visual Text Rendering",
+      "url": "https://arxiv.org/abs/2403.09622",
+      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "Glyph-ByT5: A Customized Text Encoder for Accurate Visual Text Rendering",
-      "url": "https://arxiv.org/abs/2403.09622",
+      "title": "Sparse Mixture-of-Experts Routing in Visual Diffusion Transformers",
+      "url": "https://huggingface.co/papers/2605.19378.md",
       "kind": "academic",
       "checked": "2027-01-01"
     }

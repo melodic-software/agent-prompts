@@ -11,7 +11,10 @@
     "chatgpt stops writing, runs some python for the maths, then carries on",
     "in the log i see get_weather(city=paris) halfway through the answer",
     "ai triggers external function mid answer",
-    "the robot quickly phones somebody who knows, then goes on talking to me"
+    "the robot quickly phones somebody who knows, then goes on talking to me",
+    "tool use",
+    "function calling",
+    "tool calling"
   ],
   "examples": [
     {

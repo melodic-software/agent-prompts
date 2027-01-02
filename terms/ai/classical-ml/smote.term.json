@@ -1,0 +1,31 @@
+{
+  "term": "SMOTE",
+  "aka": ["Synthetic minority oversampling technique"],
+  "meaning": "Making up new, similar examples of the rare kind by blending real ones, so the computer has enough of them to learn from.",
+  "definition": "Oversampling method that creates synthetic minority-class examples by interpolating between nearest neighbors.",
+  "phrases": [
+    "I have very few fraud cases, can I invent more?",
+    "balance a dataset where one class is tiny",
+    "generate fake rare samples between existing ones",
+    "my model always predicts the common answer",
+    "copying rare rows is not helping, what else?",
+    "create synthetic patients for the rare disease group",
+    "fix lopsided training data before fitting",
+    "blend neighboring examples to make new ones"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data augmentation",
+      "url": "https://en.wikipedia.org/wiki/Data_augmentation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is upsampling? | IBM",
+      "url": "https://www.ibm.com/think/topics/upsampling",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

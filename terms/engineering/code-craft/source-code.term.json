@@ -16,21 +16,9 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "C++ Core Guidelines",
       "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "arxiv.org",
-      "url": "https://arxiv.org/pdf/1906.10742",
-      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
@@ -46,9 +34,21 @@
       "checked": "2027-01-01"
     },
     {
+      "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Data documents (IEKO)",
       "url": "https://www.isko.org/cyclo/data_documents.htm",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

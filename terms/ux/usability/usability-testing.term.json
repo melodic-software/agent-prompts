@@ -1,0 +1,43 @@
+{
+  "term": "Usability testing",
+  "aka": ["user testing", "usability test"],
+  "meaning": "Watching real people try to do things with your product to see where they struggle.",
+  "definition": "Evaluation method in which representative users attempt tasks while observers record usability problems.",
+  "phrases": [
+    "watch people use my app and see where they fail",
+    "find out if first timers can figure it out",
+    "sit someone down and give them tasks to try",
+    "check the design is easy before building it all",
+    "users keep getting lost, how do I learn why",
+    "observe strangers trying the checkout",
+    "test whether the menus make sense to players",
+    "have five people try it while thinking aloud"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UX Research Methods: Choose and Run the Right One | Figma",
+      "url": "https://www.figma.com/resource-library/ux-design-research-methods/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User research",
+      "url": "https://en.wikipedia.org/wiki/User_research",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Usability Testing 101 (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/usability-testing-101/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Discoverability? | IxDF",
+      "url": "https://ixdf.org/literature/topics/discoverability",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

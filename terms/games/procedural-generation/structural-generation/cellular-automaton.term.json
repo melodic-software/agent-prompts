@@ -11,7 +11,9 @@
     "that conway thing with little gliders crawling over graph paper",
     "black and white squares blink and it looks as if they were alive",
     "grid cells neighbor rules each step",
-    "like the wave in a stadium, everyone only looks at the people beside them"
+    "like the wave in a stadium, everyone only looks at the people beside them",
+    "cellular automata",
+    "CA"
   ],
   "examples": [
     {
@@ -23,7 +25,7 @@
   ],
   "sources": [
     {
-      "title": "arxiv.org",
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
       "url": "https://arxiv.org/pdf/1908.05845",
       "kind": "academic",
       "checked": "2027-01-01"

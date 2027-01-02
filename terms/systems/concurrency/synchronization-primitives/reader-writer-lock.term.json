@@ -11,7 +11,12 @@
     "go's mutex with the extra rlock, when is it better",
     "i take the light lock for looking and the heavy lock for changing",
     "shared read exclusive write lock",
-    "many may look at a painting, but for restoring it the museum closes the room"
+    "many may look at a painting, but for restoring it the museum closes the room",
+    "read-write lock",
+    "RW lock",
+    "readers-writer lock",
+    "rwlock",
+    "shared mutex"
   ],
   "examples": [
     {

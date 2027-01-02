@@ -26,9 +26,11 @@ export interface TermRecord {
   readonly credit?: string;
 }
 
-export interface Term extends Omit<TermRecord, "phrases" | "examples"> {
+export type Term = Pick<TermRecord, "term" | "aka" | "section" | "meaning"> & {
   readonly list: string;
-}
+};
+
+export type TermDetails = Pick<TermRecord, "definition" | "sources" | "credit">;
 
 export interface TermLibrary {
   readonly terms: readonly Term[];
@@ -139,8 +141,11 @@ export function buildTermLibrary(
     for (const name of names) post(name, at, 1);
   });
   return {
-    terms: rows.map(({ record: { phrases, examples, ...shown }, slug }) => ({
-      ...shown,
+    terms: rows.map(({ record: { term, aka, section, meaning }, slug }) => ({
+      term,
+      aka,
+      section,
+      meaning,
       list: slug,
     })),
     postings: Object.fromEntries(postings),

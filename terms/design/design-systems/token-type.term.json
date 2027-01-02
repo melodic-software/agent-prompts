@@ -1,0 +1,37 @@
+{
+  "term": "Token type",
+  "aka": ["$type"],
+  "meaning": "A label saying what kind of value a saved style setting is, for example a color, a size or a duration.",
+  "definition": "Declared category of a design token's value, telling tools how to interpret it.",
+  "phrases": [
+    "how do tools know this variable is a color",
+    "field in the design json saying what kind of value",
+    "the dollar sign property for kind of value",
+    "label a saved value as size or duration",
+    "my export treats a number wrongly, which setting is missing",
+    "categories allowed for design variable values",
+    "declare that this value is a font weight",
+    "what kind of thing is stored in the style variable"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Design Tokens Format Module",
+      "url": "https://www.designtokens.org/tr/drafts/format/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Token Sets - Tokens Studio",
+      "url": "https://docs.tokens.studio/manage-tokens/token-sets",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Token-Based UI Architecture",
+      "url": "https://martinfowler.com/articles/design-token-based-ui-architecture.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

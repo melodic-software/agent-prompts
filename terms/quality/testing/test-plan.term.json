@@ -1,0 +1,43 @@
+{
+  "term": "Test plan",
+  "aka": [],
+  "meaning": "A written outline of what will be tested, how, by whom and when.",
+  "definition": "Document setting the scope, approach, resources and schedule of testing.",
+  "phrases": [
+    "write down what we are going to check and when",
+    "document before QA starts on the release",
+    "manager asks how we intend to test this feature",
+    "decide which devices and parts get tested",
+    "agree what is not going to be checked",
+    "schedule and people for the testing phase",
+    "how do I organize testing for my project",
+    "list of areas, approach and exit conditions for QA"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for testing - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SWE-066 - Perform Testing - SW Engineering Handbook Ver D - Global Site",
+      "url": "https://swehb.nasa.gov/spaces/SWEHBVD/pages/102695449/SWE-066+-+Perform+Testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software testing",
+      "url": "https://en.wikipedia.org/wiki/Software_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Engineering at Google",
+      "url": "https://abseil.io/resources/swe-book/html/ch14.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

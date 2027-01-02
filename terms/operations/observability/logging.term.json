@@ -1,0 +1,43 @@
+{
+  "term": "Logging",
+  "aka": [],
+  "meaning": "Having your program write down what it is doing as it runs, so you can read it afterward.",
+  "definition": "Recording of timestamped event messages by a running program for later inspection.",
+  "phrases": [
+    "How can I see what my app did last night?",
+    "Make the program write messages to a file as it runs",
+    "The server failed and left no trace of why",
+    "I want a record of every request and error",
+    "What are those scrolling text lines with times and levels?",
+    "Add messages so we can investigate problems in production",
+    "the diary a program writes",
+    "Keep history of what happened inside the software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for monitoring and threat detection - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/monitor-threats",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Logs | OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/concepts/signals/logs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NIST SP 800-92: Guide to Computer Security Log Management",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Instrumenting distributed systems for operational visibility | AWS Builder Center",
+      "url": "https://builder.aws.com/content/3EuxPBdIiiUhB5IK47p3O3fxhy7/instrumenting-distributed-systems-for-operational-visibility",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

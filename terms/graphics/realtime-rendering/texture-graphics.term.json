@@ -16,25 +16,13 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of video game terms",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Physically-Based Materials in Twinmotion. | Twinmotion Documentation | Epic Developer Community",
       "url": "https://dev.epicgames.com/documentation/twinmotion/physically-based-materials-in-twinmotion?lang=en-US",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Nintendo 64 Architecture | A Practical Analysis",
-      "url": "https://www.copetti.org/writings/consoles/nintendo-64/",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "people.engr.tamu.edu",
+      "title": "Parameterization-Aware MIP-Mapping",
       "url": "https://people.engr.tamu.edu/schaefer/research/ParamAwareMIP.pdf",
       "kind": "academic",
       "checked": "2027-01-01"
@@ -43,6 +31,18 @@
       "title": "Mathematical Topics",
       "url": "https://gamemath.com/book/graphics.html",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nintendo 64 Architecture",
+      "url": "https://www.copetti.org/writings/consoles/nintendo-64/",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

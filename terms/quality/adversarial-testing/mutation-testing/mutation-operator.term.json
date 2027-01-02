@@ -1,0 +1,37 @@
+{
+  "term": "Mutation operator",
+  "aka": ["mutator", "mutant operator"],
+  "meaning": "A rule that tells a tool which kind of small bug to plant in code, such as turning plus into minus, to find out whether the tests notice.",
+  "definition": "Rule defining one kind of small code change used to create mutants.",
+  "phrases": [
+    "setting that decides which fake bugs a tool puts into my code",
+    "I want to choose what kinds of small code changes my tests face",
+    "list in the PIT documentation of ways it alters Java code",
+    "the tool plants boring mistakes, where do i say which sorts it may make",
+    "stryker page that lists the arithmetic, string and true-false swaps it can make",
+    "a recipe that says every plus becomes a minus, applied all over my code",
+    "kinds of planted code mistakes",
+    "a typo rule, like always swap b and p, to test a proofreader"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Basic concepts",
+      "url": "https://pitest.org/quickstart/basic_concepts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mutation testing",
+      "url": "https://en.wikipedia.org/wiki/Mutation_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

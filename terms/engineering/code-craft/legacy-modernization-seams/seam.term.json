@@ -1,0 +1,37 @@
+{
+  "term": "Seam",
+  "aka": [],
+  "meaning": "A spot in old code where I can make it behave differently, such as using a fake database for testing, without editing the code at that spot.",
+  "definition": "Place where program behavior can be altered without editing in that place.",
+  "phrases": [
+    "swap the real payment service for a fake without editing that code",
+    "where can I hook into old code to test it",
+    "old code calls the database directly and I can't test it",
+    "where in this old program can i slip in a stand-in during tests",
+    "old code needs something like a car's diagnostic plug, test without opening the engine",
+    "i pass in a different object and the old function behaves differently without being edited",
+    "spot to swap behavior for testing",
+    "tailor here, where can i open up old code without cutting the cloth itself"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Legacy Seam",
+      "url": "https://martinfowler.com/bliki/LegacySeam.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Seam Model: Seam Types (InformIT)",
+      "url": "https://www.informit.com/articles/article.aspx?p=359417&seqNum=3",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The key points of Working Effectively with Legacy Code",
+      "url": "https://understandlegacycode.com/blog/key-points-of-working-effectively-with-legacy-code/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

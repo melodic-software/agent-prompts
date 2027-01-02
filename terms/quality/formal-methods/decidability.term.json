@@ -1,0 +1,31 @@
+{
+  "term": "Decidability",
+  "aka": [],
+  "meaning": "Whether any computer procedure at all could always give a correct yes or no answer to a question.",
+  "definition": "Property of a decision problem that some algorithm answers correctly, halting on every input.",
+  "phrases": [
+    "Can a program ever answer this for every possible input?",
+    "Why can no tool catch all infinite loops?",
+    "Is there a guaranteed algorithm for this question at all?",
+    "Theory class topic about problems computers cannot solve",
+    "Before building the checker, is a perfect one possible?",
+    "What does it mean that type checking might never finish?",
+    "unsolvable by computer versus solvable",
+    "Limits of what any analysis can determine about code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tutorial on Static Inference of Numeric Invariants by Abstract Interpretation",
+      "url": "https://hal.science/hal-01657536/document",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Abstract interpretation",
+      "url": "https://en.wikipedia.org/wiki/Abstract_interpretation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

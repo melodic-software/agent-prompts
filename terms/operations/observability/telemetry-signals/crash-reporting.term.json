@@ -11,7 +11,8 @@
     "firefox shows a window saying sorry and asks whether to tell mozilla what happened",
     "everything vanished, then came a box with a send and a don't send button",
     "automatic send stack trace after app closes",
-    "like an accident form the car fills in by itself and mails to the factory"
+    "like an accident form the car fills in by itself and mails to the factory",
+    "crash reporter"
   ],
   "examples": [
     {
@@ -29,7 +30,7 @@
   ],
   "sources": [
     {
-      "title": "fuzzingbook.org",
+      "title": "Fuzzing in the Large - The Fuzzing Book",
       "url": "https://www.fuzzingbook.org/html/FuzzingInTheLarge.html",
       "kind": "academic",
       "checked": "2027-01-01"

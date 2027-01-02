@@ -1,0 +1,43 @@
+{
+  "term": "Strong reference",
+  "aka": [],
+  "meaning": "An ordinary link from one thing to another that stops the second from being cleaned up while the link exists.",
+  "definition": "Reference that prevents its target object from being reclaimed while the reference exists.",
+  "phrases": [
+    "my object stays in memory because something holds onto it",
+    "closure captures self and the screen never closes",
+    "the normal kind of link, not the weak one",
+    "which variable is keeping this alive",
+    "two objects own each other and never get freed",
+    "Swift property without weak in front",
+    "a hold that prevents cleanup",
+    "powerful pointer that keeps stuff"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Weak references and finalizers",
+      "url": "https://v8.dev/features/weak-references",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTML Standard: Web messaging",
+      "url": "https://html.spec.whatwg.org/multipage/web-messaging.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Weak reference",
+      "url": "https://en.wikipedia.org/wiki/Weak_reference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FinalizationRegistry (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/FinalizationRegistry",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

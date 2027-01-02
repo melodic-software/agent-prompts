@@ -1,0 +1,61 @@
+{
+  "term": "Reset to default",
+  "aka": ["revert to default"],
+  "meaning": "I changed a setting and made it worse. I want one button that puts it back to the value it had originally.",
+  "definition": "Command that restores a changed setting, or group of settings, to its default value.",
+  "phrases": [
+    "put this setting back to how it was at first",
+    "I messed up the controls and want the original ones again",
+    "small arrow next to a value that undoes my changes",
+    "i fiddled with the brightness and now nothing looks right, bring the first look back",
+    "like restoring factory state on my phone, but just for one slider",
+    "i click the round arrow next to the number and it jumps back to 1",
+    "undo changes original value button",
+    "my little brother twisted all the controls, make them like when it was new"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Introduction to Material Based Destruction Getting started",
+      "url": "https://www.sidefx.com/docs/houdini/destruction/tutorials/intro_to_mbd_1.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Artistic Color Selector Docker - Krita Manual",
+      "url": "https://docs.krita.org/en/reference_manual/dockers/artistic_color_selector.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tunneling Vignette Controller | XR Interaction Toolkit | 3.0.11",
+      "url": "https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.0/manual/tunneling-vignette-controller.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Quantum 3 | Bot SDK Shared Concepts",
+      "url": "https://doc.photonengine.com/quantum/v3/addons/bot-sdk/shared-concepts",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mocha(R) 2026.5 User Guide | Boris FX",
+      "url": "https://borisfx.com/documentation/mocha/2026.5.0/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Overview of track header controls in Logic Pro for Mac - Apple Support",
+      "url": "https://support.apple.com/guide/logicpro/track-header-overview-lgcpe53c68af/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Version history/2.0.0 - Factorio Wiki",
+      "url": "https://wiki.factorio.com/Version_history/2.0.0",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Deployment environment",
+  "aka": ["environment"],
+  "meaning": "A separate copy of the setup where the software runs, for example one for trying things and one for real users.",
+  "definition": "Separate running instance of a system and its configuration, such as development, staging or production.",
+  "phrases": [
+    "separate place to test before real users see it",
+    "what do dev, staging and prod have in common",
+    "it works on the test copy but not the live one",
+    "different settings for testing and for customers",
+    "where exactly is this version currently running",
+    "I broke the live site while experimenting",
+    "set up a second copy of everything for testing",
+    "configuration changes depending on where the app runs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Deployment environment",
+      "url": "https://en.wikipedia.org/wiki/Deployment_environment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CI/CD Pipelines: Phases, Success Pillars, Challenges, And Solutions | Octopus",
+      "url": "https://octopus.com/devops/ci-cd/ci-cd-pipeline/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Patterns for Managing Source Code Branches",
+      "url": "https://martinfowler.com/articles/branching-patterns.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE - Improve and Optimize Data Processing Pipelines",
+      "url": "https://sre.google/workbook/data-processing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The complete technical guide to Internationalization (i18n) & Software localization | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/internationalization-guide-software-localization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

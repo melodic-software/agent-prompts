@@ -1,0 +1,43 @@
+{
+  "term": "Relevance feedback",
+  "aka": [],
+  "meaning": "The search improves its next attempt using which of the first results were marked or assumed good.",
+  "definition": "Refinement of a search query using judgments of which earlier results were relevant.",
+  "phrases": [
+    "Search again using the results I liked",
+    "More like this button on search results",
+    "Improve the query after the user marks good hits",
+    "Take words from the top results and rerun the search",
+    "learn from clicked results within one search session",
+    "Research tool asks which papers were useful, then refines",
+    "Is it the survey about whether search was helpful?",
+    "Short queries return weak results, expand them from first matches"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Information retrieval (IEKO)",
+      "url": "https://www.isko.org/cyclo/ir.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Relevance feedback",
+      "url": "https://en.wikipedia.org/wiki/Relevance_feedback",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is information retrieval? | IBM",
+      "url": "https://www.ibm.com/think/topics/information-retrieval",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

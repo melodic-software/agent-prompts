@@ -1,0 +1,49 @@
+{
+  "term": "Melanin",
+  "aka": [],
+  "meaning": "The natural coloring matter that makes hair and skin darker or lighter, used as a dial in lifelike 3D pictures.",
+  "definition": "Pigment whose amount and type set hair and skin color and darkness, used as a shading parameter.",
+  "phrases": [
+    "natural pigment that decides how dark hair is",
+    "realistic hair shader has a slider from blonde to black",
+    "what makes skin darker in a physically based way",
+    "hair color looks like paint, I want natural pigment control",
+    "single value that turns white hair to brown then black",
+    "the body substance behind tanning and hair color",
+    "my digital human hair should lighten realistically",
+    "beginner: the color stuff inside each hair"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blender Manual: Principled Hair BSDF",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/hair_principled.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Human skin color",
+      "url": "https://en.wikipedia.org/wiki/Human_skin_color",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "melanin | meaning of melanin in Longman Dictionary of Contemporary English | LDOCE",
+      "url": "https://www.ldoceonline.com/dictionary/melanin",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "MELANIN Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/melanin",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "MELANIN | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/melanin",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

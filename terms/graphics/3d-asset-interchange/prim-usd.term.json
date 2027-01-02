@@ -1,0 +1,37 @@
+{
+  "term": "Prim (USD)",
+  "aka": ["prim"],
+  "meaning": "One item in the tree of a shared 3D scene file, such as a mesh, light, camera or group.",
+  "definition": "Primary container object in an OpenUSD scene hierarchy, holding properties and child prims.",
+  "phrases": [
+    "what is each entry in the USD scene tree",
+    "node in a Pixar scene file that holds attributes",
+    "script to loop over every object in a universal scene",
+    "Omniverse stage tree items are called what",
+    "define a mesh or light at a path in USD",
+    "like a scene object but in Apple's 3D format",
+    "override one item in a composed 3D stage",
+    "thing with a path like /World/Cube in a scene file"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Introduction to USD - OpenUSD documentation",
+      "url": "https://openusd.org/release/intro.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "USD Concepts in the New 3D System",
+      "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/usd-3d-comp/usd-concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LOP nodes",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/lop/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

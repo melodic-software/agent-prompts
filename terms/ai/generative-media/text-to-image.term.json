@@ -1,0 +1,43 @@
+{
+  "term": "Text-to-image",
+  "aka": ["T2I", "Text-to-image generation"],
+  "meaning": "Typing what you want to see and getting a brand new picture of it.",
+  "definition": "Generation of images from a text prompt.",
+  "phrases": [
+    "make a picture from a sentence",
+    "AI that draws what I describe",
+    "type a cat astronaut and get artwork",
+    "create concept art without drawing",
+    "how do those prompt art generators work",
+    "words in, illustration out",
+    "I need a header image and only have an idea",
+    "painting robot that follows my description"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Training-Free Structured Diffusion Guidance for Compositional Text-to-Image Synthesis",
+      "url": "https://ar5iv.labs.arxiv.org/html/2212.05032",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GraphRAG",
+      "url": "https://en.wikipedia.org/wiki/GraphRAG",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Prompt Engineering? | IBM",
+      "url": "https://www.ibm.com/think/topics/prompt-engineering",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Wan2.1-FLF2V-14B-720P",
+      "url": "https://huggingface.co/Wan-AI/Wan2.1-FLF2V-14B-720P",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

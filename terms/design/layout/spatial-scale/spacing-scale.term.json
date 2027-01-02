@@ -1,0 +1,31 @@
+{
+  "term": "Spacing scale",
+  "aka": ["spatial scale"],
+  "meaning": "A short fixed list of allowed distances, such as 4, 8, 16 and 32, from which every gap in a design is chosen instead of guessing each time.",
+  "definition": "Limited, ordered set of spacing values, often multiples of a base unit.",
+  "phrases": [
+    "gaps between my buttons and boxes all look random",
+    "fixed list of distances to use for every gap in an app",
+    "design guide that only allows gaps of 4, 8, 16 or 32",
+    "every developer on our team picks another gap, 13 here and 17 there",
+    "tailwind classes like p-4 and gap-8 that only allow certain steps",
+    "i only pick gaps from a little list and now everything looks tidy",
+    "allowed gap sizes list design",
+    "like shoe sizes for the gaps in an app, you can't get anything in between"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Spacing: Carbon Design System",
+      "url": "https://carbondesignsystem.com/elements/spacing/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design System Knowledge Base",
+      "url": "https://thedesignsystem.guide/knowledge-base",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

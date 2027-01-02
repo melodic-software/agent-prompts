@@ -1,0 +1,31 @@
+{
+  "term": "Dual-axis chart",
+  "aka": ["dual-axis plot", "dual y-axis chart", "double-axis chart"],
+  "meaning": "One graph with two different number scales, one on the left and one on the right, so two unrelated measures appear to rise and fall together.",
+  "definition": "Chart overlaying two measures on a shared horizontal chart axis with separate vertical scales.",
+  "phrases": [
+    "graph with different numbers on the left and right side",
+    "put temperature and rainfall with different units in one graph",
+    "funny graphs where cheese eating seems linked to strange deaths",
+    "sales are in millions and visitors in hundreds, how do i get both in one picture",
+    "Spurious Correlations website, where Nicolas Cage films follow pool drownings",
+    "there are numbers on both edges and i don't know which line belongs to which",
+    "one graph, left and right numbers",
+    "ruler with inches on one edge and centimeters on the other, but for a chart"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data visualisation: charts (Government Analysis Function)",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why not to use two axes, and what to use instead",
+      "url": "https://www.datawrapper.de/blog/dualaxis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

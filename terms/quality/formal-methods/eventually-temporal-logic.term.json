@@ -1,0 +1,31 @@
+{
+  "term": "Eventually (temporal logic)",
+  "aka": ["finally", "diamond operator"],
+  "meaning": "The symbol in rules about programs saying something must happen sooner or later.",
+  "definition": "Temporal logic operator requiring a formula to hold now or in some later state.",
+  "phrases": [
+    "The diamond symbol in a formula means what?",
+    "Say that every request gets an answer at some point",
+    "What is the F in an LTL formula?",
+    "Rule that the elevator must arrive someday",
+    "Operator in TLA+ written as angle brackets around nothing",
+    "How to require that the job completes, without a deadline?",
+    "sooner-or-later logic symbol",
+    "State that the system reaches a goal in the future"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Specifying Systems: The TLA+ Language and Tools for Hardware and Software Engineers",
+      "url": "https://lamport.azurewebsites.net/tla/book-21-07-04.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TLA+",
+      "url": "https://en.wikipedia.org/wiki/TLA%2B",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

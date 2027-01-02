@@ -1,0 +1,31 @@
+{
+  "term": "Hybrid cloud",
+  "aka": [],
+  "meaning": "Running some systems on your own machines and others at a rented provider, with the two linked as one setup.",
+  "definition": "Cloud deployment model combining private or on-site infrastructure with public cloud, connected so workloads work together.",
+  "phrases": [
+    "keep sensitive data in our office but use rented servers too",
+    "mix our own hardware with an online provider",
+    "part of the system stays in our building, part online",
+    "burst to rented machines when our own are full",
+    "connect our server room to a cloud account",
+    "we cannot move everything off our own computers yet",
+    "half local half internet hosting that talks to each other",
+    "bank keeps records inside but website runs elsewhere"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HP Cloud",
+      "url": "https://en.wikipedia.org/wiki/HP_Cloud",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is Hybrid Cloud? | IBM",
+      "url": "https://www.ibm.com/think/topics/hybrid-cloud",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

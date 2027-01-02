@@ -1,0 +1,37 @@
+{
+  "term": "Public cloud",
+  "aka": [],
+  "meaning": "Computers and storage that a big company rents to anyone over the internet, shared among many customers.",
+  "definition": "Cloud deployment model in which a provider offers shared infrastructure to any customer over the internet.",
+  "phrases": [
+    "rent computers online that anyone can sign up for",
+    "the big providers where you pay by the hour",
+    "servers shared with other companies but kept separate",
+    "host my app without buying any hardware",
+    "what is the opposite of having our own data center",
+    "sign up with a credit card and get a server",
+    "is my data on the same machines as strangers",
+    "outside hosting open to everyone, not built just for us"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cloud saving",
+      "url": "https://en.wikipedia.org/wiki/Cloud_saving",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Think Topics | IBM",
+      "url": "https://www.ibm.com/think/topics/strong-reference",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "DevOps: The Complete Guide To Culture, Technology, And Tools | Octopus",
+      "url": "https://octopus.com/devops/devops-approach/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Equivalent mutant",
+  "aka": [],
+  "meaning": "A tool planted a small change to see if my tests notice, but the changed code always behaves exactly as before, so no test could ever catch it.",
+  "definition": "Mutant that behaves identically to the original program, so no test can kill it.",
+  "phrases": [
+    "planted bug that no possible test can detect",
+    "changed code line, but the program still behaves exactly the same",
+    "my test quality score cannot reach 100 percent whatever I add",
+    "spent an hour on one uncaught change and it makes no difference at all",
+    "stryker turned < into <= in my minimum function and every result stays identical",
+    "whatever numbers i type in, the altered program answers precisely like the untouched one",
+    "harmless code change, impossible to catch",
+    "spot the difference puzzle where both pictures are the same, unfair to my tests"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mutation Analysis - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/MutationAnalysis.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mutation testing",
+      "url": "https://en.wikipedia.org/wiki/Mutation_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

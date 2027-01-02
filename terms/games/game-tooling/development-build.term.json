@@ -1,0 +1,31 @@
+{
+  "term": "Development build",
+  "aka": ["dev build"],
+  "meaning": "A version of the program made for the team, with extra tools for finding problems, not for customers.",
+  "definition": "Build that keeps debugging, logging and profiling features for use during development.",
+  "phrases": [
+    "version with cheats and debug text still inside",
+    "the test copy runs slower than the released one",
+    "which version lets me attach the profiler",
+    "show error messages and extra tools while we work",
+    "package the game for testers with console enabled",
+    "watermark says not final in the corner",
+    "what kind of compile keeps the debugging stuff",
+    "internal copy only for the team"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Quantum 3 | Project Structure — Simulation vs Unity View",
+      "url": "https://doc.photonengine.com/quantum/v3/manual/quantum-project",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Profiler overview",
+      "url": "https://docs.unity3d.com/cn/2018.3/Manual/ProfilerWindow.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Undo",
+  "aka": [],
+  "meaning": "You made a mistake in a program, and one command takes back your last step, so everything is as it was before.",
+  "definition": "Command that reverses the latest action, restoring the previous state.",
+  "phrases": [
+    "take back the last thing I did in a document",
+    "let people reverse a mistake instead of asking are you sure",
+    "deleted a paragraph by accident and want it back with Ctrl+Z",
+    "i pasted over my whole essay, please tell me it can be saved",
+    "gmail gives me a few seconds to pull a sent mail back",
+    "the arrow that bends to the left fixed my mistake",
+    "cancel last step in program",
+    "is there an oops button that makes it not happened"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Script Editor — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/editor/script_editor.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deterministic and Synchronous Computation Between Client and Server in Mobile Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/783d7d7c-8168-451b-a7e9-8de5a67db5a4/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Undo",
+      "url": "https://en.wikipedia.org/wiki/Undo",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/sample.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User Control and Freedom (Usability Heuristic #3)",
+      "url": "https://www.nngroup.com/articles/user-control-and-freedom/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

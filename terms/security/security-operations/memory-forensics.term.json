@@ -1,0 +1,31 @@
+{
+  "term": "Memory forensics",
+  "aka": ["memory analysis"],
+  "meaning": "Examining a snapshot of what a computer had in working memory to uncover hidden activity that never touched the disk.",
+  "definition": "Analysis of a captured copy of volatile memory to find processes, connections, injected code and secrets.",
+  "phrases": [
+    "Find malware that leaves nothing on the disk",
+    "investigate a snapshot of RAM after a hack",
+    "what was running before we shut the machine down",
+    "recover passwords or keys from a memory capture",
+    "Volatility tool, what kind of work is that",
+    "detect code hidden inside a normal process",
+    "should we pull the plug or capture first",
+    "examine live computer memory for intruder traces"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Memory forensics",
+      "url": "https://en.wikipedia.org/wiki/Memory_forensics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Digital Forensics and Incident Response (DFIR)? | IBM",
+      "url": "https://www.ibm.com/think/topics/dfir",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

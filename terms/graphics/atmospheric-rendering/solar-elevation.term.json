@@ -1,0 +1,31 @@
+{
+  "term": "Solar elevation",
+  "aka": ["sun elevation", "sun altitude", "solar altitude"],
+  "meaning": "How high the sun stands above the skyline, given as an angle, from below the ground line to straight overhead.",
+  "definition": "Angle of the sun above the horizon as seen by an observer.",
+  "phrases": [
+    "how do I set how high the sun is in my sky",
+    "shadows get long when the sun is low, what controls that",
+    "number for sun height above the horizon",
+    "sky turns orange only when the sun is near the ground, which setting",
+    "angle between the ground and the sun",
+    "slider in my outdoor scene that moves the sun up and down",
+    "beginner: is sun height the same as sun rotation up",
+    "want sunset light, what value do I lower"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Fitted Radiance and Attenuation Model for Realistic Atmospheres: Supplemental Document",
+      "url": "https://cgg.mff.cuni.cz/wp-content/uploads/2021/05/supplement.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Shadow",
+      "url": "https://en.wikipedia.org/wiki/Shadow",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

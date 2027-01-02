@@ -1,0 +1,49 @@
+{
+  "term": "Legitimate interests",
+  "aka": ["LI"],
+  "meaning": "A company may use your details without asking first, if it has a fair reason that your rights do not outweigh.",
+  "definition": "Lawful basis permitting processing for a justified purpose not overridden by the data subject's rights.",
+  "phrases": [
+    "Can we email existing customers without asking permission first?",
+    "Cookie popup has a second tab already switched on, why?",
+    "I need a reason to use data when consent does not fit",
+    "The site says they use my data for their own fair reasons",
+    "how to justify fraud checks on user data without permission",
+    "legal excuse to process data that is not asking the user",
+    "business has a good reason, is that enough for privacy law",
+    "toggle I have to turn off even after rejecting all cookies"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "EDPB Guidelines 03/2022 on deceptive design patterns in social media platform interfaces",
+      "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_03-2022_guidelines_on_deceptive_design_patterns_in_social_media_platform_interfaces_v2_en_0.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "General Data Protection Regulation",
+      "url": "https://en.wikipedia.org/wiki/General_Data_Protection_Regulation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GDPR Article 6: Lawfulness of processing",
+      "url": "https://gdpr-info.eu/art-6-gdpr/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video Game Design Course",
+      "url": "https://gamedesignskills.com/game-design/course/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Privacy policy | FilmDaft",
+      "url": "https://filmdaft.com/privacy-policy/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

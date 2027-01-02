@@ -1,0 +1,49 @@
+{
+  "term": "Linear scale",
+  "aka": ["linear axis"],
+  "meaning": "A ruler-like number line where each step adds the same amount.",
+  "definition": "Scale where equal distances represent equal differences in value.",
+  "phrases": [
+    "normal graph spacing where 10 to 20 equals 90 to 100",
+    "the opposite of the squashed powers of ten axis",
+    "even steps on the side of a chart",
+    "switch my plot back to ordinary spacing",
+    "each tick adds the same amount",
+    "regular number line option in chart settings",
+    "big values flatten small ones with normal spacing",
+    "equal gaps mean equal amounts"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Scale - Vega-Lite documentation",
+      "url": "https://vega.github.io/vega-lite/docs/scale.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "6 Electroacoustics",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch7.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary – The Economy 1.0",
+      "url": "https://books.core-econ.org/the-economy-v1/book/text/50-02-glossary.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Logarithmic scale",
+      "url": "https://en.wikipedia.org/wiki/Logarithmic_scale",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The principle of proportional ink, Fundamentals of Data Visualization",
+      "url": "https://clauswilke.com/dataviz/proportional-ink.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

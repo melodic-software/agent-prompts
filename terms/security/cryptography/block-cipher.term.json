@@ -1,0 +1,49 @@
+{
+  "term": "Block cipher",
+  "aka": [],
+  "meaning": "A scrambler that works on fixed-size chunks of data with a secret key.",
+  "definition": "Symmetric cipher that encrypts fixed-size blocks of data under a secret key.",
+  "phrases": [
+    "encryption that works on 16 bytes at a time",
+    "why does my data need padding before scrambling",
+    "the core building piece that AES is an example of",
+    "chunk by chunk secret key scrambling",
+    "what is the difference between chunked and continuous encryption",
+    "a keyed shuffle of fixed-size pieces",
+    "what kind of algorithm is DES or Blowfish",
+    "encrypts pieces of equal length"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 5116: An Interface and Algorithms for Authenticated Encryption",
+      "url": "https://www.rfc-editor.org/rfc/rfc5116",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why Constant-Time Crypto?",
+      "url": "https://www.bearssl.org/constanttime.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NIST SP 800-38A: Recommendation for Block Cipher Modes of Operation",
+      "url": "https://csrc.nist.gov/pubs/sp/800/38/a/final",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2nd USENIX Conference on File and Storage Technologies",
+      "url": "https://www.usenix.org/legacy/event/fast03/tech/full_papers/kallahalla/kallahalla_html/index.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Symmetric-key algorithm",
+      "url": "https://en.wikipedia.org/wiki/Symmetric-key_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

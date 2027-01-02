@@ -1,0 +1,49 @@
+{
+  "term": "Thread pool",
+  "aka": ["worker pool"],
+  "meaning": "A program keeps a small crew of workers waiting, hands each incoming job to a free one, and reuses them instead of hiring new ones.",
+  "definition": "Set of reusable threads that execute queued tasks, avoiding creation of a thread per task.",
+  "phrases": [
+    "my server starts a new thread for every request and falls over",
+    "how do I reuse threads instead of creating them each time",
+    "run lots of small jobs on only a few workers",
+    "limit how many things my program does at the same time",
+    "workers waiting in line for tasks in my app",
+    "executor service in Java, what is the thing behind it",
+    "a swimming pool of processes that do my jobs",
+    "background tasks queue up until one of the helpers is free"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Don't Block the Event Loop (or the Worker Pool) - Node.js",
+      "url": "https://nodejs.org/en/learn/asynchronous-work/dont-block-the-event-loop",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Threading — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Threading.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Workqueue (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/core-api/workqueue.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command pattern",
+      "url": "https://en.wikipedia.org/wiki/Command_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Addressing Cascading Failures (Google SRE Book)",
+      "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

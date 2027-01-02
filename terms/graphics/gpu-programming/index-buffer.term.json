@@ -16,25 +16,25 @@
   "examples": [],
   "sources": [
     {
+      "title": "Vulkan specification: Acceleration Structures",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/accelstructures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Geometry — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Geometry.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Glossary of computer graphics",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "Acceleration Structures :: Vulkan Documentation Project",
-      "url": "https://docs.vulkan.org/spec/latest/chapters/accelstructures.html",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Introduction to Turing Mesh Shaders | NVIDIA Technical Blog",
-      "url": "https://developer.nvidia.com/blog/introduction-turing-mesh-shaders/",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "GitHub - zeux/meshoptimizer: Mesh optimization library that makes meshes smaller and faster to render · GitHub",
+      "title": "meshoptimizer documentation",
       "url": "https://github.com/zeux/meshoptimizer",
       "kind": "community",
       "checked": "2027-01-01"

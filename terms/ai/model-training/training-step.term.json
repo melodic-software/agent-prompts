@@ -1,0 +1,43 @@
+{
+  "term": "Training step",
+  "aka": ["training iteration", "iteration"],
+  "meaning": "One round where the model looks at a small group of examples and nudges its internal numbers once.",
+  "definition": "Single update of model weights computed from one batch of training data.",
+  "phrases": [
+    "how do I count how long my model has trained",
+    "the progress bar number that goes up while a model learns",
+    "how often does the model change its weights during learning",
+    "what is one round of learning on a few examples called",
+    "my loss chart has thousands on the bottom axis, what are they",
+    "save a copy of the model every so many updates",
+    "is one pass over a small group the same as all data",
+    "where do I set how many updates the training runs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Train With Mixed Precision - NVIDIA",
+      "url": "https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GRPO Trainer (Hugging Face TRL)",
+      "url": "https://huggingface.co/docs/trl/grpo_trainer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PixArt-Σ: Weak-to-Strong Training of Diffusion Transformer for 4K Text-to-Image Generation",
+      "url": "https://arxiv.org/html/2403.04692",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Learning Rate in Machine Learning? | IBM",
+      "url": "https://www.ibm.com/think/topics/learning-rate",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

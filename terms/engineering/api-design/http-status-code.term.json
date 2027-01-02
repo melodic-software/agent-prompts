@@ -1,0 +1,49 @@
+{
+  "term": "HTTP status code",
+  "aka": ["response status code"],
+  "meaning": "The number like 200, 404 or 500 that a server sends to say whether the request worked and why not.",
+  "definition": "Three-digit number in an HTTP response that states the outcome of the request.",
+  "phrases": [
+    "what does the 404 number mean and what is it called",
+    "which number should my API return after creating something",
+    "server says 500, what kind of thing is that",
+    "numbers that tell if a web call worked",
+    "list of 200 301 403 and friends",
+    "return the right number for not logged in",
+    "the three digits in front of Not Found",
+    "how does my code know the call failed"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "JSON:API specification",
+      "url": "https://jsonapi.org/format/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RateLimit header fields for HTTP (IETF draft)",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-httpapi-ratelimit-headers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microsoft: Web API design best practices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP 404",
+      "url": "https://en.wikipedia.org/wiki/404_page",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Definition - What is the Hypertext Transfer Protocol (HTTP)?",
+      "url": "https://techterms.com/definition/http",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

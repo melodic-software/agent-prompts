@@ -1,0 +1,43 @@
+{
+  "term": "Vector path",
+  "aka": ["path"],
+  "meaning": "A line or outline stored as points and curves, so it stays sharp at any size and its shape can be dragged and edited.",
+  "definition": "Vector shape of line and curve segments joining anchor points, open or closed.",
+  "phrases": [
+    "drawing made of points I can drag to bend curves",
+    "outline that stays crisp when I blow it up",
+    "what is the line the pen tool makes",
+    "SVG shape defined by commands and coordinates",
+    "editable curve connecting dots in a design program",
+    "logo outline that is not made of pixels",
+    "invisible line that text or an object can follow",
+    "the wireframe skeleton of a shape in a drawing app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Inkscape tutorial: Advanced",
+      "url": "https://inkscape.org/doc/tutorials/advanced/tutorial-advanced.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Draw curves with Pen tool in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-text-images/draw-objects/draw-a-curve.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Curves in 3D - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/curves.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3, Chapter 25: Rendering Vector Art on the GPU",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-iv-image-effects/chapter-25-rendering-vector-art-gpu",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

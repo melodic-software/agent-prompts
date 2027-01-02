@@ -16,15 +16,9 @@
   "examples": [],
   "sources": [
     {
-      "title": "State Chart XML (SCXML): State Machine Notation for Control Abstraction",
+      "title": "State Chart XML (SCXML)",
       "url": "https://www.w3.org/TR/scxml/",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "cs.au.dk",
-      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
-      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
@@ -34,9 +28,15 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Query Processing Architecture Guide - SQL Server | Microsoft Learn",
+      "title": "Microsoft Learn: Query processing architecture guide",
       "url": "https://learn.microsoft.com/en-us/sql/relational-databases/query-processing-architecture-guide",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
       "checked": "2027-01-01"
     }
   ]

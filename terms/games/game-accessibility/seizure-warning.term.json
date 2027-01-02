@@ -1,0 +1,31 @@
+{
+  "term": "Seizure warning",
+  "aka": ["epilepsy warning", "photosensitivity warning"],
+  "meaning": "A message before a game or video warning that flashing lights could cause fits in some people.",
+  "definition": "Notice that flashing images or patterns may trigger seizures in light-sensitive people.",
+  "phrases": [
+    "warning about flashing lights before the game starts",
+    "do I need a health notice for strobing effects?",
+    "video begins with a caution for people with epilepsy",
+    "screen that says some players may react to blinking images",
+    "my music video flashes a lot, what should I add",
+    "console requires a health message at boot about lights",
+    "tell sensitive viewers before the bright flickering part",
+    "text about blackouts caused by light patterns"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Beatmap editor / AiMod · wiki | osu!",
+      "url": "https://osu.ppy.sh/wiki/en/Client/Beatmap_editor/AiMod",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photosensitive epilepsy",
+      "url": "https://en.wikipedia.org/wiki/Photosensitive_epilepsy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

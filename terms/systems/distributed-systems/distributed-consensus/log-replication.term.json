@@ -11,7 +11,9 @@
     "the part of raft after the voting, where the entries go out to everyone",
     "entry 57 on the main one, a moment later entry 57 on the other four",
     "ordered command list copied to servers",
-    "the captain dictates the ship's diary and every officer writes the same numbered line"
+    "the captain dictates the ship's diary and every officer writes the same numbered line",
+    "replicated log",
+    "log replication"
   ],
   "examples": [],
   "sources": [

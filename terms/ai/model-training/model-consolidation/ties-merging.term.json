@@ -16,15 +16,15 @@
   "examples": [],
   "sources": [
     {
-      "title": "Merge Large Language Models with mergekit - Hugging Face",
-      "url": "https://huggingface.co/blog/mlabonne/merge-models",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "TIES-Merging: Resolving Interference When Merging Models",
       "url": "https://arxiv.org/abs/2306.01708",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Merge Large Language Models with mergekit - Hugging Face",
+      "url": "https://huggingface.co/blog/mlabonne/merge-models",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

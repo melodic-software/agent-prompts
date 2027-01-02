@@ -1,0 +1,31 @@
+{
+  "term": "Middle end",
+  "aka": [],
+  "meaning": "The middle part of a program translator, which improves the code regardless of language or processor.",
+  "definition": "Compiler stages that analyze and optimize intermediate representation, independent of source language and target.",
+  "phrases": [
+    "The compiler part between reading code and producing machine instructions",
+    "where do language independent optimizations happen?",
+    "What sits between the front and rear of a compiler?",
+    "stage that improves the program before chip specific work",
+    "write an optimization that helps every language and processor",
+    "compiler middle part name",
+    "LLVM passes on IR belong where?",
+    "three stage compiler design, the center one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Standard C++ Modules - Clang documentation",
+      "url": "https://clang.llvm.org/docs/StandardCPlusPlusModules.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compile",
+      "url": "https://en.wikipedia.org/wiki/Compile",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

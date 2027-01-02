@@ -16,20 +16,38 @@
   "examples": [],
   "sources": [
     {
-      "title": "Video Editor",
-      "url": "https://cloudinary.com/tools/video-editor",
-      "kind": "trade",
+      "title": "Export settings reference in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/render-and-export/export-files/overview-of-export-settings.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "What is H.265 (HEVC)? | FastPix | FastPix Video Glossary",
-      "url": "https://fastpix.com/video-glossary/h-265",
-      "kind": "trade",
+      "title": "HEVC Video with Alpha",
+      "url": "https://developer.apple.com/videos/play/wwdc2019/506/",
+      "kind": "official",
       "checked": "2027-01-01"
+    },
+    {
+      "title": "Bitrate Ladder Prediction Methods for Adaptive Video Streaming: A Review and Benchmark",
+      "url": "https://ar5iv.labs.arxiv.org/html/2310.15163",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "AV1",
+      "url": "https://en.wikipedia.org/wiki/AV1",
+      "kind": "reference",
+      "checked": "2027-01-02"
     },
     {
       "title": "H.265 (HEVC): High Efficiency Video Coding and WebRTC",
       "url": "https://bloggeek.me/webrtcglossary/h-265/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Premiere Export | High-Quality Video With a Small File Size | FilmDaft",
+      "url": "https://filmdaft.com/how-to-export-high-quality-video-with-low-file-size-in-premiere/",
       "kind": "trade",
       "checked": "2027-01-01"
     }

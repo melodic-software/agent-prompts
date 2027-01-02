@@ -11,7 +11,9 @@
     "counter-strike, after dying you jump between the others and see what they see",
     "i am dead but i can still fly round and see who wins",
     "watch live match, switch players",
-    "sports commentator needs a seat inside the video game"
+    "sports commentator needs a seat inside the video game",
+    "observer camera",
+    "spectator camera"
   ],
   "examples": [
     {
@@ -23,13 +25,13 @@
   ],
   "sources": [
     {
-      "title": "doc.photonengine.com",
+      "title": "Photon Fusion 2 | Razor Madness Architecture",
       "url": "https://doc.photonengine.com/fusion/v2/game-samples/razor-madness/architecture",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "gamesradar.com",
+      "title": "How Fortnite’s spectator cam messes with your brain to make you like your enemies | GamesRadar+",
       "url": "https://www.gamesradar.com/uk/how-fortnites-spectator-cam-messes-with-your-brain-to-make-you-like-your-enemies",
       "kind": "trade",
       "checked": "2027-01-01"

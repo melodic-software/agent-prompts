@@ -11,7 +11,8 @@
     "mqtt with quality level 0, now and then a value is just missing",
     "i pull the network cable for a second and those messages never show up later",
     "no retries, no duplicates, loss okay",
-    "kid shouts it across the street a single time, heard or not"
+    "kid shouts it across the street a single time, heard or not",
+    "at-most-once"
   ],
   "examples": [],
   "sources": [

@@ -16,13 +16,7 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Learning to Rank — xgboost 3.5.0 documentation",
+      "title": "Learning to Rank",
       "url": "https://xgboost.readthedocs.io/en/stable/tutorials/learning_to_rank.html",
       "kind": "official",
       "checked": "2027-01-01"
@@ -32,6 +26,12 @@
       "url": "https://arxiv.org/html/2501.18283v3",
       "kind": "academic",
       "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
     }
   ]
 }

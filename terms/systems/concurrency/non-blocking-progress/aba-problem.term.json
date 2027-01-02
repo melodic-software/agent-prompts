@@ -1,0 +1,31 @@
+{
+  "term": "ABA problem",
+  "aka": [],
+  "meaning": "My program checks that a shared value is still the same before changing it, but meanwhile someone changed it and changed it back, so the check passes wrongly.",
+  "definition": "Lock-free fault in which compare-and-swap succeeds because a value changed from A to B and back to A.",
+  "phrases": [
+    "value changed and changed back, so my check noticed nothing",
+    "how to detect that a pointer was reused between read and update",
+    "stack without locks gets corrupted when freed memory is reused",
+    "my update went through although the list had been altered twice in between",
+    "driver looks away at a red light, looks back and thinks it never turned green",
+    "i read the address twice, same both times, but the thing behind it is another one",
+    "same pointer different node stack bug",
+    "someone drank my coffee and refilled the cup, so i thought it was untouched, in code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ABA problem",
+      "url": "https://en.wikipedia.org/wiki/ABA_problem",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

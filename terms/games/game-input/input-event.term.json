@@ -1,0 +1,49 @@
+{
+  "term": "Input event",
+  "aka": [],
+  "meaning": "The message the computer sends when you press, release or move a control.",
+  "definition": "Record of a change on an input device, delivered to software for handling.",
+  "phrases": [
+    "what does the program receive when a key is pressed",
+    "react the moment a button goes down",
+    "code that listens for clicks and presses",
+    "my game misses very quick taps",
+    "difference between checking a key every frame and being told",
+    "each press arrives as a little message",
+    "handle controller actions in my script",
+    "log everything the player does with the mouse"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Devices | Input System | 1.11.2",
+      "url": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.11/manual/Devices.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Overridable functions — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/overridable_functions.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pointer Events",
+      "url": "https://www.w3.org/TR/pointerevents/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Screen pixel format types",
+      "url": "https://www.qnx.com/developers/docs/7.1/com.qnx.doc.screen/topic/screen_8h_1Screen_Pixel_Format_Types.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Autoplay guide for media and Web Audio APIs",
+      "url": "https://developer.mozilla.org/en-US/Web/Media/Autoplay_guide",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

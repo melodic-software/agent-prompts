@@ -1,0 +1,31 @@
+{
+  "term": "Expandable row",
+  "aka": ["expandable table row", "collapsible row"],
+  "meaning": "I click a small arrow at the start of a line in a list, and more details about that item open directly beneath it.",
+  "definition": "Table row that expands to reveal details beneath it and collapses again.",
+  "phrases": [
+    "little arrow opens more details under a line in the list",
+    "show order details without leaving the list",
+    "bank statement line that unfolds when I tap it",
+    "details don't fit into the order line, and a new page each time is annoying",
+    "like google flights, where one flight opens to show the stopovers beneath it",
+    "i hit the triangle, the lines below slide down and the ordered items show",
+    "line that folds open for details",
+    "drawer under each shelf that i pull out for the small print, in a list"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Table, Ant Design",
+      "url": "https://ant.design/components/table/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "React Table component, Material UI",
+      "url": "https://mui.com/material-ui/react-table/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

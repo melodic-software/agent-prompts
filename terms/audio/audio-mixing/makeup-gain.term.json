@@ -1,0 +1,49 @@
+{
+  "term": "Makeup gain",
+  "aka": [],
+  "meaning": "A boost after the volume-evening tool to bring the sound back up to where it was.",
+  "definition": "Gain added after compression to restore the level lost to gain reduction.",
+  "phrases": [
+    "track got quieter after I compressed it, fix it",
+    "output boost knob on a compressor",
+    "bring level back after squashing the peaks",
+    "automatic volume compensation switch on a dynamics plugin",
+    "why compare before and after at the same volume",
+    "the last dial on the compressor labeled output",
+    "make the quiet parts audible after evening out",
+    "raise everything once the loud bits are tamed"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Audio dynamics 101: compressors, limiters, expanders, and gates",
+      "url": "https://izotope.com/community/blog/audio-dynamics-101-compressors-limiters-expanders-and-gates",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Studio Gear Chapter Two: Signal Processing",
+      "url": "https://cmtext.com/studio/chapter2_effects.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mixdown",
+      "url": "https://en.wikipedia.org/wiki/Mixdown",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "How To Use Compression In Your Mixes",
+      "url": "https://www.masteringbox.com/learn/use-compression-mixes",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic Processors Techniques | Teach Me Audio",
+      "url": "https://www.teachmeaudio.com/mixing/techniques/dynamic-processor-techniques",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

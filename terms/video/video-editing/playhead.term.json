@@ -1,0 +1,49 @@
+{
+  "term": "Playhead",
+  "aka": ["CTI", "current-time indicator"],
+  "meaning": "The vertical line that slides along the editing strip and shows which moment you are looking at or hearing.",
+  "definition": "Movable timeline line marking the frame or sample currently shown or played.",
+  "phrases": [
+    "What is the line that moves across when the video plays?",
+    "The little vertical bar I drag to find a moment",
+    "Where the program will cut or paste depends on that marker",
+    "Red line in my editing app showing the current spot",
+    "moving time marker on editing strip",
+    "Is it the cursor that shows what frame is playing?",
+    "I want my animation tool to have a draggable time line marker",
+    "Tutorial says park the thing on the frame before cutting"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sequencer Cinematic Editor Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/sequencer-cinematic-editor-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Navigate timeline controls in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/change-clip-sequence/navigation-controls-in-the-timeline.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Playbar",
+      "url": "https://www.sidefx.com/docs/houdini/anim/playbar.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zoom in to audio waveforms in Final Cut Pro for Mac - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/zoom-in-to-audio-waveforms-ver5c808beb/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

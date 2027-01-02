@@ -1,0 +1,43 @@
+{
+  "term": "Run cycle",
+  "aka": [],
+  "meaning": "A character looks like it is running, repeating the same few leg and arm movements over and over without a visible seam.",
+  "definition": "Looping animation cycle of running strides, with a flight phase where both feet leave the ground.",
+  "phrases": [
+    "animate my character running in a loop",
+    "legs moving fast that repeat forever in a side scroller",
+    "how many drawings for a sprite that is sprinting",
+    "character looks like it is walking fast instead of running",
+    "the repeating sprint motion of a game hero",
+    "make the jog animation loop without a jump",
+    "both feet in the air poses for fast movement",
+    "sprite sheet of a person dashing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Animation Sync Groups in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/animation-sync-groups-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Limited Animation",
+      "url": "https://www.bec.ac.in/pdf3/Limited Animation.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Exploring 3D Playblast-To-2D Animation Rotoscoping Techniques",
+      "url": "https://publisher.unimas.my/ojs/index.php/TUR/article/download/3499/1547/14254",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Pixelblog - 8 - Intro to Animation — SLYNYRD",
+      "url": "https://www.slynyrd.com/blog/2018/8/19/pixelblog-8-intro-to-animation",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

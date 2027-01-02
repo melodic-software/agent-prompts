@@ -1,0 +1,37 @@
+{
+  "term": "Average treatment effect",
+  "aka": ["ATE"],
+  "meaning": "How much something, like a medicine or a discount, changes the result on average compared with not giving it.",
+  "definition": "Mean difference in potential outcomes across a population between receiving and not receiving a treatment.",
+  "phrases": [
+    "How much did the coupon really raise spending on average?",
+    "average impact of a training program on salaries",
+    "did the medicine help overall, as one number",
+    "difference between everyone treated and no one treated",
+    "measure true lift from data that was not randomized",
+    "typical effect of sending the email",
+    "causal impact across all users",
+    "what does ATE mean in this study"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Deep Dive Into Variance Reduction - Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/articles/deep-dive-into-variance-reduction/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Applying the Delta Method in Metric Analytics",
+      "url": "https://arxiv.org/pdf/1803.06336",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Average treatment effect",
+      "url": "https://en.wikipedia.org/wiki/Average_treatment_effect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

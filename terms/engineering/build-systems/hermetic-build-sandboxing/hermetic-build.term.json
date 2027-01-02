@@ -11,7 +11,9 @@
     "nix and bazel fans say the compile must not look at the machine around it",
     "i uninstalled some program and suddenly our project no longer compiles",
     "build unaffected by installed programs",
-    "astronaut meal: everything is in the bag, nothing from the ship's kitchen, for making software"
+    "astronaut meal: everything is in the bag, nothing from the ship's kitchen, for making software",
+    "hermeticity",
+    "hermetic build"
   ],
   "examples": [],
   "sources": [

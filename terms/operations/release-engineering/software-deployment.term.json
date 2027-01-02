@@ -16,21 +16,21 @@
   "examples": [],
   "sources": [
     {
+      "title": "Ensuring rollback safety during deployments",
+      "url": "https://aws.amazon.com/builders-library/ensuring-rollback-safety-during-deployments/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Glossary of computer science",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "Google SRE: Role of Release Engineer and Best Practices",
+      "title": "Release Engineering",
       "url": "https://sre.google/sre-book/release-engineering/",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Ensuring rollback safety during deployments | AWS Builder Center",
-      "url": "https://aws.amazon.com/builders-library/ensuring-rollback-safety-during-deployments/",
-      "kind": "official",
       "checked": "2027-01-01"
     },
     {

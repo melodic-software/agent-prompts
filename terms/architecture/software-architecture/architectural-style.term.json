@@ -1,0 +1,31 @@
+{
+  "term": "Architectural style",
+  "aka": ["architecture pattern", "architectural pattern"],
+  "meaning": "The overall shape chosen for a whole system, such as layers, small services or event reactions, with rules for how parts connect.",
+  "definition": "Named family of system structures, defined by its component types, connectors and constraints.",
+  "phrases": [
+    "which overall shape should my system take",
+    "monolith, layers or microservices, what are these choices called",
+    "high level way to organize a whole application",
+    "tell the agent what kind of structure to build",
+    "big picture template for software systems",
+    "types of system architecture compared",
+    "the general blueprint family, not a building",
+    "rules for how major parts of software connect"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Foundations for the Study of Software Architecture",
+      "url": "https://users.ece.utexas.edu/~perry/work/papers/swa-sen.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

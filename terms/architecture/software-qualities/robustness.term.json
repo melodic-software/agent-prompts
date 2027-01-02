@@ -1,0 +1,31 @@
+{
+  "term": "Robustness",
+  "aka": [],
+  "meaning": "The system keeps behaving sensibly when fed garbage or pushed hard, instead of crashing.",
+  "definition": "Quality attribute of behaving correctly despite invalid inputs or stressful conditions.",
+  "phrases": [
+    "program should not crash on weird input",
+    "keeps working when users do strange things",
+    "app falls over from one bad file",
+    "make the code sturdy against surprises",
+    "handle garbage data gracefully",
+    "quality of not breaking easily",
+    "agent code only works on the happy path",
+    "tough software that tolerates misuse"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fault tolerance",
+      "url": "https://en.wikipedia.org/wiki/Fault_tolerance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -25,6 +25,7 @@ describe("terms in the window Search", { concurrency: true }, () => {
     await first.getByText(NAME).waitFor();
     const preview = dialog.getByRole("complementary", { name: "Preview" });
     await preview.getByRole("heading", { name: NAME }).waitFor();
+    await preview.getByRole("link").first().waitFor();
     assert.equal(await pressCopy(page, `Copy ${NAME}`), NAME);
   });
 

@@ -1,0 +1,43 @@
+{
+  "term": "Static linking",
+  "aka": [],
+  "meaning": "Packing the libraries inside the program itself, so it runs alone but the file gets bigger.",
+  "definition": "Linking that copies needed library code into the executable at build time.",
+  "phrases": [
+    "one single exe with no extra DLLs needed",
+    "put the libraries inside my program",
+    "missing library error on another computer, avoid it",
+    "binary that runs anywhere but is large",
+    "bake dependencies into the executable",
+    "Go programs ship as one file, why",
+    "do not rely on libraries installed on the user machine",
+    ".a or .lib code copied into the app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Static library",
+      "url": "https://en.wikipedia.org/wiki/Static_library",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Seam Model: Seam Types (InformIT)",
+      "url": "https://www.informit.com/articles/article.aspx?p=359417&seqNum=3",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "All about Procedure Linkage Table",
+      "url": "https://maskray.me/blog/2021-09-19-all-about-procedure-linkage-table",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is a Software Bill of Materials (SBOM)?",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/meeting-regulatory-compliance-and-industry-standards/software-bill-of-materials/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Review comment",
+  "aka": [],
+  "meaning": "A note a checker leaves on your code changes, asking something or pointing out a problem.",
+  "definition": "Reviewer's written remark on a change, such as a question, problem or suggestion.",
+  "phrases": [
+    "People left notes on my submitted code, what are they?",
+    "How do I answer the remarks on my changes?",
+    "Agent should address everything the reviewer wrote",
+    "speech bubbles next to lines of code online",
+    "write feedback on someone's code update",
+    "fetch all the remarks from my submission and fix them",
+    "reviewer message asking why I did it this way",
+    "feedback note attached to a code change"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Inclusion in Code Review - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/code-reviews/inclusion-in-code-review/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards verifiable web-based code review systems",
+      "url": "https://par.nsf.gov/servlets/purl/10539256",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Engineering at Google: Large-Scale Changes",
+      "url": "https://abseil.io/resources/swe-book/html/ch22.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Option value",
+  "aka": ["option argument"],
+  "meaning": "The thing you type right after an option to say which one, such as the file name after the output option.",
+  "definition": "Argument that supplies the setting of a command-line option, following or joined to it.",
+  "phrases": [
+    "the part after --output that gives the file name",
+    "option that needs something after it",
+    "space or equals sign between --name and its setting",
+    "what do I call the number following -n",
+    "error option requires something after it",
+    "setting that belongs to a dash word",
+    "how to accept --port 8080 in my script",
+    "value belonging to a particular flag"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "POSIX Utility Conventions",
+      "url": "https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap12.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Options (LD)",
+      "url": "https://sourceware.org/binutils/docs/ld/Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TestNG Documentation",
+      "url": "https://testng.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Clang CFE Internals Manual",
+      "url": "https://clang.llvm.org/docs/InternalsManual.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

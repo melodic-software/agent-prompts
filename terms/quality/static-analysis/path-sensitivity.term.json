@@ -1,0 +1,37 @@
+{
+  "term": "Path sensitivity",
+  "aka": ["path-sensitive analysis"],
+  "meaning": "A code checker that remembers which way each if went, so it does not mix up impossible combinations.",
+  "definition": "Property of a program analysis that keeps facts separate by execution path and branch condition.",
+  "phrases": [
+    "Warning about a case that cannot happen because two ifs match",
+    "Analyzer merges both branches and then complains wrongly",
+    "Checker should remember the condition I tested earlier",
+    "Lock taken only if flag set, released only if flag set, false alarm",
+    "Precision that follows each branch separately",
+    "Which analysis rules out infeasible routes?",
+    "knows which if branch we are in",
+    "Why is the deeper analyzer slower but quieter?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tutorial on Static Inference of Numeric Invariants by Abstract Interpretation",
+      "url": "https://hal.science/hal-01657536/document",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data-flow analysis",
+      "url": "https://en.wikipedia.org/wiki/Data-flow_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

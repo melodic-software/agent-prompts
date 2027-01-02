@@ -1,0 +1,31 @@
+{
+  "term": "Customer impact",
+  "aka": ["impact"],
+  "meaning": "What the people using your service actually suffer while something is broken, and how many of them.",
+  "definition": "Effect of an incident on users: who is affected, how badly and for how long.",
+  "phrases": [
+    "how many users did the outage hurt",
+    "first question is what people can not do right now",
+    "describe who is affected and how badly",
+    "write in the report what our buyers experienced",
+    "servers are red but does anyone notice",
+    "decide how urgent based on users suffering",
+    "refunds depend on who was affected and how long",
+    "what did clients feel when it broke"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Incident Response, The Site Reliability Workbook",
+      "url": "https://sre.google/workbook/incident-response/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Guide to the Incident Postmortem Process | Atlassian",
+      "url": "https://www.atlassian.com/incident-management/postmortem/templates",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Cumulative distribution function",
+  "aka": ["CDF"],
+  "meaning": "A rising curve showing the chance of getting a value no bigger than a given one.",
+  "definition": "Function giving the probability that a random variable is at most a given value.",
+  "phrases": [
+    "running total of probabilities from zero to one",
+    "chance that the result is at most this much",
+    "how to pick random things according to their weights",
+    "curve that only goes up and ends at one",
+    "turn a uniform random number into a shaped distribution",
+    "sample bright parts of a sky image more often",
+    "the added-up version of a probability curve",
+    "percentile lookup function"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "agentclipsamplerate",
+      "url": "https://www.sidefx.com/docs/houdini/vex/functions/agentclipsamplerate.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nash Equilibria in the Showcase Showdown game with unlimited spins",
+      "url": "https://arxiv.org/html/2504.08822v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CUMULATIVE DISTRIBUTION FUNCTION Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/cumulative-distribution-function",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Normal distribution",
+      "url": "https://en.wikipedia.org/wiki/Normal_distribution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Probability Theory for Physically Based Rendering: Part 2",
+      "url": "https://jacco.ompf2.com/2019/12/13/probability-theory-for-physically-based-rendering-part-2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Atom (atomic design)",
+  "aka": [],
+  "meaning": "The smallest building blocks of an interface, like a single button or text box, that cannot be broken down further.",
+  "definition": "Lowest atomic design level: a basic interface element that cannot be broken down further.",
+  "phrases": [
+    "smallest reusable piece in a design system",
+    "what do you call a lone button or label as building block",
+    "the lowest level when components are built from smaller ones",
+    "single input field before it is combined with others",
+    "chemistry words for interface pieces, the tiny one",
+    "basic elements folder in our component library",
+    "the level below a search bar made of field and button",
+    "indivisible interface element"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Building Design System–Friendly Components",
+      "url": "https://www.telerik.com/blogs/building-design-system-friendly-components",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Feature-Sliced Design",
+      "url": "https://feature-sliced.design/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atomic Design, chapter 2: Atomic Design Methodology",
+      "url": "https://atomicdesign.bradfrost.com/chapter-2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

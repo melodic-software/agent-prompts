@@ -1,0 +1,49 @@
+{
+  "term": "Protected health information",
+  "aka": ["PHI"],
+  "meaning": "Medical information that can be linked to a particular person and is protected by US law.",
+  "definition": "Individually identifiable health information that HIPAA protects when covered entities or business associates handle it.",
+  "phrases": [
+    "is a patient's appointment date sensitive under US rules",
+    "which medical data must I protect",
+    "names combined with diagnoses in our database",
+    "can logs contain patient details",
+    "what counts as identifiable health data",
+    "scrub medical identifiers before sending to the model",
+    "the three letter term hospitals use for patient data",
+    "health records tied to a person"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "De-Identification of Personal Information",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Protecting Human Subject Identifiers",
+      "url": "https://guides.library.jhu.edu/protecting_identifiers/definitions",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Audit trail",
+      "url": "https://en.wikipedia.org/wiki/Audit_trail",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Credential Management? | IBM",
+      "url": "https://www.ibm.com/topics/credential-management",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Direct and Indirect Personal Identifiers: What are they?",
+      "url": "https://www.private-ai.com/blog/personal-identifiers",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Kubernetes Ingress",
+  "aka": ["Ingress"],
+  "meaning": "Rules that send web visitors from outside the cluster to the right program inside, based on the address.",
+  "definition": "Kubernetes object defining HTTP and HTTPS routes from outside the cluster to Services by host and path.",
+  "phrases": [
+    "send different web addresses to different apps in cluster",
+    "expose my site to the internet with https",
+    "one public entry that splits traffic by path",
+    "outside users cannot reach my pods by domain name",
+    "rules like slash api goes here, rest goes there",
+    "where do I put certificates for cluster websites",
+    "front routing for many services with one address",
+    "the ingres thing with host names"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Service | Kubernetes",
+      "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Best practices for GKE scalability | Google Kubernetes Engine (GKE) | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/planning-scalability",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TLS/HTTPS, Ingress-NGINX Controller",
+      "url": "https://kubernetes.github.io/ingress-nginx/user-guide/tls/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Amazon EKS SaaS - SaaS Lens",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/saas-lens/amazon-eks-saas.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

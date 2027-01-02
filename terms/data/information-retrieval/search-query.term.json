@@ -1,0 +1,37 @@
+{
+  "term": "Search query",
+  "aka": ["query"],
+  "meaning": "The words or conditions someone types or sends to a search tool to ask for what they want.",
+  "definition": "Expression of an information need submitted to a search system.",
+  "phrases": [
+    "what people type into the search box",
+    "log of words users entered when looking for stuff",
+    "the text I send to a search engine",
+    "my search returns nothing for some typed phrases",
+    "how to understand what someone meant by their keywords",
+    "the request a person makes when looking something up",
+    "analyze the terms visitors search for",
+    "the question you ask the search thing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Interoperability (IEKO)",
+      "url": "https://www.isko.org/cyclo/interoperability.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boolean model of information retrieval",
+      "url": "https://en.wikipedia.org/wiki/Boolean_model_of_information_retrieval",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is information retrieval? | IBM",
+      "url": "https://www.ibm.com/think/topics/information-retrieval",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

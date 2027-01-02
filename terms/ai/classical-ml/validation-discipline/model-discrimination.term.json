@@ -1,0 +1,31 @@
+{
+  "term": "Model discrimination",
+  "aka": ["Discrimination", "Discriminative ability"],
+  "meaning": "How well a risk calculator puts people who get the disease above those who do not, regardless of whether its percentages are true.",
+  "definition": "Ability of a risk model or classifier to score cases with the outcome above those without.",
+  "phrases": [
+    "does my risk score rank sick patients above healthy ones",
+    "tell the two groups apart, never mind the exact percentages",
+    "credit score barely separates people who repay from those who default",
+    "our heart attack calculator gives sick and healthy folks almost the same score",
+    "framingham heart calculator, does it put future heart patients higher than the others",
+    "i see two humps of scores, one for ill and one for well people, hardly overlapping",
+    "how well scores separate groups",
+    "bouncer wants troublemakers at the top of the list, exact odds do not matter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Assessing the performance of prediction models: a framework for traditional and novel measures",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3575184/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

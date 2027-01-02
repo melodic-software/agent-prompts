@@ -1,0 +1,37 @@
+{
+  "term": "Disk sector",
+  "aka": ["sector"],
+  "meaning": "The smallest fixed-size slot on a disk; data is stored and found in whole slots like this.",
+  "definition": "Smallest fixed-size unit of data a drive addresses, traditionally 512 or 4,096 bytes.",
+  "phrases": [
+    "What is the smallest slot a disk stores data in?",
+    "Recovery tool reports bad spots on my drive",
+    "A tiny file still takes up a whole chunk, why?",
+    "512 versus 4096 bytes on drives",
+    "Writing a disk image tool that reads raw units",
+    "Drive health warns about reallocated somethings",
+    "Is it a slice of the pie on the disk platter?",
+    "Copy protection in old games checked specific spots on floppies"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sector Definition - What is a sector on a computer hard disk?",
+      "url": "https://techterms.com/definition/sector",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Advanced Format",
+      "url": "https://en.wikipedia.org/wiki/Advanced_Format",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sector from FOLDOC",
+      "url": "https://foldoc.org/sector",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

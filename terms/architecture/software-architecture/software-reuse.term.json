@@ -1,0 +1,31 @@
+{
+  "term": "Software reuse",
+  "aka": ["reuse"],
+  "meaning": "Using code or parts that already exist rather than writing the same thing again.",
+  "definition": "Building new software from existing components, libraries, designs or services instead of creating them anew.",
+  "phrases": [
+    "use what already exists instead of writing it again",
+    "share the same code between two products",
+    "agent keeps rewriting functions we already have",
+    "should we build this or use a library",
+    "copy pasted logic across projects",
+    "make parts usable in many applications",
+    "avoid reinventing the wheel in code",
+    "recycling code, the proper word"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Foundations for the Study of Software Architecture",
+      "url": "https://users.ece.utexas.edu/~perry/work/papers/swa-sen.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reusability",
+      "url": "https://en.wikipedia.org/wiki/Reusability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

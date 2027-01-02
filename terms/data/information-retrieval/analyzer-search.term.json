@@ -1,0 +1,37 @@
+{
+  "term": "Analyzer (search)",
+  "aka": ["text analyzer", "analysis chain"],
+  "meaning": "The chain of steps in a search engine that chops text into words and normalizes them before storing and matching.",
+  "definition": "Pipeline of character filters, tokenizer and token filters that turns text into index terms.",
+  "phrases": [
+    "Search for running does not find run",
+    "Accents and capital letters stop matches in our search",
+    "Configure how the search engine splits and cleans words",
+    "Product codes get chopped apart and cannot be found",
+    "text processing chain before indexing",
+    "Elasticsearch mapping asks which one to use per field",
+    "Is it the tool that analyzes search statistics?",
+    "Japanese text needs different word splitting in search"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Edge n-gram tokenizer, Elasticsearch documentation",
+      "url": "https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-edgengram-tokenizer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shape search results - Azure AI Search",
+      "url": "https://learn.microsoft.com/en-us/azure/search/search-pagination-page-layout",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Feature extraction",
+      "url": "https://scikit-learn.org/stable/modules/feature_extraction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

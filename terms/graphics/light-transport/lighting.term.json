@@ -16,33 +16,27 @@
   "examples": [],
   "sources": [
     {
-      "title": "Forward vs Deferred vs Forward+ Rendering with DirectX 11 | 3D Game Engine Programming",
-      "url": "https://www.3dgep.com/forward-plus/",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Light Modes • Setting a light as realtime or baked • 6000.7 • Unity Editor",
+      "title": "Baked Light Mode, Unity Manual",
       "url": "https://docs.unity3d.com/Manual/LightMode-Baked.html",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "LearnOpenGL - Light casters",
-      "url": "https://learnopengl.com/Lighting/Light-casters",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "CGI vs 3D Animation: Key Differences Explained | RocketBrush",
-      "url": "https://rocketbrush.com/blog/cgi-vs-3d-animation",
-      "kind": "trade",
       "checked": "2027-01-01"
     },
     {
       "title": "ScanlineRender",
       "url": "https://learn.foundry.com/nuke/17.1/content/reference_guide/3dnew_nodes/scanlinerender.html",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward vs Deferred vs Forward+ Rendering",
+      "url": "https://www.3dgep.com/forward-plus/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Light casters - LearnOpenGL",
+      "url": "https://learnopengl.com/Lighting/Light-casters",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

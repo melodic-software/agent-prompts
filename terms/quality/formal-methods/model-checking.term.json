@@ -16,27 +16,27 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "martin.kleppmann.com",
-      "url": "https://martin.kleppmann.com/papers/move-op.pdf",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "lamport.azurewebsites.net",
+      "title": "Specifying Systems: The TLA+ Language and Tools for Hardware and Software Engineers",
       "url": "https://lamport.azurewebsites.net/tla/book-21-07-04.pdf",
-      "kind": "trade",
+      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
       "title": "A Vending Machine — mCRL2 202607.0 documentation",
       "url": "https://www.mcrl2.org/web/user_manual/tutorial/machine/index.html",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "A highly-available move operation for replicated trees",
+      "url": "https://martin.kleppmann.com/papers/move-op.pdf",
+      "kind": "trade",
       "checked": "2027-01-01"
     },
     {

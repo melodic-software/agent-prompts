@@ -1,0 +1,31 @@
+{
+  "term": "Paging alert",
+  "aka": ["page"],
+  "meaning": "An automatic alarm that rings someone’s phone immediately, even at night, because the problem is urgent and a human must act now.",
+  "definition": "Alert that interrupts the on-call responder and expects action within minutes.",
+  "phrases": [
+    "which problems should wake somebody up at night",
+    "make monitoring ring my phone when the site goes down",
+    "phone blares at 3 am because the servers are failing",
+    "site went down at night and i only saw the email at breakfast",
+    "the beeper in er goes off and the doctor starts running",
+    "phone screams at night, i have to press accept and get up",
+    "urgent alarm, wake human now",
+    "like the siren on the fire station roof, but in my pocket"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Alerting on SLOs (The Site Reliability Workbook)",
+      "url": "https://sre.google/workbook/alerting-on-slos/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How we respond to an incident | Atlassian",
+      "url": "https://www.atlassian.com/incident-management/handbook/incident-response",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Layer compositing",
+  "aka": ["Compositing", "Composite"],
+  "meaning": "The browser's last step: it stacks separately drawn sheets of a web page into the final picture, so sliding or fading one needs no redrawing.",
+  "definition": "Rendering step combining separately rasterized layers into the final frame on screen.",
+  "phrases": [
+    "why is moving an element with transform smoother than changing left",
+    "browser draws page parts separately and then puts them together",
+    "fixed header stays still while the page scrolls smoothly beneath it",
+    "text was drawn once, so who joins it with the moving picture every frame",
+    "photoshop flattens all sheets into one image, what part of a browser does that",
+    "last little green block in chrome's timeline, after everything has been drawn",
+    "last step stacking page pictures",
+    "weather man and map are two pictures joined, does a browser work like tv"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Stick to compositor-only properties and manage layer count",
+      "url": "https://web.dev/articles/stick-to-compositor-only-properties-and-manage-layer-count",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A VR Frame’s Life",
+      "url": "https://developer.oculus.com/blog/a-vr-frames-life",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

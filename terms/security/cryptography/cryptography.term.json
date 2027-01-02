@@ -16,13 +16,7 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "PCI Security Standards Council – Protect Payment Data with Industry-driven Security Standards, Training, and Programs",
+      "title": "PCI SSC Glossary",
       "url": "https://www.pcisecuritystandards.org/glossary/",
       "kind": "official",
       "checked": "2027-01-01"
@@ -31,6 +25,12 @@
       "title": "Architecture strategies for encryption - Microsoft Azure Well-Architected Framework | Microsoft Learn",
       "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/encryption",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

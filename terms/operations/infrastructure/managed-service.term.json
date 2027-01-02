@@ -1,0 +1,37 @@
+{
+  "term": "Managed service",
+  "aka": [],
+  "meaning": "Software or a database that someone else keeps running, updated and backed up for you, so you only use it.",
+  "definition": "Service in which the provider runs, patches and scales a system that the customer only configures and uses.",
+  "phrases": [
+    "database where someone else handles updates and backups",
+    "I do not want to maintain the server myself",
+    "pay a provider to run this for us",
+    "hosted version so we skip installing and patching",
+    "who takes care of upgrades if we rent it ready-made",
+    "small team, no time to operate our own queue",
+    "cloud offering where the machines are not my problem",
+    "difference between installing it ourselves and letting them run it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is a database migration?",
+      "url": "https://cloud.google.com/discover/what-is-database-migration",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Architecture Strategies for Designing for Redundancy - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/redundancy",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary | Kubernetes",
+      "url": "https://kubernetes.io/docs/reference/glossary/?all=true",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

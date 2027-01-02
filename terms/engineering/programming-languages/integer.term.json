@@ -16,21 +16,9 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Skinning / skin.ini · wiki | osu!",
       "url": "https://osu.ppy.sh/wiki/en/Skinning/skin.ini",
-      "kind": "community",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Bots - Official TF2 Wiki | Official Team Fortress Wiki",
-      "url": "https://wiki.teamfortress.com/wiki/Bots",
-      "kind": "community",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
@@ -49,6 +37,18 @@
       "title": "GDScript reference — Godot Engine (stable) documentation in English",
       "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bots - Official TF2 Wiki | Official Team Fortress Wiki",
+      "url": "https://wiki.teamfortress.com/wiki/Bots",
+      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

@@ -1,0 +1,49 @@
+{
+  "term": "Standard input",
+  "aka": ["stdin"],
+  "meaning": "The channel a command listens on for text, whether typed by you or sent by another command.",
+  "definition": "Standard stream a program reads input from, connected by default to the terminal.",
+  "phrases": [
+    "program waits silently for me to type something",
+    "feed data into a command through a pipe",
+    "read whatever is piped into my script",
+    "input() and cat with no file read from where",
+    "how to accept text from another command",
+    "send a file into a program with <",
+    "end typing with Ctrl+D, what am I ending",
+    "the incoming channel of a command line program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "stdin(3)",
+      "url": "https://man7.org/linux/man-pages/man3/stdout.3.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Functors, OCaml",
+      "url": "https://ocaml.org/docs/functors",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Standard streams",
+      "url": "https://en.wikipedia.org/wiki/Standard_streams",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

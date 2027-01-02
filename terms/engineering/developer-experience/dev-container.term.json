@@ -1,0 +1,43 @@
+{
+  "term": "Dev container",
+  "aka": ["development container"],
+  "meaning": "A packaged workspace with all the tools a project needs, opened the same way on any computer.",
+  "definition": "Container configured as a full development environment, defined by files in the repository.",
+  "phrases": [
+    "it works on my machine but not my colleague's",
+    "devcontainer.json appeared in a project, what is it?",
+    "editor asks to reopen in a box with tools",
+    "keep project tools off my own computer",
+    "agent should run commands in an isolated workspace",
+    "Docker for the coding setup, not for production",
+    "developer containment",
+    "one file that sets up compilers and extensions"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dev Containers: Getting Started - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/developer-experience/devcontainers-getting-started/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Permission modes",
+      "url": "https://code.claude.com/docs/en/permission-modes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Running a local instance | ClusterFuzz",
+      "url": "https://google.github.io/clusterfuzz/getting-started/local-instance/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Docker - Renovate documentation",
+      "url": "https://docs.renovatebot.com/docker/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

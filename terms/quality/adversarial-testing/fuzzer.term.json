@@ -1,0 +1,49 @@
+{
+  "term": "Fuzzer",
+  "aka": [],
+  "meaning": "A program that keeps throwing junk input at another program and saves whatever makes it crash.",
+  "definition": "Testing tool that generates or mutates inputs, runs the target program on them and records crashes or hangs.",
+  "phrases": [
+    "Is there a tool that feeds my parser garbage until it breaks?",
+    "I want something that hunts for crashing files all night",
+    "Which program makes weird inputs and saves the ones that crash?",
+    "Tool to bombard my file reader with broken data",
+    "The thing in security research that spits random bytes at software",
+    "How do I automatically attack my own input handling for crashes?",
+    "robot that types nonsense into a program to break it",
+    "I need an engine that creates bad inputs and watches for failures"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary | ClusterFuzz",
+      "url": "https://google.github.io/clusterfuzz/reference/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "libFuzzer documentation",
+      "url": "https://llvm.org/docs/LibFuzzer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mutation-Based Fuzzing - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/MutationFuzzer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Program Analysis",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Test case reduction",
+      "url": "https://en.wikipedia.org/wiki/Test_case_reduction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

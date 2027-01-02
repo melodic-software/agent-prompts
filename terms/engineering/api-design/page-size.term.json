@@ -1,0 +1,43 @@
+{
+  "term": "Page size",
+  "aka": ["page limit"],
+  "meaning": "How many entries you get at a time when a long list is split into chunks.",
+  "definition": "Number of items returned or shown in one page of a paginated collection.",
+  "phrases": [
+    "how many results come back per call",
+    "let users choose to see 25, 50 or 100 items",
+    "limit=20 in the URL, what is that setting",
+    "API only returns the first hundred records",
+    "number of rows shown before I click next",
+    "loading too many entries at once makes it slow",
+    "cap on how much one list request can return",
+    "dropdown under the table for how many lines"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cursor Pagination Profile - JSON:API",
+      "url": "https://jsonapi.org/profiles/ethanresnick/cursor-pagination/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Economy V2 Limits - PlayFab | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/xbox/playfab/economy-monetization/economy-v2/limits",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Guide to API Pagination",
+      "url": "https://www.abstractapi.com/guides/other/api-pagination",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AIP-158: Pagination",
+      "url": "https://google.aip.dev/158",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

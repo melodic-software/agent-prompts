@@ -11,12 +11,14 @@
     "hill cipher in code club, one number table scrambles, which one unscrambles",
     "i multiply both tables and get ones on the diagonal and zeros elsewhere",
     "undo table for a transformation",
-    "locksmith, this key of numbers locks it, which key of numbers opens it again"
+    "locksmith, this key of numbers locks it, which key of numbers opens it again",
+    "inverse",
+    "inverse matrix"
   ],
   "examples": [],
   "sources": [
     {
-      "title": "arxiv.org",
+      "title": "Unifying Matrix Data Structures: Simplifying and Speeding up Iterative Algorithms",
       "url": "https://arxiv.org/pdf/2010.13888",
       "kind": "academic",
       "checked": "2027-01-01"

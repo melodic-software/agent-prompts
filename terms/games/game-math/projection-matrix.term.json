@@ -1,0 +1,49 @@
+{
+  "term": "Projection matrix",
+  "aka": ["projection"],
+  "meaning": "The table of numbers that flattens the 3D view onto the screen and decides how wide and how deep it sees.",
+  "definition": "Matrix that maps view-space coordinates to clip space, defining perspective or orthographic projection.",
+  "phrases": [
+    "numbers that turn 3D points into screen positions with depth",
+    "matrix that makes far things look smaller",
+    "shader multiplies three matrices, what is the last one",
+    "custom lens distortion by editing camera numbers",
+    "where field of view ends up in the math",
+    "my objects look stretched after resizing the window",
+    "convert camera space to the screen cube",
+    "beginner: the camera lens as math"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "glTF 2.0 Specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is the Graphics Transformation Pipeline? How It Works",
+      "url": "https://unity.com/glossary/graphics-transformation-pipeline",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coordinate Systems",
+      "url": "https://learnopengl.com/Getting-started/Coordinate-Systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Depth | Cyanilux Shader Tutorials",
+      "url": "https://www.cyanilux.com/tutorials/depth/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward vs Deferred vs Forward+ Rendering",
+      "url": "https://www.3dgep.com/forward-plus/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

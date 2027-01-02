@@ -16,25 +16,25 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
+      "title": "Specifying Systems: The TLA+ Language and Tools for Hardware and Software Engineers",
+      "url": "https://lamport.azurewebsites.net/tla/book-21-07-04.pdf",
+      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "The Lambda Calculus (Stanford Encyclopedia of Philosophy)",
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The Lambda Calculus - Stanford Encyclopedia of Philosophy",
       "url": "https://plato.stanford.edu/entries/lambda-calculus/",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "lamport.azurewebsites.net",
-      "url": "https://lamport.azurewebsites.net/tla/book-21-07-04.pdf",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "pcgbook.com",
+      "title": "Planning with applications to quests and story",
       "url": "https://www.pcgbook.com/chapter07.pdf",
       "kind": "trade",
       "checked": "2027-01-01"

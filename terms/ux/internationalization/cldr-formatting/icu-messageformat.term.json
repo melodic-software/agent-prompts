@@ -11,7 +11,10 @@
     "react-intl lines like {count, plural, one {# item}}, what is that writing called",
     "weird text with curly brackets inside curly brackets and the word select",
     "curly bracket sentence with number cases",
-    "a fill-in-the-blanks sentence that picks its own ending"
+    "a fill-in-the-blanks sentence that picks its own ending",
+    "MessageFormat",
+    "ICU MessageFormat",
+    "MF1"
   ],
   "examples": [],
   "sources": [
@@ -22,7 +25,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "simplelocalize.io",
+      "title": "How to handle pluralization across languages | SimpleLocalize",
       "url": "https://simplelocalize.io/blog/posts/pluralization-guide/",
       "kind": "trade",
       "checked": "2027-01-01"

@@ -1,0 +1,49 @@
+{
+  "term": "Key pair",
+  "aka": [],
+  "meaning": "Two matching keys: one you share with everyone and one you keep to yourself.",
+  "definition": "Public key and its mathematically linked private key, generated together.",
+  "phrases": [
+    "ssh-keygen made two files, what are they together",
+    "the shareable half and the secret half",
+    "one locks and only the other unlocks",
+    "generate public and private keys",
+    "two matching files for server login",
+    "what do I get when creating a signing identity",
+    "crypto wallet gives me two linked codes",
+    "which of my two files do I upload"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "HashiCorp: Manage resource drift",
+      "url": "https://developer.hashicorp.com/terraform/tutorials/state/resource-drift",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Authentication Level 2, W3C",
+      "url": "https://www.w3.org/TR/webauthn-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Seny thesis",
+      "url": "https://www.cs.umd.edu/~jkatz/THESES/seny-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Public-key cryptography",
+      "url": "https://en.wikipedia.org/wiki/Public-key_cryptography",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PagerDuty Documentation",
+      "url": "https://docs.pagerduty.com/llms-full.txt",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

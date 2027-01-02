@@ -1,0 +1,31 @@
+{
+  "term": "Enterprise service bus",
+  "aka": ["ESB"],
+  "meaning": "A big central hub that all company programs plug into, which passes and converts messages between them.",
+  "definition": "Central integration middleware that routes, transforms and mediates messages between an organization’s applications.",
+  "phrases": [
+    "one central hub connecting all company applications",
+    "old enterprise middleware that translates between systems",
+    "replace spaghetti connections between apps with a backbone",
+    "what is MuleSoft style central integration",
+    "everything goes through one bus that converts formats",
+    "large companies integration layer from the SOA days",
+    "central router for messages between business systems",
+    "bus for enterprise software, not a vehicle"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Canonical model",
+      "url": "https://en.wikipedia.org/wiki/Canonical_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microservices",
+      "url": "https://martinfowler.com/articles/microservices.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "FMV",
+  "aka": ["Full-motion video"],
+  "meaning": "Ready-made film clips that a game plays back from its disc or files, in place of pictures it draws itself at that moment.",
+  "definition": "Pre-recorded video file, live-action or computer-generated, that a game plays for story or gameplay.",
+  "phrases": [
+    "grainy little film clips in old CD-ROM games",
+    "play a finished film file inside my game",
+    "why do the movie clips in Final Fantasy VII look different from play",
+    "have a finished mp4 and want the game to play it as the intro",
+    "the blurry little moving clips inside the still pictures in myst",
+    "picture suddenly gets blocky and washed out like an old youtube clip, then the game goes on",
+    "video file playback in old games",
+    "it's as if they put a video tape in the middle of the game"
+  ],
+  "examples": [
+    {
+      "work": "Final Fantasy VII",
+      "kind": "game",
+      "year": 1997,
+      "how": "Computer-animated video clips mark major story moments."
+    },
+    {
+      "work": "Command & Conquer",
+      "kind": "game",
+      "year": 1995,
+      "how": "Video clips with actors and animation play between missions."
+    },
+    {
+      "work": "Night Trap",
+      "kind": "game",
+      "year": 1992,
+      "how": "The game is built from filmed scenes."
+    },
+    {
+      "work": "Dragon's Lair",
+      "kind": "game",
+      "year": 1983,
+      "how": "Animated film clips from a laserdisc make up the whole game."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nathan Jarvis Final Thesis Jan 2014",
+      "url": "https://eprints.hud.ac.uk/id/eprint/19756/1/Nathan_Jarvis_-_Final_Thesis_-_Jan_2014.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Full-motion video",
+      "url": "https://en.wikipedia.org/wiki/Full-motion_video",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

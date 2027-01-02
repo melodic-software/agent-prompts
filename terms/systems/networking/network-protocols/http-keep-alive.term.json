@@ -11,7 +11,9 @@
     "apache setting for how many files one visitor may fetch before it hangs up",
     "first request takes 200 ms, the next ones right after only 50",
     "one connection, many page requests, sequential",
-    "don't hang up after every sentence when you phone the shop, for browsers"
+    "don't hang up after every sentence when you phone the shop, for browsers",
+    "keep-alive",
+    "persistent connection"
   ],
   "examples": [
     {

@@ -11,7 +11,10 @@
     "flink code with join, where, equalto and then a time slot at the end",
     "same machine number, same minute, then both readings land on one line",
     "match two feeds per time block",
-    "kids with the same shirt number only become partners if they came to the same lesson"
+    "kids with the same shirt number only become partners if they came to the same lesson",
+    "stream join",
+    "interval join",
+    "windowed join"
   ],
   "examples": [],
   "sources": [

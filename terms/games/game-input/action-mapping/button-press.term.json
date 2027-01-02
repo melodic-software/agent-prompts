@@ -1,0 +1,43 @@
+{
+  "term": "Button press",
+  "aka": ["key down", "pressed event"],
+  "meaning": "The exact moment your finger pushes a button down, which the game notices once, no matter how long you then keep it there.",
+  "definition": "Input event fired once when a button changes from up to down.",
+  "phrases": [
+    "jump should start the instant my finger goes down",
+    "character keeps jumping because the game counts one push many times",
+    "run code once when a key goes down, not every frame",
+    "my menu skips three items at once when i push down only one time",
+    "flappy bird goes up the instant i touch, staying on the glass does nothing more",
+    "i keep my finger on it but it only does it the first time",
+    "only first instant of push counts",
+    "hotel bell: one hit, one ding, even if the hand stays on top"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Keyboard Input, Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/learnwin32/keyboard-input",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Controller features — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/inputs/controller_features.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Android NDK reference: Input",
+      "url": "https://developer.android.com/ndk/reference/group/input",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JoyShockMapper, GitHub",
+      "url": "https://github.com/JibbSmart/JoyShockMapper",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

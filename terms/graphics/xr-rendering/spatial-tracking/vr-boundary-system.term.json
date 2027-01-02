@@ -11,7 +11,11 @@
     "htc vive shows a cage of lines when i step near my bookcase",
     "i draw a line on the carpet with my controller before playing",
     "play area warning near furniture",
-    "invisible fence for dogs, but for dad in his goggles"
+    "invisible fence for dogs, but for dad in his goggles",
+    "guardian",
+    "boundary",
+    "chaperone",
+    "play area"
   ],
   "examples": [
     {
@@ -23,7 +27,7 @@
   ],
   "sources": [
     {
-      "title": "dg guardian system",
+      "title": "Dg guardian system",
       "url": "https://developers.meta.com/horizon/llmstxt/documentation/native/pc/dg-guardian-system.md",
       "kind": "official",
       "checked": "2027-01-02"

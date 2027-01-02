@@ -1,0 +1,37 @@
+{
+  "term": "Remote debugging",
+  "aka": [],
+  "meaning": "Inspecting a program that runs somewhere else, such as on a phone or server, from your own computer.",
+  "definition": "Debugging of a program on another machine or device through a debugger connected to it.",
+  "phrases": [
+    "Debug the website running on my phone from my laptop",
+    "Pause code on a server I cannot sit at",
+    "The bug only happens on the console devkit, how to inspect it?",
+    "Connect my editor to a program inside a container",
+    "Step through code on a Raspberry Pi from my desk",
+    "It only breaks on the test device, not here",
+    "looking inside a program on another computer",
+    "Chrome feature to inspect pages on a plugged-in Android"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Overview of debugging tools — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/overview_of_debugging_tools.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Out-Of-Place debugging: a debugging architecture to reduce debugging interference",
+      "url": "https://arxiv.org/pdf/1811.02034",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Debugging",
+      "url": "https://en.wikipedia.org/wiki/Debugging",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

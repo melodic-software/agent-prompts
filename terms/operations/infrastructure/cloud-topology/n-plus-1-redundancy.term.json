@@ -1,0 +1,31 @@
+{
+  "term": "N+1 redundancy",
+  "aka": ["N+1"],
+  "meaning": "You have exactly as many units as the job needs, plus a single spare, so any one of them can fail without trouble.",
+  "definition": "Redundancy level providing one component beyond the N needed, tolerating a single failure.",
+  "phrases": [
+    "how many spare servers do we need if one may fail",
+    "four cooling units are enough, so we install five",
+    "data center brochure promises one extra power unit beyond what is needed",
+    "cheapest way to survive the loss of any single machine without doubling everything",
+    "uptime institute tier ii wants a spare cooler and generator beyond what the load takes",
+    "three fans are running and a fourth one just stands there",
+    "one extra just in case",
+    "like a car with four wheels and one in the trunk"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Non-Functional Requirements Capture - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/design/design-patterns/non-functional-requirements-capture-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Load balancing (computing)",
+      "url": "https://en.wikipedia.org/wiki/Load_balancing_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

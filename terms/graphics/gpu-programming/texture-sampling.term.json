@@ -16,33 +16,33 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer graphics",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Chapter 25. Fast Filter-Width Estimates with Texture Maps | NVIDIA Developer",
-      "url": "https://developer.nvidia.com/gpugems/gpugems/part-iv-image-processing/chapter-25-fast-filter-width-estimates-texture-maps",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Image Texture",
-      "url": "https://www.pbr-book.org/3ed-2018/Texture/Image_Texture",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "WebGPU Shading Language",
       "url": "https://www.w3.org/TR/WGSL/",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "people.engr.tamu.edu",
+      "title": "Image Texture, Physically Based Rendering",
+      "url": "https://www.pbr-book.org/3ed-2018/Texture/Image_Texture",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parameterization-Aware MIP-Mapping",
       "url": "https://people.engr.tamu.edu/schaefer/research/ParamAwareMIP.pdf",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems: Fast Filter-Width Estimates with Texture Maps",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-iv-image-processing/chapter-25-fast-filter-width-estimates-texture-maps",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

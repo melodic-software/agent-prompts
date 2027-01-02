@@ -11,7 +11,9 @@
     "java jms has two kinds of destination, which one reaches only a single receiver",
     "i start two workers and they get different jobs, never the same",
     "one message only one consumer",
-    "taxi dispatcher calls out a ride and a single driver takes it"
+    "taxi dispatcher calls out a ride and a single driver takes it",
+    "point-to-point",
+    "P2P"
   ],
   "examples": [
     {
@@ -29,7 +31,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "sre.google",
+      "title": "Google SRE: Distributed Consensus algorithms and CAP Theorem",
       "url": "https://sre.google/sre-book/managing-critical-state/",
       "kind": "trade",
       "checked": "2027-01-01"

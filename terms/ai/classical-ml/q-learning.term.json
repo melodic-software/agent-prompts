@@ -16,33 +16,27 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "arxiv.org",
+      "title": "Automated Video Game Testing Using Synthetic and Human-Like Agents",
       "url": "https://arxiv.org/pdf/1906.00317",
       "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "intelligence.org",
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Safely Interruptible Agents",
       "url": "https://intelligence.org/files/Interruptibility.pdf",
       "kind": "trade",
       "checked": "2027-01-01"
     },
     {
-      "title": "Deep Deterministic Policy Gradient — Spinning Up documentation",
+      "title": "Deep Deterministic Policy Gradient, Spinning Up",
       "url": "https://spinningup.openai.com/en/latest/algorithms/ddpg.html",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Dynamic difficulty adjustment - VR & AR Wiki - Virtual Reality & Augmented Reality Wiki",
-      "url": "https://vrarwiki.com/wiki/Dynamic_difficulty_adjustment",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

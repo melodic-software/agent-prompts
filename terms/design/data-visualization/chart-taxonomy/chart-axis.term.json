@@ -1,0 +1,31 @@
+{
+  "term": "Chart axis",
+  "aka": ["axis"],
+  "meaning": "The line along the bottom or side of a graph with numbers or names on it, which lets you read how much or when.",
+  "definition": "Reference line showing one variable's scale, usually with tick marks and labels.",
+  "phrases": [
+    "the line with numbers at the side of a graph",
+    "which direction is time and which is the amount on a graph",
+    "the bottom line of my graph shows the wrong dates",
+    "my curve floats in empty space, nobody can see if it's ten or a thousand",
+    "battleship has letters along one edge and numbers along the other, same thing on a graph",
+    "first i draw one line across and one line up, then i put the numbers on",
+    "horizontal and vertical line with numbers",
+    "x and y, the two sticks that everything in a diagram is measured along"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "d3-axis - D3",
+      "url": "https://d3js.org/d3-axis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data visualisation: charts (Government Analysis Function)",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

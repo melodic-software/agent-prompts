@@ -11,18 +11,20 @@
     "webgl toy where i swirl neon ink with a finger, all on a raster",
     "i stand on a bridge and count what passes below instead of swimming along",
     "watch fixed cells, not moving bits",
-    "counting cars at each corner versus tailing every car, but for smoke"
+    "counting cars at each corner versus tailing every car, but for smoke",
+    "Eulerian",
+    "grid-based"
   ],
   "examples": [],
   "sources": [
     {
-      "title": "developer.download.nvidia.com",
+      "title": "Sparse Fluid Simulation in DirectX",
       "url": "https://developer.download.nvidia.com/assets/events/GDC15/Dunn_Alex_SparseFluidSimulation.pdf",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "projekter.aau.dk",
+      "title": "Improving the Realism of Real-Time Simulation of Fluids in Computer Games",
       "url": "https://projekter.aau.dk/projekter/files/76946426/Thesis.pdf",
       "kind": "academic",
       "checked": "2027-01-01"

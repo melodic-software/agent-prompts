@@ -1,0 +1,31 @@
+{
+  "term": "Thickness map",
+  "aka": [],
+  "meaning": "An image that records how much solid material lies behind each spot of a model, so that thin parts such as ears or leaves can glow when lit from behind.",
+  "definition": "Grayscale texture map of local model thickness, used mainly to shade light passing through thin parts.",
+  "phrases": [
+    "make ears glow red when the sun is behind my character",
+    "image that tells thin leaf parts from the thick stem",
+    "candle model should let light through at its thin rim",
+    "my character's ears look like wood when the lamp is behind him",
+    "holding a flashlight behind my fingers so they shine red, but in 3d",
+    "thin parts of a leaf look brighter against the sun, i need that",
+    "image thin parts let light through",
+    "x-ray of my model, white where it is skinny, black where it is chunky"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Surface Type",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Surface-Type.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "KHR_materials_volume (Khronos glTF extension)",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/main/extensions/2.0/Khronos/KHR_materials_volume/README.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

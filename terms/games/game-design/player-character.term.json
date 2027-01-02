@@ -16,14 +16,32 @@
   "examples": [],
   "sources": [
     {
+      "title": "Basic Roleplaying - Universal Game Engine - ORC Content Document",
+      "url": "https://www.chaosium.com/content/orclicense/BasicRoleplaying-ORC-Content-Document.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "projekter.aau.dk",
       "url": "https://projekter.aau.dk/projekter/files/414942586/Report_FULL_edit_version.pdf",
       "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "aclanthology.org",
+      "title": "Ontologically Faithful Generation of Non-Player Character Dialogues",
       "url": "https://aclanthology.org/2024.emnlp-main.520.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Paper to Pixels: A Chronicle of Map Interfaces in Games",
+      "url": "https://par.nsf.gov/servlets/purl/10174384",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crafting in Games",
+      "url": "https://dhq-static.digitalhumanities.org/pdf/000339.pdf",
       "kind": "academic",
       "checked": "2027-01-01"
     },
@@ -31,24 +49,6 @@
       "title": "Game AI",
       "url": "https://en.wikipedia.org/wiki/Game_AI",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "par.nsf.gov",
-      "url": "https://par.nsf.gov/servlets/purl/10174384",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "chaosium.com",
-      "url": "https://www.chaosium.com/content/orclicense/BasicRoleplaying-ORC-Content-Document.pdf",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "dhq-static.digitalhumanities.org",
-      "url": "https://dhq-static.digitalhumanities.org/pdf/000339.pdf",
-      "kind": "academic",
       "checked": "2027-01-01"
     }
   ]

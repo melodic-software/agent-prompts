@@ -1,0 +1,31 @@
+{
+  "term": "Sharding",
+  "aka": ["horizontal partitioning"],
+  "meaning": "One database got too big for one machine, so the records are divided among several machines, each holding only part.",
+  "definition": "Splitting of a data set into disjoint shards on separate nodes to spread storage and load.",
+  "phrases": [
+    "database too big for one server, split it up",
+    "spread customers across several database machines",
+    "each server holds only some of the users",
+    "how big sites store billions of rows",
+    "scale writes by cutting the data into pieces",
+    "split table by user id onto different computers",
+    "what is it when a database is chopped into slices",
+    "one database machine cannot keep up with writes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for designing a reliable scaling strategy - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/scaling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Caching with Rails (Rails Guides)",
+      "url": "https://guides.rubyonrails.org/caching_with_rails.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

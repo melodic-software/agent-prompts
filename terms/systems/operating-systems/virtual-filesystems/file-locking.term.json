@@ -1,0 +1,31 @@
+{
+  "term": "File locking",
+  "aka": ["File lock"],
+  "meaning": "While one program is changing a document, others are kept from changing it at the same time, so that nobody overwrites or garbles the work.",
+  "definition": "Mechanism that restricts concurrent access by processes to a file or a byte range of it.",
+  "phrases": [
+    "message says the document is in use by another user",
+    "stop two copies of my script from writing the same file",
+    "package installer says another program is already using its database",
+    "my colleague and i saved the same spreadsheet and her changes are gone",
+    "excel only lets me open the budget read-only because anna is working in it",
+    "i start my backup twice and the second one says another copy is busy",
+    "one writer at a time for document",
+    "nurse: two of us typed in the same patient sheet, only one should be able to"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AgentOrchestra: Orchestrating Multi-Agent Intelligence with the Tool-Environment-Agent(TEA) Protocol",
+      "url": "https://arxiv.org/pdf/2506.12508",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "File locking",
+      "url": "https://en.wikipedia.org/wiki/File_locking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -16,19 +16,31 @@
   "examples": [],
   "sources": [
     {
+      "title": "Architecture strategies for designing for simplicity and efficiency - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/simplify",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Strategies and Movement Patterns for City-Wide Location-Based Games",
+      "url": "https://hci.rwth-aachen.de/publications/huch2013a.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Glossary of computer science",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "ciir.cs.umass.edu",
-      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Client-side storage - Learn web development | MDN",
+      "title": "Client-side storage",
       "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Client-side_storage",
       "kind": "reference",
       "checked": "2027-01-01"
@@ -43,18 +55,6 @@
       "title": "When do you need a persistence model? · Vladimir Khorikov",
       "url": "https://khorikov.org/posts/2020-04-20-when-do-you-need-persistence-model/",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Architecture strategies for designing for simplicity and efficiency - Microsoft Azure Well-Architected Framework | Microsoft Learn",
-      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/simplify",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "hci.rwth-aachen.de",
-      "url": "https://hci.rwth-aachen.de/publications/huch2013a.pdf",
-      "kind": "academic",
       "checked": "2027-01-01"
     }
   ]

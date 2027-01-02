@@ -16,15 +16,15 @@
   "examples": [],
   "sources": [
     {
-      "title": "Mixture of Experts Explained - Hugging Face",
-      "url": "https://huggingface.co/blog/moe",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Small-scale proxies for large-scale Transformer training instabilities",
       "url": "https://ar5iv.labs.arxiv.org/html/2309.14322",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mixture of Experts Explained - Hugging Face",
+      "url": "https://huggingface.co/blog/moe",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

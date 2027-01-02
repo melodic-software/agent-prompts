@@ -1,0 +1,49 @@
+{
+  "term": "t-test",
+  "aka": ["Student's t-test"],
+  "meaning": "A standard calculation that tells whether the averages of two groups differ more than their scatter would explain.",
+  "definition": "Hypothesis test comparing means with the t-distribution, using variance estimated from the sample.",
+  "phrases": [
+    "compare the average score of two groups of players",
+    "which calculation checks if two averages really differ",
+    "average session length went up, is that real",
+    "stats test named after someone calling himself Student",
+    "spreadsheet function for comparing before and after measurements",
+    "small samples, unknown spread, which test do I use",
+    "beginner: the formula for two means",
+    "check whether group A spent more on average than B"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Minimizing Animal Numbers: The Variable-Criteria Sequential Stopping Rule - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3123753",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Virtual Reality",
+      "url": "https://lavalle.pl/vr/vrbooka4.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "CarmenFisher PhDThesis 2018 FinalCopyPrint",
+      "url": "https://ueaeprints.uea.ac.uk/id/eprint/68135/1/CarmenFisher_PhDThesis_2018_FinalCopyPrint.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Power (statistics)",
+      "url": "https://en.wikipedia.org/wiki/Power_(statistics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

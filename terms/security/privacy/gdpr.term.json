@@ -1,0 +1,49 @@
+{
+  "term": "GDPR",
+  "aka": ["General Data Protection Regulation"],
+  "meaning": "European law on how organizations may collect and use people's information, including asking permission and deleting it on request.",
+  "definition": "European Union regulation governing the processing of personal data and granting data subjects rights.",
+  "phrases": [
+    "Why do websites in Europe keep asking about cookies?",
+    "European law about storing user data",
+    "A user asks me to delete everything we know about them",
+    "Can my app collect emails from people in Germany?",
+    "the EU privacy law with huge fines",
+    "I need my signup to be legal in Europe",
+    "companies sent emails in 2018 about privacy updates",
+    "beginner: europe data rules thing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "App Review Guidelines",
+      "url": "https://developer.apple.com/app-store/review/guidelines/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tokenization techniques for privacy-preserving healthcare data: tokenization nuts and bolts",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12756134/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Machine unlearning",
+      "url": "https://en.wikipedia.org/wiki/Machine_unlearning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GDPR Definition",
+      "url": "https://techterms.com/definition/gdpr",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Video Game Design Course",
+      "url": "https://gamedesignskills.com/game-design/course/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

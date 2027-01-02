@@ -1,0 +1,43 @@
+{
+  "term": "HTTP response",
+  "aka": [],
+  "meaning": "What the server sends back after being asked: whether it worked, some details, and usually the data itself.",
+  "definition": "Message a server returns for a request, with a status code, headers and optional body.",
+  "phrases": [
+    "what comes back after my app asks the server",
+    "the reply with a number like 200 and data",
+    "dev tools shows what the server returned, what is that",
+    "design what my API sends back to the caller",
+    "answer message from a website including headers",
+    "server reply is empty, where do I look",
+    "the returning half of a web exchange",
+    "data plus status that arrives after a call"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9113: HTTP/2",
+      "url": "https://www.rfc-editor.org/rfc/rfc9113.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fetch Standard, WHATWG",
+      "url": "https://fetch.spec.whatwg.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Apache module mod_proxy",
+      "url": "https://httpd.apache.org/docs/2.4/mod/mod_proxy.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebSocket",
+      "url": "https://en.wikipedia.org/wiki/WebSocket",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

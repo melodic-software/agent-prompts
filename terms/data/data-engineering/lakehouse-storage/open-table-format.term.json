@@ -1,0 +1,37 @@
+{
+  "term": "Open table format",
+  "aka": ["Lakehouse table format", "Table format"],
+  "meaning": "A shared public rulebook that makes a heap of files in cheap storage behave like a proper database, with safe edits and history, for many different programs.",
+  "definition": "Open specification of table metadata over data files, giving multiple engines transactional access to the same tables.",
+  "phrases": [
+    "make files in cloud storage act like a real database table",
+    "several query tools should safely read and write the same files",
+    "data lake files get corrupted when two jobs write at once",
+    "don't want to be locked in, snowflake and spark should both work on our parquet files",
+    "iceberg, delta and hudi, what are those three called as a group",
+    "beside the parquet files there's a metadata folder saying which ones currently count",
+    "common standard for tables on files",
+    "a card index for a barn full of boxes that clerks from every firm can use"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apache Iceberg documentation",
+      "url": "https://iceberg.apache.org/docs/latest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is medallion architecture?",
+      "url": "https://cloud.google.com/discover/what-is-medallion-architecture",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Data lakehouse",
+      "url": "https://en.wikipedia.org/wiki/Data_lakehouse",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

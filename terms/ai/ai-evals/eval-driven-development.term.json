@@ -1,0 +1,37 @@
+{
+  "term": "Eval-driven development",
+  "aka": ["EDD"],
+  "meaning": "Deciding how you will measure good AI behavior first, then changing the system until the measurements pass.",
+  "definition": "Development practice of writing evals for a desired behavior before building it, then iterating until they pass.",
+  "phrases": [
+    "write the tests before tuning my AI feature",
+    "stop judging my chatbot changes by vibes",
+    "test first approach but for language model apps",
+    "define success examples then keep improving the instructions",
+    "how do teams know an AI change is better",
+    "build the scorecard before the assistant",
+    "measure every change to the bot before shipping",
+    "like coding with tests first, for AI stuff"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Demystifying evals for AI agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Eval-driven development: Build better AI faster - Vercel",
+      "url": "https://vercel.com/blog/eval-driven-development-build-better-ai-faster",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Evaluation-driven development | web.dev",
+      "url": "https://web.dev/learn/ai/evaluation-driven-development?hl=en",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

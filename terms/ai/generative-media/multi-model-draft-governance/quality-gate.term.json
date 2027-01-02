@@ -11,18 +11,21 @@
     "sonarqube shows one big passed or failed for the whole project",
     "it says coverage 62, required 80, and my build ends there",
     "minimum score before next stage",
-    "at school you need good enough grades to move up a class, does software have that"
+    "at school you need good enough grades to move up a class, does software have that",
+    "rollout gate",
+    "quality gate",
+    "stage gate"
   ],
   "examples": [],
   "sources": [
     {
-      "title": "learn.microsoft.com",
+      "title": "Build confidence in Azure workloads with effective testing practices - Microsoft Azure Well-Architected Framework | Microsoft Learn",
       "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/testing",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "sonarsource.com",
+      "title": "Can AI review its own code reliably? | Sonar",
       "url": "https://www.sonarsource.com/resources/library/can-ai-review-its-own-code-reliably/",
       "kind": "trade",
       "checked": "2027-01-01"

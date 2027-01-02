@@ -1,0 +1,37 @@
+{
+  "term": "R-squared",
+  "aka": ["R²", "Coefficient of determination"],
+  "meaning": "A score, often shown between zero and one, saying how much of the ups and downs in the data the model accounts for.",
+  "definition": "Regression metric giving the share of the target's variance that the model explains.",
+  "phrases": [
+    "How well does my line fit the dots?",
+    "score near 1 means great fit, what is it called",
+    "how much of the variation does my model explain",
+    "spreadsheet trendline shows a 0.87 number",
+    "my fit score went negative on new data",
+    "is my regression any better than guessing the average",
+    "percent explained by these factors",
+    "the R thing from statistics class"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Metrics and scoring",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Train and evaluate a model - ML.NET | Microsoft Learn",
+      "url": "https://learn.microsoft.com/sr-latn-rs/dotnet/machine-learning/how-to-guides/train-machine-learning-model-ml-net",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "All you need is time to generalise the Goman-Khrabrov dynamic stall model",
+      "url": "https://arxiv.org/pdf/2110.08516",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

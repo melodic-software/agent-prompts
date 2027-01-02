@@ -16,15 +16,15 @@
   "examples": [],
   "sources": [
     {
-      "title": "How to generate text, Hugging Face",
-      "url": "https://huggingface.co/blog/how-to-generate",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Top-p sampling",
       "url": "https://en.wikipedia.org/wiki/Top-p_sampling",
       "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to generate text, Hugging Face",
+      "url": "https://huggingface.co/blog/how-to-generate",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

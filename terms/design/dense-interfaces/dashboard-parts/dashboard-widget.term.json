@@ -11,7 +11,9 @@
     "grafana boxes that i can stretch at the corner",
     "i press plus, choose a pie chart, and a new square lands on the page",
     "resizable chart box on overview page",
-    "like fridge magnets on my start page, each with one number on it"
+    "like fridge magnets on my start page, each with one number on it",
+    "widget",
+    "dashboard widget"
   ],
   "examples": [
     {
@@ -35,7 +37,7 @@
       "checked": "2027-01-02"
     },
     {
-      "title": "vaadin.com",
+      "title": "Dashboard",
       "url": "https://origin.vaadin.com/docs/latest/components/dashboard",
       "kind": "official",
       "checked": "2027-01-02"

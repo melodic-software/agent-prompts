@@ -1,0 +1,49 @@
+{
+  "term": "Horizontal pod autoscaling",
+  "aka": ["HPA", "horizontal pod autoscaler"],
+  "meaning": "When a service gets busy, more identical copies of it start by themselves; when things calm down, the extra copies disappear again.",
+  "definition": "Autoscaling that changes a workload's replica count according to observed metrics.",
+  "phrases": [
+    "website slows down at rush hour, want extra copies to start automatically",
+    "automatically run fewer copies of my app at night",
+    "our ticket shop needs more running instances when a sale opens",
+    "black friday killed our shop, next year i want it to grow on its own",
+    "kubectl autoscale deployment with min 2, max 10 and cpu at 80 percent",
+    "load goes up and i see four pods, then eight, then back to two",
+    "more pods on high cpu",
+    "bus company sends out more buses at rush hour and parks them again at noon"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Kubernetes documentation: Horizontal Pod Autoscaling",
+      "url": "https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "About autoscaling workloads based on metrics | Google Kubernetes Engine (GKE) | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/custom-and-external-metrics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Autoscaling",
+      "url": "https://en.wikipedia.org/wiki/Autoscaling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DevOps: The Complete Guide To Culture, Technology, And Tools | Octopus",
+      "url": "https://octopus.com/devops/devops-approach/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "autoscaler/cluster-autoscaler/FAQ.md at master · kubernetes/autoscaler · GitHub",
+      "url": "https://github.com/kubernetes/autoscaler/blob/master/cluster-autoscaler/FAQ.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

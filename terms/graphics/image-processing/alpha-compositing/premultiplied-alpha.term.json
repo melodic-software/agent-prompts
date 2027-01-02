@@ -11,7 +11,10 @@
     "spine asks at export whether see-through pixels should be darkened first",
     "soft parts of the texture are almost black, yet in the game it looks right",
     "colors stored already times opacity",
-    "juice sold already mixed with water instead of syrup, but for picture colors"
+    "juice sold already mixed with water instead of syrup, but for picture colors",
+    "premultiplication",
+    "associated alpha",
+    "premult"
   ],
   "examples": [],
   "sources": [

@@ -1,0 +1,43 @@
+{
+  "term": "Message ordering",
+  "aka": ["ordered delivery"],
+  "meaning": "Whether messages are handled in the same order they were sent, so an update never arrives before the thing it updates.",
+  "definition": "Guarantee about the sequence in which messages reach consumers relative to the sequence sent.",
+  "phrases": [
+    "messages arrive in the wrong sequence",
+    "cancel got processed before the order was created",
+    "keep events in the order they happened",
+    "does the queue preserve sequence",
+    "updates applied out of turn corrupt my data",
+    "first in first handled across several workers",
+    "need strict sequence per customer",
+    "why are notifications shuffled"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Competing Consumers pattern (Azure Architecture Center)",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Messaging - Apache Pulsar",
+      "url": "https://pulsar.apache.org/docs/concepts-messaging/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Order messages - Pub/Sub",
+      "url": "https://cloud.google.com/pubsub/docs/ordering",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Core concepts, architecture and lifecycle (gRPC)",
+      "url": "https://grpc.io/docs/what-is-grpc/core-concepts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

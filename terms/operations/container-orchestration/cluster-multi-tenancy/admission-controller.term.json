@@ -1,0 +1,31 @@
+{
+  "term": "Admission controller",
+  "aka": [],
+  "meaning": "A gatekeeper inside the system that runs our apps checks every request to create or change something, after login and permission checks, and can correct it or refuse it.",
+  "definition": "API server plugin that mutates or rejects authorized requests before objects are persisted.",
+  "phrases": [
+    "block anyone from deploying an app that breaks our company rules",
+    "my deployment was refused by a policy although I have permission",
+    "automatically add missing settings to everything that teams submit to the servers",
+    "people with a valid login create things without labels, i want the cluster to say no",
+    "opa gatekeeper plugs into some step of the kubernetes api, what is that step",
+    "i run kubectl apply and something edits or rejects my yaml before it gets saved",
+    "api request check after authorization",
+    "bouncer who looks at your outfit even though your name is on the guest list"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Admission Control in Kubernetes",
+      "url": "https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tenant Isolation: Amazon EKS Best Practices",
+      "url": "https://docs.aws.amazon.com/eks/latest/best-practices/tenant-isolation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Estimator",
+  "aka": [],
+  "meaning": "A recipe that turns random samples into a best guess of a number you cannot compute exactly.",
+  "definition": "Rule that computes an approximation of an unknown quantity from random samples.",
+  "phrases": [
+    "formula that guesses the true value from random tries",
+    "what do we call the averaging recipe in a renderer",
+    "guess an average from a few samples",
+    "is my random sampling method systematically wrong",
+    "the thing that has bias and variance",
+    "calculate pixel brightness from random rays",
+    "rule for turning measurements into a guess",
+    "which averaging formula gives less noise"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shirley Physically%20based%20lighting%20calculations%20for%20computer%20graphics",
+      "url": "https://rose-hulman.edu/Class/csse/csse451/Papers-basic%20ray%20techniques/Shirley-Physically%20based%20lighting%20calculations%20for%20computer%20graphics.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Parameter estimation",
+      "url": "https://en.wikipedia.org/wiki/Parameter_estimation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ESTIMATOR Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/estimator",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

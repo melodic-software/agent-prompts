@@ -1,0 +1,49 @@
+{
+  "term": "Transcoding",
+  "aka": ["transcode"],
+  "meaning": "Converting a video or audio file from one compressed format or size into another so it plays or edits better.",
+  "definition": "Decoding of compressed media and re-encoding in another codec, resolution or bitrate.",
+  "phrases": [
+    "How do I convert a video into a different format?",
+    "Camera files are choppy in my editor and need converting",
+    "One upload turns into several sizes on video sites",
+    "File will not play on the TV, so change its format",
+    "convert video file codec resolution",
+    "Is it just renaming the file ending to mp4?",
+    "Server takes a long time processing after I upload",
+    "Agent should make smaller copies of every clip"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/ver90ba496f/10.6/mac/11.5.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Media Application Developer Guidelines",
+      "url": "https://www.w3.org/2018/12/webmediaguidelines.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Towards AI-Assisted Sustainable Adaptive Video Streaming Systems: Tutorial and Survey",
+      "url": "https://arxiv.org/pdf/2406.02302",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "FMP4",
+      "url": "https://en.wikipedia.org/wiki/FMP4",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Back to Blog",
+      "url": "https://corp.kaltura.com/blog/streaming-encoder-guide/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

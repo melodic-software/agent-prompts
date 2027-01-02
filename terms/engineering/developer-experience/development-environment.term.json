@@ -1,0 +1,31 @@
+{
+  "term": "Development environment",
+  "aka": ["dev environment"],
+  "meaning": "Everything on the computer that has to be in place before you can write and try out a program.",
+  "definition": "Setup of tools, runtimes, dependencies and settings on a machine in which software is written.",
+  "phrases": [
+    "I cannot get the project to run on my new laptop",
+    "what do I install before I can start coding?",
+    "set up my computer for programming this app",
+    "difference between where I code and the live site",
+    "Agent should prepare everything needed to build this",
+    "coding setup on my machine",
+    "developer enviroment",
+    "my local setup broke after an update"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Model Publishing | 香港科技大学（广州） HPC AI智算平台 知识库",
+      "url": "https://docs.hpc.hkust-gz.edu.cn/en/docs/hpc3/k8s/develop/publish",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deployment environment",
+      "url": "https://en.wikipedia.org/wiki/Deployment_environment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

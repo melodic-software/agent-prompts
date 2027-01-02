@@ -1,0 +1,49 @@
+{
+  "term": "AV1",
+  "aka": [],
+  "meaning": "A newer free-to-use way of shrinking video that looks as good at smaller file sizes but takes longer to make.",
+  "definition": "Royalty-free video codec from the Alliance for Open Media, more efficient than older web codecs.",
+  "phrases": [
+    "What newer video format gives smaller files without licence fees?",
+    "My videos use too much bandwidth, is there a better compression?",
+    "Streaming site offers a modern free format on newer devices",
+    "Which open compression did the big tech companies make together?",
+    "free efficient video compression for web",
+    "Is it that new thing better than the usual MP4 kind?",
+    "Encoding is very slow but files are tiny, which format?",
+    "Tell my agent to encode for modern browsers without patent royalties"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg formats documentation",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web video codec guide - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High Efficiency Image File Format",
+      "url": "https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "5 Value-Packed 5K and 6K Video Cameras for Quality Productions | FilmDaft",
+      "url": "https://filmdaft.com/5k-and-6k-affordable-video-cameras/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AV2: AOMedia Video 2, the codec after AV1",
+      "url": "https://bloggeek.me/webrtcglossary/av2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

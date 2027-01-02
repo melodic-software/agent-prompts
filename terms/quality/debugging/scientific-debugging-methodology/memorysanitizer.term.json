@@ -1,0 +1,37 @@
+{
+  "term": "MemorySanitizer",
+  "aka": ["MSan"],
+  "meaning": "A checker that stops a test run when the program bases a decision on a value that nobody ever set, just leftover garbage.",
+  "definition": "Compiler-instrumentation detector of uninitialized memory use in C and C++ programs.",
+  "phrases": [
+    "program gives different results each run, maybe a variable was never given a value",
+    "want a warning whenever C++ code uses memory nobody filled in",
+    "my decoder reads part of a buffer that was never written",
+    "a total starts with random junk because someone forgot to set it to zero",
+    "valgrind says conditional jump depends on uninitialised value, is there a faster compiler way",
+    "output is fine on monday, garbage on tuesday, and i never filled that field",
+    "detect uninitialized reads clang flag",
+    "cook used whatever was still in the unwashed pot, catch that in my c code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MemorySanitizer, Clang documentation",
+      "url": "https://clang.llvm.org/docs/MemorySanitizer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary | ClusterFuzz",
+      "url": "https://google.github.io/clusterfuzz//reference/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AddressSanitizer",
+      "url": "https://en.wikipedia.org/wiki/AddressSanitizer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

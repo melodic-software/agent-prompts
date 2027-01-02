@@ -1,0 +1,37 @@
+{
+  "term": "Pattern library",
+  "aka": [],
+  "meaning": "A catalog of proven ways to solve common screen design problems, with examples and advice on when to use each.",
+  "definition": "Collection of reusable UI patterns with guidance on when and how to apply each.",
+  "phrases": [
+    "catalog of how we handle login, search and errors",
+    "collection of standard solutions for screen design problems",
+    "where designers look up how to do a wizard",
+    "library of repeatable interface solutions with examples",
+    "is this different from a set of code components",
+    "we keep reinventing the same flows, need a reference",
+    "website showing best ways to do common interactions",
+    "handbook of screen layouts and when to use them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Design system",
+      "url": "https://en.wikipedia.org/wiki/Design_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Composition, Every Layout",
+      "url": "https://every-layout.dev/rudiments/composition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designing for the Unexpected, A List Apart",
+      "url": "https://alistapart.com/article/designing-for-the-unexpected/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

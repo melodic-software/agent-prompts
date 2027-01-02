@@ -11,7 +11,11 @@
     "java projects with messages_de.properties next to messages_en.properties",
     "folder full of files named de, fr and es with the same labels inside each",
     "one text file per language loaded",
-    "a drawer of phrase cards for each country, and the program opens the right drawer"
+    "a drawer of phrase cards for each country, and the program opens the right drawer",
+    "resource file",
+    "message catalog",
+    "resource bundle",
+    "string table"
   ],
   "examples": [
     {

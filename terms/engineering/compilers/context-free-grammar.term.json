@@ -1,0 +1,49 @@
+{
+  "term": "Context-free grammar",
+  "aka": ["CFG"],
+  "meaning": "A set of language rules where each named part expands the same way wherever it appears, allowing nesting.",
+  "definition": "Formal grammar in which each rule replaces a single nonterminal regardless of its surroundings.",
+  "phrases": [
+    "Regular expressions cannot match nested brackets, what can?",
+    "rules describing programming language syntax with nesting",
+    "Chomsky type two language rules",
+    "I need to parse arbitrarily nested expressions properly",
+    "grammar that ignores what is around a symbol",
+    "what parser generators take as input",
+    "free context grammar",
+    "force a language model to output only valid structured syntax"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GraphQL specification: introspection",
+      "url": "https://spec.graphql.org/October2021/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Behind the scenes of modern web browsers",
+      "url": "https://web.dev/articles/howbrowserswork.md.txt",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Parsing Inputs - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/Parser.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GIGL: A Domain Specific Language for Procedural Content Generation with Grammatical Representations",
+      "url": "https://ojs.aaai.org/index.php/AIIDE/article/download/13025/12873/16542",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pushdown automaton",
+      "url": "https://en.wikipedia.org/wiki/Pushdown_automaton",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

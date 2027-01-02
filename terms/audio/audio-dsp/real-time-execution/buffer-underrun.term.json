@@ -11,12 +11,14 @@
     "pops from the speakers when the cpu meter in fl studio hits the top",
     "tick, tick, hole, then the song goes on as if nothing happened",
     "sound dropouts overloaded computer",
-    "the music hiccups because the kitchen can't serve fast enough"
+    "the music hiccups because the kitchen can't serve fast enough",
+    "underrun",
+    "buffer underflow"
   ],
   "examples": [],
   "sources": [
     {
-      "title": "cmtext.com",
+      "title": "Digital Audio Chapter Five: DACs",
       "url": "https://cmtext.com/digital_audio/chapter5_dac.php",
       "kind": "academic",
       "checked": "2027-01-01"

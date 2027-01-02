@@ -16,13 +16,7 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of digital audio",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_digital_audio",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "FFmpeg Formats Documentation",
+      "title": "FFmpeg formats documentation",
       "url": "https://ffmpeg.org/ffmpeg-formats.html",
       "kind": "official",
       "checked": "2027-01-01"
@@ -34,15 +28,21 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "PlayStation 2 Architecture | A Practical Analysis",
-      "url": "https://www.copetti.org/writings/consoles/playstation-2/",
-      "kind": "trade",
+      "title": "Embedded DSP Systems Considerations with Audio Signal Processing",
+      "url": "https://ti.com/lit/pdf/sprp518",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "ti.com",
-      "url": "https://ti.com/lit/pdf/sprp518",
-      "kind": "official",
+      "title": "Glossary of digital audio",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_digital_audio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PlayStation 2 Architecture",
+      "url": "https://www.copetti.org/writings/consoles/playstation-2/",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

@@ -1,0 +1,50 @@
+{
+  "term": "Bleed effect",
+  "aka": ["bleed", "bleeding"],
+  "meaning": "After a cut from a blade or claw, I keep losing a bit of health every moment until it stops or I use a bandage.",
+  "definition": "Status effect from a wound that drains health over time until it expires or is treated.",
+  "phrases": [
+    "health keeps dropping after the wolf scratched me",
+    "make knife wounds keep hurting for a few seconds",
+    "Project Zomboid scratch keeps draining health until I bandage it",
+    "the fight is over and i'm still losing life, how do i stop it",
+    "darkest dungeon, red drops above my man and he loses life each turn",
+    "red drops over my head and the number goes 3, 3, 3",
+    "cut wound damage over time",
+    "nurse here: just a scratch, but the patient keeps dripping until someone puts on a plaster"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Basic Roleplaying - Universal Game Engine - ORC Content Document",
+      "url": "https://www.chaosium.com/content/orclicense/BasicRoleplaying-ORC-Content-Document.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Jagged Alliance 2",
+      "url": "https://en.wikipedia.org/wiki/Jagged_Alliance_2",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bleeding (Path of Exile Wiki)",
+      "url": "https://www.poewiki.net/wiki/Bleeding",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bleeding - Official TF2 Wiki | Official Team Fortress Wiki",
+      "url": "https://wiki.teamfortress.com/wiki/Bleeding",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Injury - RimWorld Wiki",
+      "url": "https://rimworldwiki.com/wiki/Injury",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

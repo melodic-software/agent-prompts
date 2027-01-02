@@ -16,12 +16,6 @@
   "examples": [],
   "sources": [
     {
-      "title": "Mixture of Experts Explained - Hugging Face",
-      "url": "https://huggingface.co/blog/moe",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Switch Transformers",
       "url": "https://arxiv.org/pdf/2101.03961",
       "kind": "academic",
@@ -31,6 +25,12 @@
       "title": "Mixture of experts",
       "url": "https://en.wikipedia.org/wiki/Mixture_of_experts",
       "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mixture of Experts Explained - Hugging Face",
+      "url": "https://huggingface.co/blog/moe",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

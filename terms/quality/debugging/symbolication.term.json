@@ -1,0 +1,31 @@
+{
+  "term": "Symbolication",
+  "aka": ["symbolization"],
+  "meaning": "Turning a crash report full of cryptic numbers back into readable names and line numbers.",
+  "definition": "Translation of memory addresses in stack traces into function names, files and line numbers.",
+  "phrases": [
+    "My crash report is only hex addresses, how to read it?",
+    "Turn memory numbers into function names",
+    "iOS crash log shows no method names",
+    "Upload the dSYM so reports become readable",
+    "Release build crashes give me nonsense locations",
+    "Which step decodes a native stack from players?",
+    "translate crash gibberish back to my code lines",
+    "Sentry shows question marks instead of file names"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MemorySanitizer, Clang documentation",
+      "url": "https://clang.llvm.org/docs/MemorySanitizer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Native heap profiler, Perfetto",
+      "url": "https://perfetto.dev/docs/data-sources/native-heap-profiler",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

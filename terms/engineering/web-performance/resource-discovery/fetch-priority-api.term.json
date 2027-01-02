@@ -1,0 +1,49 @@
+{
+  "term": "Fetch Priority API",
+  "aka": ["fetchpriority", "Fetch Priority", "Priority Hints"],
+  "meaning": "A small label on a picture or script that tells the browser this download matters more, or less, than it would guess by itself.",
+  "definition": "Browser hint, set with fetchpriority, that raises or lowers a resource's download priority.",
+  "phrases": [
+    "browser downloads my big top picture too late, make it go first",
+    "tell the browser that this file is not urgent",
+    "image carousel: hidden slides compete with the first picture for download",
+    "chat widget fights my header photo for the line, i want to choose who's first",
+    "google flights got its background picture faster with one word in the tag",
+    "in the network column it says low next to my most important photo",
+    "mark download as high or low",
+    "the emergency nurse puts a sticker on who's urgent, i need that for files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Optimize resource loading with the Fetch Priority API - web.dev",
+      "url": "https://web.dev/articles/fetch-priority",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTML Standard: Scripting",
+      "url": "https://html.spec.whatwg.org/multipage/scripting.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resource Hints - W3C",
+      "url": "https://www.w3.org/TR/resource-hints/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "script element - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/script",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Ultimate Guide To Responsive Images On The Web",
+      "url": "https://www.debugbear.com/blog/responsive-images",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

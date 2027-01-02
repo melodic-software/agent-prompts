@@ -11,7 +11,8 @@
     "lone echo, my virtual arms fold the right way when i grab a rail",
     "i pull the foot up and the knee folds on its own",
     "hand placed first, elbow follows",
-    "i would rather tell the robot arm where the gripper goes than turn every motor"
+    "i would rather tell the robot arm where the gripper goes than turn every motor",
+    "IK solver"
   ],
   "examples": [
     {
@@ -23,13 +24,13 @@
   ],
   "sources": [
     {
-      "title": "docs.unity.com",
+      "title": "Glossary • Unity 6.7 User Manual • 6000.7 • Unity Editor",
       "url": "https://docs.unity.com/en-us/engine/6000.7/manual/glossary",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "sidefx.com",
+      "title": "Full Body IK",
       "url": "https://www.sidefx.com/docs/houdini/nodes/sop/kinefx--fullbodyik.html",
       "kind": "official",
       "checked": "2027-01-01"

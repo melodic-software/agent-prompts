@@ -1,0 +1,31 @@
+{
+  "term": "Avro",
+  "aka": ["Apache Avro"],
+  "meaning": "A compact way to save or send records one after another, with a description of their fields travelling along so old and new readers cope.",
+  "definition": "Row-oriented binary serialization format whose data carries or references its schema.",
+  "phrases": [
+    "Compact binary records with their field description attached",
+    "Messages in our stream break when someone adds a field",
+    "Row by row file format for data pipelines",
+    "Smaller than JSON but readers still know the fields",
+    "serialize events for a message queue with versioned fields",
+    "File starts with a JSON description, then unreadable bytes",
+    "Is it zipped JSON with rules?",
+    "Schema registry examples keep using one format, which?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Schema Registry - Confluent Documentation",
+      "url": "https://docs.confluent.io/platform/current/schema-registry/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Azure Schema Registry in Event Hubs",
+      "url": "https://learn.microsoft.com/en-us/azure/event-hubs/schema-registry-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

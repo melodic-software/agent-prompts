@@ -1,0 +1,43 @@
+{
+  "term": "Dependency",
+  "aka": [],
+  "meaning": "Something else your project needs before it can be built or run, such as a library written by others.",
+  "definition": "Library, package or build target that other software needs in order to build or run.",
+  "phrases": [
+    "the outside libraries my project needs",
+    "A has to be built before B",
+    "what is listed in package.json under needs",
+    "upgrading one library broke my app",
+    "thing my code relies on to run",
+    "file changes and everything using it rebuilds",
+    "third party packages pulled into my project",
+    "task cannot start until another is finished"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Embedding Godot in Android projects — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/platform/android/embedding_in_android_projects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context Engineering for AI Agents: How to Build Better Agent Context",
+      "url": "https://www.jetbrains.com/pages/ai-agents/architecture/context-engineering/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Package manager",
+      "url": "https://en.wikipedia.org/wiki/Package_manager",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Engineering at Google, chapter 18: Build Systems and Build Philosophy",
+      "url": "https://abseil.io/resources/swe-book/html/ch18.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

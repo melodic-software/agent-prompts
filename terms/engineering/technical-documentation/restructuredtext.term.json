@@ -1,0 +1,37 @@
+{
+  "term": "reStructuredText",
+  "aka": ["RST", "reST"],
+  "meaning": "A plain text way of writing documentation with symbols and underlines, common in Python projects.",
+  "definition": "Plain-text markup language with extensible directives, used by Docutils and Sphinx for documentation.",
+  "phrases": [
+    "documentation files with a strange ending in a Python project",
+    "Sphinx documentation uses which writing syntax",
+    "titles underlined with equals signs in Python docs",
+    "Read the Docs source files that are not Markdown",
+    "two dots and a word with double colons in docs",
+    "plain text markup that Python projects prefer",
+    "my code block does not show in Sphinx",
+    "convert Python manual files to web pages"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Adding documentation — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/cpp/gdextension_docs_system.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ReStructuredText",
+      "url": "https://en.wikipedia.org/wiki/ReStructuredText",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Docs as Code, Write the Docs",
+      "url": "https://www.writethedocs.org/guide/docs-as-code/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "LOD transition",
+  "aka": [],
+  "meaning": "The moment a far-off object swaps between a simple and a detailed version as you get closer or farther.",
+  "definition": "Switch from one level of detail to another as an object's screen size changes.",
+  "phrases": [
+    "trees suddenly change shape as I walk toward them",
+    "hide the switch between simple and detailed models",
+    "character hair changes look when the camera backs away",
+    "objects snap into a nicer version up close",
+    "smoothly swap the cheap model for the good one",
+    "distant things flicker between two versions",
+    "when should the game change to the simpler character",
+    "make the detail swap invisible to players"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Visibility ranges (HLOD) — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/visibility_ranges.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unpopping: Solving the Image-Space Blend Problem for Smooth Discrete LOD Transitions",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2007/GIEGL-2007-UNP/GIEGL-2007-UNP-Preprint.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Implementing Stochastic Levels of Detail with Microsoft DirectX Raytracing | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/implementing-stochastic-lod-with-microsoft-dxr",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Extinction coefficient",
+  "aka": ["attenuation coefficient"],
+  "meaning": "A number for how quickly a beam of light fades per meter through fog or smoke, from all causes together.",
+  "definition": "Attenuation of light per unit distance in a medium: absorption coefficient plus scattering coefficient.",
+  "phrases": [
+    "how fast light fades per meter through fog",
+    "single thickness number for volumetric smoke",
+    "value that controls how far I can see in mist",
+    "sum of soaked up and bounced away light",
+    "exponential falloff constant in my ray marcher",
+    "denser cloud blocks more, which constant",
+    "volume parameter for visibility distance",
+    "light shadows inside a cloud get too dark, which number"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Simulating Ocean Water (Tessendorf)",
+      "url": "https://people.computing.clemson.edu/~jtessen/reports/papers_files/coursenotes2004.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real-time rendering of underwater scenes based on data and an approximation to multiple scattering",
+      "url": "https://zaguan.unizar.es/record/128657/files/TAZ-TFM-2022-1369.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Volume Scattering Processes - Physically Based Rendering",
+      "url": "https://pbr-book.org/4ed/Volume_Scattering/Volume_Scattering_Processes",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beer-Lambert law",
+      "url": "https://en.wikipedia.org/wiki/Beer-Lambert_law",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

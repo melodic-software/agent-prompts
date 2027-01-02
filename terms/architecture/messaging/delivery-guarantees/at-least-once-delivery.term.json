@@ -11,7 +11,8 @@
     "stripe may send the same webhook event to my server more than once",
     "i crash my worker before it says done and the same message comes back",
     "resend until confirmed, duplicates possible",
-    "postman who brings the letter again until someone signs, sometimes you end up with two"
+    "postman who brings the letter again until someone signs, sometimes you end up with two",
+    "at-least-once"
   ],
   "examples": [],
   "sources": [

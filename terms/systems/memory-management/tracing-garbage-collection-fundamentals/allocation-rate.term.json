@@ -1,0 +1,31 @@
+{
+  "term": "Allocation rate",
+  "aka": [],
+  "meaning": "How fast a running program asks for new memory, counted in megabytes per second, no matter how much of it is soon thrown away.",
+  "definition": "Volume of memory a program allocates per unit of time; drives garbage collection frequency.",
+  "phrases": [
+    "my program creates gigabytes of short-lived objects every second",
+    "how to measure megabytes of new objects created per second",
+    "server cleans up memory constantly although little stays in use",
+    "cleanup runs every second, i want to know how quickly my code produces garbage",
+    "that sawtooth memory graph in visualvm, how steep is the climb",
+    "the count of created objects keeps racing up even though the total stays flat",
+    "new memory per second measure",
+    "like a water meter, not how full the tub is but how fast the tap runs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Guide to the Go Garbage Collector",
+      "url": "https://go.dev/doc/gc-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Unified Theory of Garbage Collection",
+      "url": "https://web.eecs.umich.edu/~weimerw/2008-415/reading/bacon-garbage.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

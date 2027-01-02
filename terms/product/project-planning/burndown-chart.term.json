@@ -1,0 +1,43 @@
+{
+  "term": "Burndown chart",
+  "aka": ["burndown"],
+  "meaning": "A line graph showing how much work is left each day, ideally sloping down to zero by the deadline.",
+  "definition": "Graph of remaining work against time, showing whether a sprint or release is on track.",
+  "phrases": [
+    "Graph of work remaining going down over days",
+    "Are we going to finish by the deadline? Show a line",
+    "Chart that should hit zero at the end of the cycle",
+    "Track leftover tasks each day on a plot",
+    "The line went flat then dropped on the last day",
+    "Visualize progress for a two-week work cycle",
+    "Downward slope chart my producer shows at stand-up",
+    "Make a report of open tasks versus time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Define and track project progress with burndown charts",
+      "url": "https://www.notion.com/blog/burndown-chart",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Scrum (project management)",
+      "url": "https://en.wikipedia.org/wiki/Scrum_(project_management)",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Burndown Chart | Glossary | ProductPlan",
+      "url": "https://www.productplan.com/glossary/burndown-chart/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is a burndown chart and how do you use one? - Inside Atlassian",
+      "url": "https://www.atlassian.com/blog/innovation/what-is-a-burndown-chart",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

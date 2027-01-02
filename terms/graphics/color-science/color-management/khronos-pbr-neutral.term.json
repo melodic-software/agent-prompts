@@ -16,7 +16,13 @@
   "examples": [],
   "sources": [
     {
-      "title": "docs.blender.org",
+      "title": "Khronos PBR Neutral Tone Mapper",
+      "url": "https://github.com/KhronosGroup/ToneMapping/blob/main/PBR_Neutral/README.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color Management - Blender 4.5 LTS Manual",
       "url": "https://docs.blender.org/manual/en/4.5/render/color_management.html",
       "kind": "official",
       "checked": "2027-01-01"
@@ -25,12 +31,6 @@
       "title": "GlTF",
       "url": "https://en.wikipedia.org/wiki/GlTF",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Khronos PBR Neutral Tone Mapper",
-      "url": "https://github.com/KhronosGroup/ToneMapping/blob/main/PBR_Neutral/README.md",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

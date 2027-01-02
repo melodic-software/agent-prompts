@@ -11,7 +11,9 @@
     "card terminal sends a short code with each payment so the bank trusts the amount",
     "there are 16 extra bytes at the end of every packet, without them it gets refused",
     "shared secret tag detects tampering",
-    "a mark on each note that only we two know how to draw"
+    "a mark on each note that only we two know how to draw",
+    "authentication tag",
+    "auth tag"
   ],
   "examples": [],
   "sources": [

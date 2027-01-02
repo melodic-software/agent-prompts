@@ -1,0 +1,43 @@
+{
+  "term": "Link text",
+  "aka": ["anchor text"],
+  "meaning": "The underlined words you click to go somewhere else, which should tell you where you will end up.",
+  "definition": "Visible, clickable text of a hyperlink, conveying its destination or purpose.",
+  "phrases": [
+    "what should the blue clickable words say",
+    "is click here bad to write",
+    "screen reader reads a list of read more links",
+    "the underlined words that take you to another page",
+    "search engines care about the words people click on",
+    "naming hyperlinks so people know where they go",
+    "how to word a link inside a sentence",
+    "the text part of a link, not the web address"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding SC 2.4.9 Link Purpose (Link Only) (Level AAA)",
+      "url": "https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-link-only",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Static Analysis Results Interchange Format (SARIF) Version 2.1.0, OASIS",
+      "url": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "link-purpose Spectra™ Rule Engine v6.0",
+      "url": "https://www.browserstack.com/docs/accessibility/rules/a11y-engine/2.3/link-purpose",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

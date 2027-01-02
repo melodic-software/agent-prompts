@@ -1,0 +1,37 @@
+{
+  "term": "Data governance",
+  "aka": [],
+  "meaning": "A company’s agreed rules and responsibilities for who looks after data, how good it must be and who may use it.",
+  "definition": "Framework of roles, policies and processes that controls how an organization’s data is managed.",
+  "phrases": [
+    "Nobody knows who may change this dataset",
+    "We need company rules for handling data properly",
+    "Two departments report different numbers for the same thing",
+    "Auditors ask how data is managed and protected",
+    "policies and responsibilities for company data",
+    "Program to set data quality standards and owners",
+    "Is it the government controlling our data?",
+    "New privacy law means we must track and control datasets"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data quality",
+      "url": "https://en.wikipedia.org/wiki/Data_quality",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is data observability?",
+      "url": "https://www.ibm.com/think/topics/data-observability",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An essential guide to research operations",
+      "url": "https://www.usertesting.com/blog/research-operations-guide",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

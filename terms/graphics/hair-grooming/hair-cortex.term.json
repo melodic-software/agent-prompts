@@ -1,0 +1,37 @@
+{
+  "term": "Hair cortex",
+  "aka": ["cortex"],
+  "meaning": "The inside body of a single hair where its color lives, under the outer scales.",
+  "definition": "Middle layer of a hair fiber, between cuticle and medulla, holding most of its pigment.",
+  "phrases": [
+    "which part of a hair gives it its color",
+    "inside of a strand where pigment sits",
+    "why does light passing through blond hair pick up color",
+    "the thick middle layer of one hair",
+    "hair cross section labels for a shader",
+    "what tints the light that goes through a strand",
+    "where is the melanin inside hair",
+    "the colored filling of a hair under the scales"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Scattering from Hair - Physically Based Rendering, 4th edition",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Scattering_from_Hair",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Light Scattering from Human Hair Fibers",
+      "url": "https://graphics.stanford.edu/papers/hair/hair-sg03final.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Medulla (hair)",
+      "url": "https://en.wikipedia.org/wiki/Medulla_(hair)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -16,40 +16,40 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "ciir.cs.umass.edu",
-      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "1.4. Support Vector Machines — scikit-learn 1.10.0 documentation",
+      "title": "Support Vector Machines, scikit-learn",
       "url": "https://scikit-learn.org/stable/modules/svm.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "arxiv.org",
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data Diversity as Implicit Regularization: How Does Diversity Shape the Weight Space of Deep Neural Networks?",
       "url": "https://arxiv.org/pdf/2410.14602",
       "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "3.6 Environment and Distribution Shift – Dive into Deep Learning",
+      "title": "Environment and Distribution Shift",
       "url": "https://d2l.ai/chapter_linear-classification/environment-and-distribution-shift.html",
       "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "par.nsf.gov",
+      "title": "NNTesting: Neural Network Fault Attacks Detection Using Gradient-Based Test Vector Generation",
       "url": "https://par.nsf.gov/servlets/purl/10496637",
       "kind": "academic",
       "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
     }
   ]
 }

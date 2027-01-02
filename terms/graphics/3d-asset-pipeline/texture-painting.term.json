@@ -1,0 +1,31 @@
+{
+  "term": "Texture painting",
+  "aka": ["3D painting"],
+  "meaning": "Brushing color, dirt or shine straight onto a 3D model and having it saved into the model’s images.",
+  "definition": "Painting color and material values directly onto a 3D model, stored in its textures.",
+  "phrases": [
+    "paint directly on my 3D model with a brush",
+    "add color and details to a plain grey character",
+    "draw a logo onto a curved surface in 3D",
+    "brush dirt onto specific spots of a prop",
+    "Blender mode for coloring the model itself",
+    "painting across the seams without editing the flat layout",
+    "coloring a miniature but digitally",
+    "how artists put freckles and scratches on game models"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blender Manual: UDIMs",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/uv/workflows/udims.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Marmoset: Toolbag Baking Tutorial",
+      "url": "https://marmoset.co/posts/toolbag-baking-tutorial/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Task (event loop)",
+  "aka": ["macrotask"],
+  "meaning": "One chunk of queued work the browser runs start to finish, like a timer firing or a click handler.",
+  "definition": "Unit of work queued on the event loop, run to completion before a microtask checkpoint.",
+  "phrases": [
+    "why does setTimeout run after my promise",
+    "one turn of work the browser does before redrawing",
+    "timer callbacks and clicks wait in line, what is each",
+    "page freezes because one chunk of script runs too long",
+    "split heavy work so the screen can update",
+    "long blocks over 50 ms in performance panel",
+    "what is the bigger sibling of a microtask",
+    "order in which queued callbacks execute"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Optimize long tasks - web.dev",
+      "url": "https://web.dev/articles/optimize-long-tasks",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "In depth: Microtasks and the JavaScript runtime environment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide/In_depth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

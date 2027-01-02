@@ -1,0 +1,31 @@
+{
+  "term": "Lethal trifecta",
+  "aka": [],
+  "meaning": "An AI helper can read your secrets, also reads things strangers wrote, and can send things out, so a planted instruction can steal data.",
+  "definition": "Risky agent combination of private data access, exposure to untrusted content and external communication.",
+  "phrases": [
+    "Is it safe to let my AI read email and browse the web?",
+    "Which three powers should an AI assistant never have together?",
+    "Could a webpage make my agent leak private files?",
+    "rule of thumb for when a bot can be tricked into stealing",
+    "My assistant has my documents, reads inboxes and sends messages, risk?",
+    "the dangerous combo of secrets, outside text and sending",
+    "How do I design an agent that cannot be robbed?",
+    "that three things security warning about AI tools"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Simon Willison",
+      "url": "https://en.wikipedia.org/wiki/Simon_Willison",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Design Patterns for Securing LLM Agents against Prompt Injections",
+      "url": "https://simonwillison.net/2025/Jun/13/prompt-injection-design-patterns/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

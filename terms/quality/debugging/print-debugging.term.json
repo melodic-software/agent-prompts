@@ -1,0 +1,31 @@
+{
+  "term": "Print debugging",
+  "aka": ["printf debugging"],
+  "meaning": "Finding a bug by adding lines that write values to the screen, running the code and reading what comes out.",
+  "definition": "Debugging by adding temporary output statements that reveal values and execution order.",
+  "phrases": [
+    "I just put messages everywhere to see where it breaks",
+    "What is it called when you debug with console.log?",
+    "Show values on screen to find where things go wrong",
+    "Quick way to trace my script without special tools",
+    "The agent sprinkled temporary output lines and reran it",
+    "Debugging a shader or device where I cannot pause",
+    "writing HERE 1 HERE 2 in the code",
+    "Echo variables at each step of a shell script"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Debugging",
+      "url": "https://en.wikipedia.org/wiki/Debugging",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to Debugging, The Debugging Book",
+      "url": "https://www.debuggingbook.org/html/Intro_Debugging.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "DaemonSet",
+  "aka": [],
+  "meaning": "Makes sure exactly one copy of a helper program runs on each machine, including new ones.",
+  "definition": "Kubernetes workload resource that runs one copy of a pod on every matching node.",
+  "phrases": [
+    "run a log collector on every machine automatically",
+    "one helper copy per server in the cluster",
+    "new machines should get the monitoring agent by themselves",
+    "I need exactly one per computer, not three somewhere",
+    "how to install a network plugin on all nodes",
+    "background agent everywhere in my cluster",
+    "copies equal the number of machines",
+    "demon set thing for every host"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Permission modes",
+      "url": "https://code.claude.com/docs/en/permission-modes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kubernetes",
+      "url": "https://en.wikipedia.org/wiki/Kubernetes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

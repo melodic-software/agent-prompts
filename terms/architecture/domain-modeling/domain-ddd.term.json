@@ -1,0 +1,31 @@
+{
+  "term": "Domain (DDD)",
+  "aka": ["domain", "problem domain"],
+  "meaning": "The real-world business or subject the program is about, such as banking or shipping, as opposed to the technical parts.",
+  "definition": "Sphere of knowledge and activity that a piece of software addresses.",
+  "phrases": [
+    "the business subject my software is about",
+    "what do we call the real world area the app models",
+    "separate business stuff from technical stuff",
+    "the field the experts know, like insurance or logistics",
+    "agent should learn our business before coding",
+    "the part of code about the business not the database",
+    "area of knowledge a program deals with",
+    "not a web address, the other meaning in design"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Domain model",
+      "url": "https://en.wikipedia.org/wiki/Domain_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain-Driven Design Reference",
+      "url": "https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

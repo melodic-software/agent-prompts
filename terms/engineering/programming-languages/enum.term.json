@@ -1,0 +1,49 @@
+{
+  "term": "Enum",
+  "aka": ["Enumeration", "Enumerated type"],
+  "meaning": "A kind of value that can only be one of a short list of named choices, such as days of the week.",
+  "definition": "Data type whose value is one of a fixed set of named constants.",
+  "phrases": [
+    "limit a variable to only a few allowed words",
+    "stop typos in status strings like pending and done",
+    "list of named options in code instead of magic numbers",
+    "dropdown choices that never change, how to define in code",
+    "RED, GREEN, BLUE as constants grouped together",
+    "server added a new value and my app broke",
+    "kind that can be only monday to sunday",
+    "numbered list thing at top of the C file"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apache Beam Programming Guide",
+      "url": "https://beam.apache.org/documentation/programming-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://www.w3.org/TR/WGSL/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "P0035R4: Dynamic memory allocation for over-aligned data",
+      "url": "https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0035r4.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 12: Defining ADTs with Interfaces, Generics, Enums, and Functions",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/12-interfaces-generics-enums/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "My agent.md to improve LLM-assisted code quality",
+      "url": "https://fabiensanglard.net/agent.md/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Input modality",
+  "aka": [],
+  "meaning": "The way someone is controlling a device: by touch, mouse, keys, voice, eyes or gestures.",
+  "definition": "Channel of human input to a system, distinguished by the action and sensing involved.",
+  "phrases": [
+    "kinds of ways people can control my app",
+    "should it work with touch, mouse and voice",
+    "detect whether someone is using fingers or a keyboard",
+    "word for type of controlling method",
+    "hover menus break on phones because there is no mouse",
+    "design for people who talk instead of type",
+    "gamepad versus keyboard versus touchscreen as a category",
+    "the different means of telling a computer what to do"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "developers.meta.com",
+      "url": "https://developers.meta.com/vr/design/interactions-input-mappings/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding Success Criterion 2.5.2: Pointer Cancellation",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/pointer-cancellation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards Sneaking as a Playful Input Modality for Virtual Environments",
+      "url": "https://arxiv.org/pdf/2102.02024",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Patterns for Voice Interaction in Games",
+      "url": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/ec0a989c-f586-5d01-b847-8f10fbd3cde8/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

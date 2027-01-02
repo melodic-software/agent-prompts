@@ -1,0 +1,37 @@
+{
+  "term": "Zero-day",
+  "aka": ["0-day", "zero-day vulnerability"],
+  "meaning": "A security hole that attackers can use before anyone has made a fix for it.",
+  "definition": "Vulnerability unknown to the vendor or without a patch, leaving defenders no time to fix it.",
+  "phrases": [
+    "Hackers used a bug nobody knew about yet",
+    "no patch exists and it is already being attacked",
+    "emergency phone update for a flaw under active attack",
+    "secret vulnerability sold to spies",
+    "what do you call a brand new unfixed hole",
+    "vendor had no warning before the exploit",
+    "movie hackers with an unknown exploit",
+    "how to protect when there is no fix"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 8656: Traversal Using Relays around NAT (TURN)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8656.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Zero-day vulnerability",
+      "url": "https://en.wikipedia.org/wiki/Zero-day_vulnerability",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is a Zero-Day Exploit? | IBM",
+      "url": "https://www.ibm.com/think/topics/zero-day",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -11,7 +11,9 @@
     "kafka log says partitions revoked and then assigned again, over and over",
     "i close one of my two readers and after a pause the other gets all records",
     "redistribute partitions when reader joins",
-    "a card player leaves the table, so the cards are collected and dealt again"
+    "a card player leaves the table, so the cards are collected and dealt again",
+    "rebalance",
+    "consumer rebalancing"
   ],
   "examples": [],
   "sources": [

@@ -1,0 +1,49 @@
+{
+  "term": "Loudness",
+  "aka": ["perceived loudness"],
+  "meaning": "How strong a sound seems to human ears, which can differ a lot between recordings with the same highest level.",
+  "definition": "Perceived strength of sound, depending on level, frequency content and duration, not only peaks.",
+  "phrases": [
+    "why does one video sound much louder than another",
+    "how strong a sound feels to people, not the meter peak",
+    "adverts blast compared with the show before them",
+    "make all my episodes sound equally strong",
+    "bass needs more power to seem as strong as mids",
+    "louder master for a song without going over",
+    "what do streaming services even out between tracks",
+    "same peak level but one clip feels quiet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Virtual Reality",
+      "url": "https://lavalle.pl/vr/vrbooka4.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Sound pressure",
+      "url": "https://en.wikipedia.org/wiki/Sound_pressure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "P : Sound and Vibration Terms and Definitions",
+      "url": "https://www.acoustic-glossary.co.uk/definitions-p.htm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Master for Streaming Platforms: Spotify, Apple Music, YouTube & More",
+      "url": "https://www.masteringbox.com/learn/mastering-for-streaming",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Fundamentals of Amplitude and Loudness — Pro Audio Files",
+      "url": "https://theproaudiofiles.com/amplitude-and-loudness/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

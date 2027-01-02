@@ -1,0 +1,31 @@
+{
+  "term": "Message router",
+  "aka": ["router"],
+  "meaning": "A traffic director that looks at each message and sends it down the right path depending on what it says.",
+  "definition": "Component that reads a message and forwards it to message channels according to conditions.",
+  "phrases": [
+    "send different orders to different queues automatically",
+    "switchboard that decides where each message goes",
+    "direct messages by their type or content",
+    "one input, several destinations depending on rules",
+    "pattern that steers events to the right service",
+    "if country is Canada send it elsewhere",
+    "sorting office step in a message pipeline",
+    "router but for app messages, not wifi"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Spring Framework",
+      "url": "https://en.wikipedia.org/wiki/Spring_Framework",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Dynamic Router - Enterprise Integration Patterns",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/DynamicRouter.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

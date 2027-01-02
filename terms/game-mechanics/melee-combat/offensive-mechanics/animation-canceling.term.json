@@ -1,0 +1,63 @@
+{
+  "term": "Animation canceling",
+  "aka": ["cancel"],
+  "meaning": "Cutting off the rest of a move by starting another one, so you skip the slow ending and can act sooner.",
+  "definition": "Interrupting an action's animation with another action, typically to skip its recovery frames.",
+  "phrases": [
+    "skip the slow end of my sword swing by dodging",
+    "want my character to feel responsive instead of stuck in a move",
+    "Street Fighter punch turns into a fireball before the arm comes back",
+    "my swing takes forever to finish and i get hit while waiting for it",
+    "league of legends riven players walk a bit after each hit to strike faster",
+    "i press the next attack early and he never finishes the first one",
+    "cut short the tail of attacks",
+    "film editor here: game jumps to the next clip before the punch ends, what's that"
+  ],
+  "examples": [
+    {
+      "work": "Street Fighter 6",
+      "kind": "game",
+      "year": 2023,
+      "how": "Many normal attacks can be interrupted by special moves."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Combat System Design for Action Games: Key Concepts and Styles",
+      "url": "https://dl.digra.org/index.php/dl/article/download/2805/2789/2848",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Combat System GDD: An Exploration of Player Agency & Tactical Emergent Gameplay",
+      "url": "https://gradex.staffs.ac.uk/wp-content/uploads/2025/05/5486_Somber-Fighter-GDD.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Critical-Gaming Network - Blog - The Coefficient of Clean pt.1",
+      "url": "https://critical-gaming.squarespace.com/blog/2011/2/5/the-coefficient-of-clean-pt1.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Combat Canceled: God of War & Action Game Design",
+      "url": "https://www.gamedeveloper.com/pc/combat-canceled-i-god-of-war-i-action-game-design",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Combat Design, Mechanics and Systems for Satisfying Game Combat",
+      "url": "https://gamedesignskills.com/game-design/combat-design/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - Dustloop Wiki",
+      "url": "https://www.dustloop.com/w/Glossary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

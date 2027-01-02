@@ -1,0 +1,37 @@
+{
+  "term": "Body roll",
+  "aka": ["roll"],
+  "meaning": "The car leans toward the outside when you go round a corner, like a boat tipping sideways.",
+  "definition": "Vehicle body’s sideways rotation on its suspension toward the outside of a corner.",
+  "phrases": [
+    "car tips sideways in every bend like a boat",
+    "make my game car lean in corners so it feels heavy",
+    "old American cars swaying through turns in chase scenes",
+    "passengers get sick because my van sways so much in the bends",
+    "citroen 2cv, looks as if it's about to fall over in every curve",
+    "in the curve everything hangs to the outside, even the coffee in the cup holder",
+    "car leans in corners, soft springs",
+    "my kid shouts that the car is lying down each time we take the roundabout"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vehicles — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Vehicles.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Body roll",
+      "url": "https://en.wikipedia.org/wiki/Body_roll",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "BODY ROLL Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/body-roll",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

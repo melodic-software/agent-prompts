@@ -1,0 +1,31 @@
+{
+  "term": "Ad hoc testing",
+  "aka": [],
+  "meaning": "Poking around the program however you like to find problems, with no script or written plan.",
+  "definition": "Informal testing without planned test cases or documentation, guided by the tester's intuition.",
+  "phrases": [
+    "just clicking around randomly to see what breaks",
+    "testing without any written steps",
+    "QA said play freely and report anything weird",
+    "no time for a plan, try stuff and find bugs",
+    "tester follows hunches instead of a checklist",
+    "informal bug hunt before the demo",
+    "is it ok to test with no scripts at all",
+    "quick unplanned check by whoever is free"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Software testing",
+      "url": "https://en.wikipedia.org/wiki/Software_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Computer Software Assurance: Production and Quality Systems",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/medical-devices/computer-software-assurance/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

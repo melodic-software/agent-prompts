@@ -1,0 +1,59 @@
+{
+  "term": "Input lag",
+  "aka": ["Input latency", "input delay"],
+  "meaning": "You press a button and the character reacts noticeably late, as if the controls were stuck in syrup, although the picture runs smoothly.",
+  "definition": "Delay between a player's input and its visible result on screen.",
+  "phrases": [
+    "character reacts too late after I press the button",
+    "make my TV respond faster when I play on a console",
+    "controls feel sluggish in Killzone 2 compared with other shooters",
+    "bought a new television, and now i miss every jump because everything comes late",
+    "on google stadia my guy jumped a moment after i had pressed",
+    "i push the button, blink once, and only then he moves",
+    "delay between press and reaction",
+    "the joystick is lazy, it thinks before it does what i say",
+    "input latency",
+    "input lag",
+    "latency"
+  ],
+  "examples": [
+    {
+      "work": "Street Fighter V",
+      "kind": "game",
+      "year": 2016,
+      "how": "Players measured and widely debated its delay between press and move."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fixing jitter, stutter and input lag — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/jitter_stutter.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Fusion 2 | Advanced KCC Render Behavior in Unity",
+      "url": "https://doc.photonengine.com/fusion/v2/addons/advanced-kcc/render-behavior",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improved Persistent Grid Mapping",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2020/houska-2020-IPGM/houska-2020-IPGM-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "glossary.infil.net",
+      "url": "https://glossary.infil.net/json/glossary.json",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Making your game speedrunner-friendly",
+      "url": "https://kb.speeddemosarchive.com/Making_your_game_speedrunner-friendly",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Funnel algorithm",
+  "aka": ["String pulling"],
+  "meaning": "A rough route through connected walkable areas is pulled tight like a thread, so that the walker goes straight and turns only at corners.",
+  "definition": "Shortest-path method through a corridor of polygons, narrowing a wedge across shared edges and turning at corners.",
+  "phrases": [
+    "my character walks through the middle of every area instead of straight",
+    "turn a chain of connected triangles into the shortest walking line",
+    "route should hug the corners like a tightened rope",
+    "i know which floor pieces to cross, but going from center to center looks drunk",
+    "blog post by the recast author with the words simple and stupid in the title",
+    "left and right edge close in like a wedge until they cross, there's the corner",
+    "triangle chain to straight route corners",
+    "electrician pulls a cable tight through several doorways and it only touches the frames"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using NavigationPaths — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationpaths.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Simple Stupid Funnel Algorithm (Mikko Mononen)",
+      "url": "https://digestingduck.blogspot.com/2010/03/simple-stupid-funnel-algorithm.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

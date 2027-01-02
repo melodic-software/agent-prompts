@@ -1,0 +1,37 @@
+{
+  "term": "Scroll speed",
+  "aka": ["note speed", "hi-speed"],
+  "meaning": "A setting for how fast the notes travel toward you, which spreads them out or packs them together without changing the song.",
+  "definition": "Rate at which notes travel across the playfield, usually player-adjustable, without changing the music or timing.",
+  "phrases": [
+    "notes are too crowded to read, can I make them fly faster",
+    "want notes to come down quicker without the song getting faster",
+    "arrows move too slowly and overlap in my dance game",
+    "hard songs are unreadable at the normal setting, how do good players spread things apart",
+    "clone hero setting that makes the gems rush at me quicker",
+    "i turned it up and the arrows flew, but the song sounded the same",
+    "arrows fall faster same music",
+    "can i crank up the conveyor belt without making the record spin faster"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "osu!mania ranking criteria",
+      "url": "https://osu.ppy.sh/wiki/en/Ranking_criteria/osu!mania",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Struggling to find a good rhythm game timing system? Look here!! - Discuss Scratch",
+      "url": "https://scratch.mit.edu/discuss/post/8007702",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Basic Music Theory | beatmania IIDX guide [iidx.org]",
+      "url": "https://iidx.org/theory/basic_music_theory",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

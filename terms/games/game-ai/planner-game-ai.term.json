@@ -1,0 +1,49 @@
+{
+  "term": "Planner (game AI)",
+  "aka": [],
+  "meaning": "Part of a character's brain that works out a chain of steps in advance to get what it wants.",
+  "definition": "AI component that searches for a sequence of actions leading from the current state to a goal.",
+  "phrases": [
+    "enemy that figures out several steps ahead",
+    "character should find its own way to achieve a task",
+    "the thing that chains actions together to reach an aim",
+    "AI that gets a weapon first, then attacks",
+    "instead of scripting every order, let characters work it out",
+    "guard realizes the door is locked and finds a key",
+    "component that builds a to-do list for a villager",
+    "smart opponents that improvise step sequences"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Decision-making AI in digital games",
+      "url": "https://www.diva-portal.org/smash/get/diva2%3A1673140/FULLTEXT01.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Behavior believability in virtual worlds: agents acting when they need to",
+      "url": "https://link.springer.com/content/pdf/10.1186/2193-1801-2-246.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Goal Oriented Action Planning for a Smarter AI",
+      "url": "https://code.tutsplus.com/goal-oriented-action-planning-for-a-smarter-ai--cms-20793t",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Planning with applications to quests and story",
+      "url": "https://www.pcgbook.com/chapter07.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hierarchical AI for Multiplayer Bots in Killzone 3",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter29_Hierarchical_AI_for_Multiplayer_Bots_in_Killzone_3.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

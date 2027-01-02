@@ -1,0 +1,43 @@
+{
+  "term": "Level set method",
+  "aka": ["level set"],
+  "meaning": "Keeping track of a changing boundary, like the edge of water, by storing at every grid spot how far it is from that edge.",
+  "definition": "Method that tracks a moving surface as the zero contour of a function stored on a grid.",
+  "phrases": [
+    "track the edge of water that splashes and merges",
+    "simulation boundary that can split apart and join together smoothly",
+    "how do fluid simulators know where the liquid ends",
+    "a grid of distances that moves with the flame front",
+    "melting shape whose outline changes topology in my simulation",
+    "blobs merge and separate without me fixing the mesh",
+    "store which grid cells are inside the liquid and how deep",
+    "contour lines like a map but they move over time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Simulating Ocean Water (Tessendorf)",
+      "url": "https://people.computing.clemson.edu/~jtessen/reports/papers_files/coursenotes2004.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Semantic segmentation",
+      "url": "https://en.wikipedia.org/wiki/Semantic_segmentation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3, Chapter 30: Real-Time Simulation and Rendering of 3D Fluids",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-v-physics-simulation/chapter-30-real-time-simulation-and-rendering-3d-fluids",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

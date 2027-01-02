@@ -1,0 +1,31 @@
+{
+  "term": "Context recall",
+  "aka": [],
+  "meaning": "How much of the information needed for a complete answer was actually among the passages that the search handed to the assistant.",
+  "definition": "Retrieval metric: share of reference-answer claims supported by the retrieved context.",
+  "phrases": [
+    "search misses some of the facts the answer needs",
+    "check whether my bot was given everything required to reply",
+    "assistant lists two of three refund conditions because one page was never found",
+    "the answer needs four facts and only three arrived, how do i put a number on that",
+    "like checking the ikea bag against the list, are all the screws there",
+    "i compare my perfect answer with what was found and count the gaps",
+    "was everything needed actually found",
+    "did the pupils get all the pages for the test or only half of them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ragas: Context Recall",
+      "url": "https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/context_recall/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Aman's AI Journal • Primers • Factuality in LLMs",
+      "url": "https://aman.ai/primers/ai/factuality-in-LLMs/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

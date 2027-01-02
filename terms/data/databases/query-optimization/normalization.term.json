@@ -1,0 +1,31 @@
+{
+  "term": "Normalization",
+  "aka": [],
+  "meaning": "Splitting tables so that every fact is stored in exactly one place. A customer's address then needs changing once, not on every order.",
+  "definition": "Structuring a relational schema according to normal forms to reduce redundancy and improve data integrity.",
+  "phrases": [
+    "the same address is stored in fifty rows and some are wrong",
+    "organize my tables so each fact is kept only once",
+    "my spreadsheet repeats customer details on every order line",
+    "customer moved, and i have to fix the street in two hundred places",
+    "microsoft access has an analyzer that breaks my repetitive table into linked ones",
+    "i took the customers out of the orders sheet and only left their number there",
+    "remove duplicate facts, split tables",
+    "one recipe card for the sauce, and every dish just says see sauce card"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Database normalization",
+      "url": "https://en.wikipedia.org/wiki/Database_normalization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Database Normalization? | IBM",
+      "url": "https://www.ibm.com/think/topics/database-normalization",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

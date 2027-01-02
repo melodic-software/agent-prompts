@@ -1,0 +1,31 @@
+{
+  "term": "Perceived performance",
+  "aka": [],
+  "meaning": "How quick something seems to the person using it, which can be improved even when the real waiting time stays the same.",
+  "definition": "How fast a product feels to users, as distinct from measured speed.",
+  "phrases": [
+    "make my app feel faster without actually speeding it up",
+    "loading seems to take forever even though numbers look fine",
+    "tricks so waiting does not feel long",
+    "users say it is slow but tests say it is quick",
+    "show something right away while the rest loads",
+    "the sense of speed rather than the stopwatch",
+    "why does an animation make the wait seem shorter",
+    "feels sluggish when I tap"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Key performance issues",
+      "url": "https://web.dev/learn/images/performance-issues?hl=en",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Doherty Threshold, Laws of UX",
+      "url": "https://lawsofux.com/doherty-threshold/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

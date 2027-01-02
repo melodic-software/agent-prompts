@@ -22,11 +22,21 @@ function readRecords(repoDir, { domainSlug, slug, content }) {
   );
 }
 
+function detailsOf(list, records) {
+  const details = Object.fromEntries(
+    records.map(({ term, definition, sources, credit }) => [term, { definition, sources, credit }]),
+  );
+  if (Object.keys(details).length < records.length) {
+    throw new Error(`The list ${list} has two files for one term.`);
+  }
+  return details;
+}
+
 /**
  * Reads terms/<domain>/<list>/<section>/<term>.term.json. A term that its list does not hold yet is directly in the folder of the list.
  * @param {string} repoDir
  * @param {readonly import("../src/domain/types.ts").VocabDoc[]} vocabularies
- * @returns {import("../src/domain/termLibrary.ts").TermLibrary}
+ * @returns {{library: import("../src/domain/termLibrary.ts").TermLibrary, details: ReadonlyMap<string, Readonly<Record<string, import("../src/domain/termLibrary.ts").TermDetails>>>}} What the search loads, and for each list what the preview loads.
  */
 export function buildTerms(repoDir, vocabularies) {
   const lists = vocabularies.map((doc) => ({ doc, found: readRecords(repoDir, doc) }));
@@ -39,11 +49,15 @@ export function buildTerms(repoDir, vocabularies) {
   if (lost.length > 0) {
     throw new Error(`${TERMS_DIR} has files without a list or a section: ${lost.join(", ")}`);
   }
-  return buildTermLibrary(
-    lists.map(({ doc, found }) => ({
-      slug: doc.slug,
-      title: doc.title,
+  const filled = lists
+    .filter(({ found }) => found.length > 0)
+    .map(({ doc: { slug, title }, found }) => ({
+      slug,
+      title,
       records: found.map(({ record }) => record),
-    })),
-  );
+    }));
+  return {
+    library: buildTermLibrary(filled),
+    details: new Map(filled.map(({ slug, records }) => [slug, detailsOf(slug, records)])),
+  };
 }

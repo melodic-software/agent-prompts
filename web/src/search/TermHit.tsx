@@ -6,6 +6,7 @@ import { useApp } from "../frame/AppContext.tsx";
 import { Icon } from "../look/Icon.tsx";
 import { domainLook } from "../look/look.ts";
 import { HitRow, type MarkProps } from "./HitRow.tsx";
+import { useTermDetails } from "./useTermFile.ts";
 
 export const keyOfTerm = ({ term, list, section }: Term): string =>
   ["term", list, section, term].join(" ");
@@ -34,6 +35,40 @@ export function TermHit({ term, ...mark }: MarkProps & { readonly term: Term }) 
   );
 }
 
+function TermEvidence({ term }: { readonly term: Term }) {
+  const details = useTermDetails(term);
+  if (details === "loading") return null;
+  if (details === "failed") {
+    return <p role="alert">The definition and the sources could not be loaded.</p>;
+  }
+  const { definition, sources, credit } = details;
+  return (
+    <>
+      <p>{definition}</p>
+      <h4>Confirmed by</h4>
+      <ul>
+        {sources.map(({ title, url }) => (
+          <li key={url}>
+            <a href={url} target="_blank" rel="noopener noreferrer">
+              {title}
+            </a>{" "}
+            <span className="muted">{new URL(url).hostname.replace(/^www\./, "")}</span>
+          </li>
+        ))}
+      </ul>
+      {credit ? (
+        <p className="muted small">
+          With ideas from{" "}
+          <a href="https://mechanicsatlas.app/" target="_blank" rel="noopener noreferrer">
+            Mechanics Atlas
+          </a>{" "}
+          by Mario Savovski (CC BY 4.0)
+        </p>
+      ) : null}
+    </>
+  );
+}
+
 export function TermPreview({ term }: { readonly term: Term }) {
   const { doc, look, title } = usePlace(term);
   const section = parseVocabSections(doc?.content ?? "").find(({ id }) => id === term.section);
@@ -48,28 +83,8 @@ export function TermPreview({ term }: { readonly term: Term }) {
       </header>
       <ScrollArea key={keyOfTerm(term)}>
         <p className="search-summary">{term.meaning}</p>
-        <p>{term.definition}</p>
         {term.aka.length > 0 ? <p>Also called: {term.aka.join(", ")}</p> : null}
-        <h4>Confirmed by</h4>
-        <ul>
-          {term.sources.map(({ title: page, url }) => (
-            <li key={url}>
-              <a href={url} target="_blank" rel="noopener noreferrer">
-                {page}
-              </a>{" "}
-              <span className="muted">{new URL(url).hostname.replace(/^www\./, "")}</span>
-            </li>
-          ))}
-        </ul>
-        {term.credit ? (
-          <p className="muted small">
-            With ideas from{" "}
-            <a href="https://mechanicsatlas.app/" target="_blank" rel="noopener noreferrer">
-              Mechanics Atlas
-            </a>{" "}
-            by Mario Savovski (CC BY 4.0)
-          </p>
-        ) : null}
+        <TermEvidence term={term} />
       </ScrollArea>
     </aside>
   );

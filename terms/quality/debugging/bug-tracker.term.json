@@ -1,0 +1,43 @@
+{
+  "term": "Bug tracker",
+  "aka": ["bug database", "bug tracking system"],
+  "meaning": "A shared list where problems are written down, given to someone and followed until fixed.",
+  "definition": "System that records bug reports and tracks each through assignment, fixing and verification.",
+  "phrases": [
+    "where should the team write down all the problems",
+    "tool to keep track of what is broken and who fixes it",
+    "tickets with status open, fixed, closed",
+    "we lose bug reports in chat messages",
+    "testers file problems and programmers pick them up",
+    "website with a list of known faults for our project",
+    "software like Jira used for defects",
+    "need a board to follow each reported glitch"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bug report",
+      "url": "https://en.wikipedia.org/wiki/Bug_report",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Postmortem Culture, The Site Reliability Workbook",
+      "url": "https://sre.google/workbook/postmortem-culture/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bug Triage: Definition, Examples, and Best Practices | Atlassian | Atlassian",
+      "url": "https://www.atlassian.com/agile/software-development/bug-triage",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Overengineering? » Code Simplicity",
+      "url": "https://www.codesimplicity.com/post/what-is-overengineering/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

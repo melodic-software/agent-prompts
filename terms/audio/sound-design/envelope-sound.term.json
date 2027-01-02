@@ -1,0 +1,49 @@
+{
+  "term": "Envelope (sound)",
+  "aka": ["envelope"],
+  "meaning": "How a sound’s loudness or tone rises, holds and dies away each time it starts, like a sharp pluck versus a slow swell.",
+  "definition": "Curve governing how a sound’s amplitude or other parameter changes over time.",
+  "phrases": [
+    "make the note fade in slowly instead of hitting",
+    "sound should be punchy then die quickly",
+    "control how loudness changes over one note",
+    "synth knobs for how a sound starts and ends",
+    "shape of a sound from start to silence",
+    "why does my beep click when it starts",
+    "pad that swells up gently",
+    "volume curve of each key press"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ADSR envelope",
+      "url": "https://en.wikipedia.org/wiki/ADSR_envelope",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sound Envelopes | Teach Me Audio",
+      "url": "https://www.teachmeaudio.com/recording/sound-reproduction/envelopes",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Basics of Sound Design (+ Essential Software) — Pro Audio Files",
+      "url": "https://theproaudiofiles.com/basics-of-sound-design/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NES Architecture",
+      "url": "https://www.copetti.org/writings/consoles/nes/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Electronic Music Production Glossary: The Killer List of Every Term You Need",
+      "url": "https://www.edmprod.com/electronic-music-production-glossary/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

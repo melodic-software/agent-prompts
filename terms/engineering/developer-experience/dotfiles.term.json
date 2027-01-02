@@ -1,0 +1,31 @@
+{
+  "term": "Dotfiles",
+  "aka": [],
+  "meaning": "The hidden settings files in your home folder that make your tools behave the way you like.",
+  "definition": "User configuration files whose names begin with a dot, often versioned and shared across machines.",
+  "phrases": [
+    "hidden files starting with a period in my home folder",
+    "bring my terminal settings to a new computer",
+    "people share their shell setup on GitHub",
+    "where are .bashrc and .gitconfig kept and synced?",
+    "Agent should put my configuration under version control",
+    "dot files",
+    "invisible settings that customize my editor and shell",
+    "recreate my personal setup quickly"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Permission modes",
+      "url": "https://code.claude.com/docs/en/permission-modes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

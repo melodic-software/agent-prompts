@@ -1,0 +1,49 @@
+{
+  "term": "Nearest neighbor search",
+  "aka": ["NN search"],
+  "meaning": "Finding the things most alike a given one by measuring how close they are as lists of numbers.",
+  "definition": "Search for the items closest to a query point under a distance measure.",
+  "phrases": [
+    "Find the items most similar to this one",
+    "Which stored points are closest to my point?",
+    "Recommend songs that sound like the one playing",
+    "Match a face against a gallery by closeness",
+    "closest vectors to a query",
+    "Find the five nearest shops to a location",
+    "Is it finding people who live next door in data?",
+    "Photo app groups look-alike pictures, what lookup is that?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Exact k-NN with scoring script, OpenSearch documentation",
+      "url": "https://docs.opensearch.org/latest/vector-search/vector-search-techniques/knn-score-script/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Manifold learning, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/manifold.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Product Quantization for Nearest Neighbor Search",
+      "url": "https://inria.hal.science/inria-00514462v2/document",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data-Driven Methods for Interactive Simulation of Complex Phenomena",
+      "url": "https://www.csd.cmu.edu/sites/default/files/phd-thesis/CMU-CS-14-136.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Approximate nearest neighbor search",
+      "url": "https://en.wikipedia.org/wiki/Approximate_nearest_neighbor_search",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

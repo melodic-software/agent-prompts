@@ -1,0 +1,49 @@
+{
+  "term": "Retriever",
+  "aka": [],
+  "meaning": "The part of an AI app that goes and fetches the relevant text before the answer gets written.",
+  "definition": "Retrieval component that takes a query and returns the most relevant documents or passages from a collection.",
+  "phrases": [
+    "the part that fetches passages for my chatbot",
+    "which piece finds the documents before generating",
+    "bot answers badly because the wrong text is pulled",
+    "swap the search component in my pipeline",
+    "object in the framework that returns matching chunks",
+    "the librarian half of a question answering system",
+    "test the fetching step separately from the writing",
+    "robot helper that brings pages to the writer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Retrieve and re-rank, Sentence Transformers documentation",
+      "url": "https://www.sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Advanced RAG: Query Decomposition and Reasoning (Haystack)",
+      "url": "https://haystack.deepset.ai/blog/query-decomposition",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Elasticsearch: Reciprocal rank fusion",
+      "url": "https://www.elastic.co/guide/en/elasticsearch/reference/current/rrf.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multi-Vector Retriever for RAG on tables, text, and images (LangChain)",
+      "url": "https://blog.langchain.dev/semi-structured-multi-modal-rag/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tracing, Arize Phoenix",
+      "url": "https://arize.com/docs/phoenix/tracing/llm-traces",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

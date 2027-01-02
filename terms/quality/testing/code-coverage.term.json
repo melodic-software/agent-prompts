@@ -1,0 +1,49 @@
+{
+  "term": "Code coverage",
+  "aka": ["test coverage", "coverage"],
+  "meaning": "A percentage showing how much of your program actually ran while it was being tested.",
+  "definition": "Measure of how much of a program's code its tests execute.",
+  "phrases": [
+    "how much of my code do the tests actually run",
+    "percentage tested report with red and green lines",
+    "find parts of the program nothing checks",
+    "build fails because tests are below eighty percent",
+    "tool that highlights untested lines",
+    "are my unit tests thorough enough",
+    "code covering number in the pipeline",
+    "which functions never execute during testing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unit testing best practices - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mutation Analysis - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/MutationAnalysis.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Branch coverage",
+      "url": "https://en.wikipedia.org/wiki/Branch_coverage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE - Stress Testing: Build Confidence in System",
+      "url": "https://sre.google/sre-book/testing-reliability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

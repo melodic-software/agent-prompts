@@ -1,0 +1,31 @@
+{
+  "term": "Effect handler",
+  "aka": ["Algebraic effect handler"],
+  "meaning": "Code deep inside asks for something, such as reading a file; an outer block decides what that request does, answers it, and lets the code carry on where it stopped.",
+  "definition": "Construct that intercepts effect operations, defines their meaning and may resume the continuation.",
+  "phrases": [
+    "like try catch, but the code can continue after the catch",
+    "swap real file access for a fake one without changing the function",
+    "OCaml 5 feature that pauses a function and resumes it with an answer",
+    "in tests i want the block around my code to answer its requests to read a file",
+    "unison's handle with block that decides what an ability really does",
+    "my catch part gets a k, i call k with 42 and the code above goes on",
+    "outer block answers requests and resumes",
+    "mum in the next room answers where is the glue, and the child goes on crafting"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Effect handlers, OCaml manual",
+      "url": "https://ocaml.org/manual/5.2/effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Koka language documentation",
+      "url": "https://koka-lang.github.io/koka/doc/book.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

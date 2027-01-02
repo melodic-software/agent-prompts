@@ -1,0 +1,31 @@
+{
+  "term": "Broken access control",
+  "aka": [],
+  "meaning": "People can see or change things they should not be allowed to, because the site fails to apply its own rules about who may do what.",
+  "definition": "Class of weaknesses where an application fails to enforce its authorization rules on users.",
+  "phrases": [
+    "users can open pages and data that are not meant for them",
+    "find all places where our site forgets to check permissions",
+    "changed the web address and saw a stranger's invoice",
+    "customers keep stumbling into parts of our site they have no business seeing",
+    "number one on that owasp top ten, where the site lets the wrong people in",
+    "i'm just a regular member but the site lets me edit and delete everybody's stuff",
+    "website not enforcing user rights",
+    "our web shop has locks on the doors but nobody ever checks the keys"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Access control",
+      "url": "https://en.wikipedia.org/wiki/Access_control",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Access control vulnerabilities and privilege escalation, PortSwigger",
+      "url": "https://portswigger.net/web-security/access-control",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

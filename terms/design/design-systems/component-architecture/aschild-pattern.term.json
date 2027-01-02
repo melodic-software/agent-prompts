@@ -1,0 +1,31 @@
+{
+  "term": "asChild pattern",
+  "aka": ["asChild", "asChild prop"],
+  "meaning": "I want my own link to take on a ready-made button's look and behavior directly, by switching on one setting, without an extra box wrapped around it.",
+  "definition": "Boolean prop that makes a component pass its props and behavior to its child element.",
+  "phrases": [
+    "my link sits inside a button and now two clickable things are nested",
+    "make a ready-made button use my own link tag instead of its own",
+    "Radix menu trigger adds an extra button around the button I already have",
+    "my library's button wraps my link in one more tag and the html is invalid",
+    "shadcn button with a next.js link inside, without ending up with two tags",
+    "i write one word on the button and my own link suddenly has its colors and clicks",
+    "react merge button props into link",
+    "like putting the costume on my own kid instead of hiring an actor who wears it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Composition – Radix Primitives",
+      "url": "https://www.radix-ui.com/primitives/docs/guides/composition",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Avatar, Chakra UI",
+      "url": "https://chakra-ui.com/docs/components/avatar",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

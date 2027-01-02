@@ -1,0 +1,31 @@
+{
+  "term": "Marching squares",
+  "aka": [],
+  "meaning": "Turning a grid of filled and empty points into smooth outlines by looking at four neighboring points at a time.",
+  "definition": "Algorithm that traces contour lines on a 2D grid by classifying each cell from its four corner values.",
+  "phrases": [
+    "draw a smooth outline around blobby cells on a grid",
+    "turn my cave map of on and off dots into walls",
+    "how are lines of equal height drawn from a height grid",
+    "diggable 2D terrain with slanted edges instead of blocky steps",
+    "find the border shape of an area stored as squares",
+    "the flat version of the cube algorithm for blobby surfaces",
+    "pick one of sixteen shapes from four corners",
+    "make metaball goo outlines in a flat game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Boundary tracing",
+      "url": "https://en.wikipedia.org/wiki/Boundary_tracing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dual Contouring Tutorial",
+      "url": "https://www.boristhebrave.com/2018/04/15/dual-contouring-tutorial/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

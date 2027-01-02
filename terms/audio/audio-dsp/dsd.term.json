@@ -16,21 +16,21 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of digital audio",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_digital_audio",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Mic Dictionary – need an audio definition? Find it here",
       "url": "https://www.dpamicrophones.com/dictionary/",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "FFmpeg Formats Documentation",
+      "title": "FFmpeg formats documentation",
       "url": "https://ffmpeg.org/ffmpeg-formats.html",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of digital audio",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_digital_audio",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

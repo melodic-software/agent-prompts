@@ -1,0 +1,49 @@
+{
+  "term": "Version control",
+  "aka": ["source control", "revision control", "VCS"],
+  "meaning": "A tool that remembers every change to your files, who made it, and lets you go back or combine work.",
+  "definition": "System that records changes to files over time, so versions can be compared, restored and merged.",
+  "phrases": [
+    "I broke my project and want yesterday's copy back",
+    "files named final, final2, really final, there must be better",
+    "two people edited the same file and one lost work",
+    "keep a history of every change to my code",
+    "what do programmers use to save checkpoints",
+    "see who changed this line and why",
+    "work with others without emailing zip files around",
+    "beginner: undo history for a whole project"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SLSA 0.1: Requirements",
+      "url": "https://slsa.dev/spec/v0.1/requirements",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Version Control Definition",
+      "url": "https://techterms.com/definition/version_control",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Software Engineering at Google: Large-Scale Changes",
+      "url": "https://abseil.io/resources/swe-book/html/ch22.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Meant by Version Control? - Jama Software",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/requirements-traceability/what-is-traceability-5/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Patterns for Managing Source Code Branches",
+      "url": "https://martinfowler.com/articles/branching-patterns.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

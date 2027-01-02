@@ -1,0 +1,49 @@
+{
+  "term": "ECDSA",
+  "aka": ["Elliptic Curve Digital Signature Algorithm"],
+  "meaning": "A common way to prove a message came from the holder of a secret key, using short keys.",
+  "definition": "Elliptic curve variant of the Digital Signature Algorithm.",
+  "phrases": [
+    "how bitcoin proves you own the coins",
+    "sign data with small keys instead of huge ones",
+    "the ES256 thing in my login tokens",
+    "curve based way to prove who sent a file",
+    "signature type used by many web certificates",
+    "reusing a random number leaked a console's signing secret",
+    "compact signatures anyone can check with my public half",
+    "which algorithm do hardware wallets sign with"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 8725: JSON Web Token Best Current Practices",
+      "url": "https://www.rfc-editor.org/rfc/rfc8725.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Update Framework Specification",
+      "url": "https://theupdateframework.github.io/specification/latest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "C2PA Technical Specification",
+      "url": "https://spec.c2pa.org/specifications/specifications/2.1/specs/C2PA_Specification.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Authentication Level 2, W3C",
+      "url": "https://www.w3.org/TR/webauthn-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DNSSEC",
+      "url": "https://en.wikipedia.org/wiki/DNSSEC",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

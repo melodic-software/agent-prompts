@@ -1,0 +1,37 @@
+{
+  "term": "Mathematical induction",
+  "aka": ["proof by induction", "induction"],
+  "meaning": "Proving something for every number or size by showing it for the first and showing that each step carries it to the next.",
+  "definition": "Proof method that establishes a base case, then shows that each case implies the next.",
+  "phrases": [
+    "Prove a formula works for every whole number",
+    "Domino style proof: first one falls, each knocks the next",
+    "How to show my recursive function is right for all sizes?",
+    "Base case and step, what method is that?",
+    "Proving a loop works no matter how many times it runs",
+    "I cannot test infinitely many cases, how to prove them?",
+    "the if true for n then n plus one thing",
+    "Argument that covers lists of any length"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fully Dynamic Approximation of LIS in Polylogarithmic Time",
+      "url": "https://arxiv.org/pdf/2011.09761",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Online machine learning",
+      "url": "https://en.wikipedia.org/wiki/Online_machine_learning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

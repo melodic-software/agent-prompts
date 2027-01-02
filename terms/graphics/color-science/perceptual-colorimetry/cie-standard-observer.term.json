@@ -1,0 +1,55 @@
+{
+  "term": "CIE standard observer",
+  "aka": ["Standard observer", "Standard colorimetric observer"],
+  "meaning": "An agreed average person with normal color vision, described in numbers, so that measuring devices everywhere judge colors with the same eye.",
+  "definition": "Color-matching functions representing average normal human color vision, on which colorimetry is calculated.",
+  "phrases": [
+    "whose eyes do color measuring devices use",
+    "I want two labs to get the same number for one color",
+    "imaginary average person in color measurement",
+    "everyone sees a bit differently, so who decides what number a color gets",
+    "paint store scanner, does it see like me or like some statistical human",
+    "a table of numbers that stands in for a human looking at the sample",
+    "official average human eye numbers",
+    "shoe sizes are based on an average foot, is there an average eye for colors"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RawPedia - Local Adjustments",
+      "url": "https://rawpedia.pixls.us/local_adjustments/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "17-23-049 | CIE",
+      "url": "https://cie.co.at/eilvterm/17-23-049",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Frequency of Metamerism in Natural Scenes - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2040061",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Colour classification (IEKO)",
+      "url": "https://www.isko.org/cyclo/colour.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CIE 1931 color space",
+      "url": "https://en.wikipedia.org/wiki/CIE_1931_color_space",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "< back to all Color Science Essentials",
+      "url": "https://www.datacolor.com/business-solutions/blog/what-is-metamerism/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

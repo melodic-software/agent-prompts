@@ -1,0 +1,31 @@
+{
+  "term": "Color cycling",
+  "aka": ["Palette cycling", "Palette rotation"],
+  "meaning": "Water, fire or lava in an old picture seems to flow although nothing is redrawn: only the colors move on from one spot to the next.",
+  "definition": "Palette animation that rotates color entries so that unchanged pixels appear to move.",
+  "phrases": [
+    "still picture where the waterfall moves only because its colors change",
+    "make lava flow without drawing any extra frames",
+    "how old paint programs made rain and water move in one picture",
+    "want a river to flow in my picture but have no room for more frames",
+    "mark ferrari's old landscapes in the browser where rain falls and nothing is animated",
+    "the fire flickers, but i looked closely and no square ever moves",
+    "moving water without animation rotating colors",
+    "like fairground lamps, the bulbs stay put, only the lit ones wander"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Color cycling",
+      "url": "https://en.wikipedia.org/wiki/Color_cycling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lou's Pseudo 3d Page",
+      "url": "https://www.extentofthejam.com/pseudo/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

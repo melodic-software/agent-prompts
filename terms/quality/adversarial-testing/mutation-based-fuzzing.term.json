@@ -1,0 +1,31 @@
+{
+  "term": "Mutation-based fuzzing",
+  "aka": ["mutational fuzzing"],
+  "meaning": "Taking good example inputs, damaging them a little in random ways, and feeding them to a program to see what breaks.",
+  "definition": "Fuzzing that creates new inputs by randomly altering inputs from a seed corpus.",
+  "phrases": [
+    "Flip random bytes in real files and see if my viewer crashes",
+    "I have sample inputs and want broken variations of them",
+    "How do I stress my importer using files I already have?",
+    "Test by corrupting good data slightly, over and over",
+    "Easiest way to hunt crashes without describing the file format",
+    "Tool that scrambles a valid image and opens it repeatedly",
+    "take a working file, mess it up, try again automatically",
+    "My decoder dies on damaged downloads; how to find such cases?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MoonLight: Effective Fuzzing with Near-Optimal Corpus Distillation",
+      "url": "https://arxiv.org/abs/1905.13055",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Program Analysis",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

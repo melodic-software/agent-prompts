@@ -11,7 +11,10 @@
     "gmail says not connected, trying again in so many seconds, and the seconds grow",
     "first it tries again quickly, then the pauses get longer and longer",
     "double waiting time between retries",
-    "kid hears no to ice cream and waits twice as long each time before asking again"
+    "kid hears no to ice cream and waits twice as long each time before asking again",
+    "retry with exponential backoff",
+    "backoff",
+    "exponential backoff"
   ],
   "examples": [],
   "sources": [

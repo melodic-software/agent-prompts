@@ -1,0 +1,49 @@
+{
+  "term": "Call stack",
+  "aka": ["execution stack"],
+  "meaning": "The running list of which functions called which, so the program knows where to return when each one finishes.",
+  "definition": "Stack holding one stack frame per active function call, the most recent on top.",
+  "phrases": [
+    "list of functions that led to where it crashed",
+    "debugger panel showing who called this function",
+    "maximum size exceeded error from endless recursion",
+    "how does a program remember where to go back",
+    "pile of nested function calls while running",
+    "see the chain of calls at a breakpoint",
+    "why does recursion blow up eventually",
+    "the ladder of function names in the debugger"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Static Analysis Results Interchange Format (SARIF) Version 2.1.0, OASIS",
+      "url": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stack frame",
+      "url": "https://en.wikipedia.org/wiki/Stack_frame",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "In depth: Microtasks and the JavaScript runtime environment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide/In_depth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

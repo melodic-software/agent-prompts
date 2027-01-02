@@ -1,0 +1,37 @@
+{
+  "term": "Scale height",
+  "aka": [],
+  "meaning": "How quickly the air or haze thins as you go up, given as one height.",
+  "definition": "Altitude gain over which atmospheric density falls by a factor of e.",
+  "phrases": [
+    "how fast air gets thinner with altitude in my sky shader",
+    "height parameter for exponential haze falloff",
+    "planet atmosphere constant of about 8 kilometers",
+    "fog should thin out going up, which number",
+    "dust stays low but air goes high, how to set",
+    "altitude where density drops to one over e",
+    "alien planet with a thicker or taller atmosphere",
+    "value in Rayleigh and Mie density exponent"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Interactive Visualization of Atmospheric Effects for Celestial Bodies",
+      "url": "https://arxiv.org/pdf/2010.03534",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Efficient and Dynamic Atmospheric Scattering",
+      "url": "https://publications.lib.chalmers.se/records/fulltext/203057/203057.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Atmosphere of Earth",
+      "url": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

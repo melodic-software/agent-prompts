@@ -1,0 +1,37 @@
+{
+  "term": "Required field",
+  "aka": ["mandatory field"],
+  "meaning": "A box you are not allowed to leave empty when sending a form.",
+  "definition": "Form field that must be completed before the form can be submitted.",
+  "phrases": [
+    "the form will not send until I fill this box",
+    "which boxes have a red star",
+    "force users to enter an email before continuing",
+    "stop people from leaving the name empty",
+    "mark the must-fill entries",
+    "what is the opposite of an optional box",
+    "error says this cannot be blank",
+    "compulsory question on a signup page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Help Center",
+      "url": "https://help.imdb.com/article/contribution/filmography-credits/showrunners-and-head-writers/GWM56FK8YQM2MV6R",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Text input, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/text-input/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Company of Heroes – Shaded Smoke | Simonschreibt.",
+      "url": "https://simonschreibt.de/gat/company-of-heroes-shaded-smoke/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

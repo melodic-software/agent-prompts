@@ -1,0 +1,43 @@
+{
+  "term": "SDK",
+  "aka": ["Software development kit"],
+  "meaning": "A ready-made box of code and tools a company gives programmers so they can use its service or device.",
+  "definition": "Package of libraries, tools and documentation for building software on a particular platform or service.",
+  "phrases": [
+    "the download a company gives so apps can use their service",
+    "I want others to build on my API easily",
+    "what do I install to make apps for this device",
+    "kit of tools and code from a platform maker",
+    "use a payment service from my code without raw requests",
+    "Android says I need to install something to build",
+    "package for programmers to add our product to theirs",
+    "developer toolbox thing, how is it different from api"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is a Software Development Kit (SDK)? Meaning, Uses and How It Works",
+      "url": "https://unity.com/glossary/sdk",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Media Application Developer Guidelines",
+      "url": "https://www.w3.org/2018/12/webmediaguidelines.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "In-app SDK for in-app purchases - Adapty Glossary",
+      "url": "https://adapty.io/glossary/in-app-purchases-sdk/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SDK: Software Development Kit",
+      "url": "https://bloggeek.me/webrtcglossary/sdk/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

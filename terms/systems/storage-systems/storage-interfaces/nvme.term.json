@@ -1,0 +1,43 @@
+{
+  "term": "NVMe",
+  "aka": ["NVM Express", "Non-Volatile Memory Express"],
+  "meaning": "The common language between a computer and a fast solid-state drive on its main expansion lanes, built for many requests at once instead of for spinning disks.",
+  "definition": "Host controller interface and command set for SSDs, typically over PCI Express, with many parallel queues.",
+  "phrases": [
+    "my new drive is a small stick and far faster than my old SSD",
+    "want the fastest kind of drive connection for my PC",
+    "game console manual asks for a certain type of expansion drive",
+    "SATA is holding my solid drive back, what should I buy instead",
+    "what kind of SSD goes into the slot of a PS5",
+    "flat little stick screwed onto the mainboard copies several gigabytes per second",
+    "fast PCIe solid drive standard",
+    "my grandson says I need the M2 thing with the four letters for a quick computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SPDK: NVMe Driver",
+      "url": "https://spdk.io/doc/nvme.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NVMe",
+      "url": "https://en.wikipedia.org/wiki/NVMe",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NVMe Zoned Namespaces (ZNS) Devices",
+      "url": "https://zonedstorage.io/docs/introduction/zns",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Network Attached Storage (NAS)? | IBM",
+      "url": "https://www.ibm.com/think/topics/network-attached-storage",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -11,18 +11,21 @@
     "blender page with experimental versions dated yesterday",
     "the version number has today's date in it and was made at 3 am",
     "automatic version every day at 2am",
-    "the baker works while we sleep so rolls are fresh at seven, software has that too"
+    "the baker works while we sleep so rolls are fresh at seven, software has that too",
+    "daily build",
+    "nightly",
+    "nightly build"
   ],
   "examples": [],
   "sources": [
     {
-      "title": "learn.microsoft.com",
+      "title": "Recommendations for using continuous integration - Microsoft Azure Well-Architected Framework | Microsoft Learn",
       "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/release-engineering-continuous-integration",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "opentoonz.readthedocs.io",
+      "title": "Installing OpenToonz — OpenToonz 1.7.1 documentation",
       "url": "https://opentoonz.readthedocs.io/en/latest/installing_opentoonz.html",
       "kind": "official",
       "checked": "2027-01-01"

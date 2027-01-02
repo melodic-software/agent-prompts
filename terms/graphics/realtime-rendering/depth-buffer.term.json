@@ -16,45 +16,39 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer graphics",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Unity Toon Water Shader Tutorial",
-      "url": "https://roystan.net/articles/toon-water/",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Chapter 28. Practical Post-Process Depth of Field | NVIDIA Developer",
-      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-iv-image-effects/chapter-28-practical-post-process-depth-field",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Defocus Node - Blender 5.3 Manual",
+      "title": "Defocus Node, Blender Manual",
       "url": "https://docs.blender.org/manual/en/latest/compositing/types/filter/blur/defocus.html",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Depth map - VR & AR Wiki - Virtual Reality & Augmented Reality Wiki",
-      "url": "https://vrarwiki.com/wiki/Depth_map",
-      "kind": "community",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Assassin’s Creed: Black Flag – Waterplane | Simonschreibt.",
-      "url": "https://simonschreibt.de/gat/black-flag-waterplane/",
-      "kind": "trade",
       "checked": "2027-01-01"
     },
     {
       "title": "Mathematical Topics",
       "url": "https://gamemath.com/book/graphics.html",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Toon Water Shader",
+      "url": "https://roystan.net/articles/toon-water/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3, chapter 28: Practical Post-Process Depth of Field",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-iv-image-effects/chapter-28-practical-post-process-depth-field",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Assassin’s Creed: Black Flag – Waterplane | Simonschreibt.",
+      "url": "https://simonschreibt.de/gat/black-flag-waterplane/",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

@@ -1,0 +1,43 @@
+{
+  "term": "Fullscreen mode",
+  "aka": ["fullscreen"],
+  "meaning": "The program takes up the whole screen, hiding the window borders, taskbar and everything else.",
+  "definition": "Display mode in which one application fills the entire screen, without window frame or desktop.",
+  "phrases": [
+    "make my game fill the whole monitor",
+    "remove the title bar and taskbar while the video plays",
+    "button with arrows pointing to the corners",
+    "pressing F11 hides everything else, what is that",
+    "option to switch between a window and the entire screen",
+    "my app only shows in a small box, want it bigger",
+    "video should cover the display with nothing around it",
+    "setting that toggles windowed or whole display"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Screens and Screen Language — Ren'Py Documentation",
+      "url": "https://www.renpy.org/doc/html/screens.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Desktops and panes",
+      "url": "https://www.sidefx.com/docs/houdini/basics/panes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Application Manifest",
+      "url": "https://www.w3.org/TR/appmanifest/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why WinQuake exists and how it works",
+      "url": "https://fabiensanglard.net/winquake/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -11,12 +11,15 @@
     "nuke's little dropdown above the viewer, changes only what i see, not the pixels",
     "render looks harsh, i pick another entry and it softens, lamps untouched",
     "final conversion, render to monitor",
-    "like developing a negative into a print, the last stage for computer scenes"
+    "like developing a negative into a print, the last stage for computer scenes",
+    "display transform",
+    "ODT",
+    "output transform"
   ],
   "examples": [],
   "sources": [
     {
-      "title": "docs.blender.org",
+      "title": "Color Management - Blender 4.5 LTS Manual",
       "url": "https://docs.blender.org/manual/en/4.5/render/color_management.html",
       "kind": "official",
       "checked": "2027-01-01"

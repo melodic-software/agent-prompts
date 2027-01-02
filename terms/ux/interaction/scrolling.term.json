@@ -1,0 +1,43 @@
+{
+  "term": "Scrolling",
+  "aka": ["scroll"],
+  "meaning": "Moving a page or list up, down or sideways to see the part that does not fit on the screen.",
+  "definition": "Moving content through a viewport to reveal parts that do not fit.",
+  "phrases": [
+    "moving down a page with the mouse wheel",
+    "swipe up to see more stuff",
+    "content is bigger than the window, how do you move it",
+    "the list should move when I drag my finger",
+    "page jumps while I go down it",
+    "sideways movement through a row of cards",
+    "the bar at the side that moves the page",
+    "rolling the screen to read the rest"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.2",
+      "url": "https://www.w3.org/TR/wai-aria-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developers.meta.com",
+      "url": "https://developers.meta.com/vr/design/interactions-input-mappings/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Balancing information density in web development - LogRocket Blog",
+      "url": "https://blog.logrocket.com/?p=52307",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Fold Manifesto (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/page-fold-manifesto/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

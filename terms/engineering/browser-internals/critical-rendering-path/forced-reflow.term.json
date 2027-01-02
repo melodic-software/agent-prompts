@@ -1,0 +1,37 @@
+{
+  "term": "Forced reflow",
+  "aka": ["Forced synchronous layout", "Forced layout"],
+  "meaning": "A script changes a web page and right away asks how big something is, so the browser must drop everything and work out all positions on the spot.",
+  "definition": "Synchronous mid-script reflow, triggered by reading geometry while style or layout changes are pending.",
+  "phrases": [
+    "reading an element's height makes my script slow",
+    "browser warns that my script made it recalculate positions too early",
+    "animation stutters when I measure elements right after changing them",
+    "set a width, ask offsetwidth in the next line, costs 40 milliseconds",
+    "chrome's performance panel puts a red corner on a purple block and blames my line",
+    "i only read a number and the whole page gets worked out again",
+    "reading size right after style change",
+    "my script asks how long the table is mid-sawing and everybody has to stop"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Avoid large, complex layouts and layout thrashing",
+      "url": "https://web.dev/articles/avoid-large-complex-layouts-and-layout-thrashing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Long Animation Frames API",
+      "url": "https://w3c.github.io/long-animation-frames/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Long animation frame timing - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Performance_API/Long_animation_frame_timing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

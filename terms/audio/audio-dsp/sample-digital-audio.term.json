@@ -1,0 +1,43 @@
+{
+  "term": "Sample (digital audio)",
+  "aka": [],
+  "meaning": "One number recording how high the sound wave is at one instant; thousands of them every second make up digital sound.",
+  "definition": "Single numeric value of a signal at one instant; successive values form digital audio.",
+  "phrases": [
+    "what are the numbers inside a sound file",
+    "one single point of a recorded wave",
+    "zoomed in very far and the waveform is dots",
+    "44100 per second of what exactly",
+    "what does my code output to make a tone",
+    "smallest piece of digital sound",
+    "delay my sound by exactly one tiny step",
+    "the value between minus one and one in audio code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mic Dictionary – need an audio definition? Find it here",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Digital Audio Chapter Five: Quantitization",
+      "url": "https://cmtext.com/digital_audio/chapter5_quantize.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Virtual Reality",
+      "url": "https://lavalle.pl/vr/vrbooka4.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Pulse-code modulation",
+      "url": "https://en.wikipedia.org/wiki/Pulse-code_modulation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

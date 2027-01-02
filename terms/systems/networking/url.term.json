@@ -16,13 +16,7 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "\"Deep Linking\" in the World Wide Web",
+      "title": "Deep Linking in the World Wide Web, W3C Technical Architecture Group",
       "url": "https://www.w3.org/2001/tag/doc/deeplinking.html",
       "kind": "official",
       "checked": "2027-01-01"
@@ -31,6 +25,12 @@
       "title": "AWS Glossary - AWS Glossary",
       "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

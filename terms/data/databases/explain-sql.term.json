@@ -1,0 +1,31 @@
+{
+  "term": "EXPLAIN (SQL)",
+  "aka": ["EXPLAIN statement"],
+  "meaning": "A word you put before a database query to see how the database intends to run it instead of only the results.",
+  "definition": "SQL statement that shows the query plan the query optimizer chooses for a query.",
+  "phrases": [
+    "See how the database will run my query",
+    "Why is this query slow, which index does it use?",
+    "Command to show the steps behind a SELECT",
+    "Check whether the database is scanning the whole table",
+    "show query strategy before running it",
+    "Colleague asked for the plan output of my slow statement",
+    "Is it asking the database to describe itself in words?",
+    "Compare estimated and actual row counts for a query"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "pt-online-schema-change, Percona Toolkit",
+      "url": "https://docs.percona.com/percona-toolkit/pt-online-schema-change.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Active Record Query Interface, Rails Guides",
+      "url": "https://guides.rubyonrails.org/active_record_querying.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

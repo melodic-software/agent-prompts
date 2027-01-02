@@ -1,0 +1,37 @@
+{
+  "term": "Locale",
+  "aka": [],
+  "meaning": "The combination of language and region that decides how a program shows dates, numbers, money and words for you.",
+  "definition": "Set of language and regional preferences determining how software presents text and data.",
+  "phrases": [
+    "app shows US dates to British users",
+    "setting that says French but for Canada",
+    "how does a program know which country rules to use",
+    "decimal comma appears for some people only",
+    "language plus region preference",
+    "switch formats depending on where the user is from",
+    "what is en-GB actually describing",
+    "bundle of cultural settings on my computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Language Tags and Locale Identifiers for the World Wide Web",
+      "url": "https://www.w3.org/TR/ltli/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Verse Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/fortnite/verse-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Locale detection strategies: URL, Cookie, or Header? | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/locale-detection-strategies/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

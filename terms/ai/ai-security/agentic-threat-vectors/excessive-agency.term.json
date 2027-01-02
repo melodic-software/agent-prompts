@@ -1,0 +1,31 @@
+{
+  "term": "Excessive agency",
+  "aka": [],
+  "meaning": "An AI assistant was given more tools, access rights or freedom to act alone than its job needs, so that one mistake or trick causes real damage.",
+  "definition": "Vulnerability from granting an LLM-based system more functionality, permissions or autonomy than its task requires.",
+  "phrases": [
+    "assistant only needed to read mail but could also delete it",
+    "decide how much an AI helper may do without asking me",
+    "shopping bot placed a large order that nobody had approved",
+    "we gave the bot the admin password because it was easier, now i can't sleep",
+    "nedry in jurassic park could switch off the fences alone, our bot is that powerful",
+    "i only wanted summaries and it had buttons for paying and deleting too",
+    "ai with too many permissions",
+    "nobody gives the summer intern all the keys, so why the robot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LLM06:2025 Excessive Agency",
+      "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exploring PLeak: An Algorithmic Method for System Prompt Leakage | Trend Micro (TR)",
+      "url": "https://www.trendmicro.com/tr_tr/research/25/e/exploring-pleak.html",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

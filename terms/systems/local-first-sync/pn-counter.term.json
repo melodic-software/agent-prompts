@@ -1,0 +1,37 @@
+{
+  "term": "PN-Counter",
+  "aka": ["positive-negative counter"],
+  "meaning": "A shared number that many devices can raise and lower while offline, by keeping additions and subtractions in separate tallies.",
+  "definition": "Counter CRDT pairing one G-Counter for increments with another for decrements.",
+  "phrases": [
+    "synced counter that can go down as well as up",
+    "offline devices add and subtract stock and must agree",
+    "like and unlike counts merged across servers",
+    "conflict-free number with plus and minus",
+    "two tallies subtracted to get the value",
+    "inventory quantity gets wrong after devices reconnect",
+    "how to decrement in a grow only count",
+    "plus minus counter for replicas"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Delta State Replicated Data Types",
+      "url": "https://arxiv.org/pdf/1603.01529",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conflict-free replicated data type",
+      "url": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "oxigdal-sync 0.1.4 - Docs.rs",
+      "url": "https://docs.rs/crate/oxigdal-sync/0.1.4/source/src/crdt/pn_counter.rs",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

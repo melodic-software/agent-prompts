@@ -16,19 +16,13 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Overview | Odin Programming Language",
+      "title": "Odin overview",
       "url": "https://odin-lang.org/docs/overview/",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Auto-Vectorization in LLVM - LLVM",
+      "title": "Auto-Vectorization in LLVM",
       "url": "https://llvm.org/docs/Vectorizers.html",
       "kind": "official",
       "checked": "2027-01-01"
@@ -40,7 +34,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Dafny Documentation",
+      "title": "Dafny Reference Manual",
       "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
       "kind": "official",
       "checked": "2027-01-01"
@@ -49,6 +43,12 @@
       "title": "C++ Core Guidelines",
       "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

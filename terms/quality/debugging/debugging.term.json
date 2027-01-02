@@ -16,14 +16,32 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "ISTQB Glossary",
-      "url": "https://istqb-glossary.page/",
+      "title": "rr: lightweight recording and deterministic debugging",
+      "url": "https://rr-project.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Out-Of-Place debugging: a debugging architecture to reduce debugging interference",
+      "url": "https://arxiv.org/pdf/1811.02034",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Reducing Failure-Inducing Inputs - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/Reducer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
       "kind": "reference",
       "checked": "2027-01-01"
     }

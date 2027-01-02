@@ -1,0 +1,31 @@
+{
+  "term": "Adaptive layout",
+  "aka": ["adaptive design"],
+  "meaning": "The page or app swaps to a differently arranged version for phone, tablet or desktop, jumping at certain sizes instead of stretching smoothly.",
+  "definition": "Layout that switches between distinct arrangements chosen for particular screen sizes, devices or postures.",
+  "phrases": [
+    "different screen arrangements for phone tablet and computer",
+    "app rearranges itself when I unfold my phone",
+    "layout jumps to a new design at certain widths",
+    "make the tablet version use the extra space differently",
+    "one app but separate arrangements per device size",
+    "sidebar appears only on big screens, how is that planned",
+    "should my site stretch or swap between fixed designs",
+    "screens that change structure, not just get bigger"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is Adaptive Design? | IxDF",
+      "url": "https://ixdf.org/literature/topics/adaptive-design",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Space, grids, and layouts (Figma Design Systems)",
+      "url": "https://www.designsystems.com/space-grids-and-layouts/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

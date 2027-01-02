@@ -1,0 +1,37 @@
+{
+  "term": "MSDF",
+  "aka": ["Multi-channel signed distance field"],
+  "meaning": "Letters stored in a small image stay sharp when enlarged, even at their corners, because red, green and blue each hold different edge distances.",
+  "definition": "Signed distance field stored in three color channels, keeping sharp corners on glyphs and shapes under magnification.",
+  "phrases": [
+    "my enlarged game text is smooth but its corners look rounded",
+    "small colorful letter image that gives sharp text at every size",
+    "font image with strange red, green and blue letters in a game engine",
+    "letters like E and M get mushy corners in my engine, how do i keep them pointy",
+    "godot font import checkbox that makes text crisp at every size",
+    "i opened the font picture and the letters are rainbow colored, is it broken",
+    "rgb font texture pointy corners",
+    "typesetter asking why a video game stores its alphabet in three overlapping colors"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using Fonts — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_fonts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Guide to SDF+MSDF Fonts",
+      "url": "https://www.redblobgames.com/articles/sdf-fonts/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "msdfgen",
+      "url": "https://github.com/Chlumsky/msdfgen",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Media player",
+  "aka": ["video player"],
+  "meaning": "The box on a page or app that shows the video, with play, pause, volume and a progress bar.",
+  "definition": "Software that fetches, buffers, decodes and renders audio and video, with playback controls.",
+  "phrases": [
+    "What is the box with play and pause on a website?",
+    "I want to embed videos with my own controls",
+    "Thing that loads the stream and shows it to viewers",
+    "Video area freezes but the rest of the page works",
+    "play button progress bar video component",
+    "Is it the browser or something inside the page that plays?",
+    "Need subtitles and quality menu where people watch",
+    "Agent should build a screen for watching our courses"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Web Media Application Developer Guidelines",
+      "url": "https://www.w3.org/2018/12/webmediaguidelines.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "First Steps — Ableton Reference Manual Version 12 | Ableton",
+      "url": "https://www.ableton.com/en/live-manual/12/first-steps/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Video Embed element",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/video",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Overcranking",
+      "url": "https://en.wikipedia.org/wiki/Overcranking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

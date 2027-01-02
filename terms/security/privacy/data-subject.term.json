@@ -1,0 +1,43 @@
+{
+  "term": "Data subject",
+  "aka": ["data principal"],
+  "meaning": "The person the information is about.",
+  "definition": "Identified or identifiable natural person to whom personal data relates.",
+  "phrases": [
+    "what does GDPR call the user whose data we hold",
+    "the individual the records describe",
+    "whose rights are we protecting under privacy law",
+    "legal word for the person in the database",
+    "who can ask for a copy of their information",
+    "difference between controller, processor and the person",
+    "someone identifiable from our data",
+    "the human behind the personal info"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "De-Identification of Personal Information",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Identity, Profiles and Pseudonyms in the Digital Environment",
+      "url": "https://ora.ox.ac.uk/objects/uuid:16f039b8-f49e-49fb-acb2-0e2e45ac62c3/files/rj96021734",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Sensitive personal data",
+      "url": "https://en.wikipedia.org/wiki/Sensitive_personal_data",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GDPR Article 9: Processing of special categories of personal data",
+      "url": "https://gdpr-info.eu/art-9-gdpr/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

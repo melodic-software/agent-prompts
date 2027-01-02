@@ -1,0 +1,49 @@
+{
+  "term": "Story point",
+  "aka": [],
+  "meaning": "A made-up number teams give tasks to say how big they are compared with each other, not hours.",
+  "definition": "Relative unit estimating a backlog item's effort, complexity and uncertainty.",
+  "phrases": [
+    "what do the numbers 3 5 8 on tickets mean",
+    "estimating in numbers that are not hours",
+    "Fibonacci sizes for tasks",
+    "how big is this task compared to that one",
+    "agile unit for effort",
+    "team scores each ticket before the sprint",
+    "boss converting our task numbers into days, is that right",
+    "points on a Jira card"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "create your backlog",
+      "url": "https://learn.microsoft.com/da-dk/azure/devops/boards/backlogs/create-your-backlog?view=azure-devops",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User story",
+      "url": "https://en.wikipedia.org/wiki/User_story",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Definition of ready",
+      "url": "https://agilealliance.org/glossary/definition-of-ready/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Epic | Glossary | ProductPlan",
+      "url": "https://www.productplan.com/glossary/epic/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Identifying and Measuring Requirements Quality - Jama Software",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/writing-requirements/identifying-and-measuring-the-quality-of-requirements/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

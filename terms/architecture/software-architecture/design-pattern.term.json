@@ -1,0 +1,37 @@
+{
+  "term": "Design pattern",
+  "aka": [],
+  "meaning": "A well-known, named way of arranging code to solve a problem that keeps coming up.",
+  "definition": "Named, reusable solution to a recurring software design problem, described with its context and trade-offs.",
+  "phrases": [
+    "standard recipes for common coding problems",
+    "what is singleton or observer an example of",
+    "the Gang of Four book solutions",
+    "proven way to structure classes for a recurring issue",
+    "name for a reusable coding trick everyone knows",
+    "agent should use an established approach not invent",
+    "templates for solving typical design problems",
+    "code blueprint thing programmers quote"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Procedural Content Generation via Knowledge Transformation (PCG-KT)",
+      "url": "https://arxiv.org/pdf/2305.00644",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Level Design Patterns in 2D Games",
+      "url": "https://par.nsf.gov/servlets/purl/10132604",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mediator pattern",
+      "url": "https://en.wikipedia.org/wiki/Mediator_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

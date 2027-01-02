@@ -1,0 +1,43 @@
+{
+  "term": "Post-training",
+  "aka": [],
+  "meaning": "Everything done to a raw AI after its bulk reading to make it helpful, safe and good at tasks.",
+  "definition": "Training stages after pretraining that shape a model’s behavior and capabilities.",
+  "phrases": [
+    "what happens after the big reading phase",
+    "steps that turn raw AI into a useful assistant",
+    "where does a chatbot get its personality",
+    "later training rounds at AI labs",
+    "polishing a model after the main training",
+    "umbrella word for instruction and feedback training",
+    "reward training stage of language models",
+    "finishing school for a new model"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Post-training methods for language models | Red Hat Developer",
+      "url": "https://developers.redhat.com/index%2ephp/articles/2025/11/04/post-training-methods-language-models",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Playing Dialogue-Based Games with Large Language Models",
+      "url": "https://ai4lt.iar.kit.edu/334.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beyond Safe Data: Pretraining-Stage Alignment with Regular Safety Reflection",
+      "url": "https://arxiv.org/pdf/2606.19168",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Post-training of LLMs - DeepLearning.AI",
+      "url": "https://www.deeplearning.ai/courses/post-training-of-llms/lesson/ynmgf/introduction-to-post-training",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

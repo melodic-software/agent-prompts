@@ -1,0 +1,31 @@
+{
+  "term": "RFC process",
+  "aka": [],
+  "meaning": "Before a big change is made, someone writes it up as a proposal, and everyone affected can comment until it is accepted or rejected.",
+  "definition": "Governance process: a written proposal is circulated for comment, then accepted or rejected.",
+  "phrases": [
+    "how do open source projects decide on big changes",
+    "let other teams comment on my design before I build it",
+    "a programming language project wants a written proposal before new features",
+    "someone rewrote the login over the weekend and three teams only found out on monday",
+    "rust and its public proposals that people argue about before anything gets built",
+    "i write up my idea, send it round, and there are two weeks for remarks",
+    "written proposal, comments, then verdict",
+    "like the town posting building plans so neighbours can object, but for programmers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Rust RFC Book",
+      "url": "https://rust-lang.github.io/rfcs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Borrow checker",
+      "url": "https://en.wikipedia.org/wiki/Borrow_checker",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

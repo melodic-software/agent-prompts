@@ -1,0 +1,31 @@
+{
+  "term": "JavaScript Atomics",
+  "aka": ["Atomics", "Atomics object"],
+  "meaning": "The web scripting language's own tools that let several background scripts change the same piece of memory without overwriting each other, and wait for or wake one another.",
+  "definition": "Built-in JavaScript object providing atomic operations, waiting and notification on shared memory.",
+  "phrases": [
+    "two background scripts count together but the total is wrong",
+    "make one background script sleep until another one wakes it",
+    "safely change a number that several javascript threads share",
+    "four helpers add to one counter and i get 3,812 instead of 4,000",
+    "java has safe counters for threads, what does javascript have",
+    "i read the number, add one, write back, another script did the same meanwhile",
+    "safe shared counter between workers",
+    "two cashiers write in one book and wipe out each other's lines, my scripts do that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ECMAScript Language Specification: Structured Data",
+      "url": "https://tc39.es/ecma262/multipage/structured-data.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Atomics (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Atomics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

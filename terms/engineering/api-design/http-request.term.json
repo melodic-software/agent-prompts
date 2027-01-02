@@ -1,0 +1,49 @@
+{
+  "term": "HTTP request",
+  "aka": [],
+  "meaning": "The message your browser or app sends to a server to ask for something or to hand it data.",
+  "definition": "Message a client sends to a server, with a method, target, headers and optional body.",
+  "phrases": [
+    "what the browser sends when I click a link",
+    "message my app sends to the server asking for data",
+    "dev tools network tab, each line going out",
+    "how does a program ask a website for something",
+    "the GET or POST thing with headers and body",
+    "see exactly what my code sends to the API",
+    "server logs each incoming ask, what is one called",
+    "client side half of a web exchange"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9110: HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Controlled experiments on the web: survey and practical guide",
+      "url": "https://ai.stanford.edu/~ronnyk/2009controlledExperimentsOnTheWebSurvey.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebSocket",
+      "url": "https://en.wikipedia.org/wiki/WebSocket",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross-Site Request Forgery Prevention Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

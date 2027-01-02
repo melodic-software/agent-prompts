@@ -1,0 +1,31 @@
+{
+  "term": "Name, role, value",
+  "aka": ["NRV"],
+  "meaning": "Every home-made control must tell screen reading software what it is called, what kind of thing it is, and its current setting.",
+  "definition": "WCAG success criterion requiring user interface components to expose name, role, states and values to assistive technologies.",
+  "phrases": [
+    "my custom switch is read out as just \"clickable\" by the screen reader",
+    "the audit says my fake checkbox does not say if it is ticked",
+    "how do I make homemade controls understandable to blind users",
+    "blind tester cannot tell my div is supposed to be a button",
+    "the accessibility report cites 4.1.2, what does that ask",
+    "screen reader says nothing when my custom slider moves",
+    "I styled a span as a tab and speech software ignores it",
+    "the three things a widget has to announce to blind people"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Status Messages",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Radios",
+      "url": "https://design-system.service.gov.uk/components/radios/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

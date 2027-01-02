@@ -1,0 +1,49 @@
+{
+  "term": "HTTP header",
+  "aka": ["HTTP header field"],
+  "meaning": "Extra labeled lines that travel along with a web request or reply, such as who is asking and what format is sent.",
+  "definition": "Named field sent with an HTTP request or response that carries information about the message.",
+  "phrases": [
+    "hidden extra info sent along with a web request",
+    "where do I put the API key, not in the URL",
+    "lines like Content-Type above the body, what are they",
+    "browser dev tools shows names and values for each request",
+    "add information to a call without changing the data",
+    "server needs to know what language the visitor prefers",
+    "the top part of a web message with settings",
+    "how does the server know what format I sent"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9218: Extensible Prioritization Scheme for HTTP",
+      "url": "https://www.rfc-editor.org/rfc/rfc9218.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Trace Context | W3C",
+      "url": "https://www.w3.org/TR/trace-context/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Configure the Tempo data source | Grafana",
+      "url": "https://grafana.com/docs/grafana/latest/datasources/tempo/configure-tempo-data-source/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Apache module mod_proxy",
+      "url": "https://httpd.apache.org/docs/2.4/mod/mod_proxy.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High Performance Browser Networking: HTTP/2",
+      "url": "https://hpbn.co/http2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

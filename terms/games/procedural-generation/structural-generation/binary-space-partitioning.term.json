@@ -1,0 +1,62 @@
+{
+  "term": "Binary space partitioning",
+  "aka": ["BSP"],
+  "meaning": "Cut a rectangular map in two, then cut each half again and again, until the pieces are small enough to put one dungeon room in each.",
+  "definition": "Recursive subdivision of space by hyperplanes into a tree, used in level generation to partition maps into rooms.",
+  "phrases": [
+    "split a map into smaller and smaller rectangles to place rooms",
+    "my random rooms overlap, I want each to have its own area",
+    "how do old roguelike style dungeons get neat rooms joined by corridors",
+    "i need dungeon rooms that never overlap without comparing each one to all the others",
+    "doom cut its maps in halves over and over to draw the walls fast",
+    "i fold the paper in half again and again and draw a room in each piece",
+    "recursive split rectangle dungeon rooms",
+    "like a chocolate bar for the family, always break a piece in two"
+  ],
+  "examples": [
+    {
+      "work": "Doom",
+      "kind": "game",
+      "year": 1993,
+      "how": "Divides each level into a tree of pieces to draw walls in order."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Constructive generation methods for dungeons and levels",
+      "url": "https://repository.tudelft.nl/file/File_e084f3c7-cedf-4fe5-93b7-8e1b20232fab",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Constructive Generation Methods for Dungeons",
+      "url": "https://www.wi.uni-muenster.de/sites/wi/files/users/mpreu_02/games-material/ba-vm-ss2015/marco_niemann_-_constructive_generation_methods_for_dungeons_-_thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GIGL: A Domain Specific Language for Procedural Content Generation with Grammatical Representations",
+      "url": "https://ojs.aaai.org/index.php/AIIDE/article/download/13025/12873/16542",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Binary space partitioning",
+      "url": "https://en.wikipedia.org/wiki/Binary_space_partitioning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Doom engine code review: renderer",
+      "url": "https://fabiensanglard.net/doomIphone/doomClassicRenderer.php",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Basic BSP Dungeon generation",
+      "url": "https://www.roguebasin.com/index.php/Basic_BSP_Dungeon_generation",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

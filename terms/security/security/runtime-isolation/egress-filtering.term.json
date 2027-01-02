@@ -1,0 +1,31 @@
+{
+  "term": "Egress filtering",
+  "aka": ["egress control", "outbound filtering"],
+  "meaning": "Checking and restricting what leaves our network, not only what comes in, so that a hijacked computer cannot send data out.",
+  "definition": "Restriction and monitoring of outbound network traffic, so that only permitted connections and data leave.",
+  "phrases": [
+    "firewall stops visitors but infected computers still send data to strangers",
+    "block unwanted connections from inside our company to the internet",
+    "ask me before any program on my laptop contacts the internet",
+    "a virus on our office pc sent files away and nothing at the border noticed",
+    "little snitch on my mac pops up whenever an app wants to call out",
+    "i can browse, but mail sent from my pc on port 25 never leaves the building",
+    "control outgoing traffic company network",
+    "the shop guard checks bags at the exit too, not just at the entrance"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Egress filtering",
+      "url": "https://en.wikipedia.org/wiki/Egress_filtering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "firewall from FOLDOC",
+      "url": "https://foldoc.org/firewall",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

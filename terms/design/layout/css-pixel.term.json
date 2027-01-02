@@ -1,0 +1,49 @@
+{
+  "term": "CSS pixel",
+  "aka": [],
+  "meaning": "The px used in web styling, which is not the same as one dot on the actual screen.",
+  "definition": "CSS length unit, nominally 1/96 inch, scaled for viewing distance, independent of device pixels.",
+  "phrases": [
+    "why is my 400 wide phone showing a 1200 pixel screen",
+    "px in stylesheets does not match real dots",
+    "difference between screen resolution and web measurement",
+    "images look blurry on sharp phone displays",
+    "what size is one px really",
+    "layout width on retina displays",
+    "logical dots versus physical dots in a browser",
+    "screenshot is three times bigger than my page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developers.meta.com",
+      "url": "https://developers.meta.com/vr/design/eyes-best-practices/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Responsive Web Design: Components + Best Practices | Figma",
+      "url": "https://www.figma.com/resource-library/responsive-website-design/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Window: devicePixelRatio property",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/devicePixelRatio?ref=snagitpro.com",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Pixel",
+      "url": "https://en.wikipedia.org/wiki/Pixel",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

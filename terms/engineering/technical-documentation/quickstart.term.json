@@ -1,0 +1,31 @@
+{
+  "term": "Quickstart",
+  "aka": ["Getting started guide"],
+  "meaning": "A short page that gets a newcomer from nothing to something that works in a few minutes, without explaining everything.",
+  "definition": "Short onboarding document that takes a new user through the fewest steps to a first working result.",
+  "phrases": [
+    "I want new users running my tool in five minutes",
+    "the first page that says copy these commands and it works",
+    "short setup guide for beginners who hate reading",
+    "docs page called something like get going fast",
+    "people give up before they get my library working",
+    "how to write the shortest intro instructions for an api",
+    "not a full lesson, just the minimum to see it run",
+    "fast start thing at the top of the documentation"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Gauge Framework - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/automated-testing/e2e-testing/recipes/gauge-framework/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal documentation",
+      "url": "https://docs.temporal.io/temporal",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

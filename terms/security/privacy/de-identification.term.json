@@ -1,0 +1,43 @@
+{
+  "term": "De-identification",
+  "aka": [],
+  "meaning": "Taking names and other telling details out of records, so nobody can easily work out whom each record is about.",
+  "definition": "Removal or alteration of identifiers so records cannot reasonably be linked to particular people.",
+  "phrases": [
+    "How do I share patient records without revealing who they are?",
+    "I want names stripped from data before analysts see it",
+    "The research dataset shows no names, only codes and age ranges",
+    "Health rules say take identifiers out before sharing, what is that",
+    "remove identifying details from a spreadsheet",
+    "Is deleting the name column enough to make data nameless?",
+    "My agent should scrub people out of test data safely",
+    "can researchers use our records without knowing whose they are"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "De-Identification of Personal Information",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.8053.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pseudonymization",
+      "url": "https://docs.cloud.google.com/sensitive-data-protection/docs/pseudonymization?authuser=0",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Protecting Human Subject Identifiers",
+      "url": "https://guides.library.jhu.edu/protecting_identifiers/definitions",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Data re-identification",
+      "url": "https://en.wikipedia.org/wiki/Data_re-identification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

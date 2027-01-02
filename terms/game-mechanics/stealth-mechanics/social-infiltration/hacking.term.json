@@ -1,0 +1,56 @@
+{
+  "term": "Hacking",
+  "aka": ["terminal hacking", "computer hacking"],
+  "meaning": "Breaking into a computer or phone without permission to open doors, take over cameras or read secret messages.",
+  "definition": "Stealth-game ability to break into electronic systems, controlling doors, cameras and turrets or reading data.",
+  "phrases": [
+    "use a computer to open locked doors and turn off cameras",
+    "want the player to take over machines instead of fighting",
+    "controlling the whole city with a phone in Watch Dogs",
+    "door has no keyhole, just wires and a computer, how does my spy get in",
+    "wargames, the boy dials into the army's computer from his bedroom",
+    "green letters race down the screen, he types fast and says i'm in",
+    "break into computers remotely",
+    "burglar without a crowbar, he only needs a laptop"
+  ],
+  "examples": [
+    {
+      "work": "Cyberpunk 2077",
+      "kind": "game",
+      "year": 2020,
+      "how": "The player takes over cameras, devices and enemies' implants."
+    },
+    {
+      "work": "Watch Dogs",
+      "kind": "game",
+      "year": 2014,
+      "how": "Aiden controls cameras, traffic lights and barriers with his phone."
+    },
+    {
+      "work": "Deus Ex",
+      "kind": "game",
+      "year": 2000,
+      "how": "A computer skill opens terminals that control cameras and turrets."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Level Design Book: Encounter design",
+      "url": "https://book.leveldesignbook.com/process/combat/encounter",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Trinity, Part 8 - Paths",
+      "url": "https://www.gamedeveloper.com/design/trinity-part-8-paths",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skills:Scanning - EVE University Wiki",
+      "url": "https://wiki.eveuniversity.org/Skills:Scanning",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

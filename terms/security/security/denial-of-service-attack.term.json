@@ -1,0 +1,43 @@
+{
+  "term": "Denial-of-service attack",
+  "aka": ["DoS", "denial of service", "DoS attack"],
+  "meaning": "Someone floods or breaks a website or service on purpose so real users cannot get in.",
+  "definition": "Attack that makes a system or service unavailable to its legitimate users.",
+  "phrases": [
+    "Website went down because someone hammered it with requests",
+    "Attacker keeps crashing our server so customers cannot log in",
+    "game servers knocked offline by someone on purpose",
+    "how to stop people overwhelming my site with fake traffic",
+    "service unreachable after a flood of junk",
+    "hack that does not steal anything, just blocks everyone",
+    "one request makes the app freeze for all users",
+    "news says a bank site was taken down by traffic"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 6960: X.509 Internet Public Key Infrastructure Online Certificate Status Protocol - OCSP",
+      "url": "https://www.rfc-editor.org/rfc/rfc6960.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DENIAL-OF-SERVICE Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/denial-of-wallet",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Computer security",
+      "url": "https://en.wikipedia.org/wiki/Computer_security",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Denial of Service from FOLDOC",
+      "url": "https://foldoc.org/ddos",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

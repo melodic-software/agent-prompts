@@ -1,0 +1,49 @@
+{
+  "term": "Test case",
+  "aka": [],
+  "meaning": "One written check: do this with that, and you should see this result.",
+  "definition": "Set of inputs, preconditions and expected results that checks one behavior.",
+  "phrases": [
+    "write down one scenario to check with expected result",
+    "the single entry in my testing spreadsheet",
+    "steps and what should happen for the tester",
+    "one example input the AI must handle",
+    "how to document a check so others can repeat it",
+    "list of situations to try before release",
+    "what goes in each row of a test plan",
+    "one little experiment to see if the button works"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Test planning - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/automated-testing/test-planning/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parametrizing tests - pytest documentation",
+      "url": "https://docs.pytest.org/en/stable/example/parametrize.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Test case (software)",
+      "url": "https://en.wikipedia.org/wiki/Test_case_(software)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is System Integration Testing (SIT)?",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/requirements-validation-and-verification/system-integration-testing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exploratory testing in Test Management | BrowserStack Docs",
+      "url": "https://www.browserstack.com/docs/test-management/overview/exploratory-testing",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Generate-and-test",
+  "aka": [],
+  "meaning": "Make something at random, check whether it is good enough, and throw it away and try again if it is not.",
+  "definition": "Generation method that produces a candidate, checks it against criteria and retries until one passes.",
+  "phrases": [
+    "keep rolling random maps until one is actually beatable",
+    "throw away bad results and make another automatically",
+    "computer makes level, checks it, tries again if broken",
+    "how to reject junk random output",
+    "reroll the world when the exit is blocked",
+    "make many random options and keep only good ones",
+    "check after making instead of making it right first time",
+    "loop that retries random creation until rules are met"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Emergent Mechanic Design for Video Games with Procedural Content",
+      "url": "https://www.gamedeveloper.com/design/emergent-mechanic-design-for-video-games-with-procedural-content",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "So you want to build a generator",
+      "url": "https://galaxykate0.tumblr.com/post/139774965871/so-you-want-to-build-a-generator",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

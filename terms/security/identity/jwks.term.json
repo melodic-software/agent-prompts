@@ -1,0 +1,37 @@
+{
+  "term": "JWKS",
+  "aka": ["JSON Web Key Set"],
+  "meaning": "A published list of public keys that services use to check that login tokens are genuine.",
+  "definition": "JSON set of keys, typically an issuer's public keys for verifying token signatures.",
+  "phrases": [
+    "where does my API get keys to verify tokens",
+    "the .well-known keys URL",
+    "token signature fails after the provider rotated keys",
+    "list of public keys with kid values",
+    "what lives at the well-known certs address",
+    "auth server publishes its verification keys as JSON",
+    "how to check a JWT without a shared secret",
+    "endpoint returning keys with n and e fields"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Continuous Identity Verification at the Application Layer | Pomerium",
+      "url": "https://www.pomerium.com/docs/guides/verify-jwt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JSON web token (JWT) validation",
+      "url": "https://techdocs.akamai.com/api-gateway/docs/json-web-token-jwt-val",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "jwt.rs - source",
+      "url": "https://docs.rs/heliosdb-proxy/0.4.1/src/heliosdb_proxy/auth/jwt.rs.html",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

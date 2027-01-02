@@ -1,0 +1,43 @@
+{
+  "term": "Radian",
+  "aka": [],
+  "meaning": "The angle measure that code math functions expect, where a full circle is about 6.28 instead of 360.",
+  "definition": "Angle unit equal to the angle subtending an arc as long as the radius; a full turn is 2π.",
+  "phrases": [
+    "Why does my rotate function turn wildly when I pass 90?",
+    "Angle unit where a full circle is about 6.28",
+    "Convert degrees into what the math functions want",
+    "Half a turn equals pi, what unit is that?",
+    "My sine wave uses weird numbers for angles",
+    "The other way of measuring angles besides degrees",
+    "Code multiplies by pi over 180, why?",
+    "I gave the sine function 180 and got a strange result"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "1 Introduction to Units, Geometry, Math and Calculus",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch2.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cartesian Coordinate Systems - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/cartesianspace.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Turn (angle)",
+      "url": "https://en.wikipedia.org/wiki/Turn_(angle)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "R : Sound and Vibration Terms and Definitions",
+      "url": "https://www.acoustic-glossary.co.uk/definitions-r.htm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

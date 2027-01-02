@@ -1,0 +1,49 @@
+{
+  "term": "Checksum",
+  "aka": [],
+  "meaning": "A short fingerprint number worked out from a file, so you can tell later whether anything in it got damaged or changed.",
+  "definition": "Short value computed from data and compared later to detect accidental change or corruption.",
+  "phrases": [
+    "How can I tell if my download got corrupted?",
+    "A fingerprint number to check a file arrived intact",
+    "Copying footage from camera cards and need proof nothing broke",
+    "The long code next to a download link",
+    "Detect silent damage in stored files years later",
+    "compare two files without reading them side by side",
+    "Is it a password for the file that shows it's real?",
+    "Installer says the file does not match the expected value"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is Corrupted Text? Causes and How to Fix It",
+      "url": "https://unity.com/glossary/corrupted-text",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Google File System",
+      "url": "https://static.googleusercontent.com/media/research.google.com/en//archive/gfs-sosp2003.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "checksum from FOLDOC",
+      "url": "https://foldoc.org/checksum",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Checksum Definition - What is a checksum?",
+      "url": "https://techterms.com/definition/checksum",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "ZFS",
+      "url": "https://en.wikipedia.org/wiki/ZFS",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

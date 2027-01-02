@@ -1,0 +1,31 @@
+{
+  "term": "Velocity (agile)",
+  "aka": ["team velocity", "sprint velocity"],
+  "meaning": "How much work a team usually finishes in each fixed work period, counted in estimate points.",
+  "definition": "Amount of estimated work a team completes per iteration, used to forecast delivery.",
+  "phrases": [
+    "how many points does our team finish every two weeks",
+    "predict when the backlog will be done from past sprints",
+    "number showing how much the team usually delivers",
+    "manager compares points completed between teams, what is that number",
+    "average work finished per iteration",
+    "chart of points done each sprint",
+    "plan how much to take on next sprint",
+    "beginner: the team speed score in scrum"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Agile Ceremonies - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/agile-development/ceremonies/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Velocity | Glossary | ProductPlan",
+      "url": "https://www.productplan.com/glossary/velocity/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

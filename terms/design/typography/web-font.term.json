@@ -1,0 +1,37 @@
+{
+  "term": "Web font",
+  "aka": ["webfont"],
+  "meaning": "A typeface a website sends along to the visitor so the text looks the same even if they do not have it installed.",
+  "definition": "Font file that a web page downloads, so text renders without a locally installed font.",
+  "phrases": [
+    "use my own typeface on a website",
+    "font looks different on my friend’s computer",
+    "how sites load custom lettering",
+    "css import a font file",
+    "text flashes in another style before changing",
+    "free fonts hosted online for pages",
+    "make browser show a typeface people do not have",
+    "slow site because of big font downloads"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "24 Best Fonts for Websites in 2026 | Figma",
+      "url": "https://www.figma.com/resource-library/best-fonts-for-websites/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "W3C: Web Sustainability Guidelines",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Front-End Performance 2021: Assets Optimizations",
+      "url": "https://smashingmagazine.com/2021/01/front-end-performance-assets-optimizations",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

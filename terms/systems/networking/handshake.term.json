@@ -1,0 +1,43 @@
+{
+  "term": "Handshake",
+  "aka": [],
+  "meaning": "The short back-and-forth two computers do before real data flows, to greet and agree on how to talk.",
+  "definition": "Initial message exchange in which two endpoints establish a connection and negotiate its parameters.",
+  "phrases": [
+    "what happens before two computers start sending data",
+    "connection fails during the opening exchange",
+    "why is the first request to a site slower",
+    "the hello messages back and forth when connecting",
+    "devices agree on speed and version first",
+    "Wireshark shows SYN then SYN ACK then ACK",
+    "WebSocket upgrade greeting at the start",
+    "computers shaking hands"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9000: QUIC",
+      "url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HANDSHAKE | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/handshake",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Transport Layer Security",
+      "url": "https://en.wikipedia.org/wiki/Transport_Layer_Security",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SNAP (SCTP Negotiation Acceleration Protocol) - WebRTC Glossary",
+      "url": "https://bloggeek.me/webrtcglossary/snap/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

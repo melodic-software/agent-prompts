@@ -1,0 +1,31 @@
+{
+  "term": "Version flag",
+  "aka": ["--version", "version option"],
+  "meaning": "You ask a command-line program which release of it is installed, and it prints its name and number and then quits without doing anything else.",
+  "definition": "Option that prints a program's version, sometimes with build details, and exits.",
+  "phrases": [
+    "find out which release of a command I have installed",
+    "bug report form asks for the exact release I run",
+    "let scripts check how new my tool is",
+    "support wants to know if i am on 3.11 or 3.12, how do i see that",
+    "node -v answers v20 something and that's all it does",
+    "i typed two dashes and a word and got just a number back",
+    "print installed release number and exit",
+    "like the sticker under the toaster that says which model it is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Options (LD)",
+      "url": "https://sourceware.org/binutils/docs/ld/Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "x265 command line options",
+      "url": "https://x265.readthedocs.io/en/master/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

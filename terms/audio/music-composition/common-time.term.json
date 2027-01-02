@@ -16,6 +16,18 @@
   "examples": [],
   "sources": [
     {
+      "title": "The Ontario Curriculum Grades 1-8: The Arts",
+      "url": "https://www.edu.gov.on.ca/eng/curriculum/elementary/arts18b09curr.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2025 Fall G8 SD2 Design Doc",
+      "url": "https://creol.ucf.edu/wp-content/uploads/sites/2/2025/12/2025_Fall_G8_SD2_Design_Doc.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "LilyPond Music Glossary",
       "url": "https://lilypond.org/doc/v2.24/Documentation/music-glossary-big-page.html",
       "kind": "reference",
@@ -25,18 +37,6 @@
       "title": "Basic Music Theory | beatmania IIDX guide [iidx.org]",
       "url": "https://iidx.org/theory/basic_music_theory",
       "kind": "community",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "creol.ucf.edu",
-      "url": "https://creol.ucf.edu/wp-content/uploads/sites/2/2025/12/2025_Fall_G8_SD2_Design_Doc.pdf",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "edu.gov.on.ca",
-      "url": "https://www.edu.gov.on.ca/eng/curriculum/elementary/arts18b09curr.pdf",
-      "kind": "official",
       "checked": "2027-01-01"
     }
   ]

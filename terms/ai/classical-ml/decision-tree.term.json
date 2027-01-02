@@ -16,19 +16,7 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Interpretable Machine Learning",
-      "url": "https://christophm.github.io/interpretable-ml-book/",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "1.11. Ensembles: Gradient boosting, random forests, bagging, voting, stacking — scikit-learn 1.10.0 documentation",
+      "title": "Ensembles: gradient boosting, random forests, bagging, voting, stacking",
       "url": "https://scikit-learn.org/stable/modules/ensemble.html",
       "kind": "official",
       "checked": "2027-01-01"
@@ -37,6 +25,18 @@
       "title": "Random Feature Representation Boosting",
       "url": "https://arxiv.org/html/2501.18283v3",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Interpretable Machine Learning",
+      "url": "https://christophm.github.io/interpretable-ml-book/",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

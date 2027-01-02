@@ -1,0 +1,37 @@
+{
+  "term": "Exchange (messaging)",
+  "aka": ["exchange"],
+  "meaning": "The sorting point in some message servers: senders hand messages to it and it decides which waiting lines get them.",
+  "definition": "AMQP 0-9-1 broker component that receives published messages and routes them to queues by bindings.",
+  "phrases": [
+    "where do publishers send in RabbitMQ before queues",
+    "sorting point that copies messages into queues",
+    "messages vanish because no queue is bound",
+    "fanout direct or topic, what are those types of",
+    "the router object inside the broker",
+    "send once and several queues receive it",
+    "AMQP part between sender and queue",
+    "the sorting box in a message server, not money"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Queues (RabbitMQ)",
+      "url": "https://www.rabbitmq.com/docs/queues",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Message Filter",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/Filter.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Error Handling with Spring AMQP - Baeldung",
+      "url": "https://www.baeldung.com/spring-amqp-error-handling",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

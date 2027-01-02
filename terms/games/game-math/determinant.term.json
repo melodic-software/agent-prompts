@@ -1,0 +1,43 @@
+{
+  "term": "Determinant",
+  "aka": [],
+  "meaning": "A single number computed from a square grid of numbers that tells how much it stretches area or volume and whether it mirrors.",
+  "definition": "Scalar of a square matrix giving its signed area or volume scale factor; zero means non-invertible.",
+  "phrases": [
+    "How can I tell if a transform flips my model inside out?",
+    "One number saying whether a grid of numbers can be undone",
+    "Why do my faces render backward after mirroring?",
+    "How much does this matrix grow the area?",
+    "The math library fails to undo a flattened transform",
+    "Check whether three directions lie flat in one plane",
+    "Number from a square array used when solving equations",
+    "Negative scale broke lighting, how do I detect it?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Matrices and Linear Transformations - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/matrixtransforms.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Paper lowres",
+      "url": "https://www.jcgt.org/published/0010/02/02/paper-lowres.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Different Forms of Imbalance in Strongly Playable Discrete Games I: Two-Player RPSRPS Games",
+      "url": "https://arxiv.org/html/2511.00374v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Invertible matrix",
+      "url": "https://en.wikipedia.org/wiki/Invertible_matrix",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

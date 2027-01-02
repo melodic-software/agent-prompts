@@ -16,27 +16,27 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer graphics",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "WebGPU",
       "url": "https://www.w3.org/TR/webgpu/",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Yet another blog explaining Vulkan synchronization – Maister's Graphics Adventures",
-      "url": "https://themaister.net/blog/2019/08/14/yet-another-blog-explaining-vulkan-synchronization/",
-      "kind": "trade",
+      "title": "Vulkan Specification: Synchronization and Cache Control",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/synchronization.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Synchronization and Cache Control :: Vulkan Documentation Project",
-      "url": "https://docs.vulkan.org/spec/latest/chapters/synchronization.html",
-      "kind": "official",
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Yet another blog explaining Vulkan synchronization",
+      "url": "https://themaister.net/blog/2019/08/14/yet-another-blog-explaining-vulkan-synchronization/",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

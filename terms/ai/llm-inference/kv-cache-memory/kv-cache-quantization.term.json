@@ -23,15 +23,15 @@
   ],
   "sources": [
     {
-      "title": "Unlocking Longer Generation with Key-Value Cache Quantization (Hugging Face)",
-      "url": "https://huggingface.co/blog/kv-cache-quantization",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache",
       "url": "https://arxiv.org/abs/2402.02750",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unlocking Longer Generation with Key-Value Cache Quantization (Hugging Face)",
+      "url": "https://huggingface.co/blog/kv-cache-quantization",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

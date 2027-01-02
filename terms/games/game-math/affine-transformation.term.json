@@ -1,0 +1,49 @@
+{
+  "term": "Affine transformation",
+  "aka": ["affine transform"],
+  "meaning": "Moving, turning, resizing or slanting a shape so that straight lines stay straight and parallel lines stay parallel.",
+  "definition": "Geometric transformation that preserves straight lines and parallelism, combining linear transformation with translation.",
+  "phrases": [
+    "How do I move, turn and stretch a shape in one step?",
+    "Math that keeps parallel edges parallel after changing a picture",
+    "Slant a sprite sideways without bending its lines",
+    "Why can one matrix not make things look farther away?",
+    "Canvas function with six numbers to distort an image",
+    "I want to scale and shift points together",
+    "Which changes keep lines straight but may skew angles?",
+    "Is it the same as perspective warping? I mix them up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CGAL: 2D and 3D Linear Geometry Kernel",
+      "url": "https://doc.cgal.org/latest/Kernel_23/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Matrices and Linear Transformations - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/matrixtransforms.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image Registration Techniques: A Survey",
+      "url": "https://arxiv.org/pdf/1712.07540",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Image stitching",
+      "url": "https://en.wikipedia.org/wiki/Image_stitching",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Direct Skinning Methods and Deformation Primitives",
+      "url": "https://skinning.org/direct-methods.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

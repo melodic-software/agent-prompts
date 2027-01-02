@@ -16,19 +16,25 @@
   "examples": [],
   "sources": [
     {
-      "title": "Spherical Geometry",
+      "title": "Vector math — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/math/vector_math.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "agentclipsamplerate",
+      "url": "https://www.sidefx.com/docs/houdini/vex/functions/agentclipsamplerate.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically Based Rendering: Spherical Geometry",
       "url": "https://www.pbr-book.org/4ed/Geometry_and_Transformations/Spherical_Geometry",
       "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "raytracing.github.io",
-      "url": "https://raytracing.github.io/books/RayTracingInOneWeekend.html",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "cs.princeton.edu",
+      "title": "Efficient View-Dependent Image-Based Rendering with Projective Texture-Mapping",
       "url": "https://www.cs.princeton.edu/courses/archive/spr01/cs598b/papers/debevec98.pdf",
       "kind": "academic",
       "checked": "2027-01-01"
@@ -40,15 +46,9 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Vector math — Godot Engine (stable) documentation in English",
-      "url": "https://docs.godotengine.org/en/stable/tutorials/math/vector_math.html",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "agentclipsamplerate",
-      "url": "https://www.sidefx.com/docs/houdini/vex/functions/agentclipsamplerate.html",
-      "kind": "official",
+      "title": "Ray Tracing in One Weekend",
+      "url": "https://raytracing.github.io/books/RayTracingInOneWeekend.html",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

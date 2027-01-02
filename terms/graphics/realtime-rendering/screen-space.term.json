@@ -16,9 +16,9 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer graphics",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
-      "kind": "reference",
+      "title": "Screen Space Fluid Rendering for Games",
+      "url": "https://developer.download.nvidia.com/presentations/2010/gdc/Direct3D_Effects.pdf",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
@@ -28,15 +28,15 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "developer.download.nvidia.com",
-      "url": "https://developer.download.nvidia.com/presentations/2010/gdc/Direct3D_Effects.pdf",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Mathematical Topics",
       "url": "https://gamemath.com/book/graphics.html",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

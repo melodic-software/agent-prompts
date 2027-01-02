@@ -11,7 +11,11 @@
     "the kind of data stolen from equifax, names, birthdays and social security numbers",
     "the stuff on my driver's license that says it is me",
     "name address phone passport details term",
-    "three letters for details about a person, pie or pil or something"
+    "three letters for details about a person, pie or pil or something",
+    "personal information",
+    "PII",
+    "personal data",
+    "personally identifiable information"
   ],
   "examples": [],
   "sources": [
@@ -22,7 +26,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "arxiv.org",
+      "title": "OneShield - the Next Generation of LLM Guardrails",
       "url": "https://arxiv.org/pdf/2507.21170v2.pdf",
       "kind": "academic",
       "checked": "2027-01-01"

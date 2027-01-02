@@ -1,0 +1,49 @@
+{
+  "term": "HLS",
+  "aka": ["HTTP Live Streaming"],
+  "meaning": "A way of sending video in many small pieces with a list, so playback can switch quality as the connection changes.",
+  "definition": "Apple adaptive bitrate streaming protocol delivering media segments listed in playlists over HTTP.",
+  "phrases": [
+    "Video online arrives in little chunks with a text list, what is that?",
+    "How do I stream video from a normal web server to iPhones?",
+    "Playback quality changes by itself when my internet gets slow",
+    "I saw files ending m3u8, what system uses them?",
+    "Apple way of streaming live video in pieces",
+    "Is it live TV over websites using small files?",
+    "My player needs to work with live events on phones",
+    "Agent should package recordings into segments and a playlist"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Web Media Application Developer Guidelines",
+      "url": "https://www.w3.org/2018/12/webmediaguidelines.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "HTTP Live Streaming destination in Final Cut Pro for Mac - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/http-live-streaming-destination-ver6b04d6032/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards AI-Assisted Sustainable Adaptive Video Streaming Systems: Tutorial and Survey",
+      "url": "https://arxiv.org/pdf/2406.02302",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Adaptive bitrate streaming",
+      "url": "https://en.wikipedia.org/wiki/Adaptive_bitrate_streaming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Manifest | Video Glossary | Mux",
+      "url": "https://www.mux.com/video-glossary/manifest",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

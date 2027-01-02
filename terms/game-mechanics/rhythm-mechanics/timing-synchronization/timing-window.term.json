@@ -1,0 +1,57 @@
+{
+  "term": "Timing window",
+  "aka": ["judgment window", "hit window"],
+  "meaning": "How many milliseconds too early or too late you may press and still have the note count.",
+  "definition": "Time span around a note's exact moment within which an input still earns a given judgment.",
+  "phrases": [
+    "how early or late can I press and still get the note",
+    "want the game to forgive slightly late presses",
+    "music game feels too strict, my presses are only a hair late",
+    "players complain that my music game ignores them when they are a tiny bit off",
+    "osu! gets pickier about exact clicks when the overall difficulty goes up",
+    "i pressed a bit before the line and it still counted, how much is allowed",
+    "milliseconds off that still count",
+    "train doors stay open a few seconds, how long is the door open for my press"
+  ],
+  "examples": [
+    {
+      "work": "osu!",
+      "kind": "game",
+      "year": 2007,
+      "how": "Harder songs allow less deviation from the beat."
+    },
+    {
+      "work": "Dance Dance Revolution",
+      "kind": "game",
+      "year": 1998,
+      "how": "Better grades demand steps closer to the exact moment."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Overall difficulty",
+      "url": "https://osu.ppy.sh/wiki/en/Beatmap/Overall_difficulty",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2025 Fall G8 SD2 Design Doc",
+      "url": "https://creol.ucf.edu/wp-content/uploads/sites/2/2025/12/2025_Fall_G8_SD2_Design_Doc.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mouth-to-ear delay",
+      "url": "https://en.wikipedia.org/wiki/Mouth-to-ear_delay",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stealth Zagaku | beatmania IIDX guide [iidx.org]",
+      "url": "https://iidx.org/dp/stealth_zagaku",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

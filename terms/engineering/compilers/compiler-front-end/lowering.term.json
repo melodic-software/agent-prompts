@@ -1,0 +1,31 @@
+{
+  "term": "Lowering",
+  "aka": ["IR lowering"],
+  "meaning": "Step by step, convenient high-level constructs of a program are rewritten into simpler, more basic ones, each time closer to what the machine can do.",
+  "definition": "Translation of a program from a higher-level intermediate representation to a lower-level one.",
+  "phrases": [
+    "my short for-each line becomes a plain counter and jumps inside the compiler",
+    "turn rich language features into basic operations the next stage understands",
+    "compiler documentation shows the same program in ever simpler forms",
+    "my language has pattern matching, how do i turn that into plain ifs for the backend",
+    "mlir goes from one dialect to the next until only llvm is left",
+    "first i see my for, in the next printout just labels and jumps",
+    "rewrite fancy constructs into basics",
+    "i'm a lawyer, say it plainer, then plainer again, until even a robot can follow the code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MLIR Glossary",
+      "url": "https://mlir.llvm.org/getting_started/Glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PyTorch 2.x",
+      "url": "https://pytorch.org/get-started/pytorch-2-x/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

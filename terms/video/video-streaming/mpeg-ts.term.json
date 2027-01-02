@@ -1,0 +1,31 @@
+{
+  "term": "MPEG-TS",
+  "aka": ["MPEG transport stream", "transport stream"],
+  "meaning": "A file or signal format made of tiny fixed packets, used in broadcasting so it can recover if some get lost.",
+  "definition": "Container of fixed-size packets multiplexing video, audio and data, designed to survive transmission errors.",
+  "phrases": [
+    "What format do TV broadcasts use to carry picture and sound?",
+    "Recording from my TV box has a .ts ending, what is it?",
+    "Video signal that keeps playing even after bits get lost",
+    "Container made of small equal packets for broadcast",
+    "broadcast video packet format",
+    "Is it a TypeScript file or a video one?",
+    "Older web streaming chopped video into these files",
+    "Satellite feed needs several channels carried in one signal"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg formats documentation",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is MPEG-TS (MPEG Transport Stream) | Video Glossary | Mux",
+      "url": "https://www.mux.com/video-glossary/mpeg-ts",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

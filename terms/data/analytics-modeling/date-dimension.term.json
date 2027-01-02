@@ -1,0 +1,37 @@
+{
+  "term": "Date dimension",
+  "aka": ["calendar table", "calendar dimension"],
+  "meaning": "A ready-made list of every day with its month, quarter, holiday flag and so on, which reports look things up in.",
+  "definition": "Dimension table with one row per day and its calendar attributes, such as fiscal period.",
+  "phrases": [
+    "A table listing every day with weekday and holiday flags",
+    "Report sales by fiscal quarter without repeating date math",
+    "Days with no sales vanish from my chart",
+    "How do dashboards know which days are holidays?",
+    "lookup table of all dates for reporting",
+    "Compare this week with the same week last year",
+    "Is it a calendar app inside the database?",
+    "Every query calculates the week number differently"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Kimball Dimensional Modeling Techniques - Kimball Group",
+      "url": "https://www.kimballgroup.com/wp-content/uploads/2013/08/2013.09-Kimball-Dimensional-Modeling-Techniques11.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understand star schema and the importance for Power BI - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dimension (data warehouse)",
+      "url": "https://en.wikipedia.org/wiki/Dimension_(data_warehouse)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

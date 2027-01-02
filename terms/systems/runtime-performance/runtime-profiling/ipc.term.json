@@ -11,7 +11,9 @@
     "the 19 percent amd bragged about for zen 3 without raising the clock",
     "perf shows a figure like 0.8 or 3.2 beside the number of instructions",
     "commands finished each clock tick",
-    "two cyclists pedal equally fast but one gets farther with every turn, for processors"
+    "two cyclists pedal equally fast but one gets farther with every turn, for processors",
+    "instructions per cycle",
+    "IPC"
   ],
   "examples": [
     {
@@ -29,7 +31,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "brooker.co.za",
+      "title": "Make Your Program Slower With Threads - Marc's Blog",
       "url": "https://brooker.co.za/blog/2014/12/06/random.html",
       "kind": "trade",
       "checked": "2027-01-01"

@@ -1,0 +1,49 @@
+{
+  "term": "WebRTC",
+  "aka": ["Web Real-Time Communication"],
+  "meaning": "What lets a web page do video calls or live sharing with almost no delay, without installing anything.",
+  "definition": "Open standard for real-time audio, video and data exchange between browsers and devices.",
+  "phrases": [
+    "How do video calls work right inside the browser?",
+    "I need live video with almost no delay",
+    "Web page asks for camera and microphone to chat with someone",
+    "Auction stream lags, viewers must see it instantly",
+    "browser to browser live audio video",
+    "Is it like a phone call built into websites?",
+    "Want players to voice chat in my web game",
+    "Agent should add screen sharing without any plugin"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cloudflare Stream WHIP/WHEP example",
+      "url": "https://developers.cloudflare.com/stream/examples/browser-based-webrtc/index.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Media container formats",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Containers",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Opus: the mandatory WebRTC audio codec explained",
+      "url": "https://bloggeek.me/webrtcglossary/opus/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why can't I send UDP packets from a browser? | Gaffer On Games",
+      "url": "https://gafferongames.com/post/why_cant_i_send_udp_packets_from_a_browser/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is WebRTC | Video Glossary | Mux",
+      "url": "https://www.mux.com/video-glossary/webrtc",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

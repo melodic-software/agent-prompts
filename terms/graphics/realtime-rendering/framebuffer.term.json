@@ -1,0 +1,49 @@
+{
+  "term": "Framebuffer",
+  "aka": [],
+  "meaning": "The area of memory where the picture is drawn, pixel by pixel, before it appears on screen.",
+  "definition": "Memory holding the image being rendered or shown, with its color, depth and stencil buffers.",
+  "phrases": [
+    "where is the picture stored before it shows on screen",
+    "memory the graphics card draws pixels into",
+    "WebGL error says the drawing target is incomplete",
+    "render to an offscreen image in OpenGL",
+    "old console had memory holding the whole screen picture",
+    "draw the scene into an image then process it",
+    "what gets swapped to show the next frame",
+    "beginner: the screen memory the computer paints on"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vulkan Specification: Synchronization and Cache Control",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/synchronization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "History of computer animation",
+      "url": "https://en.wikipedia.org/wiki/History_of_computer_animation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Anti Aliasing (LearnOpenGL)",
+      "url": "https://learnopengl.com/Advanced-OpenGL/Anti-Aliasing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dwight house digipen master of science in computer science thesis non photorealistic real time edge rendering using non duplicate parallel detection and capping",
+      "url": "https://www.digipen.edu/sites/default/files/public/docs/theses/dwight-house-digipen-master-of-science-in-computer-science-thesis-non-photorealistic-real-time-edge-rendering-using-non-duplicate-parallel-detection-and-capping.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video Game Blurs (and how the best one works)",
+      "url": "https://blog.frost.kiwi/dual-kawase/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

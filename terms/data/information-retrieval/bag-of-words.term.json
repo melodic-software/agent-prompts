@@ -16,21 +16,9 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "8.2. Feature extraction — scikit-learn 1.10.0 documentation",
+      "title": "Feature extraction",
       "url": "https://scikit-learn.org/stable/modules/feature_extraction.html",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Bag of visual words - VR & AR Wiki - Virtual Reality & Augmented Reality Wiki",
-      "url": "https://vrarwiki.com/wiki/Bag_of_visual_words",
-      "kind": "community",
       "checked": "2027-01-01"
     },
     {
@@ -38,6 +26,12 @@
       "url": "https://www.isko.org/cyclo/keyword.htm",
       "kind": "academic",
       "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
     }
   ]
 }

@@ -1,0 +1,49 @@
+{
+  "term": "Re-render",
+  "aka": [],
+  "meaning": "A piece of the screen being worked out again because something it depends on has changed.",
+  "definition": "Repeated run of a component's rendering after its state, inputs or context change, to compute updated output.",
+  "phrases": [
+    "my component function runs again every time I type",
+    "why does the whole page redraw when one thing changes",
+    "console log prints many times in React",
+    "screen updates after changing a value, how does that happen",
+    "app feels laggy because parts keep refreshing themselves",
+    "the piece did not refresh after I changed the data",
+    "what triggers the UI to be computed again",
+    "it flickers and redraws over and over"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "useEffect",
+      "url": "https://react.dev/link/hooks-data-fetching",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Deriving Data with Selectors, Redux",
+      "url": "https://redux.js.org/usage/deriving-data-selectors",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to synchronize reactive local-first apps with TinyBase",
+      "url": "https://expo.dev/blog/how-to-synchronize-reactive-local-first-apps-with-tinybase.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rate Limiter API Reference",
+      "url": "https://tanstack.com/pacer/latest/docs/framework/preact/reference/functions/useRateLimitedState",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to use the useEffect hook in React: A complete guide - LogRocket Blog",
+      "url": "https://blog.logrocket.com/?p=28214",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

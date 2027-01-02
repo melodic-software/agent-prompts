@@ -1,0 +1,43 @@
+{
+  "term": "Type II error",
+  "aka": ["false negative"],
+  "meaning": "The change really did help, but your test was too weak to notice, so you threw it away.",
+  "definition": "Failure to reject a false null hypothesis, missing an effect that exists.",
+  "phrases": [
+    "test showed nothing, yet the change really did help",
+    "missing a real improvement because too few users",
+    "letting a guilty person go, which statistics mistake is that",
+    "small experiment says no difference, can I trust it",
+    "chance of overlooking something that actually works",
+    "we dropped a good idea after an inconclusive test",
+    "beginner: the second kind of wrong answer from a study",
+    "how to lower the risk of missing a real effect"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Minimizing Animal Numbers: The Variable-Criteria Sequential Stopping Rule - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3123753",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Power (statistics)",
+      "url": "https://en.wikipedia.org/wiki/Power_(statistics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Statsig Glossary - Bonferroni Test",
+      "url": "https://www.statsig.com/glossary/bonferroni-test",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

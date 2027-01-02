@@ -16,15 +16,21 @@
   "examples": [],
   "sources": [
     {
-      "title": "Binary Image | Cloudinary",
-      "url": "https://cloudinary.com/glossary/binary-image",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Boris FX Post-Production Blog",
       "url": "https://borisfx.com/blog/",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Computer Vision? How Machines See",
+      "url": "https://unity.com/glossary/computer-vision",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Feature (computer vision)",
+      "url": "https://en.wikipedia.org/wiki/Feature_(computer_vision)",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

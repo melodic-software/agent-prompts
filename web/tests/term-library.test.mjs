@@ -10,7 +10,7 @@ import { buildTermLibrary, findTerms } from "../src/domain/termLibrary.ts";
 import { manifest } from "./support.mjs";
 
 const repoDir = fileURLToPath(new URL("../../", import.meta.url));
-const library = buildTerms(repoDir, manifest.vocabularies);
+const { library, details } = buildTerms(repoDir, manifest.vocabularies);
 const namesFor = (query, { from = library, limit = 3 } = {}) =>
   findTerms(from, query, limit).map(({ term }) => term);
 
@@ -45,7 +45,8 @@ describe("the terms of the library", () => {
   });
 
   test("each have a meaning, a definition and a source that confirms them", () => {
-    for (const { term, meaning, definition, sources } of library.terms) {
+    for (const { term, list, meaning } of library.terms) {
+      const { definition, sources } = details.get(list)[term];
       assert.ok(meaning.trim() && definition.trim() && sources.length > 0, term);
     }
   });
@@ -112,9 +113,9 @@ describe("the files with terms", () => {
   const ownDir = `${doc.domainSlug}/${doc.slug}`;
 
   test("give a term the list and the section of its folder", (t) => {
-    const { terms } = build(t, `${ownDir}/group-tactics/stray.term.json`)();
+    const { library: found } = build(t, `${ownDir}/group-tactics/stray.term.json`)();
     assert.deepEqual(
-      terms.map(({ term, list, section }) => [term, list, section]),
+      found.terms.map(({ term, list, section }) => [term, list, section]),
       [["Stray", "game-ai", "group-tactics"]],
     );
   });
@@ -126,6 +127,14 @@ describe("the files with terms", () => {
     ]) {
       assert.throws(build(t, file), /without a list or a section: .*stray\.term\.json/);
     }
+  });
+
+  test("give the preview the definition and the sources, by list", (t) => {
+    const fields = { definition: "A term without a home." };
+    const { details: found } = build(t, `${ownDir}/stray.term.json`, fields)();
+    assert.deepEqual(JSON.parse(JSON.stringify([...found])), [
+      ["game-ai", { Stray: { ...fields, sources: [source] } }],
+    ]);
   });
 
   test("have a source that confirms the term", (t) => {

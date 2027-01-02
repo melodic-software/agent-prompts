@@ -1,0 +1,43 @@
+{
+  "term": "SATA",
+  "aka": ["Serial ATA"],
+  "meaning": "The common older plug and cable inside a computer that connects storage drives to the main board.",
+  "definition": "Serial interface standard connecting host computers to drives, predating NVMe.",
+  "phrases": [
+    "What is the flat cable that connects drives inside my PC?",
+    "Which older drive connection tops out around 600 megabytes a second?",
+    "My new drive is fast but not as fast as advertised",
+    "The plug on the back of a 2.5 inch drive",
+    "Will this old laptop take a newer storage drive?",
+    "drive connector on motherboard, not the new stick slot",
+    "Is it the USB for inside the computer?",
+    "Choosing between the cabled drive and the gum-stick one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SATA Definition - What is a SATA connection?",
+      "url": "https://techterms.com/definition/sata",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "NVMe over Fabrics",
+      "url": "https://en.wikipedia.org/wiki/NVMe_over_Fabrics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Serial Advanced Technology Attachment from FOLDOC",
+      "url": "https://foldoc.org/sata",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

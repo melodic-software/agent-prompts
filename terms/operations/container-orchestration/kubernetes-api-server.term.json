@@ -1,0 +1,49 @@
+{
+  "term": "Kubernetes API server",
+  "aka": ["kube-apiserver", "API server"],
+  "meaning": "The front door of a container cluster: every tool and part sends its requests and changes there.",
+  "definition": "Control plane component that exposes the Kubernetes API over HTTP and validates changes to cluster objects.",
+  "phrases": [
+    "the thing every cluster command talks to first",
+    "cluster is down because its front door does not answer",
+    "which part receives my deployment files and checks them",
+    "central program that all nodes report to",
+    "requests to the cluster time out on port 6443",
+    "how does the command line change things in the cluster",
+    "one gateway that saves cluster settings",
+    "the brain that answers when I ask for pods"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cluster Architecture, Kubernetes",
+      "url": "https://kubernetes.io/docs/concepts/architecture/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Best practices for GKE scalability | Google Kubernetes Engine (GKE) | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/planning-scalability",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tenant Isolation: Amazon EKS Best Practices",
+      "url": "https://docs.aws.amazon.com/eks/latest/best-practices/tenant-isolation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kubernetes",
+      "url": "https://en.wikipedia.org/wiki/Kubernetes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Supercharging Kubernetes Storage with CSI - Tanzu",
+      "url": "https://blogs.vmware.com/tanzu/supercharging-kubernetes-storage-with-csi/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

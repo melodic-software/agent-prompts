@@ -1,0 +1,49 @@
+{
+  "term": "PEGI",
+  "aka": ["Pan European Game Information"],
+  "meaning": "The system in most of Europe that puts age numbers and small warning pictures on game boxes.",
+  "definition": "European age rating system for games, using age numbers and content descriptors.",
+  "phrases": [
+    "What are the numbers 3, 7, 12 on game boxes?",
+    "How do I get an age label for my game in Europe?",
+    "European game age rating with little icons of fists and spiders",
+    "green, orange and red number squares on video games",
+    "I want my game to pass as suitable for 12 in Europe",
+    "the European version of the American game letters",
+    "my UK game case has a red 18 square, what system?",
+    "beginner: euro game age stickers name"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What do the labels mean? (PEGI)",
+      "url": "https://pegi.info/what-do-the-labels-mean",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Policy responses to problematic video game use: A systematic review of current measures and future possibilities - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6426392",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The hidden intricacy of loot box design: A granular description of random monetized reward features",
+      "url": "https://dl.digra.org/index.php/dl/article/download/1327/1327",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Guidelines for Onboarding Experience in Narrative-rich Games",
+      "url": "https://odr.chalmers.se/server/api/core/bitstreams/c779f57d-f683-456d-bf63-62e812abb2d2/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video game content rating system",
+      "url": "https://en.wikipedia.org/wiki/Video_game_content_rating_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Overdraw",
+  "aka": ["pixel overdraw"],
+  "meaning": "The same dot on the screen is painted again and again in one picture, because many layers, such as smoke or leaves, lie on top of each other.",
+  "definition": "Repeated shading or writing of the same pixel within one frame.",
+  "phrases": [
+    "game slows down when smoke fills the whole screen",
+    "many see-through layers on top of each other make my phone hot",
+    "the app paints a background, a card and another background in one spot",
+    "card runs out of breath because ten sheets of dust lie over each other at one spot",
+    "goldeneye goes to a crawl when everything explodes and the smoke piles up",
+    "looking into the thick bush makes it slow, looking at the sky makes it fast",
+    "same pixel painted many times",
+    "decorator puts six coats on one wall and only the last one is ever seen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Optimize your game | Documentation - Roblox Creator Hub",
+      "url": "https://create.roblox.com/docs/tutorials/curriculums/environmental-art/optimize-your-experience",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3, chapter 23: High-Speed, Off-Screen Particles",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-iv-image-effects/chapter-23-high-speed-screen-particles",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deus Ex – Alpha Terrain | Simonschreibt.",
+      "url": "https://simonschreibt.de/gat/deus-ex-alpha-terrain/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dark theme - Material Components for Android",
+      "url": "https://github.com/material-components/material-components-android/blob/master/docs/theming/Dark.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

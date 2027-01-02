@@ -11,7 +11,11 @@
     "starcraft voice nagging me to construct additional pylons",
     "top right says 50/50 and nobody comes out of the barracks any more",
     "max army size houses limit",
-    "lift with a sign for eight people, the ninth soldier has to wait outside"
+    "lift with a sign for eight people, the ninth soldier has to wait outside",
+    "supply",
+    "pop cap",
+    "population",
+    "supply cap"
   ],
   "examples": [
     {
@@ -23,7 +27,7 @@
   ],
   "sources": [
     {
-      "title": "docs.wildfiregames.com",
+      "title": "Territories - 0 A.D. Design Document",
       "url": "https://docs.wildfiregames.com/design/gameplay/main/territories.html",
       "kind": "official",
       "checked": "2027-01-01"

@@ -1,0 +1,37 @@
+{
+  "term": "Tile size",
+  "aka": ["tile resolution"],
+  "meaning": "How big each little square of the map is, for example sixteen dots wide and tall.",
+  "definition": "Width and height of a tile or map cell, in pixels or world units.",
+  "phrases": [
+    "should my game squares be 16 or 32 dots wide",
+    "how big should each block of the map be",
+    "my imported map art gets cut in the wrong places",
+    "pixel dimensions of one floor square in retro games",
+    "character looks huge compared to the map squares",
+    "change how large each grid cell is in the editor",
+    "what measurement do I give an artist for map pieces",
+    "small squares show more detail but take longer to draw"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Working with Objects - Tiled Documentation",
+      "url": "https://doc.mapeditor.org/en/stable/manual/objects/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pixelblog - 22 - Top Down Character Sprites — SLYNYRD",
+      "url": "https://www.slynyrd.com/blog/2019/10/21/pixelblog-22-top-down-character-sprites",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "tilemap.rs - source",
+      "url": "https://docs.rs/arcane-core/0.1.0/src/arcane_core/renderer/tilemap.rs.html",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

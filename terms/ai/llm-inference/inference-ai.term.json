@@ -1,0 +1,43 @@
+{
+  "term": "Inference (AI)",
+  "aka": ["Model inference"],
+  "meaning": "Actually using a finished AI to get answers, as opposed to teaching it.",
+  "definition": "Execution of a trained model to produce predictions or output.",
+  "phrases": [
+    "what is it called when the model answers",
+    "cost of using the AI versus training it",
+    "hardware for running models, not building them",
+    "the phase after learning is done",
+    "run the network on my phone",
+    "why is every question to the chatbot costing compute",
+    "get predictions from a trained model",
+    "the using part of machine learning"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Introduction to AI/ML workloads on GKE | GKE AI/ML | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/machine-learning",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Agent Add ML Deformer",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/agentaddmldeformer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Learning, Machine Learning - Digital Signal and Image Processing: From Theory to Application",
+      "url": "https://arxiv.org/pdf/2410.20304",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What Is An AI Gateway? | IBM",
+      "url": "https://www.ibm.com/think/topics/ai-gateway",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

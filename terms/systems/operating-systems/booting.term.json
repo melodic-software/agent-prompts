@@ -16,15 +16,15 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
+      "title": "Persistence, Tactic TA0003 (MITRE ATT&CK)",
+      "url": "https://attack.mitre.org/tactics/TA0003/",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Persistence, Tactic TA0003 - Enterprise | MITRE ATT&CK®",
-      "url": "https://attack.mitre.org/tactics/TA0003/",
-      "kind": "official",
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

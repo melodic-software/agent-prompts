@@ -16,19 +16,13 @@
   "examples": [],
   "sources": [
     {
-      "title": "Using responsive images in HTML - HTML | MDN",
-      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Glossary - Blender 5.3 Manual",
+      "title": "Glossary - Blender Manual",
       "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "XBOX Accessibility Guideline 101 - Microsoft Game Dev | Microsoft Learn",
+      "title": "Xbox Accessibility Guideline 101: Text display",
       "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/101",
       "kind": "official",
       "checked": "2027-01-01"
@@ -49,6 +43,12 @@
       "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
       "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Responsive images - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

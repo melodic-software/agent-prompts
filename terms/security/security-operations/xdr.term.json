@@ -1,0 +1,37 @@
+{
+  "term": "XDR",
+  "aka": ["extended detection and response"],
+  "meaning": "One system that joins warnings from computers, email, logins and cloud to show a whole attack and act on it.",
+  "definition": "Security platform correlating endpoint, network, identity, email and cloud telemetry for detection and response.",
+  "phrases": [
+    "Tool that links email, laptop and login warnings into one story",
+    "EDR but covering cloud and email too",
+    "one console to see an attack across everything",
+    "vendor pitches unified detection across all our layers",
+    "too many separate security tools, combine their signals",
+    "connect a phishing mail to what ran afterwards",
+    "bigger version of laptop security monitoring",
+    "stop an attack across accounts and machines from one place"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Extended detection and response",
+      "url": "https://en.wikipedia.org/wiki/Extended_detection_and_response",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Incident Response: Phases, Roles, and Tools | Atlassian",
+      "url": "https://www.atlassian.com/incident-management/incident-response",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Extended Detection and Response (XDR)? | IBM",
+      "url": "https://www.ibm.com/think/topics/xdr",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

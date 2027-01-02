@@ -1,0 +1,31 @@
+{
+  "term": "Julian date",
+  "aka": ["Julian day"],
+  "meaning": "A single running day number, with fraction for time of day, used to compute where sun, moon and stars are.",
+  "definition": "Astronomical time value counting days and day fractions since noon on 1 January 4713 BC.",
+  "phrases": [
+    "single number for date and time in astronomy formulas",
+    "sun position code asks for a day count, which one",
+    "convert calendar date to compute where the sun is",
+    "days since ancient epoch used by sky calculations",
+    "accurate moon phase in my game from the real date",
+    "star positions need a special day number",
+    "number around 2460000 that represents today",
+    "avoid month lengths when calculating planet positions"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "JULIAN DAY Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/julian-date",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Position of the Sun",
+      "url": "https://en.wikipedia.org/wiki/Position_of_the_Sun",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

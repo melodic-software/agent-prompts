@@ -1,0 +1,31 @@
+{
+  "term": "Pole vector",
+  "aka": ["pole target"],
+  "meaning": "An extra handle that decides which direction the knee or elbow bends toward when you drag a foot or hand.",
+  "definition": "Inverse kinematics control setting which way a chain’s middle joint bends.",
+  "phrases": [
+    "my character knee flips backwards when I move the foot",
+    "how to aim the elbow when posing by the hand",
+    "the little control floating in front of the knee, what is it",
+    "elbow twists around weirdly as the hand moves",
+    "handle that sets which way a limb bends",
+    "blender arm bends the wrong direction, need a pointer object",
+    "keep knees facing forward while crouching",
+    "beginner: the extra bone that tells the joint where to point"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "APEX Map Character",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/apex--mapcharacter.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Component Types | Blender Studio",
+      "url": "https://studio.blender.org/tools/addons/cloudrig/cloudrig-types",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

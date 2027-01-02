@@ -1,0 +1,31 @@
+{
+  "term": "in-toto",
+  "aka": [],
+  "meaning": "A way to prove every step of making software was done by the right party, in the right order.",
+  "definition": "Framework that records and verifies each supply chain step through signed metadata checked against a layout.",
+  "phrases": [
+    "Verify that no step between code and release was skipped",
+    "signed records for each stage of making software",
+    "policy saying who may perform each build step",
+    "attestation format with subject and predicate",
+    "prove the shipped file came from the tested one",
+    "chain of custody for software",
+    "detect tampering between pipeline stages",
+    "standard envelope behind build provenance statements"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CycloneDX specification overview",
+      "url": "https://cyclonedx.org/specification/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SoK: A Defense-Oriented Evaluation of Software Supply Chain Security",
+      "url": "https://www.arxiv.org/pdf/2405.14993",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

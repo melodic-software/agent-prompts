@@ -1,0 +1,37 @@
+{
+  "term": "API endpoint",
+  "aka": ["endpoint"],
+  "meaning": "One particular web address of a service that a program calls to get or do a specific thing.",
+  "definition": "URI at which an API accepts requests for one operation or resource.",
+  "phrases": [
+    "what is each address in an API called",
+    "the URL my app calls to get the user list",
+    "add a new route that other programs can call",
+    "docs list GET /users and POST /orders, what are those",
+    "where does my program send data on the server",
+    "one door into a web service for one job",
+    "backend address that returns data instead of a page",
+    "how many different calls does this service offer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 7662: OAuth 2.0 Token Introspection",
+      "url": "https://www.rfc-editor.org/rfc/rfc7662",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Passwordless authentication with email magic links",
+      "url": "https://auth0.com/docs/authenticate/passwordless/authentication-methods/email-magic-link",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Asynchronous Request-Reply pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/async-request-reply",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

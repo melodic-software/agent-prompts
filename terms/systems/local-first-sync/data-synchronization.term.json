@@ -1,0 +1,37 @@
+{
+  "term": "Data synchronization",
+  "aka": ["sync", "data sync"],
+  "meaning": "Making the same information on different devices or servers match again after changes were made on one or more of them.",
+  "definition": "Process of exchanging and merging changes until separate copies of data reach the same state.",
+  "phrases": [
+    "my notes on the phone and laptop do not match",
+    "keep two databases showing the same records",
+    "changes made offline should appear everywhere later",
+    "app says updating across devices, what is going on",
+    "copy only what changed to the other machine",
+    "how do I keep the local cache and server data equal",
+    "contacts appear on one device but not the other",
+    "make everything mirror each other"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SYNC | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/sync",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "SYNC Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/sync",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What Is Data synchronization? | IBM",
+      "url": "https://www.ibm.com/think/topics/data-synchronization",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

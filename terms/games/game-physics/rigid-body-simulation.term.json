@@ -1,0 +1,43 @@
+{
+  "term": "Rigid body simulation",
+  "aka": ["rigid body dynamics", "RBD"],
+  "meaning": "Computer physics that makes solid things fall, tumble, bounce and stack realistically without bending.",
+  "definition": "Physics simulation of solid objects that move, rotate and collide without deforming.",
+  "phrases": [
+    "boxes should fall and bounce off each other realistically",
+    "make broken chunks tumble with real physics",
+    "drop a pile of bricks and let the computer move them",
+    "stacking crates that topple when hit",
+    "Blender setting so solid objects fall",
+    "dice rolling that behaves like real dice",
+    "solid pieces colliding, no squishing",
+    "beginner: physics for hard things, not cloth or water"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rigid Body Solver",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/rigidbodysolver.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real Time Dynamic Fracture with Volumetric Approximate Convex Decompositions",
+      "url": "https://matthias-research.github.io/pages/publications/fractureSG2013.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sports Game Design (Principles, Examples, Template)",
+      "url": "https://gamedesignskills.com/?p=26044",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Dive: The soft body physics of JellyCar, explained",
+      "url": "https://gamedeveloper.com/programming/deep-dive-the-soft-body-physics-of-jelly-car-explained",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

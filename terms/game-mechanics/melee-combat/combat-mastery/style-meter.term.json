@@ -1,0 +1,38 @@
+{
+  "term": "Style meter",
+  "aka": ["style gauge"],
+  "meaning": "A display that grades how varied and skillful your attacks look, and falls when you repeat the same move or get hit.",
+  "definition": "Live rating, often letter-graded, of how varied and uninterrupted a player's combat is.",
+  "phrases": [
+    "letters on the side go from D to S while I fight",
+    "I want to reward players for fighting with flair, not only winning",
+    "the grade in Devil May Cry that drops when I repeat a move",
+    "everyone finds one strong attack and spams it, how do i nudge them to show off",
+    "ultrakill, the rank on the right climbs when you kill in fancy ways",
+    "letter beside me goes from c to sss, then drops when i get smacked",
+    "rank for fancy fighting on screen",
+    "figure skating judges but for beating up demons"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Combat System Design for Action Games: Key Concepts and Styles",
+      "url": "https://dl.digra.org/index.php/dl/article/download/2805/2789/2848",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Devil May Cry",
+      "url": "https://en.wikipedia.org/wiki/Devil_May_Cry",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Style Meters and Play Aesthetics in Death of a Wish",
+      "url": "https://www.gamedeveloper.com/design/style-meters-and-play-aesthetics-in-death-of-a-wish",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

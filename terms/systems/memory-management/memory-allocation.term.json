@@ -1,0 +1,43 @@
+{
+  "term": "Memory allocation",
+  "aka": ["allocation"],
+  "meaning": "A program asks for a chunk of space to hold something while it runs, and gets it to use until it is given back.",
+  "definition": "Reservation of a block of memory for a program’s use, typically from stack or heap.",
+  "phrases": [
+    "how does my program get space for new objects",
+    "creating too many objects makes my game stutter",
+    "ask the computer for room to store an array at runtime",
+    "what happens when I write new in my code",
+    "malloc returned null and the program crashed",
+    "profiler shows bytes reserved every frame",
+    "grab some RAM while the program is running",
+    "memory giving to variables"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Gperftools Heap Profiler",
+      "url": "https://gperftools.github.io/gperftools/heapprofile.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event-Driven Simulation for Rapid Iterative Development of Distributed Space Flight Software",
+      "url": "https://arxiv.org/pdf/2505.12502",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "A Unified Theory of Garbage Collection",
+      "url": "https://web.eecs.umich.edu/~weimerw/2008-415/reading/bacon-garbage.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Internal fragmentation",
+      "url": "https://en.wikipedia.org/wiki/Internal_fragmentation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

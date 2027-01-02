@@ -1,0 +1,37 @@
+{
+  "term": "Factuality",
+  "aka": ["factual accuracy"],
+  "meaning": "Whether what the AI states is actually true in the real world, not just plausible or matching its sources.",
+  "definition": "Degree to which a model's claims agree with verifiable real-world facts.",
+  "phrases": [
+    "how true are the things the chatbot says",
+    "measure whether AI statements are actually correct",
+    "it sounds confident but the dates are wrong",
+    "check each claim against the real world",
+    "score for truthfulness of generated text",
+    "difference between matching the document and being true",
+    "reduce made up facts in answers",
+    "does the robot tell real stuff"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OneShield - the Next Generation of LLM Guardrails",
+      "url": "https://arxiv.org/pdf/2507.21170v2.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Aman's AI Journal • Primers • Factuality in LLMs",
+      "url": "https://aman.ai/primers/ai/factuality-in-LLMs/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Factuality in LLMs: Key Metrics and Improvement Strategies",
+      "url": "https://www.turing.com/resources/llm-factuality-guide",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

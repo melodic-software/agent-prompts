@@ -1,0 +1,43 @@
+{
+  "term": "Preference data",
+  "aka": ["Preference pairs", "Chosen-rejected pairs"],
+  "meaning": "Pairs of answers to the same question, marked with which one people liked better.",
+  "definition": "Data ranking model responses to the same prompt, used in preference alignment.",
+  "phrases": [
+    "dataset with a good answer and a worse answer",
+    "thumbs up versus thumbs down for training",
+    "which of these two replies is better, collected",
+    "what do I need to run DPO",
+    "chosen and rejected columns",
+    "humans comparing chatbot answers",
+    "ratings used to teach taste to a model",
+    "why does ChatGPT ask me to pick a response"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DPO Trainer (Hugging Face TRL)",
+      "url": "https://huggingface.co/docs/trl/dpo_trainer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods",
+      "url": "https://arxiv.org/html/2412.05579",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reinforcement learning from human feedback",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RouteLLM: An Open-Source Framework for Cost-Effective LLM Routing (LMSYS)",
+      "url": "https://lmsys.org/blog/2024-07-01-routellm/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

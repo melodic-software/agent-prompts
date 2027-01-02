@@ -16,33 +16,33 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "WebGPU Shading Language",
       "url": "https://www.w3.org/TR/WGSL/",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "File: warnings.tex | Debian Sources",
-      "url": "https://sources.debian.org/src/checker-framework-java/3.2.0%2Bds-3/docs/manual/warnings.tex",
-      "kind": "community",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Dafny Documentation",
+      "title": "Dafny Reference Manual",
       "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Overview | Odin Programming Language",
+      "title": "Odin overview",
       "url": "https://odin-lang.org/docs/overview/",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "File: warnings.tex | Debian Sources",
+      "url": "https://sources.debian.org/src/checker-framework-java/3.2.0%2Bds-3/docs/manual/warnings.tex",
+      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

@@ -1,0 +1,37 @@
+{
+  "term": "Dirty flag",
+  "aka": ["dirty bit"],
+  "meaning": "A little yes-or-no mark that says something has changed since the last time, so the costly recalculation or saving is done only when really needed.",
+  "definition": "Boolean marking changed data so derived values are recomputed or saved only when necessary.",
+  "phrases": [
+    "game recalculates everything each frame although nothing moved",
+    "want to rebuild only the map pieces that were edited",
+    "the little star next to the file name when it is unsaved",
+    "saving takes long, i want to skip it when nobody touched anything",
+    "word asks whether to save only if i actually typed something",
+    "i set a true or false when the object moves and look at it later",
+    "recalculate only if something changed marker",
+    "hotel door sign saying please clean, so staff skip untouched rooms, but in a program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Behind the scenes of modern web browsers",
+      "url": "https://web.dev/articles/howbrowserswork.md.txt",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Dirty page",
+      "url": "https://en.wikipedia.org/wiki/Dirty_page",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dirty Flag, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/dirty-flag.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "seccomp-bpf",
+  "aka": ["seccomp filter", "seccomp mode 2"],
+  "meaning": "A Linux program installs a small rule script that inspects each request it makes to the system's core, by number and simple values, and permits, refuses or kills.",
+  "definition": "Linux seccomp mode in which a BPF program filters each of a process's system calls.",
+  "phrases": [
+    "container program fails with operation not permitted although it runs as administrator",
+    "let my Linux program give up all system requests it never needs",
+    "how does Chrome on Linux keep a hijacked page from asking for more",
+    "my parser reads files from strangers, it may read, write and exit and nothing else",
+    "docker's default json profile that blocks about 44 calls",
+    "my program calls mkdir, linux says bad system call and it is dead",
+    "filter which kernel requests are allowed",
+    "doorman with a number list for linux programs: 0 may pass, 59 is thrown out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Seccomp BPF (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/userspace-api/seccomp_filter.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command-Line Reference",
+      "url": "https://bazel.build/reference/command-line-reference",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "EBPF",
+      "url": "https://en.wikipedia.org/wiki/EBPF",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "hardened_malloc",
+      "url": "https://github.com/GrapheneOS/hardened_malloc",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

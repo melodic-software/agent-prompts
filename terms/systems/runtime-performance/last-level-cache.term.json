@@ -1,0 +1,55 @@
+{
+  "term": "Last-level cache",
+  "aka": ["LLC"],
+  "meaning": "The final, biggest stash of fast memory on a processor, checked just before the computer has to go out to the slow main memory.",
+  "definition": "CPU cache farthest from the cores, whose misses go to main memory.",
+  "phrases": [
+    "What is the last fast memory checked before going to RAM?",
+    "My profiler counts misses right before the chip reads main memory",
+    "All cores fight over one shared memory area on the chip",
+    "Program slows sharply once data outgrows the processor's biggest fast memory",
+    "Why do neighboring programs on my server slow each other down?",
+    "shared processor memory before RAM",
+    "Is it the L1 thing, but the big far one?",
+    "Keep my game's data small enough to stay on the chip"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cache-Related Latency Issues in Segmented Cache Environment",
+      "url": "https://www.intel.com/content/www/us/en/docs/vtune-profiler/cookbook/2024-0/cache-misses-in-segmented-cache.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Relative Performance of a Multi-level Cache with Last-Level Cache Replacement: An Analytic Review",
+      "url": "https://arxiv.org/pdf/1307.6406",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "NUCAlloc: Fine-Grained Block Placement in Hashed Last-Level NUCA Caches",
+      "url": "https://par.nsf.gov/servlets/purl/10558984",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Jumanji: The Case for Dynamic NUCA in the Datacenter",
+      "url": "https://www.pdl.cmu.edu/PDL-FTP/associated/2020.micro.jumanji.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "CSCI 0300/1310: Fundamentals of Computer Systems",
+      "url": "https://cs.brown.edu/courses/csci0300/2022/notes/l12.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

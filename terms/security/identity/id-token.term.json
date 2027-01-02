@@ -1,0 +1,37 @@
+{
+  "term": "ID token",
+  "aka": [],
+  "meaning": "A signed note from the login service telling your app who just signed in.",
+  "definition": "JWT signed by an OpenID Provider, carrying claims about a user's authentication.",
+  "phrases": [
+    "after Sign in with Google I get a token about the user",
+    "which token holds the name and email",
+    "proof of who logged in, not permission to call things",
+    "difference from the access one in OAuth login",
+    "the JWT with sub and email after login",
+    "how does my app learn the user's identity",
+    "should I send this login token to my API",
+    "signed profile info returned by the provider"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenID Connect Core 1.0",
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9700: Best Current Practice for OAuth 2.0 Security",
+      "url": "https://www.rfc-editor.org/rfc/rfc9700",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Critical vulnerabilities in JSON Web Token libraries",
+      "url": "https://auth0.com/blog/critical-vulnerabilities-in-json-web-token-libraries/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

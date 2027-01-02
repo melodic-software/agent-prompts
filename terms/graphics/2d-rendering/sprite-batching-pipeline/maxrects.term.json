@@ -22,19 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "binpack2d 1.0.1",
-      "url": "https://docs.rs/crate/binpack2d/latest/source/src/binpack/maxrects.rs",
-      "kind": "official",
-      "checked": "2027-01-02"
-    },
-    {
-      "title": "go.dev",
-      "url": "https://pkg.go.dev/github.com/adinfinit/texpack/pack",
-      "kind": "official",
-      "checked": "2027-01-02"
-    },
-    {
-      "title": "gf-framework.readthedocs.io",
+      "title": "GFRectPacking2D - GF Framework",
       "url": "https://gf-framework.readthedocs.io/zh-cn/latest/reference/api/classes/GFRectPacking2D/",
       "kind": "official",
       "checked": "2027-01-02"
@@ -43,6 +31,18 @@
       "title": "Table of Contents",
       "url": "https://docs.monogame.net/api/Microsoft.Xna.Framework.Content.Pipeline.Graphics.MaxRectsBin.html",
       "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "binpack2d 1.0.1",
+      "url": "https://docs.rs/crate/binpack2d/latest/source/src/binpack/maxrects.rs",
+      "kind": "community",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "pack package - github.com/adinfinit/texpack/pack - Go Packages",
+      "url": "https://pkg.go.dev/github.com/adinfinit/texpack/pack",
+      "kind": "community",
       "checked": "2027-01-02"
     }
   ]

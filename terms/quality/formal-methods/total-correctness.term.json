@@ -1,0 +1,37 @@
+{
+  "term": "Total correctness",
+  "aka": [],
+  "meaning": "A promise that the program always finishes and that its answer is right.",
+  "definition": "Partial correctness combined with guaranteed termination.",
+  "phrases": [
+    "Prove it both stops and gives the right answer",
+    "Stronger guarantee than right answer if it ever ends",
+    "Dafny checks the result and that loops finish; what is that?",
+    "Verify an algorithm completely, including halting",
+    "Correctness plus no infinite loops",
+    "What extra is needed beyond a Hoare triple for full assurance?",
+    "fully right and always ends",
+    "Certify that the sort returns, and returns sorted"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Program Analysis",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hoare triple",
+      "url": "https://en.wikipedia.org/wiki/Hoare_triple",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Propositional Dynamic Logic (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/logic-dynamic/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

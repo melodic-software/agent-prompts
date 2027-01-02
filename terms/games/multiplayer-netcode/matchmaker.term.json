@@ -1,0 +1,43 @@
+{
+  "term": "Matchmaker",
+  "aka": ["matchmaking server"],
+  "meaning": "The behind-the-scenes service that takes people waiting to play, forms groups and sends them to a match.",
+  "definition": "Server component that groups waiting players into matches and assigns them a game server.",
+  "phrases": [
+    "what service puts waiting players together",
+    "I need a backend that forms lobbies automatically",
+    "press play and the system finds me opponents, what does that",
+    "server that decides who goes into which game",
+    "queue program that sends people to a host",
+    "build the part that pairs strangers online",
+    "the thing that is down when searching takes forever",
+    "software seating players into rooms by skill"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Matchmaking - Zero-K",
+      "url": "https://zero-k.info/mediawiki/Matchmaking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to Build and Design a Multiplayer Game | Unity",
+      "url": "https://unity.com/how-to/how-build-design-your-multiplayer-game",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Deterministic and Synchronous Computation Between Client and Server in Mobile Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/783d7d7c-8168-451b-a7e9-8de5a67db5a4/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The requirements of good matchmaking",
+      "url": "https://gamedeveloper.com/design/the-requirements-of-good-matchmaking",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

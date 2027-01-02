@@ -1,0 +1,37 @@
+{
+  "term": "Header file",
+  "aka": ["include file"],
+  "meaning": "The separate .h file that announces what functions and types exist so other files can use them.",
+  "definition": "C or C++ file of declarations that source files include to share an interface.",
+  "phrases": [
+    "what are the .h files for",
+    "declare functions in one file and use them in another",
+    "C++ has two files per class, why",
+    "changing one shared file recompiles half the project",
+    "#include at the top pulls in which kind of file",
+    "compiler says undeclared although the function exists elsewhere",
+    "file listing signatures without the code bodies",
+    "separate interface from implementation in C"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GNU C++ Library manual: ABI policy and guidelines",
+      "url": "https://gcc.gnu.org/onlinedocs/libstdc++/manual/abi.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command-Line Reference",
+      "url": "https://bazel.build/reference/command-line-reference",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

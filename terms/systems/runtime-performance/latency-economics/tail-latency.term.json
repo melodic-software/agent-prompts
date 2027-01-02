@@ -11,12 +11,15 @@
     "the p99 line on the dashboard that shoots up while the median stays flat",
     "i reload the page a hundred times, 99 are instant, one takes four seconds",
     "slowest few requests, rare long waits",
-    "most pizzas come hot but now and then one takes two hours, those bother me"
+    "most pizzas come hot but now and then one takes two hours, those bother me",
+    "p95 latency",
+    "p99",
+    "tail latency"
   ],
   "examples": [],
   "sources": [
     {
-      "title": "learn.microsoft.com",
+      "title": "Architecture strategies for monitoring workload reliability - Microsoft Azure Well-Architected Framework | Microsoft Learn",
       "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/monitoring",
       "kind": "official",
       "checked": "2027-01-01"
@@ -28,7 +31,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "brooker.co.za",
+      "title": "Latency Sneaks Up On You - Marc's Blog",
       "url": "https://brooker.co.za/blog/2021/08/05/utilization.html",
       "kind": "trade",
       "checked": "2027-01-01"

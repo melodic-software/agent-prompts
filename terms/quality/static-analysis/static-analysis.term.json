@@ -1,0 +1,49 @@
+{
+  "term": "Static analysis",
+  "aka": ["static code analysis"],
+  "meaning": "A tool reads your program without running it and points out likely mistakes and risky spots.",
+  "definition": "Program analysis that examines code without executing it to find defects or establish properties.",
+  "phrases": [
+    "Can a tool find bugs without running my program?",
+    "The editor underlines problems before I even start it",
+    "automatic scanner that reads source for mistakes",
+    "Add checks to the pipeline that inspect code without executing",
+    "tool warns a value might be empty there",
+    "robot reading my code for errors",
+    "check the whole project for risky patterns before release",
+    "stationary analysis of code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Static Analysis Results Interchange Format (SARIF) Version 2.1.0, OASIS",
+      "url": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Academic Prototyping - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/AcademicPrototyping.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tutorial on Static Inference of Numeric Invariants by Abstract Interpretation",
+      "url": "https://hal.science/hal-01657536/document",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Agentic AI Process Observability: Discovering Behavioral Variability",
+      "url": "https://ceur-ws.org/Vol-4087/paper3-Long.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fuzzing",
+      "url": "https://en.wikipedia.org/wiki/Fuzzing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

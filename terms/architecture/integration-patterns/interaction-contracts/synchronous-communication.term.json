@@ -11,7 +11,9 @@
     "paying by card at the till, everybody stands there until the terminal says approved",
     "the program just hangs on this line until the other server replies",
     "send request, block until reply",
-    "i stand at the counter and can't do anything else until the clerk is back"
+    "i stand at the counter and can't do anything else until the clerk is back",
+    "synchronous",
+    "sync"
   ],
   "examples": [],
   "sources": [

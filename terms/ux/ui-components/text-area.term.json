@@ -1,0 +1,31 @@
+{
+  "term": "Text area",
+  "aka": ["multiline text field"],
+  "meaning": "A bigger typing box on a form where you can write several lines, like a comment or a message, and press Enter for new lines.",
+  "definition": "Form control for entering and editing several lines of plain text.",
+  "phrases": [
+    "I want a bigger box where people can write a whole paragraph",
+    "typing box that lets you press Enter for a new line",
+    "what is the large empty rectangle under \"leave a comment\"",
+    "my form box only fits one line, I need more",
+    "long message field on a contact page",
+    "box for writing a review that has a drag corner to enlarge it",
+    "input that grows taller while I keep typing",
+    "is it called a big textbox or a paragraph box"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Text input, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/text-input/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Text Area UI Design: Best practices, Design variants & Examples",
+      "url": "https://mobbin.com/glossary/text-area",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

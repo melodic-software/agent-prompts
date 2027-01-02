@@ -1,0 +1,43 @@
+{
+  "term": "Incident triage",
+  "aka": ["triage"],
+  "meaning": "When a problem is reported, first judge quickly how bad it is, what comes first and who should handle it, before anyone digs into details.",
+  "definition": "Rapid initial assessment of a problem's severity, urgency and ownership.",
+  "phrases": [
+    "ten problems at once, which one do we look at first",
+    "quickly sort reported trouble by how bad it is",
+    "emergency room nurse decides who is seen first, but for computers",
+    "reports pour in and i don't know which to hand to whom",
+    "in mash they sort the wounded by who can't wait, i need that for bug reports",
+    "i read the report, give it a number, pick a team, next one",
+    "first look, how urgent, who takes it",
+    "in the mail room we sort the pile before opening anything, same for trouble at work"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for security incident response - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/incident-response",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CSIRT Services Framework (FIRST)",
+      "url": "https://www.first.org/standards/frameworks/csirts/csirt_services_framework_v2.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Site Reliability Engineering: Effective Troubleshooting",
+      "url": "https://sre.google/sre-book/effective-troubleshooting/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Being On-Call | PagerDuty Docs",
+      "url": "https://docs.pagerduty.com/ops-guides/incident-response-guide/being-oncall",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

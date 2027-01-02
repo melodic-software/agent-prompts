@@ -1,0 +1,43 @@
+{
+  "term": "Congestion window",
+  "aka": ["cwnd"],
+  "meaning": "How much data a sender allows itself to have on the way before hearing back, grown when things go well and shrunk on trouble.",
+  "definition": "Sender-side limit on unacknowledged data in flight, adjusted by congestion control.",
+  "phrases": [
+    "download starts slow and then speeds up",
+    "how does a sender decide how fast to push data",
+    "transfer speed halves after a lost packet",
+    "sawtooth graph of sending rate in networking class",
+    "limit of bytes in flight before an acknowledgment",
+    "cwnd value in ss output on Linux",
+    "long distance copy never reaches full bandwidth",
+    "traffic jam window size"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9002: QUIC Loss Detection and Congestion Control",
+      "url": "https://www.rfc-editor.org/rfc/rfc9002",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "tcp(7): Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/tcp.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TCP congestion control",
+      "url": "https://en.wikipedia.org/wiki/TCP_congestion_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High Performance Browser Networking: HTTP/2",
+      "url": "https://hpbn.co/http2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

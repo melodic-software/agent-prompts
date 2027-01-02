@@ -1,0 +1,37 @@
+{
+  "term": "Bucket (object storage)",
+  "aka": ["container"],
+  "meaning": "The top-level named box in online file storage where you put uploaded files and decide who may reach them.",
+  "definition": "Top-level namespace in object storage that holds objects and their access settings.",
+  "phrases": [
+    "Where do uploaded files go in cloud storage?",
+    "I need a named place online to dump app uploads",
+    "Our private files were public because of one storage setting",
+    "The top folder-like thing in cloud file storage",
+    "make a new box for user avatars in the cloud",
+    "Setting who can read files in an online store",
+    "Is it a cloud folder but the very first level?",
+    "Each environment should get its own separate file area online"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is Amazon S3?",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "About Cloud Storage buckets | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/storage/docs/bucketnaming",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "AIS Buckets: Design and Operations",
+      "url": "https://docs.nvidia.com/aistore/bucket.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

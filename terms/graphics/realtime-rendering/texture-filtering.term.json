@@ -1,0 +1,49 @@
+{
+  "term": "Texture filtering",
+  "aka": ["filtering"],
+  "meaning": "How a picture wrapped on a surface is smoothed or left blocky when it appears bigger, smaller or slanted on screen.",
+  "definition": "Method of computing a sampled color from texels when texels and screen pixels do not match.",
+  "phrases": [
+    "textures look blurry when I get close",
+    "pixel art sprites come out smeared in my engine",
+    "setting that smooths pictures stretched on 3D surfaces",
+    "ground looks shimmery and noisy far away",
+    "choose between blocky and smooth enlarged images in game",
+    "graphics option that sharpens floors seen at an angle",
+    "how does the GPU pick a color between image pixels",
+    "old game look with crisp squares on walls"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Collaborative Texture Filtering",
+      "url": "https://arxiv.org/pdf/2506.17770",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Parameterization-Aware MIP-Mapping",
+      "url": "https://people.engr.tamu.edu/schaefer/research/ParamAwareMIP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cartoon Style Rendering",
+      "url": "https://cg.tuwien.ac.at/courses/Seminar/WS2007/comicstyle.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Texture filtering",
+      "url": "https://en.wikipedia.org/wiki/Texture_filtering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems: Fast Filter-Width Estimates with Texture Maps",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-iv-image-processing/chapter-25-fast-filter-width-estimates-texture-maps",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

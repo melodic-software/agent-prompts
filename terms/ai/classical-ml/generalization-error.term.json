@@ -16,16 +16,16 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "3.1. Cross-validation: evaluating estimator performance — scikit-learn 1.10.0 documentation",
+      "title": "Cross-validation, scikit-learn",
       "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
       "kind": "official",
       "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
     }
   ]
 }

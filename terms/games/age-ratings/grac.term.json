@@ -1,0 +1,37 @@
+{
+  "term": "GRAC",
+  "aka": ["Game Rating and Administration Committee"],
+  "meaning": "The official South Korean body that gives games their age labels before they can be offered there.",
+  "definition": "South Korean public ratings board that classifies games and oversees their ratings.",
+  "phrases": [
+    "Who rates games in South Korea?",
+    "I need to publish my mobile game in Korea legally",
+    "Korean age label organization for video games",
+    "Why can my game not launch in Korea yet?",
+    "government committee in Korea that approves games",
+    "what is the Korean version of the American game raters",
+    "saw a square Korean age icon during a game loading screen",
+    "submitting a title for a Korean age classification"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Age ratings values and definitions - App information - Reference - App Store Connect - Help - Apple Developer",
+      "url": "https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Content rating requirements for apps, games, and the ads served on both - Play Console Help",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9859655",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video game content rating system",
+      "url": "https://en.wikipedia.org/wiki/Video_game_content_rating_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

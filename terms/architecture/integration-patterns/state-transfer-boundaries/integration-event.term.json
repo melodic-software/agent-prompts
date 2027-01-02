@@ -1,0 +1,31 @@
+{
+  "term": "Integration event",
+  "aka": [],
+  "meaning": "After one part of a large system has finished and saved something, it announces that fact in an agreed form meant for separate, independently run parts.",
+  "definition": "Event published across services or applications about a committed change, with a public contract.",
+  "phrases": [
+    "tell the other services an order was paid, after it is saved",
+    "announce changes to other teams' services without exposing our internals",
+    "which messages may leave our service and which stay inside",
+    "other teams break whenever we rename something in our internal messages",
+    "microsoft's eshop sample sends one after a price change so the basket part hears of it",
+    "first the order is saved, then a message goes out to all the other teams' programs",
+    "public announcement between services after saving",
+    "the press office tells the outside world, the gossip in the corridor stays inside"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Implementing event-based communication between microservices (integration events)",
+      "url": "https://learn.microsoft.com/en-us/dotnet/architecture/microservices/multi-container-microservice-net-applications/integration-event-based-microservice-communications",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event-driven architecture",
+      "url": "https://en.wikipedia.org/wiki/Event-driven_architecture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

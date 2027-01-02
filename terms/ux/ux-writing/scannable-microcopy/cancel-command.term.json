@@ -1,0 +1,31 @@
+{
+  "term": "Cancel command",
+  "aka": ["cancel", "cancel action"],
+  "meaning": "The button for \"never mind\": it backs out of what you started, and nothing that you changed in this window takes effect.",
+  "definition": "Command that abandons an operation before completion, discarding pending changes.",
+  "phrases": [
+    "I opened the settings by mistake and want to leave without changing anything",
+    "what to call the button that backs out and keeps everything as before",
+    "the file is still copying, how do I call it off",
+    "customers are afraid to open the dialog because they see no way out unharmed",
+    "photoshop: i played with the sliders and then pressed the button beside ok to forget it all",
+    "i started to order, changed my mind, and need the button next to ok",
+    "forget it, leave everything alone",
+    "i pressed print but i don't want it anymore, what do i press"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Command Buttons, Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/uxguide/ctrl-command-buttons",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cancel vs Close: Design to Distinguish the Difference - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/cancel-vs-close/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

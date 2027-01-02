@@ -1,0 +1,31 @@
+{
+  "term": "Log aggregation",
+  "aka": ["centralized logging"],
+  "meaning": "Gathering the diary messages of all your programs and servers into one searchable place.",
+  "definition": "Collecting logs from many sources into one store where they can be searched and analyzed together.",
+  "phrases": [
+    "search messages from all servers in one place",
+    "I keep logging into each machine to read error files",
+    "collect output from every container somewhere central",
+    "files vanish when the server is destroyed, keep the records",
+    "one screen to grep everything our services printed",
+    "ship log files to a single system",
+    "trace an error that happened across several programs",
+    "central place for all the app printouts"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "NIST SP 800-92: Guide to Computer Security Log Management",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Log management",
+      "url": "https://en.wikipedia.org/wiki/Log_management",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

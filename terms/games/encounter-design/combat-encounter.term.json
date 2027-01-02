@@ -1,0 +1,31 @@
+{
+  "term": "Combat encounter",
+  "aka": ["encounter"],
+  "meaning": "One particular battle in a game, from the moment enemies appear until it is over.",
+  "definition": "Self-contained fight with its own enemies, space and conditions for ending.",
+  "phrases": [
+    "one single fight against a group in a level",
+    "what do you call each battle room",
+    "this skirmish by the bridge is too hard",
+    "the unit designers use for a fight section",
+    "a chunk of gameplay where enemies attack then stop",
+    "I need three different battles for my dungeon",
+    "ambush scene as one piece of level content",
+    "from enemies appearing to the last one defeated"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "System Reference Document 5.1",
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Level Design Book: Encounter design",
+      "url": "https://book.leveldesignbook.com/process/combat/encounter",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

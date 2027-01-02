@@ -1,0 +1,43 @@
+{
+  "term": "JavaScript engine",
+  "aka": ["JS engine"],
+  "meaning": "The part of a browser or server runtime that actually runs the script code and makes it fast.",
+  "definition": "Program that parses, compiles and executes JavaScript, managing its memory, inside a browser or runtime.",
+  "phrases": [
+    "what actually runs the code inside a browser",
+    "V8 and SpiderMonkey, what kind of thing are those",
+    "why is my script faster in one browser",
+    "the part of Node that executes my code",
+    "component that turns script into machine instructions",
+    "how does a browser understand JS",
+    "thing separate from drawing the page that runs logic",
+    "embed a script runner inside my app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The cost of JavaScript in 2019 - V8",
+      "url": "https://v8.dev/blog/cost-of-javascript-2019",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TSConfig Reference, TypeScript",
+      "url": "https://www.typescriptlang.org/tsconfig/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebAssembly Garbage Collection (WasmGC) now enabled by default in Chrome",
+      "url": "https://developer.chrome.com/blog/wasmgc",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Web Workers (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

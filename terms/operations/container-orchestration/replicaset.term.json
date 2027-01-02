@@ -1,0 +1,43 @@
+{
+  "term": "ReplicaSet",
+  "aka": [],
+  "meaning": "Keeps the wanted number of identical copies running and starts a new one if one dies.",
+  "definition": "Kubernetes controller object that keeps a stated number of identical pods running.",
+  "phrases": [
+    "keep three copies of my app alive always",
+    "a crashed copy gets replaced on its own",
+    "what sits between a deployment and its pods",
+    "old ones with zero pods keep showing in the list",
+    "make sure the count of clones stays right",
+    "if I delete a pod it comes back, why",
+    "automatic backup copies of the same program",
+    "the replicate group thing in cluster output"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary | Kubernetes",
+      "url": "https://kubernetes.io/docs/reference/glossary/?all=true",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Disruption: Karpenter documentation",
+      "url": "https://karpenter.sh/docs/concepts/disruption/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kubernetes",
+      "url": "https://en.wikipedia.org/wiki/Kubernetes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kubernetes Deployment Strategies In 2026 | Octopus",
+      "url": "https://octopus.com/devops/kubernetes-deployments/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

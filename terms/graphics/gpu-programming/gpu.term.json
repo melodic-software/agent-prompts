@@ -16,39 +16,39 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer graphics",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "arxiv.org",
-      "url": "https://arxiv.org/pdf/1908.05845",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "LearnOpenGL - Framebuffers",
-      "url": "https://learnopengl.com/Advanced-OpenGL/Framebuffers",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "What Is a GPU? How It Works, Types & Uses",
       "url": "https://unity.com/glossary/graphics-processing-unit-gpu",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "eprints.bournemouth.ac.uk",
+      "title": "Applying Effects — OpenToonz 1.7.1 documentation",
+      "url": "https://opentoonz.readthedocs.io/en/latest/applying_special_fx.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video Game Graphics and Players’ Perception of Subjective Realism",
       "url": "https://eprints.bournemouth.ac.uk/35717/8/NESTOROVA%2C%20Viktoria_M.Res._2020.pdf",
       "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "Applying Effects — OpenToonz 1.7.1 documentation",
-      "url": "https://opentoonz.readthedocs.io/en/latest/applying_special_fx.html",
-      "kind": "official",
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Framebuffers",
+      "url": "https://learnopengl.com/Advanced-OpenGL/Framebuffers",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

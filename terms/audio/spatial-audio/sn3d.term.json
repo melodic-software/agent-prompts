@@ -1,0 +1,43 @@
+{
+  "term": "SN3D",
+  "aka": [],
+  "meaning": "The agreed way of scaling the level of each channel in a full-sphere sound format so tools read it the same.",
+  "definition": "Ambisonics normalization convention applying Schmidt semi-normalization to spherical harmonic channels, used by AmbiX.",
+  "phrases": [
+    "360 audio levels are wrong between two plugins",
+    "scaling convention option next to channel order",
+    "what does the AmbiX setting use for channel levels",
+    "height channels too loud after conversion",
+    "choose between two normalization choices for sphere audio",
+    "old recordings need converting before upload to headset video",
+    "why do decoders ask how channels are scaled",
+    "level convention for surround sphere channels"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "hoa - Faust Libraries",
+      "url": "https://faustlibraries.grame.fr/libs/hoa/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to ambisonic audio • Ambisonic audio • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/audio/ambisonic/ambisonic",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Signal Flow and Effects in Ambisonic Productions | Springer Nature Link",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-17207-7_5",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ambisonic decoding",
+      "url": "https://en.wikipedia.org/wiki/Ambisonic_decoding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

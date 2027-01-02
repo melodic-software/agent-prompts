@@ -1,0 +1,43 @@
+{
+  "term": "Test runner",
+  "aka": [],
+  "meaning": "The program that finds your tests, runs them all and tells you which passed or failed.",
+  "definition": "Tool that discovers, executes and reports automated tests.",
+  "phrases": [
+    "which tool actually executes my tests",
+    "one command to run everything and show red or green",
+    "something like Jest or pytest, what is that called",
+    "my tests are not being picked up",
+    "show which checks failed in the terminal",
+    "run only one test file while coding",
+    "rerun tests automatically when I save",
+    "the thing that counts passes and failures"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GoogleTest: Advanced Topics",
+      "url": "https://google.github.io/googletest/advanced.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "unittest — Unit testing framework — Python 3.15.3 documentation",
+      "url": "https://docs.python.org/3/library/unittest.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command-line API, Node.js",
+      "url": "https://nodejs.org/api/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unit testing best practices - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

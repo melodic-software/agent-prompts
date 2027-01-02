@@ -1,0 +1,31 @@
+{
+  "term": "Smart material",
+  "aka": [],
+  "meaning": "A ready-made surface look that automatically puts wear on edges and dirt in creases of whatever model gets it.",
+  "definition": "Layered texturing preset whose masks adapt to each model’s baked curvature and ambient occlusion.",
+  "phrases": [
+    "preset that adds edge wear and grime automatically",
+    "drag a rusty metal look onto any model and it adapts",
+    "Substance Painter ready made surface with automatic dirt",
+    "reuse the same weathering on many props",
+    "scratches should appear on corners without hand painting",
+    "material that knows where the crevices are",
+    "one click worn paint effect that follows the shape",
+    "consistent texturing recipe across assets"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Create a Unique Stroke Effect for Animation - Adobe Substance 3D",
+      "url": "https://www.adobe.com/products/substance3d/magazine/how-make-unique-stroke-effect-stylized-animation-short.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Smart Materials - Mixer 2021 - MTS - 2021",
+      "url": "https://docs.quixel.com/mixer/1/en/topic/smart-materials",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

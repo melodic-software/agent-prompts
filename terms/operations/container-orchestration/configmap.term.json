@@ -1,0 +1,37 @@
+{
+  "term": "ConfigMap",
+  "aka": [],
+  "meaning": "A place in the cluster to keep plain settings so you can change them without rebuilding the program.",
+  "definition": "Kubernetes object that holds non-confidential key-value settings for pods to read.",
+  "phrases": [
+    "put settings outside my container so I can change them",
+    "where do plain configuration values live in the cluster",
+    "same app needs different settings in test and live",
+    "mount a settings file into a running pod",
+    "avoid rebuilding just to change a value",
+    "non secret environment variables for many pods",
+    "the key value thing that is not for passwords",
+    "my app cannot find its settings file in the cluster"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary | Kubernetes",
+      "url": "https://kubernetes.io/docs/reference/glossary/?all=true",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Best practices for GKE scalability | Google Kubernetes Engine (GKE) | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/planning-scalability",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kubernetes",
+      "url": "https://en.wikipedia.org/wiki/Kubernetes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

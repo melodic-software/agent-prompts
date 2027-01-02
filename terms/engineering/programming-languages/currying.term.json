@@ -1,0 +1,31 @@
+{
+  "term": "Currying",
+  "aka": [],
+  "meaning": "Turning a function that needs several inputs at once into steps that accept one input each, returning the next step.",
+  "definition": "Transformation of a function with several arguments into a chain of functions that each take one.",
+  "phrases": [
+    "function that returns a function that returns a function",
+    "calling something like add(1)(2)(3) in javascript",
+    "give some inputs now and the rest later",
+    "Haskell functions only take one thing at a time, why",
+    "I want to preset the first setting of a function",
+    "split a three input function into single input steps",
+    "arrows chained like a then b then c in code",
+    "named after a person, not the food, functional coding"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Alpha equivalence",
+      "url": "https://en.wikipedia.org/wiki/Alpha_equivalence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "currying from FOLDOC",
+      "url": "https://foldoc.org/currying",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

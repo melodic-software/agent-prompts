@@ -1,0 +1,49 @@
+{
+  "term": "Performance testing",
+  "aka": ["performance test"],
+  "meaning": "Measuring how fast and steady a program is and how much memory and power it needs.",
+  "definition": "Testing that measures speed, responsiveness, resource use and stability under a given workload.",
+  "phrases": [
+    "check if my game runs fast enough on target hardware",
+    "measure how slow the app gets with many users",
+    "find out which level eats all the memory",
+    "testers record frame times in every area",
+    "will our server cope on the busy day",
+    "I want numbers on speed before release",
+    "does it stay quick after hours of running",
+    "benchmark the program and compare with the goal"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture Strategies for Performance Testing - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/da-dk/azure/well-architected/performance-efficiency/performance-test",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards effective assessment of steady state performance in Java software",
+      "url": "https://link.springer.com/article/10.1007/s10664-022-10247-x",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software performance testing",
+      "url": "https://en.wikipedia.org/wiki/Software_performance_testing",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Google SRE - Stress Testing: Build Confidence in System",
+      "url": "https://sre.google/sre-book/testing-reliability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game development stages shown through 3D environment design software",
+      "url": "https://game-ace.com/blog/game-development-stages/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "p99",
+  "aka": ["99th percentile"],
+  "meaning": "The time only the slowest one in a hundred exceed, showing how bad it gets near the worst.",
+  "definition": "Percentile at or below which 99 percent of measurements fall.",
+  "phrases": [
+    "How slow are the unluckiest one percent of requests?",
+    "Number where ninety-nine of a hundred are faster",
+    "Rare but painful slowness, how to put a figure on it?",
+    "The top line in latency charts",
+    "Big customers hit long waits occasionally; what metric shows that?",
+    "Nearly worst case response time without the single freak value",
+    "the 99 number engineers argue about",
+    "Set a strict speed promise covering almost every request"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for monitoring workload performance - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/monitoring",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Debezium connector for PostgreSQL - Debezium Documentation",
+      "url": "https://debezium.io/documentation/reference/stable/connectors/postgresql.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Key metrics for LLM inference",
+      "url": "https://handbook.modular.com/llm-inference-basics/llm-inference-metrics/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "On Coordinated Omission",
+      "url": "https://www.scylladb.com/2021/04/22/on-coordinated-omission/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

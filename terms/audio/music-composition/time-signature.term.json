@@ -1,0 +1,49 @@
+{
+  "term": "Time signature",
+  "aka": ["meter signature"],
+  "meaning": "The two stacked numbers that tell how to count the beats in each group of the music.",
+  "definition": "Notation giving the meter as the number and value of notes in each bar.",
+  "phrases": [
+    "two numbers stacked at the start of sheet music",
+    "is this song counted in threes or fours",
+    "waltz feel versus march feel, how to specify",
+    "music that counts to seven and feels lopsided",
+    "set how many beats per group in my software",
+    "fraction looking thing next to the clef",
+    "why does my loop not line up in groups of four",
+    "tell the composer I want a swaying six count"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Ontario Curriculum Grades 1-8: The Arts",
+      "url": "https://www.edu.gov.on.ca/eng/curriculum/elementary/arts18b09curr.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Time signature",
+      "url": "https://en.wikipedia.org/wiki/Time_signature",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LilyPond Music Glossary",
+      "url": "https://lilypond.org/doc/v2.24/Documentation/music-glossary-big-page.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TIME SIGNATURE | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/time-signature",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "TIME SIGNATURE Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/time-signature",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Grade axis",
+  "aka": ["GRAD axis", "GRAD"],
+  "meaning": "A slider built into an adjustable lettering file that makes strokes slightly heavier or lighter while every letter keeps its exact width.",
+  "definition": "Variable font axis that adjusts stroke weight without changing advance widths.",
+  "phrases": [
+    "thicken text on hover without the words around it moving",
+    "which slider makes letters darker but keeps the line breaks",
+    "dark mode text looks too heavy and I use an adjustable font file",
+    "menu items jump when they get bolder on mouseover, is there another slider for that",
+    "material symbols has a setting next to weight that goes from -25 to 200",
+    "i drag the control and the letters darken, but the paragraph doesn't budge",
+    "font slider darker strokes same width",
+    "a knob for how dark the letters look that never pushes the neighbors away"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Material Symbols guide - Google Fonts",
+      "url": "https://developers.google.com/fonts/docs/material_symbols",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "raw.githubusercontent.com",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/cc-by-sa/knowledge/glossary/terms/grade_axis/content.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

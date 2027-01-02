@@ -16,25 +16,13 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "DIB File | Cloudinary",
-      "url": "https://cloudinary.com/glossary/dib-file",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Texture Atlas Settings",
+      "title": "Texture settings - TexturePacker",
       "url": "https://www.codeandweb.com/texturepacker/documentation/texture-settings",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Glossary - Blender 5.3 Manual",
+      "title": "Glossary - Blender Manual",
       "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
       "kind": "official",
       "checked": "2027-01-01"
@@ -43,6 +31,12 @@
       "title": "Importing images — Godot Engine (stable) documentation in English",
       "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_images.html",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

@@ -1,0 +1,43 @@
+{
+  "term": "Radiative transfer equation",
+  "aka": ["RTE"],
+  "meaning": "The master formula for how light gains and loses brightness while passing through fog, smoke or cloud.",
+  "definition": "Equation for how radiance changes along a ray through an absorbing, emitting and scattering medium.",
+  "phrases": [
+    "the math behind rendering smoke and clouds correctly",
+    "formula for light traveling through fog",
+    "what is ray marching actually solving",
+    "equation with emission, loss and bounce terms in volumes",
+    "physics basis of volumetric path tracing",
+    "like the rendering equation but for murky stuff",
+    "NeRF integral comes from which formula",
+    "how light changes step by step through a medium"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Real-time rendering of underwater scenes based on data and an approximation to multiple scattering",
+      "url": "https://zaguan.unizar.es/record/128657/files/TAZ-TFM-2022-1369.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SeaThru-NeRF: Neural Radiance Fields in Scattering Media",
+      "url": "https://arxiv.org/pdf/2304.07743",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rendering Particles in a Shaft of Light",
+      "url": "https://userpages.cs.umbc.edu/olano/635/shin7.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Scalable and Production Ready Sky and Atmosphere Rendering Technique",
+      "url": "https://sebh.github.io/publications/egsr2020.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

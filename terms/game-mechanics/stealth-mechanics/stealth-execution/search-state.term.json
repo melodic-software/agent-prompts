@@ -11,7 +11,10 @@
     "metal gear solid, countdown in the corner of the screen while soldiers poke around for me",
     "they walk around with flashlights and say i know you're here somewhere",
     "enemies lost player still looking",
-    "hide and seek when the seeker knows which room you are in"
+    "hide and seek when the seeker knows which room you are in",
+    "search",
+    "hunt",
+    "search phase"
   ],
   "examples": [
     {
@@ -23,13 +26,13 @@
   ],
   "sources": [
     {
-      "title": "gameaipro.com",
+      "title": "Looking for Trouble: Making NPCs Search Realistically",
       "url": "https://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter27_Looking_for_Trouble_Making_NPCs_Search_Realistically.pdf",
       "kind": "trade",
       "checked": "2027-01-01"
     },
     {
-      "title": "gamedesignskills.com",
+      "title": "Combat Design, Mechanics and Systems for Satisfying Game Combat",
       "url": "https://gamedesignskills.com/game-design/combat-design/",
       "kind": "trade",
       "checked": "2027-01-01"

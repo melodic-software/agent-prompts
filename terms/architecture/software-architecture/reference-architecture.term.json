@@ -1,0 +1,43 @@
+{
+  "term": "Reference architecture",
+  "aka": [],
+  "meaning": "A recommended blueprint for a certain kind of system that teams copy and adapt.",
+  "definition": "Template architecture for a class of systems, defining standard components, relationships and recommended practices.",
+  "phrases": [
+    "standard blueprint for building this kind of system",
+    "vendor diagram showing the recommended way to set it up",
+    "starting design so teams do not invent from scratch",
+    "example layout of services for a web shop",
+    "is there a proven pattern for the whole system",
+    "company approved diagram every new project follows",
+    "template of components and how they connect",
+    "best practice picture of how such apps are put together"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecting disaster recovery for cloud infrastructure outages | Cloud Architecture Center | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/architecture/disaster-recovery",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecture Strategies for Designing a Workload Development Supply Chain - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/workload-supply-chain",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Self-hosted runners reference, GitHub Docs",
+      "url": "https://docs.github.com/en/actions/reference/runners/self-hosted-runners",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is an Internal Developer Platform?",
+      "url": "https://internaldeveloperplatform.org/what-is-an-internal-developer-platform/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

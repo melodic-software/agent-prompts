@@ -1,0 +1,43 @@
+{
+  "term": "NAS",
+  "aka": ["network-attached storage"],
+  "meaning": "A small box of disks plugged into the home or office network so that every computer can open the same folders.",
+  "definition": "Dedicated storage server that shares files with other computers over a network.",
+  "phrases": [
+    "A box at home where all our computers save files",
+    "I want my own private cloud on a shelf",
+    "Shared folder drive that plugs into the router",
+    "Where should a small studio keep project files everyone opens?",
+    "device with several disks for family photo backups",
+    "The little server my friend streams his movies from",
+    "Is it an external drive but for the whole Wi-Fi?",
+    "Editors need to reach the same footage over the office network"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Project Folder Setup | Blender Studio",
+      "url": "https://studio.blender.org/tools/tools/scripts/project-tools/folder_structure_setup",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NAS Definition - What is a NAS?",
+      "url": "https://techterms.com/definition/nas",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Cloud saving",
+      "url": "https://en.wikipedia.org/wiki/Cloud_saving",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Network Attached Storage (NAS)? | IBM",
+      "url": "https://www.ibm.com/think/topics/network-attached-storage",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

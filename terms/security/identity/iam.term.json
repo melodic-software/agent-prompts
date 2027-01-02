@@ -1,0 +1,37 @@
+{
+  "term": "IAM",
+  "aka": ["identity and access management"],
+  "meaning": "Managing who people and programs are, and what each one is allowed to do, in one place.",
+  "definition": "Discipline and systems that manage digital identities and control their access to resources.",
+  "phrases": [
+    "control who can do what in our cloud account",
+    "manage logins and permissions for all staff",
+    "access denied, where are the permission settings",
+    "new employee needs the right rights, leaver loses them",
+    "give a program only the powers it needs",
+    "system of users roles and policies",
+    "AWS screen with users and policies",
+    "security area about accounts and what they may open"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for identity and access management - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/identity-access",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Authorization",
+      "url": "https://en.wikipedia.org/wiki/Authorization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is tokenization?",
+      "url": "https://www.ibm.com/think/topics/tokenization",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

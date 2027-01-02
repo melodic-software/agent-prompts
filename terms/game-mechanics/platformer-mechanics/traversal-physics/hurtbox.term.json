@@ -1,0 +1,50 @@
+{
+  "term": "Hurtbox",
+  "aka": ["vulnerability box"],
+  "meaning": "The invisible part of a character that can actually be struck; often smaller than the drawing, so near misses pass through hair or a cape.",
+  "definition": "Invisible area of a character where attacks can register hits.",
+  "phrases": [
+    "bullet went through my ship's wing and I did not die",
+    "make only the middle of the character count as being struck",
+    "tiny glowing dot in bullet hell shooters is the only part that matters",
+    "players complain they die when only the hat is touched, i want the hat not to count",
+    "touhou lets bullets pass through the girl's dress unless they touch her middle",
+    "the arrow went through my cape and nothing happened",
+    "body area where hits count",
+    "tailor: the coat is much bigger than the body inside, hits on cloth don't matter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Combat System Design for Action Games: Key Concepts and Styles",
+      "url": "https://dl.digra.org/index.php/dl/article/download/2805/2789/2848",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "glossary.infil.net",
+      "url": "https://glossary.infil.net/json/glossary.json",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hitbox vs. Hurtbox in Games: Meaning, Difference",
+      "url": "https://gamedesignskills.com/?p=33184",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hurtbox, SmashWiki",
+      "url": "https://www.ssbwiki.com/Hurtbox",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Jump to content",
+      "url": "https://en.wiktionary.org/wiki/Appendix:Glossary_of_fighting_games",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

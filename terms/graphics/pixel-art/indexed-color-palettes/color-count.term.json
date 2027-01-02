@@ -1,0 +1,50 @@
+{
+  "term": "Color count",
+  "aka": [],
+  "meaning": "How many different colors a small picture made of little squares uses in total, often kept low on purpose as a limit.",
+  "definition": "Number of distinct colors in a sprite or image, often deliberately limited.",
+  "phrases": [
+    "how many different colors should my small game character have",
+    "challenge to draw a picture with only eight colors",
+    "my drawing has hundreds of nearly identical shades, I want fewer",
+    "i kept picking new shades and lost track of how many there are",
+    "on pico-8 i may only use sixteen, how do i see if i'm over",
+    "the program says 347 and my tutor says 12 would be enough",
+    "number of shades used small drawing",
+    "every extra thread costs me, how many does this tiny embroidery picture need"
+  ],
+  "examples": [
+    {
+      "work": "Game Boy",
+      "kind": "device",
+      "year": null,
+      "how": "The original handheld shows only four shades."
+    },
+    {
+      "work": "PICO-8",
+      "kind": "software",
+      "year": null,
+      "how": "Its games draw from a small fixed set of colors."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pixel art",
+      "url": "https://en.wikipedia.org/wiki/Pixel_art",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pixelblog - 47 - Tiny Pixels — SLYNYRD",
+      "url": "https://www.slynyrd.com/blog/2023/11/26/pixelblog-47-tiny-pixels",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Pixel Art Tutorial (Pixel Joint)",
+      "url": "https://pixeljoint.com/forum/forum_posts.asp?TID=11299",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

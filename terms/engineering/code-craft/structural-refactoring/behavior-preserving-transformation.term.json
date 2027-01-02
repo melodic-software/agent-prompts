@@ -11,7 +11,9 @@
     "what intellij promises when it renames something across the project",
     "i moved things around and all the tests are still green",
     "same output different internal structure",
-    "rewiring the house while every switch still turns on the same lamp"
+    "rewiring the house while every switch still turns on the same lamp",
+    "behavior preservation",
+    "behavior-preserving change"
   ],
   "examples": [],
   "sources": [

@@ -1,0 +1,31 @@
+{
+  "term": "Theta*",
+  "aka": [],
+  "meaning": "A route search on a grid that checks as it goes whether it can skip corners, so routes run straight in any direction, not only along the squares.",
+  "definition": "Any-angle A* variant that links a node directly to its parent's parent when in line of sight.",
+  "phrases": [
+    "route search on squares that also gives straight lines at odd slopes",
+    "shortest way on a grid without turns of only 45 degrees",
+    "search that looks back for a clear view and skips corners",
+    "no cleaning up afterwards, the grid search itself should give straight lines",
+    "search named after a greek letter, i read about it on aigamedev",
+    "each square asks if its grandparent can see it, then forgets the one between",
+    "grid search line of sight parent",
+    "hiker looks back, if i still see the last signpost, the bends don't count"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Theta*",
+      "url": "https://en.wikipedia.org/wiki/Theta*",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Grid pathfinding optimizations",
+      "url": "https://www.redblobgames.com/pathfinding/grids/algorithms.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

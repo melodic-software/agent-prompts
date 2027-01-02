@@ -1,0 +1,37 @@
+{
+  "term": "Cursor lock",
+  "aka": ["mouse capture", "mouse grab", "pointer lock"],
+  "meaning": "The mouse arrow disappears and stays inside the game so you can look around freely.",
+  "definition": "State that hides and confines the mouse cursor so movement drives the game.",
+  "phrases": [
+    "my mouse leaves the game window while aiming",
+    "hide the arrow and keep turning the camera endlessly",
+    "clicking outside the game when I try to look around",
+    "first person view stops turning at screen edge",
+    "how do I get my pointer back after clicking in",
+    "trap the mouse inside the window",
+    "cursor drifts onto my second monitor during play",
+    "browser says press escape to show your cursor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pointer Lock 2.0",
+      "url": "https://www.w3.org/TR/pointerlock-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exporting for the Web — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_web.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pointer Lock API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Pointer_Lock_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "term": "Congestion control",
+  "aka": [],
+  "meaning": "Senders adjust their speed to what the shared network can bear, so that it does not clog up and collapse for everyone.",
+  "definition": "Sender-side mechanisms that adjust the sending rate to available network capacity to prevent congestion collapse.",
+  "phrases": [
+    "how does a download find the right speed without flooding the line",
+    "slow down sending when the network between us is overloaded",
+    "video call lowers its quality when the train's connection gets worse",
+    "my homemade file sender floods the office line and everybody else suffers",
+    "in 1986 the early internet slowed to almost nothing, what did they change in senders",
+    "download starts slow, gets faster, then eases off when my sister starts hers",
+    "sender adapts to crowded network",
+    "everybody eases off the gas so the motorway doesn't jam"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 7567: IETF Recommendations Regarding Active Queue Management",
+      "url": "https://www.rfc-editor.org/rfc/rfc7567",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "tcp(7): Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/tcp.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TCP congestion control",
+      "url": "https://en.wikipedia.org/wiki/TCP_congestion_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Congestion in WebRTC: detection and bandwidth control",
+      "url": "https://bloggeek.me/webrtcglossary/congestion/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Connection coalescing experiments (Cloudflare)",
+      "url": "https://blog.cloudflare.com/connection-coalescing-experiments/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "concurrency-limits (Netflix)",
+      "url": "https://github.com/Netflix/concurrency-limits",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

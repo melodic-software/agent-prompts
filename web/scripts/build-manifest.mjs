@@ -42,6 +42,7 @@ const outDir = path.join(webDir, "src", "generated");
 const outFile = path.join(outDir, "manifest.json");
 const catalogFile = path.join(webDir, "public", "catalog.json");
 const termsFile = path.join(webDir, "public", "terms.json");
+const termDetailsDir = path.join(webDir, "public", "terms");
 
 function assertLexicalContainment(allowedRoot, candidatePath, label) {
   const resolvedRoot = path.resolve(allowedRoot);
@@ -454,11 +455,16 @@ function buildManifest() {
     if (outputMode) checkOutputModes(outputMode, taxonomy.outputModes, slug);
   }
   const adapterCount = Object.keys(manifest.adapters).length;
-  const library = buildTerms(defaultRepoDir, manifest.vocabularies);
+  const { library, details } = buildTerms(defaultRepoDir, manifest.vocabularies);
 
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(outFile, `${JSON.stringify(manifest, null, 2)}\n`, "utf8");
   fs.writeFileSync(termsFile, JSON.stringify(library), "utf8");
+  fs.rmSync(termDetailsDir, { recursive: true, force: true });
+  fs.mkdirSync(termDetailsDir);
+  for (const [list, terms] of details) {
+    fs.writeFileSync(path.join(termDetailsDir, `${list}.json`), JSON.stringify(terms), "utf8");
+  }
   if (hasCommit(manifest)) {
     fs.writeFileSync(catalogFile, `${JSON.stringify(buildCatalog(manifest), null, 2)}\n`, "utf8");
   } else {

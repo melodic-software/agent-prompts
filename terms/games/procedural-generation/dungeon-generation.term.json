@@ -1,0 +1,49 @@
+{
+  "term": "Dungeon generation",
+  "aka": [],
+  "meaning": "The computer builds a new underground layout of rooms and passages every time, so no two visits are the same.",
+  "definition": "Procedural level generation that creates layouts of connected rooms and corridors for exploration.",
+  "phrases": [
+    "make rooms and corridors appear differently every run",
+    "how does that game build new underground maps each time",
+    "I want random caves full of rooms and monsters",
+    "computer makes the labyrinth levels itself, what is that",
+    "never the same floor layout twice in my adventure game",
+    "code that connects random rooms with hallways",
+    "map maker for random crypts and treasure rooms",
+    "auto building the underground levels so I don't draw them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Constructive generation methods for dungeons and levels",
+      "url": "https://repository.tudelft.nl/file/File_e084f3c7-cedf-4fe5-93b7-8e1b20232fab",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Constructive Generation Methods for Dungeons",
+      "url": "https://www.wi.uni-muenster.de/sites/wi/files/users/mpreu_02/games-material/ba-vm-ss2015/marco_niemann_-_constructive_generation_methods_for_dungeons_-_thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monster infighting",
+      "url": "https://en.wikipedia.org/wiki/Monster_infighting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Constructive generation methods for dungeons and levels",
+      "url": "https://www.pcgbook.com/chapter03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How to generate a dungeon map - Skeleton Code Machine",
+      "url": "https://www.skeletoncodemachine.com/p/dungeon-generators",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

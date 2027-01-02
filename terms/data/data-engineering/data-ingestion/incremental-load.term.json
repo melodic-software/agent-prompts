@@ -1,0 +1,31 @@
+{
+  "term": "Incremental load",
+  "aka": ["Incremental loading", "Delta load"],
+  "meaning": "Each run brings over only the rows that are new or changed since last time, instead of copying the whole table again.",
+  "definition": "Load strategy that transfers only records added or changed since the previous run.",
+  "phrases": [
+    "copy only what changed since yesterday, not the whole table",
+    "nightly copy takes too long although few rows change",
+    "update our reporting tables every hour without moving everything again",
+    "400 million rows, a few thousand change per day, and yet we haul it all over",
+    "like my phone backup that only uploads photos taken after the previous one",
+    "it remembers where it stopped yesterday and fetches just the rows after that",
+    "load just the delta since yesterday",
+    "i just want the newspapers from my holiday weeks, not the entire archive every morning"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Confluent: What is change data capture?",
+      "url": "https://www.confluent.io/learn/change-data-capture/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is ETL (Extract, Transform, Load)? | IBM",
+      "url": "https://www.ibm.com/think/topics/etl",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

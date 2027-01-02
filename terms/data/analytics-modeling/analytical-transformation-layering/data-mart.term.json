@@ -1,0 +1,37 @@
+{
+  "term": "Data mart",
+  "aka": ["Mart"],
+  "meaning": "The marketing team does not want the whole company's data store, just a small, tidy part of it with the figures for their own work.",
+  "definition": "Subset of a data warehouse serving one department or subject area.",
+  "phrases": [
+    "give one department its own small set of ready data",
+    "the company data store is too big and confusing for the sales team",
+    "a tidy data area only for finance reports",
+    "the shop managers get lost among nine hundred tables and need about ten",
+    "netflix has a kids area with only their stuff, our hr people need that",
+    "i log in and see only the tables for my team, already cleaned up",
+    "small data collection for one team",
+    "village shop gets its one shelf from the big wholesaler, but with figures"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data mart",
+      "url": "https://en.wikipedia.org/wiki/Data_mart",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "data mart from FOLDOC",
+      "url": "https://foldoc.org/data+mart",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What Is a Data Mart? | IBM",
+      "url": "https://www.ibm.com/think/topics/data-mart",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

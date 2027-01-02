@@ -1,0 +1,49 @@
+{
+  "term": "Decryption",
+  "aka": ["deciphering"],
+  "meaning": "Turning scrambled data back into something readable with the right key.",
+  "definition": "Transformation of ciphertext back into plaintext using the corresponding key.",
+  "phrases": [
+    "unlock an encrypted file back to normal",
+    "how do I unscramble this with my key",
+    "the reverse of encrypting",
+    "ransomware promises a tool to get files back, what does it do",
+    "read a protected message I received",
+    "turn the gibberish back into words",
+    "app needs to show stored secrets again",
+    "descramble data on the receiving side"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 5116: An Interface and Algorithms for Authenticated Encryption",
+      "url": "https://www.rfc-editor.org/rfc/rfc5116",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Archer Rohloff Security Privacy",
+      "url": "https://web.njit.edu/~rohloff/papers/2015/Archer_Rohloff_Security_Privacy.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Padding oracle attack",
+      "url": "https://en.wikipedia.org/wiki/Padding_oracle_attack",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Risks Of Exposed Terraform Secrets And 4 Ways To Secure Them | Octopus",
+      "url": "https://octopus.com/devops/devsecops/terraform-secrets-risks/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is tokenization?",
+      "url": "https://www.ibm.com/think/topics/tokenization",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

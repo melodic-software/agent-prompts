@@ -1,0 +1,37 @@
+{
+  "term": "Absolute positioning",
+  "aka": ["position: absolute"],
+  "meaning": "A page element is pinned at an exact spot inside its parent, floating over neighbors that behave as if it were not there.",
+  "definition": "CSS positioning that removes a box from normal flow and offsets it from its containing block.",
+  "phrases": [
+    "how do I pin a badge to the corner of a card",
+    "put an element at an exact spot on the page",
+    "my button floats over the text and nothing moves for it",
+    "other items ignore this box and slide underneath it",
+    "place icon in top right corner inside a container",
+    "css place something by top and left numbers",
+    "element jumped to the corner of the whole page",
+    "free placement like a design tool but on a website"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Positioned Layout Module Level 3",
+      "url": "https://www.w3.org/TR/css-position-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Motion: AnimatePresence",
+      "url": "https://motion.dev/docs/react-animate-presence",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "position",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/position",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

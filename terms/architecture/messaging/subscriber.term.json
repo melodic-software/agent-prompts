@@ -1,0 +1,49 @@
+{
+  "term": "Subscriber",
+  "aka": [],
+  "meaning": "A program that signed up to hear about a kind of news and gets its own copy every time one is announced.",
+  "definition": "Consumer registered to a topic that receives its own copy of each matching message published there.",
+  "phrases": [
+    "services that sign up to be told about events",
+    "each listener gets its own copy of the news",
+    "who receives in a publish and listen setup",
+    "add another service that reacts without changing the sender",
+    "app signs up to a topic",
+    "listening party in pub sub",
+    "the opposite end from the publisher",
+    "follower of a message channel"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is Pub/Sub Messaging? (AWS)",
+      "url": "https://aws.amazon.com/what-is/pub-sub-messaging/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MQTT Version 3.1.1 (OASIS)",
+      "url": "https://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Publisher-Subscriber pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Order messages - Pub/Sub",
+      "url": "https://cloud.google.com/pubsub/docs/ordering",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Publish-Subscribe Channel - Enterprise Integration Patterns",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/PublishSubscribeChannel.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

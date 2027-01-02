@@ -1,0 +1,31 @@
+{
+  "term": "Background image",
+  "aka": [],
+  "meaning": "A picture that sits behind the text and buttons of a page or box.",
+  "definition": "Image painted behind an element’s content, serving as decoration or context rather than content.",
+  "phrases": [
+    "put a photo behind my heading text",
+    "picture that fills the screen behind everything",
+    "wallpaper for a section of a web page",
+    "text is unreadable over the photo behind it",
+    "set a pattern behind the content",
+    "the image behind the login form",
+    "picture that does not move while the page scrolls",
+    "decorative photo under the words"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Designer 04 Player HUD in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/designer-04-player-hud-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multimedia: Images",
+      "url": "https://developer.mozilla.org/docs/Web/Media/images/aspect_ratio_mapping",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

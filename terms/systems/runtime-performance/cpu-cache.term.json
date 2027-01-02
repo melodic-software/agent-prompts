@@ -1,0 +1,31 @@
+{
+  "term": "CPU cache",
+  "aka": ["cache"],
+  "meaning": "A tiny very fast store inside the processor that keeps recently used data close so it need not fetch from slower memory.",
+  "definition": "Small, fast processor memory holding recently used data and instructions from main memory.",
+  "phrases": [
+    "why is looping over an array much faster than a linked list",
+    "the L1 L2 L3 numbers on a processor box",
+    "same math runs slower when data is scattered",
+    "processor keeps nearby data close to itself",
+    "3D V-Cache chips help games, what is it",
+    "fast little memory inside the chip",
+    "performance drops when data set grows past some megabytes",
+    "cpu temporary storage"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cache prefetching",
+      "url": "https://en.wikipedia.org/wiki/Cache_prefetching",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: glossary",
+      "url": "https://www.memorymanagement.org/glossary/m.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

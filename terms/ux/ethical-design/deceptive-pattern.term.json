@@ -1,0 +1,49 @@
+{
+  "term": "Deceptive pattern",
+  "aka": ["dark pattern", "deceptive design", "deceptive design pattern"],
+  "meaning": "A screen deliberately built to trick or push you into paying, sharing or signing up for something you did not want.",
+  "definition": "Interface design that tricks or pressures users into actions that benefit the business against their interest.",
+  "phrases": [
+    "the website made cancelling almost impossible on purpose",
+    "a sneaky button that looks like no but means yes",
+    "I got signed up for a subscription without noticing",
+    "check my checkout for manipulative tricks",
+    "app keeps guilting and tricking me into buying",
+    "fake countdown timers and hidden fees, what is that kind of thing",
+    "design that tries to fool users, what is it called",
+    "the evil shady layouts companies use to get your data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "EDPB Guidelines 03/2022 on deceptive design patterns in social media platform interfaces",
+      "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_03-2022_guidelines_on_deceptive_design_patterns_in_social_media_platform_interfaces_v2_en_0.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Open Challenges in Multi-Agent Security: Towards Secure Systems of Interacting AI Agents",
+      "url": "https://arxiv.org/pdf/2505.02077",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tales from the Dark Side: Privacy Dark Strategies and Privacy Dark Patterns",
+      "url": "https://petsymposium.org/popets/2016/popets-2016-0038.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Confirmshaming",
+      "url": "https://en.wikipedia.org/wiki/Confirmshaming",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deceptive Patterns: Forced action",
+      "url": "https://www.deceptive.design/types/forced-action",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

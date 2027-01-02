@@ -16,24 +16,6 @@
   "examples": [],
   "sources": [
     {
-      "title": "Savegame",
-      "url": "https://en.wikipedia.org/wiki/Savegame",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "dlg.tlu.ee",
-      "url": "https://dlg.tlu.ee/methodyca/docs/MethodycaDev.pdf",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Making your game speedrunner-friendly - SDA Knowledge Base",
-      "url": "https://kb.speeddemosarchive.com/Making_your_game_speedrunner-friendly",
-      "kind": "community",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Changelog (Ren'Py 6.11 - 6.99) — Ren'Py Documentation",
       "url": "https://www.renpy.org/doc/html/changelog6.html",
       "kind": "official",
@@ -43,6 +25,24 @@
       "title": "Dialogue System for Unity: PixelCrushers.SaveSystem Class Reference",
       "url": "https://www.pixelcrushers.com/dialogue_system/manual2x/html/class_pixel_crushers_1_1_save_system.html",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Methodyca: A Study of the Development Process of a Game about Research Methods",
+      "url": "https://dlg.tlu.ee/methodyca/docs/MethodycaDev.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Savegame",
+      "url": "https://en.wikipedia.org/wiki/Savegame",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Making your game speedrunner-friendly",
+      "url": "https://kb.speeddemosarchive.com/Making_your_game_speedrunner-friendly",
+      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

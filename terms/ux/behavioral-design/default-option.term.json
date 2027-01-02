@@ -1,0 +1,31 @@
+{
+  "term": "Default option",
+  "aka": ["default"],
+  "meaning": "What you get if you change nothing: the choice already selected for you.",
+  "definition": "Option that takes effect when a person makes no active choice.",
+  "phrases": [
+    "the box that is already ticked when the page opens",
+    "what happens if the user never picks anything",
+    "preselect the most sensible choice for new users",
+    "most people never change the settings they start with",
+    "the starting value of a flag when nobody types it",
+    "automatically enrolled in the pension unless you say otherwise",
+    "the factory choice on a new phone",
+    "which choice should be chosen already on the form"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Choice architecture",
+      "url": "https://en.wikipedia.org/wiki/Choice_architecture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Choice Overload Bias - The Decision Lab",
+      "url": "https://thedecisionlab.com/biases/choice-overload-bias",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

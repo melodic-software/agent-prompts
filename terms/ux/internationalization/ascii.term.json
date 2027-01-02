@@ -16,33 +16,33 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "ciir.cs.umass.edu",
-      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "RFC 3986: Uniform Resource Identifier (URI): Generic Syntax | RFC Editor",
+      "title": "RFC 3986",
       "url": "https://www.rfc-editor.org/rfc/rfc3986",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Fuzzing with Grammars - The Fuzzing Book",
       "url": "https://www.fuzzingbook.org/html/Grammars.html",
-      "kind": "trade",
+      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
       "title": "Notation (IEKO)",
       "url": "https://www.isko.org/cyclo/notation.htm",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

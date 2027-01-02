@@ -1,0 +1,55 @@
+{
+  "term": "Divergence",
+  "aka": [],
+  "meaning": "A measure of how much a flow spreads out from or gathers into each spot, like water at a tap or a drain.",
+  "definition": "Vector operator giving the net outflow per unit volume of a vector field at each point.",
+  "phrases": [
+    "how to measure where flowing water piles up or thins out",
+    "keep simulated water from being squeezed or appearing from nowhere",
+    "which number shows that air streams out of one spot",
+    "my smoke thins out near the fan and bunches up at the wall, i must cancel that",
+    "wind fanning out in all directions under a storm, like pilots get warned about",
+    "i sprinkle sand on the stream and see where it scatters or heaps up",
+    "more flows out than in",
+    "traffic planner, more cars leave this square than enter, what number shows that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FLIP Solver",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/flipsolver.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Improving the Realism of Real-Time Simulation of Fluids in Computer Games",
+      "url": "https://projekter.aau.dk/projekter/files/76946426/Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Divergence",
+      "url": "https://en.wikipedia.org/wiki/Divergence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Divergence -- from Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/Divergence.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems, Chapter 38: Fast Fluid Dynamics Simulation on the GPU",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

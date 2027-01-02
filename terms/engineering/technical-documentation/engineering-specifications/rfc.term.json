@@ -1,0 +1,31 @@
+{
+  "term": "RFC",
+  "aka": ["Request for comments"],
+  "meaning": "Before building something big, an engineer writes up the proposal and sends it round so that colleagues can object and suggest changes before the decision.",
+  "definition": "Written proposal for a substantial change, circulated for comment before a decision.",
+  "phrases": [
+    "how to get feedback from other teams before we build it",
+    "written proposal that anyone can criticize before we decide",
+    "how the Rust community discusses big language changes before accepting them",
+    "other teams always complain after we built it that nobody asked them",
+    "the numbered papers that define email and http, companies now copy the idea",
+    "he put a long text in the chat and said please tear it apart by friday",
+    "proposal open for objections",
+    "building plans hang in the town hall so neighbors can object, do programmers do that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Rust RFC Book",
+      "url": "https://rust-lang.github.io/rfcs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design Docs at Google",
+      "url": "https://www.industrialempathy.com/posts/design-docs-at-google/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

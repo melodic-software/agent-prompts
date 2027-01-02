@@ -1,0 +1,49 @@
+{
+  "term": "HSV",
+  "aka": ["HSB", "hue, saturation, value"],
+  "meaning": "way of picking a color by choosing which color, how strong and how bright",
+  "definition": "Cylindrical representation of RGB using hue, saturation and value.",
+  "phrases": [
+    "color picker with a ring, then strength and brightness sliders",
+    "change only which color it is and keep brightness",
+    "three numbers in my paint app that are not RGB",
+    "I want to shift all enemy colors by rotating them",
+    "shader code to convert red green blue into color angle",
+    "Photoshop shows H S B, what is that system",
+    "similar to the lightness one but with brightness instead",
+    "pick a shade by angle and intensity"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fuzzy Or",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/vop/fuzzyor.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Learning, Machine Learning - Digital Signal and Image Processing: From Theory to Application",
+      "url": "https://arxiv.org/pdf/2410.20304",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Virtual Reality",
+      "url": "https://lavalle.pl/vr/vrbooka4.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "HSL",
+      "url": "https://en.wikipedia.org/wiki/HSL",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A perceptual color space for image processing",
+      "url": "https://bottosson.github.io/posts/oklab/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Verification condition",
+  "aka": ["proof obligation", "VC"],
+  "meaning": "A logic statement a checking tool produces from your code, which must be proven for the code to count as correct.",
+  "definition": "Logical formula generated from annotated code whose validity implies that the code meets its specification.",
+  "phrases": [
+    "Verifier says it could not prove something it generated, what?",
+    "The formulas a tool sends to the solver from my contracts",
+    "What must be proven for each function to pass?",
+    "Dafny timing out on a generated logical goal",
+    "Turn preconditions and loops into formulas to prove",
+    "List of things left to prove in my verified code",
+    "the proof homework the checker creates",
+    "Intermediate logic produced between code and solver"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Program Analysis",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deductive Verification",
+      "url": "https://en.wikipedia.org/wiki/Deductive_Verification",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

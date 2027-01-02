@@ -1,0 +1,37 @@
+{
+  "term": "Deterministic execution",
+  "aka": ["Determinism"],
+  "meaning": "I want a program to do exactly the same every time it gets the same inputs, step by step, whatever the timing or the computer.",
+  "definition": "Execution in which the same initial state and inputs always produce the same steps and results.",
+  "phrases": [
+    "same inputs, but every run of my simulation ends differently",
+    "make a recorded game replay from inputs alone play out identically",
+    "players' games drift apart although all received the same commands",
+    "i cannot repeat the crash because every run goes a bit differently",
+    "age of empires sent only the clicks and each pc worked out the same battle",
+    "i start it twice with the same seed and the numbers differ at the end",
+    "repeatable run identical every time",
+    "like a music box that always plays the same tune, i want my program like that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "State Chart XML (SCXML)",
+      "url": "https://www.w3.org/TR/scxml/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Floating-Point Determinism - Random ASCII",
+      "url": "https://randomascii.wordpress.com/2013/07/16/floating-point-determinism/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - TASVideos",
+      "url": "https://tasvideos.org/Glossary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

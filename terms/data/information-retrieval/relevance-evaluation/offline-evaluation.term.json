@@ -1,0 +1,31 @@
+{
+  "term": "Offline evaluation",
+  "aka": [],
+  "meaning": "Testing how good a search is with saved questions and answers that people already judged, before any real user sees the change.",
+  "definition": "Measurement of search quality on a test collection of queries and relevance judgments, without live users.",
+  "phrases": [
+    "test a new search ranking without showing it to real users first",
+    "compare two versions of our search on a fixed list of judged questions",
+    "check in the lab whether results improved before we launch",
+    "i want proof the new ranking is better without risking angry customers",
+    "like the netflix prize, where teams were scored on old ratings kept aside",
+    "i run my fifty sample questions through both versions and count the good answers",
+    "search quality check before release",
+    "as a cook i let the staff taste it before it goes on the menu"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Asking Clarifying Questions in Open-Domain Information-Seeking Conversations",
+      "url": "https://arxiv.org/abs/1907.06554",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Evaluation measures (information retrieval)",
+      "url": "https://en.wikipedia.org/wiki/Evaluation_measures_(information_retrieval)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

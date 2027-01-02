@@ -1,0 +1,37 @@
+{
+  "term": "Local development",
+  "aka": ["Local dev"],
+  "meaning": "Building and trying out a program on your own computer before anything goes onto a shared or live server.",
+  "definition": "Software development in which code runs and is tested on the developer's own computer.",
+  "phrases": [
+    "how do I run this website on my own laptop",
+    "I want to try changes without touching the live site",
+    "my app works only on the server, not at home",
+    "what is it called when you code on your own machine",
+    "set up project on my computer first before putting online",
+    "test stuff offline on my pc while building an app",
+    "the readme says run it on localhost, what is that about",
+    "coding on my computer versus in the cloud"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Simplify Local Development and Testing with Docker and Testcontainers",
+      "url": "https://www.docker.com/resources/testcontainers-on-demand-training/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Getting Started",
+      "url": "https://testcontainers.com/getting-started/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "esbuild: API",
+      "url": "https://esbuild.github.io/api/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

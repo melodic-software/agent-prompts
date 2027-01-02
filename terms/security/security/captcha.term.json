@@ -1,0 +1,43 @@
+{
+  "term": "CAPTCHA",
+  "aka": [],
+  "meaning": "A little test, such as picking pictures or typing warped letters, to prove you are a person.",
+  "definition": "Automated challenge that tells human users apart from bots.",
+  "phrases": [
+    "click all the squares with traffic lights",
+    "stop bots from spamming my signup form",
+    "the I am not a robot checkbox",
+    "squiggly letters I have to type in",
+    "prove the visitor is a real person",
+    "thousands of fake accounts are being created automatically",
+    "the annoying puzzle before logging in",
+    "robot check thing for websites"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 1.1.1: Non-text Content",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 7644: System for Cross-domain Identity Management: Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc7644",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3-Clique Attacks in Online Social Networks",
+      "url": "https://cerias.purdue.edu/assets/pdf/bibtex_archive/2011-08.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Think Topics | IBM",
+      "url": "https://www.ibm.com/think/topics/strong-reference",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

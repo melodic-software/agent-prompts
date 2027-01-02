@@ -1,0 +1,77 @@
+{
+  "term": "Debuff",
+  "aka": ["status debuff"],
+  "meaning": "The enemy puts something bad on you for a while, such as being slower, weaker or easier to hurt, shown as a small icon with a timer.",
+  "definition": "Temporary harmful status effect that lowers stats or hampers abilities.",
+  "phrases": [
+    "small red icon appeared and now I hit much weaker",
+    "spell that makes the boss slower and weaker for ten seconds",
+    "what are the bad icons next to my health bar called",
+    "something the witch did makes me hit like a wet noodle, what is it",
+    "slay the spire little signs under me saying weak and frail",
+    "there's a purple arrow pointing down over my hero's head",
+    "temporary penalty icon timer enemy spell",
+    "a curse that isn't forever, like having a bad cold for ten seconds",
+    "debuff",
+    "nerf"
+  ],
+  "examples": [
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Harmful effects show as icons on players and bosses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Yet another take on hot climates and overheating (No thirst!) - Suggestions - Vintage Story",
+      "url": "https://www.vintagestory.at/forums/topic/16819-yet-another-take-on-hot-climates-and-overheating-no-thirst/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Study and Implementation of Turn-Based Combat Systems in Role-Playing Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/9eb57411-982e-4e64-ad57-377a5eb78f19/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is a Debuff - Meaning & More - Plarium",
+      "url": "https://plarium.com/en/glossary/debuff/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Picture of Alexander Brazie",
+      "url": "https://gamedesignskills.com/game-design/moba/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dispel",
+      "url": "https://warcraft.wiki.gg/wiki/Dispel",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skill gem",
+      "url": "https://www.poewiki.net/wiki/Skill_gem",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

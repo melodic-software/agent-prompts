@@ -1,0 +1,43 @@
+{
+  "term": "Type I error",
+  "aka": ["false positive"],
+  "meaning": "Your test says the change made a difference, but it was only luck and nothing really changed.",
+  "definition": "Rejection of a true null hypothesis, concluding that an effect exists where none does.",
+  "phrases": [
+    "my test said B won but later it did nothing",
+    "declaring a winner when there was no real difference",
+    "chance of being fooled by random noise into shipping",
+    "statistics class: convicting an innocent person is which mistake",
+    "experiment shows an effect that is not there",
+    "how often will pure luck look like success",
+    "beginner mixes up the first and second kind of testing mistake",
+    "false alarm in an experiment result, what is it called formally"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Controlled experiments on the web: survey and practical guide",
+      "url": "https://ai.stanford.edu/~ronnyk/2009controlledExperimentsOnTheWebSurvey.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "False positives and false negatives",
+      "url": "https://en.wikipedia.org/wiki/False_positives_and_false_negatives",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Statsig Glossary - Significance Level",
+      "url": "https://www.statsig.com/glossary/significance-level",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Risk-Aware Product Decisions in A/B Tests with Multiple Metrics",
+      "url": "https://engineering.atspotify.com/2024/03/risk-aware-product-decisions-in-a-b-tests-with-multiple-metrics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

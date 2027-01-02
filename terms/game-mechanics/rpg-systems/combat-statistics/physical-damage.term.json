@@ -1,0 +1,50 @@
+{
+  "term": "Physical damage",
+  "aka": [],
+  "meaning": "Harm from swords, arrows, fists and claws rather than fire, frost or spells; ordinary armor is what protects against it.",
+  "definition": "Damage type of weapons and bodily force, usually countered by armor rather than magic resistance.",
+  "phrases": [
+    "harm from swords and arrows that armor protects me against",
+    "which kind of harm do plain weapon blows do, unlike fire or magic",
+    "this ghost takes nothing from my sword, only from spells",
+    "what protects me from being stabbed, armor or the fire resistance thing",
+    "league of legends orange hit numbers, the blue ones are magic",
+    "my axe hits and it is just plain, no flames, no ice",
+    "plain hits from blades and fists",
+    "doctor asking: cuts, stabs and bruises in a game as opposed to burns"
+  ],
+  "examples": [
+    {
+      "work": "Diablo II",
+      "kind": "game",
+      "year": 2000,
+      "how": "Kept apart from fire, cold, lightning, poison and magic."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Basic Roleplaying - Universal Game Engine - ORC Content Document",
+      "url": "https://www.chaosium.com/content/orclicense/BasicRoleplaying-ORC-Content-Document.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monster Hunter",
+      "url": "https://en.wikipedia.org/wiki/Monster_Hunter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Armor (League of Legends Wiki)",
+      "url": "https://wiki.leagueoflegends.com/en-us/Armor",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physical damage | PoE Wiki",
+      "url": "https://www.poewiki.net/wiki/Physical_damage",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

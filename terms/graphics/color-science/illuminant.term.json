@@ -1,0 +1,43 @@
+{
+  "term": "Illuminant",
+  "aka": [],
+  "meaning": "The agreed description of what kind of light is shining, used to work out how colors will look under it.",
+  "definition": "Defined spectral power distribution of light, used as reference when computing or comparing colors.",
+  "phrases": [
+    "same paint looks different under office light and daylight, what is specified",
+    "standard light types like D65 are called what",
+    "which reference lamp do color measurements assume",
+    "color values change when the assumed light source changes",
+    "the light definition behind a color space white",
+    "what does D50 refer to in print color",
+    "spectrum of the light used for color calculations",
+    "beginner: the official pretend lamp for measuring color"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Color%20Reproduction%20in%20LED%20Wall%20Virtual%20Production%20Stages 20221010 02",
+      "url": "https://www.hdm-stuttgart.de/~froehlichj/CIC2022/Color%20Reproduction%20in%20LED%20Wall%20Virtual%20Production%20Stages_20221010_02.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Illuminant D65",
+      "url": "https://en.wikipedia.org/wiki/Illuminant_D65",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Precise Color Communication",
+      "url": "https://www.konicaminolta.com/instruments/knowledge/color/part2/08.html",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "< back to all Color Science Essentials",
+      "url": "https://www.datacolor.com/business-solutions/blog/what-is-metamerism/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

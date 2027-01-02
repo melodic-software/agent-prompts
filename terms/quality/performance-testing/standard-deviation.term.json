@@ -1,0 +1,49 @@
+{
+  "term": "Standard deviation",
+  "aka": [],
+  "meaning": "A number telling how widely values scatter around their typical value.",
+  "definition": "Measure of spread: square root of the average squared distance from the mean.",
+  "phrases": [
+    "How consistent are my response times, as one number?",
+    "Measure how spread out the values are",
+    "The plus or minus figure next to an average",
+    "Two servers average the same but one jumps around",
+    "The STDEV function in a spreadsheet",
+    "What is sigma in a load report?",
+    "how wobbly the numbers are",
+    "Quantify jitter between benchmark runs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mic Dictionary – need an audio definition? Find it here",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Attribute Randomize",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/attribrandomize.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "4 Statistics",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch5.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Measurement uncertainty",
+      "url": "https://en.wikipedia.org/wiki/Measurement_uncertainty",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MPI Reduce and Allreduce - MPI Tutorial",
+      "url": "https://mpitutorial.com/tutorials/mpi-reduce-and-allreduce/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

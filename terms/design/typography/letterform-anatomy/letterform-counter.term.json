@@ -16,8 +16,14 @@
   "examples": [],
   "sources": [
     {
-      "title": "figma.com",
+      "title": "Design Dictionary from Figma",
       "url": "https://www.figma.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "raw.githubusercontent.com",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/cc-by-sa/knowledge/glossary/terms/counter/content.md",
       "kind": "official",
       "checked": "2027-01-01"
     },
@@ -25,12 +31,6 @@
       "title": "Counter (typography)",
       "url": "https://en.wikipedia.org/wiki/Counter_(typography)",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "raw.githubusercontent.com",
-      "url": "https://raw.githubusercontent.com/google/fonts/main/cc-by-sa/knowledge/glossary/terms/counter/content.md",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

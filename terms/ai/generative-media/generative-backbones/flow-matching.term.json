@@ -16,12 +16,6 @@
   "examples": [],
   "sources": [
     {
-      "title": "Diffusers welcomes Stable Diffusion 3",
-      "url": "https://huggingface.co/blog/sd3",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Flow Matching for Generative Modeling",
       "url": "https://arxiv.org/abs/2210.02747",
       "kind": "academic",
@@ -30,6 +24,12 @@
     {
       "title": "Noise schedules considered harmful",
       "url": "https://sander.ai/2024/06/14/noise-schedules.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Diffusers welcomes Stable Diffusion 3",
+      "url": "https://huggingface.co/blog/sd3",
       "kind": "trade",
       "checked": "2027-01-01"
     }

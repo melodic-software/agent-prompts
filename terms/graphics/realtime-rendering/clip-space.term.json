@@ -16,19 +16,31 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer graphics",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "WebGPU",
       "url": "https://www.w3.org/TR/webgpu/",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Forward vs Deferred vs Forward+ Rendering with DirectX 11 | 3D Game Engine Programming",
+      "title": "Advanced post-processing — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/advanced_postprocessing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward vs Deferred vs Forward+ Rendering",
       "url": "https://www.3dgep.com/forward-plus/",
       "kind": "trade",
       "checked": "2027-01-01"
@@ -40,7 +52,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "LearnOpenGL - Coordinate Systems",
+      "title": "Coordinate Systems",
       "url": "https://learnopengl.com/Getting-started/Coordinate-Systems",
       "kind": "trade",
       "checked": "2027-01-01"
@@ -49,18 +61,6 @@
       "title": "Depth | Cyanilux Shader Tutorials",
       "url": "https://www.cyanilux.com/tutorials/depth/",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Mathematical Topics",
-      "url": "https://gamemath.com/book/graphics.html",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Advanced post-processing — Godot Engine (stable) documentation in English",
-      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/advanced_postprocessing.html",
-      "kind": "official",
       "checked": "2027-01-01"
     }
   ]

@@ -1,0 +1,55 @@
+{
+  "term": "Workload",
+  "aka": [],
+  "meaning": "The amount and kind of work that a system is being asked to do.",
+  "definition": "Mix and volume of requests or tasks placed on a system over time.",
+  "phrases": [
+    "Describe what traffic my test should imitate",
+    "What mix of reads and writes hits the system?",
+    "Benchmarks differ because the jobs differ, what is that?",
+    "Define the load before sizing servers",
+    "Which kinds of requests and how many arrive?",
+    "The database is fast for one usage pattern and slow for another",
+    "the stuff the system has to chew through",
+    "Capture production usage to replay in testing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Load Testing - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/automated-testing/performance-testing/load-testing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lecture3 architecting for quality",
+      "url": "https://se.ewi.tudelft.nl/delftswa/2022/slides/lecture3-architecting-for-quality.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Open Versus Closed: A Cautionary Tale (paper)",
+      "url": "https://www.usenix.org/legacy/event/nsdi06/tech/full_papers/schroeder/schroeder.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is LLM Throughput?",
+      "url": "https://arize.com/glossary/llm-throughput/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is Performance Testing? | IBM",
+      "url": "https://www.ibm.com/think/topics/performance-testing",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Google SRE: Distributed Consensus algorithms and CAP Theorem",
+      "url": "https://sre.google/sre-book/managing-critical-state/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

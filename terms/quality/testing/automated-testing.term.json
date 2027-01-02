@@ -1,0 +1,31 @@
+{
+  "term": "Automated testing",
+  "aka": ["test automation"],
+  "meaning": "Having a program check that your program still works, instead of a person clicking through it each time.",
+  "definition": "Testing in which software runs tests and checks results without manual steps.",
+  "phrases": [
+    "make the computer check my app after every change",
+    "tired of testing the same buttons by hand",
+    "scripts that play through the game and report failures",
+    "how to catch when new code breaks old features",
+    "robot that clicks through screens overnight",
+    "checks that run by themselves and show green or red",
+    "replace manual QA rounds with code",
+    "tell my agent to write code that verifies the code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Reading 3: Testing",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/03-testing/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Regression testing",
+      "url": "https://en.wikipedia.org/wiki/Regression_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

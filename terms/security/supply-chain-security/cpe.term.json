@@ -1,0 +1,31 @@
+{
+  "term": "CPE",
+  "aka": ["Common Platform Enumeration"],
+  "meaning": "A standard coded name for a product and version, so lists of security flaws can say exactly what is affected.",
+  "definition": "NIST naming scheme that identifies software, operating systems and hardware for vulnerability matching.",
+  "phrases": [
+    "Vulnerability database lists affected products as a colon string",
+    "standard identifier for a product and version in NVD",
+    "string starting cpe 2.3 with colons",
+    "match our inventory against known flaws",
+    "how does the national database name software",
+    "official dictionary of product names for security",
+    "scanner reports the wrong product for our library",
+    "structured name for vendor, product and version"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vulnerability (computer security)",
+      "url": "https://en.wikipedia.org/wiki/Vulnerability_(computer_security)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OWASP: Component Analysis",
+      "url": "https://owasp.org/www-community/Component_Analysis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

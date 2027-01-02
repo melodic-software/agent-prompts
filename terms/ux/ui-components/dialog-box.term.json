@@ -1,0 +1,49 @@
+{
+  "term": "Dialog box",
+  "aka": ["dialog"],
+  "meaning": "A small box that appears on top of the screen to tell you something or ask you to choose.",
+  "definition": "Secondary window layered over an interface that presents information or asks for a response.",
+  "phrases": [
+    "small window that appears on top asking yes or no",
+    "box that pops up in the middle with OK button",
+    "how do I show a message over the current screen",
+    "something jumps up and wants me to answer before continuing",
+    "tutorial message in a little window with a close cross",
+    "a panel asking for my name over the page",
+    "what is the thing that appears when you click delete",
+    "overlay box with title, text and two buttons"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding Status Messages",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Word list - Google developer documentation style guide",
+      "url": "https://developers.google.com/style/word-list",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dialog box",
+      "url": "https://en.wikipedia.org/wiki/Dialog_box",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dropdown Menu UI Design: Best practices, Design variants & Examples",
+      "url": "https://mobbin.com/glossary/dropdown-menu",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Squash merge",
+  "aka": ["squash and merge"],
+  "meaning": "All your small saved steps are pressed into a single entry when added to the main code.",
+  "definition": "Merge that combines all commits of a branch into one commit on the target.",
+  "phrases": [
+    "Turn my twenty messy commits into one when merging",
+    "history full of fix typo entries, clean it up",
+    "GitHub dropdown option that flattens commits",
+    "one tidy entry per submission on main",
+    "crush all saves together into a single one",
+    "squish merge",
+    "Set the repository so each change lands as one commit",
+    "keep main history short and readable"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "About protected branches - GitHub Docs",
+      "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards verifiable web-based code review systems",
+      "url": "https://par.nsf.gov/servlets/purl/10539256",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stacked Diffs Versus Pull Requests",
+      "url": "https://jg.gg/2018/09/29/stacked-diffs-versus-pull-requests/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

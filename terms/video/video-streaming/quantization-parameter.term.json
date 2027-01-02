@@ -1,0 +1,43 @@
+{
+  "term": "Quantization parameter",
+  "aka": ["QP"],
+  "meaning": "The number that decides how much detail a video compressor throws away, where bigger means smaller files and uglier picture.",
+  "definition": "Encoder setting controlling how coarsely picture detail is quantized; higher values lose more.",
+  "phrases": [
+    "Which number controls how much detail compression throws away?",
+    "Raising one encoder value makes my video blocky",
+    "I want smaller files and can accept a bit less detail",
+    "Encoder log shows a value per frame, higher looks worse",
+    "compression strength number video detail",
+    "Is it the quality slider but backwards?",
+    "Why do some frames look mushier than others after encoding?",
+    "Agent should tune how aggressively the picture gets rounded"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "x265 command line options",
+      "url": "https://x265.readthedocs.io/en/master/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Towards AI-Assisted Sustainable Adaptive Video Streaming Systems: Tutorial and Survey",
+      "url": "https://arxiv.org/pdf/2406.02302",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Understanding Rate Control Modes",
+      "url": "https://slhck.info/video/2017/03/01/rate-control.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

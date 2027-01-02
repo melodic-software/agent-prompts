@@ -1,0 +1,37 @@
+{
+  "term": "Alpha map",
+  "aka": ["opacity map"],
+  "meaning": "A black and white picture that says which parts of a surface are solid and which are see-through.",
+  "definition": "Grayscale texture setting the opacity of each point on a surface.",
+  "phrases": [
+    "make parts of a flat shape invisible with a picture",
+    "leaf cards show white squares around the leaves",
+    "black and white image that cuts holes in a surface",
+    "how do hair strips get gaps between strands",
+    "fence made from one flat rectangle with see-through holes",
+    "texture that controls see-through areas",
+    "the transparency picture for my eyelashes",
+    "white means solid black means gone, which image is that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bake Geometry Textures",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/cop/bakegeometrytextures-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenPBR Surface specification",
+      "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward vs Deferred vs Forward+ Rendering",
+      "url": "https://www.3dgep.com/forward-plus/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -16,12 +16,6 @@
   "examples": [],
   "sources": [
     {
-      "title": "raytracing.github.io",
-      "url": "https://raytracing.github.io/books/RayTracingInOneWeekend.html",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Aircraft Translations | Glenn Research Center | NASA",
       "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-translations/",
       "kind": "official",
@@ -37,6 +31,12 @@
       "title": "Vector Definition | GIS Dictionary",
       "url": "https://support.esri.com/en-us/gis-dictionary/vector",
       "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ray Tracing in One Weekend",
+      "url": "https://raytracing.github.io/books/RayTracingInOneWeekend.html",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

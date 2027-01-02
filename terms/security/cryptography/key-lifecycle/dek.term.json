@@ -1,0 +1,37 @@
+{
+  "term": "DEK",
+  "aka": ["Data encryption key"],
+  "meaning": "The key that directly locks the actual files or records, and that is itself stored next to them, locked by another key.",
+  "definition": "Symmetric key that encrypts the data itself, typically stored beside it, wrapped by a KEK.",
+  "phrases": [
+    "cloud storage uses one key per file and another to lock that key",
+    "which key actually scrambles my data and not the other keys",
+    "an encrypted copy of the key is stored right beside the file",
+    "which of my two keys do i use on the real customer records",
+    "bitlocker has one key for the disk sectors and another that guards it, i mean the first",
+    "amazon returns a plain key and a locked copy of it, what is the plain one for",
+    "inner key that encrypts actual content",
+    "the little key that opens my diary, which i keep in a locked box beside it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Envelope encryption, Google Cloud KMS",
+      "url": "https://cloud.google.com/kms/docs/envelope-encryption",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Azure Data Encryption at rest",
+      "url": "https://learn.microsoft.com/en-us/azure/security/fundamentals/encryption-atrest",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Envelope encryption",
+      "url": "https://en.wikipedia.org/wiki/Envelope_encryption",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

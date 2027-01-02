@@ -1,0 +1,37 @@
+{
+  "term": "Integer scaling",
+  "aka": ["Integer upscaling", "Pixel-perfect scaling"],
+  "meaning": "Enlarge a blocky picture only by whole numbers, twice, three or four times, so every little square stays sharp and equally big.",
+  "definition": "Scaling by a whole-number factor, so every source pixel becomes an equal block.",
+  "phrases": [
+    "old game looks blurry or uneven on my big monitor, want sharp squares",
+    "enlarge a tiny picture exactly three times without blur",
+    "emulator setting that leaves black borders but keeps every square equal",
+    "some squares are fatter than others when i play full screen",
+    "setting in the nvidia panel that makes old games crisp on a 4k screen",
+    "at 200 percent it's crisp, at 150 percent it turns to mush",
+    "enlarge two three four times crisp",
+    "my cross-stitch chart must be printed bigger without any half boxes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Multiple resolutions - Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/multiple_resolutions.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Libretro Docs: CRT shaders",
+      "url": "https://docs.libretro.com/shader/crt/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nonblurry integer-ratio scaling (Marat Tanalin)",
+      "url": "https://tanalin.com/en/articles/integer-scaling/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

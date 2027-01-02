@@ -1,0 +1,37 @@
+{
+  "term": "Point tracking",
+  "aka": ["point track"],
+  "meaning": "Following one or more small high-contrast details from frame to frame, so that something added can move with them or a shaky picture can be steadied.",
+  "definition": "Following feature points through footage frame by frame to record their 2D positions.",
+  "phrases": [
+    "software follows a small dot on a wall through my video",
+    "make an added flame follow the tip of a moving torch",
+    "what are the little square boxes that follow details in footage",
+    "muzzle flash must stay at the tip of the gun through forty frames",
+    "after effects, small box in a bigger box that you drag onto a spot and hit analyze",
+    "the square jumped halfway and now sits on the wrong shirt button",
+    "follow small contrast spots frame by frame",
+    "keep your finger on one ladybug while the film runs, the computer should do it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tracking and stabilizing motion, Adobe After Effects",
+      "url": "https://helpx.adobe.com/after-effects/using/tracking-stabilizing-motion-cs5.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mocha(R) 2026.5 User Guide | Boris FX",
+      "url": "https://borisfx.com/documentation/mocha/2026.5.0/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MotionCanvas: Cinematic Shot Design with Controllable Image-to-Video Generation",
+      "url": "https://arxiv.org/pdf/2502.04299",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

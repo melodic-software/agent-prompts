@@ -1,0 +1,49 @@
+{
+  "term": "AI agent",
+  "aka": ["LLM agent"],
+  "meaning": "An AI that does a job on its own: decides what to do next, uses software, checks what happened and keeps going until finished.",
+  "definition": "Software system in which a model pursues a goal, choosing actions and tool calls and observing results.",
+  "phrases": [
+    "an AI that does the task instead of just chatting",
+    "bot that clicks, searches and edits files by itself",
+    "I want the model to keep working until it is done",
+    "what do you call Claude when it runs commands alone",
+    "AI worker that decides its own next step",
+    "chatbot versus something that actually gets things done",
+    "program where the language model is in charge of the steps",
+    "the robot assistant that books my trip without asking each time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AI Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/fortnite/ai-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM06:2025 Excessive Agency",
+      "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Agentic AI Process Observability: Discovering Behavioral Variability",
+      "url": "https://ceur-ws.org/Vol-4087/paper3-Long.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What are agentic workflows? (IBM)",
+      "url": "https://www.ibm.com/think/topics/agentic-workflows",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI Agents Are Here. So Are the Threats.",
+      "url": "https://unit42.paloaltonetworks.com/agentic-ai-threats/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

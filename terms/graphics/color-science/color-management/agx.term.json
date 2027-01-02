@@ -1,0 +1,37 @@
+{
+  "term": "AgX",
+  "aka": ["AgX view transform"],
+  "meaning": "A final picture step for 3D renders, named after silver salts in photographic film: very bright, strongly colored lights fade softly toward white instead of turning garish.",
+  "definition": "View transform by Troy Sobotka with a sigmoid tone curve that gives bright, saturated colors a path to white.",
+  "phrases": [
+    "render setting that makes bright colored lights fade to white like film",
+    "I want neon lights in my render without ugly solid color patches",
+    "the newer default look in Blender, softer than the one before",
+    "my blue laser in the render becomes a flat purple blob, want it to whiten gracefully",
+    "godot got this option from blender for very bright colored lamps",
+    "after updating, my scene looks grayer but the red lamp no longer looks like a sticker",
+    "film-like view for bright renders",
+    "named like the silver stuff in chemistry class, makes 3d light look gentle"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blender 4.0 release notes: Color Management",
+      "url": "https://developer.blender.org/docs/release_notes/4.0/color_management/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "darktable 5.8 user manual - AgX",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/agx/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Environment and post-processing — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/environment_and_post_processing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

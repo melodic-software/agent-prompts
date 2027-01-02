@@ -1,0 +1,31 @@
+{
+  "term": "Unidirectional data flow",
+  "aka": ["one-way data flow"],
+  "meaning": "In an app, information is only handed down from top to bottom; the lower parts cannot change it themselves, they can only report what happened.",
+  "definition": "Architecture in which state flows down and events flow up to its owner.",
+  "phrases": [
+    "cannot tell which part of my app changed this value",
+    "organize my app so changes always travel along one predictable route",
+    "React tutorial where the child calls a function from its parent",
+    "any component can edit anything and bugs are impossible to trace, i want a strict order",
+    "facebook's flux diagram with arrows that only go round one way",
+    "my child box can't change the number it got, it has to ask the parent",
+    "data down, events up",
+    "company where orders come from the boss and staff can only send notes upstairs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UI State production | App architecture | Android Developers",
+      "url": "https://developer.android.com/topic/architecture/ui-layer/state-production?authuser=6",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Unidirectional data flow",
+      "url": "https://en.wikipedia.org/wiki/Unidirectional_data_flow",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "High availability",
+  "aka": ["HA"],
+  "meaning": "A service that keeps working even when a machine or part breaks, so users almost never find it down.",
+  "definition": "System design quality of staying usable with minimal downtime through redundancy and automatic recovery.",
+  "phrases": [
+    "keep my website up even if one server dies",
+    "our app must almost never go offline",
+    "run two copies so a crash does not stop everything",
+    "what do you call designing so nothing takes the service down",
+    "the database died and everything stopped, prevent that",
+    "customers need the system working around the clock",
+    "spare machines that take over automatically when one breaks",
+    "setup that survives hardware failure without anyone noticing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecting disaster recovery for cloud infrastructure outages | Cloud Architecture Center | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/architecture/disaster-recovery",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Non-Functional Requirements Capture - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/design/design-patterns/non-functional-requirements-capture-guide/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "5 nines",
+      "url": "https://en.wikipedia.org/wiki/5_nines",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DOWNTIME | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/downtime",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Reliability vs. Availability: Key System Metrics | Atlassian",
+      "url": "https://www.atlassian.com/incident-management/kpis/reliability-vs-availability",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

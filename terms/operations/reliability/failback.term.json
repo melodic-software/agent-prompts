@@ -1,0 +1,31 @@
+{
+  "term": "Failback",
+  "aka": [],
+  "meaning": "Moving things back to the original system once it has been repaired, after running on the spare.",
+  "definition": "Return of service from a standby to the restored primary after a failover.",
+  "phrases": [
+    "move back to the main server after it is fixed",
+    "we are still running on the backup, how to return",
+    "switching home again after an emergency takeover",
+    "primary database is repaired, now what",
+    "plan the trip back after disaster recovery",
+    "data written on the spare must get to the original",
+    "reverse the switch to the standby",
+    "go back to normal after the other region recovers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for designing a reliability testing strategy - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/reliability-test",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Failover",
+      "url": "https://en.wikipedia.org/wiki/Failover",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

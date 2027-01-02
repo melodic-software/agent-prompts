@@ -1,0 +1,37 @@
+{
+  "term": "Data connector",
+  "aka": ["connector"],
+  "meaning": "A ready-made plug-in that knows how to pull data from, or push it into, one particular app or database.",
+  "definition": "Reusable pipeline component that moves data to or from one particular external system.",
+  "phrases": [
+    "Ready-made plugin to pull data from our CRM",
+    "Do I have to write code for every source system?",
+    "Plug a database into the streaming platform by configuration only",
+    "The list of supported apps in a data sync tool",
+    "adapter that copies records in or out of a service",
+    "Kafka Connect needs what to read from Postgres?",
+    "Is it the cable between two databases?",
+    "Nightly sync broke after the vendor changed their interface"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Designing an Evergreen Cache with Change Data Capture | Hazelcast",
+      "url": "https://hazelcast.com/blog/designing-an-evergreen-cache-with-change-data-capture/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Automating Cache Invalidation With Change Data Capture - Debezium",
+      "url": "https://debezium.io/blog/2018/12/05/automating-cache-invalidation-with-change-data-capture/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tackling the Cache Invalidation and Cache Stampede Problem in Valkey with Debezium Platform - Percona",
+      "url": "https://www.percona.com/?p=35288",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

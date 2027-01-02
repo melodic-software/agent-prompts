@@ -1,0 +1,49 @@
+{
+  "term": "VRAM",
+  "aka": ["video memory", "graphics memory", "GPU memory"],
+  "meaning": "The memory on the graphics card; when it runs out, things stutter, look blurry or crash.",
+  "definition": "Memory the GPU uses for textures, buffers, render targets and other resources.",
+  "phrases": [
+    "how much memory does my graphics card need for this",
+    "AI model will not load, out of memory on the card",
+    "textures turn blurry on my 8 GB card",
+    "game warns my graphics settings exceed card memory",
+    "difference between normal RAM and the card memory",
+    "can my GPU fit this language model",
+    "the gigabytes number listed next to a graphics card",
+    "beginner: graphics card storage that fills up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Texture streaming — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/texture_streaming.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "VRAM Definition - What is VRAM?",
+      "url": "https://techterms.com/definition/vram",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Swap chain",
+      "url": "https://en.wikipedia.org/wiki/Swap_chain",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PlayStation Architecture",
+      "url": "https://www.copetti.org/writings/consoles/playstation/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Forward vs Deferred vs Forward+ Rendering",
+      "url": "https://www.3dgep.com/forward-plus/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Diff",
+  "aka": [],
+  "meaning": "A view showing exactly what changed between two versions, usually with old lines in red and new ones in green.",
+  "definition": "Listing of lines added and removed between two versions of files.",
+  "phrases": [
+    "Show me exactly what changed between these two versions",
+    "red and green lines with minus and plus signs",
+    "How can I compare my file with yesterday's copy?",
+    "What is that patch text starting with @@?",
+    "I want to see the agent's edits before accepting them",
+    "list of changed lines only, not the whole file",
+    "the comparison screen when reviewing code online",
+    "find what someone altered in a document of code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GDScript style guide — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 29: Team Version Control",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/29-team-version-control/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "diff from FOLDOC",
+      "url": "https://foldoc.org/diff",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

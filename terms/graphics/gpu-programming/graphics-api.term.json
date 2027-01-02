@@ -16,27 +16,15 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer graphics",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "GitHub - GPUOpen-Effects/FidelityFX-FSR2: FidelityFX Super Resolution 2 · GitHub",
-      "url": "https://github.com/GPUOpen-Effects/FidelityFX-FSR2",
-      "kind": "community",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "FidelityFX Super Resolution 2.3.3 (FSR2) | GPUOpen Manuals",
       "url": "https://gpuopen.com/manuals/fidelityfx_sdk/techniques/super-resolution-temporal/",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Row Major vs Column Major Vectors and Matrices",
-      "url": "https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/geometry/row-major-vs-column-major-vector.html",
-      "kind": "trade",
+      "title": "What Is a GPU? How It Works, Types & Uses",
+      "url": "https://unity.com/glossary/graphics-processing-unit-gpu",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
@@ -46,9 +34,21 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "What Is a GPU? How It Works, Types & Uses",
-      "url": "https://unity.com/glossary/graphics-processing-unit-gpu",
-      "kind": "official",
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Row Major vs Column Major Vector",
+      "url": "https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/geometry/row-major-vs-column-major-vector.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FidelityFX Super Resolution 2 documentation",
+      "url": "https://github.com/GPUOpen-Effects/FidelityFX-FSR2",
+      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

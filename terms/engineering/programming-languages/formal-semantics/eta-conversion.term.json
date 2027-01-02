@@ -1,0 +1,37 @@
+{
+  "term": "Eta conversion",
+  "aka": ["η-conversion"],
+  "meaning": "A small function that only takes an input and passes it straight to another function can be replaced by that other function, and the other way round.",
+  "definition": "Lambda calculus rule equating f with λx.f x when x is not free in f.",
+  "phrases": [
+    "linter says my lambda is unnecessary and I can pass the function directly",
+    "shorten x => f(x) to just f",
+    "Haskell hint tells me to drop the last parameter on both sides",
+    "reviewer says my arrow function is a pointless wrapper around another one",
+    "rust's clippy wants map(foo) instead of map(|x| foo(x))",
+    "i changed names.map(n => upper(n)) to names.map(upper) and it still works",
+    "drop the pointless pass-through function",
+    "the secretary only repeats each call to the boss, so i may phone the boss directly"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Eta-conversion",
+      "url": "https://en.wikipedia.org/wiki/Eta-conversion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "eta conversion from FOLDOC",
+      "url": "https://foldoc.org/eta+conversion",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Eta conversion, HaskellWiki",
+      "url": "https://wiki.haskell.org/Eta_conversion",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

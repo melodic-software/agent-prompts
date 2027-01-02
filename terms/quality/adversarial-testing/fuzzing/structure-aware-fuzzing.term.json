@@ -1,0 +1,31 @@
+{
+  "term": "Structure-aware fuzzing",
+  "aka": [],
+  "meaning": "Bombarding a program with altered inputs while respecting the data's format, so that changes stay well-formed and get past the first validity checks.",
+  "definition": "Fuzzing that uses knowledge of the input format to mutate meaningful parts, not arbitrary bytes.",
+  "phrases": [
+    "random input testing is rejected by the parser before reaching my real code",
+    "I want automatic crash hunting that changes fields, not raw bytes",
+    "crash testing with Protocol Buffers messages instead of random bytes",
+    "after my tester scrambles the file the checksum is wrong and it gets thrown away",
+    "libfuzzer lets me plug in my own scrambler so that png pieces stay valid",
+    "it changes the price in the order form but leaves the form itself intact",
+    "scramble contents, keep file format valid",
+    "change the amount but keep it a proper cheque, to try out bank software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Structure-Aware Fuzzing with libFuzzer",
+      "url": "https://github.com/google/fuzzing/blob/master/docs/structure-aware-fuzzing.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Greybox Fuzzing with Grammars - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/GreyboxGrammarFuzzer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

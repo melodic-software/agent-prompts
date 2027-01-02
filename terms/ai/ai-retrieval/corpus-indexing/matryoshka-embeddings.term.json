@@ -16,15 +16,15 @@
   "examples": [],
   "sources": [
     {
-      "title": "Introduction to Matryoshka Embedding Models (Hugging Face)",
-      "url": "https://huggingface.co/blog/matryoshka",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Matryoshka Representation Learning",
       "url": "https://arxiv.org/abs/2205.13147",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to Matryoshka Embedding Models (Hugging Face)",
+      "url": "https://huggingface.co/blog/matryoshka",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

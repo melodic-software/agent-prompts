@@ -1,0 +1,37 @@
+{
+  "term": "Open list",
+  "aka": ["open set", "frontier"],
+  "meaning": "The waiting line of squares a route search has noticed but not yet explored.",
+  "definition": "In pathfinding, collection of discovered nodes that still await expansion.",
+  "phrases": [
+    "List of tiles waiting to be checked during route search",
+    "The outer rim of the spreading search in the animation",
+    "What holds the candidates that A-star picks from?",
+    "Squares discovered but not yet visited",
+    "Why is my path finding slow when picking the next node?",
+    "Green cells in the visualizer, red ones are done",
+    "Priority queue of places still to explore",
+    "The pending pile next to the finished pile"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A* search algorithm",
+      "url": "https://en.wikipedia.org/wiki/A*_search_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flow Field Pathfinding for Tower Defense (Red Blob Games)",
+      "url": "https://www.redblobgames.com/pathfinding/tower-defense/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Jump Point Search (Daniel Harabor)",
+      "url": "https://harablog.wordpress.com/2011/09/07/jump-point-search/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

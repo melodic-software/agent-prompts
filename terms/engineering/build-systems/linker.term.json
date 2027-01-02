@@ -16,33 +16,33 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "C++ Core Guidelines",
       "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "GitHub - rui314/mold: mold: A Modern Linker in Rust 🦀 · GitHub",
-      "url": "https://github.com/rui314/mold",
-      "kind": "community",
+      "title": "GCC: Options for Linking",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Link-Options.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Link Options (Using the GNU Compiler Collection (GCC))",
-      "url": "https://gcc.gnu.org/onlinedocs/gcc/Link-Options.html",
-      "kind": "official",
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     },
     {
       "title": "Driving Compilers",
       "url": "https://fabiensanglard.net/dc/index.php",
       "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mold: A Modern Linker",
+      "url": "https://github.com/rui314/mold",
+      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

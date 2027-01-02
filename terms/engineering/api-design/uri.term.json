@@ -1,0 +1,43 @@
+{
+  "term": "URI",
+  "aka": ["Uniform Resource Identifier"],
+  "meaning": "The general kind of text that points to one particular thing online or in an app, whether or not you can open it.",
+  "definition": "Standardized character string that identifies a resource, whether by its location, its name or both.",
+  "phrases": [
+    "what do you call any text that uniquely names a thing online",
+    "is a web address the same as an identifier string",
+    "links like mailto: or urn: what is that whole family",
+    "spec says identifier, not web address, what is the difference",
+    "string that names something even if nothing opens it",
+    "I need one naming scheme for every object my system exposes",
+    "thing with a colon after the first word that names stuff",
+    "general word for web addresses and names together"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "JSON:API specification",
+      "url": "https://jsonapi.org/format/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Linking in the World Wide Web, W3C Technical Architecture Group",
+      "url": "https://www.w3.org/2001/tag/doc/deeplinking.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Simple Knowledge Organization System (SKOS) (IEKO)",
+      "url": "https://www.isko.org/cyclo/skos.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "URL fragment",
+      "url": "https://en.wikipedia.org/wiki/URL_fragment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

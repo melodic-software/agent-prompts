@@ -1,0 +1,37 @@
+{
+  "term": "Batch size",
+  "aka": [],
+  "meaning": "How many items the computer chews through at once before moving on.",
+  "definition": "Number of training examples processed together in one batch.",
+  "phrases": [
+    "out of memory during training, what setting to lower",
+    "how many samples at a time should I use",
+    "the 32 or 64 number in my training script",
+    "more at once makes it faster but crashes",
+    "examples per update step",
+    "how many requests does the server process together",
+    "bigger chunks or smaller chunks when teaching the model",
+    "how many pictures go in per round"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Train With Mixed Precision - NVIDIA",
+      "url": "https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Train and Monitor the Network",
+      "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/air_tools/cc-train.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "M3 Scaling Law: Optimizing Multi-Epoch, Multi-Lingual, and Multi-Stage Training",
+      "url": "https://arxiv.org/pdf/2410.12325",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

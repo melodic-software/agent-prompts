@@ -11,7 +11,9 @@
     "like the two generals who send messengers through enemy land and can never be sure",
     "i sent it, no answer came, did it arrive or should i send it again",
     "no loss no duplicates guarantee network",
-    "can the post swear that each letter comes one time, not zero, not two"
+    "can the post swear that each letter comes one time, not zero, not two",
+    "exactly-once",
+    "effectively-once"
   ],
   "examples": [],
   "sources": [

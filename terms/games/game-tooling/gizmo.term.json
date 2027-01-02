@@ -1,0 +1,43 @@
+{
+  "term": "Gizmo",
+  "aka": ["manipulator"],
+  "meaning": "The colored arrows, rings or outlines in a 3D editor that you drag or read to adjust things.",
+  "definition": "Visual handle or marker drawn in an editor viewport to show or adjust an object’s properties.",
+  "phrases": [
+    "colored arrows on the selected object in the editor",
+    "drag handles to move or rotate things in 3D",
+    "draw a helper outline for my custom component",
+    "little shapes in the scene view that the player never sees",
+    "how to show a radius sphere around an enemy while editing",
+    "widget to pull on to resize a trigger area",
+    "the red green blue axes thing",
+    "handles disappeared and I cannot move my model"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Designer 01 Project Setup and Level Blockout in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/designer-01-project-setup-and-level-blockout-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D gizmo plugins — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/plugins/editor/3d_gizmos.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gizmos menu - Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/GizmosMenu.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Configure Joints",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/kinefx--configurejoints.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

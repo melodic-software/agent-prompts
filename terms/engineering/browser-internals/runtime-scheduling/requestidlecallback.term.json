@@ -1,0 +1,43 @@
+{
+  "term": "requestIdleCallback",
+  "aka": ["rIC"],
+  "meaning": "I want unimportant work on a web page to run only when the browser has nothing better to do, and to be told how much time is left.",
+  "definition": "Method scheduling a low-priority callback for an idle period, with a time budget.",
+  "phrases": [
+    "sending statistics makes my page stutter while people type",
+    "run low-priority JavaScript only when the browser has spare time",
+    "prepare search data in the background while someone reads the article",
+    "load the extras after my page has calmed down, without disturbing the reader",
+    "next.js fetches linked pages only once the browser is bored, how",
+    "my page hiccups at the start because i do everything at once",
+    "javascript do chores while browser rests",
+    "i polish glasses only when no guest calls, my website should work like that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "requestIdleCallback()",
+      "url": "https://www.w3.org/TR/requestidlecallback/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prioritized Task Scheduling",
+      "url": "https://wicg.github.io/scheduling-apis/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Use scheduler.yield() to break up long tasks - Chrome for Developers",
+      "url": "https://developer.chrome.com/blog/use-scheduler-yield",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Background Tasks API - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Background_Tasks_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

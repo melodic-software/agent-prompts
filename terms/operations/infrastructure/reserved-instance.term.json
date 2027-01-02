@@ -1,0 +1,31 @@
+{
+  "term": "Reserved instance",
+  "aka": ["RI"],
+  "meaning": "Promising to rent a server for a year or more in exchange for a much lower price.",
+  "definition": "Commitment-based discount for a specified virtual server configuration over one or three years.",
+  "phrases": [
+    "cheaper servers if we commit for a year",
+    "cloud bill is high for machines that always run",
+    "pay upfront to lower the hourly price",
+    "discount for promising long term usage",
+    "should we lock in our steady workload for savings",
+    "alternative to paying full price by the hour",
+    "bought three years of a server type and stopped using it",
+    "how to save money on always-on virtual machines"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rate Optimization, FinOps Framework",
+      "url": "https://www.finops.org/framework/capabilities/rate-optimization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

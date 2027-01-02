@@ -1,0 +1,43 @@
+{
+  "term": "Operation log",
+  "aka": ["oplog"],
+  "meaning": "A saved list of every individual edit made, in order, which can be replayed to rebuild the data or sent to other copies.",
+  "definition": "Ordered record of operations applied to data, replayed to rebuild or synchronize state.",
+  "phrases": [
+    "store every edit instead of only the final result",
+    "replay what users did to rebuild the document",
+    "send other devices just the actions they missed",
+    "history of all inserts and deletes for undo and sync",
+    "MongoDB collection that secondaries read to copy changes",
+    "a diary of actions my app can play back",
+    "list of edits keeps growing and needs trimming",
+    "op history file for syncing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MongoDB manual: Troubleshoot Replica Sets",
+      "url": "https://www.mongodb.com/docs/manual/tutorial/troubleshoot-replica-sets/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Google File System",
+      "url": "https://static.googleusercontent.com/media/research.google.com/en//archive/gfs-sosp2003.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Write-ahead logging",
+      "url": "https://en.wikipedia.org/wiki/Write-ahead_logging",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A highly-available move operation for replicated trees",
+      "url": "https://martin.kleppmann.com/papers/move-op.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

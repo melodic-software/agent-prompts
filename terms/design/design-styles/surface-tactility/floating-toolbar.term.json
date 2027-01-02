@@ -1,0 +1,31 @@
+{
+  "term": "Floating toolbar",
+  "aka": ["Selection toolbar", "Mini toolbar"],
+  "meaning": "A small strip of buttons that pops up right beside the words you just marked, with choices such as bold, copy or comment.",
+  "definition": "Toolbar hovering over the content, usually beside the current selection.",
+  "phrases": [
+    "little bar with bold and italic appears when I highlight text",
+    "put formatting buttons right where the text is marked",
+    "buttons that pop up over highlighted words in Notion",
+    "going up to the menu for every bold word slows me down while writing",
+    "medium shows a black strip with b and i over the sentence i mark",
+    "i dragged over a sentence and small buttons popped up right above it",
+    "popup formatting options on selection",
+    "like a nurse handing me the tools the moment i touch the spot, but for marked words"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ribbons, Windows design guidelines",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/uxguide/cmd-ribbons",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Elevation",
+      "url": "https://atlassian.design/foundations/elevation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

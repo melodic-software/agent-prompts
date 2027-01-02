@@ -11,7 +11,9 @@
     "quake with a voodoo card, walls suddenly soft instead of made of squares",
     "zoomed in and there's soft fuzz between the pixels instead of hard squares",
     "mix four nearest pixels when scaling",
-    "watercolor running between four dabs until you can't see the squares"
+    "watercolor running between four dabs until you can't see the squares",
+    "bilinear",
+    "bilinear filtering"
   ],
   "examples": [],
   "sources": [

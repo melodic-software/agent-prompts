@@ -1,0 +1,55 @@
+{
+  "term": "Strafing",
+  "aka": ["strafe"],
+  "meaning": "Stepping left or right while still looking and aiming straight ahead, so you can dodge without turning away from the enemy.",
+  "definition": "Sideways movement in which the character keeps facing the same direction or target.",
+  "phrases": [
+    "move sideways without turning the character",
+    "dodge bullets left and right while still aiming at the enemy",
+    "what are the A and D keys doing in a first-person game",
+    "i want to peek out from cover without turning my back",
+    "classic doom lets you slide sideways to avoid fireballs",
+    "my guy crab walks left and right still looking forward",
+    "sidestep while facing forward",
+    "walking like a crab in the shooting game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "XR Interaction Toolkit: Locomotion",
+      "url": "https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.5/manual/locomotion.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hierarchical Control in Multi-Agent Games: LLM-based Planning and RL Execution",
+      "url": "https://arxiv.org/pdf/2606.20014",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crowd control (video games)",
+      "url": "https://en.wikipedia.org/wiki/Crowd_control_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Combat Design, Mechanics and Systems for Satisfying Game Combat",
+      "url": "https://gamedesignskills.com/game-design/combat-design/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Metrics of Space: Tactical Level Design",
+      "url": "https://www.gamedeveloper.com/design/the-metrics-of-space-tactical-level-design",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Strafing - Official TF2 Wiki | Official Team Fortress Wiki",
+      "url": "https://wiki.teamfortress.com/wiki/Strafing",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

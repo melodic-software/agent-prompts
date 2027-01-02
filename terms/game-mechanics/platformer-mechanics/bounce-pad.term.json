@@ -1,0 +1,51 @@
+{
+  "term": "Bounce pad",
+  "aka": ["Jump pad", "Launch pad"],
+  "meaning": "A spot on the floor that throws anyone who steps on it high or far, always with the same strength.",
+  "definition": "Level object that launches a character on contact, usually with fixed speed and direction.",
+  "phrases": [
+    "stepping on a thing in the floor throws me into the sky",
+    "floor object that sends players up to a high ledge",
+    "red coiled thing that shoots Sonic upward",
+    "players can't reach the balcony, i want a thing on the ground that tosses them there",
+    "quake 3 arena has plates that hurl you across the map",
+    "i step on a glowing circle and fly up to the roof, same height each time",
+    "ground plate tosses player upward",
+    "p.e. teacher: a trampoline built into the ground of the game"
+  ],
+  "examples": [
+    {
+      "work": "Portal 2",
+      "kind": "game",
+      "year": 2011,
+      "how": "Aerial Faith Plates throw the player across test chambers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Photon Quantum 3 | Friendslop Architecture",
+      "url": "https://doc.photonengine.com/quantum/v3/game-samples/friendslop/architecture",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flow (The Level Design Book)",
+      "url": "https://book.leveldesignbook.com/process/layout/flow",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stage Builder - SmashWiki, the Super Smash Bros. wiki",
+      "url": "https://www.ssbwiki.com/Custom_stage",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Super Spring - Super Mario Wiki, the Mario encyclopedia",
+      "url": "https://www.mariowiki.com/Super_Spring",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -11,7 +11,11 @@
     "windows lists serbian as sr-Latn-RS, what are these three pieces",
     "two small letters, a dash and two capitals at the start of a page's source",
     "short code for language, script, country",
-    "like a postcode, only it says in which tongue a text is written"
+    "like a postcode, only it says in which tongue a text is written",
+    "language tag",
+    "BCP 47 tag",
+    "locale code",
+    "locale identifier"
   ],
   "examples": [
     {

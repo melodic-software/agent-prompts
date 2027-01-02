@@ -16,39 +16,39 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of video game terms",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "XBOX Accessibility Guideline 107 - Microsoft Game Dev | Microsoft Learn",
+      "title": "Xbox Accessibility Guideline 107: Input",
       "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/107",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "GitHub - JibbSmart/JoyShockMapper: A tool for PC gamers to play games with DualShock 4, DualSense, JoyCon, and Switch Pro Controllers. Gyro aiming, flick stick. · GitHub",
-      "url": "https://github.com/JibbSmart/JoyShockMapper",
-      "kind": "community",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Input Bindings | Input System | 1.7.0",
+      "title": "Input Bindings, Unity Input System",
       "url": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.7/manual/ActionBindings.html",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Directional pad - SmashWiki, the Super Smash Bros. wiki",
-      "url": "https://www.ssbwiki.com/D-Pad",
-      "kind": "community",
       "checked": "2027-01-01"
     },
     {
       "title": "developers.meta.com",
       "url": "https://developers.meta.com/vr/design/design-microgestures/",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JoyShockMapper, GitHub",
+      "url": "https://github.com/JibbSmart/JoyShockMapper",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Directional pad - SmashWiki, the Super Smash Bros. wiki",
+      "url": "https://www.ssbwiki.com/D-Pad",
+      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

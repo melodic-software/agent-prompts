@@ -1,0 +1,37 @@
+{
+  "term": "Extended thinking",
+  "aka": ["thinking"],
+  "meaning": "Letting the AI work through a hard problem for longer, on scratch paper, before it replies.",
+  "definition": "Model setting that produces a reasoning trace before the final answer, within a token budget.",
+  "phrases": [
+    "let the model think longer before answering",
+    "the chatbot shows it is pondering for a minute",
+    "turn on the mode that works things out first",
+    "hard math answers are wrong, give it more time",
+    "toggle for deeper answers that cost more",
+    "why is there a collapsed section before the reply",
+    "effort level setting for smarter but slower replies",
+    "make the robot brain chew on it first"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Manage costs effectively (Claude Code documentation)",
+      "url": "https://code.claude.com/docs/en/costs",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google Cloud: Content generation parameters",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/multimodal/content-generation-parameters",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context Rot (Chroma Research)",
+      "url": "https://research.trychroma.com/context-rot",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

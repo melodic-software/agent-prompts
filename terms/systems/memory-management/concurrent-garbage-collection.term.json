@@ -1,0 +1,31 @@
+{
+  "term": "Concurrent garbage collection",
+  "aka": ["concurrent GC"],
+  "meaning": "Automatic memory cleanup that happens alongside the program instead of freezing it while it cleans.",
+  "definition": "Garbage collection that does most of its work while application threads keep running.",
+  "phrases": [
+    "my app freezes while unused memory is being cleaned up",
+    "clean up memory in the background while code keeps running",
+    "Java collector for tiny pauses, like ZGC",
+    "cleanup threads work at the same time as my program",
+    "reduce pause times on a large heap server",
+    "Go runtime collects without stopping everything, how",
+    "the memory cleaner runs beside the app and uses extra cores",
+    "background garbage cleaning"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shenandoah GC - OpenJDK Wiki",
+      "url": "https://wiki.openjdk.org/display/shenandoah/Main",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Writings of Leslie Lamport",
+      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

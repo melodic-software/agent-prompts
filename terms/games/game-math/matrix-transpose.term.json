@@ -1,0 +1,43 @@
+{
+  "term": "Matrix transpose",
+  "aka": ["transpose"],
+  "meaning": "Flipping a grid of numbers along its diagonal so that every row becomes a column.",
+  "definition": "Operation that flips a matrix across its main diagonal, turning rows into columns.",
+  "phrases": [
+    "Swap rows and columns of a number grid",
+    "Flip a table of values across its diagonal",
+    "My shader matrix is sideways, what operation fixes it?",
+    "Cheap way to undo a pure turning matrix",
+    "Small T written above a matrix, what does it mean?",
+    "Turn a 3 by 4 grid into 4 by 3",
+    "Convert between two libraries' matrix conventions",
+    "Rows became columns by mistake"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Virtual Reality",
+      "url": "https://lavalle.pl/vr/vrbooka4.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Introduction to Matrices - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/matrixintro.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dot product",
+      "url": "https://en.wikipedia.org/wiki/Dot_product",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Row Major vs Column Major Vector",
+      "url": "https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/geometry/row-major-vs-column-major-vector.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

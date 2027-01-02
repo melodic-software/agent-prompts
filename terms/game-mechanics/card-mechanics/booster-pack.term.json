@@ -16,19 +16,31 @@
   "examples": [],
   "sources": [
     {
+      "title": "Magic: The Gathering Comprehensive Rules",
+      "url": "https://media.wizards.com/2024/downloads/MagicCompRules%2020240206.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Genre Terms for Tabletop Games",
+      "url": "https://library.unt.edu/metadata/vocab/tabletop-game-genres.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
       "title": "Glossary of video game terms",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "Hyperlinked Magic: The Gathering Comprehensive Rules - Yawgatog.com",
-      "url": "https://yawgatog.com/resources/magic-rules/",
+      "title": "The Ultimate Guide to Modern - Draftsim",
+      "url": "https://draftsim.com/mtg-modern/",
       "kind": "trade",
       "checked": "2027-01-01"
     },
     {
-      "title": "Limited - Magic: The Gathering Wiki",
+      "title": "Limited (MTG Wiki)",
       "url": "https://mtg.wiki/page/Limited",
       "kind": "community",
       "checked": "2027-01-01"

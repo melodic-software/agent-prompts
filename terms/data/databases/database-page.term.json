@@ -1,0 +1,31 @@
+{
+  "term": "Database page",
+  "aka": ["page", "data block"],
+  "meaning": "The fixed-size chunk, often a few kilobytes, that a database always reads or writes as a whole.",
+  "definition": "Fixed-size block in which a database reads, writes and caches table and index data.",
+  "phrases": [
+    "What size chunk does the database read from disk?",
+    "Reading one row loads many others with it, why?",
+    "Table files are divided into equal 8 kilobyte pieces",
+    "Very wide rows hurt performance in my table",
+    "the unit the database caches in memory",
+    "Internals talk about tuples living inside fixed blocks",
+    "Is it like a web page but in a database?",
+    "Writing a toy database, how should I lay out the file?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Transaction locking and row versioning guide",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using EXPLAIN (PostgreSQL documentation)",
+      "url": "https://www.postgresql.org/docs/current/using-explain.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

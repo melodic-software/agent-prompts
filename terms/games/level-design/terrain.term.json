@@ -1,0 +1,37 @@
+{
+  "term": "Terrain",
+  "aka": [],
+  "meaning": "The ground in a game: hills, water, forest or mud, and how it changes where you can go and how you fight.",
+  "definition": "Ground of a game world, whose shape and surface type affect appearance, movement and combat.",
+  "phrases": [
+    "the ground and hills in my game world",
+    "squares where forest gives protection and mud slows you",
+    "make a landscape with mountains and valleys",
+    "what units stand on changes their movement",
+    "sculpt the land in the level editor",
+    "high ground gives advantage on the battle map",
+    "the earth surface of an open world",
+    "grass, sand and rock areas that play differently"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How Terrain Works in Video Games: Heightmaps, Tiles, and More",
+      "url": "https://unity.com/en/blog/video-game-terrain-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Basic Roleplaying - Universal Game Engine - ORC Content Document",
+      "url": "https://www.chaosium.com/content/orclicense/BasicRoleplaying-ORC-Content-Document.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flyweight · Design Patterns Revisited · Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/flyweight.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

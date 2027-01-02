@@ -19,7 +19,7 @@ import { SearchPreview } from "./SearchPreview.tsx";
 import { SETTING_ENTRIES } from "./settingEntries.ts";
 import { TermGroup, termsInGroup } from "./TermGroup.tsx";
 import { keyOfTerm, TermPreview } from "./TermHit.tsx";
-import { useTermLibrary } from "./useTermLibrary.ts";
+import { useTermLibrary } from "./useTermFile.ts";
 
 let libraryIndex: SearchIndex | null = null;
 function indexOnce(): SearchIndex {

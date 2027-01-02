@@ -1,0 +1,49 @@
+{
+  "term": "Splash damage",
+  "aka": ["radius damage", "blast damage"],
+  "meaning": "The explosion also hurts everyone standing near the spot it hits, usually less the farther away they are.",
+  "definition": "Damage dealt to everything around an impact point, often with distance falloff.",
+  "phrases": [
+    "hurt by an explosion that did not hit me directly",
+    "make a rocket harm everybody close to where it lands",
+    "tower that hits a whole group of balloons at once in Bloons",
+    "i keep killing myself when i fire a rocket at somebody right in front of me",
+    "in quake you aim the rocket at the feet and it still hurts them",
+    "grenade landed two meters away from me and half my health is gone",
+    "blast hurts nearby people less further",
+    "like jumping in a puddle and everyone beside you gets wet, but with bombs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shield - Zero-K",
+      "url": "https://zero-k.info/mediawiki/Shield",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Featured Blog | Designing maps that complement game mechanics",
+      "url": "https://gamedeveloper.com/design/designing-maps-that-complement-game-mechanics",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is AOE? - Meaning & More - Plarium",
+      "url": "https://plarium.com/en/glossary/aoe/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Damage over time",
+      "url": "https://www.poewiki.net/wiki/Damage_over_time",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

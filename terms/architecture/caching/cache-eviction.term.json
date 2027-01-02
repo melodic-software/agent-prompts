@@ -1,0 +1,43 @@
+{
+  "term": "Cache eviction",
+  "aka": ["eviction"],
+  "meaning": "Temporary fast storage fills up, so it throws some saved items away to make room for new ones.",
+  "definition": "Removal of entries from a cache to free space under its replacement policy or capacity limit.",
+  "phrases": [
+    "saved results disappear when the fast storage gets full",
+    "why does my app forget things it just stored",
+    "make room in memory by throwing old items out",
+    "memory store deletes my keys on its own",
+    "kicking stuff out of the quick storage",
+    "I heard Redis drops data when full",
+    "data gone from fast storage before it was old",
+    "does the cache delete things, beginner question"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bazel 7: Build without the Bytes - Bazel Blog",
+      "url": "https://blog.bazel.build/2023/10/06/bwob-in-bazel-7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Redis: Key eviction",
+      "url": "https://redis.io/docs/latest/develop/reference/eviction/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Caching challenges and strategies (Amazon Builders' Library)",
+      "url": "https://aws.amazon.com/builders-library/caching-challenges-and-strategies/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Virtual Memory? | IBM",
+      "url": "https://www.ibm.com/think/topics/virtual-memory",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

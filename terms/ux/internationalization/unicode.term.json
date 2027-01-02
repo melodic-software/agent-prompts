@@ -1,0 +1,49 @@
+{
+  "term": "Unicode",
+  "aka": ["Unicode Standard"],
+  "meaning": "One worldwide list that gives every letter, symbol and emoji its own number, so text means the same on every computer.",
+  "definition": "Character standard assigning a unique code point to each character of the world’s writing systems.",
+  "phrases": [
+    "how do computers handle every alphabet at once",
+    "where do emoji numbers come from",
+    "my program only supports English letters",
+    "universal list of all characters and their numbers",
+    "show Arabic, Japanese and Greek in one document",
+    "who decides what new emoji exist in text",
+    "boxes appear instead of some foreign letters in stored text",
+    "the big character table standard"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Character Model for the World Wide Web: String Matching",
+      "url": "https://www.w3.org/TR/charmod-norm/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Go Programming Language Specification",
+      "url": "https://go.dev/ref/spec",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unicode Technical Standard 51: Unicode Emoji",
+      "url": "https://www.unicode.org/reports/tr51/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Alphabetization (IEKO)",
+      "url": "https://www.isko.org/cyclo/alphabetization.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Typeface",
+      "url": "https://en.wikipedia.org/wiki/Typeface",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

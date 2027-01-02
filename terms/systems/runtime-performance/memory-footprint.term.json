@@ -1,0 +1,43 @@
+{
+  "term": "Memory footprint",
+  "aka": [],
+  "meaning": "How much room a program takes up in the computer’s working memory while it is running.",
+  "definition": "Total amount of memory that a program occupies while it runs.",
+  "phrases": [
+    "How much RAM does my app take up?",
+    "Make this program use less memory so it fits on old phones",
+    "Task manager shows my game eating gigabytes",
+    "The app gets killed on small devices for being too big",
+    "how heavy is a running program",
+    "Need to shrink what the server process holds in RAM",
+    "Is it the download size or what it uses while open?",
+    "Cost of cloud machines is driven by how much RAM we need"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Technical Note TN2434: Minimizing your app's Memory Footprint",
+      "url": "https://developer.apple.com/library/content/technotes/tn2434/_index.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Analyzing your application’s physical memory footprint using Memory Profiler",
+      "url": "https://unity.com/blog/engine-platform/analyzing-physical-memory-footprint-using-memory-profiler",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "2025 Fall G8 SD2 Design Doc",
+      "url": "https://creol.ucf.edu/wp-content/uploads/sites/2/2025/12/2025_Fall_G8_SD2_Design_Doc.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory footprint",
+      "url": "https://en.wikipedia.org/wiki/Memory_footprint",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

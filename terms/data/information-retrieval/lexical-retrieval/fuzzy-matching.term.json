@@ -1,0 +1,43 @@
+{
+  "term": "Fuzzy matching",
+  "aka": ["fuzzy search", "approximate string matching"],
+  "meaning": "I want the search to find things that are spelled almost the same as what I typed, not only exact copies.",
+  "definition": "String matching that accepts approximate matches within a set edit distance or similarity threshold.",
+  "phrases": [
+    "a name with one wrong letter finds nothing at all",
+    "find entries that are nearly the same even when letters differ",
+    "match customer names between two spreadsheets when the spelling varies a little",
+    "guests register as jon smith and john smyth, and i must see they are the same",
+    "that excel add-in that pairs up company names which are almost but not quite equal",
+    "i typed brocoli with one c and it still found the recipe",
+    "find almost same spelling typos allowed",
+    "the hairy kind of search that forgives my spelling"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Known item search (IEKO)",
+      "url": "https://www.isko.org/cyclo/kis.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Approximate string matching",
+      "url": "https://en.wikipedia.org/wiki/Approximate_string_matching",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI and machine translation for software localization: The complete guide | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/ai-machine-translation-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

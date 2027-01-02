@@ -1,0 +1,37 @@
+{
+  "term": "Blitter",
+  "aka": [],
+  "meaning": "A special chip that quickly copies blocks of picture from one place in memory to another.",
+  "definition": "Hardware unit that copies and combines rectangular blocks of pixels in memory.",
+  "phrases": [
+    "chip in old computers that moved graphics blocks fast",
+    "what did the Amiga use to move pictures around",
+    "hardware that copies rectangles of pixels",
+    "drawing characters by stamping blocks into screen memory",
+    "how old machines moved shapes without the processor",
+    "fast block copy for 2D graphics",
+    "bit block transfer chip",
+    "word for slapping one image onto another in memory"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Screen pixel format types",
+      "url": "https://www.qnx.com/developers/docs/7.1/com.qnx.doc.screen/topic/screen_8h_1Screen_Pixel_Format_Types.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "blitter from FOLDOC",
+      "url": "https://foldoc.org/blitter",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The polygons of Another World: Amiga 500",
+      "url": "https://fabiensanglard.net/another_world_polygons_amiga500/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

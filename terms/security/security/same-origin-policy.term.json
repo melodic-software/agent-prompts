@@ -1,0 +1,43 @@
+{
+  "term": "Same-origin policy",
+  "aka": ["SOP"],
+  "meaning": "The browser stops a website's code from reading another website's data, even when both are open at once.",
+  "definition": "Browser rule that blocks scripts of one origin from reading data of another origin.",
+  "phrases": [
+    "why can one website not read another open tab",
+    "browser blocks my script from fetching another domain's data",
+    "security rule separating sites from each other",
+    "iframe from another site, I cannot touch its contents",
+    "does port number make it a different site for scripts",
+    "what stops a shady page reading my bank page",
+    "frontend on localhost cannot access server on other port",
+    "built in wall between websites in the browser"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Making your website cross-origin isolated using COOP and COEP",
+      "url": "https://web.dev/articles/coop-coep",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP cookie",
+      "url": "https://en.wikipedia.org/wiki/HTTP_cookie",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross-origin resource sharing (CORS), PortSwigger Web Security Academy",
+      "url": "https://portswigger.net/web-security/cors",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross Site Request Forgery, OWASP",
+      "url": "https://owasp.org/www-community/attacks/csrf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

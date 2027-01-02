@@ -1,0 +1,49 @@
+{
+  "term": "Developer self-service",
+  "aka": ["Self-service"],
+  "meaning": "Programmers can get servers, databases or releases done themselves with a button or command, instead of asking another team and waiting.",
+  "definition": "Platform practice letting developers complete infrastructure and delivery tasks themselves, without filing requests to another team.",
+  "phrases": [
+    "developers wait days for ops to make them a database",
+    "I want my team to set things up without tickets",
+    "stop being the person everyone asks for a new server",
+    "let programmers deploy by themselves safely",
+    "a portal where devs click and get what they need",
+    "every small infrastructure request goes through one busy team",
+    "how to remove the waiting between developers and operations",
+    "do it yourself setup for engineers at a company"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is Platform Engineering? | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/platform-engineering/what-is-platform-engineering",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Developer Platforms: Core Components And 7 Solutions To Know In 2026 | Octopus",
+      "url": "https://octopus.com/devops/developer-experience/developer-platforms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Red Hat: What is a Golden Path for software development?",
+      "url": "https://www.redhat.com/en/topics/devops/golden-paths",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is an Internal Developer Platform?",
+      "url": "https://internaldeveloperplatform.org/what-is-an-internal-developer-platform/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CNCF Platforms White Paper",
+      "url": "https://tag-app-delivery.cncf.io/whitepapers/platforms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

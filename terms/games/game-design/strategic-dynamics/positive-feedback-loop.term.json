@@ -16,19 +16,13 @@
   "examples": [],
   "sources": [
     {
-      "title": "text stringlengths 2 333 |",
-      "url": "https://huggingface.co/datasets/taesiri/GMTK-Transcripts/viewer/default/train?p=38",
-      "kind": "official",
-      "checked": "2027-01-02"
-    },
-    {
       "title": "5.6. Feedback Loops¶",
       "url": "https://computerscience.chemeketa.edu/cis125greader/MechanicsDynamics/FeedbackLoops.html",
       "kind": "academic",
       "checked": "2027-01-02"
     },
     {
-      "title": "feedback loop",
+      "title": "Level .03 - Feedback Loop",
       "url": "https://kurzy.kpi.fei.tuke.sk/gamedev/en/lectures/feedback-loop.html",
       "kind": "academic",
       "checked": "2027-01-02"
@@ -40,9 +34,15 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Sponsored By",
+      "title": "Designer's Notebook: Positive Feedback",
       "url": "https://gamedeveloper.com/design/designer-s-notebook-positive-feedback",
       "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "text stringlengths 2 333 |",
+      "url": "https://huggingface.co/datasets/taesiri/GMTK-Transcripts/viewer/default/train?p=38",
+      "kind": "community",
       "checked": "2027-01-02"
     }
   ]

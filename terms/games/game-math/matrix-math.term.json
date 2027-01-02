@@ -16,25 +16,13 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Coordinate Systems, Transformations and Units — SVG 2",
+      "title": "Scalable Vector Graphics (SVG) 2: Coordinate Systems",
       "url": "https://www.w3.org/TR/SVG2/coords.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "LearnOpenGL - CSM",
-      "url": "https://learnopengl.com/Guest-Articles/2021/CSM",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "tags with speech content titleID: 0 // initial id number to use for aria-labeledby titles } }); ]]>",
+      "title": "FLIGHT MODEL PHYSICS",
       "url": "https://docs.flightsimulator.com/html/Samples_And_Tutorials/Primers/Flight_Model_Physics.htm",
       "kind": "official",
       "checked": "2027-01-01"
@@ -43,6 +31,18 @@
       "title": "Introduction to Matrices - 3D Math Primer for Graphics and Game Development",
       "url": "https://gamemath.com/book/matrixintro.html",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cascaded Shadow Mapping, LearnOpenGL",
+      "url": "https://learnopengl.com/Guest-Articles/2021/CSM",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

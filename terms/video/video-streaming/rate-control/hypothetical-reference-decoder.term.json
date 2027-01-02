@@ -1,0 +1,37 @@
+{
+  "term": "Hypothetical reference decoder",
+  "aka": ["HRD"],
+  "meaning": "An imaginary playback device written into a video standard, with limited memory and fixed timing. A file follows the rules only if that device never overflows or runs dry.",
+  "definition": "Standard’s conceptual decoder model constraining buffering and timing that conforming bitstreams must satisfy.",
+  "phrases": [
+    "test whether my video file could choke a standard player's memory",
+    "need proof that any compliant player can handle this stream",
+    "broadcaster rejected my file for breaking the buffer model",
+    "set-top box chokes on peaks in my file though the average is fine, is the file legal",
+    "annex c of h.264, the pretend player with the leaking bucket",
+    "they keep talking about a player that nobody ever built, only on paper",
+    "buffer conformance model in codec standard",
+    "bridges are tested with a standard truck on paper, what is that truck for video"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RTP Payload Format for H.264 Video",
+      "url": "https://www.rfc-editor.org/rfc/rfc6184.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "x265 command line options",
+      "url": "https://x265.readthedocs.io/en/master/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video buffering verifier",
+      "url": "https://en.wikipedia.org/wiki/Video_buffering_verifier",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

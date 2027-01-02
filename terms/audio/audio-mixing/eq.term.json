@@ -1,0 +1,49 @@
+{
+  "term": "EQ",
+  "aka": ["equalization", "equalizer"],
+  "meaning": "Turning bass, middle or treble parts of a sound up or down to make it clearer, warmer or less harsh.",
+  "definition": "Processing that boosts or cuts chosen frequency ranges to shape tone or remove problems.",
+  "phrases": [
+    "make the voice less muddy and more clear",
+    "sliders for bass and treble in my music app",
+    "remove a honky nasal tone from a recording",
+    "add more brightness to dull sounding audio",
+    "make instruments stop fighting for the same space",
+    "tool with a curve you drag up and down",
+    "make dialogue sound like it comes through a phone",
+    "turn down only the low rumble"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Boris FX Post-Production Blog",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shelving filter",
+      "url": "https://en.wikipedia.org/wiki/Shelving_filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Arrangement for Vertical Layers Pt. 1: A Game Composer's Guide – Composer Winifred Phillips",
+      "url": "https://winifredphillips.wpcomstaging.com/2015/09/29/arrangement-for-vertical-layers-pt-1-a-game-composers-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is a DAW? In-depth Guide to Digital Audio Workstations",
+      "url": "https://www.masteringbox.com/learn/what-is-a-daw-in-depth-guide-to-digital-audio-workstations",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mixing Console | Teach Me Audio",
+      "url": "https://www.teachmeaudio.com/mixing/equipment/mixer",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

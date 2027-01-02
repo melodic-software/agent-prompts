@@ -1,0 +1,43 @@
+{
+  "term": "Data ingestion",
+  "aka": ["ingestion"],
+  "meaning": "Pulling information in from wherever it lives so your system can work with it.",
+  "definition": "Transfer of data from data sources into a store or platform for processing.",
+  "phrases": [
+    "get files and records into our system automatically",
+    "first step of loading data from many sources",
+    "pull new documents into the chatbot knowledge base",
+    "nightly import from the sales app",
+    "stream events into the warehouse",
+    "the intake stage of a data pipeline",
+    "connectors that copy data from other services",
+    "feeding the computer all our stuff"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Data ingestion | IEEE Technology Navigator",
+      "url": "https://technav.ieee.org/topic/data-ingestion/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is Data Ingestion? | IBM",
+      "url": "https://www.ibm.com/think/topics/data-ingestion",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is Data Ingestion? | Databricks",
+      "url": "https://databricks.com/blog/what-is-data-ingestion",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Data Engineering - DeepLearning.AI",
+      "url": "https://www.deeplearning.ai/specializations/data-engineering/lesson/fwewdt/ingestion",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

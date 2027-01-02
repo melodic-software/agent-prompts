@@ -16,6 +16,12 @@
   "examples": [],
   "sources": [
     {
+      "title": "Structure-Aware Fuzzing with libFuzzer",
+      "url": "https://github.com/google/fuzzing/blob/master/docs/structure-aware-fuzzing.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Greybox Fuzzing - The Fuzzing Book",
       "url": "https://www.fuzzingbook.org/html/GreyboxFuzzer.html",
       "kind": "academic",
@@ -25,12 +31,6 @@
       "title": "Fuzzing",
       "url": "https://en.wikipedia.org/wiki/Fuzzing",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Structure-Aware Fuzzing with libFuzzer",
-      "url": "https://github.com/google/fuzzing/blob/master/docs/structure-aware-fuzzing.md",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

@@ -1,0 +1,31 @@
+{
+  "term": "Profiling",
+  "aka": [],
+  "meaning": "Measuring a running program to find out which parts use up the time or memory.",
+  "definition": "Measurement of where a running program spends time, memory or other resources.",
+  "phrases": [
+    "Figure out why my app is slow before changing anything",
+    "Measure which function burns the most time",
+    "Record a run and see where memory goes",
+    "The agent should measure first, then optimize",
+    "Unity or Chrome performance recording, what is that activity?",
+    "Find the bottleneck in my data script",
+    "checking what makes the code heavy",
+    "Break down a slow frame by cost"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cloud Profiler overview (Google Cloud)",
+      "url": "https://cloud.google.com/profiler/docs/about-profiler",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gperftools Heap Profiler",
+      "url": "https://gperftools.github.io/gperftools/heapprofile.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

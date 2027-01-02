@@ -17,7 +17,11 @@
     "minecraft walls keep their square look when i stand right in front of them",
     "i turned the sprite and the edge has stairs, but no new colors appeared",
     "take closest pixel no mixing",
-    "asking only the house next door which color to paint, never the whole street"
+    "asking only the house next door which color to paint, never the whole street",
+    "nearest-neighbor",
+    "nearest",
+    "point filtering",
+    "point sampling"
   ],
   "examples": [],
   "sources": [

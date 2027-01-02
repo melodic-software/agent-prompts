@@ -16,33 +16,33 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "vldb.org",
-      "url": "https://www.vldb.org/pvldb/vol10/p1718-carbone.pdf",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Architecture strategies for designing for simplicity and efficiency - Microsoft Azure Well-Architected Framework | Microsoft Learn",
       "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/simplify",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Reporting Database",
-      "url": "https://martinfowler.com/bliki/ReportingDatabase.html",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Tackling the Cache Invalidation and Cache Stampede Problem in Valkey with Debezium Platform - Percona",
       "url": "https://www.percona.com/?p=35288",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "State Management in Apache Flink (VLDB 2017)",
+      "url": "https://www.vldb.org/pvldb/vol10/p1718-carbone.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reporting Database",
+      "url": "https://martinfowler.com/bliki/ReportingDatabase.html",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

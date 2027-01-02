@@ -1,0 +1,37 @@
+{
+  "term": "Character rig",
+  "aka": ["rig"],
+  "meaning": "The inner joints and handles added to a still model so it can be posed and moved like a puppet.",
+  "definition": "Skeleton, controls and constraints built into a character model so animators can pose it.",
+  "phrases": [
+    "make my statue like model posable",
+    "handles and joints that let me move a 3D person",
+    "set up a creature so an animator can pose it",
+    "downloaded character cannot move, it has no bones",
+    "puppet controls inside a digital model",
+    "what do I need before animating my model",
+    "auto setup of skeleton and controllers for a biped",
+    "the circles and arrows around a character in Maya"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "APEX AutoRig Builder",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/apex--autorigbuilder.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rigging | Blender Studio",
+      "url": "https://studio.blender.org/tools/artist-guide/asset-creation/rigging",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Types of Animation | 2D, 3D, Stop Motion and Motion Graphics | FilmDaft",
+      "url": "https://filmdaft.com/types-of-animation-a-complete-guide-to-animation-styles-and-techniques/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

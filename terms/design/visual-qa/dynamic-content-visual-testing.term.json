@@ -1,0 +1,31 @@
+{
+  "term": "Dynamic content (visual testing)",
+  "aka": ["volatile content", "dynamic content"],
+  "meaning": "Parts of a page that differ every visit, like clocks, ads or random pictures, so comparing pictures of it fails.",
+  "definition": "Page content that changes between runs and so disturbs screenshot comparisons.",
+  "phrases": [
+    "timestamps make my screenshot comparison fail every time",
+    "ads change and the test reports differences",
+    "random avatar breaks the picture check",
+    "how to handle parts that are different each run",
+    "live numbers on the page confuse the test",
+    "false alarms from today’s date on screen",
+    "content that never looks the same twice",
+    "rotating banner flagged as a bug by the checker"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Visual Regression Testing | Vitest",
+      "url": "https://vitest.dev/guide/browser/visual-regression-testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What are Visual Bugs? | BrowserStack",
+      "url": "https://www.browserstack.com/percy/what-are-visual-bugs",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

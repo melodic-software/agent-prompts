@@ -1,0 +1,57 @@
+{
+  "term": "Crafting recipe",
+  "aka": ["recipe"],
+  "meaning": "The list that says which materials, and how many of each, you need to make a certain item.",
+  "definition": "Rule specifying which materials, in what quantities, produce an item, often at a crafting station.",
+  "phrases": [
+    "which materials do I need to make this sword",
+    "the pattern of sticks and stones for a tool in Minecraft",
+    "list of ingredients I must collect before I can make an item",
+    "i have a bag full of junk and don't know what i can make from it",
+    "animal crossing, cards in bottles on the beach that teach me to build a chair",
+    "two sticks plus three stones makes an axe, it says on the little card",
+    "needed materials list for item",
+    "like for baking a cake but for a sword, how much iron, how much leather"
+  ],
+  "examples": [
+    {
+      "work": "Terraria",
+      "kind": "game",
+      "year": 2011,
+      "how": "Each item lists materials and the station it needs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Crafting in Games",
+      "url": "https://dhq-static.digitalhumanities.org/pdf/000339.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cci.drexel.edu",
+      "url": "https://cci.drexel.edu/SeniorDesign/2016_2017/HighWater/HighwaterGDD.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dragon Age: Inquisition",
+      "url": "https://en.wikipedia.org/wiki/Dragon_Age:_Inquisition",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crafting - Minecraft Wiki",
+      "url": "https://minecraft.wiki/w/Crafting",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tailoring - Warcraft Wiki - Your wiki guide to the World of Warcraft",
+      "url": "https://warcraft.wiki.gg/wiki/Tailoring",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,43 @@
+{
+  "term": "CPU time",
+  "aka": [],
+  "meaning": "How long the processor actually worked on your task, not counting time spent waiting for disk, network or a turn.",
+  "definition": "Time processors spend executing a program’s instructions, excluding time spent waiting.",
+  "phrases": [
+    "program took ten seconds but processor barely worked",
+    "user and sys numbers from the time command",
+    "how much processing did this job really use",
+    "TIME column in top keeps adding up",
+    "billing by how long the processor was busy",
+    "more than the clock time because of many cores",
+    "measure work done without waiting",
+    "processor seconds used"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "PEP 418",
+      "url": "https://peps.python.org/pep-0418/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Guide to the Go Garbage Collector",
+      "url": "https://go.dev/doc/gc-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "strace(1), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man1/strace.1.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "processor time from FOLDOC",
+      "url": "https://foldoc.org/cpu+time",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Information density",
+  "aka": ["data density"],
+  "meaning": "How much useful content a screen or page carries for its size: a stock trader's crowded screen has a lot, an airy advertising page very little.",
+  "definition": "Amount of useful information per unit of screen or page area.",
+  "phrases": [
+    "trading screens show so much at once, what is that called",
+    "I want to fit more useful facts on the screen without mess",
+    "this page is all empty space and tells me almost nothing",
+    "users complain they must click through five pages for what could be on one",
+    "bloomberg terminal crams hundreds of numbers onto one monitor",
+    "there are so many facts per inch here compared to that other site",
+    "amount of content per screen area",
+    "as a newspaper editor i ask how much news we squeeze onto a sheet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Metrics and keylines, Material Design",
+      "url": "https://m1.material.io/layout/metrics-keylines.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Balancing information density in web development - LogRocket Blog",
+      "url": "https://blog.logrocket.com/?p=52307",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

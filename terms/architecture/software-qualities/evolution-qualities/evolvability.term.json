@@ -1,0 +1,31 @@
+{
+  "term": "Evolvability",
+  "aka": ["Software evolvability"],
+  "meaning": "Over many years, a system can keep absorbing new needs and new technology without its structure decaying or a complete rewrite becoming necessary.",
+  "definition": "Degree to which an architecture accommodates long-term, partly unforeseen change while preserving its integrity.",
+  "phrases": [
+    "after ten years every change is painful and people demand a rewrite",
+    "design a system that can keep changing for decades",
+    "we cannot foresee future needs, so how do we stay able to change",
+    "the software will run a power plant for forty years, how does it survive every new era",
+    "the web still shows pages from the nineties and yet got video and apps",
+    "our program from 2005 gets a new wing every year and still stands straight",
+    "ready for decades of change, no rewrite",
+    "animals slowly turn into new ones over ages, can a computer system do that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "evolvability collocation | meaning and examples of use",
+      "url": "https://dictionary.cambridge.org/dictionary/english/evolvability",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Evolvability (arc42 Quality Model)",
+      "url": "https://quality.arc42.org/qualities/evolvability",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -16,45 +16,39 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer graphics",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Snapshot Compression | Gaffer On Games",
-      "url": "https://gafferongames.com/post/snapshot_compression/",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "The Inner Product",
-      "url": "https://number-none.com/product/Understanding%20Slerp,%20Then%20Not%20Using%20It/",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Game Math: Swing-Twist Interpolation (…Sterp?) | Ming-Lun \"Allen\" Chou | 周明倫",
-      "url": "https://allenchou.net/2018/05/game-math-swing-twist-interpolation-sterp/",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Fuzzy Or",
       "url": "https://www.sidefx.com/docs/houdini/nodes/vop/fuzzyor.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Euler angles - VR & AR Wiki - Virtual Reality & Augmented Reality Wiki",
-      "url": "https://vrarwiki.com/wiki/Euler_angles",
-      "kind": "community",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Rotation in Three Dimensions - 3D Math Primer for Graphics and Game Development",
       "url": "https://gamemath.com/book/orient.html",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Snapshot Compression",
+      "url": "https://gafferongames.com/post/snapshot_compression/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Jonathan Blow: Understanding Slerp, Then Not Using It",
+      "url": "https://number-none.com/product/Understanding%20Slerp,%20Then%20Not%20Using%20It/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Math: Swing-Twist Interpolation",
+      "url": "https://allenchou.net/2018/05/game-math-swing-twist-interpolation-sterp/",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

@@ -1,0 +1,31 @@
+{
+  "term": "Random I/O",
+  "aka": ["random access"],
+  "meaning": "Fetching or saving many small bits from all over a disk in no particular order, which is much slower than going straight through.",
+  "definition": "Reads and writes at scattered locations, typically much slower than sequential I/O.",
+  "phrases": [
+    "Loading thousands of tiny scattered files is painfully slow",
+    "Reading from all over the disk in no order",
+    "Why is my drive fast for one big file but slow otherwise?",
+    "Database lookups jumping around storage",
+    "The disk head keeps jumping back and forth",
+    "benchmark number for small 4K reads",
+    "Is it when the computer picks files by chance?",
+    "Need storage that handles many small unpredictable requests"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "fio documentation",
+      "url": "https://fio.readthedocs.io/en/latest/fio_doc.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PostgreSQL documentation: Table Partitioning",
+      "url": "https://www.postgresql.org/docs/current/ddl-partitioning.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "term": "Opening hand",
+  "aka": ["starting hand"],
+  "meaning": "The cards that you hold right at the beginning, before anyone has taken a turn.",
+  "definition": "Cards each player draws before the first turn.",
+  "phrases": [
+    "how many cards do I get at the very beginning",
+    "chance of having my key card before the first turn",
+    "Magic players look at seven cards and decide whether to keep them",
+    "the cards i get dealt at the start are always bad, how to build for a better beginning",
+    "uno deals seven cards to each player before the first one is laid down",
+    "i get five cards before anything happens, what are these called",
+    "starting cards dealt to each player",
+    "football coach asks what you are holding when the whistle blows in a card game"
+  ],
+  "examples": [
+    {
+      "work": "Hearthstone",
+      "kind": "game",
+      "year": 2014,
+      "how": "The player who goes second begins with more cards."
+    },
+    {
+      "work": "Magic: The Gathering",
+      "kind": "game",
+      "year": 1993,
+      "how": "Players judge their first seven cards before the first turn."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magic: The Gathering Comprehensive Rules",
+      "url": "https://media.wizards.com/2018/downloads/MagicCompRules%2020180810.pdf",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "A Taxonomy of Collectible Card Games from a Game-Playing AI Perspective",
+      "url": "https://arxiv.org/pdf/2410.06299",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Mulligan (games)",
+      "url": "https://en.wikipedia.org/wiki/Mulligan_(games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Robert’s Rules of Poker Version 11",
+      "url": "https://www.pagat.com/docs/RobsPkrRules11.pdf",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Balance Concepts | A continued experiment in game design and teaching",
+      "url": "https://gamebalanceconcepts.wordpress.com/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Everything We Know About The MTG Arena BO1 Hand Smoothing Algorithm - Draftsim",
+      "url": "https://draftsim.com/mtg-arena-bo1-hand-smoothing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mulligan",
+      "url": "https://mtg.wiki/page/Mulligan",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Resource descriptor",
+  "aka": ["descriptor", "resource view"],
+  "meaning": "A little note the graphics card reads that says where a picture or block of data is and how to read it.",
+  "definition": "Small GPU-readable record locating a buffer or texture and defining how shaders access it.",
+  "phrases": [
+    "how does a shader know where my texture is in memory",
+    "small handle that tells the graphics card about one image",
+    "DirectX says I must create a view before the shader reads",
+    "Vulkan wants me to write pointers into sets for each texture",
+    "what goes inside the table of bindings the GPU looks up",
+    "my shader samples garbage because the link to the image is stale",
+    "ID card for a texture so the graphics card can find it",
+    "thing between raw GPU memory and what the program can read"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DirectX specifications: D3D12 work graphs",
+      "url": "https://microsoft.github.io/DirectX-Specs/d3d/WorkGraphs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulkan Specification: Ray Tracing",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Advanced API Performance: Descriptors | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/advanced-api-performance-descriptors",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

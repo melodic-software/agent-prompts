@@ -1,0 +1,37 @@
+{
+  "term": "Optimization pass",
+  "aka": [],
+  "meaning": "One sweep a compiler makes over a program to improve it in one particular way.",
+  "definition": "Compiler pass that traverses the program representation to apply one particular optimization.",
+  "phrases": [
+    "What does each step in the compiler's improvement pipeline do?",
+    "compiler flags turn on various sweeps over the code",
+    "write my own LLVM plugin that removes waste",
+    "one round of improving code inside a compiler",
+    "Why does the order of speedup steps matter?",
+    "list of things -O2 runs on my program",
+    "a single scan that cleans up unused code",
+    "compiler pas"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intrinsically typed compilation with nameless labels",
+      "url": "https://repository.tudelft.nl/file/File_8e03cd01-9d9b-43f0-90d4-20a551e914fc",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Algebraic data type",
+      "url": "https://en.wikipedia.org/wiki/Algebraic_data_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

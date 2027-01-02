@@ -1,0 +1,56 @@
+{
+  "term": "Upsert",
+  "aka": [],
+  "meaning": "Save a record in one step: if it already exists, change it; if not, add it, so that no duplicates appear.",
+  "definition": "Atomic write that updates the row matching a key, or inserts a row if none exists.",
+  "phrases": [
+    "add the row if it is new, otherwise change the existing one",
+    "importing the same customer list twice creates duplicates",
+    "one database command that either creates or changes a record",
+    "importing contacts weekly, i have to look up by hand whether each one is already there",
+    "on duplicate key update in mysql, what's the short name for that",
+    "i hit save, existing customers get changed and unknown ones are simply added",
+    "create or overwrite in one command",
+    "if the name is on the guest list correct it, otherwise write it underneath"
+  ],
+  "examples": [
+    {
+      "work": "SQL:2003",
+      "kind": "standard",
+      "year": 2003,
+      "how": "Added the MERGE statement to the language."
+    },
+    {
+      "work": "MongoDB",
+      "kind": "software",
+      "year": null,
+      "how": "Update operations can create the document if none matches."
+    },
+    {
+      "work": "PostgreSQL",
+      "kind": "software",
+      "year": null,
+      "how": "Inserts can name an update to run when the key exists."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apache Flink: Upsert Kafka SQL Connector",
+      "url": "https://nightlies.apache.org/flink/flink-docs-stable/docs/connectors/table/upsert-kafka/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Merge (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Merge_(SQL)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PostgreSQL wiki: UPSERT",
+      "url": "https://wiki.postgresql.org/wiki/UPSERT",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

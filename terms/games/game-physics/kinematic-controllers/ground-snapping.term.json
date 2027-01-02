@@ -1,0 +1,31 @@
+{
+  "term": "Ground snapping",
+  "aka": ["floor snapping", "snap to ground"],
+  "meaning": "Pulling a walking character down onto the floor after each step, so that it does not hop or float when it runs down slopes or stairs.",
+  "definition": "Character controller feature that moves a walking character down onto ground within a short distance below.",
+  "phrases": [
+    "My character bounces when running down a slope",
+    "I want the player to stick to stairs instead of flying off each step",
+    "In my Godot game the falling animation flickers when walking downhill",
+    "my hero is in the air for a split second at every bump and cannot jump then",
+    "godot has a length setting that keeps your guy's feet down on hills",
+    "he goes downhill in little hops, tap tap tap, instead of striding",
+    "keep feet down on downhill",
+    "like magnets in the shoes so the figure stays on the staircase"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rapier: Character controller",
+      "url": "https://rapier.rs/docs/user_guides/javascript/character_controller",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Quantum 3 | KCC Processors",
+      "url": "https://doc.photonengine.com/quantum/v3/addons/kcc/processors",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

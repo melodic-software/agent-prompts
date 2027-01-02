@@ -1,0 +1,31 @@
+{
+  "term": "Unbounded data",
+  "aka": ["unbounded dataset"],
+  "meaning": "Information that never stops arriving, so you can never wait until you have all of it.",
+  "definition": "Dataset with no defined end, which keeps growing as new records arrive.",
+  "phrases": [
+    "My data never finishes arriving, how do I add it up?",
+    "What do you call input that has no last row?",
+    "Sensor readings keep coming forever and my report never completes",
+    "I want totals from a feed that never ends",
+    "Read in a streaming book: a dataset that just keeps growing",
+    "endless data versus a fixed file, what is the name?",
+    "my batch job waits for the whole file but there is none",
+    "beginner: infinite data thing in live pipelines?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Dataflow Model (VLDB 2015)",
+      "url": "https://www.vldb.org/pvldb/vol8/p1792-Akidau.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Streaming 102: The world beyond batch",
+      "url": "https://www.oreilly.com/radar/the-world-beyond-batch-streaming-102/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

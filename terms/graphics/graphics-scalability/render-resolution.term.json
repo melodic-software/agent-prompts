@@ -1,0 +1,49 @@
+{
+  "term": "Render resolution",
+  "aka": ["internal resolution"],
+  "meaning": "The actual number of dots the game draws before stretching the picture to fit the screen.",
+  "definition": "Pixel dimensions at which a game renders its 3D scene before any scaling to output resolution.",
+  "phrases": [
+    "game looks blurry although my screen is set to full sharpness",
+    "how many pixels is the game really drawing",
+    "draw the world smaller and stretch it to fit the TV",
+    "console game claims 4K but looks soft",
+    "lower the drawing size to get more frames",
+    "menus are crisp but the 3D world is fuzzy",
+    "what size is the picture before it gets blown up",
+    "inside picture size versus screen size confusion"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Anti-aliasing and Upscaling",
+      "url": "https://documentation.beamng.com/support/troubleshooting/antialiasing_upscaling/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AMD FidelityFX Super Resolution 2 (AMD GPUOpen)",
+      "url": "https://gpuopen.com/fidelityfx-superresolution-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Temporal Super Resolution, Unreal Engine documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/temporal-super-resolution-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Upscalers",
+      "url": "https://developer.unigine.com/docs/latest/editor2/settings/render_settings/upscalers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Signed Distance Fields Dynamic Diffuse Global Illumination",
+      "url": "https://arxiv.org/pdf/2007.14394",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

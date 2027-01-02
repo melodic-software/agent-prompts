@@ -1,0 +1,31 @@
+{
+  "term": "Quiet mode",
+  "aka": ["silent mode"],
+  "meaning": "A setting that stops a command from printing progress and chatter, leaving only what matters.",
+  "definition": "Program mode that suppresses nonessential output.",
+  "phrases": [
+    "make the command stop printing everything",
+    "add -q to my tool",
+    "cron emails me because the script is chatty",
+    "only show errors, no progress bars",
+    "run in a script without noise",
+    "option to suppress informational messages",
+    "turn off banners and status lines",
+    "how to make install run without talking"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Command Line Operations",
+      "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/configuring_nuke/command_line_operations.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

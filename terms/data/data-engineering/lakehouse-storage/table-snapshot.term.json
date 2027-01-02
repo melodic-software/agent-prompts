@@ -1,0 +1,31 @@
+{
+  "term": "Table snapshot",
+  "aka": ["Snapshot"],
+  "meaning": "The complete, unchangeable state of a dataset at one moment, kept each time something is saved, so readers see one consistent version while others write.",
+  "definition": "State of a table at one point in time, defined by the set of data files then belonging to it.",
+  "phrases": [
+    "keep the exact state of a dataset after every save",
+    "reports change halfway because someone is loading new rows",
+    "list of saved versions of a data lake dataset with their dates",
+    "my long report reads half old and half new rows while the loader is running",
+    "iceberg keeps a list with an id for each saved state",
+    "every commit gives me a new number, and that number always shows the same rows",
+    "frozen state of dataset per commit",
+    "a photo of the shelf after each delivery, nobody can move things around in the photo"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apache Iceberg: Table Spec",
+      "url": "https://iceberg.apache.org/spec/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Apache Iceberg? | IBM",
+      "url": "https://www.ibm.com/think/topics/apache-iceberg",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

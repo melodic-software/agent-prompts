@@ -1,0 +1,37 @@
+{
+  "term": "Alerting rule",
+  "aka": ["alert rule"],
+  "meaning": "A setting that says: when this number goes past a limit for a while, notify someone.",
+  "definition": "Configured condition on telemetry that raises an alert when met, often for a set time.",
+  "phrases": [
+    "send me a message when errors go above a limit",
+    "wake someone if the site gets slow for five minutes",
+    "define when the dashboard should ping the team",
+    "automatic warning when disk is nearly full",
+    "how do I configure the conditions for notifications",
+    "too many pages because the trigger is too sensitive",
+    "tell us if no data arrives from a server",
+    "write the condition that sets off a warning"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Health modeling for workloads - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/health-modeling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Alertmanager (Prometheus documentation)",
+      "url": "https://prometheus.io/docs/alerting/latest/alertmanager/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE - Monitoring Systems with Advanced Analytics",
+      "url": "https://sre.google/workbook/monitoring/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

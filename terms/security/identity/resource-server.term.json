@@ -1,0 +1,43 @@
+{
+  "term": "Resource server",
+  "aka": [],
+  "meaning": "The API holding the data, which checks the access pass before answering.",
+  "definition": "OAuth server that hosts protected resources and validates access tokens before serving requests.",
+  "phrases": [
+    "which part of OAuth is my API",
+    "server that checks the bearer token",
+    "where the protected data lives in the login diagram",
+    "backend that only validates tokens and serves data",
+    "Spring setting to make my service accept JWTs",
+    "the guarded API, not the login server",
+    "who enforces the scopes on requests",
+    "service receiving Authorization Bearer headers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 6749: The OAuth 2.0 Authorization Framework",
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OAuth 2.0 Token Introspection",
+      "url": "https://oauth.net/2/token-introspection/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenID Connect Core 1.0",
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OAuth",
+      "url": "https://en.wikipedia.org/wiki/OAuth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

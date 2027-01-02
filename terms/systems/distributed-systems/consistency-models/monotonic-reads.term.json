@@ -1,0 +1,49 @@
+{
+  "term": "Monotonic reads",
+  "aka": ["Monotonic read consistency"],
+  "meaning": "Once you have seen newer information, you never see an older state again when you look another time, even if a different copy answers.",
+  "definition": "Session guarantee that successive reads by a client never return an older state.",
+  "phrases": [
+    "a comment appears, then disappears when I refresh, then comes back",
+    "after refreshing, a user must never see older data than before",
+    "the sports score on my phone went back to an earlier one",
+    "i reloaded and the newer messages were gone again, it must not go backwards",
+    "parcel tracking said delivered, i looked again and it said still on the way",
+    "i press refresh and the page travels back in time",
+    "refresh jumps back to earlier state",
+    "grandma's photo was there, i looked once more and it was not there yet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CockroachDB's consistency model",
+      "url": "https://www.cockroachlabs.com/blog/consistency-model/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Session Guarantees for Weakly Consistent Replicated Data",
+      "url": "https://www.cs.cornell.edu/courses/cs734/2000FA/cached%20papers/SessionGuaranteesPDIS_1.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Causal consistency",
+      "url": "https://en.wikipedia.org/wiki/Causal_consistency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Monotonic Reads",
+      "url": "https://jepsen.io/consistency/models/monotonic-reads",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CAP and PACELC: Thinking More Clearly About Consistency - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2014/07/16/pacelc.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

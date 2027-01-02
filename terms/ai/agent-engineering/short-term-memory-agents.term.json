@@ -1,0 +1,43 @@
+{
+  "term": "Short-term memory (agents)",
+  "aka": ["working memory"],
+  "meaning": "What the AI still remembers during this one chat, and forgets once it ends or gets too long.",
+  "definition": "Agent memory of the current task or conversation, usually held in the context window.",
+  "phrases": [
+    "the bot forgets what I said earlier in this chat",
+    "what the assistant remembers only for this session",
+    "keep track of the current conversation in my app",
+    "AI loses the thread after a long discussion",
+    "scratch information held while doing one job",
+    "chat history the model can still see",
+    "memory that disappears when I open a new window",
+    "the goldfish brain part of the chatbot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Real-time context: keeping agent inputs fresh on every step",
+      "url": "https://redis.io/blog/real-time-context-ai-agents-fresh-inputs.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is AI agent memory? (IBM)",
+      "url": "https://www.ibm.com/think/topics/ai-agent-memory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM Powered Autonomous Agents (Lilian Weng)",
+      "url": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Agent Architecture",
+      "url": "https://www.langchain.com/blog/autonomous-context-compression",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

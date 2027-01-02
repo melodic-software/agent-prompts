@@ -1,0 +1,37 @@
+{
+  "term": "Blend space",
+  "aka": [],
+  "meaning": "A chart with recorded movements pinned at points, for example by speed and direction; the character's current values pick a spot, and the nearest movements are mixed.",
+  "definition": "Asset plotting animation clips on parameter axes and blending the samples nearest the input values.",
+  "phrases": [
+    "smoothly go from walking to running as the stick is pushed",
+    "place walk, jog and strafe clips on a grid and mix them",
+    "game character changes gait gradually instead of switching suddenly",
+    "i have clips for slow, fast, left and right, how do i get everything between them",
+    "unreal editor chart where i pin my clips and move a cross between them",
+    "the closer my marker is to the run point, the more he runs",
+    "chart of clips mixed by distance",
+    "weather man guesses the temperature between two cities, i need that for ways of walking"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blend Spaces in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/blend-spaces-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using AnimationTree, Godot documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2017 Talks Bollo High Performance Animation in Gears of War 4",
+      "url": "https://history.siggraph.org/wp-content/uploads/2022/09/2017-Talks-Bollo_High-Performance-Animation-in-Gears-of-War-4.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

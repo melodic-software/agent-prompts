@@ -1,0 +1,31 @@
+{
+  "term": "Stateless stream processing",
+  "aka": ["stateless processing"],
+  "meaning": "Handling each incoming item on its own, so nothing about past items has to be kept or recovered.",
+  "definition": "Stream processing in which each record is handled alone, without remembering earlier records.",
+  "phrases": [
+    "My data job only filters and reshapes each message, what is that called?",
+    "Each event is handled alone, nothing remembered between them",
+    "Pipeline step that needs no memory to restart after a crash",
+    "I want to add workers without moving any saved data",
+    "Which stream steps can run in any order on any machine?",
+    "Saw this in a data engineering talk: filter and map, no memory",
+    "transform live data one item at a time, no history",
+    "beginner here: stream thing that forgets everything after each row?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Deep Dive into Rescalable State in Apache Flink | Apache Flink",
+      "url": "https://flink.incubator.apache.org/2017/07/04/a-deep-dive-into-rescalable-state-in-apache-flink/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Amazon Kinesis Data Streams terminology and concepts",
+      "url": "https://docs.aws.amazon.com/streams/latest/dev/key-concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Hex color",
+  "aka": ["hex code", "hex triplet"],
+  "meaning": "the short code starting with # that names an exact screen color",
+  "definition": "Color notation of a number sign and hexadecimal digits for red, green, blue and optional alpha.",
+  "phrases": [
+    "the # code for a color on websites",
+    "how do I tell a developer the exact shade",
+    "six letters and numbers like FF8800 mean what",
+    "I want to copy this color from a picture into CSS",
+    "design file lists codes starting with a pound sign",
+    "eyedropper gave me #1a1a2e, what format is that",
+    "write red as letters and numbers",
+    "is it a hexagon color picker"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hex Value Definition & Examples | Figma",
+      "url": "https://www.figma.com/dictionary/hex-value/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "<color> - CSS | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/color_value",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pastel (color)",
+      "url": "https://en.wikipedia.org/wiki/Pastel_(color)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Green Screen Color — Ideal Shades for Paint, Fabric and Screens",
+      "url": "https://www.studiobinder.com/blog/green-screen-color-code/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

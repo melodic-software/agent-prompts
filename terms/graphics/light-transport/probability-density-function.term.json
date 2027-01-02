@@ -1,0 +1,49 @@
+{
+  "term": "Probability density function",
+  "aka": ["PDF"],
+  "meaning": "A curve showing which values are more or less likely when outcomes can be any number.",
+  "definition": "Function whose integral over a range gives the probability that a continuous random variable falls there.",
+  "phrases": [
+    "curve showing where random values tend to land",
+    "bell shaped likelihood graph",
+    "what do I divide each random sample by in my renderer",
+    "how likely a ray direction was to be picked",
+    "area under the curve equals one",
+    "describe the spread of a random continuous number",
+    "my render is too bright after changing how rays are chosen",
+    "chance per unit of a value"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hypothetical Outcome Plots Outperform Error Bars and Violin Plots",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0142444",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shirley Physically%20based%20lighting%20calculations%20for%20computer%20graphics",
+      "url": "https://rose-hulman.edu/Class/csse/csse451/Papers-basic%20ray%20techniques/Shirley-Physically%20based%20lighting%20calculations%20for%20computer%20graphics.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "PROBABILITY DENSITY FUNCTION Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/probability-density-function",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "probability density function collocation | meaning and examples of use",
+      "url": "https://dictionary.cambridge.org/dictionary/english/probability-density-function",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Normal distribution",
+      "url": "https://en.wikipedia.org/wiki/Normal_distribution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "WebAssembly exception handling",
+  "aka": ["Wasm exception handling", "Wasm exceptions"],
+  "meaning": "Compiled code in a web page can signal an error and jump straight to the code that deals with it, without slow detours through JavaScript.",
+  "definition": "WebAssembly instructions for throwing and catching exceptions natively.",
+  "phrases": [
+    "C++ try and catch is slow after compiling for the browser",
+    "compiled web code should throw errors without going through JavaScript",
+    "smaller download for a C++ program that uses throw",
+    "my c++ port doubled in size once i let emscripten catch errors",
+    "since chrome 95 ported c++ can throw natively inside a page, how",
+    "desktop version catches the error, the browser version of my c++ game just dies",
+    "native try catch compiled browser code",
+    "fuse box inside the machine instead of calling an electrician outside, for compiled web programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "C++ Exceptions Support (Emscripten)",
+      "url": "https://emscripten.org/docs/porting/exceptions.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exception handling proposal for WebAssembly",
+      "url": "https://github.com/WebAssembly/exception-handling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

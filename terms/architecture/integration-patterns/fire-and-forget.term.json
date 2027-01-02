@@ -1,0 +1,31 @@
+{
+  "term": "Fire-and-forget",
+  "aka": ["one-way messaging"],
+  "meaning": "You send a request off and move on right away, never checking whether it worked or waiting for an answer.",
+  "definition": "Interaction in which the sender sends a message and continues without awaiting any reply or result.",
+  "phrases": [
+    "send it and do not wait for a response",
+    "log events without slowing down the page",
+    "kick off a task and carry on immediately",
+    "errors disappear because nobody checks the background call",
+    "notification sent with no answer expected",
+    "async call where I ignore the result",
+    "shoot and move on, what is that style",
+    "trigger an email without making the user wait"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Caching guidance",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/caching",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Consumer-Driven Contracts: A Service Evolution Pattern",
+      "url": "https://martinfowler.com/articles/consumerDrivenContracts.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

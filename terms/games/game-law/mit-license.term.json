@@ -1,0 +1,49 @@
+{
+  "term": "MIT License",
+  "aka": ["MIT"],
+  "meaning": "A very short license letting anyone use your code for anything if they keep your notice.",
+  "definition": "Short permissive software license requiring only that its copyright and permission notice be kept.",
+  "phrases": [
+    "simplest license so anyone can use my code",
+    "can I sell something built on this free library",
+    "let others do what they want but keep my name",
+    "license file that says permission is hereby granted",
+    "do I have to share my changes with this one",
+    "what should I put on my little open project",
+    "very short legal text at the top of a repository",
+    "free to use commercially with almost no conditions"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Legal Side of Open Source",
+      "url": "https://opensource.guide/legal/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mocha(R) 2026.5 User Guide | Boris FX",
+      "url": "https://borisfx.com/documentation/mocha/2026.5.0/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nuke Third Party Libraries and Fonts",
+      "url": "https://learn.foundry.com/nuke/17.1/content/resources/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pinktrombone - Faust Libraries",
+      "url": "https://faustlibraries.grame.fr/libs/pinktrombone/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "License — Ren'Py Documentation",
+      "url": "https://www.renpy.org/doc/html/license.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

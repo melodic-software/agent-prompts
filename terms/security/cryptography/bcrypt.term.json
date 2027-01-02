@@ -1,0 +1,37 @@
+{
+  "term": "bcrypt",
+  "aka": [],
+  "meaning": "A long-trusted slow method for scrambling stored passwords so guessing them takes a very long time.",
+  "definition": "Password hashing function based on the Blowfish cipher, with an adjustable work factor.",
+  "phrases": [
+    "password column starts with dollar two b dollar",
+    "common library for hashing logins in web apps",
+    "cost factor 12, what algorithm is that",
+    "store passwords so leaks are hard to crack",
+    "Blowfish based password scramble",
+    "why does my password hashing ignore text past 72 bytes",
+    "slow on purpose hash for sign-in",
+    "my framework saves passwords as long 60 character strings"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 7914: The scrypt Password-Based Key Derivation Function",
+      "url": "https://www.rfc-editor.org/rfc/rfc7914.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bcrypt",
+      "url": "https://en.wikipedia.org/wiki/Bcrypt",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Password Storage Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

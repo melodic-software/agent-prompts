@@ -1,0 +1,43 @@
+{
+  "term": "Sidechain",
+  "aka": ["key input", "sidechain input"],
+  "meaning": "A second feed that tells a processing tool when to act, so one sound can control what happens to another.",
+  "definition": "Secondary input whose signal controls a processor that acts on another signal.",
+  "phrases": [
+    "let the kick drum control the bass volume",
+    "one track triggers an effect on a different track",
+    "extra input on a compressor for another signal",
+    "make the pumping effect in dance music",
+    "voice should tell the music when to move",
+    "what is the extra control socket on a gate for",
+    "control a filter from the level of something else",
+    "route drums into a plugin without hearing them there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Audio dynamics 101: compressors, limiters, expanders, and gates",
+      "url": "https://izotope.com/community/blog/audio-dynamics-101-compressors-limiters-expanders-and-gates",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sidechain compression",
+      "url": "https://en.wikipedia.org/wiki/Sidechain_compression",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Side-chain Techniques for Compression, EQ, Reverb, Distortion & Modulation",
+      "url": "https://www.masteringbox.com/learn/what-is-sidechain-sidechaining-techniques",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

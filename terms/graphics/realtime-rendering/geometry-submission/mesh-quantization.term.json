@@ -1,0 +1,31 @@
+{
+  "term": "Mesh quantization",
+  "aka": ["vertex quantization"],
+  "meaning": "I want 3D model files smaller by storing the corner positions and directions with fewer digits, rounded to a fine grid, without removing any triangles.",
+  "definition": "Mesh compression storing vertex attributes as low-precision integers instead of floating-point values.",
+  "phrases": [
+    "shrink a 3D model for the web without removing any triangles",
+    "corners of an old game character wobble as if snapped to a grid",
+    "store corner positions with fewer bits to save graphics memory",
+    "my web page takes ages to load the chair model, but i need every triangle to stay",
+    "quake monsters jiggle like jelly because their points were saved on a coarse ruler",
+    "exported with fewer bits and now the smooth car body has tiny steps in it",
+    "round vertex numbers smaller model file",
+    "measure every nail position only to the nearest millimeter so the plan takes less paper"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "KHR_mesh_quantization, Khronos Group",
+      "url": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_mesh_quantization/README.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "meshoptimizer",
+      "url": "https://meshoptimizer.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

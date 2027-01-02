@@ -1,0 +1,49 @@
+{
+  "term": "Query plan",
+  "aka": ["execution plan", "explain plan"],
+  "meaning": "The step-by-step recipe the database follows to answer a request, shown as a tree of operations.",
+  "definition": "Tree of operators that a database executes to answer a query.",
+  "phrases": [
+    "The list of steps the database takes for my query",
+    "Diagram with scans and joins when a query runs",
+    "Slow report, where inside it is the time going?",
+    "DBA asked me to send how it runs",
+    "the database's recipe for fetching results",
+    "Same query fast on test, slow in production, compare what?",
+    "Is it a schedule for when queries run?",
+    "Read the tree output showing costs and row estimates"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Oracle: Query Optimizer Concepts",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/tgsql/query-optimizer-concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cardinality Estimation (SQL Server)",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/performance/cardinality-estimation-sql-server",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Active Record Query Interface, Rails Guides",
+      "url": "https://guides.rubyonrails.org/active_record_querying.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Query optimization",
+      "url": "https://en.wikipedia.org/wiki/Query_optimization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Use The Index, Luke: Index-Only Scan",
+      "url": "https://use-the-index-luke.com/sql/clustering/index-only-scan-covering-index",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

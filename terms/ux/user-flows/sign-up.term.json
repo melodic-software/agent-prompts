@@ -1,0 +1,37 @@
+{
+  "term": "Sign-up",
+  "aka": ["registration"],
+  "meaning": "Making a new account the first time you use a service.",
+  "definition": "User flow in which a new user creates an account.",
+  "phrases": [
+    "screen for creating a new account",
+    "people quit when asked to make an account",
+    "first time users need to join",
+    "form for becoming a member",
+    "fewer fields to get started with our app",
+    "join button flow for newcomers",
+    "create profile with email and password the first time",
+    "how to onboard a new account holder"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "EDPB Guidelines 03/2022 on deceptive design patterns in social media platform interfaces",
+      "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_03-2022_guidelines_on_deceptive_design_patterns_in_social_media_platform_interfaces_v2_en_0.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tales from the Dark Side: Privacy Dark Strategies and Privacy Dark Patterns",
+      "url": "https://petsymposium.org/popets/2016/popets-2016-0038.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sign Up Forms Must Die",
+      "url": "https://alistapart.com/article/signupforms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

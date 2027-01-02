@@ -1,0 +1,31 @@
+{
+  "term": "Stack layout",
+  "aka": ["stack"],
+  "meaning": "Items stand below each other in one line, with the same gap between each pair, and no extra gap before the first or after the last.",
+  "definition": "Layout primitive arranging items in one direction with consistent spacing between siblings.",
+  "phrases": [
+    "put things below each other with equal gaps between them",
+    "form fields one under another with uneven distances, make them even",
+    "settings page where all blocks follow each other downward with equal spacing",
+    "the last thing in my column always has unwanted extra room under it",
+    "figma auto layout set to vertical with the same gap between all things",
+    "everything hangs one under another and the spaces are all alike",
+    "one column, same gap between items",
+    "like shelves in a bookcase, all the same distance, nothing extra at top or bottom"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Spacing: Carbon Design System",
+      "url": "https://carbondesignsystem.com/elements/spacing/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Stack: Every Layout",
+      "url": "https://every-layout.dev/layouts/stack/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

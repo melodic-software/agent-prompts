@@ -1,0 +1,49 @@
+{
+  "term": "Supply chain attack",
+  "aka": [],
+  "meaning": "Somebody sneaks bad code into a library, tool or update that you trust, and it reaches you through the normal install.",
+  "definition": "Attack that compromises a supplier, dependency or build step to reach those who use its output.",
+  "phrases": [
+    "A package I installed was secretly stealing passwords",
+    "Hackers poisoned an official software update",
+    "How do I protect against bad third-party libraries?",
+    "attack through the things my app depends on",
+    "a maintainer account was hijacked and shipped malware",
+    "can a downloaded AI model or plugin infect my system?",
+    "they did not hack us, they hacked our vendor",
+    "worried that npm install could run something evil"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Supply chain attacks - Microsoft Defender for Endpoint | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/defender-endpoint/malware/supply-chain-malware",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Supply Chain Compromise, Technique T1195 - Enterprise | MITRE ATT&CK®",
+      "url": "https://attack.mitre.org/techniques/T1195/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "SoK: A Defense-Oriented Evaluation of Software Supply Chain Security",
+      "url": "https://www.arxiv.org/pdf/2405.14993",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Software bill of materials",
+      "url": "https://en.wikipedia.org/wiki/Software_bill_of_materials",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Supply chain attacks - Security | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/Supply_chain_attacks",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

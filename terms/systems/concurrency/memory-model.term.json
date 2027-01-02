@@ -1,0 +1,49 @@
+{
+  "term": "Memory model",
+  "aka": ["memory consistency model"],
+  "meaning": "The rules saying when one part of a program can see what another part wrote at the same time.",
+  "definition": "Specification of which values shared-memory reads may return and which reorderings of memory accesses are allowed.",
+  "phrases": [
+    "one thread sets a flag but the other never sees it",
+    "compiler or processor reorders my reads and writes",
+    "works on my PC but breaks on a phone chip",
+    "rules for what threads see from each other",
+    "Java or C++ standard chapter about sharing variables safely",
+    "why do I need atomics if the code order is obvious",
+    "other core sees new values in the wrong order",
+    "what guarantees does the language give about shared data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLVM Language Reference Manual",
+      "url": "https://llvm.org/docs/LangRef.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ECMAScript Language Specification: Structured Data",
+      "url": "https://tc39.es/ecma262/multipage/structured-data.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Practical lock-freedom (Technical Report UCAM-CL-TR-579)",
+      "url": "https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-579.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory ordering",
+      "url": "https://en.wikipedia.org/wiki/Memory_ordering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

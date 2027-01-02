@@ -1,0 +1,31 @@
+{
+  "term": "Re-architecting",
+  "aka": ["re-architecture"],
+  "meaning": "Changing the fundamental structure of a working system, not just tidying code, so it can grow or run differently.",
+  "definition": "Substantial restructuring of an existing system’s architecture while keeping its business purpose.",
+  "phrases": [
+    "rebuild the structure but keep what it does",
+    "turn our big single app into separate services",
+    "tidying code is not enough, the design is wrong",
+    "redo the foundations of an existing system",
+    "one of the cloud migration options with most change",
+    "app cannot scale, needs a new overall structure",
+    "major redesign of the insides",
+    "rework the architecture before adding more features"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DORA | Capabilities: Catalog",
+      "url": "https://dora.dev/capabilities/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "REL01-BP03 Accommodate fixed service quotas and constraints through architecture - AWS Well-Architected Framework",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/rel01-bp03.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

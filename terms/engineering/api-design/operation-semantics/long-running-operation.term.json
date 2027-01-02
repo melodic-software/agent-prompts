@@ -1,0 +1,31 @@
+{
+  "term": "Long-running operation",
+  "aka": ["LRO", "long-running task"],
+  "meaning": "A job takes minutes or hours, so the service immediately hands back a ticket, with which you can check progress, fetch the result later or cancel.",
+  "definition": "API pattern for slow work: immediately return an operation resource that tracks progress and result.",
+  "phrases": [
+    "request times out because the work behind it takes ten minutes",
+    "start a big export and check later whether it is finished",
+    "creating a cloud database returns something to check instead of the database",
+    "video conversion takes an hour, give the caller a receipt instead of making him wait",
+    "google cloud gave me a name with operations/ in it and done: false",
+    "i ask for the yearly report and get a job number that i can also cancel",
+    "background job ticket, check or cancel",
+    "dry cleaner gives me a slip now and the suit on thursday, servers too?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AIP-151: Long-running operations",
+      "url": "https://google.aip.dev/151",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The OpenXR Specification",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

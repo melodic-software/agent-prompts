@@ -1,0 +1,31 @@
+{
+  "term": "Mesh collider",
+  "aka": ["triangle mesh collider", "trimesh collider"],
+  "meaning": "A collision shape that follows every surface of a model exactly, good for terrain and buildings but expensive.",
+  "definition": "Collider that uses a model's actual triangles, accurate but costly and usually limited to static objects.",
+  "phrases": [
+    "Collision should follow my level model exactly",
+    "Player hits invisible boxes instead of the real shape",
+    "Physics shape made from every triangle of the model",
+    "Walk inside a cave model without falling through",
+    "Exact hit shape for static scenery",
+    "Why is my detailed collision slowing the game?",
+    "Moving object with exact shape passes through things",
+    "Use the visible geometry for physics"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Quantum 3 | Physics Basics: Colliders, Bodies, Materials & Layer Matrix",
+      "url": "https://doc.photonengine.com/quantum/v3/video-tutorials/physics-colliders",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to colliders, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/CollidersOverview.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

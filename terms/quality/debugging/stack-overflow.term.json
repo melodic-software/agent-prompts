@@ -1,0 +1,31 @@
+{
+  "term": "Stack overflow",
+  "aka": [],
+  "meaning": "A function keeps calling itself or others without end until the room reserved for those calls runs out.",
+  "definition": "Error in which the call stack exceeds its reserved memory, typically through unbounded recursion.",
+  "phrases": [
+    "My recursive function crashes after thousands of calls",
+    "Error says maximum call depth exceeded",
+    "Program dies because a function calls itself forever",
+    "RangeError in JavaScript about too many calls",
+    "Deep tree walk kills my app on large files",
+    "Two functions keep calling each other until it crashes",
+    "ran out of the pile memory from looping functions",
+    "Game freezes then quits when an event triggers itself"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebAssembly tail calls",
+      "url": "https://v8.dev/blog/wasm-tail-call",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stack Definition - What is a stack?",
+      "url": "https://techterms.com/definition/stack",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

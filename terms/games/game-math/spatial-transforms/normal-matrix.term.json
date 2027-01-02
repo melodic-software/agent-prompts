@@ -1,0 +1,31 @@
+{
+  "term": "Normal matrix",
+  "aka": ["Normal transformation matrix"],
+  "meaning": "The grid of numbers that turns an object's outward-pointing surface arrows into the scene, so that light still falls correctly when the object is stretched.",
+  "definition": "Inverse transpose of the model matrix's upper-left 3×3, used to transform surface normals.",
+  "phrases": [
+    "lighting breaks when I scale a model more in one direction",
+    "which matrix do I multiply surface directions with in the vertex shader",
+    "shading on my squashed ball looks tilted",
+    "my flattened planet is lit as if it were still round",
+    "three.js hands every shader a 3 by 3 table for the light arrows",
+    "i stretch a sphere sideways and its bright spot slides to the wrong place",
+    "fix light arrows after stretching",
+    "hedgehog pulled long, his spines should still stand straight off his back"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "KHR_mesh_quantization, Khronos Group",
+      "url": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_mesh_quantization/README.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Basic Lighting, LearnOpenGL",
+      "url": "https://learnopengl.com/Lighting/Basic-Lighting",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

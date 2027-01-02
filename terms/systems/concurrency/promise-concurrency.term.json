@@ -1,0 +1,31 @@
+{
+  "term": "Promise (concurrency)",
+  "aka": ["future", "promise"],
+  "meaning": "A placeholder you get right away for an answer that will arrive later, or an error if it goes wrong.",
+  "definition": "Placeholder object for a result not yet available, later completed with a value or an error.",
+  "phrases": [
+    "my function gives back pending instead of the data",
+    "an IOU for a value that comes later",
+    "chain steps with then after a web request",
+    "wait for many slow operations and combine their results",
+    "console shows an unhandled rejection error",
+    "thing returned immediately while work continues elsewhere",
+    "placeholder object in JavaScript or Java for upcoming results",
+    "how to get the answer out once the job finishes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Validate form input (Angular)",
+      "url": "https://angular.dev/guide/forms/form-validation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 22: Promises",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/22-promises/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

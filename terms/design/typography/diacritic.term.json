@@ -1,0 +1,37 @@
+{
+  "term": "Diacritic",
+  "aka": ["diacritical mark", "accent mark"],
+  "meaning": "The small marks on letters, like the dots over ü, the slant on é or the tail under ç.",
+  "definition": "Mark added above, below or through a letter to change its sound or meaning.",
+  "phrases": [
+    "little dots and dashes above letters",
+    "what is the squiggle over the n in Spanish",
+    "my font is missing accents",
+    "marks under letters in French and Turkish",
+    "names lose their dots when printed",
+    "the tick on top of e",
+    "accents get cut off by tight line spacing",
+    "symbols attached to letters that change pronunciation"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Characters and Combining Marks FAQ",
+      "url": "https://www.unicode.org/faq/char_combmark.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Arabic and Persian Layout Requirements",
+      "url": "https://www.w3.org/TR/alreq/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Combining character",
+      "url": "https://en.wikipedia.org/wiki/Combining_character",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

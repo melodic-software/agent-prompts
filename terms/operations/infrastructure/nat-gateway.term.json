@@ -1,0 +1,31 @@
+{
+  "term": "NAT gateway",
+  "aka": [],
+  "meaning": "A doorway that lets machines without public addresses reach the internet, while outsiders cannot start a connection to them.",
+  "definition": "Managed network service that lets private hosts open outbound connections while blocking unsolicited inbound ones.",
+  "phrases": [
+    "private servers need to download updates from internet",
+    "outgoing only internet for my hidden machines",
+    "cloud bill is huge for data leaving private network",
+    "all my servers should appear with one outside address",
+    "machine in private subnet cannot reach the web",
+    "let them call out but nobody call in",
+    "the paid gateway thing in my cloud network",
+    "nat box for the private part"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Azure documentation | Microsoft Learn",
+      "url": "https://learn.microsoft.com/sk-sk/azure/remote-rendering/overview/features/pbr-materials",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

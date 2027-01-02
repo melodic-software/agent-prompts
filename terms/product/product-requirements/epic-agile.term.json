@@ -1,0 +1,43 @@
+{
+  "term": "Epic (agile)",
+  "aka": ["epic"],
+  "meaning": "A big chunk of planned work that gets broken into smaller tasks and takes several work cycles to finish.",
+  "definition": "Large body of work, too big for one sprint, that is split into user stories.",
+  "phrases": [
+    "a huge feature that has to be split into smaller tickets",
+    "bigger than a story in Jira",
+    "group of related stories under one heading",
+    "work that takes several sprints",
+    "how to organize a large chunk of the backlog",
+    "parent item for many small tasks",
+    "purple label thing in our planning tool",
+    "the big-ticket item we break down over months"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Use backlogs to manage projects",
+      "url": "https://learn.microsoft.com/ar-sa/azure/devops/boards/backlogs/backlogs-overview?view=azure-devops",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User story",
+      "url": "https://en.wikipedia.org/wiki/User_story",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Epic | Glossary | ProductPlan",
+      "url": "https://www.productplan.com/glossary/epic/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "User Story Splitting: Vertical Slice vs Horizontal Slice (Visual Paradigm)",
+      "url": "https://www.visual-paradigm.com/scrum/user-story-splitting-vertical-slice-vs-horizontal-slice/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

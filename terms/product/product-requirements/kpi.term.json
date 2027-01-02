@@ -1,0 +1,37 @@
+{
+  "term": "KPI",
+  "aka": ["key performance indicator"],
+  "meaning": "The number you agree to watch to tell whether something is actually working.",
+  "definition": "Metric tracked against a target to judge progress toward an objective.",
+  "phrases": [
+    "what number tells us if the feature worked",
+    "how do we measure whether this was a success",
+    "figures the boss checks every month",
+    "pick one measurement to track our goal",
+    "dashboard numbers that show how we are doing",
+    "target figure for the team this quarter",
+    "measurable sign of progress",
+    "how will I know my launch went well"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Performance indicator",
+      "url": "https://en.wikipedia.org/wiki/Performance_indicator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Key Performance Indicator (KPI) | Glossary | ProductPlan",
+      "url": "https://www.productplan.com/glossary/key-performance-indicator/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "How to choose incident management KPIs and metrics | Atlassian",
+      "url": "https://www.atlassian.com/incident-management/kpis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

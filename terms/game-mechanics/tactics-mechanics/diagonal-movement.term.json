@@ -1,0 +1,37 @@
+{
+  "term": "Diagonal movement",
+  "aka": [],
+  "meaning": "Moving a piece corner to corner on a square grid, and the rules for what that costs.",
+  "definition": "Movement between grid cells that touch at a corner, governed by its own cost or blocking rules.",
+  "phrases": [
+    "can my soldier move corner to corner on squares",
+    "slanted steps go farther for the same price",
+    "how to count distance when going at an angle",
+    "should pieces slip between two walls at a corner",
+    "grid game where moving slantwise costs extra",
+    "my pathfinding lets units cut across corners",
+    "counting squares sideways and up at once",
+    "every other slanted step costs double rule"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "System Reference Document 5.2.1",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Map representations (Amit Patel)",
+      "url": "https://theory.stanford.edu/~amitp/GameProgramming/MapRepresentations.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pathing & Movement on a 3D Grid",
+      "url": "https://gamedeveloper.com/design/pathing-movement-on-a-3d-grid",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

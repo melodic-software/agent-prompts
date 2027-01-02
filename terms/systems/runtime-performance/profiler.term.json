@@ -1,0 +1,49 @@
+{
+  "term": "Profiler",
+  "aka": [],
+  "meaning": "A tool that shows which parts of your program eat the time or memory.",
+  "definition": "Performance tool that measures where a running program spends time, memory or other resources.",
+  "phrases": [
+    "My app is slow; what tool shows which part is to blame?",
+    "Find the function that takes the most time",
+    "Which program measures frame cost on the graphics card?",
+    "Something that shows what is hogging memory",
+    "The bar graph of functions in browser developer tools",
+    "Measure before optimizing my game loop",
+    "the speed detective tool for code",
+    "See why each frame takes too long"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Profiler introduction • Unity Profiler • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/analysis/profiler/introduction",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A new way to bring garbage collected programming languages efficiently to WebAssembly",
+      "url": "https://v8.dev/blog/wasm-gc-porting",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Profiler — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/the_profiler.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cloud Profiler overview (Google Cloud)",
+      "url": "https://cloud.google.com/profiler/docs/about-profiler",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Profiling (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Profiling_(computer_programming)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

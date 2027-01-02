@@ -1,0 +1,31 @@
+{
+  "term": "Agent loop",
+  "aka": ["Agentic loop"],
+  "meaning": "An AI decides on a step, does it, looks at what happened and decides again, over and over, until the job is finished.",
+  "definition": "Control cycle in which a model chooses an action, observes the result and chooses the next.",
+  "phrases": [
+    "AI keeps running commands and checking the results by itself until finished",
+    "make a model try something, look at the outcome, then choose what's next",
+    "coding assistant runs tests, edits, and runs them again on its own",
+    "i don't want to press enter after each answer, it should go on alone",
+    "auto-gpt kept giving itself the next job and carried on",
+    "it does something, reads the result, does the next thing, all without me",
+    "decide, act, look, repeat until finished",
+    "ai like a robot vacuum, bump, turn, go on, until the floor is clean"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How Claude Code works",
+      "url": "https://code.claude.com/docs/en/how-claude-code-works",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real-time context: keeping agent inputs fresh on every step",
+      "url": "https://redis.io/blog/real-time-context-ai-agents-fresh-inputs.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

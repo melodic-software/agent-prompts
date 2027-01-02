@@ -1,0 +1,31 @@
+{
+  "term": "Large class",
+  "aka": [],
+  "meaning": "One unit of the program has grown to thousands of lines with dozens of fields and methods, and nobody can keep it all in mind.",
+  "definition": "Code smell in which a class has accumulated too many fields, methods and lines.",
+  "phrases": [
+    "one file with four thousand lines and eighty methods",
+    "how to break up a unit that has grown far too big",
+    "the player object in my game holds fields for absolutely everything",
+    "every feature lands in Manager.java and merge conflicts never stop",
+    "those huge activity files in old android apps that do it all",
+    "my scroll bar is tiny because this one class never ends",
+    "too many fields methods split",
+    "one suitcase with the whole household in it, it won't close"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Code smell",
+      "url": "https://en.wikipedia.org/wiki/Code_smell",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Large Class - Refactoring.Guru",
+      "url": "https://refactoring.guru/smells/large-class",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

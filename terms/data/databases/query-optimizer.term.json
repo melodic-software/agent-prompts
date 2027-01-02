@@ -1,0 +1,43 @@
+{
+  "term": "Query optimizer",
+  "aka": ["query planner"],
+  "meaning": "The part of a database that works out the cheapest way to fetch what you asked for.",
+  "definition": "Database component that chooses the query plan for a query.",
+  "phrases": [
+    "Who decides which index my query uses?",
+    "Database suddenly picks a slow way to run the same query",
+    "The brain that turns SQL into steps",
+    "It ignores my index and reads the whole table",
+    "how database chooses join order",
+    "Updating statistics made my report fast again, what used them?",
+    "Is it an app that rewrites my SQL to be nicer?",
+    "Building a database engine, need the part that picks strategies"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Query processing architecture guide",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/query-processing-architecture-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Oracle: Query Optimizer Concepts",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/tgsql/query-optimizer-concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PostgreSQL documentation: Planner/Optimizer",
+      "url": "https://www.postgresql.org/docs/current/planner-optimizer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Query optimization",
+      "url": "https://en.wikipedia.org/wiki/Query_optimization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

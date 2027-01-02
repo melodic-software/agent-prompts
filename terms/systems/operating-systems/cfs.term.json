@@ -1,0 +1,31 @@
+{
+  "term": "CFS",
+  "aka": ["Completely Fair Scheduler"],
+  "meaning": "The part of Linux that shares the processor among programs by always running the one that has had the least fair share.",
+  "definition": "Linux scheduler, default before EEVDF, that gives runnable tasks processor time in proportion to weights.",
+  "phrases": [
+    "how does Linux decide which process runs next",
+    "what did the kernel use before EEVDF",
+    "nice values change how much CPU a task gets",
+    "scheduler with a red-black tree and virtual runtime",
+    "sched_latency tuning on an older Linux server",
+    "fair sharing of processor between tasks in Linux",
+    "vruntime in ps or perf output",
+    "completely equal task picker"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sched(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/sched.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Scheduling (computing)",
+      "url": "https://en.wikipedia.org/wiki/Scheduling_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

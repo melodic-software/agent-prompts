@@ -1,0 +1,56 @@
+{
+  "term": "Timeline",
+  "aka": ["editing timeline"],
+  "meaning": "The area of an editing program where pieces of video and sound lie as blocks in rows from left to right, in the order in which they will play.",
+  "definition": "Editing-program view arranging clips along time on video and audio tracks.",
+  "phrases": [
+    "the strip with all the blocks at the bottom of editing programs",
+    "where do I arrange my clips and music in order",
+    "phone video app with rows of pictures and sound I can drag",
+    "i imported my clips but don't know where to put them so they play one after another",
+    "imovie, the lower part where the clips sit next to each other",
+    "long stripe with colored bars and a thin line running across them",
+    "clip rows, left to right, playhead",
+    "like an orchestra score, a line per instrument, but in a film program"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Premiere Pro",
+      "kind": "software",
+      "year": null,
+      "how": "Clips are arranged on stacked tracks from left to right."
+    }
+  ],
+  "sources": [
+    {
+      "title": "How to Make Video Tutorials | Art Rocket",
+      "url": "https://www.clipstudio.net/how-to-draw/archives/165841",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Managing Timelines",
+      "url": "https://learn.foundry.com/nuke/17.1/content/timeline_environment/managetimelines/managing_timelines.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video edit",
+      "url": "https://en.wikipedia.org/wiki/Video_edit",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Professional Video Editing Tidbits — Derek Lieu Creative - Game Trailer Editor",
+      "url": "https://www.derek-lieu.com/blog/2024/5/5/professional-video-editing-tidbits",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Keyboard Shortcuts",
+      "url": "https://raw.githubusercontent.com/Sportinger/MasterSelects/master/docs/Features/Keyboard-Shortcuts.md",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

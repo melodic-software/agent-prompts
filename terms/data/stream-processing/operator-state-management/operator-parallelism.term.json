@@ -1,0 +1,37 @@
+{
+  "term": "Operator parallelism",
+  "aka": ["Parallelism"],
+  "meaning": "One step of a nonstop data job is too slow for a single worker, so several identical copies run side by side, each taking a share of the records.",
+  "definition": "Number of parallel instances of an operator, each processing its own partition of the data.",
+  "phrases": [
+    "one step of my live data job cannot keep up, run more copies",
+    "setting for how many copies of a step run at once",
+    "Flink job where one step shows 4 subtasks",
+    "the parsing step is the bottleneck, can i give just that one more workers",
+    "the number in each box of the flink job graph that says how many run side by side",
+    "i changed the 1 to an 8 and now eight of the same box share the work",
+    "number of copies per pipeline step",
+    "open more checkout lanes only where the queue is longest"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Parallel Execution (Apache Flink)",
+      "url": "https://nightlies.apache.org/flink/flink-docs-release-1.20/docs/dev/datastream/execution/parallel/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "State Management in Apache Flink (VLDB 2017)",
+      "url": "https://www.vldb.org/pvldb/vol10/p1718-carbone.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

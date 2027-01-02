@@ -1,0 +1,49 @@
+{
+  "term": "Certificate authority",
+  "aka": ["CA"],
+  "meaning": "The trusted organization that checks who you are and signs your website's digital ID.",
+  "definition": "Trusted entity that verifies identities and issues, signs and revokes public key certificates.",
+  "phrases": [
+    "who decides my website gets the padlock",
+    "company that signs HTTPS files, like Let's Encrypt",
+    "make my own signer for internal servers",
+    "browser does not trust the issuer of my site",
+    "where do trusted root signatures come from",
+    "the notary of the internet",
+    "my self-signed thing is rejected, who should sign it",
+    "a hacked signer issued fake Google IDs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cosign signing overview - Sigstore documentation",
+      "url": "https://docs.sigstore.dev/cosign/signing/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TLS/SSL certificates — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/networking/ssl_certificates.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NIST SP 800-63B",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "X.509",
+      "url": "https://en.wikipedia.org/wiki/X.509",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Credential Management? | IBM",
+      "url": "https://www.ibm.com/topics/credential-management",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

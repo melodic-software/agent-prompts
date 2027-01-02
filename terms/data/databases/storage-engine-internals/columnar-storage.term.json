@@ -11,7 +11,9 @@
     "clickhouse adds up a billion rows in a second, how does it lay them out",
     "file where first come all the names, then all the ages, then all the cities",
     "analytics table stored by field",
-    "every person's birthday in one drawer and every address in another, no folder per person"
+    "every person's birthday in one drawer and every address in another, no folder per person",
+    "columnar format",
+    "column-oriented format"
   ],
   "examples": [
     {

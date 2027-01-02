@@ -1,0 +1,37 @@
+{
+  "term": "Level design metrics",
+  "aka": ["metrics", "level metrics"],
+  "meaning": "The agreed sizes everything in a game place is built to, such as door width, ledge height and gap length, so the character always fits and can reach.",
+  "definition": "Standard spatial measurements for building levels, derived from player metrics.",
+  "phrases": [
+    "how wide should doors and how high should ledges be",
+    "gaps in my game are sometimes jumpable and sometimes not",
+    "every low wall in this shooter is exactly the same height",
+    "our level designers guess distances, i want one table for ledges, gaps, doors and walls",
+    "mario maker, where pipes, steps and gaps all come in whole squares he can manage",
+    "one block high i can step on, two i must jump, three is too much",
+    "standard gap ledge door measurements game",
+    "like kitchen counters built to fit people's height, but for a game hero"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Metrics, The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/blockout/metrics",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Rational Design Handbook: An Intro to RLD",
+      "url": "https://gamedeveloper.com/design/the-rational-design-handbook-an-intro-to-rld",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Level Design: Readability",
+      "url": "https://blendogames.com/news/post/2026-06-xx-leveldesign_readability/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

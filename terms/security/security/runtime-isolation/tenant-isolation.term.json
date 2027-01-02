@@ -1,0 +1,55 @@
+{
+  "term": "Tenant isolation",
+  "aka": ["Multi-tenant isolation"],
+  "meaning": "Many customer companies share one online service, yet none can see, change or slow down another's data, as if each had the service to itself.",
+  "definition": "Separation that keeps each tenant of a shared system from accessing or affecting others' data and resources.",
+  "phrases": [
+    "I logged in and saw another company's invoices",
+    "keep each client's data apart when all share one database",
+    "choose between one database per customer and one for everybody",
+    "one forgotten filter in our code must not show firm a the data of firm b",
+    "salesforce, where thousands of firms use the same system and nobody sees the others",
+    "i add the company number to each table and each query so nobody sees the neighbours",
+    "keep customer companies apart shared software",
+    "software like a block of flats, shared pipes and lift, but nobody enters the next flat"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cluster multi-tenancy | Google Kubernetes Engine (GKE) | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/multitenancy-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multi-tenancy",
+      "url": "https://kubernetes.io/docs/concepts/security/multi-tenancy/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 7365: Framework for Data Center (DC) Network Virtualization | RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc7365",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multitenancy",
+      "url": "https://en.wikipedia.org/wiki/Multitenancy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multi-Tenant Security Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designing multi-tenant localization systems | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/multi-tenant-localization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

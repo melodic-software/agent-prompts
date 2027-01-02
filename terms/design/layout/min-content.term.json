@@ -1,0 +1,37 @@
+{
+  "term": "min-content",
+  "aka": [],
+  "meaning": "The narrowest a box can get without anything spilling out, usually the width of its longest word.",
+  "definition": "CSS intrinsic size of content wrapped at every opportunity, typically its longest word’s width.",
+  "phrases": [
+    "shrink box to the width of the longest word",
+    "column squeezes until every word is on its own line",
+    "smallest width before text starts overflowing",
+    "css keyword for narrowest possible size",
+    "grid column will not get smaller than one long word",
+    "make a caption no wider than its image word by word",
+    "tightest wrap of a block of text",
+    "why can my flex item not shrink past this width"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Box Sizing Module Level 3, W3C",
+      "url": "https://www.w3.org/TR/css-sizing-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Animate to height: auto, Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/css-ui/animate-to-height-auto",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intrinsic size, MDN Glossary",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Intrinsic_Size",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

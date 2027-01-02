@@ -16,13 +16,7 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Effective Go - The Go Programming Language",
+      "title": "Effective Go",
       "url": "https://go.dev/doc/effective_go",
       "kind": "official",
       "checked": "2027-01-01"
@@ -34,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "cmu-program-analysis.github.io",
+      "title": "Program Analysis",
       "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
       "kind": "academic",
       "checked": "2027-01-01"
@@ -46,9 +40,15 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "hal.science",
+      "title": "Tutorial on Static Inference of Numeric Invariants by Abstract Interpretation",
       "url": "https://hal.science/hal-01657536/document",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

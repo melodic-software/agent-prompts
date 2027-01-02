@@ -16,25 +16,25 @@
   "examples": [],
   "sources": [
     {
+      "title": "Glossary - Python documentation",
+      "url": "https://docs.python.org/3/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Maglev - V8's Fastest Optimizing JIT (V8 blog)",
+      "url": "https://v8.dev/blog/maglev",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Glossary of computer science",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "Glossary — Python 3.15.3 documentation",
-      "url": "https://docs.python.org/3/glossary.html",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Maglev - V8’s Fastest Optimizing JIT · V8",
-      "url": "https://v8.dev/blog/maglev",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "A Bytecode Virtual Machine · Crafting Interpreters",
+      "title": "A Bytecode Virtual Machine, Crafting Interpreters",
       "url": "https://craftinginterpreters.com/a-bytecode-virtual-machine.html",
       "kind": "trade",
       "checked": "2027-01-01"

@@ -1,0 +1,37 @@
+{
+  "term": "Object file",
+  "aka": [],
+  "meaning": "The half-finished file made from one piece of your code, before all pieces are joined into a program.",
+  "definition": "File of machine code compiled from one translation unit, with symbols still to be linked.",
+  "phrases": [
+    "what are all these .o files",
+    "compiled output that is not yet a program",
+    ".obj files next to my exe, delete them?",
+    "intermediate result between compiling and linking",
+    "each source file turns into a binary chunk",
+    "linker says undefined reference in some .o",
+    "pieces that get glued into the final executable",
+    "can I reuse compiled chunks without recompiling"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Standard C++ Modules - Clang documentation",
+      "url": "https://clang.llvm.org/docs/StandardCPlusPlusModules.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GBDK-2020 toolchain documentation",
+      "url": "https://gbdk.org/docs/api/docs_toolchain.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Symbol table",
+      "url": "https://en.wikipedia.org/wiki/Symbol_table",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

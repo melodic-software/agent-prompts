@@ -1,0 +1,31 @@
+{
+  "term": "API quota",
+  "aka": ["Quota", "Usage quota"],
+  "meaning": "Each customer's program gets a fixed total of requests or units that it may use up per day or month, and is refused once that allowance is gone.",
+  "definition": "Limit on total API usage by a client or project within a period, such as daily requests.",
+  "phrases": [
+    "my app used up its daily allowance of requests and now gets refused",
+    "want to give each customer a monthly cap on calls to our service",
+    "YouTube data requests stop working until midnight after too many searches",
+    "one customer uses up our whole service, each should get a fixed amount per month",
+    "my openai key says the monthly amount is used up and it answers nothing more",
+    "it worked until noon, then every request got refused until the next day",
+    "maximum requests per month customer",
+    "my kid's phone data is used up by the 20th, can a web service run out like that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Quota calculator - YouTube Data API",
+      "url": "https://developers.google.com/youtube/v3/determine_quota_cost",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RateLimit header fields for HTTP (IETF draft)",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-httpapi-ratelimit-headers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

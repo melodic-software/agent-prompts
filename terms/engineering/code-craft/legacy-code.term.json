@@ -1,0 +1,37 @@
+{
+  "term": "Legacy code",
+  "aka": [],
+  "meaning": "An old program that people depend on but are afraid to change, because nobody fully understands it or can check it.",
+  "definition": "Inherited code that is risky to change, often because it lacks tests or its authors are gone.",
+  "phrases": [
+    "I inherited an old program nobody understands",
+    "Every change to this ancient system breaks something else",
+    "How do I safely modify code with no tests?",
+    "The people who wrote this left years ago",
+    "old codebase we are scared to touch",
+    "vintage software that still runs the business",
+    "Agent needs to work carefully in a ten year old project",
+    "what to call outdated programming we still depend on"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The key points of Working Effectively with Legacy Code",
+      "url": "https://understandlegacycode.com/blog/key-points-of-working-effectively-with-legacy-code/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Seam Model: Seam Types (InformIT)",
+      "url": "https://www.informit.com/articles/article.aspx?p=359417&seqNum=3",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Testing and Checking Refined",
+      "url": "https://www.satisfice.com/blog/archives/856",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

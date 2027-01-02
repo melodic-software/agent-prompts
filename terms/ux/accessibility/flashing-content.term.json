@@ -1,0 +1,31 @@
+{
+  "term": "Flashing content",
+  "aka": [],
+  "meaning": "Things on screen that blink or flicker quickly, which can make some people ill or have a seizure.",
+  "definition": "Content with rapid alternation of luminance or saturated red, which can trigger seizures.",
+  "phrases": [
+    "fast blinking lights in my video could hurt someone",
+    "warning about seizures before a game starts",
+    "is my lightning effect safe for people with epilepsy",
+    "how many blinks per second are allowed on a website",
+    "strobe effect in an animation, is it dangerous",
+    "screen flickers bright white and it gives headaches",
+    "Pokemon episode that made children sick, what was wrong",
+    "check trailer for rapid light changes before release"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.3.1: Three Flashes or Below Threshold",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web accessibility for seizures and physical reactions - Accessibility | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Seizure_disorders",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

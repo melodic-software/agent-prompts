@@ -1,0 +1,37 @@
+{
+  "term": "Game object",
+  "aka": ["actor"],
+  "meaning": "Any single thing in a game world, such as a player, tree, camera or invisible trigger.",
+  "definition": "Basic entity placed in a game scene, to which components or behavior give form and function.",
+  "phrases": [
+    "what do you call each thing placed in a level",
+    "the base item I attach scripts and parts to",
+    "empty thing in the scene that holds other stuff",
+    "every enemy, door and lamp in my engine is one",
+    "how to create a new item in the world by code",
+    "the entries in the scene list of my editor",
+    "containers that get a model, physics and script",
+    "a thing in the game, what is the proper word"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Gameplay Framework in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-framework-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cameras (Phaser documentation)",
+      "url": "https://docs.phaser.io/phaser/concepts/cameras",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tap to place - MRTK2",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/mrtk-unity/mrtk2/features/ux-building-blocks/solvers/tap-to-place",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

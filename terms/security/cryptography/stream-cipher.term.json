@@ -1,0 +1,31 @@
+{
+  "term": "Stream cipher",
+  "aka": [],
+  "meaning": "A scrambler that encrypts data continuously, mixing it with a key-generated random-looking sequence.",
+  "definition": "Symmetric cipher that combines plaintext with a pseudorandom keystream, usually bit by bit or byte by byte.",
+  "phrases": [
+    "encrypt data as it flows, one byte at a time",
+    "XOR with a key generated random sequence",
+    "no padding needed, which kind of encryption",
+    "what family is RC4 or ChaCha20",
+    "scramble a live feed without waiting for chunks",
+    "reusing the sequence twice exposed both messages",
+    "opposite of chunk based encryption",
+    "continuous keyed noise added to a message"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Archer Rohloff Security Privacy",
+      "url": "https://web.njit.edu/~rohloff/papers/2015/Archer_Rohloff_Security_Privacy.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Block cipher mode of operation",
+      "url": "https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

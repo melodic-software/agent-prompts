@@ -11,7 +11,10 @@
     "minecraft outlines the block you look at, how does it find that block",
     "an unseen laser goes from my eye and tells me what it touches",
     "invisible laser first thing touched",
-    "like a blind man's cane, poke straight ahead and learn what is there"
+    "like a blind man's cane, poke straight ahead and learn what is there",
+    "ray casting",
+    "ray casting",
+    "raycast"
   ],
   "examples": [],
   "sources": [
@@ -22,7 +25,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Physics.Raycast",
+      "title": "Raycast • Physics",
       "url": "https://docs.unity3d.com/ScriptReference/Physics.Raycast.html",
       "kind": "official",
       "checked": "2027-01-01"

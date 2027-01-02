@@ -1,0 +1,49 @@
+{
+  "term": "TCP",
+  "aka": ["Transmission Control Protocol"],
+  "meaning": "The standard internet method that makes sure data arrives complete and in the right order, resending anything lost.",
+  "definition": "Connection-oriented transport protocol delivering a reliable, ordered byte stream.",
+  "phrases": [
+    "send data so nothing gets lost or shuffled",
+    "the reliable one versus the fast one for internet",
+    "my connection needs a handshake before sending",
+    "web pages arrive whole even on bad wifi, how",
+    "messages stall when one piece goes missing",
+    "which protocol for chat in my game",
+    "socket that guarantees the order of bytes",
+    "the other half of the IP abbreviation pair"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 5531: RPC: Remote Procedure Call Protocol Specification Version 2",
+      "url": "https://www.rfc-editor.org/rfc/rfc5531",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "tcp(7): Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/tcp.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Guide to Integrating Forensic Techniques into Incident Response (NIST SP 800-86)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-86.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is QUIC | Video Glossary | Mux",
+      "url": "https://www.mux.com/video-glossary/quic",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

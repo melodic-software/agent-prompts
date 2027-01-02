@@ -1,0 +1,49 @@
+{
+  "term": "HTTP method",
+  "aka": ["HTTP verb", "request method"],
+  "meaning": "The first word of a web request that says whether you want to read, add, change or delete something.",
+  "definition": "Token in an HTTP request stating the action intended on the target resource.",
+  "phrases": [
+    "GET POST PUT DELETE, what are these called",
+    "which one to use for updating a record",
+    "the action word at the start of a web request",
+    "should deleting use a link or something else",
+    "read versus create requests to a server",
+    "difference between put and patch belongs to what",
+    "405 not allowed error about request type",
+    "the verb of an API call"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9110: HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microsoft: Web API design best practices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kubernetes API Concepts",
+      "url": "https://kubernetes.io/docs/reference/using-api/api-concepts/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Idempotent (MDN glossary)",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Idempotent",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP 412",
+      "url": "https://en.wikipedia.org/wiki/HTTP_412",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

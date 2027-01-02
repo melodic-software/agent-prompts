@@ -1,0 +1,37 @@
+{
+  "term": "Categorical data",
+  "aka": ["qualitative data", "categorical variable"],
+  "meaning": "Information that sorts things into kinds, like color or country, where adding the values makes no sense.",
+  "definition": "Data whose values name groups, ordered or unordered, rather than measured amounts.",
+  "phrases": [
+    "data that is labels like country or product type",
+    "what chart for groups that are not numbers",
+    "columns with names of fruit instead of amounts",
+    "spreadsheet values like yes, no, maybe",
+    "kind of information you can count but not average",
+    "sorting survey answers into buckets by name",
+    "numbers versus words type of data, the word one",
+    "stats class term for things like eye color"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ensembles: gradient boosting, random forests, bagging, voting, stacking",
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "seaborn.swarmplot",
+      "url": "https://seaborn.pydata.org/generated/seaborn.swarmplot.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color code",
+      "url": "https://en.wikipedia.org/wiki/Color_code",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

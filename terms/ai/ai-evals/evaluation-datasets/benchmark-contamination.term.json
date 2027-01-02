@@ -16,12 +16,6 @@
   "examples": [],
   "sources": [
     {
-      "title": "Large-scale Near-deduplication Behind BigCode (Hugging Face)",
-      "url": "https://huggingface.co/blog/dedup",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Benchmark Data Contamination of Large Language Models: A Survey",
       "url": "https://arxiv.org/abs/2406.04244",
       "kind": "academic",
@@ -30,6 +24,12 @@
     {
       "title": "How Far Behind Are Open Models?",
       "url": "https://epoch.ai/blog/open-models-report",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Large-scale Near-deduplication Behind BigCode (Hugging Face)",
+      "url": "https://huggingface.co/blog/dedup",
       "kind": "trade",
       "checked": "2027-01-01"
     }

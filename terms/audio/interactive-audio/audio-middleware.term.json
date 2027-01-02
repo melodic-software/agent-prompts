@@ -1,0 +1,43 @@
+{
+  "term": "Audio middleware",
+  "aka": ["game audio middleware"],
+  "meaning": "A separate sound toolkit plugged into a game so audio designers control how sounds react without rewriting game code.",
+  "definition": "Third-party audio engine and authoring tool, integrated into a game to drive interactive sound.",
+  "phrases": [
+    "separate program sound designers use with the game engine",
+    "let audio people change behavior without asking programmers",
+    "tool to make music react to gameplay",
+    "the built-in engine sound system is too limited",
+    "what do studios plug in for adaptive game sound",
+    "software sitting between my game and the speakers",
+    "authoring tool for events, banks and live mixing",
+    "should I add an extra sound library to my project"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Adding Audio and Sound Effects - Open 3D Engine",
+      "url": "https://docs.o3de.org/docs/user-guide/interactivity/audio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spatial Sound for app developers for Windows, Xbox, and Hololens 2 - Win32 apps | Microsoft Learn",
+      "url": "https://learn.microsoft.com/nb-no/windows/win32/coreaudio/spatial-sound",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Sound design",
+      "url": "https://en.wikipedia.org/wiki/Sound_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Music Middleware, Part 5: psai – Composer Winifred Phillips",
+      "url": "https://winifredphillips.wpcomstaging.com/2015/07/16/game-music-middleware-part-5-psai/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

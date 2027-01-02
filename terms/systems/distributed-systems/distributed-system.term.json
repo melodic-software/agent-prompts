@@ -16,33 +16,33 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
+      "title": "REL03-BP01 Choose how to segment your workload - AWS Well-Architected Framework",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/rel03-bp01.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
       "title": "The Writings of Leslie Lamport",
       "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
-      "kind": "trade",
+      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "cl.cam.ac.uk",
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
       "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
       "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "static.usenix.org",
+      "title": "Efficient Data Structures for Tamper-Evident Logging (USENIX)",
       "url": "https://static.usenix.org/event/sec09/tech/full_papers/crosby.pdf",
       "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "Builders Library | Topics | Learn | AWS Builder Center",
-      "url": "https://builder.aws.com/learn/topics/builders-library",
-      "kind": "trade",
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     },
     {

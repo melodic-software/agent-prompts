@@ -1,0 +1,37 @@
+{
+  "term": "Tire grip",
+  "aka": ["traction", "grip"],
+  "meaning": "How well the tires hold the road before they start sliding.",
+  "definition": "Friction force available between tires and surface for accelerating, braking and turning.",
+  "phrases": [
+    "car slides around too much",
+    "how much the tires stick to the road",
+    "wet track makes everything slippery",
+    "my racing game feels like driving on soap",
+    "more hold in corners setting",
+    "wheels spin instead of moving forward",
+    "stickiness of tyres in the physics",
+    "when will the car lose hold and drift"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "1. Trouble with the game?",
+      "url": "https://www.beamng.com/posts/1092402",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Car Setup Science #2 – Tires (Load Sensitivity, Slip Angle, Induced Drag) – Paradigm Shift Driver Development",
+      "url": "https://www.paradigmshiftracing.com/racing-basics/car-setup-science-2-tires",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tyre Grip Explained: The Limit of Adhesion | drivingfast.net",
+      "url": "https://www.drivingfast.net/grip/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

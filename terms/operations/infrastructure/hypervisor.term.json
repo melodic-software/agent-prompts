@@ -1,0 +1,49 @@
+{
+  "term": "Hypervisor",
+  "aka": ["VMM", "virtual machine monitor"],
+  "meaning": "The program underneath that lets one physical computer pretend to be several separate computers, each with its own operating system.",
+  "definition": "Software layer that creates and runs virtual machines, dividing physical hardware among them.",
+  "phrases": [
+    "what lets one computer run several operating systems at once",
+    "software that slices a server into pretend computers",
+    "the layer under my Linux box inside Windows",
+    "how do cloud companies share one machine between customers",
+    "turn on the setting so virtual computers can start",
+    "program that manages fake machines on real hardware",
+    "run old system in a window without another physical computer",
+    "what sits between the hardware and the guest systems"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 7365: Framework for Data Center (DC) Network Virtualization | RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc7365",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Anonymous shared objects",
+      "url": "https://qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.prog/topic/shared_memory_anon.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Firecracker",
+      "url": "https://firecracker-microvm.github.io/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Protection ring",
+      "url": "https://en.wikipedia.org/wiki/Protection_ring",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Resource Management in Aurora Serverless - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2024/07/29/aurora-serverless.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

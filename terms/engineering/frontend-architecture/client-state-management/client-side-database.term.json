@@ -1,0 +1,31 @@
+{
+  "term": "Client-side database",
+  "aka": [],
+  "meaning": "The app keeps its information in searchable tables right inside the browser or phone, so it can look things up without asking a distant computer.",
+  "definition": "Database stored and queried on the user's device, within the application.",
+  "phrases": [
+    "store lots of searchable records inside the browser",
+    "web app should look things up without calling the server",
+    "my notes website still finds everything on a plane",
+    "our field workers have no reception in the cellar and still must search customer records",
+    "linear feels instant because it has all the tickets on my own computer",
+    "in the browser's developer tools under application i see tables full of my data",
+    "sqlite in browser offline queries",
+    "own little filing cabinet in the phone instead of ringing the head office each time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Indexed Database API",
+      "url": "https://www.w3.org/TR/IndexedDB/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Client-side storage",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Client-side_storage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

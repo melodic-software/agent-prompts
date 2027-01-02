@@ -1,0 +1,31 @@
+{
+  "term": "Bubble chart",
+  "aka": ["bubble plot"],
+  "meaning": "Circles of different sizes placed by two measurements, one across and one up, where the size of the circle tells a third number.",
+  "definition": "Scatter plot encoding a third variable in the area of each circle.",
+  "phrases": [
+    "circles on a graph where bigger means more people",
+    "show three numbers per country in one picture",
+    "talk where countries float as circles by income and life expectancy",
+    "price, rating and units sold per product, i need all three in one picture",
+    "gapminder, where china and india are the fattest circles",
+    "round blobs spread over a grid, some fat, some tiny, with a scale on two sides",
+    "scatter with sized circles, three variables",
+    "soap foam on squared paper, a bigger blob means a richer company"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bubble chart",
+      "url": "https://en.wikipedia.org/wiki/Bubble_chart",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "BUBBLE CHART | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/bubble-chart",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -16,19 +16,13 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of video game terms",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Input | Android NDK | Android Developers",
+      "title": "Android NDK reference: Input",
       "url": "https://developer.android.com/ndk/reference/group/input",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Revised 508 Standards and 255 Guidelines",
+      "title": "Information and communication technology: Revised 508 Standards",
       "url": "https://www.access-board.gov/ict/",
       "kind": "official",
       "checked": "2027-01-01"
@@ -42,13 +36,19 @@
     {
       "title": "Gameplay / Play style · wiki | osu!",
       "url": "https://osu.ppy.sh/wiki/en/Gameplay/Play_style",
-      "kind": "community",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "projekter.aau.dk",
+      "title": "Using Tangible Widgets for Travel in a Touch-Based Tablet Game with a Scrolling Camera",
       "url": "https://projekter.aau.dk/projekter/files/239509259/TangibleWidgets_MTA161036.pdf",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

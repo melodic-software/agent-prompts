@@ -1,0 +1,31 @@
+{
+  "term": "Mel spectrogram",
+  "aka": [],
+  "meaning": "A picture of sound over time where the pitch axis is stretched to match how human ears hear differences.",
+  "definition": "Spectrogram with frequencies mapped to the mel scale, which follows perceived pitch spacing.",
+  "phrases": [
+    "picture of audio that speech AI learns from",
+    "colorful heat map of a voice, spaced like hearing",
+    "turn a wav file into an image for a network",
+    "what does the voice model generate before the sound",
+    "frequency chart warped to match ears",
+    "input features for recognizing bird calls",
+    "melody spectrum thing in text to speech",
+    "compress the sound picture into 80 bands"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "BigVGAN: A Universal Neural Vocoder with Large-Scale Training",
+      "url": "https://arxiv.org/pdf/2206.04658.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Deep learning speech synthesis",
+      "url": "https://en.wikipedia.org/wiki/Deep_learning_speech_synthesis",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

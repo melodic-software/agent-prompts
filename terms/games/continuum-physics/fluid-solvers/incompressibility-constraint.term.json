@@ -11,18 +11,20 @@
     "syringe full of water with a thumb on the tip, you cannot push it in",
     "i add more water balls and the level does not go up, they overlap",
     "liquid must keep its volume rule",
-    "you cannot sit on water and make it less, tell that to my program"
+    "you cannot sit on water and make it less, tell that to my program",
+    "incompressibility",
+    "divergence-free"
   ],
   "examples": [],
   "sources": [
     {
-      "title": "sidefx.com",
+      "title": "Whitewater Solver",
       "url": "https://www.sidefx.com/docs/houdini/nodes/dop/whitewatersolver.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "phys-sim-book.github.io",
+      "title": "Physics-Based Simulation",
       "url": "https://phys-sim-book.github.io/print.html",
       "kind": "academic",
       "checked": "2027-01-01"

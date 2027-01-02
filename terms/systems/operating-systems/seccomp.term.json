@@ -1,0 +1,43 @@
+{
+  "term": "seccomp",
+  "aka": ["secure computing mode"],
+  "meaning": "A Linux feature that lets a program give up the right to ask the system for certain things, limiting damage if hijacked.",
+  "definition": "Linux kernel facility that restricts which system calls a process may make.",
+  "phrases": [
+    "How do I stop a Linux process from opening network connections?",
+    "block a container from using risky kernel requests",
+    "Docker default profile forbids some low level calls",
+    "restrict what a program can ask the operating system",
+    "my app is killed with bad system call in a container",
+    "lock a running process to only reading and writing",
+    "Linux feature browsers use to cage their helper processes",
+    "limit damage if a program gets hijacked on Linux"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Seccomp BPF (Linux kernel documentation)",
+      "url": "https://docs.kernel.org/userspace-api/seccomp_filter.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Configure a Security Context for a Pod or Container",
+      "url": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SoK: A Defense-Oriented Evaluation of Software Supply Chain Security",
+      "url": "https://www.arxiv.org/pdf/2405.14993",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Sandbox (computer security)",
+      "url": "https://en.wikipedia.org/wiki/Sandbox_(computer_security)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

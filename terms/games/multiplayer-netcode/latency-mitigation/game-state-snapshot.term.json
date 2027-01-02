@@ -11,7 +11,9 @@
     "super nintendo emulator where i store mario mid-jump and go back there",
     "one big list with every position and every health bar of right now",
     "whole world one moment saved",
-    "take a photo of the chessboard so we can set up all the pieces again tomorrow"
+    "take a photo of the chessboard so we can set up all the pieces again tomorrow",
+    "snapshot",
+    "world snapshot"
   ],
   "examples": [
     {
@@ -23,7 +25,7 @@
   ],
   "sources": [
     {
-      "title": "doc.photonengine.com",
+      "title": "Photon Fusion 2 | Network Simulation Loop & Ticks",
       "url": "https://doc.photonengine.com/fusion/v2/concepts-and-patterns/network-simulation-loop",
       "kind": "official",
       "checked": "2027-01-01"

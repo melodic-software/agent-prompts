@@ -16,8 +16,26 @@
   "examples": [],
   "sources": [
     {
+      "title": "Level design basics: Guiding players without telling them",
+      "url": "https://unity.com/blog/level-design-basics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Slides 21",
+      "url": "https://www.cs.cornell.edu/courses/cs3152/2026sp/lectures/lecture21/slides-21.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Glossary of video game terms",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Critical-Gaming Network - Critical-Glossary",
+      "url": "https://critical-gaming.squarespace.com/critical-glossary/",
       "kind": "reference",
       "checked": "2027-01-01"
     },
@@ -28,19 +46,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Level Design Basics: How Games Guide Players Without Words",
-      "url": "https://unity.com/blog/level-design-basics",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "cs.cornell.edu",
-      "url": "https://www.cs.cornell.edu/courses/cs3152/2026sp/lectures/lecture21/slides-21.pdf",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Metrics | The Level Design Book",
+      "title": "Metrics, The Level Design Book",
       "url": "https://book.leveldesignbook.com/process/blockout/metrics",
       "kind": "trade",
       "checked": "2027-01-01"
@@ -49,12 +55,6 @@
       "title": "What is Level Design? And How Do You Learn It?",
       "url": "https://gamedesignskills.com/game-design/level-design/",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Critical-Gaming Network - Critical-Glossary",
-      "url": "https://critical-gaming.squarespace.com/critical-glossary/",
-      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

@@ -1,0 +1,37 @@
+{
+  "term": "Scheduler (operating system)",
+  "aka": ["CPU scheduler", "process scheduler", "scheduler"],
+  "meaning": "The part of the computer’s system that chooses whose turn it is to run, many times a second.",
+  "definition": "Kernel component that decides which runnable task runs next, on which processor, for how long.",
+  "phrases": [
+    "who decides which program gets the processor now",
+    "how can one core run many programs at once",
+    "my background job barely gets any time",
+    "part of the kernel that hands out turns",
+    "game audio stutters because another app hogs the chip",
+    "Linux chooses the next thread to run, what does that",
+    "why do priorities change which app feels fast",
+    "traffic controller for running programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sched(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/sched.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Work stealing",
+      "url": "https://en.wikipedia.org/wiki/Work_stealing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Off-CPU Analysis - Brendan Gregg",
+      "url": "https://www.brendangregg.com/offcpuanalysis.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

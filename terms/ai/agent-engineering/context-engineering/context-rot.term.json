@@ -1,0 +1,37 @@
+{
+  "term": "Context rot",
+  "aka": [],
+  "meaning": "The longer the input or conversation gets, the worse an AI answers, although everything still fits and nothing was cut off.",
+  "definition": "Degradation of model accuracy as the context grows, even well within the context window.",
+  "phrases": [
+    "AI was sharp at first but gets sloppy after hours of chatting",
+    "get good answers again after a very long AI session",
+    "AI finds a fact in a short text but not in a long one",
+    "i open a new chat every hour because the answers keep getting dumber",
+    "chroma tested 18 models and all of them got worse as the text grew",
+    "at the beginning it was clever, after two hundred messages it mixes everything up",
+    "longer chat, worse answers",
+    "like me after eight hours of meetings, the ai is there but hardly follows"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Claude Docs: Context windows",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context rot",
+      "url": "https://en.wikipedia.org/wiki/Context_rot",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Progressive context disclosure | Technology Radar | Thoughtworks Brazil",
+      "url": "https://www.thoughtworks.com/en-br/radar/techniques/progressive-context-disclosure",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

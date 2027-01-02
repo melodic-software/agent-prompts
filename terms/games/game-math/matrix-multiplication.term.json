@@ -1,0 +1,49 @@
+{
+  "term": "Matrix multiplication",
+  "aka": ["matrix product"],
+  "meaning": "Combining two grids of numbers into one, so that one change to a shape happens after another; swapping the order changes the result.",
+  "definition": "Operation combining two matrices into one, which for transforms applies them in sequence; order matters.",
+  "phrases": [
+    "How do I combine a turn and a move into one transform?",
+    "Parent and child transforms need to be applied together",
+    "Why does my object orbit instead of spinning in place?",
+    "Rows times columns of two number grids",
+    "Chain the camera and object transforms in a shader",
+    "A times B gives something different from B times A",
+    "I multiplied cell by cell and got nonsense",
+    "Apply several changes to thousands of points at once"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Values and Units Module Level 4 (W3C)",
+      "url": "https://www.w3.org/TR/css-values-4/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Microsoft: Why Transformation Order Is Significant",
+      "url": "https://learn.microsoft.com/en-us/dotnet/desktop/winforms/advanced/why-transformation-order-is-significant",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Virtual Reality",
+      "url": "https://lavalle.pl/vr/vrbooka4.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Matrices and Linear Transformations - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/matrixtransforms.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Phase gate",
+      "url": "https://en.wikipedia.org/wiki/Phase_gate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

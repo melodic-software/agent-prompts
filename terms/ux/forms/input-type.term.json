@@ -1,0 +1,37 @@
+{
+  "term": "Input type",
+  "aka": ["type attribute"],
+  "meaning": "The setting that tells a web box whether it takes text, a date, a number, an email and so on.",
+  "definition": "HTML attribute of the input element that determines its control, permitted values, keyboard and validation.",
+  "phrases": [
+    "phone shows a letter keyboard for an email box",
+    "make a web box that opens a date picker",
+    "tell the browser this field is for numbers",
+    "how to get a color chooser without extra code",
+    "the word email or number written on an input tag",
+    "browser should check the address format itself",
+    "which kinds of boxes can a web form have",
+    "change what sort of entry a field accepts"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebDriver - W3C",
+      "url": "https://www.w3.org/TR/webdriver2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Testing Graphical User Interfaces - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/GUIFuzzer.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using HTML form validation and the Constraint Validation API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Constraint_validation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

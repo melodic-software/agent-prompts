@@ -1,0 +1,43 @@
+{
+  "term": "Access control",
+  "aka": [],
+  "meaning": "Rules for who is allowed to see or change what, checked every time someone tries.",
+  "definition": "Security mechanism that decides which subjects may perform which operations on which resources.",
+  "phrases": [
+    "Decide who can view or edit each record",
+    "Interns can see salaries and they should not",
+    "Add permissions so only admins delete things",
+    "Lock parts of the app to certain people",
+    "rules for who gets into what data",
+    "Auditor asks how we restrict access to customer tables",
+    "Is it the login screen thing?",
+    "Different customers must never see each other's files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SoK: A Defense-Oriented Evaluation of Software Supply Chain Security",
+      "url": "https://arxiv.org/html/2405.14993v2",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The Protection of Information in Computer Systems",
+      "url": "https://web.mit.edu/Saltzer/www/publications/protection/Basic.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Relationship-based access control",
+      "url": "https://en.wikipedia.org/wiki/Relationship-based_access_control",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Authorization Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

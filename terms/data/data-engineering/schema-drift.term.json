@@ -1,0 +1,43 @@
+{
+  "term": "Schema drift",
+  "aka": [],
+  "meaning": "The shape of incoming data quietly changes, such as a new, renamed or retyped field, and later steps break or lose it.",
+  "definition": "Unplanned change in incoming data’s structure or types that downstream processing did not expect.",
+  "phrases": [
+    "Pipeline broke because a source column was renamed",
+    "New fields keep appearing in the incoming files",
+    "The vendor changed the data shape without telling us",
+    "Numbers suddenly arrive as text and the load fails",
+    "incoming records no longer match the table layout",
+    "Dashboard shows blanks since the app team's release",
+    "Is it when the database slowly slides out of date?",
+    "Make ingestion survive unexpected columns"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Schema drift in mapping data flow - Azure Data Factory & Azure Synapse | Microsoft Learn",
+      "url": "https://learn.microsoft.com/da-dk/Azure/data-factory/concepts-data-flow-schema-drift",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Schema drift in Oracle Cloud Infrastructure Data Integration | dataintegration",
+      "url": "https://blogs.oracle.com/dataintegration/?p=3294",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is Data Ingestion? | IBM",
+      "url": "https://www.ibm.com/think/topics/data-ingestion",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is schema drift? How to detect and handle it | Datadog",
+      "url": "https://www.datadoghq.com/knowledge-center/schema-drift/?lang_pref=en",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

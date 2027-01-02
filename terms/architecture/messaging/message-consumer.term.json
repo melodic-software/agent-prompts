@@ -1,0 +1,49 @@
+{
+  "term": "Message consumer",
+  "aka": ["consumer", "receiver"],
+  "meaning": "The program at the receiving end that picks up waiting jobs or notices and does something with them.",
+  "definition": "Program or component that receives and processes messages from a queue, topic or stream.",
+  "phrases": [
+    "the program that picks jobs off the queue",
+    "what do we call the side receiving messages",
+    "worker that processes events as they arrive",
+    "add more workers to handle the waiting messages",
+    "service listening to a Kafka topic",
+    "the reader end of a message system",
+    "my queue fills because nothing reads it",
+    "thing that eats the messages"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Queues (RabbitMQ)",
+      "url": "https://www.rabbitmq.com/docs/queues",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adaptive message processing duration using C# SDK - Simple Message Queue (formerly MNS) - Alibaba Cloud Documentation Center",
+      "url": "https://intl.aliyun.com/help/en/mns/use-cases/message-visibility-timeout",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Competing Consumers pattern (Azure Architecture Center)",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exactly-once Semantics in Apache Kafka (Confluent)",
+      "url": "https://www.confluent.io/blog/exactly-once-semantics-are-possible-heres-how-apache-kafka-does-it/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Event Queue, Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/event-queue.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

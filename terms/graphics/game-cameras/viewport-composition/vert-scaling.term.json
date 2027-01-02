@@ -1,0 +1,31 @@
+{
+  "term": "Vert- scaling",
+  "aka": ["Vert-", "vertical minus"],
+  "meaning": "On a wider screen the game shows no more at the sides; instead, the top and bottom of the picture are cut off.",
+  "definition": "FOV scaling that fixes horizontal field of view and shrinks vertical on wider aspect ratios.",
+  "phrases": [
+    "I see less of the game on my wide monitor than before",
+    "top and bottom are missing when I play on a wide screen",
+    "guns and hands look huge on my ultrawide monitor",
+    "new wide monitor, and now my character's feet and the sky are gone",
+    "overwatch on ultrawide at launch, less picture than on a normal monitor",
+    "i make the window wider and everything gets bigger but i see less",
+    "wide screen crops top and bottom",
+    "mail slot effect, the wider it gets the less sky is left"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Multiple resolutions - Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/multiple_resolutions.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Field of view in video games",
+      "url": "https://en.wikipedia.org/wiki/Field_of_view_in_video_games",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

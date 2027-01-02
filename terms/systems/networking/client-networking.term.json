@@ -16,15 +16,21 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
+      "title": "MQTT Version 3.1.1 (OASIS)",
+      "url": "https://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "MQTT Version 3.1.1",
-      "url": "https://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html",
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     },
     {
@@ -43,12 +49,6 @@
       "title": "Fairness in multi-tenant systems | AWS Builder Center",
       "url": "https://builder.aws.com/content/3Eupj3d2bo4fEvlzYbICMZNhQ3B/fairness-in-multi-tenant-systems",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
-      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
-      "kind": "official",
       "checked": "2027-01-01"
     }
   ]

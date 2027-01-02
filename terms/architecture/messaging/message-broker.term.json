@@ -1,0 +1,49 @@
+{
+  "term": "Message broker",
+  "aka": ["broker"],
+  "meaning": "A middleman server that takes messages from one program and holds them until the right programs collect them.",
+  "definition": "Server that accepts messages from producers, then stores, routes and delivers them to consumers.",
+  "phrases": [
+    "middleman server between programs that send and receive",
+    "what is RabbitMQ or Kafka actually",
+    "services should talk without calling each other directly",
+    "hold requests safely while the worker is down",
+    "server that stores and forwards notes between apps",
+    "need something to queue jobs between two services",
+    "post office for programs",
+    "broker thing in the middle of microservices"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Queues (RabbitMQ)",
+      "url": "https://www.rabbitmq.com/docs/queues",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Publisher-Subscriber pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exactly-once Semantics in Apache Kafka (Confluent)",
+      "url": "https://www.confluent.io/blog/exactly-once-semantics-are-possible-heres-how-apache-kafka-does-it/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "You Cannot Have Exactly-Once Delivery (Brave New Geek)",
+      "url": "https://bravenewgeek.com/you-cannot-have-exactly-once-delivery/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pattern: Transactional outbox",
+      "url": "https://microservices.io/patterns/data/transactional-outbox.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

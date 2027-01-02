@@ -11,7 +11,11 @@
     "super mario, bowser's castle with lava and turning fire bars",
     "i stepped on the floor and it burned me, nobody was there",
     "dangerous floor, saws, falling stones",
-    "the floor is lava, but it really hurts and the ceiling bites too"
+    "the floor is lava, but it really hurts and the ceiling bites too",
+    "hazard",
+    "environmental hazard",
+    "spikes",
+    "trap"
   ],
   "examples": [
     {
@@ -29,25 +33,25 @@
   ],
   "sources": [
     {
-      "title": "dev.epicgames.com",
+      "title": "TMNT Enemy Encounters and Obstacles in Unreal Editor for Fortnite | Fortnite Documentation | Epic Developer Community",
       "url": "https://dev.epicgames.com/documentation/en-us/uefn/tmnt-enemy-encounters-and-obstacles-in-unreal-editor-for-fortnite",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "ssbwiki.com",
+      "title": "Stage hazard - SmashWiki, the Super Smash Bros. wiki",
       "url": "https://www.ssbwiki.com/Hazard",
       "kind": "community",
       "checked": "2027-01-01"
     },
     {
-      "title": "wiki.teamfortress.com",
+      "title": "Mechanics - Official TF2 Wiki | Official Team Fortress Wiki",
       "url": "https://wiki.teamfortress.com/wiki/Mechanics",
       "kind": "community",
       "checked": "2027-01-01"
     },
     {
-      "title": "itch.io",
+      "title": "Post by Alessandro \"Ordnas\" Capriolo in Citizen Pain",
       "url": "https://itch.io/post/8843439",
       "kind": "community",
       "checked": "2027-01-01"

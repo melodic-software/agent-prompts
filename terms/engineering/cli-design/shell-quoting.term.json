@@ -1,0 +1,37 @@
+{
+  "term": "Shell quoting",
+  "aka": ["quoting"],
+  "meaning": "Putting quote marks around text so the terminal passes it along exactly, spaces and symbols included.",
+  "definition": "Use of quotes or character escaping to stop the shell splitting or expanding text.",
+  "phrases": [
+    "file name with spaces breaks my command",
+    "single versus double quotes in terminal",
+    "variable splits into several words in my script",
+    "stop the shell expanding my asterisk",
+    "pass a sentence as one value to a program",
+    "dollar sign inside a string gets replaced",
+    "script fails when a folder name has a space",
+    "wrap text so the terminal leaves it alone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "git-config documentation",
+      "url": "https://git-scm.com/docs/git-config",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "getopt(1)",
+      "url": "https://man7.org/linux/man-pages/man1/getopt.1.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Ninja build system",
+      "url": "https://ninja-build.org/manual.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

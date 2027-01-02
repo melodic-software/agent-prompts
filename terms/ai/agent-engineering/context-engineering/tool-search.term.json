@@ -22,21 +22,21 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "pydantic.dev",
+      "title": "Tool Search",
       "url": "https://pydantic.dev/docs/ai/capabilities/tool-search/index",
       "kind": "official",
       "checked": "2027-01-02"
     },
     {
-      "title": "docs.rs",
-      "url": "https://docs.rs/ai-agent/latest/src/ai_agent/tools/search.rs.html",
-      "kind": "official",
+      "title": "Tool search: Finding the right tool at the right time - Command Line",
+      "url": "https://commandline.microsoft.com/?p=315",
+      "kind": "trade",
       "checked": "2027-01-02"
     },
     {
-      "title": "commandline.microsoft.com",
-      "url": "https://commandline.microsoft.com/?p=315",
-      "kind": "trade",
+      "title": "search.rs - source",
+      "url": "https://docs.rs/ai-agent/latest/src/ai_agent/tools/search.rs.html",
+      "kind": "community",
       "checked": "2027-01-02"
     }
   ]

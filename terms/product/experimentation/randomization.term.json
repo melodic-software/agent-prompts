@@ -1,0 +1,43 @@
+{
+  "term": "Randomization",
+  "aka": ["random assignment", "bucketing"],
+  "meaning": "Letting chance, not people or their habits, decide who sees the old version and who sees the new one.",
+  "definition": "Assignment of randomization units to variants by chance, so that the groups are comparable.",
+  "phrases": [
+    "how to split visitors fairly between two versions",
+    "each user should always get the same version, picked by chance",
+    "coin flip deciding who gets the new feature",
+    "my groups differ before the test even starts",
+    "hash the user id to put them in group A or B",
+    "medical trials draw lots for who gets the pill, why",
+    "beginner: shuffling people into test groups",
+    "avoid picking testers myself and biasing results"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Controlled experiments on the web: survey and practical guide",
+      "url": "https://ai.stanford.edu/~ronnyk/2009controlledExperimentsOnTheWebSurvey.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quasi-experiment",
+      "url": "https://en.wikipedia.org/wiki/Quasi-experiment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Between-Subjects vs. Within-Subjects Study Design",
+      "url": "https://www.nngroup.com/articles/between-within-subjects/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Practical Guide to Controlled Experiments on the Web: Listen to Your Customers not to the HiPPO",
+      "url": "https://www.exp-platform.com/Documents/GuideControlledExperiments.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "term": "Active ragdoll",
+  "aka": ["Powered ragdoll"],
+  "meaning": "A floppy simulated body has motors in its joints that try to hold or reach a pose, so it staggers, braces and flails instead of falling limp.",
+  "definition": "Ragdoll whose joint motors drive toward a target pose while physics resolves impacts and gravity.",
+  "phrases": [
+    "floppy character that tries to stay on its feet by itself",
+    "bodies drop like empty sacks, I want them to brace and stumble",
+    "wobbly characters you steer in Human: Fall Flat",
+    "when pushed, my character should fight to stay up instead of going limp",
+    "gang beasts, drunk jelly men punching each other off trucks",
+    "he stumbles, waves his arms and just about catches himself",
+    "wobbly physics body keeps balance",
+    "puppet with little motors in its knees that tries hard not to fall over"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Crowd Solver",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/crowdsolver.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ragdoll physics",
+      "url": "https://en.wikipedia.org/wiki/Ragdoll_physics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

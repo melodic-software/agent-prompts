@@ -1,0 +1,31 @@
+{
+  "term": "Adversarial example",
+  "aka": ["adversarial input"],
+  "meaning": "A picture or text changed very slightly so a person sees no difference but the AI gets it badly wrong.",
+  "definition": "Input deliberately perturbed, often imperceptibly, to make a model produce a wrong output.",
+  "phrases": [
+    "tiny noise makes the AI call a panda a gibbon",
+    "stickers on a stop sign fool the car camera",
+    "image looks normal but the classifier fails",
+    "trick input crafted to confuse a model",
+    "can someone dodge face recognition with patterned glasses",
+    "invisible pixel changes that break detection",
+    "test how easily my model is fooled",
+    "optical illusions but for computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+      "url": "https://arxiv.org/pdf/1906.10742",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI guardrail",
+      "url": "https://en.wikipedia.org/wiki/AI_guardrail",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

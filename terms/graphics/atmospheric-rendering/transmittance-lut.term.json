@@ -1,0 +1,31 @@
+{
+  "term": "Transmittance LUT",
+  "aka": ["transmittance lookup table"],
+  "meaning": "A small stored image the sky renderer reads to know how much light gets through the air at each height and direction.",
+  "definition": "Precomputed lookup table of atmospheric transmittance for each altitude and view zenith angle.",
+  "phrases": [
+    "tiny strange colored texture my sky shader computes first, what is it",
+    "how to avoid recalculating how much light the air blocks every pixel",
+    "precomputed table for sunset reddening of sunlight",
+    "my sky rendering is slow, what can be baked ahead",
+    "stored values of light lost crossing the atmosphere by height and angle",
+    "paper on sky rendering builds a small texture before the sky, why",
+    "sun stays white at sunset, which precomputed texture is wrong",
+    "beginner: the gradient image used to fade sunlight through air"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Scalable and Production Ready Sky and Atmosphere Rendering Technique",
+      "url": "https://diglib7.eg.org/bitstream/handle/10.1111/cgf14050/v39i4pp013-022.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Atmosphere and Cloud Rendering in Real-time",
+      "url": "https://dcgi.fel.cvut.cz/wp-content/wpallimport-dist/theses/pdf/theses-2022-sakmamat-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Molecule (atomic design)",
+  "aka": [],
+  "meaning": "A small group of basic interface pieces working together as one thing, like a label, box and button for searching.",
+  "definition": "Atomic design level combining a few atoms into one small functional unit.",
+  "phrases": [
+    "label plus input plus button as one reusable unit",
+    "the level between single elements and big sections",
+    "small combo of interface parts that does one job",
+    "chemistry naming for a search box with button",
+    "what do you call a few basic components glued together",
+    "second level of the building block method",
+    "form field with its label and error message grouped",
+    "little cluster of elements I reuse"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Building Design System–Friendly Components",
+      "url": "https://www.telerik.com/blogs/building-design-system-friendly-components",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Atomic Design, chapter 2: Atomic Design Methodology",
+      "url": "https://atomicdesign.bradfrost.com/chapter-2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Boundary condition",
+  "aka": [],
+  "meaning": "The rule for what happens at the edges of a simulation, such as water stopping at a wall.",
+  "definition": "Constraint on a solution at the edge of its domain, needed to solve differential equations.",
+  "phrases": [
+    "What happens to simulated water at the edge of the box?",
+    "my smoke bounces off an invisible wall at the border",
+    "tell the solver the walls are solid and do not move",
+    "heat simulation needs to know the temperature at the sides",
+    "waves reflect from the edge of my pond, I want them gone",
+    "rules for the borders of a physics grid",
+    "fix one end of the beam and leave the other free",
+    "beginner: edge settings in simulation math"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Are Boundary Conditions? Numerics Background | SimScale",
+      "url": "https://www.simscale.com/docs/simwiki/numerics-background/what-are-boundary-conditions/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems, Chapter 38: Fast Fluid Dynamics Simulation on the GPU",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sponsored Feature: Fluid Simulation for Video Games (Part 2)",
+      "url": "https://www.gamedeveloper.com/game-platforms/sponsored-feature-fluid-simulation-for-video-games-part-2-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

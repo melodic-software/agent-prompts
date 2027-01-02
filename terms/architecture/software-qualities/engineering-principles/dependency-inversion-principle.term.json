@@ -11,7 +11,9 @@
     "uncle bob's copy program that reads from a keyboard and writes to a printer",
     "my main class creates the mysql connection itself and the tutor wants an interface there",
     "business logic, interface between, no concrete database",
-    "the lamp doesn't care about the power plant, both just stick to the plug shape, in code"
+    "the lamp doesn't care about the power plant, both just stick to the plug shape, in code",
+    "dependency inversion",
+    "DIP"
   ],
   "examples": [
     {

@@ -1,0 +1,37 @@
+{
+  "term": "Azimuth",
+  "aka": ["azimuth angle"],
+  "meaning": "The left-right angle around you that says where something is on the flat plane.",
+  "definition": "Horizontal angle of a source's direction relative to the listener's front.",
+  "phrases": [
+    "angle around the head where a sound sits",
+    "how far left or right a source is in degrees",
+    "rotate a sound around the listener horizontally",
+    "parameter next to elevation in a surround panner",
+    "place the voice at ninety degrees to the side",
+    "compass like direction of a noise from me",
+    "circle the fly around the player's ears",
+    "the horizontal knob on a 3D panner"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Web Audio API (W3C)",
+      "url": "https://www.w3.org/TR/webaudio/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Virtual Reality",
+      "url": "https://lavalle.pl/vr/vrbooka4.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Interaural time difference",
+      "url": "https://en.wikipedia.org/wiki/Interaural_time_difference",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

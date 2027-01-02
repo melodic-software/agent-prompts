@@ -1,0 +1,31 @@
+{
+  "term": "AsciiDoc",
+  "aka": [],
+  "meaning": "A plain text way of writing manuals with simple symbols that turn into web pages or books.",
+  "definition": "Lightweight markup language for technical documents, with built-in includes, cross-references and admonitions.",
+  "phrases": [
+    "like Markdown but more powerful for big manuals",
+    "doc files ending in adoc, what are they",
+    "headings written with equals signs instead of hashes",
+    "write a technical book in plain text files",
+    "need includes and warning boxes in my text docs",
+    "plain text format that converts to PDF and HTML",
+    "Antora project uses some writing syntax",
+    "markup for software manuals kept in git"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AsciiDoc",
+      "url": "https://en.wikipedia.org/wiki/AsciiDoc",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Docs as Code, Write the Docs",
+      "url": "https://www.writethedocs.org/guide/docs-as-code/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

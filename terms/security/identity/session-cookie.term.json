@@ -1,0 +1,31 @@
+{
+  "term": "Session cookie",
+  "aka": [],
+  "meaning": "A small item the browser keeps and sends back so the site knows you are still signed in.",
+  "definition": "Cookie holding the identifier of a user's authenticated session.",
+  "phrases": [
+    "what keeps me logged in on a website",
+    "stolen browser cookie lets someone into my account",
+    "the sessionid value in dev tools",
+    "login vanishes when I close the browser",
+    "store the sign-in id in the browser safely",
+    "cookie versus localStorage for auth",
+    "thing the server sets after I log in",
+    "small token the browser returns on every request"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Refresh Token Rotation, Auth0 Docs",
+      "url": "https://auth0.com/docs/secure/tokens/refresh-tokens/refresh-token-rotation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Authentication Level 2, W3C",
+      "url": "https://www.w3.org/TR/webauthn-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

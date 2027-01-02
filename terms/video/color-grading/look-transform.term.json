@@ -1,0 +1,31 @@
+{
+  "term": "Look transform",
+  "aka": ["LMT"],
+  "meaning": "A saved recipe giving pictures a chosen color style inside the film industry's shared color system, before adapting for screens.",
+  "definition": "ACES color transform applying a creative look before the output transform.",
+  "phrases": [
+    "apply the same film style across all shots in ACES",
+    "saved color style that sits before the screen conversion",
+    "what was called look modification in the cinema color standard",
+    "reusable grade that works for every display type",
+    "vendors need to preview our movie's color style",
+    "bake a show's look into the color pipeline",
+    "creative color preset separate from the monitor conversion",
+    "how to share a film emulation across an ACES project"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Academy Color Encoding System",
+      "url": "https://en.wikipedia.org/wiki/Academy_Color_Encoding_System",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chapter 1.5: Academy Color Encoding System (ACES) - Chris Brejon",
+      "url": "https://chrisbrejon.com/cg-cinematography/chapter-1-5-academy-color-encoding-system-aces/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

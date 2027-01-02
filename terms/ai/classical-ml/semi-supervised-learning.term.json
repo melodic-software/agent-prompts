@@ -16,25 +16,19 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Glossary · Hugging Face",
+      "title": "Glossary - Hugging Face Transformers",
       "url": "https://huggingface.co/docs/transformers/glossary",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "arxiv.org",
+      "title": "SimVQA: Exploring Simulated Environments for Visual Question Answering",
       "url": "https://arxiv.org/pdf/2203.17219.pdf",
       "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "par.nsf.gov",
+      "title": "SimVQA: Exploring Simulated Environments for Visual Question Answering",
       "url": "https://par.nsf.gov/servlets/purl/10396871",
       "kind": "academic",
       "checked": "2027-01-01"
@@ -44,6 +38,12 @@
       "url": "https://www.isko.org/cyclo/keyword.htm",
       "kind": "academic",
       "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
     }
   ]
 }

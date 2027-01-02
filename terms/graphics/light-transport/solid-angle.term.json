@@ -1,0 +1,49 @@
+{
+  "term": "Solid angle",
+  "aka": [],
+  "meaning": "How big a patch of the view something takes up, as seen from one spot, like a 3D angle.",
+  "definition": "Three-dimensional angle measuring how much of the view from a point an object covers, in steradians.",
+  "phrases": [
+    "how much of the sky an object covers from where I stand",
+    "three dimensional version of an angle",
+    "what is a steradian measuring",
+    "size of a lamp as seen from a surface",
+    "cone of directions toward a light",
+    "closer light looks bigger, how to measure that",
+    "unit in lighting formulas over a hemisphere",
+    "portion of the sphere around a point"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering: Spherical Geometry",
+      "url": "https://www.pbr-book.org/4ed/Geometry_and_Transformations/Spherical_Geometry",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SOLID ANGLE Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/solid-angle",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "SOLID ANGLE | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/solid-angle",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Light field",
+      "url": "https://en.wikipedia.org/wiki/Light_field",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Time series",
+  "aka": [],
+  "meaning": "Numbers recorded over time, like daily sales or a temperature every minute, where the order matters.",
+  "definition": "Sequence of data points ordered by time, usually sampled at regular intervals.",
+  "phrases": [
+    "I have sales per day and want to forecast",
+    "data with timestamps in order",
+    "how to model readings that arrive every second",
+    "chart of a value moving over months",
+    "predict next week's traffic from history",
+    "measurements over time with seasons and trends",
+    "why can't I shuffle my dated data?",
+    "stock price history, what kind of data is that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Acoustic Intensity Causes Perceived Changes in Arousal Levels in Music: An Experimental Investigation - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3080387",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TIME SERIES | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/time-series",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "TIME SERIES Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/time-series",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Demand forecasting",
+      "url": "https://en.wikipedia.org/wiki/Demand_forecasting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Google SRE: Time Series Database for Monitoring and Alerting",
+      "url": "https://sre.google/sre-book/practical-alerting/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

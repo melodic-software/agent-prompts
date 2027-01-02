@@ -1,0 +1,31 @@
+{
+  "term": "Mana bar",
+  "aka": ["MP bar", "magic bar"],
+  "meaning": "The gauge, often blue, that drains when a character casts spells or uses powers and fills back up over time.",
+  "definition": "HUD gauge showing the magic resource a character has left for abilities.",
+  "phrases": [
+    "blue line under the health that goes down casting spells",
+    "show how much magic the wizard has left",
+    "why can't I use my power, the blue thing is empty",
+    "gauge that refills so abilities cannot be spammed",
+    "the second meter next to hit points in fantasy games",
+    "add a spell energy display to my game",
+    "blue health bar that is not health",
+    "players need to see if they can afford a skill"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Magic (game terminology)",
+      "url": "https://en.wikipedia.org/wiki/Magic_(game_terminology)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Controlling the stream of mana in RPGs in order to empower the player to use the game's mechanics",
+      "url": "https://gamedeveloper.com/design/controlling-the-stream-of-mana-in-rpgs-in-order-to-empower-the-player-to-use-the-game-s-mechanics",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

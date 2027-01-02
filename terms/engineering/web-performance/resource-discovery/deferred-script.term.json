@@ -11,7 +11,8 @@
     "old jquery tutorials put scripts at the very bottom, what's the modern way",
     "i moved the script to the top, added one word, and it still finds everything",
     "run scripts after page parsed",
-    "costumes on now, but on stage only once the set is built, in order"
+    "costumes on now, but on stage only once the set is built, in order",
+    "defer"
   ],
   "examples": [],
   "sources": [

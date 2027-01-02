@@ -35,6 +35,12 @@
   ],
   "sources": [
     {
+      "title": "Dungeon Crawl Stone Soup manual",
+      "url": "https://raw.githubusercontent.com/crawl/crawl/master/crawl-ref/docs/crawl_manual.rst",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Health (game terminology)",
       "url": "https://en.wikipedia.org/wiki/Health_(game_terminology)",
       "kind": "reference",
@@ -44,12 +50,6 @@
       "title": "Enemy Attacks and Telegraphing",
       "url": "https://www.gamedeveloper.com/design/enemy-attacks-and-telegraphing",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Dungeon Crawl Stone Soup manual",
-      "url": "https://raw.githubusercontent.com/crawl/crawl/master/crawl-ref/docs/crawl_manual.rst",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ],

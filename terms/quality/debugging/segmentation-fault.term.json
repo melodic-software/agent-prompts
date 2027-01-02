@@ -1,0 +1,49 @@
+{
+  "term": "Segmentation fault",
+  "aka": ["segfault", "SIGSEGV", "access violation"],
+  "meaning": "A program is killed on the spot because it touched a part of memory that is off limits.",
+  "definition": "Fault raised when a process accesses memory without permission, usually ending in a software crash.",
+  "phrases": [
+    "My C program dies with core dumped, what happened?",
+    "Game closes with a memory read error at some address",
+    "Crash from following a bad pointer",
+    "Signal 11 in my server logs",
+    "Windows says the instruction could not read memory",
+    "Writing past the array end kills the program, what is that?",
+    "the segmentation thing error on Linux",
+    "Native plugin takes down the whole app without any message"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Page Tables - The Linux Kernel documentation",
+      "url": "https://docs.kernel.org/mm/page_tables.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Anonymous RPC",
+      "url": "https://static.usenix.org/publications/library/proceedings/cinci93/full_papers/yarvin.txt",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Memory-Efficient Object-Oriented Programming on GPUs",
+      "url": "https://arxiv.org/pdf/1908.05845",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Double free",
+      "url": "https://en.wikipedia.org/wiki/Double_free",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Virtual Memory? | IBM",
+      "url": "https://www.ibm.com/think/topics/virtual-memory",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

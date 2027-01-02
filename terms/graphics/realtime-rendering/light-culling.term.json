@@ -1,0 +1,31 @@
+{
+  "term": "Light culling",
+  "aka": [],
+  "meaning": "The game skips lamps that cannot reach a spot, so each part of the picture only does the math for nearby lights.",
+  "definition": "Rendering step that limits shading at each pixel or region to lights that can affect it.",
+  "phrases": [
+    "my scene gets slow when I add hundreds of small lamps",
+    "only calculate the lights that actually reach each part of screen",
+    "how do games show a city full of lights and stay fast",
+    "every pixel checks every light and performance dies",
+    "ignore far away lamps when coloring a surface",
+    "some lights pop off in squares when too many overlap",
+    "trim the list of lamps per screen area",
+    "do graphics cards compute light that does not reach the object"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Forward vs Deferred vs Forward+ Rendering",
+      "url": "https://www.3dgep.com/forward-plus/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Primer On Efficient Rendering Algorithms & Clustered Shading",
+      "url": "https://www.aortiz.me/2018/12/21/CG.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

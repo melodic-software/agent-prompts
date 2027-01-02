@@ -1,0 +1,49 @@
+{
+  "term": "REST",
+  "aka": ["representational state transfer"],
+  "meaning": "The usual style of web service where each thing has its own address and you read or change it with standard web requests.",
+  "definition": "Architectural style for web APIs built on addressable resources, a uniform interface and stateless requests.",
+  "phrases": [
+    "normal web API with URLs for each thing",
+    "design endpoints like /users/5 and /orders",
+    "Roy Fielding style for web services",
+    "server keeps no session between API calls",
+    "alternative to SOAP and GraphQL",
+    "what does restful mean",
+    "let other apps read and change our data over the web",
+    "standard way to structure an http api"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft: Web API design best practices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "REST API Best Practices for Design",
+      "url": "https://techdocs.akamai.com/tutorials/docs/development",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "REST (Representational State Transfer) Definition",
+      "url": "https://techterms.com/definition/rest",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "REST",
+      "url": "https://en.wikipedia.org/wiki/REST",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What Is an API Endpoint? | IBM",
+      "url": "https://www.ibm.com/think/topics/api-endpoint",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

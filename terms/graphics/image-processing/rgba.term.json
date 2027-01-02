@@ -16,19 +16,13 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer graphics",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "WebGPU",
       "url": "https://www.w3.org/TR/webgpu/",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "KTX File Format Specification",
+      "title": "KTX File Format Specification 2.0",
       "url": "https://registry.khronos.org/KTX/specs/2.0/ktxspec.v2.html",
       "kind": "official",
       "checked": "2027-01-01"
@@ -43,6 +37,12 @@
       "title": "Shuffling Channels",
       "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/channels/swapping_channels.html",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

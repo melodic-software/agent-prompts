@@ -1,0 +1,31 @@
+{
+  "term": "Outer development loop",
+  "aka": ["Outer loop"],
+  "meaning": "Everything that happens to code after you send it off: waiting for checks and reviews, merging, releasing it and seeing how it behaves.",
+  "definition": "Shared delivery cycle after a change leaves the developer's machine: review, integration, testing, deployment and observation.",
+  "phrases": [
+    "after I push my code everything takes forever",
+    "the stuff between sending my change and it going live",
+    "waiting on reviews and automated checks before release",
+    "what do you call the team side of the coding cycle",
+    "my change is done but not shipped for days",
+    "slow part of programming that happens on the shared servers",
+    "write, save, run is quick but the merge part drags",
+    "a diagram had a small coding circle and a big one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Why Unit Tests - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/automated-testing/unit-testing/why-unit-tests/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Simplify Local Development and Testing with Docker and Testcontainers",
+      "url": "https://www.docker.com/resources/testcontainers-on-demand-training/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Open host service",
+  "aka": ["OHS"],
+  "meaning": "One team's system is used by many others, so it offers all of them the same well-defined way in, instead of building a special connection for each.",
+  "definition": "Context mapping pattern in which an upstream system offers all consumers one shared integration protocol.",
+  "phrases": [
+    "every new team wants its own custom integration with our system",
+    "offer one public interface that all consuming teams can use",
+    "how a payment company lets thousands of shops connect the same way",
+    "twelve teams ask us for data, and each wants it done differently",
+    "google maps offers every website the same documented door in",
+    "we put up one set of calls, and whoever wants can use them without asking us",
+    "one api for many consumers",
+    "one counter for all customers instead of a private window for each"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Use domain analysis to model microservices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain-driven design",
+      "url": "https://en.wikipedia.org/wiki/Domain-driven_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Context Mapping (DDD Crew)",
+      "url": "https://github.com/ddd-crew/context-mapping",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Freeze transformations",
+  "aka": ["freeze transforms", "apply transforms", "reset XForm"],
+  "meaning": "Making a model's current position, rotation and size its new starting point, so the numbers read zero and one while the model stays where it is.",
+  "definition": "Cleanup operation baking an object's translation, rotation and scale into its vertices and resetting the transforms.",
+  "phrases": [
+    "reset position, rotation and size numbers without moving my object",
+    "model arrives tilted or the wrong size in the game engine",
+    "rounded corners come out uneven after I stretched a box",
+    "my scale says 3.7 and everything i do afterwards goes wonky",
+    "ctrl a in blender and then the scale shows 1 again",
+    "the numbers jump back to 0 0 0 and 1 1 1 but nothing moves on screen",
+    "zero the numbers, keep the place",
+    "like pressing tare on the kitchen scale with the bowl still on it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apply - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/scene_layout/object/editing/apply.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Retargeting 3D Skeletons — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/retargeting_3d_skeletons.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Texture Baking",
+      "url": "https://wiki.polycount.com/wiki/Texture_Baking",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

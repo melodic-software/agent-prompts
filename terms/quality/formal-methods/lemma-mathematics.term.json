@@ -1,0 +1,37 @@
+{
+  "term": "Lemma (mathematics)",
+  "aka": ["lemma"],
+  "meaning": "A small result that you prove first because you need it to prove the bigger thing.",
+  "definition": "Proven proposition used mainly as a stepping stone to a larger theorem.",
+  "phrases": [
+    "Split my big proof into smaller helper results",
+    "What do you call a helper theorem?",
+    "The proof assistant needs an intermediate fact first",
+    "Prove a small claim once and reuse it",
+    "In Lean, what is the auxiliary statement before the main one?",
+    "Mini proof used inside a larger proof",
+    "lemon thing in math before the theorem",
+    "My verifier is stuck; give it a stepping stone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fully Dynamic Approximation of LIS in Polylogarithmic Time",
+      "url": "https://arxiv.org/pdf/2011.09761",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Safely Interruptible Agents",
+      "url": "https://intelligence.org/files/Interruptibility.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "0 FPS: Meshing in a Minecraft game",
+      "url": "https://0fps.net/2012/06/30/meshing-in-a-minecraft-game/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

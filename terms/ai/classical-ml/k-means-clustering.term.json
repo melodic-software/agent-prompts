@@ -16,27 +16,9 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "inria.hal.science",
-      "url": "https://inria.hal.science/inria-00514462v2/document",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "2.3. Clustering — scikit-learn 1.10.0 documentation",
+      "title": "Clustering performance evaluation, scikit-learn",
       "url": "https://scikit-learn.org/stable/modules/clustering.html",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "cg.tuwien.ac.at",
-      "url": "https://www.cg.tuwien.ac.at/research/publications/2016/JAHRMANN-2016-IGR/JAHRMANN-2016-IGR-thesis.pdf",
-      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
@@ -46,10 +28,22 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Clustering-Based Segmentation | Cloudinary",
-      "url": "https://cloudinary.com/glossary/clustering-based-segmentation",
-      "kind": "trade",
+      "title": "Product Quantization for Nearest Neighbor Search",
+      "url": "https://inria.hal.science/inria-00514462v2/document",
+      "kind": "academic",
       "checked": "2027-01-01"
+    },
+    {
+      "title": "Interaktives Gras Rendering in Echtzeit unter Verwendung moderner OpenGL Methoden",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2016/JAHRMANN-2016-IGR/JAHRMANN-2016-IGR-thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
     }
   ]
 }

@@ -16,19 +16,7 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "cs.au.dk",
-      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Rules - Bazel Documentation",
+      "title": "Bazel: Rules",
       "url": "https://bazel.build/extending/rules",
       "kind": "official",
       "checked": "2027-01-01"
@@ -43,6 +31,18 @@
       "title": "C# API differences to GDScript — Godot Engine (stable) documentation in English",
       "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_differences.html",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

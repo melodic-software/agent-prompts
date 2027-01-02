@@ -1,0 +1,31 @@
+{
+  "term": "Pipeline template",
+  "aka": [],
+  "meaning": "One shared set of automated build and release steps that many projects plug into instead of writing their own.",
+  "definition": "Parameterized pipeline definition that many projects reference or copy to share build and delivery steps.",
+  "phrases": [
+    "every repository has the same copied build file",
+    "write the release steps once and use them everywhere",
+    "share one automation script among many projects",
+    "change the build process in one place for all teams",
+    "call a common workflow from my repo with parameters",
+    "standard build recipe new services plug into",
+    "our copies of the automation drifted apart",
+    "reuse the same deploy stages with different settings"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Continuous Integration and Continuous Delivery - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/CI-CD/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "25 Great CI/CD Tools And How To Choose | Octopus",
+      "url": "https://octopus.com/devops/ci-cd/ci-cd-tools/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

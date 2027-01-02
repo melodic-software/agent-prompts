@@ -1,0 +1,49 @@
+{
+  "term": "Torque",
+  "aka": [],
+  "meaning": "A twisting push that makes something start spinning or changes how fast it spins.",
+  "definition": "Turning effect of a force about an axis, which changes angular velocity.",
+  "phrases": [
+    "Make an object start spinning in physics",
+    "Twisting force, not a straight push",
+    "Why does hitting the edge of a box make it turn?",
+    "Engine power that twists the wheels",
+    "Function to rotate a rigid body with force",
+    "How hard a motor can turn a hinge",
+    "Longer wrench turns the bolt more easily",
+    "Ship should turn gradually with thrust, not snap"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using simulation effects in After Effects | After Effects",
+      "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/simulation-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rigid Body Dynamics (NVIDIA PhysX documentation)",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.1.0/docs/RigidBodyDynamics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "M : Sound and Vibration Terms and Definitions",
+      "url": "https://www.acoustic-glossary.co.uk/definitions-m.htm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ship stability",
+      "url": "https://en.wikipedia.org/wiki/Ship_stability",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physics in 3D | Gaffer On Games",
+      "url": "https://gafferongames.com/post/physics_in_3d/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

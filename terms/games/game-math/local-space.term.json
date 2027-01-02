@@ -16,25 +16,13 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer graphics",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Glossary - Blender 5.3 Manual",
+      "title": "Glossary - Blender Manual",
       "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "LearnOpenGL - Coordinate Systems",
-      "url": "https://learnopengl.com/Getting-started/Coordinate-Systems",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "DirectX Raytracing (DXR) Functional Spec | DirectX-Specs",
+      "title": "DirectX Raytracing (DXR) Functional Spec",
       "url": "https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html",
       "kind": "official",
       "checked": "2027-01-01"
@@ -43,6 +31,18 @@
       "title": "Multiple Coordinate Spaces - 3D Math Primer for Graphics and Game Development",
       "url": "https://gamemath.com/book/multiplespaces.html",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Coordinate Systems",
+      "url": "https://learnopengl.com/Getting-started/Coordinate-Systems",
+      "kind": "trade",
       "checked": "2027-01-01"
     },
     {

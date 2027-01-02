@@ -1,0 +1,49 @@
+{
+  "term": "BNF",
+  "aka": ["Backus-Naur form", "Backus normal form"],
+  "meaning": "A compact way of writing down the rules of a language, saying what each part may be made of.",
+  "definition": "Notation for context-free grammars using rules that define each symbol by alternatives.",
+  "phrases": [
+    "Language docs show rules with ::= signs, what is that?",
+    "How do I write down the syntax of my own little language?",
+    "formal notation for what counts as a valid sentence in code",
+    "angle brackets and vertical bars describing syntax",
+    "Agent needs an exact syntax description for my config format",
+    "the rule format in the back of programming manuals",
+    "Backus thing for grammar rules",
+    "define allowed structure of commands precisely"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Koka language documentation",
+      "url": "https://koka-lang.github.io/koka/doc/book.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Behind the scenes of modern web browsers",
+      "url": "https://web.dev/articles/howbrowserswork.md.txt",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Specifying Systems: The TLA+ Language and Tools for Hardware and Software Engineers",
+      "url": "https://lamport.azurewebsites.net/tla/book-21-07-04.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Compile",
+      "url": "https://en.wikipedia.org/wiki/Compile",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

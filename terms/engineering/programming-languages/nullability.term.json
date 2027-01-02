@@ -1,0 +1,31 @@
+{
+  "term": "Nullability",
+  "aka": [],
+  "meaning": "Whether something is allowed to be empty or missing, and whether the code has to check for that.",
+  "definition": "Property of a type or field stating whether it may hold null instead of a value.",
+  "phrases": [
+    "app crashes because a value was empty",
+    "question mark after a type in Kotlin or TypeScript",
+    "can this field from the server be missing",
+    "mark that a value might be nothing",
+    "undefined is not a function all the time",
+    "say in the API which things are always there",
+    "do I need to check for nothing before using it",
+    "null errors everywhere, how to declare what can be empty"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "doc_values, Elasticsearch documentation",
+      "url": "https://www.elastic.co/guide/en/elasticsearch/reference/current/doc-values.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain-Specific Nulls · Vladimir Khorikov",
+      "url": "https://khorikov.org/posts/2021-08-09-domain-specific-nulls/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

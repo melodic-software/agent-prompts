@@ -1,0 +1,31 @@
+{
+  "term": "Storage partitioning",
+  "aka": ["Third-party storage partitioning", "State partitioning"],
+  "meaning": "An embedded service such as a video or ad gets separate saved data on every website it appears on, so it cannot recognize me from one site to the next.",
+  "definition": "Privacy measure keying third-party storage by top-level site as well as origin.",
+  "phrases": [
+    "my embedded chat forgets the visitor on every other website",
+    "stop embedded ads from recognizing me across different websites",
+    "login inside an embedded frame is not remembered from another site",
+    "hidden iframe that shared data between our two domains stopped working with chrome 115",
+    "firefox gives every website its own cookie jar, what is that idea called",
+    "i chose dark mode in an embedded player, on the next site it is bright again",
+    "iframe localstorage differs per embedding site",
+    "salesman must leave his notebook at each house he visits, for ad trackers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "State Partitioning",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Privacy/Guides/State_Partitioning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cross-site leaks",
+      "url": "https://en.wikipedia.org/wiki/Cross-site_leaks",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

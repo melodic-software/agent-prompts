@@ -1,0 +1,43 @@
+{
+  "term": "Type annotation",
+  "aka": ["Type hint"],
+  "meaning": "A note in the code saying what kind of value something should be, such as text or a whole number.",
+  "definition": "Explicit declaration in source code of the type of a variable, parameter or return value.",
+  "phrases": [
+    "the colon and str after a variable in Python",
+    "label what kind of input my function expects",
+    "editor cannot autocomplete because it does not know the kind",
+    "adding : number after names in TypeScript",
+    "write down that this should be a list of names",
+    "does Python enforce those int notes I added",
+    "document argument kinds right in the code",
+    "arrow after function brackets saying what comes back"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Python documentation",
+      "url": "https://docs.python.org/3/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Errors, Pyre",
+      "url": "https://pyre-check.org/docs/errors/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Rust Programming Language: Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-01-closures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static typing in GDScript — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/static_typing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

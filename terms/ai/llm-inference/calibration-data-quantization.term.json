@@ -1,0 +1,31 @@
+{
+  "term": "Calibration data (quantization)",
+  "aka": ["Calibration set", "Calibration dataset"],
+  "meaning": "A small pile of typical examples used to tune a shrunken model so it loses less quality.",
+  "definition": "Representative inputs run through a model to estimate activation ranges during quantization.",
+  "phrases": [
+    "what example text do I need to compress a model",
+    "why does quantizing ask me for a dataset",
+    "sample prompts used when shrinking the network",
+    "my compressed model got bad at my language",
+    "few hundred examples to set number ranges",
+    "what to feed the compression tool",
+    "representative inputs for making an int8 model",
+    "the dataset argument in the quantizer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hugging Face: Quantization concepts",
+      "url": "https://huggingface.co/docs/transformers/quantization/concept_guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "“Give Me BF16 or Give Me Death”?",
+      "url": "https://arxiv.org/html/2411.02355v3",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

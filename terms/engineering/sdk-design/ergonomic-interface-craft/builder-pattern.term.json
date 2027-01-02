@@ -1,0 +1,46 @@
+{
+  "term": "Builder pattern",
+  "aka": ["Builder"],
+  "meaning": "You put together a complicated object step by step, setting only the options you want by name, and get the finished thing at the end.",
+  "definition": "Creational design pattern that constructs a complex object step by step, separating construction from representation.",
+  "phrases": [
+    "create an object with many optional settings without a giant list of inputs",
+    "chain of set this, set that, then finish and get the object",
+    "assembling a web request piece by piece before sending it",
+    "my constructor has twelve optional arguments and half of them are null",
+    "okhttp requests in java: url, header, post, and build at the very end",
+    "lots of dots with .withThis .withThat and at the end .build()",
+    "fluent object creation step by step",
+    "ordering a burger: add cheese, no onions, extra sauce, done",
+    "builder pattern",
+    "builder",
+    "fluent interface"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Checker Framework Manual",
+      "url": "https://checkerframework.org/manual/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Builder pattern",
+      "url": "https://en.wikipedia.org/wiki/Builder_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unit Testing, Software Engineering at Google",
+      "url": "https://abseil.io/resources/swe-book/html/ch12.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Behavior Tree Starter Kit - Game AI Pro",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter06_The_Behavior_Tree_Starter_Kit.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -16,19 +16,7 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Google SRE - Managing Data Processing Pipelines: Challenges",
-      "url": "https://sre.google/sre-book/data-processing-pipelines/",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "arxiv.org",
+      "title": "Applying the Delta Method in Metric Analytics",
       "url": "https://arxiv.org/pdf/1803.06336",
       "kind": "academic",
       "checked": "2027-01-01"
@@ -37,6 +25,18 @@
       "title": "Science (IEKO)",
       "url": "https://www.isko.org/cyclo/science.htm",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Google SRE - Managing Data Processing Pipelines: Challenges",
+      "url": "https://sre.google/sre-book/data-processing-pipelines/",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

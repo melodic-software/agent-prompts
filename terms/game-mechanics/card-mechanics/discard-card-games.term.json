@@ -16,15 +16,15 @@
   "examples": [],
   "sources": [
     {
-      "title": "Nap - card game rules",
-      "url": "https://www.pagat.com/trumps/nap.html",
-      "kind": "trade",
+      "title": "Magic: The Gathering Comprehensive Rules",
+      "url": "https://media.wizards.com/2024/downloads/MagicCompRules%2020240206.txt",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "media.wizards.com",
-      "url": "https://media.wizards.com/2024/downloads/MagicCompRules%2020240206.txt",
-      "kind": "official",
+      "title": "Nap - card game rules",
+      "url": "https://www.pagat.com/trumps/nap.html",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

@@ -16,15 +16,15 @@
   "examples": [],
   "sources": [
     {
-      "title": "LilyPond Music Glossary",
-      "url": "https://lilypond.org/doc/v2.24/Documentation/music-glossary-big-page.html",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Accidentals",
       "url": "https://musictheory.pugetsound.edu/mt21c/Accidentals.html",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LilyPond Music Glossary",
+      "url": "https://lilypond.org/doc/v2.24/Documentation/music-glossary-big-page.html",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

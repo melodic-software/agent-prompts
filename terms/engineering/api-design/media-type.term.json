@@ -1,0 +1,49 @@
+{
+  "term": "Media type",
+  "aka": ["MIME type"],
+  "meaning": "The short label like image slash png that tells a program what kind of data it is receiving.",
+  "definition": "Standard type and subtype identifier that states the format of a file or message.",
+  "phrases": [
+    "label that says a file is JSON or an image",
+    "browser downloads my file instead of showing it",
+    "what goes after Content-Type",
+    "application/json, what is that kind of string called",
+    "server sends the wrong kind label and styles break",
+    "how does a program know what format arrived",
+    "list of official format names for uploads",
+    "the slash thing like image/png"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 8484: DNS Queries over HTTPS (DoH)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8484.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Timed Text Markup Language 2 - W3C",
+      "url": "https://www.w3.org/TR/ttml2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "C2PA Technical Specification",
+      "url": "https://spec.c2pa.org/specifications/specifications/2.1/specs/C2PA_Specification.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "File format",
+      "url": "https://en.wikipedia.org/wiki/File_format",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Logging Cheat Sheet (OWASP)",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

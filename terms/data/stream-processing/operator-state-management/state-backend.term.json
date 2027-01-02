@@ -11,7 +11,9 @@
     "hashmap or rocksdb in the flink config, what is this choice about",
     "i changed one line in the settings and the job's memory moved from ram to disk",
     "choose storage for streaming job memory",
-    "should the cook keep the orders in his head or on paper slips, who sets that"
+    "should the cook keep the orders in his head or on paper slips, who sets that",
+    "state store",
+    "state backend"
   ],
   "examples": [
     {
@@ -35,7 +37,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "arxiv.org",
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
       "url": "https://arxiv.org/pdf/2512.17429",
       "kind": "academic",
       "checked": "2027-01-01"

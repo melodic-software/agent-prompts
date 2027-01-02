@@ -1,0 +1,31 @@
+{
+  "term": "Software catalog",
+  "aka": ["Service catalog"],
+  "meaning": "One searchable company directory of all its programs, showing for each who is responsible, what it depends on, and where its code and documentation are.",
+  "definition": "Central inventory of software components with their owners, lifecycle, dependencies and links.",
+  "phrases": [
+    "where can I look up which programs our company has",
+    "find out who runs the payment system and what depends on it",
+    "new at work and nobody can tell me which systems exist",
+    "we found an app nobody knew existed, we want one list of everything",
+    "like searching the app store, but for our own firm's systems with a contact person",
+    "i search billing and see the people, the repo link and what else would break",
+    "inventory of all in-house apps",
+    "i'm a librarian, where is the card index for all the programs of the house"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Backstage Software Catalog",
+      "url": "https://backstage.io/docs/features/software-catalog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Developer Platforms: Core Components And 7 Solutions To Know In 2026 | Octopus",
+      "url": "https://octopus.com/devops/developer-experience/developer-platforms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

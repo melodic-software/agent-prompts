@@ -1,0 +1,31 @@
+{
+  "term": "CSS-in-JS",
+  "aka": [],
+  "meaning": "Writing the look of a web page, such as colors and spacing, inside the program code next to each building block.",
+  "definition": "Styling approach in which component styles are written in JavaScript and applied or extracted by a library.",
+  "phrases": [
+    "put the styling inside my JavaScript component file",
+    "styles written with backticks in a React project",
+    "colors change based on props without a separate stylesheet",
+    "what is styled-components an example of",
+    "keep each button's looks and code together",
+    "I do not want global stylesheet classes clashing",
+    "writing design rules as objects in the script",
+    "javascript css mix thing, is it bad for speed"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS-in-JS",
+      "url": "https://en.wikipedia.org/wiki/CSS-in-JS",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Micro Frontends, Martin Fowler",
+      "url": "https://martinfowler.com/articles/micro-frontends.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

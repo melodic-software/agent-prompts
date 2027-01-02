@@ -16,21 +16,9 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of video game terms",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Rigid Body Collision — NVIDIA PhysX SDK 3.4.0 Documentation",
+      "title": "Rigid Body Collision, PhysX SDK guide",
       "url": "https://docs.nvidia.com/gameworks/content/gameworkslibrary/physx/guide/Manual/RigidBodyCollision.html",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Deep Dive: The soft body physics of JellyCar, explained",
-      "url": "https://gamedeveloper.com/programming/deep-dive-the-soft-body-physics-of-jelly-car-explained",
-      "kind": "trade",
       "checked": "2027-01-01"
     },
     {
@@ -43,6 +31,18 @@
       "title": "Terrain Object",
       "url": "https://www.sidefx.com/docs/houdini/nodes/dop/terrainobject.html",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Dive: The soft body physics of JellyCar, explained",
+      "url": "https://gamedeveloper.com/programming/deep-dive-the-soft-body-physics-of-jelly-car-explained",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

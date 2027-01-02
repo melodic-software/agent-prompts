@@ -16,25 +16,19 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "RFC 7567: IETF Recommendations Regarding Active Queue Management | RFC Editor",
+      "title": "RFC 7567: IETF Recommendations Regarding Active Queue Management",
       "url": "https://www.rfc-editor.org/rfc/rfc7567",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Routing — Cilium 1.20.6 documentation",
+      "title": "Routing: Cilium documentation",
       "url": "https://docs.cilium.io/en/stable/network/concepts/routing/",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Caching Guidance - Azure Architecture Center | Microsoft Learn",
+      "title": "Microsoft Learn: Caching guidance",
       "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/caching",
       "kind": "official",
       "checked": "2027-01-01"
@@ -43,6 +37,12 @@
       "title": "Using the Toonz Farm — OpenToonz 1.7.1 documentation",
       "url": "https://opentoonz.readthedocs.io/en/latest/using_the_toonz_farm.html",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

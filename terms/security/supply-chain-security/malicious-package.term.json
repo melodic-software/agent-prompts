@@ -1,0 +1,31 @@
+{
+  "term": "Malicious package",
+  "aka": [],
+  "meaning": "A downloadable library that was made or changed to do harm to whoever installs it.",
+  "definition": "Published software package intentionally carrying harmful code that runs when installed or used.",
+  "phrases": [
+    "Library I installed steals environment variables",
+    "npm module turns out to contain a password stealer",
+    "how to avoid installing booby-trapped libraries",
+    "someone uploaded a fake useful tool to the public index",
+    "install script sends our keys to a stranger",
+    "popular library update added hidden harmful code",
+    "AI suggested a library that turned out dangerous",
+    "block bad downloads before they reach developers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SoK: A Defense-Oriented Evaluation of Software Supply Chain Security",
+      "url": "https://www.arxiv.org/pdf/2405.14993",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "CICD-SEC-3: Dependency Chain Abuse - OWASP",
+      "url": "https://owasp.org/www-project-top-10-ci-cd-security-risks/CICD-SEC-03-Dependency-Chain-Abuse",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

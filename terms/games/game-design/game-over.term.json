@@ -1,0 +1,69 @@
+{
+  "term": "Game over",
+  "aka": [],
+  "meaning": "The message that tells you your last chance is gone and the whole attempt has ended, so you must start over or put in another coin.",
+  "definition": "End of a play attempt after final failure, often announced by a screen.",
+  "phrases": [
+    "lost my last life and now big words say it has ended",
+    "what do you call the screen after you lose for good",
+    "in the arcade it asks for another coin after I lose",
+    "what should the player see when the last try is used up",
+    "pac-man, the red words in the maze after the last ghost got me",
+    "sad music, black screen, two words, and i have to start from zero",
+    "end message after last life",
+    "the two english words on grandpa's arcade machine when your money is used up"
+  ],
+  "examples": [
+    {
+      "work": "Dark Souls",
+      "kind": "game",
+      "year": 2011,
+      "how": "Shows YOU DIED instead, then returns you to a bonfire."
+    },
+    {
+      "work": "Pac-Man",
+      "kind": "game",
+      "year": 1980,
+      "how": "The words appear in the maze after the last life."
+    },
+    {
+      "work": "Space Invaders",
+      "kind": "game",
+      "year": 1978,
+      "how": "The attempt ends once the invaders land."
+    }
+  ],
+  "sources": [
+    {
+      "title": "designer 07 traps and damage in unreal engine",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/designer-07-traps-and-damage-in-unreal-engine?lang=en-US",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ooh, What’s This Button Do? Physical Requirements of Video Gaming",
+      "url": "https://macsphere.mcmaster.ca/bitstream/11375/24028/2/soraine_sasha_m_2018october_msc.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game over",
+      "url": "https://en.wikipedia.org/wiki/Game_over",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Meaningful Choice in Games: Practical Guide & Case Studies",
+      "url": "https://www.gamedeveloper.com/design/meaningful-choice-in-games-practical-guide-case-studies",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SmashWiki: Stock",
+      "url": "https://www.ssbwiki.com/Stock",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Background layer",
+  "aka": ["playfield"],
+  "meaning": "The sheet of scenery an old console draws separately from the moving characters.",
+  "definition": "Tilemap or bitmap plane that video hardware draws separately from sprites.",
+  "phrases": [
+    "scenery plane separate from the characters on old consoles",
+    "how many scrolling sheets could the SNES show",
+    "the part of a retro screen that is not moving objects",
+    "make my fake 16-bit game use only a few scenery planes",
+    "Atari term for the walls and floor graphics",
+    "old hardware draws the level and heroes separately",
+    "behind everything picture that scrolls in retro games",
+    "limit on stacked scenery in console style art"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Television Interface Adaptor",
+      "url": "https://en.wikipedia.org/wiki/Television_Interface_Adaptor",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Capcom CPS-1 Graphic system study",
+      "url": "https://fabiensanglard.net/cps1_gfx/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Bidirectional path tracing",
+  "aka": ["BDPT"],
+  "meaning": "A realistic rendering method that traces light from the camera and from the lamps and joins the two.",
+  "definition": "Path tracing variant that builds subpaths from both camera and lights and connects them.",
+  "phrases": [
+    "rays start from both the lamp and the camera",
+    "render light patterns through glass with less noise",
+    "room lit only by a hidden lamp stays grainy",
+    "offline renderer option for difficult indoor lighting",
+    "join paths from the light with paths from the eye",
+    "better than normal ray bouncing for caustics",
+    "which renderer mode shoots rays from both ends",
+    "two way light simulation in Mitsuba"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Stochastic Progressive Photon Mapping, Physically Based Rendering",
+      "url": "https://pbr-book.org/3ed-2018/Light_Transport_III_Bidirectional_Methods/Stochastic_Progressive_Photon_Mapping",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Global Illumination Shadow Layers",
+      "url": "https://diglib.eg.org/bitstreams/a4aafd74-7b07-4dca-8e92-17bd409063f1/download",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Test Scene Design for Physically Based Rendering",
+      "url": "https://arxiv.org/pdf/2008.11657",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Rendering (computer graphics)",
+      "url": "https://en.wikipedia.org/wiki/Rendering_(computer_graphics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "term": "Experience points",
+  "aka": ["XP", "EXP"],
+  "meaning": "Beating monsters and finishing quests earns you a growing score, and when it is high enough, your character gets stronger.",
+  "definition": "Points awarded for combat, quests and other achievements that accumulate toward the next experience level.",
+  "phrases": [
+    "a small plus 50 appears each time I beat a monster",
+    "reward fights and quests with something that makes heroes grow",
+    "the bar at the bottom that fills up as I kill monsters",
+    "i want players to get something out of every little fight, not just loot",
+    "the small green balls in minecraft that fly into me and fill a bar",
+    "killed a rat, a plus 10 floated up and a bar moved a little",
+    "reward per kill fills level bar",
+    "gold stars for beating monsters, collect enough and you move up"
+  ],
+  "examples": [
+    {
+      "work": "The Witcher 3: Wild Hunt",
+      "kind": "game",
+      "year": 2015,
+      "how": "Quests pay most of the points for the next level"
+    },
+    {
+      "work": "Dungeons & Dragons",
+      "kind": "game",
+      "year": 1974,
+      "how": "Overcoming monsters earns points toward the next level"
+    },
+    {
+      "work": "Call of Duty 4: Modern Warfare",
+      "kind": "game",
+      "year": 2007,
+      "how": "Online matches pay points that unlock weapons and perks"
+    },
+    {
+      "work": "Pokémon Red and Blue",
+      "kind": "game",
+      "year": 1996,
+      "how": "Creatures that fought share points after each victory"
+    }
+  ],
+  "sources": [
+    {
+      "title": "System Reference Document 5.2.1",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designing Spectator Interfaces for Competitive Video Games",
+      "url": "https://publications.lib.chalmers.se/records/fulltext/224247/224247.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Analysis, Design and Development of a Serious Game to Enhance Motivation for Strength and Endurance Workouts",
+      "url": "https://repositum.tuwien.at/bitstream/20.500.12708/202228/1/Senn%20Nicholas%20-%202024%20-%20Analysis%20Design%20and%20Development%20of%20a%20Serious%20Game%20to...pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Experience point",
+      "url": "https://en.wikipedia.org/wiki/Experience_point",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Card RPG – Advanced",
+      "url": "https://www.pagat.com/docs/cardrpg.pdf",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gamemastering (d20PFSRD)",
+      "url": "https://www.d20pfsrd.com/gamemastering/",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

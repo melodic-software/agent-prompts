@@ -1,0 +1,55 @@
+{
+  "term": "Desync",
+  "aka": ["desynchronization", "out of sync"],
+  "meaning": "Two players are in the same online match, but their computers show different things: on one the unit is dead, on the other it lives on.",
+  "definition": "Fault in which peers' or client and server game states no longer match.",
+  "phrases": [
+    "my friend sees a different game than I do in the same match",
+    "strategy game stops because the players' versions no longer match",
+    "enemy was dead on my screen but still alive on his",
+    "we're on the phone, i'm winning on mine and he's winning on his, same game",
+    "age of empires 2 evening with friends ended with an error that our games differ",
+    "he says he's standing next to me but on my pc he runs against a wall",
+    "two screens different same match",
+    "we both read the same book aloud and suddenly my brother's story is another one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Quantum 3 | Testing - Unit Tests, Replays And Desyncs",
+      "url": "https://doc.photonengine.com/quantum/v3/manual/testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High-level multiplayer — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/networking/high_level_multiplayer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deterministic and Synchronous Computation Between Client and Server in Mobile Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/783d7d7c-8168-451b-a7e9-8de5a67db5a4/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lag (computing)",
+      "url": "https://en.wikipedia.org/wiki/Lag_(computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Peeking into VALORANT's Netcode, Riot Games Technology",
+      "url": "https://technology.riotgames.com/news/peeking-valorants-netcode",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Desynchronization (Factorio Wiki)",
+      "url": "https://wiki.factorio.com/Desynchronization",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

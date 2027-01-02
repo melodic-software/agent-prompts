@@ -1,0 +1,31 @@
+{
+  "term": "AI hearing",
+  "aka": ["enemy hearing", "sound perception", "hearing sense", "hearing perception"],
+  "meaning": "Guards or monsters in a game notice footsteps, a gunshot or a dropped bottle, even out of sight, and come to check where the noise came from.",
+  "definition": "Simulated sense by which an NPC detects noise events, with position, loudness and possible occlusion.",
+  "phrases": [
+    "monster found me because I ran instead of walking slowly",
+    "make guards come and check when the player knocks something over",
+    "blind creatures in The Last of Us react when I make a noise",
+    "i want soldiers to care when the player runs across a metal floor",
+    "knocking on a wall in metal gear solid lures the soldier over",
+    "i knocked over a can and the monster turned its head",
+    "enemies react to loud steps",
+    "do the bad guys have ears, one came when i jumped"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AI Perception in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/ai-perception-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Examining the Essential Building Blocks of Stealth Play",
+      "url": "https://gamedeveloper.com/design/examining-the-essential-building-blocks-of-stealth-play",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Value noise",
+  "aka": [],
+  "meaning": "Random numbers placed on a grid and smoothly blended between, giving a soft, somewhat blocky cloudy pattern.",
+  "definition": "Lattice noise that interpolates random values set at grid points, simpler and blockier than gradient noise.",
+  "phrases": [
+    "simplest smooth random pattern on a grid",
+    "blend random numbers between grid points",
+    "cheap cloudy texture that looks a bit blocky",
+    "easier alternative to the famous Perlin thing",
+    "random brightness per corner, then smoothed",
+    "first noise shaders tutorials usually build",
+    "blurry random squares pattern for a shader",
+    "how to get smooth randomness without gradients"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Procedural Generation",
+      "url": "https://cs.brown.edu/courses/csci1971/lectures/2021/procedural_generation.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Book of Shaders: Noise",
+      "url": "https://thebookofshaders.com/11/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fractals, noise and agents with applications to landscapes",
+      "url": "https://www.pcgbook.com/chapter04.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

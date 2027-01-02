@@ -1,0 +1,31 @@
+{
+  "term": "Security hardening",
+  "aka": ["system hardening", "hardening"],
+  "meaning": "Making a computer or program tougher to break into by turning off what is not needed and using strict settings.",
+  "definition": "Securing a system by removing unneeded features, tightening configuration and adding defenses.",
+  "phrases": [
+    "How do I lock down a fresh server?",
+    "turn off everything unnecessary so hackers have less to try",
+    "I want safer defaults before going to production",
+    "checklist to secure a new Linux machine",
+    "make my container tougher to break into",
+    "tighten settings on a router after install",
+    "audit says our systems use weak default configuration",
+    "ask an agent to beef up the security setup"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for hardening resources - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/harden-resources",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OWASP Abuse Case Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Abuse_Case_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

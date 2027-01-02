@@ -1,0 +1,31 @@
+{
+  "term": "Step over",
+  "aka": [],
+  "meaning": "When paused, run this whole line and stop at the following one without visiting the routines it calls.",
+  "definition": "Debugger stepping command that runs the current line, including its calls, then pauses.",
+  "phrases": [
+    "Move to the next line without going inside functions",
+    "Which button runs the call but keeps me here?",
+    "F10 in my editor does what?",
+    "I keep ending up inside library code while debugging",
+    "Execute this line and pause on the one below",
+    "The curved arrow over a dot in the debug toolbar",
+    "skip past the function but still run it",
+    "Advance one line at a time in my current file only"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Debugger panel — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/debugger_panel.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visual Studio",
+      "url": "https://en.wikipedia.org/wiki/Visual_Studio",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

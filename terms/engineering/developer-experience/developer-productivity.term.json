@@ -1,0 +1,43 @@
+{
+  "term": "Developer productivity",
+  "aka": ["engineering productivity"],
+  "meaning": "How well programmers get useful things done, and what helps or slows them.",
+  "definition": "How effectively developers turn effort into valuable, working software.",
+  "phrases": [
+    "how do we know if our programmers are getting more done?",
+    "engineers say they waste the day waiting on tools",
+    "measure the effect of AI coding assistants on the team",
+    "counting lines of code seems wrong, what instead?",
+    "team that exists to make coders faster",
+    "developer efficiency",
+    "management asks how much output engineering has",
+    "reduce friction in daily coding work"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Productivity Assessment of Neural Code Completion",
+      "url": "https://ar5iv.labs.arxiv.org/html/2205.06537",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Developer experience",
+      "url": "https://en.wikipedia.org/wiki/Developer_experience",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Developer Experience: Importance, Metrics, And 6 Ways To Improve | Octopus",
+      "url": "https://octopus.com/devops/developer-experience/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Measuring Engineering Productivity, Software Engineering at Google",
+      "url": "https://abseil.io/resources/swe-book/html/ch07.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

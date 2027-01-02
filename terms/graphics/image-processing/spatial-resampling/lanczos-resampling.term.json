@@ -11,7 +11,9 @@
     "irfanview resize list, the entry marked slowest",
     "after scaling there is a thin ghost line next to the black bar",
     "sharp resize filter slight ringing",
-    "resize setting that sounds like lancelot, makes small pictures crisp"
+    "resize setting that sounds like lancelot, makes small pictures crisp",
+    "Lanczos",
+    "Lanczos resampling"
   ],
   "examples": [
     {
@@ -22,12 +24,6 @@
     }
   ],
   "sources": [
-    {
-      "title": "oximedia-scaling 0.1.8",
-      "url": "https://docs.rs/crate/oximedia-scaling/latest/source/src/lanczos.rs",
-      "kind": "official",
-      "checked": "2027-01-02"
-    },
     {
       "title": "Intel® Integrated Performance Primitives (Intel® IPP) Developer Guide and Reference",
       "url": "https://www.intel.com/content/www/us/en/docs/ipp/developer-guide-reference/2022-2/resizelanczos.html",
@@ -47,7 +43,13 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "github.com",
+      "title": "oximedia-scaling 0.1.8",
+      "url": "https://docs.rs/crate/oximedia-scaling/latest/source/src/lanczos.rs",
+      "kind": "community",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "GitHub - rgba-image/lanczos: Resize an ImageData using Lanczos resampling",
       "url": "https://github.com/rgba-image/lanczos",
       "kind": "community",
       "checked": "2027-01-02"

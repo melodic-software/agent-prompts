@@ -1,0 +1,31 @@
+{
+  "term": "Downed state",
+  "aka": ["DBNO", "down but not out", "downed"],
+  "meaning": "Your health hits zero, but you are not out yet: you crawl helplessly on the ground while a countdown runs, hoping a teammate reaches you.",
+  "definition": "Incapacitated state before death, with a time limit in which teammates can revive.",
+  "phrases": [
+    "crawling on the floor waiting for my friend to pick me up",
+    "give teammates a last chance to save someone who lost all health",
+    "lying on the ground in Left 4 Dead until someone helps",
+    "one hit and sitting out the round is too harsh, friends should help",
+    "fortnite squads, on all fours while the storm comes and my buddy runs over",
+    "everything is red, i can only creep, and the bar is running out",
+    "knocked over, crawling, needs rescue",
+    "freeze tag, i'm stuck until someone from my side touches me, in a shooter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

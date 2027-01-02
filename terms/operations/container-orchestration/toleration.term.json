@@ -1,0 +1,31 @@
+{
+  "term": "Toleration",
+  "aka": [],
+  "meaning": "A pass on a program that lets it run on a machine that otherwise keeps programs out.",
+  "definition": "Pod setting that permits scheduling onto a node despite a matching taint.",
+  "phrases": [
+    "let my job run on the reserved machines",
+    "permission slip so a pod can ignore keep out",
+    "agent must also run on the control machines",
+    "pod rejected by a marked node, what do I add",
+    "allow this workload where others are blocked",
+    "matching entry for a NoSchedule mark",
+    "how long a pod stays on an unreachable node",
+    "tolerate thing in the yaml"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Taints and Tolerations",
+      "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tenant Isolation: Amazon EKS Best Practices",
+      "url": "https://docs.aws.amazon.com/eks/latest/best-practices/tenant-isolation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

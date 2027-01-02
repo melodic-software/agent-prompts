@@ -1,0 +1,37 @@
+{
+  "term": "Subnet",
+  "aka": ["subnetwork"],
+  "meaning": "A smaller slice of a network where devices share the start of their address and can be grouped and restricted together.",
+  "definition": "Logical subdivision of an IP network whose addresses share a common prefix.",
+  "phrases": [
+    "split the network into separate sections for servers and databases",
+    "what does the slash 24 after an address mean",
+    "group of addresses that belong together inside a network",
+    "keep the database in a private part of the network",
+    "two devices cannot see each other because addresses differ",
+    "cloud setup asks me for address ranges per area",
+    "smaller network inside a bigger one",
+    "public section and hidden section of my cloud network"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Mic Dictionary – need an audio definition? Find it here",
+      "url": "https://www.dpamicrophones.com/dictionary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Architecture strategies for networking and connectivity - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/networking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subnet",
+      "url": "https://en.wikipedia.org/wiki/Subnet",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

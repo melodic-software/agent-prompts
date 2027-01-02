@@ -1,0 +1,50 @@
+{
+  "term": "QA tester",
+  "aka": ["game tester", "tester"],
+  "meaning": "The person paid to try to break an unfinished game, hunting for crashes and glitches and writing down exactly how each one happens so that it can be repaired.",
+  "definition": "Quality assurance role that systematically tests a game and files bug reports with reproduction steps.",
+  "phrases": [
+    "job where you look for glitches in games before release",
+    "our game keeps crashing and someone should find out exactly when",
+    "the job of the main character in the film Grandma's Boy",
+    "players found forty glitches on the first day, we need someone to find them before release",
+    "who should have caught the missing faces in assassin's creed unity",
+    "i run into the same wall 300 times and write down when i fall through",
+    "paid to find faults in games",
+    "crash test dummy for video games, does such a job exist"
+  ],
+  "examples": [
+    {
+      "work": "Mythic Quest",
+      "kind": "series",
+      "year": 2020,
+      "how": "Two of its characters do this job at a game studio."
+    },
+    {
+      "work": "Grandma's Boy",
+      "kind": "film",
+      "year": 2006,
+      "how": "The main character does this job for a living."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bugs and Bug Reporting",
+      "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/77735532cada1b978e3545dbe5b57da0_MITCMS_611JF14_BugReportng.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game tester",
+      "url": "https://en.wikipedia.org/wiki/Game_tester",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introducing the Quality Assurance Pipeline",
+      "url": "https://gamedeveloper.com/production/introducing-the-quality-assurance-pipeline",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

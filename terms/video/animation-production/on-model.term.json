@@ -1,0 +1,37 @@
+{
+  "term": "On-model",
+  "aka": [],
+  "meaning": "A drawn character looks exactly like the official design, with the same face, proportions and colors every time.",
+  "definition": "Character art that matches the approved model sheet in proportions, features and colors.",
+  "phrases": [
+    "keep my character looking the same in every drawing",
+    "artist says this frame matches the official design sheet",
+    "the face must not change between pictures of my mascot",
+    "generate more images that stick to the approved character design",
+    "reviewer checks whether the hero has correct proportions",
+    "cartoon studio word for a faithful drawing of a character",
+    "my AI pictures drift, the character keeps changing",
+    "does this pose still look like her from the reference page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Animation Testing | Blender Studio",
+      "url": "https://studio.blender.org/tools/artist-guide/asset-creation/animation-testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "data.epo.org",
+      "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP2315179NWA2/document.pdf",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Off-model",
+      "url": "https://en.wikipedia.org/wiki/Off-model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

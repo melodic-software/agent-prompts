@@ -1,0 +1,37 @@
+{
+  "term": "Contract testing",
+  "aka": ["contract test"],
+  "meaning": "Checking that two programs still agree on the messages they exchange, testing each one separately.",
+  "definition": "Testing that verifies each side of an interface separately against a shared contract.",
+  "phrases": [
+    "the other team changed their API and our app broke",
+    "test two services agree without spinning up both",
+    "check my fake server still matches the real one",
+    "how to catch a renamed field before production",
+    "tests that the request and response shapes still match",
+    "microservices break each other after deploys, what do I add",
+    "verify provider and consumer separately against agreed examples",
+    "is there a test for the promise between frontend and backend"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pact documentation",
+      "url": "https://docs.pact.io/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Build confidence in Azure workloads with effective testing practices - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software testing",
+      "url": "https://en.wikipedia.org/wiki/Software_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

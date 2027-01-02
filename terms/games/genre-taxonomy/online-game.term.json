@@ -16,27 +16,9 @@
   "examples": [],
   "sources": [
     {
-      "title": "arxiv.org",
-      "url": "https://arxiv.org/pdf/2311.16645.pdf",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "How netcode works, and what makes 'good' netcode | PC Gamer",
-      "url": "https://www.pcgamer.com/netcode-explained/",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Certification Tested XBOX Requirements for XBOX Games - Microsoft Game Development Kit | Microsoft Learn",
+      "title": "XR-015: Managing player communication",
       "url": "https://learn.microsoft.com/en-us/gaming/gdk/_content/gc/policies/xr/xr015",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "webthesis.biblio.polito.it",
-      "url": "https://webthesis.biblio.polito.it/9474/1/tesi.pdf",
-      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
@@ -46,9 +28,27 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "aaltodoc.aalto.fi",
+      "title": "Deriving and Evaluating a Detailed Taxonomy of Game Bugs",
+      "url": "https://arxiv.org/pdf/2311.16645.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CyberCraft, a security serious game",
+      "url": "https://webthesis.biblio.polito.it/9474/1/tesi.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deterministic and Synchronous Computation Between Client and Server in Mobile Games",
       "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/783d7d7c-8168-451b-a7e9-8de5a67db5a4/content",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How netcode works, and what makes 'good' netcode | PC Gamer",
+      "url": "https://www.pcgamer.com/netcode-explained/",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

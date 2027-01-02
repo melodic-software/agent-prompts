@@ -1,0 +1,31 @@
+{
+  "term": "Hard reference",
+  "aka": ["hard ref"],
+  "meaning": "A link between game files that drags the other file into memory automatically, even if it is not needed yet.",
+  "definition": "Asset reference that forces the target to load whenever the referencing asset loads.",
+  "phrases": [
+    "Loading one menu pulls half the game into memory",
+    "why does my character load every weapon at once",
+    "a link that forces the other file to load too",
+    "memory is huge because objects point at everything",
+    "level takes forever because of chains of linked files",
+    "variable pointing directly at another asset in Unreal",
+    "opposite of loading something only when asked",
+    "beginner: sticky file link that loads stuff"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Referencing Assets in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/referencing-assets-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Quantum 3 | Managing Assets in Unity",
+      "url": "https://doc.photonengine.com/quantum/v3/manual/assets/assets-unity",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

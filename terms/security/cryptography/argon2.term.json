@@ -1,0 +1,37 @@
+{
+  "term": "Argon2",
+  "aka": [],
+  "meaning": "A modern, deliberately memory-hungry way to turn passwords into stored fingerprints that are costly to guess.",
+  "definition": "Memory-hard function for password hashing and key derivation, with Argon2d, Argon2i and Argon2id variants.",
+  "phrases": [
+    "best way to store passwords today",
+    "hashing that resists graphics card cracking",
+    "winner of the password hashing competition",
+    "make guessing stolen passwords very expensive",
+    "what is better than bcrypt now",
+    "slow memory-hungry scramble for login secrets",
+    "how should my app save user passwords safely",
+    "one-way storage where attackers need lots of RAM"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 9106: Argon2 Memory-Hard Function",
+      "url": "https://www.rfc-editor.org/rfc/rfc9106",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Argon2",
+      "url": "https://en.wikipedia.org/wiki/Argon2",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Password Storage Cheat Sheet, OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

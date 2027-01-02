@@ -1,0 +1,37 @@
+{
+  "term": "API versioning",
+  "aka": [],
+  "meaning": "Letting old apps keep working while a service changes, by offering numbered or dated editions that callers pick.",
+  "definition": "Practice of publishing distinct API versions so breaking changes do not disrupt existing clients.",
+  "phrases": [
+    "change my API without breaking old apps",
+    "put v1 and v2 in the address",
+    "old mobile app crashes after we changed the server",
+    "how to release new behavior while keeping the old",
+    "clients choose which edition of the service they use",
+    "plan for breaking changes in a public interface",
+    "managing editions of a web service over time",
+    "we renamed a field and partners complained"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft: Web API design best practices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "API Versions - GitHub Docs",
+      "url": "https://docs.github.com/en/rest/about-the-rest-api/api-versions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Common software compatibility issues and how to fix them",
+      "url": "https://www.techtarget.com/news/Common-software-compatibility-issues-and-how-to-fix-them/866364/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

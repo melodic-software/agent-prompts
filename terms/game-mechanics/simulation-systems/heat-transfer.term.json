@@ -1,0 +1,31 @@
+{
+  "term": "Heat transfer",
+  "aka": [],
+  "meaning": "Warmth spreading from hot things to colder things through touch, moving air or glow.",
+  "definition": "Movement of thermal energy between things by conduction, convection or radiation.",
+  "phrases": [
+    "heat should spread from the furnace to nearby rooms",
+    "colony sim where cold leaks through thin walls",
+    "metal gets hot next to lava",
+    "temperature slowly evens out between two areas",
+    "how warmth moves through materials in my simulation",
+    "pipes carry warmth away from machines so they don't melt",
+    "fire warms things that are near it",
+    "base building game where rooms heat each other"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Thermal insulation",
+      "url": "https://en.wikipedia.org/wiki/Thermal_insulation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CFD Analysis for Beginners: Process & Applications | SimScale",
+      "url": "https://www.simscale.com/docs/simwiki/cfd-computational-fluid-dynamics/what-is-cfd-computational-fluid-dynamics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

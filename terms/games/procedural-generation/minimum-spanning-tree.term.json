@@ -1,0 +1,49 @@
+{
+  "term": "Minimum spanning tree",
+  "aka": ["MST"],
+  "meaning": "The cheapest set of links that joins every point together, with no loops and nothing left out.",
+  "definition": "Tree connecting all nodes of a weighted graph with the smallest total edge weight.",
+  "phrases": [
+    "connect all rooms with the shortest total corridors",
+    "link every point without making any loops",
+    "cheapest way to wire all the dots together",
+    "make sure no room is cut off from the others",
+    "which corridors to keep so everything connects once",
+    "shortest network joining all towns on my map",
+    "math tree thing for connecting dungeon rooms",
+    "join every node using as little line as possible"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How HDBSCAN Works",
+      "url": "https://hdbscan.readthedocs.io/en/latest/how_hdbscan_works.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Clustering performance evaluation, scikit-learn",
+      "url": "https://scikit-learn.org/stable/modules/clustering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dual graph",
+      "url": "https://en.wikipedia.org/wiki/Dual_graph",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visualizing Algorithms",
+      "url": "https://bost.ocks.org/mike/algorithms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2021 Summer Roguelike project",
+      "url": "https://www.redblobgames.com/x/2126-roguelike-dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

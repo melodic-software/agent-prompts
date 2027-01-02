@@ -1,0 +1,31 @@
+{
+  "term": "Copyleft",
+  "aka": [],
+  "meaning": "Free to use and change, but what you make from it must stay just as free.",
+  "definition": "Licensing condition requiring adaptations to be distributed under the same freedoms and terms.",
+  "phrases": [
+    "license that forces others to share their changes back",
+    "viral license that spreads to my whole project",
+    "keep my free work from becoming closed",
+    "opposite of keeping all rights, with sharing required",
+    "why can't my company use this library",
+    "must my modified version be open too",
+    "share it forward rule in software licenses",
+    "use it freely as long as yours is free also"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Legal Side of Open Source",
+      "url": "https://opensource.guide/legal/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Contributor license agreement",
+      "url": "https://en.wikipedia.org/wiki/Contributor_license_agreement",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

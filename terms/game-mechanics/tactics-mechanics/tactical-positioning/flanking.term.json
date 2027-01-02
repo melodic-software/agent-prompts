@@ -1,0 +1,56 @@
+{
+  "term": "Flanking",
+  "aka": ["flank attack", "flanking maneuver"],
+  "meaning": "Instead of attacking head-on, you go around to the enemy's side, where the wall they are hiding behind no longer protects them.",
+  "definition": "Maneuver attacking an enemy's side, bypassing frontal protection such as cover.",
+  "phrases": [
+    "go around the wall and shoot him from the side",
+    "make enemies circle around players who stay behind one wall",
+    "one group keeps them busy while the other goes around",
+    "he sits behind that wall and i can't hit him from here, where should i go",
+    "hannibal at cannae, going around both ends of the romans",
+    "two of us shoot at him and i sneak around to his left",
+    "go around attack exposed side",
+    "like a sheepdog, never straight at the flock but round the outside"
+  ],
+  "examples": [
+    {
+      "work": "XCOM 2",
+      "kind": "game",
+      "year": 2016,
+      "how": "Shots from the side ignore the target's shelter."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Flanking maneuver",
+      "url": "https://en.wikipedia.org/wiki/Flanking_maneuver",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Field of Glory: Empires Dev Diary #9 Battle System - Slitherine",
+      "url": "https://www.slitherine.com/forum/viewtopic.php?p=781518",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Combat Design, Mechanics and Systems for Satisfying Game Combat",
+      "url": "https://gamedesignskills.com/game-design/combat-design/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Defense tactics - RimWorld Wiki",
+      "url": "https://rimworldwiki.com/wiki/Defense_tactics",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Community Scout strategy - Official TF2 Wiki | Official Team Fortress Wiki",
+      "url": "https://wiki.teamfortress.com/wiki/Community_Scout_strategy",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

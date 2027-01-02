@@ -1,0 +1,37 @@
+{
+  "term": "Prompt engineering",
+  "aka": [],
+  "meaning": "Rewording and testing what you ask an AI until it consistently gives the kind of answer you need.",
+  "definition": "Practice of writing and testing prompts so that model outputs reliably meet requirements.",
+  "phrases": [
+    "how to ask the AI so it answers better",
+    "my instructions give random quality, improve them",
+    "the skill of writing good requests to chatbots",
+    "job where you craft the wording for language models",
+    "try different phrasings and measure which works",
+    "tips like give it a role and examples",
+    "tune what I tell the model instead of training it",
+    "learn to talk to the robot properly"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GraphRAG",
+      "url": "https://en.wikipedia.org/wiki/GraphRAG",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Prompt Engineering? | IBM",
+      "url": "https://www.ibm.com/think/topics/prompt-engineering",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "LLM Evals: Everything You Need to Know (Hamel Husain and Shreya Shankar)",
+      "url": "https://hamel.dev/blog/posts/evals-faq/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

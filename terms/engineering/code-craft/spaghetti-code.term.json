@@ -1,0 +1,37 @@
+{
+  "term": "Spaghetti code",
+  "aka": [],
+  "meaning": "A program where everything jumps into everything else, so following what happens in what order is nearly impossible.",
+  "definition": "Source code with tangled, hard-to-follow control flow and dependencies.",
+  "phrases": [
+    "The program jumps all over the place and I get lost",
+    "Everything is connected to everything, one fix breaks five things",
+    "messy tangled program, is there a word for it?",
+    "My game script grew into a knot of ifs and flags",
+    "I cannot trace what runs first in this file",
+    "noodle code",
+    "Ask the AI to untangle the logic in my project",
+    "why is my beginner project so impossible to follow"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Big ball of mud",
+      "url": "https://en.wikipedia.org/wiki/Big_ball_of_mud",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "spaghetti code from FOLDOC",
+      "url": "https://foldoc.org/spaghetti+code",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What Is Spaghetti Code? | IBM",
+      "url": "https://www.ibm.com/think/topics/spaghetti-code",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

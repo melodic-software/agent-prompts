@@ -1,0 +1,49 @@
+{
+  "term": "Prompt (LLM)",
+  "aka": [],
+  "meaning": "The words you type or send to an AI to tell it what you want back.",
+  "definition": "Input to a generative model, such as instructions, context and examples, that conditions its output.",
+  "phrases": [
+    "what do you call the text I type to the AI",
+    "the request box message I send the chatbot",
+    "instructions I hand to an image generator",
+    "my wording changes the answer, what is that input called",
+    "save the message that got a good result",
+    "the thing people share to copy an AI picture",
+    "everything the model reads before it writes back",
+    "the magic sentence for the robot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AI Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/fortnite/ai-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "TeleAI-Safety: A comprehensive LLM jailbreaking benchmark towards attacks, defenses, and evaluations",
+      "url": "https://arxiv.org/html/2512.05485v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PROMPT Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/prompt",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "GraphRAG",
+      "url": "https://en.wikipedia.org/wiki/GraphRAG",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is few shot prompting? | IBM",
+      "url": "https://www.ibm.com/think/topics/few-shot-prompting",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

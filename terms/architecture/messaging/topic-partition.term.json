@@ -1,0 +1,49 @@
+{
+  "term": "Topic partition",
+  "aka": ["partition"],
+  "meaning": "One of several separate lanes a message stream is cut into, so multiple readers can work side by side while each lane stays ordered.",
+  "definition": "Ordered, append-only slice of a topic that brokers store and consumers process independently.",
+  "phrases": [
+    "split a stream so several workers read in parallel",
+    "Kafka topic divided into numbered lanes",
+    "why can’t I add more readers than lanes",
+    "order is only kept within one piece",
+    "how many slices should my event stream have",
+    "one lane gets all the traffic",
+    "sub-logs inside a topic",
+    "messages with same id go to same lane"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Features and terminology in Azure Event Hubs",
+      "url": "https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-features",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Messaging - Apache Pulsar",
+      "url": "https://pulsar.apache.org/docs/concepts-messaging/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Debezium connector for PostgreSQL - Debezium Documentation",
+      "url": "https://debezium.io/documentation/reference/stable/connectors/postgresql.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Exactly-once Semantics in Apache Kafka (Confluent)",
+      "url": "https://www.confluent.io/blog/exactly-once-semantics-are-possible-heres-how-apache-kafka-does-it/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Competing Consumers (Enterprise Integration Patterns)",
+      "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/CompetingConsumers.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

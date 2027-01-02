@@ -16,22 +16,22 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "arxiv.org",
+      "title": "Data Diversity as Implicit Regularization: How Does Diversity Shape the Weight Space of Deep Neural Networks?",
       "url": "https://arxiv.org/pdf/2410.14602",
       "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "8.4 Recurrent Neural Networks – Dive into Deep Learning",
+      "title": "Recurrent Neural Network Implementation from Scratch (Dive into Deep Learning)",
       "url": "https://d2l.ai/chapter_recurrent-neural-networks/rnn-scratch.html",
       "kind": "academic",
       "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
     }
   ]
 }

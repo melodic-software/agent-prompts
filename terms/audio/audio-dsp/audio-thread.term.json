@@ -1,0 +1,31 @@
+{
+  "term": "Audio thread",
+  "aka": ["real-time audio thread"],
+  "meaning": "The part of a program reserved for producing sound on time; if anything makes it wait, you hear clicks or gaps.",
+  "definition": "High-priority thread that runs audio processing under a strict deadline and must never block.",
+  "phrases": [
+    "where must my sound code run without waiting",
+    "why can I not load files while generating sound",
+    "clicks when my program allocates memory during playback",
+    "special high priority worker that fills sound data",
+    "sound stutters when the screen code holds a lock",
+    "rules for code that must finish before the speaker needs more",
+    "how to pass a knob change safely to the sound code",
+    "background lane in the app that only makes noise"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Diagnose audio performance issues • Optimize audio performance • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/audio/optimization/diagnose",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sync the gameplay with audio and music — Godot Engine (4.x) documentation in English",
+      "url": "https://docs.godotengine.org/cs/4.x/tutorials/audio/sync_with_audio.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

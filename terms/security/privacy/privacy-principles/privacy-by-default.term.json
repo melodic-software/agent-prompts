@@ -1,0 +1,31 @@
+{
+  "term": "Privacy by default",
+  "aka": ["Data protection by default"],
+  "meaning": "A new account starts with everything hidden and sharing switched off, so you are protected even if you never open the options.",
+  "definition": "Data protection principle that default settings process only the personal data each purpose needs.",
+  "phrases": [
+    "new accounts should start with sharing switched off",
+    "why do I have to turn tracking off myself after signing up",
+    "teen accounts that begin hidden from strangers without changing anything",
+    "our users never open the options, so they should be safe without doing so",
+    "setting up windows 10, all those sharing switches were already on, it should be the reverse",
+    "i just signed up and nobody can see me yet, and i did nothing for it",
+    "safest options preselected for new users",
+    "a bathroom door that is locked unless you open it, but for my profile"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "EDPB Guidelines 03/2022 on deceptive design patterns in social media platform interfaces",
+      "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_03-2022_guidelines_on_deceptive_design_patterns_in_social_media_platform_interfaces_v2_en_0.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data minimization",
+      "url": "https://en.wikipedia.org/wiki/Data_minimization",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

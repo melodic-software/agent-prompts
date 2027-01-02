@@ -1,0 +1,45 @@
+{
+  "term": "CPU-bound",
+  "aka": ["CPU-limited", "CPU bottleneck"],
+  "meaning": "The computer's main processor is the part that holds everything up; a better graphics card, disk or network would change nothing.",
+  "definition": "Limited mainly by processor speed rather than I/O or the GPU.",
+  "phrases": [
+    "lowering the graphics settings does not raise my frame rate at all",
+    "find out if my main processor is holding the graphics card back",
+    "video conversion keeps all cores at 100 percent while the disk is idle",
+    "bought a new graphics card and got the same frames as before, what's holding it back",
+    "cities skylines crawls with a big town although my graphics card is bored",
+    "task manager shows processor 100, everything else almost zero",
+    "processor is the limit, nothing else",
+    "the computer's brain is the slow one and all the other parts twiddle their thumbs",
+    "CPU-bound",
+    "compute-bound"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accurately Profiling Direct3D API Calls",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d9/accurately-profiling-direct3d-api-calls",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sched(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/sched.7.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Concurrent Mark Sweep (CMS) Collector",
+      "url": "https://docs.oracle.com/javase/8/docs/technotes/guides/vm/gctuning/cms.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CPU-bound",
+      "url": "https://en.wikipedia.org/wiki/CPU-bound",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "term": "Static site generation",
+  "aka": ["SSG"],
+  "meaning": "All pages of a website are made once, before anyone visits, and saved as finished files that are simply handed out to every visitor.",
+  "definition": "Prerendering of all pages into static HTML files at build time.",
+  "phrases": [
+    "turn my text files into a finished website with no database",
+    "blog where every page already exists as a file before visitors come",
+    "documentation site that loads instantly and only changes when we publish again",
+    "small club site, no server to hack or maintain, just upload finished html",
+    "jekyll on github pages turns my notes into a blog",
+    "i run one command and get a folder full of html files",
+    "markdown to html files build",
+    "print the whole brochure once and hand out copies, instead of writing each by hand",
+    "static site generation",
+    "SSG",
+    "prerendering"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Server-Side Rendering (SSR), Vue.js",
+      "url": "https://vuejs.org/guide/scaling-up/ssr.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Optimize Largest Contentful Paint - web.dev",
+      "url": "https://web.dev/articles/optimize-lcp",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Locale detection strategies: URL, Cookie, or Header? | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/locale-detection-strategies/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

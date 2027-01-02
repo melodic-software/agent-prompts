@@ -11,7 +11,9 @@
     "Cemu players swapped files so that Zelda would not hitch at every new effect",
     "after a driver update everything jerks for an hour again, then it is fine",
     "keep finished gpu programs between launches",
-    "cook once, freeze the portions and only warm them up next time"
+    "cook once, freeze the portions and only warm them up next time",
+    "shader cache",
+    "pipeline cache"
   ],
   "examples": [],
   "sources": [

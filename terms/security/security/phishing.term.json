@@ -16,16 +16,40 @@
   "examples": [],
   "sources": [
     {
+      "title": "RFC 6797: HTTP Strict Transport Security",
+      "url": "https://www.rfc-editor.org/rfc/rfc6797",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NIST SP 800-207: Zero Trust Architecture",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CyberCraft, a security serious game",
+      "url": "https://webthesis.biblio.polito.it/9474/1/tesi.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Glossary of internet-related terms",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_internet-related_terms",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "A Massive Job Jargon Glossary For Writers | No Film School",
-      "url": "https://nofilmschool.com/job-jargon-glossary",
+      "title": "What Is an Attack Vector? | IBM",
+      "url": "https://www.ibm.com/think/topics/attack-vector",
       "kind": "trade",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is account takeover? An overview",
+      "url": "https://legal.thomsonreuters.com/blog/what-is-account-takeover-an-overview/",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

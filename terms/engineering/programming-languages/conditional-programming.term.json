@@ -16,21 +16,21 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
+      "title": "PIT mutation operators",
+      "url": "https://pitest.org/quickstart/mutators/",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "hal.science",
+      "title": "Tutorial on Static Inference of Numeric Invariants by Abstract Interpretation",
       "url": "https://hal.science/hal-01657536/document",
       "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "Mutation operators",
-      "url": "https://pitest.org/quickstart/mutators/",
-      "kind": "official",
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

@@ -1,0 +1,49 @@
+{
+  "term": "Toolchain",
+  "aka": [],
+  "meaning": "The whole set of programs needed to turn code into something that runs on a device.",
+  "definition": "Set of compiler, linker and related programs used together to build software for a target.",
+  "phrases": [
+    "compiler plus linker plus the rest, one word",
+    "set up everything needed to build for a Raspberry Pi",
+    "error no suitable compiler set found",
+    "which GCC and friends should the team use",
+    "install the tools to compile for a game console",
+    "bundle of programs that turns source into apps",
+    "cross compile needs a different set of tools",
+    "Rust installer lets me switch between sets, what"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cross-compilation using Clang",
+      "url": "https://clang.llvm.org/docs/CrossCompilation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bazel Glossary",
+      "url": "https://bazel.build/reference/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Application binary interface",
+      "url": "https://en.wikipedia.org/wiki/Application_binary_interface",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How the DevTeam conquered the iPhone",
+      "url": "https://fabiensanglard.net/iSummer/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PlayStation 2 Architecture",
+      "url": "https://www.copetti.org/writings/consoles/playstation-2/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

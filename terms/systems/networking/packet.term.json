@@ -1,0 +1,49 @@
+{
+  "term": "Packet",
+  "aka": [],
+  "meaning": "One small chunk of data with an address label, sent across a network as part of something bigger.",
+  "definition": "Formatted unit of data, with header and payload, carried across a network.",
+  "phrases": [
+    "little pieces data is chopped into to travel",
+    "what gets lost when my connection is bad",
+    "tool showing each chunk going over my wifi",
+    "how big is one message on the internet",
+    "the envelope of bytes with sender and address",
+    "game sends tiny bundles many times a second",
+    "some bits of my call go missing",
+    "parcel of information between two computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 3550: RTP, A Transport Protocol for Real-Time Applications",
+      "url": "https://www.rfc-editor.org/rfc/rfc3550",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Routing: Cilium documentation",
+      "url": "https://docs.cilium.io/en/stable/network/concepts/routing/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OSI model",
+      "url": "https://en.wikipedia.org/wiki/OSI_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RTP: Real-time Transport Protocol",
+      "url": "https://bloggeek.me/webrtcglossary/rtp/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sending Large Blocks of Data | Gaffer On Games",
+      "url": "https://gafferongames.com/post/sending_large_blocks_of_data/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Logprobs",
+  "aka": ["log probabilities", "token log probabilities"],
+  "meaning": "Numbers showing how sure the AI was about each little piece of text it wrote.",
+  "definition": "Logarithms of the probabilities a model assigns to output tokens, optionally returned with top alternatives.",
+  "phrases": [
+    "see how confident the model was for each word",
+    "API option that returns probabilities with the text",
+    "which other words did it almost pick",
+    "use the numbers to decide if an answer is shaky",
+    "negative decimals next to each piece of output",
+    "get a confidence score for a yes or no reply",
+    "color the text by how sure the AI was",
+    "the odds behind every word the robot says"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GRPO Trainer (Hugging Face TRL)",
+      "url": "https://huggingface.co/docs/trl/grpo_trainer",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Extrinsic Hallucinations in LLMs",
+      "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

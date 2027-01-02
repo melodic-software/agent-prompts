@@ -16,15 +16,9 @@
   "examples": [],
   "sources": [
     {
-      "title": "World generation – Minecraft Wiki",
-      "url": "https://minecraft.wiki/w/World_generation",
-      "kind": "community",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Making maps with noise functions",
-      "url": "https://www.redblobgames.com/maps/terrain-from-noise/",
-      "kind": "trade",
+      "title": "Cloud Wispy Noise",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/cloudwispynoise.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
@@ -34,21 +28,27 @@
       "checked": "2027-01-01"
     },
     {
+      "title": "Making maps with noise functions",
+      "url": "https://www.redblobgames.com/maps/terrain-from-noise/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Complete Guide To Procedural Level Generation In Unity - Part 2 - GameDev Academy",
       "url": "https://gamedevacademy.org/?p=5787",
       "kind": "trade",
       "checked": "2027-01-01"
     },
     {
-      "title": "Cloud Wispy Noise",
-      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/cloudwispynoise.html",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "What Is Perlin Noise? Algorithm and Procedural Uses | RebusFarm",
       "url": "https://rebusfarm.net/blog/perlin-noise",
       "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "World generation - Minecraft Wiki",
+      "url": "https://minecraft.wiki/w/World_generation",
+      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

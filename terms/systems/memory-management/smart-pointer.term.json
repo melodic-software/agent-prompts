@@ -1,0 +1,49 @@
+{
+  "term": "Smart pointer",
+  "aka": [],
+  "meaning": "A wrapper around a memory address that frees the thing for you when it is no longer owned.",
+  "definition": "Object that behaves like a pointer and automatically manages the lifetime of what it points to.",
+  "phrases": [
+    "stop forgetting to delete things in C++",
+    "unique_ptr and shared_ptr are what kind of thing",
+    "memory leaks because delete never runs after an error",
+    "pointer that cleans itself up",
+    "Rust Box and Rc, what is the general idea",
+    "who owns this object and who should free it",
+    "wrapper that frees memory when it goes out of scope",
+    "clever pointer that deletes automatically"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Guide to the Go Garbage Collector",
+      "url": "https://go.dev/doc/gc-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reference Cycles Can Leak Memory (The Rust Programming Language)",
+      "url": "https://doc.rust-lang.org/book/ch15-06-reference-cycles.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory Management Reference: Glossary S",
+      "url": "https://www.memorymanagement.org/glossary/s.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reference counting",
+      "url": "https://en.wikipedia.org/wiki/Reference_counting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

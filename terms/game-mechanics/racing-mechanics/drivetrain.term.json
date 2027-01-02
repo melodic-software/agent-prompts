@@ -1,0 +1,31 @@
+{
+  "term": "Drivetrain",
+  "aka": [],
+  "meaning": "How the engine's power gets to the wheels, including whether the front, back or all four are driven.",
+  "definition": "Components and layout that deliver engine power to the wheels.",
+  "phrases": [
+    "which wheels push the car",
+    "all four versus back wheels driving",
+    "car stats say AWD or RWD",
+    "parts between engine and tires",
+    "why does this car oversteer on throttle, wheel layout",
+    "let players choose front or rear powered cars",
+    "how power reaches the road",
+    "mechanical chain from motor to wheels"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vehicles — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Vehicles.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Horsepower and Torque Explained Simply… By Riding a Bicycle",
+      "url": "https://www.paradigmshiftracing.com/racing-basics/horsepower-and-torque-explained-simply-by-riding-a-bicycle",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

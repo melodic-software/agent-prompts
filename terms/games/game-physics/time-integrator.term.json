@@ -1,0 +1,43 @@
+{
+  "term": "Time integrator",
+  "aka": ["integrator"],
+  "meaning": "The part of a simulation that works out where everything will be a moment later from its speed and the pushes on it.",
+  "definition": "Numerical method that advances positions and velocities from one simulation step to the next under applied forces.",
+  "phrases": [
+    "my bouncing objects gain energy and fly off the screen",
+    "how does a physics simulation move things forward each frame",
+    "springs explode when the frame rate drops",
+    "which math updates speed and position over and over",
+    "the swinging pendulum slowly swings higher by itself",
+    "orbiting planets drift outward in my little space game",
+    "the formula that turns forces into new positions",
+    "I think physics adds speed to position wrong somehow"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MuJoCo documentation: Computation",
+      "url": "https://mujoco.readthedocs.io/en/stable/computation/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physics-Based Simulation",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Verlet integration",
+      "url": "https://en.wikipedia.org/wiki/Verlet_integration",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Integration Basics (Gaffer On Games)",
+      "url": "https://gafferongames.com/post/integration_basics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

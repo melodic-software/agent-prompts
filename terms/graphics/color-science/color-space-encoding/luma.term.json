@@ -1,0 +1,49 @@
+{
+  "term": "Luma",
+  "aka": ["Y'"],
+  "meaning": "The black-and-white part of a video signal: a quick weighted sum of the already curve-adjusted red, green and blue values, kept apart from the color part.",
+  "definition": "Weighted sum of gamma-encoded R′G′B′ that carries the brightness signal in video and JPEG.",
+  "phrases": [
+    "the gray picture that is left when I remove color from video",
+    "video stores sharp brightness but blurry color, what is the brightness called",
+    "name of the gray channel in a JPEG or video file",
+    "i want to sharpen my clip without sharpening the colored noise, on which part do i work",
+    "old black and white tv sets used only this part of the color broadcast",
+    "in 4:2:0 the first number is full size, what does that part hold",
+    "weighted red green blue sum, video",
+    "is it luna, the letter that stands before u and v, the shades without colors"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Apple Support",
+      "url": "https://support.apple.com/guide/final-cut-pro/ver90ba496f/10.6/mac/11.5.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Color Correction effects in After Effects | After Effects",
+      "url": "https://helpx.adobe.com/after-effects/desktop/adjust-colors/work-with-color-correction-effects/color-correction-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "x265 command line options",
+      "url": "https://x265.readthedocs.io/en/master/cli.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Preferences",
+      "url": "https://learn.foundry.com/nuke/17.1/content/misc/available_preferences_studio.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Luma (video)",
+      "url": "https://en.wikipedia.org/wiki/Luma_(video)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

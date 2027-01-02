@@ -1,0 +1,37 @@
+{
+  "term": "Headless browser",
+  "aka": [],
+  "meaning": "A browser that works invisibly with no window on screen, driven by a script to load and click pages.",
+  "definition": "Web browser that runs without a visible window, controlled by code or commands.",
+  "phrases": [
+    "run a website test on a server with no screen",
+    "script that opens pages without showing a window",
+    "invisible chrome for automation",
+    "take screenshots of sites from code",
+    "bot that clicks through pages in the background",
+    "tests pass on my machine but fail without a display",
+    "scrape a page that needs javascript to load",
+    "robot web surfer you cannot see"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Designing Digital Humans with Ambient Intelligence",
+      "url": "https://arxiv.org/pdf/2604.05120.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Headless browser",
+      "url": "https://en.wikipedia.org/wiki/Headless_browser",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The Practical Test Pyramid",
+      "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

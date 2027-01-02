@@ -1,0 +1,31 @@
+{
+  "term": "Asset reference",
+  "aka": ["reference"],
+  "meaning": "A level does not contain its own copy of the barrel picture; it only points to the one shared file, so changing that file changes every barrel.",
+  "definition": "Stored pointer to an asset, used instead of embedding a copy.",
+  "phrases": [
+    "change one texture file and every object that uses it updates",
+    "a level should point to the shared model instead of copying it",
+    "opening one small menu loads half the game's files into memory",
+    "one enemy pulls the final boss into memory through a chain of links",
+    "unity slot where i drop a sprite and it only remembers which file i meant",
+    "does the level hold the sound i dropped in or just its address",
+    "link to shared file not copy",
+    "you write down where the house is, you don't carry the house around"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Referencing Assets in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/referencing-assets-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Quantum 3 | Deterministic Assets, AssetRefs & Unity Integration",
+      "url": "https://doc.photonengine.com/quantum/v3/video-tutorials/quantum-assets",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

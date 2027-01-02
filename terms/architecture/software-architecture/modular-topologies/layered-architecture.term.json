@@ -1,0 +1,49 @@
+{
+  "term": "Layered architecture",
+  "aka": ["layers pattern"],
+  "meaning": "The program is stacked in floors, such as screens on top, rules in the middle and storage below, and each floor uses only what lies beneath.",
+  "definition": "Architecture style with horizontal layers by technical concern, each depending only on layers below.",
+  "phrases": [
+    "screens on top, business rules in the middle, database at the bottom",
+    "screen code talks straight to the database and I want order",
+    "how do I split a normal business app into horizontal parts",
+    "sql, button code and tax rules all in one file, how do i sort them into levels",
+    "network course with the seven levels, each only uses the one below, same for apps",
+    "folders called ui, service and repository, always going downwards",
+    "screen, rules, storage, stacked",
+    "cake for programs, icing is what users see, the base holds the data"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ArchUnit User Guide",
+      "url": "https://www.archunit.org/userguide/html/000_Index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dependency inversion principle",
+      "url": "https://en.wikipedia.org/wiki/Dependency_inversion_principle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hexagonal architecture - Alistair Cockburn",
+      "url": "https://alistair.cockburn.us/hexagonal-architecture",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Onion Architecture: part 1",
+      "url": "https://jeffreypalermo.com/2008/07/the-onion-architecture-part-1/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain-Driven Design Reference",
+      "url": "https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

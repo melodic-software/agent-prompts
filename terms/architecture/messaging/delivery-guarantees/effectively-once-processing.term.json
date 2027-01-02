@@ -11,7 +11,10 @@
     "kafka streams promises correct totals although records may be read again after a crash",
     "i send the same record three times and the counter goes up by one",
     "duplicates arrive, result counts one time",
-    "teacher calls my name twice, but i only get one mark in the book"
+    "teacher calls my name twice, but i only get one mark in the book",
+    "exactly-once semantics",
+    "effectively-once",
+    "exactly-once"
   ],
   "examples": [
     {
@@ -29,7 +32,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "arxiv.org",
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
       "url": "https://arxiv.org/pdf/2512.17429",
       "kind": "academic",
       "checked": "2027-01-01"

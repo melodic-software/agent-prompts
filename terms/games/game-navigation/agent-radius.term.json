@@ -1,0 +1,31 @@
+{
+  "term": "Agent radius",
+  "aka": [],
+  "meaning": "The width setting of a computer-controlled character that keeps its routes away from walls and out of gaps too narrow for it.",
+  "definition": "Navigation mesh setting for an agent’s half-width, keeping paths off walls and out of narrow gaps.",
+  "phrases": [
+    "Enemies scrape along walls and get stuck on corners",
+    "Characters try to squeeze through gaps they cannot fit",
+    "How far from walls should the walkable zone stop?",
+    "Big monster walks into doorways too small for it",
+    "Setting for how fat the path-finding character is",
+    "Blue walk area does not reach the edges of the floor",
+    "NPC shoulders clip through pillars while following routes",
+    "Narrow corridor shows as not walkable in my engine"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using navigation meshes — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Quantum 3 | Create a QNavMesh Obstacle",
+      "url": "https://doc.photonengine.com/quantum/v3/addons/navigation-sdk/manual/create-obstacle",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -16,7 +16,7 @@
   "examples": [],
   "sources": [
     {
-      "title": "Web Audio API 1.1",
+      "title": "Web Audio API (W3C)",
       "url": "https://www.w3.org/TR/webaudio/",
       "kind": "official",
       "checked": "2027-01-01"
@@ -28,8 +28,14 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "High fidelity - Wikipedia",
-      "url": "https://Www.Wikipedia.org/wiki/HiFi",
+      "title": "Introduction to ambisonic audio decoders • Ambisonic audio • 6000.7 • Unity Editor",
+      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/audio/ambisonic/decoder",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HiFi",
+      "url": "https://en.wikipedia.org/wiki/HiFi",
       "kind": "reference",
       "checked": "2027-01-01"
     },
@@ -37,12 +43,6 @@
       "title": "Deep Dive: Sound design for the living world in Avatar: Frontiers of Pandora",
       "url": "https://www.gamedeveloper.com/audio/deep-dive-sound-design-for-the-living-world-in-avatar-frontiers-of-pandora",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Introduction to ambisonic audio decoders • Ambisonic audio • 6000.7 • Unity Editor",
-      "url": "https://docs.unity.com/en-us/engine/6000.7/manual/audio/ambisonic/decoder",
-      "kind": "official",
       "checked": "2027-01-01"
     }
   ]

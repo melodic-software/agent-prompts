@@ -1,0 +1,43 @@
+{
+  "term": "Mean absolute error",
+  "aka": ["MAE"],
+  "meaning": "One number saying how far off your number guesses are on average, counting every miss at its plain size.",
+  "definition": "Regression metric averaging the absolute differences between predictions and actual values.",
+  "phrases": [
+    "On average how many dollars off are my predictions?",
+    "score a price forecaster without punishing big misses extra",
+    "what does an error of 3.2 degrees mean for my model",
+    "measure typical distance between guess and truth",
+    "number prediction accuracy that is easy to explain",
+    "average of how wrong, ignoring plus or minus",
+    "outliers dominate my error score, which is gentler?",
+    "is there an accuracy percent for predicting amounts"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Metrics and scoring",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User-Centred Artificial Intelligence for Game Design and Development with GAGeTx",
+      "url": "https://bura.brunel.ac.uk/bitstream/2438/30775/1/FulltextThesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Two Pass Encoding for Live Video Streaming BEIT25",
+      "url": "https://athena.itec.aau.at/wp-content/uploads/sites/12/2025/01/Two_Pass_Encoding_for_Live_Video_Streaming_BEIT25.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Mean absolute scaled error",
+      "url": "https://en.wikipedia.org/wiki/Mean_absolute_scaled_error",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

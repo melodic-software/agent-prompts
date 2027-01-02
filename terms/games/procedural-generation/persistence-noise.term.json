@@ -1,0 +1,37 @@
+{
+  "term": "Persistence (noise)",
+  "aka": ["gain"],
+  "meaning": "The number that decides how strongly each finer layer of random detail shows, making results smoother or rougher.",
+  "definition": "Fractal noise setting that multiplies the amplitude from one octave to the next.",
+  "phrases": [
+    "setting that makes generated mountains rougher or smoother",
+    "how much the small bumps count in noise layers",
+    "each finer layer should be weaker, which number",
+    "my random landscape is too jagged, what to lower",
+    "slider beside octaves controlling strength of detail",
+    "knob for how loud the tiny details are",
+    "noise setting usually set to one half",
+    "make procedural clouds less grainy"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Fracturing Geometry Collections User Guide | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/fracturing-geometry-collections-user-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Realtime Procedural Terrain Generation",
+      "url": "https://web.mit.edu/cesium/Public/terrain.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Book of Shaders: Fractal Brownian Motion",
+      "url": "https://thebookofshaders.com/13/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "HTTP",
+  "aka": ["Hypertext Transfer Protocol"],
+  "meaning": "The language browsers and web servers use to ask for pages and data and to answer.",
+  "definition": "Application-layer protocol of the web, in which clients send requests and servers return responses.",
+  "phrases": [
+    "how does a browser ask a website for a page",
+    "what do GET and POST belong to",
+    "error 404 and 500 codes come from what",
+    "the letters at the start of a web address",
+    "my app needs to talk to a web server",
+    "rules for requests and responses with headers",
+    "web traffic on port 80",
+    "hyper text thing websites use"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Internet-Draft whip January 2024",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-wish-whep-00.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Hypertext (IEKO)",
+      "url": "https://www.isko.org/cyclo/hypertext.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebSocket",
+      "url": "https://en.wikipedia.org/wiki/WebSocket",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTTP Client hints - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Client_hints",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Why can't I send UDP packets from a browser? | Gaffer On Games",
+      "url": "https://gafferongames.com/post/why_cant_i_send_udp_packets_from_a_browser/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

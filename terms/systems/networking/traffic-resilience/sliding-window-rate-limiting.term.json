@@ -16,13 +16,7 @@
   "examples": [],
   "sources": [
     {
-      "title": "# `Hammer.Redis.SlidingWindow`",
-      "url": "https://hexdocs.pm/hammer_backend_redis/Hammer.Redis.SlidingWindow.md",
-      "kind": "official",
-      "checked": "2027-01-02"
-    },
-    {
-      "title": "rate limiting algorithms",
+      "title": "Rate Limiting Algorithms Mapped to Traffic Patterns - Vercel",
       "url": "https://vercel.com/i/rate-limiting-algorithms",
       "kind": "official",
       "checked": "2027-01-02"
@@ -34,7 +28,7 @@
       "checked": "2027-01-02"
     },
     {
-      "title": "www.percona.com",
+      "title": "Rate Limiting Strategies with Valkey/Redis - Percona",
       "url": "https://www.percona.com/?p=35685",
       "kind": "official",
       "checked": "2027-01-02"
@@ -50,6 +44,12 @@
       "url": "https://blog.cloudflare.com/counting-things-a-lot-of-different-things/",
       "kind": "trade",
       "checked": "2027-01-01"
+    },
+    {
+      "title": "# `Hammer.Redis.SlidingWindow`",
+      "url": "https://hexdocs.pm/hammer_backend_redis/Hammer.Redis.SlidingWindow.md",
+      "kind": "community",
+      "checked": "2027-01-02"
     }
   ]
 }

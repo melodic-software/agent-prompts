@@ -11,7 +11,12 @@
     "blender modifier with a ratio slider that eats triangles",
     "i drag a slider to ten percent and the statue still looks nearly the same",
     "fewer triangles same shape automatically",
-    "like saving a photo smaller, but for a 3d figure"
+    "like saving a photo smaller, but for a 3d figure",
+    "decimation",
+    "culling",
+    "mesh simplification",
+    "polygon reduction",
+    "strand decimation"
   ],
   "examples": [
     {

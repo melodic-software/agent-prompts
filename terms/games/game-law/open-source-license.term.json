@@ -1,0 +1,43 @@
+{
+  "term": "Open source license",
+  "aka": ["OSS license"],
+  "meaning": "Terms that let anyone use and change code, under stated conditions.",
+  "definition": "Software license granting anyone rights to use, study, modify and redistribute source code.",
+  "phrases": [
+    "what license do I put on my code repository",
+    "can I use this library in a commercial product",
+    "legal file that lets others reuse my project",
+    "free code online, what am I allowed to do",
+    "list of licenses for the components we ship",
+    "choose between strict sharing and do anything terms",
+    "project has no license, may I copy it",
+    "terms that allow forking"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Nuke Third Party Libraries and Fonts",
+      "url": "https://learn.foundry.com/nuke/17.1/content/resources/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Legal Side of Open Source",
+      "url": "https://opensource.guide/legal/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Licensing a repository",
+      "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Developer Certificate of Origin",
+      "url": "https://en.wikipedia.org/wiki/Developer_Certificate_of_Origin",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

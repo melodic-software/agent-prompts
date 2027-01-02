@@ -16,34 +16,34 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "The Checker Framework Manual",
       "url": "https://checkerframework.org/manual/",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "cs.au.dk",
-      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Type system concepts — typing documentation",
+      "title": "Type system concepts, Python typing specification",
       "url": "https://typing.python.org/en/latest/spec/concepts.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
+      "title": "Static Program Analysis, Møller and Schwartzbach",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Academic Prototyping - The Fuzzing Book",
       "url": "https://www.fuzzingbook.org/html/AcademicPrototyping.html",
-      "kind": "trade",
+      "kind": "academic",
       "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
     }
   ]
 }

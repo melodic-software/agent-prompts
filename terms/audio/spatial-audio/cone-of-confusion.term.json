@@ -1,0 +1,37 @@
+{
+  "term": "Cone of confusion",
+  "aka": [],
+  "meaning": "Places around your head that send almost the same clues to both ears, so you mix up front, back, above or below.",
+  "definition": "Set of source directions giving nearly identical time and level differences between ears, making localization ambiguous.",
+  "phrases": [
+    "cannot tell if a sound is in front or behind",
+    "headphone game enemies sound ahead but are behind",
+    "up and down positions sound identical to me",
+    "why turning your head helps locate noises",
+    "front back mix ups in virtual surround",
+    "two spots produce the same ear differences",
+    "players shoot the wrong way after hearing footsteps",
+    "ambiguous directions sideways from the ears"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Virtual Reality",
+      "url": "https://lavalle.pl/vr/vrbooka4.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "5 Physiological acoustics, psychoacoustics and perception",
+      "url": "https://www.tonmeister.ca/main/textbook/intro_to_sound_recordingch6.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ambisonic decoding",
+      "url": "https://en.wikipedia.org/wiki/Ambisonic_decoding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

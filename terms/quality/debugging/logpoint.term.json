@@ -1,0 +1,31 @@
+{
+  "term": "Logpoint",
+  "aka": ["tracepoint"],
+  "meaning": "A marker in your editor that prints a value when the code passes it, without stopping and without editing the code.",
+  "definition": "Breakpoint that logs a message and lets execution continue instead of suspending it.",
+  "phrases": [
+    "Print a value at this line without changing the code",
+    "I need debug messages but cannot pause the live server",
+    "A breakpoint that only writes a message, is there one?",
+    "Watch a variable each time a line runs without halting",
+    "Stopping breaks the timing; how do I just record values?",
+    "VS Code diamond marker that outputs text",
+    "temporary print without redeploying",
+    "Trace a hot loop from the debugger and keep it running"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Use breakpoints in the Visual Studio debugger",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/debugger/using-breakpoints",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Breakpoint",
+      "url": "https://en.wikipedia.org/wiki/Breakpoint",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

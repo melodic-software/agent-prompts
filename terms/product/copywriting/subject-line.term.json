@@ -1,0 +1,49 @@
+{
+  "term": "Subject line",
+  "aka": ["email subject line"],
+  "meaning": "The one line you see in your inbox next to the sender, which makes you open a message or skip it.",
+  "definition": "Short headline of an email that the inbox shows before the message is opened.",
+  "phrases": [
+    "nobody opens my newsletter, what do I change",
+    "the title of an email in the inbox list",
+    "write me something catchy so people click the mail",
+    "the bold line beside the sender name",
+    "how long should the heading of a message be on phones",
+    "my mails land unread, maybe the first line they see",
+    "beginner: the name you give an email before sending",
+    "test two different titles for the same mailing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Complying with COPPA: Frequently Asked Questions (FTC)",
+      "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Search Engines: Information Retrieval in Practice",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Indicator of compromise",
+      "url": "https://en.wikipedia.org/wiki/Indicator_of_compromise",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "How To Write Emails: The Conversion Copywriter's Approach",
+      "url": "https://copyhackers.com/2023/10/how-to-write-emails/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dunning Management: How To Recover Failed Payments and Reduce Involuntary Churn",
+      "url": "https://www.bigcommerce.com/articles/ecommerce/dunning-management/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

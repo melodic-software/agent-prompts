@@ -16,15 +16,9 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "19 Partial Dependence Plot (PDP) – Interpretable Machine Learning",
-      "url": "https://christophm.github.io/interpretable-ml-book/pdp.html",
-      "kind": "trade",
+      "title": "AWS Glossary - AWS Glossary",
+      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
@@ -34,21 +28,27 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "What is Data Leakage in Machine Learning? | IBM",
-      "url": "https://www.ibm.com/think/topics/data-leakage-machine-learning",
+      "title": "Motion In-Betweening with Phase Manifolds",
+      "url": "https://diglib.eg.org/server/api/core/bitstreams/42cb32af-1047-4413-83e4-7dea7f446bdb/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Partial Dependence Plot (PDP) - Interpretable Machine Learning",
+      "url": "https://christophm.github.io/interpretable-ml-book/pdp.html",
       "kind": "trade",
       "checked": "2027-01-01"
     },
     {
-      "title": "AWS Glossary - AWS Glossary",
-      "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "diglib.eg.org",
-      "url": "https://diglib.eg.org/server/api/core/bitstreams/42cb32af-1047-4413-83e4-7dea7f446bdb/content",
-      "kind": "academic",
+      "title": "What is data leakage in machine learning?, IBM",
+      "url": "https://www.ibm.com/think/topics/data-leakage-machine-learning",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

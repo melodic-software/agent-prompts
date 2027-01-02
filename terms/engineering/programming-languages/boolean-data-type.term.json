@@ -16,19 +16,13 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Intel® Open Image Denoise",
+      "title": "Intel Open Image Denoise Documentation",
       "url": "https://www.openimagedenoise.org/documentation.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "The OpenGL® Shading Language, Version 4.60.8",
+      "title": "The OpenGL Shading Language 4.60 Specification",
       "url": "https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.html",
       "kind": "official",
       "checked": "2027-01-01"
@@ -40,7 +34,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "seaborn.violinplot — seaborn 0.13.2 documentation",
+      "title": "seaborn.violinplot - seaborn",
       "url": "https://seaborn.pydata.org/generated/seaborn.violinplot.html",
       "kind": "official",
       "checked": "2027-01-01"
@@ -49,6 +43,12 @@
       "title": "GDScript reference — Godot Engine (stable) documentation in English",
       "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

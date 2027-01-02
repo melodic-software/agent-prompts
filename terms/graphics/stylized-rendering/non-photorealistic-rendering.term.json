@@ -1,0 +1,43 @@
+{
+  "term": "Non-photorealistic rendering",
+  "aka": ["NPR", "stylized rendering"],
+  "meaning": "Making computer graphics look drawn, painted or cartoon-like on purpose rather than like a real photo.",
+  "definition": "Rendering that pursues artistic or illustrative looks instead of photorealism.",
+  "phrases": [
+    "I want my 3D game to look like a drawing",
+    "make renders that do not try to look real",
+    "what is the umbrella word for cartoon and sketch shaders",
+    "game that looks like a moving watercolor or comic",
+    "3D graphics that look hand painted on purpose",
+    "opposite of lifelike graphics in computer rendering",
+    "research field about computers drawing like artists",
+    "technical manual pictures with flat colors and clear outlines"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cartoon Style Rendering",
+      "url": "https://cg.tuwien.ac.at/courses/Seminar/WS2007/comicstyle.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Mitchell team fortress",
+      "url": "https://www.cs.princeton.edu/courses/archive/fall07/cos597B/papers/mitchell-team-fortress.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Computer-Generated Watercolor, University of Washington",
+      "url": "https://grail.cs.washington.edu/projects/watercolor/paper_small.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Non-photorealistic rendering",
+      "url": "https://en.wikipedia.org/wiki/Non-photorealistic_rendering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

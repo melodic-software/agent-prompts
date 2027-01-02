@@ -1,0 +1,31 @@
+{
+  "term": "Consent management platform",
+  "aka": ["CMP"],
+  "meaning": "A tool that asks visitors what tracking they allow, remembers it and tells the other scripts.",
+  "definition": "Software that collects, records and passes users' consent choices to a site's tags and vendors.",
+  "phrases": [
+    "tool that runs the cookie popup for my site",
+    "block trackers until people agree",
+    "keep proof of what each visitor accepted",
+    "ad network requires TCF consent strings",
+    "OneTrust or Cookiebot is what kind of product",
+    "pass accept or reject to all analytics tags",
+    "manage tracking permissions across our websites",
+    "something to handle cookie choices automatically"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Identity, Profiles and Pseudonyms in the Digital Environment",
+      "url": "https://ora.ox.ac.uk/objects/uuid:16f039b8-f49e-49fb-acb2-0e2e45ac62c3/files/rj96021734",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "CMP Definition - What is a Consent Management Platform (CMP)?",
+      "url": "https://techterms.com/definition/cmp",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

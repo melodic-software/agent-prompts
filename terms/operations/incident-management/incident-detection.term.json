@@ -1,0 +1,31 @@
+{
+  "term": "Incident detection",
+  "aka": ["detection"],
+  "meaning": "The moment and means by which you find out something has broken.",
+  "definition": "Phase of incident response in which monitoring or a person notices that something is wrong.",
+  "phrases": [
+    "customers told us before our monitoring did",
+    "how do we find out faster that it broke",
+    "the step where someone first notices the problem",
+    "it was broken for hours and nobody knew",
+    "timeline entry for when we became aware",
+    "improve alarms so we notice issues early",
+    "spotting trouble before users complain",
+    "first stage of handling an outage"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for designing an incident management (IcM) process - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/incident-response",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incident Response Lifecycle: Stages and Best Practices | Atlassian",
+      "url": "https://www.atlassian.com/incident-management/incident-response/lifecycle",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

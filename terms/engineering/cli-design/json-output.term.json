@@ -1,0 +1,37 @@
+{
+  "term": "JSON output",
+  "aka": [],
+  "meaning": "A setting that makes a command print structured data that scripts can read reliably, not decorated text.",
+  "definition": "Machine-readable output in JSON, printed by a command for programs to parse.",
+  "phrases": [
+    "let scripts read my command results without scraping text",
+    "add a --json flag to my tool",
+    "parsing columns with awk keeps breaking",
+    "output that jq can process",
+    "structured printing option for automation",
+    "my AI agent needs to parse what the command says",
+    "machine friendly mode besides the pretty one",
+    "print results as key value objects"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Go Modules Reference",
+      "url": "https://go.dev/ref/mod",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "terraform validate command reference",
+      "url": "https://developer.hashicorp.com/terraform/cli/commands/validate",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Shrinking",
+  "aka": ["counterexample shrinking", "test case shrinking"],
+  "meaning": "After a random test finds a huge input that breaks the code, the tool automatically cuts it down to the smallest, simplest input that still fails.",
+  "definition": "Automatic reduction of a failing input to a simpler counterexample that still fails.",
+  "phrases": [
+    "random test failed with a giant messy input, I can't see the cause",
+    "I want the simplest example that still triggers the bug",
+    "Hypothesis reports a tiny failing list instead of the long one it found",
+    "the failing input is ten thousand lines long, which three lines really matter",
+    "hypothesis printed 'falsifying example' with just a zero, how did it get so small",
+    "the tool keeps cutting bits off the bad input while the bug still shows",
+    "cut failing input down to minimum",
+    "doctor drops foods one by one until only the rash maker is left"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Integrated vs type based shrinking - Hypothesis",
+      "url": "https://hypothesis.works/articles/integrated-shrinking/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reducing Failure-Inducing Inputs, The Debugging Book",
+      "url": "https://www.debuggingbook.org/html/DeltaDebugger.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

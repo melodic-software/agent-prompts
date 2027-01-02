@@ -1,0 +1,37 @@
+{
+  "term": "Structured logging",
+  "aka": ["structured logs"],
+  "meaning": "Programs write their diary entries as named fields, such as user, order and duration, instead of free sentences, so that computers can search and count them.",
+  "definition": "Logging that emits records with consistent, typed, named fields, often as JSON.",
+  "phrases": [
+    "searching our log text with regex is a nightmare",
+    "write log lines as JSON with fields",
+    "log viewer where I can filter by user and status",
+    "want to count failed logins per user but our messages are just prose",
+    "serilog in c# keeps the order number as its own property instead of gluing text",
+    "instead of 'user bob bought 3' i see {\"user\":\"bob\",\"count\":3} in the file",
+    "machine readable log messages key value",
+    "secretary: a form with boxes to fill in instead of a handwritten letter, for program messages"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Logs | OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/concepts/signals/logs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reliability Maturity Model - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/maturity-model",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Structured Logs | ClusterFuzz",
+      "url": "https://google.github.io/clusterfuzz/using-clusterfuzz/advanced/structured-logs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

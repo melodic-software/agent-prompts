@@ -1,0 +1,31 @@
+{
+  "term": "Protection ring",
+  "aka": ["Privilege ring", "CPU protection ring"],
+  "meaning": "The processor has built-in levels of trust: the system's core may do everything, while ordinary programs run at a lower level and are blocked from touching the hardware directly.",
+  "definition": "Hardware privilege level of a processor that limits what code running in it may do.",
+  "phrases": [
+    "why can a normal program not control the hardware directly",
+    "levels of trust inside the processor, drawn as circles around a core",
+    "anti-cheat software for games runs deeper than the game itself, what level",
+    "i put the cli instruction in my c program and it crashed, who forbids that",
+    "vanguard from valorant sits on level 0, my apps on 3, what are these numbers",
+    "onion picture in my textbook, system in the middle, my apps in the outer skin",
+    "cpu trust levels zero to three",
+    "castle guide: king in the keep, peasants outside the walls, same inside a processor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Computer System Trail: Selected Works in System Design",
+      "url": "https://arxiv.org/pdf/2603.28777",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Protection ring",
+      "url": "https://en.wikipedia.org/wiki/Protection_ring",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

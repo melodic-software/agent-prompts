@@ -1,0 +1,49 @@
+{
+  "term": "Dockerfile",
+  "aka": ["Containerfile"],
+  "meaning": "The recipe file that says how to pack your program and everything it needs into one runnable bundle.",
+  "definition": "Text file of instructions from which a container image is built.",
+  "phrases": [
+    "recipe file to package my app with its dependencies",
+    "text file that starts with FROM and RUN",
+    "how do I make my program run the same anywhere",
+    "write instructions to build the container",
+    "the file in the repo with install steps and a start command",
+    "build fails on a copy line in that recipe",
+    "I want my project boxed up for deployment",
+    "docker file thing beginners write first"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding the image layers",
+      "url": "https://docs.docker.com/get-started/docker-concepts/building-images/understanding-image-layers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Create and deploy Linux Builds - PlayFab | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/xbox/playfab/multiplayer/servers/deploying-linux-based-builds",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pipeline Syntax, Jenkins User Handbook",
+      "url": "https://www.jenkins.io/doc/book/pipeline/syntax/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Getting Started",
+      "url": "https://testcontainers.com/getting-started/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dotnet logo",
+      "url": "https://blog.jetbrains.com/dotnet/2023/10/24/how-to-use-testcontainers-with-dotnet-unit-tests/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

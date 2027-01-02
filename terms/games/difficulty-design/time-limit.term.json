@@ -1,0 +1,51 @@
+{
+  "term": "Time limit",
+  "aka": [],
+  "meaning": "A clock runs down while you play, and if you have not finished when it reaches zero, you lose or miss out.",
+  "definition": "Rule allowing a fixed time to complete a task, often shown as a countdown timer.",
+  "phrases": [
+    "clock runs out before I reach the end of the stage",
+    "put players under pressure so they stop dawdling",
+    "Majora's Mask gives me three days before the moon falls",
+    "people should hurry through the bomb mission or else everything explodes",
+    "super mario bros. music gets hectic when the number in the corner is nearly zero",
+    "numbers at the top go down and at zero i'm dead",
+    "seconds ticking away, hurry, game over",
+    "cooking exam in a game: bell rings, knife down, too slow means you failed"
+  ],
+  "examples": [
+    {
+      "work": "The Legend of Zelda: Majora's Mask",
+      "kind": "game",
+      "year": 2000,
+      "how": "Three days remain until the moon falls, unless time is reset."
+    },
+    {
+      "work": "Crazy Taxi",
+      "kind": "game",
+      "year": 1999,
+      "how": "Delivering passengers quickly earns more seconds to keep driving."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Xbox Accessibility Guideline 116: Time limits",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/116",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crowd control (video games)",
+      "url": "https://en.wikipedia.org/wiki/Crowd_control_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Worlds of Design: When the Clock's Ticking | EN World D&D & Tabletop RPG News & Reviews",
+      "url": "https://www.enworld.org/goto/post?id=9754364",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

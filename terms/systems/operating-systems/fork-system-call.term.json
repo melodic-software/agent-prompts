@@ -1,0 +1,37 @@
+{
+  "term": "Fork (system call)",
+  "aka": [],
+  "meaning": "A running program duplicates itself, giving two processes that continue from the same point.",
+  "definition": "Unix system call that creates a child process as a copy of the calling process.",
+  "phrases": [
+    "make my program clone itself to handle another job",
+    "printed line shows up twice after splitting the process",
+    "how Unix creates a new process",
+    "child and parent get different return values",
+    "Redis saves a snapshot by copying itself",
+    "too many copies crashed the machine, a bomb",
+    "system call that returns zero in the new one",
+    "split program into parent and child"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "fork(2)",
+      "url": "https://man7.org/linux/man-pages/man2/fork.2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "kqueue(2), FreeBSD manual page",
+      "url": "https://man.freebsd.org/cgi/man.cgi?query=kqueue&sektion=2",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fork–exec",
+      "url": "https://en.wikipedia.org/wiki/Fork%E2%80%93exec",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

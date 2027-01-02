@@ -16,27 +16,27 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of video game terms",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Input | Android NDK | Android Developers",
+      "title": "Android NDK reference: Input",
       "url": "https://developer.android.com/ndk/reference/group/input",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "documents.blackmagicdesign.com",
+      "title": "DaVinci Resolve 17 Reference Manual",
       "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Understanding Success Criterion 2.5.7: Dragging Movements | WAI | W3C",
+      "title": "Understanding Success Criterion 2.5.7: Dragging Movements",
       "url": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

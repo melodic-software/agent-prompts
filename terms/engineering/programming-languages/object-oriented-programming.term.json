@@ -16,45 +16,45 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "The Onion Architecture : part 1 | Programming with Palermo",
-      "url": "https://jeffreypalermo.com/2008/07/the-onion-architecture-part-1/",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "cs.cornell.edu",
-      "url": "https://cs.cornell.edu/courses/cs5152/2024sp/lectures/lecture5/slides-5.pdf",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "arxiv.org",
-      "url": "https://arxiv.org/pdf/2512.17429",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Verse Glossary | Fortnite Documentation | Epic Developer Community",
       "url": "https://dev.epicgames.com/documentation/fortnite/verse-glossary",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Prototype · Design Patterns Revisited · Game Programming Patterns",
-      "url": "https://gameprogrammingpatterns.com/prototype.html",
+      "title": "Game Architecture Revisited",
+      "url": "https://cs.cornell.edu/courses/cs5152/2024sp/lectures/lecture5/slides-5.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Democratizing Scalable Cloud Applications: Transactional Stateful Functions on Streaming Dataflows",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Study and Implementation of Turn-Based Combat Systems in Role-Playing Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/9eb57411-982e-4e64-ad57-377a5eb78f19/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Onion Architecture: part 1",
+      "url": "https://jeffreypalermo.com/2008/07/the-onion-architecture-part-1/",
       "kind": "trade",
       "checked": "2027-01-01"
     },
     {
-      "title": "aaltodoc.aalto.fi",
-      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/9eb57411-982e-4e64-ad57-377a5eb78f19/content",
-      "kind": "academic",
+      "title": "Prototype · Design Patterns Revisited · Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/prototype.html",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

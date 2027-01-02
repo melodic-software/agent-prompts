@@ -1,0 +1,49 @@
+{
+  "term": "Embedding model",
+  "aka": [],
+  "meaning": "The AI that turns text into a list of numbers, so things with similar meaning end up close together.",
+  "definition": "Model that maps text, images or other items to embeddings whose closeness reflects similarity of meaning.",
+  "phrases": [
+    "what turns my sentences into numbers for search",
+    "which model do I use to find similar documents",
+    "the second model next to the chatbot for lookup",
+    "compare meaning of two texts by computer",
+    "API that gives back a long list of decimals",
+    "choose a model for searching in many languages",
+    "vectorizer for my knowledge base",
+    "robot that converts words to coordinates"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Searching for Best Practices in Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/html/2407.01219v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Latent space",
+      "url": "https://en.wikipedia.org/wiki/Latent_space",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Multimodal embeddings | Video Glossary | Mux",
+      "url": "https://www.mux.com/video-glossary/multimodal-embeddings",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is a Vector Database? | IBM",
+      "url": "https://www.ibm.com/think/topics/vector-database",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Introduction to Matryoshka Embedding Models (Hugging Face)",
+      "url": "https://huggingface.co/blog/matryoshka",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

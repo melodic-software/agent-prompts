@@ -1,0 +1,31 @@
+{
+  "term": "Signal",
+  "aka": ["reactive signal"],
+  "meaning": "A small container for a changing value in app code that remembers who reads it, so a change refreshes just those spots on the screen.",
+  "definition": "Reactive value that tracks its readers and notifies them when it changes.",
+  "phrases": [
+    "value that automatically updates only the text that uses it",
+    "want one number to change without redrawing the whole component",
+    "Solid and Angular counter examples read the value by calling a function",
+    "a ticking clock in the corner redraws my entire react tree",
+    "preact has a little box with .value inside, and the text on the page follows along",
+    "only the digit changes, the console.log in my component doesn't run again",
+    "value that knows its readers",
+    "thermostat that tells just the right radiators by itself when the number is changed"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Signals, Angular",
+      "url": "https://angular.dev/guide/signals",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vue.js: Reactivity in Depth",
+      "url": "https://vuejs.org/guide/extras/reactivity-in-depth.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

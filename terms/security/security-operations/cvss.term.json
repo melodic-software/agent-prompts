@@ -1,0 +1,49 @@
+{
+  "term": "CVSS",
+  "aka": ["Common Vulnerability Scoring System"],
+  "meaning": "A zero to ten score saying how bad a security flaw is, worked out from set questions.",
+  "definition": "FIRST standard that scores vulnerability severity from 0 to 10 using defined metrics.",
+  "phrases": [
+    "Security flaw rated 9.8, what does that number mean?",
+    "how to score how serious a vulnerability is",
+    "sort our findings by severity in a standard way",
+    "string of letters like AV N AC L next to a bug",
+    "advisory says critical with a score out of ten",
+    "calculator for rating a security hole",
+    "which flaws do we patch first by official rating",
+    "is a high score the same as likely to be exploited"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSIRT Services Framework (FIRST)",
+      "url": "https://www.first.org/standards/frameworks/csirts/csirt_services_framework_v2.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "BOD 22-01 (CISA)",
+      "url": "https://www.cisa.gov/news-events/directives/bod-22-01-reducing-significant-risk-known-exploited-vulnerabilities",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulnerability (computer security)",
+      "url": "https://en.wikipedia.org/wiki/Vulnerability_(computer_security)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OWASP Abuse Case Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Abuse_Case_Cheat_Sheet.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Risk-based vulnerability management principles (Tenable)",
+      "url": "https://www.tenable.com/principles/risk-based-vulnerability-management-principles",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

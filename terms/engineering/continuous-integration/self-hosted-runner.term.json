@@ -1,0 +1,31 @@
+{
+  "term": "Self-hosted runner",
+  "aka": [],
+  "meaning": "Your own computer set up to carry out the automatic builds and tests, instead of the service's machines.",
+  "definition": "Runner that the user operates and registers with a CI service to run jobs.",
+  "phrases": [
+    "Run GitHub builds on my own server",
+    "my tests need a graphics card the cloud does not offer",
+    "build minutes are too expensive, use our hardware",
+    "connect our office machine to the pipeline",
+    "jobs must reach a private network",
+    "register a computer to pick up workflow jobs",
+    "own machine for CI",
+    "iOS builds on a Mac in our closet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Self-hosted runners reference, GitHub Docs",
+      "url": "https://docs.github.com/en/actions/reference/runners/self-hosted-runners",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SLSA: Producing artifacts",
+      "url": "https://slsa.dev/spec/v1.0/requirements",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

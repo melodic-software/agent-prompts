@@ -1,0 +1,31 @@
+{
+  "term": "exec",
+  "aka": [],
+  "meaning": "The running program swaps itself out for another program while keeping the same process number.",
+  "definition": "Unix system call family that replaces the calling process’s program with a new one.",
+  "phrases": [
+    "how does a shell actually start a program",
+    "replace my script process with the server so signals reach it",
+    "docker entrypoint script should hand over to the app",
+    "launch another program without making a new process ID",
+    "code after this call never runs",
+    "the second half of starting a process on Unix",
+    "execve, execvp family of calls",
+    "run program in place of me"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "posix_spawn - The Open Group Base Specifications",
+      "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/posix_spawn.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fork–exec",
+      "url": "https://en.wikipedia.org/wiki/Fork%E2%80%93exec",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

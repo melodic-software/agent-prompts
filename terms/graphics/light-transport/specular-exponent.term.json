@@ -16,27 +16,15 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer graphics",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
-      "kind": "reference",
+      "title": "Cameras, lights, and points of interest in After Effects | After Effects",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/camera-layer/cameras-lights-points-interest.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "cs.princeton.edu",
+      "title": "Mitchell team fortress",
       "url": "https://www.cs.princeton.edu/courses/archive/fall07/cos597B/papers/mitchell-team-fortress.pdf",
       "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "LearnOpenGL - Basic Lighting",
-      "url": "https://learnopengl.com/Lighting/Basic-Lighting",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "steamcdn-a.akamaihd.net",
-      "url": "https://steamcdn-a.akamaihd.net/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf",
-      "kind": "trade",
       "checked": "2027-01-01"
     },
     {
@@ -46,9 +34,21 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Cameras, lights, and points of interest in After Effects | After Effects",
-      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/camera-layer/cameras-lights-points-interest.html",
-      "kind": "official",
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Basic Lighting, LearnOpenGL",
+      "url": "https://learnopengl.com/Lighting/Basic-Lighting",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Illustrative Rendering in Team Fortress 2",
+      "url": "https://steamcdn-a.akamaihd.net/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

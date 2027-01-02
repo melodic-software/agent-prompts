@@ -1,0 +1,37 @@
+{
+  "term": "Unbiased rendering",
+  "aka": ["unbiased"],
+  "meaning": "Rendering that takes no shortcuts, so on average it is exactly right and only grainy until finished.",
+  "definition": "Rendering whose estimator's expected value equals the true result, so error appears only as noise.",
+  "phrases": [
+    "renderer that gets more correct the longer it runs",
+    "no cheating shortcuts in light calculation",
+    "only noise, no systematic error in the image",
+    "what do render engines mean by physically exact mode",
+    "average of many renders matches reality",
+    "should I use the accurate grainy mode or the smooth approximate one",
+    "Maxwell renderer style accuracy claim",
+    "errors that vanish on average with more samples"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Neural Visibility Cache forReal-Time Light Sampling",
+      "url": "https://arxiv.org/html/2506.05930v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon surfaces for robust, unbiased volumetric density estimation",
+      "url": "https://par.nsf.gov/servlets/purl/10106612",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Biased rendering",
+      "url": "https://en.wikipedia.org/wiki/Biased_rendering",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

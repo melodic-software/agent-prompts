@@ -1,0 +1,43 @@
+{
+  "term": "Privilege escalation",
+  "aka": ["Elevation of privilege", "EoP"],
+  "meaning": "A user or intruder ends up able to do more than they should, such as a normal account acting like an administrator.",
+  "definition": "Attack or flaw by which someone gains access rights beyond those granted to them.",
+  "phrases": [
+    "A normal user became admin, how?",
+    "Hacker got more permissions after breaking into a low account",
+    "Check that members cannot do owner-only things",
+    "My game lets guests run moderator commands",
+    "bug where you gain rights you were never given",
+    "How do attackers go from small foothold to full control?",
+    "root access from an ordinary login",
+    "permissions went up by themselves, what is the security term?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft Threat Modeling Tool threats",
+      "url": "https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Computer security",
+      "url": "https://en.wikipedia.org/wiki/Computer_security",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Privilege Escalation? | IBM",
+      "url": "https://www.ibm.com/think/topics/privilege-escalation",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Access control vulnerabilities and privilege escalation, PortSwigger",
+      "url": "https://portswigger.net/web-security/access-control",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

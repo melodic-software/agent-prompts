@@ -16,12 +16,6 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Verse Glossary | Fortnite Documentation | Epic Developer Community",
       "url": "https://dev.epicgames.com/documentation/fortnite/verse-glossary",
       "kind": "official",
@@ -31,6 +25,12 @@
       "title": "Reading 14: Recursion",
       "url": "https://web.mit.edu/6.031/www/sp22/classes/14-recursion/",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

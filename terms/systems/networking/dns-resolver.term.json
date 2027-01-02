@@ -1,0 +1,37 @@
+{
+  "term": "DNS resolver",
+  "aka": [],
+  "meaning": "The service that takes a website name and goes to find the number behind it for your device.",
+  "definition": "DNS client or server that answers an application’s name lookup by querying name servers.",
+  "phrases": [
+    "change my DNS to 1.1.1.1, what is that server doing",
+    "website name does not turn into an address",
+    "who does the looking up of domain names for my computer",
+    "internet works by IP but not by name",
+    "setting in router for primary and secondary DNS",
+    "server that asks other name servers and caches answers",
+    "/etc/resolv.conf points to what",
+    "the address finder for web names"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 7858: DNS over Transport Layer Security",
+      "url": "https://www.rfc-editor.org/rfc/rfc7858.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain Name System",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Subscribe to receive notifications of new posts:",
+      "url": "https://blog.cloudflare.com/introducing-0-rtt/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

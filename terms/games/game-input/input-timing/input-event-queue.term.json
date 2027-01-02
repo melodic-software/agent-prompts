@@ -1,0 +1,31 @@
+{
+  "term": "Input event queue",
+  "aka": ["input queue"],
+  "meaning": "Key presses and mouse moves wait in line, in the order they happened, until the program gets round to dealing with them.",
+  "definition": "Buffer holding input events in arrival order until the program processes them.",
+  "phrases": [
+    "fast key presses get lost when the game stutters",
+    "keep every press in the right order until my program handles it",
+    "computer froze, then everything I had typed appeared at once",
+    "my combo comes out in the wrong order when the computer is slow",
+    "windows programs fetch clicks one by one with getmessage, where do the others wait",
+    "the screen hangs, i hit five keys, and then all five things happen in a row",
+    "waiting line for key presses",
+    "like order slips in a kitchen: first press in, first press cooked"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Android NDK reference: Input",
+      "url": "https://developer.android.com/ndk/reference/group/input",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Message queue",
+      "url": "https://en.wikipedia.org/wiki/Message_queue",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

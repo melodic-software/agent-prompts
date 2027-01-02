@@ -1,0 +1,31 @@
+{
+  "term": "LLM gateway",
+  "aka": ["AI gateway", "model gateway"],
+  "meaning": "A middleman that all your AI requests pass through, so keys, spending, logs and backup providers are managed in one place.",
+  "definition": "Proxy between applications and model providers that centralizes routing, keys, limits, logging and failover.",
+  "phrases": [
+    "one place to manage all our AI provider keys",
+    "switch between model companies without changing code",
+    "track and cap what each team spends on AI",
+    "automatically use a backup when the AI provider is down",
+    "single entry point for every model call",
+    "proxy in front of the chatbot APIs",
+    "log all prompts across the company centrally",
+    "traffic cop between my apps and the robots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Manage costs effectively (Claude Code documentation)",
+      "url": "https://code.claude.com/docs/en/costs",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is An AI Gateway? | IBM",
+      "url": "https://www.ibm.com/think/topics/ai-gateway",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

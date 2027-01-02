@@ -11,7 +11,10 @@
     "windows 7 set to arabic has the start button at the bottom right",
     "everything on the screen swapped sides except the pictures",
     "swap left and right whole interface",
-    "a glove for the other hand: same app, sides exchanged, logo untouched"
+    "a glove for the other hand: same app, sides exchanged, logo untouched",
+    "bidirectionality",
+    "RTL",
+    "bidi"
   ],
   "examples": [],
   "sources": [
@@ -22,7 +25,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "docs.godotengine.org",
+      "title": "Internationalizing games — Godot Engine (stable) documentation in English",
       "url": "https://docs.godotengine.org/en/stable/tutorials/i18n/internationalizing_games.html",
       "kind": "official",
       "checked": "2027-01-01"

@@ -1,0 +1,31 @@
+{
+  "term": "Stroke (vector graphics)",
+  "aka": ["stroke"],
+  "meaning": "The visible line drawn along the edge of a shape, with its own thickness and color, separate from the color inside.",
+  "definition": "Paint applied along a vector path, with its own width, color, line joins and line caps.",
+  "phrases": [
+    "give my shape a colored border line in SVG",
+    "change how thick the icon lines are",
+    "the line around a shape, not the color inside",
+    "outline of the drawing disappears or gets fat when scaled",
+    "draw only the edge of a circle, no fill",
+    "canvas setting for the pen line around a figure",
+    "icon set lines have uneven thickness",
+    "what is the opposite of fill in a drawing app"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Stroke an object in Illustrator",
+      "url": "https://helpx.adobe.com/illustrator/using/stroke-object.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "vector-effect - SVG - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/vector-effect",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Flexbox",
+  "aka": ["flex layout", "CSS flexible box layout"],
+  "meaning": "Items in a row or column share out the space, stretch, shrink and line up neatly without hand measuring.",
+  "definition": "CSS layout model that distributes space among items along one axis, growing and shrinking them.",
+  "phrases": [
+    "put boxes side by side and spread them evenly",
+    "how to center something both ways on a web page",
+    "row of buttons that shrink when the window narrows",
+    "one item takes all the leftover space in a bar",
+    "css for lining up things in one row",
+    "navigation bar with logo left and links right",
+    "make columns the same height without tricks",
+    "flexy box thing for arranging items"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Grid Layout Module Level 3, W3C",
+      "url": "https://www.w3.org/TR/css-grid-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tooltip – V3",
+      "url": "https://react-spectrum.adobe.com/v3/Tooltip.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Responsive web design",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebAIM - Web Accessibility In Mind",
+      "url": "https://webaim.org/blog/flexbox-and-the-screen-reader-experience/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Designing for the Unexpected, A List Apart",
+      "url": "https://alistapart.com/article/designing-for-the-unexpected/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

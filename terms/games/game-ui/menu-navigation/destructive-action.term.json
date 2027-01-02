@@ -1,0 +1,49 @@
+{
+  "term": "Destructive action",
+  "aka": [],
+  "meaning": "A command that wipes something out for good or is very hard to take back, like erasing an account, and is therefore often red and asks again.",
+  "definition": "Action that deletes or overwrites data or work, making loss permanent or recovery difficult.",
+  "phrases": [
+    "I deleted the whole folder by accident and it is gone",
+    "make the delete account button look dangerous and hard to hit",
+    "erasing a saved game makes me hold the button",
+    "customers keep wiping their whole account when they only wanted to sign out",
+    "github's danger zone, where i have to type the name of the project",
+    "this one is red while all the others are gray, and it scares me",
+    "red delete command, cannot be undone",
+    "the blasting switch on our site has a cover, does the erase button need one too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dialogs, GNOME Human Interface Guidelines",
+      "url": "https://developer.gnome.org/hig/patterns/feedback/dialogs.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "XBOX Accessibility Guideline 115 - Microsoft Game Dev | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/115",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Debug menu",
+      "url": "https://en.wikipedia.org/wiki/Debug_menu",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cancel vs Close: Design to Distinguish the Difference - Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/cancel-vs-close/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

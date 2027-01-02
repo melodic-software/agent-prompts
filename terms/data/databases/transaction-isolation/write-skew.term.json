@@ -1,0 +1,49 @@
+{
+  "term": "Write skew",
+  "aka": [],
+  "meaning": "Two jobs each check a rule, both find it fine, and each changes a different row; together they break the rule.",
+  "definition": "Anomaly in which transactions read overlapping data, write disjoint items and jointly break an invariant.",
+  "phrases": [
+    "both doctors went off call at once although one must stay",
+    "stop two simultaneous transactions from breaking a rule across several rows",
+    "meeting room got booked twice although each request checked first",
+    "each withdrawal looked at both accounts together, yet the sum went below zero",
+    "kleppmann's book, two players move different figures onto the same square",
+    "her change was allowed, my change was allowed, but together they are not",
+    "concurrent checks pass, different rows, rule broken",
+    "both flatmates see the other one is home, so both leave and nobody watches the oven"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Critique of ANSI SQL Isolation Levels",
+      "url": "https://arxiv.org/pdf/cs/0701157",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Snapshot isolation",
+      "url": "https://en.wikipedia.org/wiki/Snapshot_isolation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Jepsen: Snapshot Isolation",
+      "url": "https://jepsen.io/consistency/models/snapshot-isolation",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pat's Big Deal, and Transaction Coordination - Marc's Blog",
+      "url": "https://brooker.co.za/blog/2024/01/23/big-deal.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PostgreSQL wiki: SSI",
+      "url": "https://wiki.postgresql.org/wiki/SSI",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

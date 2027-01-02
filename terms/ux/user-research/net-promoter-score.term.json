@@ -1,0 +1,49 @@
+{
+  "term": "Net Promoter Score",
+  "aka": ["NPS"],
+  "meaning": "A single score from asking people how likely they are, zero to ten, to recommend you to a friend.",
+  "definition": "Loyalty metric: percentage of promoters minus detractors on a 0–10 recommendation question.",
+  "phrases": [
+    "the survey asking if I would recommend it to friends",
+    "zero to ten rating question after using an app",
+    "single number for how loyal customers are",
+    "subtract unhappy raters from enthusiastic ones",
+    "popup asking how likely are you to recommend us",
+    "measure whether people would tell others about our tool",
+    "management wants one satisfaction figure to track quarterly",
+    "score that can go below zero from customer answers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "NPS Survey: How to Run the Net Promoter Score Test | The Real Startup Book",
+      "url": "https://kromatic.com/real-startup-book/4-evaluative-product-experiments/net-promoter-score-survey/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Statsig Glossary - SaaS Product Metrics",
+      "url": "https://www.statsig.com/glossary/saas-product-metrics",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "In this guide",
+      "url": "https://www.usertesting.com/library/ebooks/benchmark-your-ux",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Net Promoter Score (NPS) | Glossary | ProductPlan",
+      "url": "https://www.productplan.com/glossary/net-promoter-score/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Measuring Perceived Usability (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/measuring-perceived-usability/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

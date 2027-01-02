@@ -1,0 +1,43 @@
+{
+  "term": "Error summary",
+  "aka": ["Validation summary", "Form error summary"],
+  "meaning": "After I press send, a box at the top of the page lists everything I got wrong, and each line takes me to the right spot.",
+  "definition": "List at the top of a form of all validation errors, each linked to its field.",
+  "phrases": [
+    "red box at the top lists all my mistakes after I press send",
+    "want one list of everything that is wrong, with links to each spot",
+    "government application said There is a problem and listed what to fix",
+    "blind visitors don't notice which of forty boxes failed, tell them all in one place first",
+    "nhs website puts a red framed list up top, clicking a line jumps to the box",
+    "after i hit send the page jumps up and says 3 things need fixing",
+    "list of form mistakes page top",
+    "like the teacher's note on the first page with everything wrong in my homework"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Error summary",
+      "url": "https://design-system.service.gov.uk/components/error-summary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Focus Management",
+      "url": "https://accessibility.arizona.edu/web-apps/focus-management",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "10 Design Guidelines for Reporting Errors in Forms",
+      "url": "https://www.nngroup.com/articles/errors-forms-design-guidelines/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Frustrating Design Patterns: Disabled Buttons",
+      "url": "https://www.smashingmagazine.com/2021/08/frustrating-design-patterns-disabled-buttons/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

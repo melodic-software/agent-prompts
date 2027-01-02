@@ -1,0 +1,49 @@
+{
+  "term": "Domain-driven design",
+  "aka": ["DDD"],
+  "meaning": "Building software around how the business actually works and talks, with developers and subject experts shaping the code’s concepts together.",
+  "definition": "Software design approach centering a domain model, built with domain experts in a ubiquitous language.",
+  "phrases": [
+    "design the code around how the business works",
+    "code names do not match what the experts say",
+    "that blue book by Eric Evans about modeling",
+    "approach for complicated business rules in big software",
+    "developers and specialists sharing one vocabulary in code",
+    "how to split a messy business app sensibly",
+    "architecture that starts from the business, not the database",
+    "domain something design, heard it at work"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "REL03-BP02 Build services focused on specific business domains and functionality - AWS Well-Architected Framework",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/rel03-bp02.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Use domain analysis to model microservices",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain-driven design",
+      "url": "https://en.wikipedia.org/wiki/Domain-driven_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain-Driven Design Reference",
+      "url": "https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Domain Driven Design",
+      "url": "https://martinfowler.com/bliki/DomainDrivenDesign.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

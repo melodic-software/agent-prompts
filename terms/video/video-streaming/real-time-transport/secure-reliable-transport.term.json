@@ -1,0 +1,56 @@
+{
+  "term": "Secure Reliable Transport",
+  "aka": ["SRT"],
+  "meaning": "A way to send live pictures from a remote place over the ordinary, unreliable internet, where lost pieces are sent again in time and outsiders cannot watch the feed.",
+  "definition": "Open UDP-based live video transport with latency-bounded retransmission and optional encryption.",
+  "phrases": [
+    "live feed from our event breaks up when it crosses the public internet",
+    "send camera pictures to the studio over bad internet, safely and with little delay",
+    "what remote sports crews use instead of a satellite truck",
+    "our church wants to send its camera to another town over normal internet without dropouts",
+    "the open protocol from haivision you can pick in obs instead of rtmp",
+    "wifi was awful but the studio still got a clean picture, just a second late",
+    "encrypted live camera feed over internet",
+    "armored courier for live pictures who goes back for every parcel that fell off"
+  ],
+  "examples": [
+    {
+      "work": "OBS Studio",
+      "kind": "software",
+      "year": null,
+      "how": "Can send a live stream to a server over this protocol."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Overview of Secure Reliable Transport in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/render-and-export/stream-video/overview-of-secure-reliable-transport.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 9317: Operational Considerations for Streaming Media",
+      "url": "https://www.rfc-editor.org/rfc/rfc9317.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Secure Reliable Transport",
+      "url": "https://en.wikipedia.org/wiki/Secure_Reliable_Transport",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is User Datagram Protocol (UDP) | Video Glossary | Mux",
+      "url": "https://www.mux.com/video-glossary/udp",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Haivision SRT on GitHub",
+      "url": "https://github.com/Haivision/srt",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

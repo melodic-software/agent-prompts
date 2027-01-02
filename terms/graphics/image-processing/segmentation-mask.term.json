@@ -1,0 +1,37 @@
+{
+  "term": "Segmentation mask",
+  "aka": [],
+  "meaning": "An overlay that marks exactly which dots of a picture belong to the person, the car or the sky.",
+  "definition": "Per-pixel label image marking which pixels belong to each object or class.",
+  "phrases": [
+    "get the exact outline of each object as an image",
+    "color-coded overlay showing what every pixel is",
+    "AI cutout shape of the dog in my photo",
+    "select just the shirt so it can be repainted",
+    "the black and white shape the detector outputs",
+    "training labels painted over photos",
+    "tell the editor which area to regenerate automatically",
+    "not a box, the precise silhouette"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Semantic segmentation",
+      "url": "https://docs.aws.amazon.com/sagemaker/latest/dg/semantic-segmentation.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Segment Anything",
+      "url": "https://en.wikipedia.org/wiki/Segment_Anything",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is semantic segmentation?",
+      "url": "https://www.ibm.com/topics/semantic-segmentation",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

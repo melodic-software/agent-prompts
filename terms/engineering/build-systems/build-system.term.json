@@ -1,0 +1,49 @@
+{
+  "term": "Build system",
+  "aka": ["build tool"],
+  "meaning": "The tool that automatically turns your code into a finished program, redoing only what changed.",
+  "definition": "Software that turns source files into finished outputs by running build rules in dependency order.",
+  "phrases": [
+    "one command that compiles and packages everything",
+    "Make, Bazel, Gradle, what is that category",
+    "stop running compile steps by hand in order",
+    "only rebuild the files I changed",
+    "tool that figures out what depends on what",
+    "which thing should drive compiling my C++ project",
+    "automate turning code into a shippable app",
+    "software that runs the compiler for all files"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "> ## Documentation Index",
+      "url": "https://bazel.build/basics/hermeticity.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Build Systems à la Carte",
+      "url": "https://www.microsoft.com/en-us/research/uploads/prod/2018/03/build-systems.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Standard C++ Modules - Clang documentation",
+      "url": "https://clang.llvm.org/docs/StandardCPlusPlusModules.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static Analysis Results Interchange Format (SARIF) Version 2.1.0, OASIS",
+      "url": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "List of build automation software",
+      "url": "https://en.wikipedia.org/wiki/List_of_build_automation_software",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

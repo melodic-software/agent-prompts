@@ -1,0 +1,49 @@
+{
+  "term": "Distributed transaction",
+  "aka": [],
+  "meaning": "One all-or-nothing operation that changes data in several separate databases or services, so that either every change happens or none does.",
+  "definition": "Transaction spanning several nodes or resources that commits or aborts atomically.",
+  "phrases": [
+    "money left one bank database but never arrived in the other",
+    "update two services together or not at all",
+    "save to several databases as a single all-or-nothing step",
+    "order was created but stock was not reduced on another server",
+    "one commit that covers more than one machine",
+    "XA and coordinator across databases, what is this called",
+    "rollback everywhere if one service fails",
+    "a shared save button for many computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Microsoft Learn: Transaction locking and row versioning guide",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Calvin: Fast Distributed Transactions for Partitioned Database Systems",
+      "url": "https://www.cs.umd.edu/~abadi/papers/calvin-sigmod12.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quorum (distributed computing)",
+      "url": "https://en.wikipedia.org/wiki/Quorum_(distributed_computing)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pattern: Saga",
+      "url": "https://microservices.io/patterns/data/saga.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

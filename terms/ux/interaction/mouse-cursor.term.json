@@ -1,0 +1,43 @@
+{
+  "term": "Mouse cursor",
+  "aka": ["mouse pointer", "pointer"],
+  "meaning": "The small arrow or hand on screen that moves with the mouse and changes shape depending on what it is over.",
+  "definition": "On-screen symbol showing where pointing-device input will act.",
+  "phrases": [
+    "the little arrow that follows my mouse",
+    "change the arrow into a hand over clickable things",
+    "custom sword shaped arrow for my game",
+    "the thing on screen turns into a spinning circle",
+    "hide the arrow while a video plays",
+    "I beam shape when hovering text",
+    "what moves around when you move the mouse",
+    "the arrow is offset from where clicks land"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Customizing the mouse cursor — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/inputs/custom_mouse_cursor.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pointer from FOLDOC",
+      "url": "https://foldoc.org/reference",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Pointing device",
+      "url": "https://en.wikipedia.org/wiki/Pointing_device",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Drag-and-Drop: How to Design for Ease of Use, Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/drag-drop/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

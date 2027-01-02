@@ -1,0 +1,37 @@
+{
+  "term": "Overreliance",
+  "aka": ["overreliance on AI"],
+  "meaning": "People believe and use what the smart assistant says without checking, even when it is wrong.",
+  "definition": "User error of accepting wrong or unsuitable AI output because trust exceeds the system's actual reliability.",
+  "phrases": [
+    "users just accept whatever the assistant writes without reading it",
+    "staff stopped double checking the computer answers and errors slipped through",
+    "how to stop people trusting the bot too much",
+    "someone copied made up facts from a chatbot into a report",
+    "I want users to verify suggestions before using them",
+    "people follow the machine even when it is obviously wrong",
+    "what is it when we depend too much on AI",
+    "developers merge generated code they never understood"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+      "url": "https://arxiv.org/abs/2102.09692",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Humanai capstonereport final",
+      "url": "https://ischool.berkeley.edu/sites/default/files/sproject_attachments/humanai_capstonereport-final.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Automation Bias - The Decision Lab",
+      "url": "https://thedecisionlab.com/biases/automation-bias",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

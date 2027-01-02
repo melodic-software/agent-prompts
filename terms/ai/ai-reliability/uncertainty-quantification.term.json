@@ -1,0 +1,37 @@
+{
+  "term": "Uncertainty quantification",
+  "aka": ["uncertainty estimation"],
+  "meaning": "Getting a measure of how much to trust each answer, so doubtful ones can be flagged.",
+  "definition": "Estimation of how uncertain a model is about its predictions or outputs.",
+  "phrases": [
+    "make the model tell me when it is not sure",
+    "put error bars on predictions",
+    "flag doubtful AI answers for a human",
+    "ask several times and see if answers disagree",
+    "how much should I trust this forecast",
+    "measure of doubt attached to each output",
+    "research on whether models know what they don’t know",
+    "robot should say maybe and how maybe"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Lagged features for time series forecasting",
+      "url": "https://scikit-learn.org/stable/auto_examples/applications/plot_time_series_lagged_features.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quantifying Point-Prediction Uncertainty in Neural Networks via Residual Estimation with an I/O Kernel",
+      "url": "https://arxiv.org/pdf/1906.00588",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Uncertainty Quantification | IBM",
+      "url": "https://www.ibm.com/think/topics/uncertainty-quantification",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

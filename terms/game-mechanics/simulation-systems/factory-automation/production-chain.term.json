@@ -1,0 +1,57 @@
+{
+  "term": "Production chain",
+  "aka": ["recipe chain", "crafting chain", "Processing chain"],
+  "meaning": "Raw materials pass through several workshops in turn, and each makes what the next one needs: grain becomes flour, flour becomes bread.",
+  "definition": "Sequence of production steps in which each output feeds the next, from raw material to finished product.",
+  "phrases": [
+    "grain to flour to bread, each made in another building",
+    "my bakery stands still because the mill delivers no flour",
+    "many steps from iron ore to a finished engine in Satisfactory",
+    "no beer in the tavern, and it turns out the barley farm is what's missing",
+    "the settlers, where the woodcutter, sawmill and toolmaker all wait on each other",
+    "sheep give wool, the wool goes to the weaver and the tailor makes coats from it",
+    "raw material to finished good steps",
+    "farmer gives to miller, miller gives to baker, baker gives to me"
+  ],
+  "examples": [
+    {
+      "work": "Anno 1800",
+      "kind": "game",
+      "year": 2019,
+      "how": "Consumer goods pass through several farms and factories."
+    },
+    {
+      "work": "Hay Day",
+      "kind": "game",
+      "year": 2012,
+      "how": "Wheat and other crops are processed into bread, feed and more."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PRODUCTION CHAIN | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/production-chain",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Prospector - Game Database - gamepressure.com",
+      "url": "https://www.gamepressure.com/games/prospector/zf6ea3",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Talk:Module - Factorio Wiki",
+      "url": "https://wiki.factorio.com/Talk:Module",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Planetary Industry - EVE University Wiki",
+      "url": "https://wiki.eveuniversity.org/Planetary_Industry",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Threat intelligence",
+  "aka": ["CTI", "threat intel"],
+  "meaning": "Researched knowledge about who is attacking, how they work and what traces to watch for.",
+  "definition": "Analyzed information about threat actors, their methods and indicators that informs security decisions.",
+  "phrases": [
+    "Where do we learn what attackers are doing lately?",
+    "feed of known bad addresses and file fingerprints",
+    "report about a hacker group targeting our industry",
+    "stay ahead of attacks before they reach us",
+    "team that studies criminal groups and their methods",
+    "subscribe to warnings about new campaigns",
+    "turn news about hacks into things we can block",
+    "information sharing between companies about attacks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "NIST SP 800-207: Zero Trust Architecture",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hypothesis-Driven Hunting with the PEAK Framework",
+      "url": "https://www.splunk.com/en_us/blog/security/peak-hypothesis-driven-threat-hunting.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "14 Notable DevSecOps Tools | Octopus",
+      "url": "https://octopus.com/devops/devsecops/devsecops-tools/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

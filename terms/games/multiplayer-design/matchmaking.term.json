@@ -16,6 +16,24 @@
   "examples": [],
   "sources": [
     {
+      "title": "Matchmaking - PlayFab | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/gaming/playfab/multiplayer/matchmaking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Play With Friends",
+      "url": "https://developers.facebook.com/documentation/games/retain/play-with-friends.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deterministic and Synchronous Computation Between Client and Server in Mobile Games",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/783d7d7c-8168-451b-a7e9-8de5a67db5a4/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Glossary of video game terms",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
       "kind": "reference",
@@ -28,12 +46,6 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Matchmaking - PlayFab | Microsoft Learn",
-      "url": "https://learn.microsoft.com/en-us/gaming/playfab/multiplayer/matchmaking",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "Queuing and Matchmaking | League of Legends Wiki",
       "url": "https://wiki.leagueoflegends.com/en-us/Matchmaking",
       "kind": "community",
@@ -43,18 +55,6 @@
       "title": "Battleground - Warcraft Wiki - Your wiki guide to the World of Warcraft",
       "url": "https://warcraft.wiki.gg/wiki/BGs",
       "kind": "community",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "aaltodoc.aalto.fi",
-      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/783d7d7c-8168-451b-a7e9-8de5a67db5a4/content",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "developers.facebook.com",
-      "url": "https://developers.facebook.com/documentation/games/retain/play-with-friends.md",
-      "kind": "official",
       "checked": "2027-01-01"
     }
   ]

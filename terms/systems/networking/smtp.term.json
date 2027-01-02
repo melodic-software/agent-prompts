@@ -16,15 +16,15 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of internet-related terms",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_internet-related_terms",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
       "title": "AWS Glossary - AWS Glossary",
       "url": "https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of internet-related terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_internet-related_terms",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

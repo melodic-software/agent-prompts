@@ -1,0 +1,31 @@
+{
+  "term": "Staging buffer",
+  "aka": ["upload buffer"],
+  "meaning": "The graphics card's fastest memory often cannot be filled directly by the main processor, so I put the data in a temporary in-between area and copy from there.",
+  "definition": "CPU-writable temporary buffer used as the source for copying data into device-local GPU memory.",
+  "phrases": [
+    "get my model data into the graphics card's own fast memory",
+    "why copy data twice before the graphics card can use it",
+    "upload a texture in Vulkan when its memory is not reachable",
+    "my mesh sits in slow memory, how do i get it over to the fast side",
+    "vulkan tutorial chapter right after the vertex data one: host visible first, device local second",
+    "i fill one block i can touch, then tell the card to copy it into one i can't",
+    "temporary upload memory copy to gpu",
+    "loading dock: the truck can't drive into the shop, so the goods go on the ramp first"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "bgfx: Internals",
+      "url": "https://bkaradzic.github.io/bgfx/internals.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vulkan Tutorial: Staging buffer",
+      "url": "https://vulkan-tutorial.com/Vertex_buffers/Staging_buffer",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

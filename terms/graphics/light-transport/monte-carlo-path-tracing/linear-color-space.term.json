@@ -11,7 +11,10 @@
     "unity's hdrp refuses to work until i change this one player setting",
     "i flipped one project option and all my lamps and see-through glass looked different",
     "game project correct light adding option",
-    "stage electrician, two equal spots should give double, my game shows far more"
+    "stage electrician, two equal spots should give double, my game shows far more",
+    "linear space",
+    "linear color",
+    "scene-linear"
   ],
   "examples": [],
   "sources": [
@@ -22,7 +25,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "developers.google.com",
+      "title": "Realistically light virtual objects in a scene | ARCore | Google for Developers",
       "url": "https://developers.google.com/ar/develop/java/lighting-estimation/developer-guide",
       "kind": "official",
       "checked": "2027-01-01"

@@ -1,0 +1,37 @@
+{
+  "term": "Fractional indexing",
+  "aka": [],
+  "meaning": "To move or insert something in a shared list, give it a position value between its two neighbors, so nothing else gets renumbered.",
+  "definition": "Ordering scheme giving items sortable keys, so a new key always fits between two neighbors.",
+  "phrases": [
+    "reorder a list without renumbering every row",
+    "drag a card between two others and save only one change",
+    "give items positions like 1.5 between 1 and 2",
+    "layers order in a multiplayer design tool like Figma",
+    "sort keys as strings that always have room between",
+    "two users insert at the same spot, order must still sync",
+    "database column for manual ordering that scales",
+    "fraction numbers for list positions"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "fractional-indexing · DocSearch MCP",
+      "url": "https://docsearch.algolia.com/mcp/docs/repo/rocicorp/fractional-indexing",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Realtime Editing of Ordered Sequences | Figma Blog",
+      "url": "https://www.figma.com/blog/realtime-editing-of-ordered-sequences/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Conflict-free replicated data type",
+      "url": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

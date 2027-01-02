@@ -1,0 +1,37 @@
+{
+  "term": "Volumetric shadow",
+  "aka": ["volume shadow"],
+  "meaning": "Fog, smoke or clouds that are darker on the side away from the light and cast soft shade, instead of glowing evenly.",
+  "definition": "Shadowing within or through participating media, accumulated from their density along the light path.",
+  "phrases": [
+    "my smoke looks flat and evenly lit from every side",
+    "clouds need dark bottoms where the light cannot reach",
+    "how to make fog cast soft shade on the ground",
+    "thick smoke should get darker inside",
+    "shadows in the air behind a pillar in misty room",
+    "light should fade as it goes through the dust cloud",
+    "puffy effects look like white cotton with no depth",
+    "beginner: can see-through gas have shadows on itself"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Volume Scattering Processes - Physically Based Rendering",
+      "url": "https://pbr-book.org/4ed/Volume_Scattering/Volume_Scattering_Processes",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real-time rendering of underwater scenes based on data and an approximation to multiple scattering",
+      "url": "https://zaguan.unizar.es/record/128657/files/TAZ-TFM-2022-1369.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3, Chapter 13: Volumetric Light Scattering as a Post-Process",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-ii-light-and-shadows/chapter-13-volumetric-light-scattering-post-process",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

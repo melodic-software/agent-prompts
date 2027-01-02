@@ -1,0 +1,49 @@
+{
+  "term": "DDoS",
+  "aka": ["distributed denial of service"],
+  "meaning": "Many computers at once bombard a site or server with requests so real users cannot get through.",
+  "definition": "Denial-of-service attack that floods a target with traffic from many sources.",
+  "phrases": [
+    "game server goes down because someone is flooding it",
+    "website swamped by fake visitors from everywhere",
+    "attacker knocks us offline with huge traffic",
+    "protect my server against being overwhelmed on purpose",
+    "streamer gets disconnected by an angry opponent",
+    "thousands of hacked machines hitting one address",
+    "site unreachable but nothing was broken into",
+    "lag attack that kicks everyone from the match"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for networking and connectivity - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/networking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Computer Security Incident Handling Guide (NIST SP 800-61 Rev. 2)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r2.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cheating in Multiplayer Online Games: A Perspective",
+      "url": "https://www.intechopen.com/chapters/1256803",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Distributed Denial of Service from FOLDOC",
+      "url": "https://foldoc.org/ddos",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Think Topics | IBM",
+      "url": "https://www.ibm.com/think/topics/strong-reference",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

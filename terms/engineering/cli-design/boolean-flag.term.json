@@ -1,0 +1,31 @@
+{
+  "term": "Boolean flag",
+  "aka": ["switch"],
+  "meaning": "An option you just add to turn something on, without writing anything after it.",
+  "definition": "Command-line option that takes no value and turns a behavior on by its presence.",
+  "phrases": [
+    "option that is just on or off, no value",
+    "--verbose style setting with nothing after it",
+    "add --force to my tool as a yes no",
+    "should users type =true or just the option",
+    "toggle a behavior from the command line",
+    "the dash dash words that enable something",
+    "presence means enabled, absence means disabled",
+    "option without a value after it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Options (LD)",
+      "url": "https://sourceware.org/binutils/docs/ld/Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Checker Framework Manual",
+      "url": "https://checkerframework.org/manual/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

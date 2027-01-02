@@ -16,19 +16,13 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "AV1 Image File Format (AVIF)",
+      "title": "AV1 Image File Format specification",
       "url": "https://aomediacodec.github.io/av1-avif/",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "esbuild - API",
+      "title": "esbuild: API",
       "url": "https://esbuild.github.io/api/",
       "kind": "official",
       "checked": "2027-01-01"
@@ -40,9 +34,9 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Image Transformations for Developers | Documentation",
-      "url": "https://cloudinary.com/documentation/image_transformations",
-      "kind": "trade",
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

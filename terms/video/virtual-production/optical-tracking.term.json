@@ -1,0 +1,37 @@
+{
+  "term": "Optical tracking",
+  "aka": [],
+  "meaning": "Working out where something is in the room by watching dots or patterns on it with other cameras.",
+  "definition": "Tracking method that uses cameras and markers or visual features to locate a camera or object.",
+  "phrases": [
+    "How does the computer know where the film camera is?",
+    "Little cameras around the ceiling watch shiny balls on our gear",
+    "Background must move correctly as the camera moves around",
+    "Dots stuck overhead that a sensor on the camera reads",
+    "tracking position using cameras and markers",
+    "Is it motion capture but for the camera itself?",
+    "Headset and props need locating by watching them",
+    "Position jumps whenever someone blocks the view of the markers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Head tracking",
+      "url": "https://en.wikipedia.org/wiki/Head_tracking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Motion capture suit - The Virtual Production Glossary",
+      "url": "https://vpglossary.com/vpglossary/motion-capture-suit/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mocap Technology: Optical, Markerless & AI Motion Capture | RebusFarm",
+      "url": "https://rebusfarm.net/blog/how-motion-capture-works-from-optical-markers-to-ai-powered-mocap",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

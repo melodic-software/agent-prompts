@@ -1,0 +1,37 @@
+{
+  "term": "Snapshot testing",
+  "aka": ["snapshot test"],
+  "meaning": "Save what a piece of the program puts out today, compare every later run with that saved copy, and get an alert when anything differs.",
+  "definition": "Testing that compares current output with a stored snapshot and fails on any difference.",
+  "phrases": [
+    "tell me when the output of my page component changes by accident",
+    "compare the output with a stored copy automatically",
+    "check failed and asks me to accept the new output",
+    "someone changed a button's markup by mistake, i want an alarm for that",
+    "jest stores my react component and says press u when it changed",
+    "the first run records what it sees, from then on it must look same",
+    "record output first run compare later",
+    "take a photo of what the program says and shout when it changes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Jest: Snapshot Testing",
+      "url": "https://jestjs.io/docs/snapshot-testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Visual tests (Storybook docs)",
+      "url": "https://storybook.js.org/docs/writing-tests/visual-testing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software testing",
+      "url": "https://en.wikipedia.org/wiki/Software_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

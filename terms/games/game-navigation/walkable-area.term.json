@@ -1,0 +1,37 @@
+{
+  "term": "Walkable area",
+  "aka": ["walkable surface"],
+  "meaning": "The parts of the floor and ground where characters are allowed to walk.",
+  "definition": "Part of level geometry on which navigation permits a character to stand and move.",
+  "phrases": [
+    "Where exactly can my NPCs go in this level?",
+    "Mark the ground that characters may stand on",
+    "Blue overlay on floors in the editor",
+    "Enemies never enter one corner of the room",
+    "Define which surfaces count as floor for path finding",
+    "Tables should not be places characters walk",
+    "Restrict guards to the paved parts",
+    "Show me the region the character can reach on foot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary | AI Navigation | 2.0.17",
+      "url": "https://docs.unity3d.com/Packages/com.unity.ai.navigation@2.0/manual/Glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Generic Guard AI in Stealth Game with Composite Potential Fields",
+      "url": "https://arxiv.org/html/2508.18527v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Knowledge is Power, an Overview of AI Knowledge Representation in Games",
+      "url": "https://www.gameaipro.com/GameAIProOnlineEdition2021/GameAIProOnlineEdition2021_Chapter04_Knowledge_is_Power_an_Overview_of_AI_Knowledge_Representation_in_Games.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

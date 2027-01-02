@@ -1,0 +1,37 @@
+{
+  "term": "Annotator",
+  "aka": ["labeler", "rater"],
+  "meaning": "Someone who goes through examples and marks each one, such as good or bad or cat or dog.",
+  "definition": "Person or model that labels or rates data used for training or evaluation.",
+  "phrases": [
+    "who tags the pictures used to teach AI",
+    "person who marks model answers as good or bad",
+    "hire people to sort my data into categories",
+    "two people judge the same item differently",
+    "job where you rate chatbot replies",
+    "human who writes the correct answer tags",
+    "write guidelines for the people marking examples",
+    "the clickers that teach the computer what a cat is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Playing Dialogue-Based Games with Large Language Models",
+      "url": "https://ai4lt.iar.kit.edu/334.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods",
+      "url": "https://arxiv.org/html/2412.05579",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ANNOTATOR | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/annotator",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

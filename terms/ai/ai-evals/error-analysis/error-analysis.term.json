@@ -1,0 +1,31 @@
+{
+  "term": "Error analysis",
+  "aka": [],
+  "meaning": "Reading through the wrong results one by one, noting what went wrong in each, and counting which kinds of mistakes happen most.",
+  "definition": "Systematic review of erroneous outputs to categorize failure types, their frequency and causes.",
+  "phrases": [
+    "my AI gets things wrong, where do I even start fixing",
+    "go through bad answers and sort them by what went wrong",
+    "the score says 80 percent but not why the rest fail",
+    "our bot is wrong one time in five and i don't know what to work on",
+    "like a football coach watching the lost match again and writing down every blunder",
+    "i open a spreadsheet, read the failed chats one after another and comment on each",
+    "read failures, tag cause, count",
+    "i'm a teacher, i want to know which slips my class keeps making, not their marks"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "A Comprehensive Survey on Automatic Text Summarization with Exploration of LLM-Based Methods",
+      "url": "https://arxiv.org/pdf/2403.02901",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "LLM Evals: Everything You Need to Know (Hamel Husain and Shreya Shankar)",
+      "url": "https://hamel.dev/blog/posts/evals-faq/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

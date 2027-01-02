@@ -1,0 +1,31 @@
+{
+  "term": "Conceptual model",
+  "aka": [],
+  "meaning": "The simple idea of how a product works that its makers decide on and try to get across, such as documents lying in folders on a desk.",
+  "definition": "Designers' simplified account of how a system works, communicated through its interface and behavior.",
+  "phrases": [
+    "people don't get how our app is organized underneath",
+    "how do I decide what objects and actions my app is built from",
+    "computer files sit in folders just like in an office cabinet",
+    "we argue on the team whether a playlist is a thing you own or just a filter",
+    "amazon's shopping cart, you instantly get that you collect stuff and pay later",
+    "before drawing any screens i write down what things exist in the app and how they belong together",
+    "simple underlying idea of an app",
+    "a shop is shelves, a basket and a till, what's that sort of idea behind a program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Player-AI Interaction: What Neural Network Games Reveal About AI as Play",
+      "url": "https://arxiv.org/pdf/2101.06220",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Design as Communication",
+      "url": "https://jnd.org/design-as-communication/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

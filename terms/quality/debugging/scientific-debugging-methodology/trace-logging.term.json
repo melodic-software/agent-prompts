@@ -1,0 +1,31 @@
+{
+  "term": "Trace logging",
+  "aka": [],
+  "meaning": "Letting a program write down almost every small step it takes, in far more detail than usual, to follow its path afterward.",
+  "definition": "Fine-grained logging at the most verbose level, recording execution flow, values and decisions for diagnosis.",
+  "phrases": [
+    "want to see every step my program took before it went wrong",
+    "normal messages are too coarse, how do I record each function call",
+    "support asked me to switch on the most detailed messages and try again",
+    "the fault only happens at the customer, i want the program to note down its every move",
+    "log4j has a level even chattier than debug",
+    "i turned it on and the file grew by a gigabyte in ten minutes",
+    "most verbose log level",
+    "a program that chatters like a toddler: now i open this, now i read that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "fio documentation",
+      "url": "https://fio.readthedocs.io/en/latest/fio_doc.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tracing (software)",
+      "url": "https://en.wikipedia.org/wiki/Tracing_(software)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

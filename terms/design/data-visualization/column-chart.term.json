@@ -1,0 +1,37 @@
+{
+  "term": "Column chart",
+  "aka": ["vertical bar chart", "column graph"],
+  "meaning": "A graph with upright rectangles standing side by side, taller meaning more.",
+  "definition": "Bar chart with vertical bars, whose heights compare values across categories or time periods.",
+  "phrases": [
+    "graph with upright blocks showing sales per month",
+    "the standing rectangles graph in spreadsheets",
+    "show which year was biggest with tall sticks",
+    "Excel option next to bars, going upwards",
+    "compare a few values with towers",
+    "bar thing but vertical not sideways",
+    "plot monthly totals as posts of different height",
+    "chart like a city skyline"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Encoding - Vega-Lite documentation",
+      "url": "https://vega.github.io/vega-lite/docs/encoding.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bar chart",
+      "url": "https://en.wikipedia.org/wiki/Bar_chart",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bar Chart (Horizontal) | Data Viz Project",
+      "url": "https://datavizproject.com/data-type/bar-chart-horizontal/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

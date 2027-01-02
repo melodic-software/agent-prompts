@@ -1,0 +1,37 @@
+{
+  "term": "Diagnostic (compiler)",
+  "aka": ["diagnostic message"],
+  "meaning": "The error and warning messages that a coding tool shows about particular places in your code.",
+  "definition": "Message from a compiler or language tool reporting an error or warning at a source location.",
+  "phrases": [
+    "What are the red and yellow messages in my editor called?",
+    "I want my language tool to report errors with line and column",
+    "The list in the problems panel, what is each item?",
+    "Make compiler complaints clearer and point at the exact spot",
+    "How does a language server send squiggle messages to the editor?",
+    "Design error output for my own little programming language",
+    "the warnings and errors stuff my build prints about code",
+    "Messages with a file position and a severity level"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Clang: Expressive Diagnostics",
+      "url": "https://clang.llvm.org/diagnostics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Errors and lints, Rust Compiler Development Guide",
+      "url": "https://rustc-dev-guide.rust-lang.org/diagnostics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "terraform validate command reference",
+      "url": "https://developer.hashicorp.com/terraform/cli/commands/validate",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

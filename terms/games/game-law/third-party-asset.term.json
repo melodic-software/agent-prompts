@@ -1,0 +1,31 @@
+{
+  "term": "Third-party asset",
+  "aka": [],
+  "meaning": "Art, sound, fonts or code in your project that someone else made, which you use under their conditions.",
+  "definition": "Asset made outside the project and used under license from its owner.",
+  "phrases": [
+    "List everything in my game that someone else made",
+    "I bought models from a store, what do I need to track?",
+    "Outside art and sounds and the rules attached to them",
+    "Can I ship the font I downloaded inside my product?",
+    "Which files in my project did we not create ourselves?",
+    "Reviewer asks whether we own all the art we used",
+    "I mixed free sound packs with my own, how to keep records",
+    "Check borrowed content before we release"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Fusion 2 | Asteroids Overview",
+      "url": "https://doc.photonengine.com/fusion/v2/game-samples/asteroids/overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI in Client Work | Risk Checklist for Disclosure, Releases | FilmDaft",
+      "url": "https://filmdaft.com/risk-checklist-for-using-ai-in-client-work/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

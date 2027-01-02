@@ -1,0 +1,61 @@
+{
+  "term": "Clearcoat",
+  "aka": ["coat layer"],
+  "meaning": "A thin, clear, glossy layer over another material, as on car paint or varnished wood. It shows its own sharp reflection above the duller shine below.",
+  "definition": "Thin transparent dielectric layer over a base material, adding its own specular lobe.",
+  "phrases": [
+    "car paint shows two shines, one sharp and one blurry",
+    "add a layer of varnish over my wood material",
+    "shiny see-through skin on top of carbon fiber",
+    "my piano should look lacquered, with the black still soft under a sharp reflection",
+    "the cars in gran turismo have a crisp reflection lying over the paint color",
+    "the wood is dull but something like a glass skin reflects my window",
+    "gleaming lacquer over paint",
+    "last see-through polish i put over the nail color so it gleams"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "KHR_materials_clearcoat (Khronos glTF extension)",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF/main/extensions/2.0/Khronos/KHR_materials_clearcoat/README.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unity HDRP: Ray-Traced Reflections",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/Ray-Traced-Reflections.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MtlXStandardSurface",
+      "url": "https://learn.foundry.com/nuke/17.1/content/reference_guide/3dnew_nodes/mtlxstandardsurface.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenPBR Surface specification",
+      "url": "https://academysoftwarefoundation.github.io/OpenPBR/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Godot Docs: Standard Material 3D",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/standard_material_3d.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically-Based Shading at Disney (course notes)",
+      "url": "https://media.disneyanimation.com/uploads/production/publication_asset/48/asset/s2012_pbs_disney_brdf_notes_v3.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

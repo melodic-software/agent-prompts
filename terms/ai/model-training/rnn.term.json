@@ -16,34 +16,34 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "8.4 Recurrent Neural Networks – Dive into Deep Learning",
-      "url": "https://d2l.ai/chapter_recurrent-neural-networks/rnn-scratch.html",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "arxiv.org",
-      "url": "https://arxiv.org/pdf/1802.08232",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Glossary · Hugging Face",
+      "title": "Glossary - Hugging Face Transformers",
       "url": "https://huggingface.co/docs/transformers/glossary",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "ai4lt.iar.kit.edu",
+      "title": "Recurrent Neural Network Implementation from Scratch (Dive into Deep Learning)",
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/rnn-scratch.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks",
+      "url": "https://arxiv.org/pdf/1802.08232",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Playing Dialogue-Based Games with Large Language Models",
       "url": "https://ai4lt.iar.kit.edu/334.php",
       "kind": "academic",
       "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
     },
     {
       "title": "Phoneme modification for Procedural Name Generation",

@@ -1,0 +1,49 @@
+{
+  "term": "NTP",
+  "aka": ["Network Time Protocol"],
+  "meaning": "How computers ask time servers over the internet what time it is and gently correct their own clocks, allowing for the travel delay.",
+  "definition": "Internet protocol that synchronizes computer clocks to reference time servers, compensating for network delay.",
+  "phrases": [
+    "how does my computer know the exact time",
+    "server clocks drift apart and logs are out of order",
+    "set my machine to get time from the internet automatically",
+    "which service on UDP port 123 keeps the time",
+    "time.windows.com setting, what is that thing doing",
+    "my login codes fail because the clock is a minute off",
+    "internet clock protocol with strata and time servers",
+    "thing that updates the clock online, like a network timer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Computer Security Incident Handling Guide (NIST SP 800-61 Rev. 2)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r2.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distributed Systems lecture notes (Martin Kleppmann, University of Cambridge)",
+      "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "NTP (Network Time Protocol) Definition",
+      "url": "https://techterms.com/definition/ntp",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Network Time Protocol from FOLDOC",
+      "url": "https://foldoc.org/ntp",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Leap second",
+      "url": "https://en.wikipedia.org/wiki/Leap_second",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

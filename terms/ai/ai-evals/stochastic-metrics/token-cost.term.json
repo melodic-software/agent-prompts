@@ -1,0 +1,31 @@
+{
+  "term": "Token cost",
+  "aka": ["token spend"],
+  "meaning": "What an AI request costs in money, given how much text goes in and comes out, since providers bill by small pieces of text.",
+  "definition": "Price of model usage, computed from input and output token counts and their rates.",
+  "phrases": [
+    "why is my AI bill so high for long chats",
+    "find out which step of our assistant costs the most money",
+    "price per million on the price list of an AI provider",
+    "how do i work out beforehand what a thousand requests will set me back",
+    "openai's pricing page with one price for input and a higher one for output",
+    "i sent one long pdf and my balance went down by two dollars",
+    "ai api price calculation",
+    "a taxi meter for chatbots, what does every word i send cost me"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Manage costs effectively (Claude Code documentation)",
+      "url": "https://code.claude.com/docs/en/costs",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI and machine translation for software localization: The complete guide | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/ai-machine-translation-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

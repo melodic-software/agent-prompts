@@ -1,0 +1,37 @@
+{
+  "term": "Browser engine",
+  "aka": ["rendering engine", "layout engine"],
+  "meaning": "The core part of a browser that reads the page code and draws it, which is why sites can look different elsewhere.",
+  "definition": "Browser component that turns HTML and CSS into a laid-out, painted page.",
+  "phrases": [
+    "Blink WebKit and Gecko, what are those called",
+    "why does my site look different in Safari",
+    "the part of a browser that draws the page",
+    "what turns HTML and styles into pixels",
+    "which browsers share the same insides",
+    "core that lays out web pages inside apps",
+    "Chrome and Edge behave alike because of what",
+    "software that reads the markup and paints it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Behind the scenes of modern web browsers",
+      "url": "https://web.dev/articles/howbrowserswork.md.txt",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Dissertation Sajedul",
+      "url": "https://www.cs.utep.edu/stalukder/publications/Dissertation_Sajedul.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Critical rendering path - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Critical_rendering_path",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

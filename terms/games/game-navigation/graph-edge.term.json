@@ -1,0 +1,43 @@
+{
+  "term": "Graph edge",
+  "aka": ["edge", "connection"],
+  "meaning": "The link between two points in a network that says you can go from one to the other, often with a price.",
+  "definition": "Link between two nodes of a graph, optionally carrying a direction and a traversal cost.",
+  "phrases": [
+    "What is the line between two waypoints called?",
+    "Link saying you can walk from this spot to that one",
+    "Each connection in my route network needs a distance",
+    "One-way drop: you can go down but not back",
+    "Network of dots and lines, what are the lines?",
+    "Store which rooms lead to which in my map data",
+    "Add weights to the links between path points",
+    "The arrows in a dependency diagram between boxes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Edge Transport",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/edgetransport.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Automating Speedrun Routing: Overview and Vision",
+      "url": "https://arxiv.org/pdf/2106.01182",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Virtual Reality",
+      "url": "https://lavalle.pl/vr/vrbooka4.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Grids and Graphs",
+      "url": "https://www.redblobgames.com/pathfinding/grids/graphs.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

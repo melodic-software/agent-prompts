@@ -1,0 +1,49 @@
+{
+  "term": "White-box testing",
+  "aka": ["glass-box testing"],
+  "meaning": "Testing while looking inside at the code, choosing cases so that its branches and paths get run.",
+  "definition": "Testing designed from knowledge of the software's internal code and structure.",
+  "phrases": [
+    "write tests by reading the source code",
+    "make sure every branch in my function runs",
+    "tester who can see the insides of the program",
+    "check the logic paths, not only the screens",
+    "opposite of testing only from outside",
+    "use coverage to decide what else to test",
+    "developers testing their own code knowing how it works",
+    "glass view of the program while checking it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Architecture strategies for security testing - Microsoft Azure Well-Architected Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/test",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 3: Testing",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/03-testing/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Code Coverage - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/Coverage.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software testing",
+      "url": "https://en.wikipedia.org/wiki/Software_testing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "white box testing from FOLDOC",
+      "url": "https://foldoc.org/white+box+testing",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

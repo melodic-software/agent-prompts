@@ -1,0 +1,31 @@
+{
+  "term": "Dynamic obstacle",
+  "aka": [],
+  "meaning": "Something like a crate, door or car that moves or appears while the game runs and blocks the routes characters had planned.",
+  "definition": "Obstacle that appears, moves or disappears at runtime, after the navigation mesh is built.",
+  "phrases": [
+    "Characters walk into a crate the player just pushed",
+    "A door closes but enemies still try to go through",
+    "Routes ignore barricades placed during the game",
+    "Moving cart blocks the hallway and NPCs pile up",
+    "How do I make paths react to things that move?",
+    "The walk area was made before the box appeared",
+    "Tower placement should block the enemy route live",
+    "Fallen tree must change where the guards can walk"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Quantum 3 | Navigation SDK Overview",
+      "url": "https://doc.photonengine.com/quantum/v3/addons/navigation-sdk/overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Navigation and Exploration in 3D-Game Automated Play Testing",
+      "url": "https://arxiv.org/pdf/2009.07015",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

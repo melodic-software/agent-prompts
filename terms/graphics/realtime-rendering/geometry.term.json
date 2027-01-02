@@ -16,27 +16,27 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer graphics",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Introduction to Houdini",
+      "title": "Houdini documentation: Introduction to Houdini",
       "url": "https://www.sidefx.com/docs/houdini/basics/intro.html",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Meshing in a Minecraft Game – 0 FPS",
-      "url": "https://0fps.net/2012/06/30/meshing-in-a-minecraft-game/",
-      "kind": "trade",
       "checked": "2027-01-01"
     },
     {
       "title": "Creating Shapes",
       "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/modelbuilder/creating_shapes.html",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "0 FPS: Meshing in a Minecraft game",
+      "url": "https://0fps.net/2012/06/30/meshing-in-a-minecraft-game/",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

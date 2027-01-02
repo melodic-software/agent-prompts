@@ -1,0 +1,37 @@
+{
+  "term": "Reachability (garbage collection)",
+  "aka": ["reachability"],
+  "meaning": "Whether the program can still get to an object through some chain of links, which decides whether its memory is kept.",
+  "definition": "Garbage collection property of objects that a chain of references from the program’s roots leads to.",
+  "phrases": [
+    "why is my object not being cleaned up when I am done",
+    "how does the collector decide something is still needed",
+    "something still points to it so it stays in memory",
+    "trace from variables to find what is alive",
+    "heap snapshot shows a path keeping this alive",
+    "two objects point to each other but nothing else does",
+    "when does an unused object count as dead",
+    "can the program still get to it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Weak references and finalizers",
+      "url": "https://v8.dev/features/weak-references",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reachability-Based Memory Accounting",
+      "url": "https://users.cs.utah.edu/plt/publications/account.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Memory leak",
+      "url": "https://en.wikipedia.org/wiki/Memory_leak",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

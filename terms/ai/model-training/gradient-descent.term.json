@@ -1,0 +1,37 @@
+{
+  "term": "Gradient descent",
+  "aka": [],
+  "meaning": "The way a computer learns by nudging its numbers a little at a time in the direction that reduces mistakes.",
+  "definition": "Optimization algorithm that repeatedly moves parameters against the gradient of the loss.",
+  "phrases": [
+    "how does a neural network actually learn",
+    "rolling downhill to find the lowest error",
+    "adjust numbers step by step to reduce mistakes",
+    "the ball on a hilly surface picture",
+    "what is SGD doing",
+    "algorithm that minimizes the error",
+    "small nudges to weights after each batch",
+    "going down the slope of wrongness"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Deep Learning, Machine Learning - Digital Signal and Image Processing: From Theory to Application",
+      "url": "https://arxiv.org/pdf/2410.20304",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Federated learning",
+      "url": "https://en.wikipedia.org/wiki/Federated_learning",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Gradient Descent? | IBM",
+      "url": "https://www.ibm.com/think/topics/gradient-descent",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

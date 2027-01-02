@@ -1,0 +1,31 @@
+{
+  "term": "Evals",
+  "aka": ["AI evaluation"],
+  "meaning": "A repeatable set of trials that tells you how good your AI is and whether a change made it better.",
+  "definition": "Structured tests of AI system performance, combining inputs, expected behavior and grading.",
+  "phrases": [
+    "how do I test if my chatbot is any good",
+    "measure AI answers since they differ every time",
+    "check whether the new model is worse for us",
+    "scorecard for a language model application",
+    "automated tests but for fuzzy AI output",
+    "prove my assistant got better after changing instructions",
+    "the benchmark style checks teams run on their bots",
+    "report card for the robot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Demystifying evals for AI agents (Anthropic)",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LLM Evals: Everything You Need to Know (Hamel Husain and Shreya Shankar)",
+      "url": "https://hamel.dev/blog/posts/evals-faq/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

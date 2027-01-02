@@ -1,0 +1,81 @@
+{
+  "term": "Timing window",
+  "aka": ["Input timing window", "Input window"],
+  "meaning": "My button press counts only if it falls within a short span around the right moment; slightly earlier or later is still accepted, beyond that I miss.",
+  "definition": "Interval in which an input counts as successful, often graded, such as good or perfect.",
+  "phrases": [
+    "how early or late can I press and still succeed",
+    "make hitting the beat easier without slowing the song",
+    "blocking a sword at the exact right moment in Sekiro",
+    "players miss the beat by a hair and get nothing, be less strict",
+    "guitar hero still counts the note if i strum slightly late",
+    "i pressed a bit late and it still said good",
+    "how exact must my press be",
+    "jumping into the turning skipping rope, how long is the right moment"
+  ],
+  "examples": [
+    {
+      "work": "Guitar Hero",
+      "kind": "game",
+      "year": 2005,
+      "how": "Notes count only when played close to the marked line."
+    },
+    {
+      "work": "Dance Dance Revolution",
+      "kind": "game",
+      "year": 1998,
+      "how": "Steps are graded by how closely they match the beat."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Game modifier / Hard Rock (mod) · wiki | osu!",
+      "url": "https://osu.ppy.sh/wiki/en/Gameplay/Game_modifier/Hard_Rock",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2025 Fall G8 SD2 Design Doc",
+      "url": "https://creol.ucf.edu/wp-content/uploads/sites/2/2025/12/2025_Fall_G8_SD2_Design_Doc.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Critical-Gaming Network - Critical-Glossary",
+      "url": "https://critical-gaming.squarespace.com/critical-glossary/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "glossary.infil.net",
+      "url": "https://glossary.infil.net/json/glossary.json",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Jump to content",
+      "url": "https://en.wiktionary.org/wiki/Appendix:Glossary_of_fighting_games",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kara canceling - SmashWiki, the Super Smash Bros. wiki",
+      "url": "https://www.ssbwiki.com/Kara_cancel",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Score Calculation | beatmania IIDX guide [iidx.org]",
+      "url": "https://iidx.org/compendium/exscore",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Post by vsie in Typecat jam comments - itch.io",
+      "url": "https://itch.io/post/4403636",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

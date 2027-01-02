@@ -1,0 +1,49 @@
+{
+  "term": "Statistical significance",
+  "aka": ["stat sig"],
+  "meaning": "The result is unlikely enough to be pure luck that you are willing to treat the difference as real.",
+  "definition": "Property of a result unlikely under the null hypothesis, judged against the significance level.",
+  "phrases": [
+    "is the difference real or just luck",
+    "my tool says the winner is not yet conclusive",
+    "B got more clicks, can I believe it",
+    "what does it mean when a study result is significant",
+    "dashboard turned green saying 95 percent confidence",
+    "beginner: proof that the change was not random",
+    "how long until my split test result counts",
+    "boss asked if the numbers are solid enough to ship"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Experiments | Documentation - Roblox Creator Hub",
+      "url": "https://create.roblox.com/docs/production/experiments",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "XRgo: Design and Evaluation of Rendering Offload for Low-Power Extended Reality Devices",
+      "url": "https://pbg.cs.illinois.edu/papers/gao25XRgo.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Digital Skin, Digital Bias: Uncovering Tone-Based Biases in LLMs and Emoji Embeddings",
+      "url": "https://arxiv.org/pdf/2604.06863",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Data dredging",
+      "url": "https://en.wikipedia.org/wiki/Data_dredging",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A/B Testing for Startups: A Practical How-To Guide | The Real Startup Book",
+      "url": "https://kromatic.com/real-startup-book/5-out-of-the-box/ab-testing/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

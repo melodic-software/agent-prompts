@@ -1,0 +1,31 @@
+{
+  "term": "Draco compression",
+  "aka": ["Draco"],
+  "meaning": "A way to shrink the shape data of a 3D model a lot for download, unpacked again before it is shown.",
+  "definition": "Open-source Google library and format for compressing the geometry of meshes and point clouds.",
+  "phrases": [
+    "my 3D model file is too big for the website",
+    "shrink mesh data in a glb before download",
+    "compress the geometry of a model, not its textures",
+    "viewer says it needs a decoder for the model geometry",
+    "make 3D assets load faster on mobile web",
+    "glTF option that squeezes vertices and triangles",
+    "export setting in Blender to make the mesh smaller",
+    "point cloud download is huge, pack it tighter"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "meshoptimizer",
+      "url": "https://meshoptimizer.org/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GlTF",
+      "url": "https://en.wikipedia.org/wiki/GlTF",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

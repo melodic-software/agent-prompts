@@ -16,33 +16,33 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of computer science",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "docs.nvidia.com",
+      "title": "nvidia-smi documentation",
       "url": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Persistence, Tactic TA0003 - Enterprise | MITRE ATT&CK®",
+      "title": "Persistence, Tactic TA0003 (MITRE ATT&CK)",
       "url": "https://attack.mitre.org/tactics/TA0003/",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Single Command IDE Setup | Block Engineering Blog",
-      "url": "https://engineering.block.xyz/blog/single-command-ide-setup",
-      "kind": "trade",
       "checked": "2027-01-01"
     },
     {
       "title": "Glossary | Kubernetes",
       "url": "https://kubernetes.io/docs/reference/glossary/?all=true",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Single Command IDE Setup | Block Engineering Blog",
+      "url": "https://engineering.block.xyz/blog/single-command-ide-setup",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

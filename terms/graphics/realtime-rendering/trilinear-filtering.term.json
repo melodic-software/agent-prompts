@@ -16,25 +16,31 @@
   "examples": [],
   "sources": [
     {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU optimization — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/gpu_optimization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Glossary of computer graphics",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "Chapter 18. Using Vertex Texture Displacement for Realistic Water Rendering | NVIDIA Developer",
+      "title": "Using Vertex Texture Displacement for Realistic Water Rendering",
       "url": "https://developer.nvidia.com/gpugems/gpugems2/part-ii-shading-lighting-and-shadows/chapter-18-using-vertex-texture-displacement",
       "kind": "trade",
       "checked": "2027-01-01"
     },
     {
-      "title": "google.github.io",
-      "url": "https://google.github.io/filament/Filament.md.html",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "LearnOpenGL - Specular IBL",
+      "title": "Specular IBL - LearnOpenGL",
       "url": "https://learnopengl.com/PBR/IBL/Specular-IBL",
       "kind": "trade",
       "checked": "2027-01-01"
@@ -43,12 +49,6 @@
       "title": "Version/1.2.2719 - RimWorld Wiki",
       "url": "https://rimworldwiki.com/wiki/Version/1.2.2719",
       "kind": "community",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "GPU optimization — Godot Engine (stable) documentation in English",
-      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/gpu_optimization.html",
-      "kind": "official",
       "checked": "2027-01-01"
     }
   ]

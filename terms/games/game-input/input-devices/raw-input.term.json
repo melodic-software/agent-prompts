@@ -1,0 +1,43 @@
+{
+  "term": "Raw input",
+  "aka": [],
+  "meaning": "The game reads the mouse's own movement directly, so the pointer speed and smoothing set in the operating system no longer affect your aim.",
+  "definition": "Unprocessed device data read before the operating system applies pointer speed or mouse acceleration.",
+  "phrases": [
+    "stop Windows pointer settings from changing my aim",
+    "read mouse movement straight from the device in my game",
+    "which Counter-Strike option ignores the desktop's pointer speed",
+    "every time i change the desktop arrow speed, my shooter aim changes too",
+    "minecraft java has an on and off switch in the mouse settings that bypasses windows",
+    "i tick one box, and the windows slider no longer touches my crosshair",
+    "bypass system mouse speed and smoothing",
+    "like milk straight from the cow: my hand movement before windows mixes in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Raw Input",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/inputdev/raw-input",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Client / Options · wiki | osu!",
+      "url": "https://osu.ppy.sh/wiki/en/Client/Options",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pointer Lock API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Pointer_Lock_API",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JoyShockMapper, GitHub",
+      "url": "https://github.com/JibbSmart/JoyShockMapper",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

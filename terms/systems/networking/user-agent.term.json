@@ -16,33 +16,33 @@
   "examples": [],
   "sources": [
     {
+      "title": "Understanding Success Criterion 3.3.8: Accessible Authentication (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 6749: The OAuth 2.0 Authorization Framework",
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTML Standard: Server-sent events",
+      "url": "https://html.spec.whatwg.org/multipage/server-sent-events.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Glossary of computer science",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "Understanding Success Criterion 3.3.8: Accessible Authentication (Minimum) | WAI | W3C",
-      "url": "https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "HTTP Client hints - HTTP | MDN",
+      "title": "HTTP Client hints - MDN",
       "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Client_hints",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "RFC 6749: The OAuth 2.0 Authorization Framework | RFC Editor",
-      "url": "https://www.rfc-editor.org/rfc/rfc6749",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "HTML Standard",
-      "url": "https://html.spec.whatwg.org/multipage/server-sent-events.html",
-      "kind": "official",
       "checked": "2027-01-01"
     }
   ]

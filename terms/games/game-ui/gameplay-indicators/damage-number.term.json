@@ -1,0 +1,44 @@
+{
+  "term": "Damage number",
+  "aka": ["Damage popup", "Floating damage numbers"],
+  "meaning": "Each time you strike an enemy, a figure such as 250 pops up above it and floats away, telling you how hard you struck.",
+  "definition": "Number shown at a struck target, indicating the damage the hit dealt.",
+  "phrases": [
+    "figures fly off monsters whenever I hit them",
+    "show how strong each blow was right above the enemy",
+    "those digits popping out of enemies in Borderlands",
+    "i can't tell whether my fire arrows really hurt them more than plain ones",
+    "the fortnite digits that fly off someone when you shoot them",
+    "i whack a slime and a little 12 hops out of it",
+    "points lost popping above monsters",
+    "like a price tag jumping off the monster with every punch"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Photon Quantum 1 | Legacy Documentation",
+      "url": "https://doc.photonengine.com/quantum/v1/quantum-intro",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "explosive device design example in fortnite creative",
+      "url": "https://dev.epicgames.com/documentation/fortnite/explosive-device-design-example-in-fortnite-creative?lang=ar",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RPG Game Design (Fundamentals, Patterns, Mechanics)",
+      "url": "https://gamedesignskills.com/game-design/rpg/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multiplayer options - Official TF2 Wiki | Official Team Fortress Wiki",
+      "url": "https://wiki.teamfortress.com/wiki/Multiplayer_options",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -16,21 +16,15 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "arxiv.org",
-      "url": "https://arxiv.org/pdf/2602.07525",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "OWASP LLM04: 2025 Data and Model Poisoning",
+      "title": "LLM04:2025 Data and Model Poisoning",
       "url": "https://genai.owasp.org/llmrisk/llm042025-data-and-model-poisoning/",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IGMiRAG: Intuition-Guided Retrieval-Augmented Generation with Adaptive Mining of In-Depth Evidence",
+      "url": "https://arxiv.org/pdf/2602.07525",
+      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
@@ -40,10 +34,10 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "What is Video RAG? | FastPix | FastPix Video Glossary",
-      "url": "https://fastpix.com/video-glossary/video-rag",
-      "kind": "trade",
-      "checked": "2027-01-01"
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
     },
     {
       "title": "AI in Product Development: What It Is, Use Cases, and Best Practices (2026)",

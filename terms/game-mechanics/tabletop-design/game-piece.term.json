@@ -16,19 +16,13 @@
   "examples": [],
   "sources": [
     {
-      "title": "Backgammon Glossary",
-      "url": "https://www.bkgm.com/glossary.html",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "FIDE Handbook FIDE Laws of Chess taking effect from 1 January 2023",
+      "title": "FIDE Laws of Chess",
       "url": "https://handbook.fide.com/chapter/E012023",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "arxiv.org",
+      "title": "Tools for Mathematical Ludology",
       "url": "https://arxiv.org/pdf/1912.03295",
       "kind": "academic",
       "checked": "2027-01-01"
@@ -40,9 +34,15 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "wiredspace.wits.ac.za",
+      "title": "Narrative Design in Board Games: Mapping Praxis",
       "url": "https://wiredspace.wits.ac.za/server/api/core/bitstreams/0a33937e-0cb0-4291-98ef-ff542034913b/content",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Backgammon Glossary",
+      "url": "https://www.bkgm.com/glossary.html",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

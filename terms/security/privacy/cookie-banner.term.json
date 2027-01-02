@@ -1,0 +1,37 @@
+{
+  "term": "Cookie banner",
+  "aka": ["cookie consent banner", "consent banner"],
+  "meaning": "The popup on websites asking whether you allow tracking.",
+  "definition": "Website notice asking visitors to accept or reject cookies and similar tracking.",
+  "phrases": [
+    "the annoying accept all box on every website",
+    "do I need a popup about tracking",
+    "let visitors reject analytics before it loads",
+    "GDPR box at the bottom of my site",
+    "window asking to accept or decline when page opens",
+    "ask permission before setting trackers",
+    "design a fair accept and reject prompt",
+    "that message about cookies"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Cookie wall",
+      "url": "https://en.wikipedia.org/wiki/Cookie_wall",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using HTTP cookies, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deceptive Patterns: Obstruction",
+      "url": "https://www.deceptive.design/types/obstruction",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

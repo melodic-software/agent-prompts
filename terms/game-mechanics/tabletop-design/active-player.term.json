@@ -16,19 +16,7 @@
   "examples": [],
   "sources": [
     {
-      "title": "Player - Magic: The Gathering Wiki",
-      "url": "https://mtg.wiki/page/Player",
-      "kind": "community",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Card Games: Poker Betting",
-      "url": "https://www.pagat.com/poker/rules/betting.html",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "media.wizards.com",
+      "title": "Magic: The Gathering Comprehensive Rules",
       "url": "https://media.wizards.com/2024/downloads/MagicCompRules%2020240206.txt",
       "kind": "official",
       "checked": "2027-01-01"
@@ -37,6 +25,18 @@
       "title": "Photon Quantum 3 | Mini Golf Sample Systems",
       "url": "https://doc.photonengine.com/quantum/v3/game-samples/mini-golf/systems",
       "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Poker Betting and Showdown",
+      "url": "https://www.pagat.com/poker/rules/betting.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Player - Magic: The Gathering Wiki",
+      "url": "https://mtg.wiki/page/Player",
+      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

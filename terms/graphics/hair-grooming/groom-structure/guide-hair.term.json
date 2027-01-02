@@ -11,7 +11,10 @@
     "Blender hair particles: i comb the few parents and the children come along",
     "i pull one thick line on the scalp and the thin ones around it follow",
     "few leader strands control many",
-    "like the first goose in the flock, the others just fly along"
+    "like the first goose in the flock, the others just fly along",
+    "guide",
+    "guide curve",
+    "guide hair"
   ],
   "examples": [],
   "sources": [
@@ -22,7 +25,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "sidefx.com",
+      "title": "Blend",
       "url": "https://www.sidefx.com/docs/houdini/nodes/obj/blend.html",
       "kind": "official",
       "checked": "2027-01-01"

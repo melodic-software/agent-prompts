@@ -1,0 +1,49 @@
+{
+  "term": "Information retrieval",
+  "aka": ["IR", "retrieval"],
+  "meaning": "Finding the right pieces of information in a huge pile when someone asks for something.",
+  "definition": "Finding of documents or passages relevant to a query within a large collection.",
+  "phrases": [
+    "the science behind how search engines find things",
+    "fetch relevant passages before the AI answers",
+    "find the right documents among millions",
+    "what is the lookup step in my chatbot called",
+    "field of study about searching text collections",
+    "rank results by how relevant they are",
+    "get matching information for a question",
+    "the computer digging through the pile for me"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Citation indexing and indexes (IEKO)",
+      "url": "https://www.isko.org/cyclo/citation.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Evaluation measures (information retrieval)",
+      "url": "https://en.wikipedia.org/wiki/Evaluation_measures_(information_retrieval)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is information retrieval? | IBM",
+      "url": "https://www.ibm.com/think/topics/information-retrieval",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "LLM Evals: Everything You Need to Know (Hamel Husain and Shreya Shankar)",
+      "url": "https://hamel.dev/blog/posts/evals-faq/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rerankers and Two-Stage Retrieval - Pinecone",
+      "url": "https://www.pinecone.io/learn/series/rag/rerankers/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

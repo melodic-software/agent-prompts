@@ -1,0 +1,37 @@
+{
+  "term": "Disk mirroring",
+  "aka": ["mirroring", "RAID 1"],
+  "meaning": "Everything saved goes onto two drives at the same time, so if one breaks the other still has it all.",
+  "definition": "Redundancy method that writes identical copies of data to two or more drives at once.",
+  "phrases": [
+    "keep two identical drives so one can fail safely",
+    "every save goes to a second disk automatically",
+    "my server drive died and I want no downtime next time",
+    "copy everything onto a twin disk in real time",
+    "two hard drives that act like one with a spare",
+    "is a duplicate drive the same as a backup",
+    "NAS setting where I get half the space but safety",
+    "protect files if one disk breaks, simplest way"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RAID levels",
+      "url": "https://en.wikipedia.org/wiki/RAID_levels",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Network Attached Storage (NAS)? | IBM",
+      "url": "https://www.ibm.com/think/topics/network-attached-storage",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "RAID Storage | How It Protects Your Video Footage | FilmDaft",
+      "url": "https://filmdaft.com/what-is-raid-storage-and-how-it-can-help-save-your-footage/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

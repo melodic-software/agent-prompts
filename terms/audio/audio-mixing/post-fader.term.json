@@ -1,0 +1,49 @@
+{
+  "term": "Post-fader",
+  "aka": ["post-fade"],
+  "meaning": "A copy of one sound taken after its volume slider, so turning that slider down also lowers the copy.",
+  "definition": "Signal tap after the channel fader, so its level follows fader moves.",
+  "phrases": [
+    "echo should get quieter when I pull the track down",
+    "reverb still rings after I lower the channel volume",
+    "what does the post switch on a send do",
+    "copy of the signal that follows the slider",
+    "difference between before and after the volume slider",
+    "routing so effects stay in proportion to the track",
+    "headphone mix should not change when I move sliders",
+    "where in the channel is the signal split off"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Set audio effects as pre-fade or post-fade in Adobe Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-audio-effects/apply-audio-effects/designate-a-track-effect-as-pre-fade-or-post-fade.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Studio Gear Chapter Two: Mixing Consoles 2",
+      "url": "https://cmtext.com/studio/chapter2_mixers2.php",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fade (audio engineering)",
+      "url": "https://en.wikipedia.org/wiki/Fade_(audio_engineering)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "4 Tips for Perfect Digital Gain Staging — Pro Audio Files",
+      "url": "https://theproaudiofiles.com/digital-gain-staging/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

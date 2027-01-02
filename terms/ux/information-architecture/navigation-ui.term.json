@@ -1,0 +1,31 @@
+{
+  "term": "Navigation (UI)",
+  "aka": ["nav"],
+  "meaning": "The menus, links and buttons that let you get from one part of a site or app to another and know where you are.",
+  "definition": "Set of links, menus and controls by which people move through a site or app.",
+  "phrases": [
+    "the menu thing at the top of the website",
+    "how users get around my app",
+    "people get lost moving between screens",
+    "design the links that take you to other sections",
+    "I cannot find my way back to the previous area",
+    "what are the buttons for switching between parts of an app",
+    "reorganize the menus of our product",
+    "moving around a website, what is that called"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Taxonomy 101: Definition, Best Practices, and How It Complements Other IA Work",
+      "url": "https://www.nngroup.com/articles/taxonomy-101/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Responsive Navigation Patterns, Brad Frost",
+      "url": "https://bradfrost.com/blog/post/responsive-nav-patterns/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

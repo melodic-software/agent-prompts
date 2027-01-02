@@ -1,0 +1,31 @@
+{
+  "term": "Model-based testing",
+  "aka": ["MBT"],
+  "meaning": "Drawing up how the software should behave, such as its states and moves, and letting a tool produce the test cases from that.",
+  "definition": "Testing that derives test cases and expected results from an explicit model of system behavior.",
+  "phrases": [
+    "Can a tool write test cases from my state diagram?",
+    "I want tests generated from a description of how the app behaves",
+    "There are too many paths through checkout to script by hand",
+    "Draw the screens and transitions, then get tests automatically",
+    "How do I keep hundreds of tests in step with changing rules?",
+    "Test a device by following a map of its possible states",
+    "tests that come out of a flowchart",
+    "Generate click sequences and expected results from a behavior description"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Navigation and Exploration in 3D-Game Automated Play Testing",
+      "url": "https://arxiv.org/pdf/2009.07015",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Model-based testing",
+      "url": "https://en.wikipedia.org/wiki/Model-based_testing",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

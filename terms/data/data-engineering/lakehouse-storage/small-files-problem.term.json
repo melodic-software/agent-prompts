@@ -1,0 +1,31 @@
+{
+  "term": "Small files problem",
+  "aka": [],
+  "meaning": "Data is scattered over masses of tiny pieces, so opening and listing them takes longer than reading what is inside, and every question becomes slow.",
+  "definition": "Performance degradation from many small files, whose listing, opening and metadata overhead dominates reading.",
+  "phrases": [
+    "queries are slow because the data sits in thousands of tiny pieces",
+    "speed up a data lake folder with a million mini files",
+    "streaming job writes a new little file every few seconds",
+    "only 20 gigabytes in the folder, yet just listing it takes ten minutes",
+    "hadoop namenode ran out of memory because of millions of mini pieces",
+    "i look into the table's folder and see endless rows of 4 kb files",
+    "folder with millions of mini parquets",
+    "a novel printed with one word per page, you spend all your time turning pages"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Optimizations - Delta Lake Documentation",
+      "url": "https://docs.delta.io/latest/optimizations-oss.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cloudera: The Small Files Problem",
+      "url": "https://blog.cloudera.com/the-small-files-problem/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

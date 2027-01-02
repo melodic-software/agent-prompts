@@ -1,0 +1,37 @@
+{
+  "term": "EDR",
+  "aka": ["endpoint detection and response"],
+  "meaning": "Software on each computer that watches what programs do, flags suspicious behavior and can cut the machine off.",
+  "definition": "Security tooling that records endpoint activity, detects threats and lets responders contain them.",
+  "phrases": [
+    "Beyond antivirus, what watches laptops for suspicious behavior?",
+    "IT can isolate my computer remotely when something odd runs",
+    "agent on every machine that records processes for investigators",
+    "catch an attack that uses normal system tools",
+    "company installed a security monitor on all work laptops",
+    "see which program started what on an infected PC",
+    "next generation virus protection with investigation features",
+    "block and quarantine a compromised device fast"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Supply chain attacks - Microsoft Defender for Endpoint | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/defender-endpoint/malware/supply-chain-malware",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What Is Privilege Escalation? | IBM",
+      "url": "https://www.ibm.com/think/topics/privilege-escalation",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Incident Response: Phases, Roles, and Tools | Atlassian",
+      "url": "https://www.atlassian.com/incident-management/incident-response",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

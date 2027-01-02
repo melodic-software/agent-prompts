@@ -11,19 +11,22 @@
     "instructor for python asks the model again when the answer doesn't fit the form",
     "program says the date is missing, bot says sorry and sends a new one until it passes",
     "wrong format, send back, try again",
-    "like the clerk who hands my form back with a note until every box is right"
+    "like the clerk who hands my form back with a note until every box is right",
+    "reask",
+    "re-prompting",
+    "validation retry"
   ],
   "examples": [],
   "sources": [
     {
-      "title": "Title: Is Three the Magic Number? An Empirical Evaluation of LLM-Based Repair Loops",
-      "url": "https://huggingface.co/papers/2607.05197.md",
-      "kind": "official",
+      "title": "One Goal, Many Commands: Characterizing Denylist Fragility in AI Agents",
+      "url": "https://arxiv.org/pdf/2606.15549",
+      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "One Goal, Many Commands: Characterizing Denylist Fragility in AI Agents",
-      "url": "https://arxiv.org/pdf/2606.15549",
+      "title": "Title: Is Three the Magic Number? An Empirical Evaluation of LLM-Based Repair Loops",
+      "url": "https://huggingface.co/papers/2607.05197.md",
       "kind": "academic",
       "checked": "2027-01-01"
     }

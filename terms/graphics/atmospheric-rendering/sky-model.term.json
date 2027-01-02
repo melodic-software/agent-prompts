@@ -1,0 +1,49 @@
+{
+  "term": "Sky model",
+  "aka": [],
+  "meaning": "A formula that paints a realistic daytime sky for any sun position and haziness, instead of using a photo.",
+  "definition": "Mathematical model giving sky radiance by direction from sun position and atmospheric conditions.",
+  "phrases": [
+    "realistic sky that changes with time of day",
+    "generate sky colors from the sun angle by formula",
+    "no photo, calculate the blue gradient and sunset",
+    "Preetham or Hosek thing, what is that category",
+    "procedural daylight for architectural renders",
+    "sun and sky lighting system in my 3D software",
+    "how bright is each part of a clear sky",
+    "day night cycle without many sky pictures"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SkyGAN: Realistic Cloud Imagery for Image-based Lighting",
+      "url": "https://diglib.eg.org/bitstream/handle/10.1111/cgf14990/v43i1_04_cgf14990.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "A Fitted Radiance and Attenuation Model for Realistic Atmospheres: Supplemental Document",
+      "url": "https://cgg.mff.cuni.cz/wp-content/uploads/2021/05/supplement.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "A Physically-Based Spatio-Temporal Sky Model",
+      "url": "https://graphics.unizar.es/papers/Guimera2018spatio.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "[1612.04336] A Qualitative and Quantitative Evaluation of 8 Clear Sky Models",
+      "url": "https://ar5iv.labs.arxiv.org/html/1612.04336",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Natural lighting",
+      "url": "https://en.wikipedia.org/wiki/Natural_lighting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

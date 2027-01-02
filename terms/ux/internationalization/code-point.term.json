@@ -1,0 +1,49 @@
+{
+  "term": "Code point",
+  "aka": ["Unicode code point"],
+  "meaning": "The number that identifies one symbol in the worldwide character list, which is not always what you see as one letter.",
+  "definition": "Numeric value in the Unicode codespace that identifies a character or is reserved for one.",
+  "phrases": [
+    "what is the U+ number of a symbol",
+    "one emoji counts as several characters in my code",
+    "find the number behind a letter",
+    "string length is wrong for accented text",
+    "insert a special symbol by its hex number",
+    "the id each character has in the big list",
+    "how do I get the numeric value of a glyph",
+    "letters made of a base plus an accent count as two"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UI Events, W3C",
+      "url": "https://www.w3.org/TR/uievents/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unicode Line Breaking Algorithm (UAX #14)",
+      "url": "https://www.unicode.org/reports/tr14/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dafny Reference Manual",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Go Programming Language Specification",
+      "url": "https://go.dev/ref/spec",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unicode equivalence",
+      "url": "https://en.wikipedia.org/wiki/Unicode_equivalence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Vector normalization",
+  "aka": ["normalization", "normalize"],
+  "meaning": "Shrinking or stretching a direction arrow to a length of exactly one, so only the way it points matters.",
+  "definition": "Scaling of a nonzero vector to length one while keeping its direction.",
+  "phrases": [
+    "My character moves faster diagonally, how do I fix it?",
+    "Keep the direction but make the length exactly one",
+    "Two keys pressed at once gives extra speed",
+    "Aim direction changes bullet speed with distance to target",
+    "Turn an offset between two points into a pure direction",
+    "Lighting looks too bright because the arrows are too long",
+    "Code divides x and y by the length, why?",
+    "Make every heading arrow the same size"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Attribute Adjust Vector",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/attribadjustvector.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Vector math — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/math/vector_math.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dyn4j: GJK (Gilbert-Johnson-Keerthi)",
+      "url": "https://dyn4j.org/2010/04/gjk-gilbert-johnson-keerthi/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Equation of Transfer, Physically Based Rendering",
+      "url": "https://pbr-book.org/4ed/Light_Transport_II_Volume_Rendering/The_Equation_of_Transfer",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

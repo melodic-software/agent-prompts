@@ -16,33 +16,33 @@
   "examples": [],
   "sources": [
     {
-      "title": "Glossary of artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "GitHub - google-research/tuning_playbook: A playbook for systematically maximizing the performance of deep learning models. · GitHub",
-      "url": "https://github.com/google-research/tuning_playbook",
-      "kind": "community",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "arxiv.org",
-      "url": "https://arxiv.org/pdf/2109.11192v2",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Train With Mixed Precision - NVIDIA Docs",
+      "title": "Train With Mixed Precision - NVIDIA",
       "url": "https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "i.cs.hku.hk",
+      "title": "Predicting the Timing of Camera Movements From the Kinematics of Instruments in Robotic-Assisted Surgery",
+      "url": "https://arxiv.org/pdf/2109.11192v2",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DeepPhase: Periodic Autoencoders for Learning Motion Phase Manifolds",
       "url": "https://i.cs.hku.hk/~taku/deepphase.pdf",
       "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Deep Learning Tuning Playbook",
+      "url": "https://github.com/google-research/tuning_playbook",
+      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

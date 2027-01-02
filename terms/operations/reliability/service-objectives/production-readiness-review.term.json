@@ -1,0 +1,31 @@
+{
+  "term": "Production readiness review",
+  "aka": ["PRR"],
+  "meaning": "Before the operations team agrees to look after a service, its experts go through a checklist with the builders and list what must be fixed.",
+  "definition": "Review by which SREs verify production readiness before accepting responsibility for a service.",
+  "phrases": [
+    "meeting where operations checks our service before launch",
+    "checklist to pass before the on-call team takes over our app",
+    "they refused to run our service until alerts were fixed",
+    "we want the on-call experts to take over our service, what will they inspect",
+    "google's reliability engineers examine a service before they agree to carry its pager",
+    "we sat with the operations people for two hours and got a list of repairs",
+    "operations inspects service before accepting it",
+    "house inspection before the buyer takes the keys, only for software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Site Reliability Engineering: The Evolving SRE Engagement Model",
+      "url": "https://sre.google/sre-book/evolving-sre-engagement-model/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "O'Reilly: Generic mitigations",
+      "url": "https://www.oreilly.com/content/generic-mitigations/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

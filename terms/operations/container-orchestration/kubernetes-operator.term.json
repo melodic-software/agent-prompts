@@ -1,0 +1,31 @@
+{
+  "term": "Kubernetes operator",
+  "aka": ["operator"],
+  "meaning": "An add-on program that looks after a complex app by itself, as a human administrator would.",
+  "definition": "Custom controller that manages an application through custom resources, encoding operational knowledge.",
+  "phrases": [
+    "automate database backups and upgrades inside the cluster",
+    "software that babysits another app like an admin",
+    "add my own object type and have something act on it",
+    "install this and it manages the whole database",
+    "turn our runbook into code that runs in cluster",
+    "custom resource needs something to reconcile it",
+    "self-managing app in containers",
+    "the robot sysadmin plugin for kube"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Operator pattern",
+      "url": "https://kubernetes.io/docs/concepts/extend-kubernetes/operator/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Kubernetes",
+      "url": "https://en.wikipedia.org/wiki/Kubernetes",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}
