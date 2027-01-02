@@ -1,0 +1,37 @@
+{
+  "term": "Slip ratio",
+  "aka": ["longitudinal slip"],
+  "meaning": "A number that tells how much faster or slower a wheel is turning than the car is moving, from spinning on the spot to fully stopped while skidding.",
+  "definition": "Longitudinal slip: relative difference between tire circumferential speed and vehicle ground speed.",
+  "phrases": [
+    "measure how much my wheels spin when I accelerate too hard",
+    "what number do anti-lock brakes watch to find the best braking",
+    "simulate wheelspin and locked wheels with one value",
+    "traction control in my game must know when wheels turn too quickly for the road",
+    "drag racers smoking their tires while the car stands still, can you put a number on that",
+    "speedometer says 80, but the car is hardly moving on the ice",
+    "wheel speed compared to ground speed",
+    "hamster runs like mad and goes nowhere, what percent is that for a car wheel"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "nvidia-omniverse.github.io",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Vehicles.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Slip ratio",
+      "url": "https://en.wikipedia.org/wiki/Slip_ratio",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "paradigmshiftracing.com",
+      "url": "https://www.paradigmshiftracing.com/racing-basics/racing-and-motorsports-terms-glossary",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

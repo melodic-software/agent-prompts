@@ -19,12 +19,6 @@
       "kind": "standard",
       "year": 1995,
       "how": "Stores these times in broadcast and DVD streams."
-    },
-    {
-      "work": "FFmpeg",
-      "kind": "software",
-      "year": null,
-      "how": "Shows and changes these values when converting files."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Presentation timestamp (Wikipedia)",
+      "title": "Presentation timestamp",
       "url": "https://en.wikipedia.org/wiki/Presentation_timestamp",
       "kind": "reference",
       "checked": "2027-01-01"

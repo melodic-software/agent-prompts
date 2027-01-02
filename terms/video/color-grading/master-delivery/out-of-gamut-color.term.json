@@ -13,14 +13,7 @@
     "color too strong for this printer",
     "my highlighter pen is pinker than the computer can do"
   ],
-  "examples": [
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "Warns of colors that the chosen printer profile cannot reproduce."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",

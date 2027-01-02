@@ -13,20 +13,7 @@
     "camera fit quality number in pixels",
     "archer asks how far the arrows land beside the mark on average, with recomputed camera dots"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Shows an average solve error in pixels after solving camera motion."
-    },
-    {
-      "work": "OpenCV",
-      "kind": "software",
-      "year": null,
-      "how": "Camera calibration returns it as a measure of fit."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Reprojection error, Wikipedia",
+      "title": "Reprojection error",
       "url": "https://en.wikipedia.org/wiki/Reprojection_error",
       "kind": "reference",
       "checked": "2027-01-01"

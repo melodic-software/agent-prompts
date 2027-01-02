@@ -13,35 +13,10 @@
     "combo of perks multiplying damage",
     "chef here, salt and caramel are fine alone and wow together, looking for that with magic rings"
   ],
-  "examples": [
-    {
-      "work": "Balatro",
-      "kind": "game",
-      "year": 2024,
-      "how": "Jokers combine to multiply the score of simple poker hands."
-    },
-    {
-      "work": "Vampire Survivors",
-      "kind": "game",
-      "year": 2021,
-      "how": "Weapons and passive items strengthen each other during a run."
-    },
-    {
-      "work": "Slay the Spire",
-      "kind": "game",
-      "year": 2017,
-      "how": "Cards and relics that support each other carry a deck."
-    },
-    {
-      "work": "The Binding of Isaac",
-      "kind": "game",
-      "year": 2011,
-      "how": "Items combine to change Isaac's tears in unexpected ways."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "cs.cornell.edu",
+      "title": "slides 15",
       "url": "https://www.cs.cornell.edu/courses/cs5152/2026sp/lectures/lecture15/slides-15.pdf",
       "kind": "academic",
       "checked": "2027-01-01"

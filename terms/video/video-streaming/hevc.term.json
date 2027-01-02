@@ -1,0 +1,37 @@
+{
+  "term": "HEVC",
+  "aka": ["H.265", "High Efficiency Video Coding"],
+  "meaning": "A newer way to shrink movie files to about half the size with the same picture, which some older devices cannot play.",
+  "definition": "Video compression standard succeeding H.264 that needs less bitrate for similar quality.",
+  "phrases": [
+    "phone recordings are small but will not open on my old computer",
+    "make 4K movie files smaller without losing quality",
+    "format my iPhone records in that Windows wants an extra for",
+    "my phone storage is full from 4k clips, can they be smaller",
+    "the high efficiency camera setting on an iphone",
+    "video plays sound but black picture on my older laptop",
+    "newer video codec half file size",
+    "the one after h264, the next number up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Video Editor",
+      "url": "https://cloudinary.com/tools/video-editor",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is H.265 (HEVC)? | FastPix | FastPix Video Glossary",
+      "url": "https://fastpix.com/video-glossary/h-265",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "H.265 (HEVC): High Efficiency Video Coding and WebRTC",
+      "url": "https://bloggeek.me/webrtcglossary/h-265/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

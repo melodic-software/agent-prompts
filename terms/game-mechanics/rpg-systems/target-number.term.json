@@ -13,26 +13,7 @@
     "minimum dice result needed for success",
     "the bar in high jump, how high do i put it for a dice game"
   ],
-  "examples": [
-    {
-      "work": "Baldur's Gate 3",
-      "kind": "game",
-      "year": 2020,
-      "how": "Dialogue checks show the value that the twenty-sided die must reach."
-    },
-    {
-      "work": "Disco Elysium",
-      "kind": "game",
-      "year": 2019,
-      "how": "Two dice plus a skill must reach the difficulty of a check."
-    },
-    {
-      "work": "Dungeons & Dragons",
-      "kind": "game",
-      "year": 1974,
-      "how": "Attacks and saving throws succeed when the die reaches a required value."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Dice pool",
@@ -41,10 +22,22 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://www.wikipedia.com/wiki/Dice_pool",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "single target number",
+      "url": "https://slyflourish.com/single_target_number.html",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "roll20.net",
+      "url": "https://roll20.net/compendium/marvel616/Rules:Target%20Numbers",
+      "kind": "community",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Agent's Guide for SCP RPG",
+      "url": "https://www.enworld.org/threads/agents-guide-for-scp-rpg.717725/latest",
+      "kind": "community",
+      "checked": "2027-01-02"
     }
   ],
   "credit": "Mechanics Atlas"

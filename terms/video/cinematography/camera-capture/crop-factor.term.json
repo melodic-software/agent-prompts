@@ -1,0 +1,43 @@
+{
+  "term": "Crop factor",
+  "aka": ["format factor"],
+  "meaning": "A number that tells how much narrower the view becomes when the same lens is used on a camera with a smaller light-recording chip.",
+  "definition": "Ratio of the full-frame diagonal to a sensor's diagonal, describing its narrower angle of view.",
+  "phrases": [
+    "why does my 50 mm look more zoomed in on this camera",
+    "which lens gives the same view on my smaller sensor",
+    "what does the 1.5x in a camera description mean",
+    "i bought a wide lens and on my small camera it isn't wide at all",
+    "on my canon rebel everything is 1.6 times closer than on the big one",
+    "the same lens shows the whole house on dad's camera and only the door on mine",
+    "small sensor narrower view number",
+    "a smaller window shows less garden, which number tells me how much less, for cameras"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Crop factor",
+      "url": "https://en.wikipedia.org/wiki/Crop_factor",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "studiobinder.com",
+      "url": "https://www.studiobinder.com/blog/camera-sensor-size/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "slrlounge.com",
+      "url": "https://www.slrlounge.com/glossary/focal-length-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-is-the-500-rule-astrophotography/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

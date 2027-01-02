@@ -1,0 +1,38 @@
+{
+  "term": "Ambient temperature",
+  "aka": [],
+  "meaning": "How warm or cold the air around you or your equipment is right now, before wind, clothing or body heat change how it feels.",
+  "definition": "Temperature of the air or other medium surrounding a body or piece of equipment.",
+  "phrases": [
+    "the number for how cold the air around my character is",
+    "make each room or region have its own air warmth",
+    "in The Long Dark the air gets colder at night",
+    "my survival game should know how cold the cave is and how warm the hut",
+    "rimworld shows me the degrees of every room in the corner",
+    "thermometer on the screen changes when i walk from the snow into the hut",
+    "degrees of surrounding air room",
+    "i repair fridges and first measure how warm the kitchen around it is"
+  ],
+  "examples": [
+    {
+      "work": "Frostpunk",
+      "kind": "game",
+      "year": 2018,
+      "how": "Falling outdoor cold forces the city to burn more coal for heat."
+    }
+  ],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/pyro/background.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ambient temperature",
+      "url": "https://en.wikipedia.org/wiki/Ambient_temperature",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

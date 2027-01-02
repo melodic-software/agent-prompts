@@ -15,25 +15,19 @@
   ],
   "examples": [
     {
-      "work": "Doom",
-      "kind": "game",
-      "year": 1993,
-      "how": "Marked floor pads send the player to another part of the level."
-    },
-    {
       "work": "Team Fortress 2",
       "kind": "game",
       "year": 2007,
       "how": "Engineers build an entrance and an exit that carry teammates to the front."
-    },
-    {
-      "work": "Quake III Arena",
-      "kind": "game",
-      "year": 1999,
-      "how": "Some arenas contain gateways that instantly move players elsewhere."
     }
   ],
   "sources": [
+    {
+      "title": "using teleporter devices in fortnite creative",
+      "url": "https://dev.epicgames.com/documentation/fortnite/using-teleporter-devices-in-fortnite-creative?lang=ar",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
     {
       "title": "Warp (video games)",
       "url": "https://en.wikipedia.org/wiki/Warp_(video_games)",
@@ -41,10 +35,10 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.com",
-      "url": "https://en.Wikipedia.com/wiki/Warp_(gaming)",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "terraria.wiki.gg",
+      "url": "https://terraria.wiki.gg/wiki/Teleporter",
+      "kind": "community",
+      "checked": "2027-01-02"
     }
   ]
 }

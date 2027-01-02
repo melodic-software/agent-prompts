@@ -13,20 +13,7 @@
     "gpu compresses recording, not cpu",
     "a dishwasher that runs by itself while i cook, but for capturing my screen"
   ],
-  "examples": [
-    {
-      "work": "OBS Studio",
-      "kind": "software",
-      "year": null,
-      "how": "Can give compression to the graphics card during a live stream."
-    },
-    {
-      "work": "PlayStation 4",
-      "kind": "device",
-      "year": null,
-      "how": "Records recent gameplay in the background while the game runs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Hardware acceleration introduction - FFmpeg wiki",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Nvidia NVENC - Wikipedia",
+      "title": "Nvidia NVENC",
       "url": "https://en.wikipedia.org/wiki/Nvidia_NVENC",
       "kind": "reference",
       "checked": "2027-01-01"

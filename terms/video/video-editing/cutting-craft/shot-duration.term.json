@@ -1,0 +1,44 @@
+{
+  "term": "Shot duration",
+  "aka": ["shot length"],
+  "meaning": "How many seconds the film stays on one image before it cuts to the next.",
+  "definition": "Time a shot lasts between its two cuts, measured in seconds or frames.",
+  "phrases": [
+    "how many seconds should I stay on one image",
+    "each image in my video disappears before people can take it in",
+    "Russian Ark never cuts, other movies cut every two seconds",
+    "people say my video is hectic, am i changing pictures too quickly",
+    "how long does one view last in mad max fury road before it switches",
+    "i counted one, two, three and then there was another picture",
+    "time on screen before next cut",
+    "how long should little children look at each view in a school film"
+  ],
+  "examples": [
+    {
+      "work": "Russian Ark",
+      "kind": "film",
+      "year": 2002,
+      "how": "The whole film is one unbroken shot."
+    },
+    {
+      "work": "Rope",
+      "kind": "film",
+      "year": 1948,
+      "how": "Runs on very long shots with few visible cuts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cinemetrics",
+      "url": "https://cinemetrics.uchicago.edu/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "derek-lieu.com",
+      "url": "https://www.derek-lieu.com/blog/2022/12/31/the-complete-beginners-guide-to-editing-your-first-video",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

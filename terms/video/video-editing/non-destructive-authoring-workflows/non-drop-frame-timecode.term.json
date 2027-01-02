@@ -13,14 +13,7 @@
     "29.97 continuous count clock drift",
     "as an accountant i want no gaps in the frame numbers, even if clocks disagree"
   ],
-  "examples": [
-    {
-      "work": "DaVinci Resolve",
-      "kind": "software",
-      "year": null,
-      "how": "A timeline at 29.97 frames can count with or without skipped numbers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "developer.apple.com",

@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Legends of Runeterra",
-      "kind": "game",
-      "year": 2020,
-      "how": "Small icons and words on units stand for shared rules."
-    },
-    {
-      "work": "Hearthstone",
-      "kind": "game",
-      "year": 2014,
-      "how": "Bold words such as Taunt stand for longer rules."
-    },
-    {
       "work": "Magic: The Gathering",
       "kind": "game",
       "year": 1993,
@@ -35,16 +23,40 @@
   ],
   "sources": [
     {
+      "title": "keywords and abilities",
+      "url": "https://rules.gatcg.com/glossary/keywords-and-abilities",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
       "title": "Magic: The Gathering rules",
       "url": "https://en.wikipedia.org/wiki/Magic:_The_Gathering_rules",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "Magic: The Gathering Comprehensive Rules, hyperlinked",
-      "url": "https://yawgatog.com/resources/magic-rules/",
+      "title": "Card Games - What's in a Keyword",
+      "url": "https://www.gamedeveloper.com/game-platforms/card-games-what-s-in-a-keyword",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "mtg keywords",
+      "url": "https://www.wargamer.com/magic-the-gathering/mtg-keywords",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Last updated on August 26, 2024",
+      "url": "https://draftsim.com/mtg-keyword-ability/",
       "kind": "trade",
       "checked": "2027-01-01"
+    },
+    {
+      "title": "hearthstone.wiki.gg",
+      "url": "https://hearthstone.wiki.gg/wiki/Mechanic",
+      "kind": "community",
+      "checked": "2027-01-02"
     }
   ],
   "credit": "Mechanics Atlas"

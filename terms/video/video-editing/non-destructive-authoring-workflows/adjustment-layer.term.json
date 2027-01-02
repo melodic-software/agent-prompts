@@ -1,0 +1,37 @@
+{
+  "term": "Adjustment layer",
+  "aka": [],
+  "meaning": "I want one color or blur change to affect everything beneath it in the stack, without touching each clip, and to switch it off later.",
+  "definition": "Empty layer whose effects apply non-destructively to every layer beneath it.",
+  "phrases": [
+    "change the color of many clips at once without editing each one",
+    "put one effect over everything below and remove it later",
+    "see-through empty clip above others that changes their look",
+    "my whole video looks too blue and i can't fix forty clips one by one",
+    "photoshop has that sheet on top that brightens everything under it, also in premiere",
+    "i drag an empty thing onto the top track and all clips underneath go dark",
+    "one filter over all tracks below",
+    "putting sunglasses on the entire pile of pictures, and i can take them off again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/apply-video-effects/create-adjustment-layers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "borisfx.com",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Adjustment layer",
+      "url": "https://en.wikipedia.org/wiki/Adjustment_layer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

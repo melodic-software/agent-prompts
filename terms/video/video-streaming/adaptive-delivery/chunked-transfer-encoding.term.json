@@ -13,14 +13,7 @@
     "send response in pieces, size unknown",
     "waiter brings each dish when it's done and won't say how many are coming"
   ],
-  "examples": [
-    {
-      "work": "Hypertext Transfer Protocol -- HTTP/1.1 (RFC 2616)",
-      "kind": "standard",
-      "year": 1999,
-      "how": "Requires HTTP/1.1 applications to understand it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9112: HTTP/1.1",

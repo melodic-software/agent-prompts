@@ -13,32 +13,7 @@
     "change lamp direction after shooting",
     "the sun was in the wrong place on my wedding day, can someone move it"
   ],
-  "examples": [
-    {
-      "work": "Spider-Man 2",
-      "kind": "film",
-      "year": 2004,
-      "how": "Digital faces were lit to fit scenes from photos under many light directions."
-    },
-    {
-      "work": "Acquiring the Reflectance Field of a Human Face",
-      "kind": "paper",
-      "year": 2000,
-      "how": "Shows a photographed face under new light, from many single-light photos."
-    },
-    {
-      "work": "DaVinci Resolve",
-      "kind": "software",
-      "year": null,
-      "how": "The Relight effect adds virtual light sources to filmed footage."
-    },
-    {
-      "work": "Google Photos",
-      "kind": "software",
-      "year": null,
-      "how": "Portrait Light lets people move a light on a photographed face."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Relight, Nuke Reference Guide",

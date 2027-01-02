@@ -15,24 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Beat Saber",
-      "kind": "game",
-      "year": 2018,
-      "how": "A combo counter grows with each clean cut."
-    },
-    {
-      "work": "osu!",
-      "kind": "game",
-      "year": 2007,
-      "how": "Score per hit grows with the current combo."
-    },
-    {
-      "work": "Guitar Hero",
-      "kind": "game",
-      "year": 2005,
-      "how": "Streaks of notes raise the multiplier step by step."
-    },
-    {
       "work": "Dance Dance Revolution",
       "kind": "game",
       "year": 1998,
@@ -41,15 +23,15 @@
   ],
   "sources": [
     {
-      "title": "Combo (video games)",
-      "url": "https://en.wikipedia.org/wiki/Combo_(gaming)",
-      "kind": "reference",
+      "title": "Accuracy - osu! wiki",
+      "url": "https://osu.ppy.sh/wiki/en/Gameplay/Accuracy",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Accuracy - osu! wiki",
-      "url": "https://osu.ppy.sh/wiki/en/Gameplay/Accuracy",
-      "kind": "community",
+      "title": "Combo (gaming)",
+      "url": "https://en.wikipedia.org/wiki/Combo_(gaming)",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ],

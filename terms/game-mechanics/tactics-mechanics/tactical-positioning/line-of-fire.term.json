@@ -1,0 +1,37 @@
+{
+  "term": "Line of fire",
+  "aka": ["LOF"],
+  "meaning": "The path a bullet would take from the shooter to the target. If a wall or a friend stands in it, the shot is blocked.",
+  "definition": "Unobstructed path a shot must travel from weapon to target.",
+  "phrases": [
+    "I can see the enemy but my own teammate blocks the shot",
+    "I want bullets to be stopped by whatever stands in between",
+    "how to check if a shot is free before my unit shoots",
+    "how do i keep my own guys from standing where my bullets go",
+    "counter-strike, my teammate runs in front of my gun and catches the bullets",
+    "i see his head but my shot lands in the lamp post between us",
+    "bullet path blocked by friend",
+    "archery teacher shouts to clear the lane between the archer and the target"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Jagged Alliance 2",
+      "url": "https://en.wikipedia.org/wiki/Jagged_Alliance_2",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gridsagegames.com",
+      "url": "https://www.gridsagegames.com/blog/2020/04/developing-multitile-creatures-roguelikes/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "rimworldwiki.com",
+      "url": "https://rimworldwiki.com/wiki/Quickstart_Guides",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Video noise reduction",
+  "aka": ["noise reduction", "denoising", "NR"],
+  "meaning": "My footage from a dark room is full of flickering grainy speckles, and I want to clean it up, whatever the method.",
+  "definition": "Removal of random video noise by spatial or temporal filtering while preserving real detail.",
+  "phrases": [
+    "night video is grainy, how do I clean it",
+    "get rid of dancing dots in the dark parts of a clip",
+    "phone video from a candlelit party looks dirty",
+    "recording from the dark bedroom is all grit, any way to rescue it",
+    "that neat video plugin people buy to wipe grit off dark clips",
+    "the black wall looks as if ants are running over it",
+    "clean up grainy night clip",
+    "is there a vacuum cleaner for the dusty looking films i shot in the pub"
+  ],
+  "examples": [
+    {
+      "work": "DaVinci Resolve",
+      "kind": "software",
+      "year": null,
+      "how": "The Studio version removes noise with spatial and temporal methods."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Video denoising",
+      "url": "https://en.wikipedia.org/wiki/Video_denoising",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/the-complete-honest-hands-on-review-of-panasonic-eva1/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

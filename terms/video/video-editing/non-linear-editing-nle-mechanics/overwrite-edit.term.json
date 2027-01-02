@@ -1,0 +1,31 @@
+{
+  "term": "Overwrite edit",
+  "aka": ["overwrite"],
+  "meaning": "Dropping a new piece into a video so that it covers what was there, while everything after it stays exactly where it was.",
+  "definition": "Edit that replaces timeline material with a clip for its length, leaving later clips in place.",
+  "phrases": [
+    "new clip replaced part of my video but nothing after it moved",
+    "put footage over old footage without pushing the rest later",
+    "swap three seconds of an interview without losing sync with the music",
+    "my film got longer when i dropped in the extra shot, it should keep its length",
+    "in final cut i press d and the new shot eats the old one",
+    "i dragged a clip on top of another and a chunk of the old one was gone",
+    "drop shot over existing, same length",
+    "like taping a new song over the middle of an old cassette, but with film"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/three-point-edit-examples-ver549f253e/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/intro-to-editing/add-media-to-the-timeline-using-source-patching.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

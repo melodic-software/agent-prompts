@@ -1,0 +1,44 @@
+{
+  "term": "Single-camera production",
+  "aka": ["single-camera setup", "single-cam"],
+  "meaning": "Each view of a scene is filmed separately, so the actors repeat the same moment again and again while the camera and lights are moved.",
+  "definition": "Production method filming a scene one setup at a time, relighting and repositioning for each angle.",
+  "phrases": [
+    "why do actors have to repeat the scene for every angle",
+    "sitcoms without a laughing audience that look more like a film",
+    "I own just one camera, how do I film a whole conversation",
+    "we redo the dinner eight times and the food gets cold, is that normal for films",
+    "malcolm in the middle looks like a little movie, no canned laughter and no stage",
+    "they turned all the lamps around and then the actors said everything again",
+    "filming angle after angle one camera",
+    "on stage we play it through once, film actors play the same page all day"
+  ],
+  "examples": [
+    {
+      "work": "The Office",
+      "kind": "series",
+      "year": 2005,
+      "how": "A sitcom in this style, without a studio audience or laugh track."
+    },
+    {
+      "work": "Malcolm in the Middle",
+      "kind": "series",
+      "year": 2000,
+      "how": "A family sitcom filmed like a movie, without a laugh track."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Single-camera setup",
+      "url": "https://en.wikipedia.org/wiki/Single-camera_setup",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-is-a-teleplay-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "term": "Public transit",
+  "aka": ["Public transport", "Mass transit"],
+  "meaning": "Buses, trams and trains that run on fixed routes and that anyone can ride for a fare, instead of everyone driving a car.",
+  "definition": "Shared passenger transport open to the public, usually on fixed routes and schedules.",
+  "phrases": [
+    "get people out of their cars and into buses and trains",
+    "plan bus and train routes for my whole city",
+    "game where you draw subway lines between stations",
+    "my town has endless jams and nobody has another way to get to work",
+    "cities in motion, where i run the trams, metro and buses and set the ticket price",
+    "there's a sign with a number, you wait, a big car comes and everyone gets in",
+    "buses trams trains shared fare routes",
+    "the long car that picks up everybody and you have to press stop"
+  ],
+  "examples": [
+    {
+      "work": "Cities: Skylines",
+      "kind": "game",
+      "year": 2015,
+      "how": "Bus, metro and train routes take cars off the roads."
+    },
+    {
+      "work": "Cities in Motion",
+      "kind": "game",
+      "year": 2011,
+      "how": "Players run a city's buses, trams and metro."
+    },
+    {
+      "work": "Transport Tycoon",
+      "kind": "game",
+      "year": 1994,
+      "how": "Companies carry passengers by bus, train, ship and plane."
+    }
+  ],
+  "sources": [
+    {
+      "title": "gov.uk",
+      "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Public transport",
+      "url": "https://en.wikipedia.org/wiki/Public_transport",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "thedecisionlab.com",
+      "url": "https://thedecisionlab.com/biases/impact-bias",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

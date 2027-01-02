@@ -13,14 +13,7 @@
     "redundant packets repair losses",
     "send the sum along so a missing number can be worked out, but for live video"
   ],
-  "examples": [
-    {
-      "work": "RFC 8854: WebRTC Forward Error Correction Requirements",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Says how browsers should protect calls with extra repair data."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 8854: WebRTC Forward Error Correction Requirements",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Forward error correction - Wikipedia",
+      "title": "Forward error correction",
       "url": "https://en.wikipedia.org/wiki/Forward_error_correction",
       "kind": "reference",
       "checked": "2027-01-01"

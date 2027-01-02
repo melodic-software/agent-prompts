@@ -1,0 +1,43 @@
+{
+  "term": "RGB parade",
+  "aka": ["parade scope", "parade"],
+  "meaning": "I want a graph that shows the red, green and blue levels of my video next to each other, to see which color tints the shadows or highlights.",
+  "definition": "Video scope showing red, green and blue waveforms side by side.",
+  "phrases": [
+    "graph with red, green and blue traces next to each other",
+    "find out which color is tinting my shadows",
+    "three colored smoke-like graphs on a film colorist's second screen",
+    "want proof that my whites are not bluish, separate readouts for all three colors",
+    "three columns in premiere's lumetri scopes, one red, one green, one blue",
+    "three little ghost copies of my shot side by side, the blue one sits higher",
+    "red green blue columns beside video",
+    "three x-rays of my video in a row, one for each color"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FFmpeg filters documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/correct-color/monitor-and-compare-color/working-with-video-scopes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/waveform-monitor-display-options-ver761c9d9d/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-does-a-colorist-do-in-film-role-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

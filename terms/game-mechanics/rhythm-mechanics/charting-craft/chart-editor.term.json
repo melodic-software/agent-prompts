@@ -27,12 +27,6 @@
       "how": "Players build and share maps with the built-in editor."
     },
     {
-      "work": "Moonscraper Chart Editor",
-      "kind": "software",
-      "year": null,
-      "how": "Fans write guitar charts for Clone Hero with it."
-    },
-    {
       "work": "StepMania",
       "kind": "software",
       "year": null,
@@ -41,15 +35,15 @@
   ],
   "sources": [
     {
-      "title": "StepMania",
-      "url": "https://en.wikipedia.org/wiki/StepMania",
-      "kind": "reference",
+      "title": "Beatmap editor - osu! wiki",
+      "url": "https://osu.ppy.sh/wiki/en/Client/Beatmap_editor",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Beatmap editor - osu! wiki",
-      "url": "https://osu.ppy.sh/wiki/en/Client/Beatmap_editor",
-      "kind": "community",
+      "title": "StepMania",
+      "url": "https://en.wikipedia.org/wiki/StepMania",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

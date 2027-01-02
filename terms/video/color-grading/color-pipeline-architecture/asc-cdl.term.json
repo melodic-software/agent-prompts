@@ -13,20 +13,7 @@
     "exchange basic shot colors between programs",
     "a short recipe note pinned to each shot so every kitchen cooks the same color"
   ],
-  "examples": [
-    {
-      "work": "DaVinci Resolve",
-      "kind": "software",
-      "year": null,
-      "how": "Can import and export these values for shots."
-    },
-    {
-      "work": "Nuke",
-      "kind": "software",
-      "year": null,
-      "how": "Has a node that applies these values to a picture."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "developer.apple.com",

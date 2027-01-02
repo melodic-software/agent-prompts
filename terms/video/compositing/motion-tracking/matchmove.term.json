@@ -19,24 +19,30 @@
       "kind": "film",
       "year": 1993,
       "how": "Computer-generated dinosaurs stay in place in live-action shots with a moving camera."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Its motion tracking tools reconstruct a camera from footage."
     }
   ],
   "sources": [
     {
-      "title": "Match moving",
-      "url": "https://en.wikipedia.org/wiki/Match_moving",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "Overview >",
+      "url": "https://download.autodesk.com/us/maya/2013help-matchmover/files/GUID-28339FED-45C8-4F6A-AD98-0BA8CDC90F83.htm",
+      "kind": "official",
+      "checked": "2027-01-02"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/VFX",
+      "title": "complete matchmoving guide what is matchmoving",
+      "url": "https://borisfx.com/blog/complete-matchmoving-guide-what-is-matchmoving/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "www.koreascience.or.kr",
+      "url": "https://www.koreascience.or.kr/article/CFKO202232249394404.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Match moving",
+      "url": "https://en.wikipedia.org/wiki/Match_moving",
       "kind": "reference",
       "checked": "2027-01-01"
     }

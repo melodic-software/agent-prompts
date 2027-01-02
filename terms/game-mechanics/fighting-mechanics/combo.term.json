@@ -21,12 +21,6 @@
       "how": "One launching hit leads to a long series of guaranteed hits."
     },
     {
-      "work": "Devil May Cry",
-      "kind": "game",
-      "year": 2001,
-      "how": "Dante joins sword and gun attacks for a higher style rating."
-    },
-    {
       "work": "Street Fighter II",
       "kind": "game",
       "year": 1991,
@@ -35,15 +29,15 @@
   ],
   "sources": [
     {
-      "title": "Combo (video games)",
+      "title": "Combo (gaming)",
       "url": "https://en.wikipedia.org/wiki/Combo_(gaming)",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://www.Wikipedia.com/wiki/Fighting_game",
-      "kind": "reference",
+      "title": "the design of combos and chains",
+      "url": "https://gamedeveloper.com/design/the-design-of-combos-and-chains",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ],

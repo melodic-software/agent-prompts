@@ -1,0 +1,63 @@
+{
+  "term": "Active Time Battle",
+  "aka": ["ATB", "ATB system"],
+  "meaning": "In these fights everyone waits for their own bar to fill before acting, and enemies keep attacking while you are still choosing from the menu.",
+  "definition": "Final Fantasy battle system in which each combatant acts when a personal time gauge fills.",
+  "phrases": [
+    "enemies hit me while I am still picking a command",
+    "mix taking turns with time pressure in battles",
+    "Chrono Trigger fights where each hero's bar must fill first",
+    "waiting politely for turns kills the tension, i want the enemy to keep going",
+    "final fantasy vi, where you had to be quick in the menus or get hit",
+    "i open the magic list, look for fire, and meanwhile the wolf bites me",
+    "turn fights where clock keeps ticking",
+    "kitchen with several egg timers: whoever rings may act, and the soup boils on"
+  ],
+  "examples": [
+    {
+      "work": "Final Fantasy VII",
+      "kind": "game",
+      "year": 1997,
+      "how": "Characters act when their time bar is full."
+    },
+    {
+      "work": "Chrono Trigger",
+      "kind": "game",
+      "year": 1995,
+      "how": "Heroes act when their bars fill, in active or wait mode."
+    },
+    {
+      "work": "Final Fantasy IV",
+      "kind": "game",
+      "year": 1991,
+      "how": "The first game with this battle system."
+    }
+  ],
+  "sources": [
+    {
+      "title": "aaltodoc.aalto.fi",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/9eb57411-982e-4e64-ad57-377a5eb78f19/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "scholar.tecnico.ulisboa.pt",
+      "url": "https://scholar.tecnico.ulisboa.pt/api/records/NUQb-aXN9X8QtEozB9WK6BCl4ILd1ZahurDA/file/de2f3f2ef180f63e206b1e8dcc3db0b02b7363f79ca8c8b232de2cc8d1a5033a.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Active Time Battle",
+      "url": "https://en.wikipedia.org/wiki/Active_Time_Battle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ssbwiki.com",
+      "url": "https://www.ssbwiki.com/Final_Fantasy_(universe)",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

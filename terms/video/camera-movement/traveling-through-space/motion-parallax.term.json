@@ -13,20 +13,7 @@
     "near fast, far slow, sideways view",
     "mom, why do the trees run away and the mountain comes along with our car"
   ],
-  "examples": [
-    {
-      "work": "Hollow Knight",
-      "kind": "game",
-      "year": 2017,
-      "how": "Foreground and background layers pass at different speeds as you run."
-    },
-    {
-      "work": "Snow White and the Seven Dwarfs",
-      "kind": "film",
-      "year": 1937,
-      "how": "Painted layers at different distances shift separately under the multiplane camera."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",

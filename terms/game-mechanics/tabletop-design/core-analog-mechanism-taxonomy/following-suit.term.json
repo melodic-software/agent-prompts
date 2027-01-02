@@ -21,12 +21,6 @@
       "how": "Astronauts must match the color led, even while cooperating."
     },
     {
-      "work": "Wizard",
-      "kind": "game",
-      "year": 1984,
-      "how": "The suit led must be matched, but special cards are exempt."
-    },
-    {
       "work": "Contract bridge",
       "kind": "game",
       "year": 1925,
@@ -43,7 +37,7 @@
     {
       "title": "pagat.com",
       "url": "https://www.pagat.com/class/trick.html",
-      "kind": "trade",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ],

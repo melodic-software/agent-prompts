@@ -13,20 +13,7 @@
     "shape of screen, not the video",
     "i fit shop interiors and need the proportions of the tv panel"
   ],
-  "examples": [
-    {
-      "work": "Microsoft Surface Pro",
-      "kind": "device",
-      "year": null,
-      "how": "Its screen is taller than that of most laptops."
-    },
-    {
-      "work": "Samsung Odyssey G9",
-      "kind": "device",
-      "year": null,
-      "how": "This curved monitor is as wide as two ordinary ones side by side."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Multiple resolutions - Godot Engine documentation",

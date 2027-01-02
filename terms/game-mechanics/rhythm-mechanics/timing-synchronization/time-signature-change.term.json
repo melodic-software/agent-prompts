@@ -1,0 +1,44 @@
+{
+  "term": "Time signature change",
+  "aka": ["meter change", "metric change"],
+  "meaning": "The count changes in the middle of the music: you were counting one-two-three-four, and suddenly it goes one-two-three.",
+  "definition": "Point within a piece where a new time signature takes effect, changing the meter.",
+  "phrases": [
+    "I lose count because the song suddenly has one beat less",
+    "I want the music to switch from four counts to three",
+    "Pink Floyd song Money, why does the guitar solo count differently",
+    "my band falls apart at the bridge because the bars are suddenly shorter",
+    "all you need is love, where the verse seems to drop a beat",
+    "my sheet starts with a 4 over 4 and has a 3 over 4 later",
+    "from march to waltz mid-song",
+    "halfway through the song my dance students' steps no longer fit the counting"
+  ],
+  "examples": [
+    {
+      "work": "All You Need Is Love",
+      "kind": "music",
+      "year": 1967,
+      "how": "The verses mix bars of four and three beats."
+    }
+  ],
+  "sources": [
+    {
+      "title": "osu.ppy.sh",
+      "url": "https://osu.ppy.sh/wiki/en/Beatmapping/Timing",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/logicpro/set-the-project-time-signature-lgcpce102b95/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "etheses.whiterose.ac.uk",
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/9115/6/Modelling%20Motivic%20Processes%20in%20Music%20-%20A%20Mathematical%20Approach.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

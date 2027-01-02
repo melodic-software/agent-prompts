@@ -1,0 +1,44 @@
+{
+  "term": "In-camera VFX",
+  "aka": ["ICVFX", "in-camera visual effects"],
+  "meaning": "Actors are filmed before a giant screen whose digital landscape shifts with the moving camera, so the trick is recorded on set instead of added later.",
+  "definition": "Virtual production method capturing performers with camera-tracked LED wall backgrounds as final effects in camera.",
+  "phrases": [
+    "background screen that moves with the camera so it looks real",
+    "film actors in a fake desert without a green screen",
+    "how did they shoot alien planets indoors in The Mandalorian",
+    "we want the desert behind our actors visible in the lens, not keyed in months later",
+    "the batman on the rooftop at dawn with gotham on a huge screen behind him",
+    "when the camera slides left, the mountains on the wall slide too like real ones",
+    "led wall background, live moving perspective",
+    "a theater backdrop that is alive and knows where the photographer stands"
+  ],
+  "examples": [
+    {
+      "work": "The Mandalorian",
+      "kind": "series",
+      "year": 2019,
+      "how": "Actors were filmed before digital landscapes on a curved LED wall."
+    }
+  ],
+  "sources": [
+    {
+      "title": "On-set virtual production",
+      "url": "https://en.wikipedia.org/wiki/On-set_virtual_production",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "vpglossary.com",
+      "url": "https://vpglossary.com/vpglossary/in-camera-visual-effects-icvfx/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-is-set-design-in-film-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "term": "Exile zone",
+  "aka": ["exile", "banish", "remove from game"],
+  "meaning": "A place for cards that are taken out of the match completely, beyond even the used pile, so they normally cannot come back.",
+  "definition": "Card zone for cards removed from the game, beyond most recursion effects.",
+  "phrases": [
+    "my creature was removed and I cannot bring it back from the used pile",
+    "get rid of an opponent's card so that it never returns",
+    "in Magic my card was not destroyed but set aside for good",
+    "he keeps reviving his monster from the graveyard, i need to put it somewhere unreachable",
+    "swords to plowshares in magic, my creature isn't even in the graveyard, where is it",
+    "the card went on a pile outside the match and i may not touch it",
+    "gone completely, not even used pile",
+    "not the wastebasket but the shredder, that's where my card went"
+  ],
+  "examples": [
+    {
+      "work": "Yu-Gi-Oh! Trading Card Game",
+      "kind": "game",
+      "year": 1999,
+      "how": "Banished cards are set apart from the graveyard."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magic: The Gathering rules",
+      "url": "https://en.wikipedia.org/wiki/Magic:_The_Gathering_rules",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "draftsim.com",
+      "url": "https://draftsim.com/mtg-exile/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mtg.wiki",
+      "url": "https://mtg.wiki/page/Zone",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

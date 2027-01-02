@@ -1,0 +1,44 @@
+{
+  "term": "Scene transition",
+  "aka": ["transition"],
+  "meaning": "The way a film gets from one part of the story to the next: a plain switch, a slow fade, or one image pushing the other away.",
+  "definition": "Join from one shot or scene to the next, by cut, fade, dissolve or wipe.",
+  "phrases": [
+    "ways to get from one place to the next in a film",
+    "show that hours have passed between two parts of my video",
+    "Star Wars slides one image away to start the next part",
+    "my holiday film just jumps from beach to hotel, what else could happen in between",
+    "powerpoint has those effects from slide to slide, i want that in my film",
+    "something pretty should happen when one part ends and the next begins",
+    "effects for changing between scenes",
+    "on stage we drop the curtain between acts, what do films do"
+  ],
+  "examples": [
+    {
+      "work": "Scott Pilgrim vs. the World",
+      "kind": "film",
+      "year": 2010,
+      "how": "Playful wipes and hidden cuts carry characters between places."
+    },
+    {
+      "work": "Star Wars",
+      "kind": "film",
+      "year": 1977,
+      "how": "Wipes push one scene away as the next begins."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Film transition",
+      "url": "https://en.wikipedia.org/wiki/Film_transition",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/scene-transitions-in-film-definition-types-how-they-work/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

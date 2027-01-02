@@ -1,0 +1,38 @@
+{
+  "term": "Genlock",
+  "aka": ["generator locking"],
+  "meaning": "All cameras and screens get the same timing pulse, so each begins its picture at the same instant and nothing rolls, jumps or flickers.",
+  "definition": "Synchronization of video sources to a shared reference signal so their frames start together.",
+  "phrases": [
+    "picture jumps when I switch between two cameras",
+    "make several cameras start every frame at the same moment",
+    "video wall shows dark bands when filmed in a studio",
+    "my two cameras drift apart and every cut twitches",
+    "the mandalorian, cameras and giant led wall have to tick together",
+    "black stripes crawl over the big screen when i film it",
+    "cameras start frames same instant",
+    "rowers need one drummer, what is the drummer for cameras"
+  ],
+  "examples": [
+    {
+      "work": "Commodore Amiga",
+      "kind": "device",
+      "year": null,
+      "how": "Add-on hardware let it lay titles over synchronized video."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Genlock",
+      "url": "https://en.wikipedia.org/wiki/Genlock",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "redsharknews.com",
+      "url": "https://www.redsharknews.com/your-guide-to-live-production-jargon-part-1",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

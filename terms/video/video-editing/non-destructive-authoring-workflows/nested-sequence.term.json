@@ -1,0 +1,44 @@
+{
+  "term": "Nested sequence",
+  "aka": ["nested timeline", "nest", "compound clip"],
+  "meaning": "An edited group of clips is placed inside a larger edit as if it were one clip; change it inside, and every place updates.",
+  "definition": "Timeline placed inside another timeline, where it behaves as a single clip yet remains editable.",
+  "phrases": [
+    "combine many clips into one block and still change them later",
+    "apply one effect to a whole group of clips at once",
+    "use the same edited intro in ten videos and update it once",
+    "i have to shrink the whole opening, not each of its twelve clips",
+    "after effects has precomps, how do i do that in premiere",
+    "i select five clips, right click, and they turn into one green bar",
+    "timeline inside another timeline",
+    "russian dolls, one edit sits inside the other"
+  ],
+  "examples": [
+    {
+      "work": "Final Cut Pro",
+      "kind": "software",
+      "year": null,
+      "how": "Several items can be combined into one that can be opened again."
+    }
+  ],
+  "sources": [
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/edit-nested-sequences/about-nested-sequences.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/create-compound-clips-verca9e8d33/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "borisfx.com",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

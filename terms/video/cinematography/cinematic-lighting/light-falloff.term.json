@@ -1,0 +1,37 @@
+{
+  "term": "Light falloff",
+  "aka": ["falloff"],
+  "meaning": "Brightness drops quickly as you move away from a lamp, so a person close to it is bright while the wall behind stays dark.",
+  "definition": "Decrease in illumination with distance from a source, following the inverse-square law for point sources.",
+  "phrases": [
+    "person near the lamp is bright but the room behind is black",
+    "light the face but keep the wall dark with one lamp",
+    "only the nearest trees show up in a flashlight at night",
+    "front row of the group photo is blown out, back row sits in the dark",
+    "amnesia, my lantern shows a few steps around me and then it's black",
+    "he walks two steps back from the lamp and is already much dimmer",
+    "near bright, far dark, one lamp",
+    "like the heat of a campfire, one step back and it's nearly gone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "learn.foundry.com",
+      "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/3d_compositing/inserting_lights.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "essentialvermeer.com",
+      "url": "https://www.essentialvermeer.com/glossary/glossary_e_i.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Real Shading in Unreal Engine 4",
+      "url": "https://blog.selfshadow.com/publications/s2013-shading-course/karis/s2013_pbs_epic_notes_v2.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

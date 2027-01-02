@@ -1,0 +1,56 @@
+{
+  "term": "IMAX 1.90:1",
+  "aka": ["1.90:1"],
+  "meaning": "The picture shape of most digital theaters of a famous giant-screen cinema brand: somewhat taller than normal wide movies, but far from square.",
+  "definition": "Aspect ratio of most digital IMAX theaters, close to the DCI full container.",
+  "phrases": [
+    "big-screen ticket shows a bit more top and bottom than normal",
+    "which shape do most digital giant-screen theaters really show",
+    "Avengers: Endgame looked taller in the premium theater than at home",
+    "my local giant screen is not the super tall kind, how much do i get",
+    "airport fight in captain america civil war got taller in the digital giant theater",
+    "the huge digital screen looked like my tv, only a touch wider",
+    "digital giant screen multiplex shape",
+    "my brother calls our local one the fake giant cinema, what proportions is it"
+  ],
+  "examples": [
+    {
+      "work": "Top Gun: Maverick",
+      "kind": "film",
+      "year": 2022,
+      "how": "The flying scenes grow taller in IMAX theaters."
+    },
+    {
+      "work": "Avengers: Endgame",
+      "kind": "film",
+      "year": 2019,
+      "how": "The whole film has the taller picture in IMAX theaters."
+    },
+    {
+      "work": "Avengers: Infinity War",
+      "kind": "film",
+      "year": 2018,
+      "how": "The whole film has the taller picture in IMAX theaters."
+    }
+  ],
+  "sources": [
+    {
+      "title": "IMAX",
+      "url": "https://en.wikipedia.org/wiki/IMAX",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-is-imax/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "studiobinder.com",
+      "url": "https://www.studiobinder.com/blog/what-is-imax-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

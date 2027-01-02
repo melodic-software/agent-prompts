@@ -1,0 +1,50 @@
+{
+  "term": "Film grain",
+  "aka": ["grain"],
+  "meaning": "Fine, dancing speckles all over the picture that make it look like an old cinema movie and not like a clean digital video.",
+  "definition": "Random optical texture of processed film from silver particles or dye clouds; often emulated digitally.",
+  "phrases": [
+    "tiny moving specks over the whole image in old movies",
+    "my digital video looks too clean, I want that cinema texture",
+    "setting in Mass Effect that puts speckles over the picture",
+    "my render looks like plastic, should be a bit rough like celluloid",
+    "left 4 dead video menu has a slider for the fuzzy noise over everything",
+    "looks like very fine sand is dancing on the picture",
+    "old cinema noise texture overlay",
+    "grandpa's holiday reels have that living, sandy surface, our phone clips don't"
+  ],
+  "examples": [
+    {
+      "work": "Left 4 Dead",
+      "kind": "game",
+      "year": 2008,
+      "how": "A speckled picture supports the horror movie look."
+    }
+  ],
+  "sources": [
+    {
+      "title": "figma.com",
+      "url": "https://www.figma.com/resource-library/film-grain/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Film grain",
+      "url": "https://en.wikipedia.org/wiki/Film_grain",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "studiobinder.com",
+      "url": "https://www.studiobinder.com/blog/what-is-film-grain-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/how-to-get-better-image-quality-on-your-youtube-videos/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Hue versus saturation curve",
+  "aka": ["hue vs sat"],
+  "meaning": "A graph for making one tint stronger or paler: pull down the point for green, and only the greens fade toward gray.",
+  "definition": "Grading curve that raises or lowers saturation of selected hues, leaving others unchanged.",
+  "phrases": [
+    "the grass is far too vivid, tone down only the green",
+    "I want everything gray except the red balloon",
+    "orange traffic cones steal attention in my street video",
+    "exit signs glow so strongly green they ruin my corridor scene, calm only that color",
+    "sin city look where one color stays and the rest goes gray, using a line",
+    "i pull the magenta dot down on the strip and the pink flowers go pale",
+    "mute single color on rainbow line",
+    "i am a gardener and my lawn looks radioactive on film, water down just the green"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/after-effects/desktop/adjust-colors/work-with-color-correction-effects/color-correction-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

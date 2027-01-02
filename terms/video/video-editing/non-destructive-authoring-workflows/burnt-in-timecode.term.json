@@ -1,0 +1,37 @@
+{
+  "term": "Burnt-in timecode",
+  "aka": ["BITC", "timecode burn-in", "burned-in timecode", "window burn"],
+  "meaning": "A review copy of the film has running numbers printed on the picture, hours, minutes, seconds and frames, so everyone can point to the same moment.",
+  "definition": "Visible timecode permanently rendered into the picture, typically on review copies.",
+  "phrases": [
+    "running numbers printed on the picture of a review video",
+    "how can my client tell me the exact frame to change",
+    "unfinished film clip with a counter along the bottom",
+    "my client says the middle part is wrong, i need numbers he can read off",
+    "dvd extras with unfinished scenes and a clock ticking on the image",
+    "i see 01:02:17:08 in a black box, and the last two digits race",
+    "visible frame counter on review copy",
+    "i compose the music and must see the exact second where the door slams"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Burning in timecodes on the video frames - MediaConvert",
+      "url": "https://docs.aws.amazon.com/en_us/mediaconvert/latest/ug/timecode-burn-in.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Burnt-in timecode",
+      "url": "https://en.wikipedia.org/wiki/Burnt-in_timecode",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "burn in timecode will make your client happy",
+      "url": "https://www.provideocoalition.com/burn-in_timecode_will_make_your_client_happy/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Showrunners: The Art of Running a TV Show",
-      "kind": "film",
-      "year": 2014,
-      "how": "A documentary in which people with this job describe their work."
-    },
-    {
       "work": "Breaking Bad",
       "kind": "series",
       "year": 2008,
@@ -35,16 +29,28 @@
   ],
   "sources": [
     {
+      "title": "Help Center",
+      "url": "https://help.imdb.com/article/contribution/filmography-credits/showrunners-and-head-writers/GWM56FK8YQM2MV6R",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "digibug.ugr.es",
+      "url": "https://digibug.ugr.es/bitstream/handle/10481/71216/41021.pdf?sequence=1",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
       "title": "Showrunner",
       "url": "https://en.wikipedia.org/wiki/Showrunner",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.com",
-      "url": "https://en.wikipedia.com/wiki/Screenwriting",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "what is a showrunner",
+      "url": "https://www.studiobinder.com/blog/what-is-a-showrunner/",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

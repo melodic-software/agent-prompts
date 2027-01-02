@@ -13,20 +13,7 @@
     "round color graph for video",
     "a compass for color that points to red or blue, the tv repair man had one"
   ],
-  "examples": [
-    {
-      "work": "Adobe Premiere Pro",
-      "kind": "software",
-      "year": null,
-      "how": "The Lumetri Scopes panel includes it."
-    },
-    {
-      "work": "DaVinci Resolve",
-      "kind": "software",
-      "year": null,
-      "how": "It is one of the video scopes on the Color page."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",

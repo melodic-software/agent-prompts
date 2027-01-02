@@ -1,0 +1,31 @@
+{
+  "term": "Reference movie",
+  "aka": ["ref movie", "reference QuickTime"],
+  "meaning": "A plain video export of the finished cut that the editor sends along, so others can check that their rebuilt version matches it image by image.",
+  "definition": "Flattened video export of the cut, sent in turnovers to verify other departments' work.",
+  "phrases": [
+    "video export to compare my rebuilt project against the original cut",
+    "what to send the colorist besides the project file",
+    "sound person needs a video with running time numbers on it",
+    "finishing guy wants something to check his rebuild against, what do i export",
+    "resolve can show an offline video next to my timeline so i spot differences",
+    "i sent the project and they also want a normal video of how it should look",
+    "guide video for checking the rebuild",
+    "the picture on the lid of the jigsaw box, but for putting a film back together"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/render-and-export/export-files/export-from-avid-media-composer-to-premiere.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

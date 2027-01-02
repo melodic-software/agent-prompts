@@ -1,0 +1,51 @@
+{
+  "term": "Fog of war",
+  "aka": ["FoW"],
+  "meaning": "Parts of the map are covered or dimmed, and I only see enemy movements where my own units are close enough to look.",
+  "definition": "Map concealment of everything, or of enemy activity, outside the sight range of friendly units and buildings.",
+  "phrases": [
+    "dark areas of the map where I cannot see the enemy",
+    "map goes gray again when my scouts leave",
+    "why can I see the land but not the enemy troops on it",
+    "how do i know what's behind that hill before i send everyone over",
+    "starcraft map is black at first and then grey where i've already been",
+    "everything is covered in black clouds until my guy walks there",
+    "hidden map unexplored dark vision range",
+    "like playing battleship, you can't see where the other one put his stuff"
+  ],
+  "examples": [
+    {
+      "work": "Warcraft II: Tides of Darkness",
+      "kind": "game",
+      "year": 1995,
+      "how": "Enemy movements stay hidden outside the sight of own units."
+    }
+  ],
+  "sources": [
+    {
+      "title": "publications.lib.chalmers.se",
+      "url": "https://publications.lib.chalmers.se/records/fulltext/224247/224247.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Warcraft III: Reign of Chaos",
+      "url": "https://en.wikipedia.org/wiki/Warcraft_III:_Reign_of_Chaos",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Picture of Alexander Brazie",
+      "url": "https://gamedesignskills.com/game-design/moba/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wiki.leagueoflegends.com",
+      "url": "https://wiki.leagueoflegends.com/en-us/Orianna",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

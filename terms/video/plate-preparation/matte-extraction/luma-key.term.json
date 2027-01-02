@@ -1,0 +1,37 @@
+{
+  "term": "Luma key",
+  "aka": ["luminance key", "luma keying"],
+  "meaning": "Make the dark parts of a clip see-through and keep the bright ones, for example to lay flames filmed on black over another shot.",
+  "definition": "Key that sets transparency by luminance, regardless of hue.",
+  "phrases": [
+    "put flames filmed on a black background over my video",
+    "make everything dark in the clip see-through",
+    "white title on black, I only want the letters",
+    "bought explosion clips and their black rectangle covers my whole video",
+    "obs filter that hides black so only my logo stays on stream",
+    "i drag a slider and all the night around the fireworks vanishes",
+    "hide black, overlay glowing stuff",
+    "like a slide projector, where the picture is black nothing should land on the wall"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Keying effects (Adobe After Effects)",
+      "url": "https://helpx.adobe.com/after-effects/using/keying-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/use-the-luma-keyer-effect-ver40b0028e/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-is-superimposition-in-film-definition-technology-and-film-examples/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

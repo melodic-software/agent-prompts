@@ -1,0 +1,57 @@
+{
+  "term": "Packing puzzle",
+  "aka": [],
+  "meaning": "You get a fixed set of odd shapes and a box or outline, and must turn and arrange them until every piece fits inside without overlap.",
+  "definition": "Puzzle fitting given pieces into a container or outline without overlap, often filling it completely.",
+  "phrases": [
+    "how do I fit all these odd blocks into the tray",
+    "I want players to squeeze awkward items into a limited bag",
+    "wooden toy where the pieces never all go back into the box",
+    "a level about loading a moving van so that no furniture stays behind",
+    "resident evil 4 briefcase where i keep turning guns so they all go in",
+    "i turn the shapes around and there is always one left over with no space",
+    "fill box with shapes, no gaps",
+    "dad getting all the holiday suitcases into the car trunk, but as a brain game"
+  ],
+  "examples": [
+    {
+      "work": "Save Room",
+      "kind": "game",
+      "year": 2022,
+      "how": "Each level asks players to fit items into a limited inventory."
+    },
+    {
+      "work": "The Talos Principle",
+      "kind": "game",
+      "year": 2014,
+      "how": "Collected block shapes must fill a rectangle to unlock the way."
+    },
+    {
+      "work": "Ubongo",
+      "kind": "game",
+      "year": 2003,
+      "how": "Players race to fill an outline exactly with given pieces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/cs/0106019",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mechanical puzzle",
+      "url": "https://en.wikipedia.org/wiki/Mechanical_puzzle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "robspuzzlepage.com",
+      "url": "https://www.robspuzzlepage.com/assembly.htm",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

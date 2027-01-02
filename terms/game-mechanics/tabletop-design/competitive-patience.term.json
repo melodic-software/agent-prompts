@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Nerts! Online",
-      "kind": "game",
-      "year": 2021,
-      "how": "Several players build solitaire sequences onto shared piles at once."
-    },
-    {
-      "work": "Ligretto",
-      "kind": "game",
-      "year": 1988,
-      "how": "Players race to place colored number cards on shared piles."
-    },
-    {
       "work": "Skip-Bo",
       "kind": "game",
       "year": 1967,
@@ -41,7 +29,7 @@
   ],
   "sources": [
     {
-      "title": "Competitive patience (Wikipedia)",
+      "title": "Competitive patience",
       "url": "https://en.wikipedia.org/wiki/Competitive_patience",
       "kind": "reference",
       "checked": "2027-01-01"
@@ -49,7 +37,7 @@
     {
       "title": "pagat.com",
       "url": "https://www.pagat.com/patience/",
-      "kind": "trade",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ],

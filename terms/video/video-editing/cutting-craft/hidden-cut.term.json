@@ -1,0 +1,44 @@
+{
+  "term": "Hidden cut",
+  "aka": ["invisible cut", "hidden edit"],
+  "meaning": "A film seems to be recorded in one go, but separate recordings are secretly joined where a wall, a dark moment or a blur covers the join.",
+  "definition": "Cut concealed by darkness, motion blur or a passing object, so takes appear continuous.",
+  "phrases": [
+    "movie looks like one endless recording, where are the joins",
+    "make two recordings look like one continuous camera move",
+    "1917 seems never to stop filming, how did they fake that",
+    "my actors can't get through nine minutes in one go, can i join two tries",
+    "birdman looks like a single take, but somewhere they must have started again",
+    "the camera goes past a black coat and i think they stopped filming there",
+    "disguised join seemingly single take",
+    "what is the magician's trick in that film that never blinks"
+  ],
+  "examples": [
+    {
+      "work": "Birdman",
+      "kind": "film",
+      "year": 2014,
+      "how": "Most of the film appears to be a single shot."
+    },
+    {
+      "work": "Rope",
+      "kind": "film",
+      "year": 1948,
+      "how": "Some joins hide behind dark jackets and furniture."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Invisible cut",
+      "url": "https://en.wikipedia.org/wiki/Invisible_cut",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/the-invisible-cut-how-editors-hide-transitions-in-plain-sight/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

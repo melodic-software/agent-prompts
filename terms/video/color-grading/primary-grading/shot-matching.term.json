@@ -1,0 +1,31 @@
+{
+  "term": "Shot matching",
+  "aka": ["shot-to-shot matching", "color matching"],
+  "meaning": "Two clips of the same scene differ in color and brightness when cut together, and I want them to look as if filmed at the same moment.",
+  "definition": "Grading adjacent shots so brightness, contrast and color agree and cuts between them stay invisible.",
+  "phrases": [
+    "color jumps every time the scene cuts to the other camera",
+    "make clips from two cameras look the same",
+    "dialogue scene where the face changes color at each cut",
+    "filmed the same talk at noon and at four, cutting between them looks weird",
+    "davinci resolve has a right click command to make one clip look like another",
+    "her dress is blue, then turquoise, then blue again every few seconds",
+    "same colors across cut clips",
+    "i lay tiles and two batches differ in shade, same trouble between my video clips"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/compare-edits-to-source-clips/compare-edits-to-clips-in-the-program-monitor.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/color-grading/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

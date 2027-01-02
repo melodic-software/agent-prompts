@@ -1,0 +1,56 @@
+{
+  "term": "Aerial shot",
+  "aka": ["aerial"],
+  "meaning": "A landscape, city or crowd filmed from high up in the sky, as a bird or a passenger in a low-flying helicopter would see it.",
+  "definition": "Shot filmed from the air, typically by drone or helicopter, or simulated with miniatures or CGI.",
+  "phrases": [
+    "the whole city seen from the sky at the start",
+    "I want to film our village from high up",
+    "mountains seen from a helicopter in The Sound of Music",
+    "wedding video should begin with the whole estate seen from far above the treetops",
+    "tiny yellow car on the mountain road far below at the start of the shining",
+    "i see tiny houses, tiny cars and a river like a ribbon",
+    "filming land from a plane",
+    "when you look down out of the airplane window, but in a movie"
+  ],
+  "examples": [
+    {
+      "work": "The Shining",
+      "kind": "film",
+      "year": 1980,
+      "how": "The opening follows a small car through mountains from the air."
+    },
+    {
+      "work": "The Sound of Music",
+      "kind": "film",
+      "year": 1965,
+      "how": "The opening glides over the Alps toward a singing woman."
+    }
+  ],
+  "sources": [
+    {
+      "title": "prompting video camera control",
+      "url": "https://docs.aws.amazon.com/nova/latest/userguide/prompting-video-camera-control.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Aerial Shot – Everything You Need to Know",
+      "url": "https://nfi.edu/?p=6272",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "filmsite.org",
+      "url": "https://www.filmsite.org/filmterms1.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aerial shot camera movement angle",
+      "url": "https://www.studiobinder.com/blog/aerial-shot-camera-movement-angle/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

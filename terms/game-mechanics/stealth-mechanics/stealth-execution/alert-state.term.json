@@ -1,0 +1,57 @@
+{
+  "term": "Alert state",
+  "aka": [
+    "awareness state",
+    "awareness level",
+    "alertness level",
+    "alert level",
+    "alertness state"
+  ],
+  "meaning": "Each guard is at one stage at a time: calm, suspicious, searching or attacking, and behaves differently in each.",
+  "definition": "Enemy AI stage of awareness, such as unaware, suspicious, searching or combat, that governs behavior.",
+  "phrases": [
+    "guard went from calm to curious to attacking me",
+    "how to give guards stages between not noticing and attacking",
+    "guards in Metal Gear keep searching, then slowly go back to normal",
+    "programming a guard who should know whether he is relaxed, curious or hunting",
+    "bandits in skyrim look around, mutter it was nothing and sit down again",
+    "his icon is white, then yellow, then red, and he acts different with each color",
+    "calm, suspicious, hostile guard modes",
+    "my cat is asleep, ears up, stalking or pouncing, same thing for enemy soldiers"
+  ],
+  "examples": [
+    {
+      "work": "Dishonored",
+      "kind": "game",
+      "year": 2012,
+      "how": "Guards pass from unaware to suspicious before they attack."
+    },
+    {
+      "work": "Metal Gear Solid",
+      "kind": "game",
+      "year": 1998,
+      "how": "After a sighting, guards chase, then search, then return to normal."
+    },
+    {
+      "work": "Thief: The Dark Project",
+      "kind": "game",
+      "year": 1998,
+      "how": "Guards grow suspicious of sounds and sights before they attack."
+    }
+  ],
+  "sources": [
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/examining-the-essential-building-blocks-of-stealth-play",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedesignskills.com",
+      "url": "https://gamedesignskills.com/game-design/stealth/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Software video encoding",
+  "aka": ["Software encoding"],
+  "meaning": "The computer's main processor squeezes the recording into a small file by itself, without a special chip: slow and heavy, but it looks better at the same size.",
+  "definition": "Video encoding by software on the CPU instead of dedicated circuitry.",
+  "phrases": [
+    "game stutters while I stream because the processor is overloaded",
+    "make the smallest good-looking video file, even if it takes all night",
+    "which setting in OBS uses the processor instead of the graphics card",
+    "exports from my graphics card look worse than my friend's, he lets the cpu do it",
+    "x264 in obs instead of nvenc, what is that way of recording called",
+    "making the file takes hours and all processor cores run at full speed",
+    "cpu compresses video, slow but pretty",
+    "suitcase packed by hand instead of by the packing machine, slower but more fits in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hardware Encoding - OBS Knowledge Base",
+      "url": "https://obsproject.com/kb/hardware-encoding",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Encode in Orin Nano#",
+      "url": "https://docs.nvidia.com/jetson/archives/r39.2.2/DeveloperGuide/SD/Multimedia/SoftwareEncodeInOrinNano.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Guide to Streaming Encoders",
+      "url": "https://corp.kaltura.com/?p=81833",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

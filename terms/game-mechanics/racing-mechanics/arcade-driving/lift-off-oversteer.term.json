@@ -1,0 +1,38 @@
+{
+  "term": "Lift-off oversteer",
+  "aka": ["throttle-lift oversteer", "trailing-throttle oversteer"],
+  "meaning": "In the middle of a fast bend you suddenly take your foot off the gas, and the back of the car swings outward.",
+  "definition": "Oversteer triggered by releasing the throttle mid-corner, as weight transfer unloads the rear tires.",
+  "phrases": [
+    "rear slides out when I let go of the gas in a turn",
+    "start a slide without touching brake or handbrake",
+    "old sports car spins if you get scared and release the pedal mid-corner",
+    "too fast into the roundabout, got scared, came off the pedal and ended up backwards",
+    "old porsche 911 stories, it bites when you come off the throttle in a bend",
+    "foot off the pedal halfway round and the tail comes past me",
+    "release throttle mid bend rear swings",
+    "i only stopped accelerating, why did the car's bottom try to overtake me"
+  ],
+  "examples": [
+    {
+      "work": "Porsche 911",
+      "kind": "device",
+      "year": null,
+      "how": "Early rear-engined versions are notorious for this behavior."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lift-off oversteer",
+      "url": "https://en.wikipedia.org/wiki/Lift-off_oversteer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "drivingfast.net",
+      "url": "https://www.drivingfast.net/oversteer/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

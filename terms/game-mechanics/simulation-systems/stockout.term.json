@@ -1,0 +1,32 @@
+{
+  "term": "Stockout",
+  "aka": ["out-of-stock"],
+  "meaning": "A customer wants to buy something, but the store has none left, so the sale is lost until the next delivery comes.",
+  "definition": "Event in which inventory is exhausted and demand cannot be met.",
+  "phrases": [
+    "customers leave because the milk is sold out again",
+    "order early enough that I never run out of popular goods",
+    "empty spaces in my store before the delivery in Supermarket Simulator",
+    "shoppers walk out empty-handed because i ordered too little",
+    "when toilet paper was gone everywhere in spring 2020",
+    "a customer looks at the bare shelf, shakes his head and leaves",
+    "item sold out lost sale",
+    "the ice cream man had no more chocolate when it was my turn"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Stockout",
+      "url": "https://en.wikipedia.org/wiki/Stockout",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "jamasoftware.com",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/writing-requirements/functional-requirements-examples-and-templates/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

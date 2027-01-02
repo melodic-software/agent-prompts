@@ -1,0 +1,50 @@
+{
+  "term": "Stripboard",
+  "aka": ["production board", "production strip board"],
+  "meaning": "A planning board with one narrow colored slip for each scene, which people slide around until the order of filming works out.",
+  "definition": "Scheduling board of movable colored strips, one per scene, arranged to set the shooting order.",
+  "phrases": [
+    "colored paper slips on a long folding panel in a film office",
+    "move scenes around like cards until the filming days fit",
+    "software shows each scene as a thin colored bar to drag",
+    "one actor got sick and i must shuffle the whole plan without rewriting it",
+    "movie magic screen with white, yellow, blue and green rows for day and night",
+    "wall full of thin cards, and the black ones in between separate the days",
+    "movable colored slips for film planning",
+    "like a xylophone made of paper, and every bar is one scene"
+  ],
+  "examples": [
+    {
+      "work": "Movie Magic Scheduling",
+      "kind": "software",
+      "year": null,
+      "how": "Scenes appear as colored strips that can be rearranged."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Production board",
+      "url": "https://en.wikipedia.org/wiki/Production_board",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "studiobinder.com",
+      "url": "https://www.studiobinder.com/blog/shooting-schedule-stripboard/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "blog.celtx.com",
+      "url": "https://blog.celtx.com/what-is-principal-photography/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-is-a-shooting-schedule-definition-and-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

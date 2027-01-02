@@ -1,0 +1,31 @@
+{
+  "term": "Inertial motion capture",
+  "aka": ["Inertial mocap", "IMU motion capture"],
+  "meaning": "Recording a person's movement with small sensors strapped to the body or sewn into a suit, without any cameras.",
+  "definition": "Motion capture using body-worn inertial measurement units, from which software solves skeleton pose.",
+  "phrases": [
+    "suit with sensors that records movement outdoors without cameras",
+    "record a stunt on a real street, not in a camera studio",
+    "my recorded actor slowly drifts away from where he really stood",
+    "no room for a studio, can an actor just put on something that measures him",
+    "the rokoko suit that youtubers wear to make 3d dances at home",
+    "straps with little boxes on arms and legs and the computer doll moves along",
+    "wearable sensors, body moves, no cameras",
+    "put tilt chips from phones on my ski racer to see his pose"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Inertial motion capture",
+      "url": "https://en.wikipedia.org/wiki/Inertial_motion_capture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "rebusfarm.net",
+      "url": "https://rebusfarm.net/blog/how-motion-capture-works-from-optical-markers-to-ai-powered-mocap",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

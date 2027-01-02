@@ -13,26 +13,31 @@
     "how natural colors look under lamp",
     "cheap bulb makes my tomatoes look sick, the painter's expensive one doesn't"
   ],
-  "examples": [
-    {
-      "work": "ANSI/IES TM-30",
-      "kind": "standard",
-      "year": 2015,
-      "how": "Defines a method to measure how light sources show object colors."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Color rendering (Wikipedia)",
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2205.12403v2.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Color%20Reproduction%20in%20LED%20Wall%20Virtual%20Production%20Stages 20221010 02",
+      "url": "https://www.hdm-stuttgart.de/~froehlichj/CIC2022/Color%20Reproduction%20in%20LED%20Wall%20Virtual%20Production%20Stages_20221010_02.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Color rendering",
       "url": "https://en.wikipedia.org/wiki/Color_rendering",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://Wikipedia.com/wiki/White",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "color fidelity in led volumes part two",
+      "url": "https://theasc.com/article/color-fidelity-in-led-volumes-part-two/",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

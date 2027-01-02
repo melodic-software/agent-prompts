@@ -13,31 +13,18 @@
     "predict your tricks, hit it precisely",
     "guess your own exam grade, prize only if it's spot on, but cards"
   ],
-  "examples": [
-    {
-      "work": "Skull King",
-      "kind": "game",
-      "year": 2013,
-      "how": "Players predict their tricks at the same time and score for hitting it."
-    },
-    {
-      "work": "Wizard",
-      "kind": "game",
-      "year": 1984,
-      "how": "Players predict their tricks each round and lose points for every miss."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Fishing game",
-      "url": "https://en.wikipedia.org/wiki/Fishing_game",
+      "title": "Exact bidding games",
+      "url": "https://www.pagat.com/exact/",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "Exact bidding games",
-      "url": "https://www.pagat.com/exact/",
-      "kind": "trade",
+      "title": "Fishing game",
+      "url": "https://en.wikipedia.org/wiki/Fishing_game",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

@@ -1,0 +1,62 @@
+{
+  "term": "Base building",
+  "aka": ["settlement building"],
+  "meaning": "You put up and improve your own headquarters or settlement piece by piece, and each new building gives you new abilities, units or supplies.",
+  "definition": "Gameplay of constructing and upgrading a home base whose buildings provide production, defense and unlocks.",
+  "phrases": [
+    "game where I expand my own headquarters with new rooms",
+    "I want players to construct a home that unlocks new things",
+    "placing barracks, farms and walls around my main building",
+    "after each mission i want to come home and spend my loot on a workshop",
+    "xcom, where i dig out labs and workshops under the ground",
+    "first a tent, then a fence, then a smithy, and now i can make swords",
+    "grow your own fort game",
+    "my lego fort should give me new soldiers whenever i add a part"
+  ],
+  "examples": [
+    {
+      "work": "They Are Billions",
+      "kind": "game",
+      "year": 2017,
+      "how": "A walled colony must grow and hold against hordes."
+    },
+    {
+      "work": "Fallout 4",
+      "kind": "game",
+      "year": 2015,
+      "how": "Players construct and supply their own settlements."
+    },
+    {
+      "work": "XCOM: Enemy Unknown",
+      "kind": "game",
+      "year": 2012,
+      "how": "Rooms are dug under the headquarters between missions."
+    },
+    {
+      "work": "Command & Conquer",
+      "kind": "game",
+      "year": 1995,
+      "how": "Power plants, refineries and barracks grow around a construction yard."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Base Building & Progression",
+      "url": "https://rezium.gitbook.io/project/base-building-and-progression",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Warcraft III: Reign of Chaos",
+      "url": "https://en.wikipedia.org/wiki/Warcraft_III:_Reign_of_Chaos",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sponsored By",
+      "url": "https://gamedeveloper.com/design/a-nod-to-the-construction-yard",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

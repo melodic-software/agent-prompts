@@ -13,32 +13,19 @@
     "bonus that is always on",
     "the card is a lamp without a switch, it shines as long as it hangs there"
   ],
-  "examples": [
-    {
-      "work": "Marvel Snap",
-      "kind": "game",
-      "year": 2022,
-      "how": "Cards marked Ongoing apply their effect as long as they are active."
-    },
-    {
-      "work": "Hearthstone",
-      "kind": "game",
-      "year": 2014,
-      "how": "Some minions strengthen their neighbors or allies while they live."
-    },
-    {
-      "work": "Magic: The Gathering",
-      "kind": "game",
-      "year": 1993,
-      "how": "Some permanents strengthen all your creatures while in play."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Magic: The Gathering Comprehensive Rules, hyperlinked",
-      "url": "https://yawgatog.com/resources/magic-rules/",
-      "kind": "trade",
-      "checked": "2027-01-01"
+      "title": "abilities static abilities",
+      "url": "https://rules.gatcg.com/game-mechanics/game-mechanics-abilities/abilities-static-abilities",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "05 layers cards abilities",
+      "url": "https://rules.fabtcg.com/en/cr/05-layers-cards-abilities/",
+      "kind": "official",
+      "checked": "2027-01-02"
     },
     {
       "title": "Static ability",

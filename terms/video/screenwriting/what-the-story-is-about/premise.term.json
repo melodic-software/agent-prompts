@@ -15,24 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Yesterday",
-      "kind": "film",
-      "year": 2019,
-      "how": "Almost nobody but one musician remembers the Beatles."
-    },
-    {
-      "work": "Groundhog Day",
-      "kind": "film",
-      "year": 1993,
-      "how": "A weatherman lives the same day again and again."
-    },
-    {
-      "work": "Jurassic Park",
-      "kind": "film",
-      "year": 1993,
-      "how": "Living dinosaurs are brought back for a theme park."
-    },
-    {
       "work": "Big",
       "kind": "film",
       "year": 1988,
@@ -41,15 +23,21 @@
   ],
   "sources": [
     {
+      "title": "ncstate.pressbooks.pub",
+      "url": "https://ncstate.pressbooks.pub/screenwriting/?p=24",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
       "title": "Inciting incident",
       "url": "https://en.wikipedia.org/wiki/Inciting_incident",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.com",
-      "url": "https://en.wikipedia.com/wiki/Screenwriting",
-      "kind": "reference",
+      "title": "what is a premise of a story definition",
+      "url": "https://www.studiobinder.com/blog/what-is-a-premise-of-a-story-definition/",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

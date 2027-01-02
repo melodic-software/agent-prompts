@@ -15,33 +15,15 @@
   ],
   "examples": [
     {
-      "work": "Divinity: Original Sin 2",
-      "kind": "game",
-      "year": 2016,
-      "how": "Most skills need some turns to recover."
-    },
-    {
-      "work": "XCOM 2",
-      "kind": "game",
-      "year": 2016,
-      "how": "Many soldier abilities need several turns before they can be reused."
-    },
-    {
       "work": "League of Legends",
       "kind": "game",
       "year": 2009,
       "how": "Each champion's abilities recharge on visible timers."
-    },
-    {
-      "work": "World of Warcraft",
-      "kind": "game",
-      "year": 2004,
-      "how": "Ability icons darken and clear as the wait runs out."
     }
   ],
   "sources": [
     {
-      "title": "Glossary of video game terms (Wikipedia)",
+      "title": "Glossary of video game terms",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "photo too yellow white walls",
     "i dive, and all my pictures are blue-green, even my friend's face"
   ],
-  "examples": [
-    {
-      "work": "Traffic",
-      "kind": "film",
-      "year": 2000,
-      "how": "Scenes set in Mexico have a strong yellowish tint."
-    },
-    {
-      "work": "The Matrix",
-      "kind": "film",
-      "year": 1999,
-      "how": "Scenes inside the simulated world are tinted green."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Color balance - Wikipedia",
+      "title": "Color balance",
       "url": "https://en.wikipedia.org/wiki/Color_balance",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,31 @@
+{
+  "term": "Gamma shift",
+  "aka": [],
+  "meaning": "The same exported video looks paler or darker in one player or website than it did in the editing program, although nobody changed the file.",
+  "definition": "Unintended change in displayed gamma between applications or screens that interpret a video's color metadata differently.",
+  "phrases": [
+    "my video looks washed out after export but fine in the editor",
+    "how do I make my export look the same in every player",
+    "uploaded my clip to a website and the dark parts turned gray",
+    "client sees a pale video, i see a good one, same file, what now",
+    "quicktime on the mac shows my premiere export paler than premiere did",
+    "in my editing program it's nice and dark, on youtube it's kind of milky",
+    "video paler after saving mac",
+    "the cake leaves my oven brown and arrives blond, only the cake is my video"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/troubleshooting/playback-issues/premiere-exports-look-washed-out.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

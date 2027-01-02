@@ -1,0 +1,38 @@
+{
+  "term": "Ballistic trajectory",
+  "aka": ["ballistic arc"],
+  "meaning": "The curved path of something thrown or shot, such as an arrow or cannonball, that rises and then falls with nothing but its starting push.",
+  "definition": "Flight path of an unpowered projectile, determined by launch velocity, gravity and any drag.",
+  "phrases": [
+    "arrows should drop over distance so you aim higher",
+    "show a curved dotted line where the grenade will land",
+    "game where you fling birds at towers",
+    "my mortar shells go straight at the target, they should go up and over the hill",
+    "the gorillas that lob bananas over skyscrapers after you type in angle and power",
+    "the shot goes up, bends over and comes down behind the castle wall",
+    "lobbed shell path over wall",
+    "kid asking why you must point the bow above the apple to hit it"
+  ],
+  "examples": [
+    {
+      "work": "Scorched Earth",
+      "kind": "game",
+      "year": 1991,
+      "how": "Tanks set angle and power to lob shells over hills."
+    }
+  ],
+  "sources": [
+    {
+      "title": "zero-k.info",
+      "url": "https://zero-k.info/mediawiki/Weapon_classes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ballistic trajectory",
+      "url": "https://en.wikipedia.org/wiki/Ballistic_trajectory",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

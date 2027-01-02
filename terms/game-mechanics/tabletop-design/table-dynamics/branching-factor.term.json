@@ -13,20 +13,7 @@
     "average number of legal moves",
     "hiker asking how many paths leave each junction on average, but for games"
   ],
-  "examples": [
-    {
-      "work": "Mastering the game of Go with deep neural networks and tree search",
-      "kind": "paper",
-      "year": 2016,
-      "how": "The AlphaGo paper compares the breadth of Go and chess."
-    },
-    {
-      "work": "Programming a Computer for Playing Chess",
-      "kind": "paper",
-      "year": 1950,
-      "how": "Claude Shannon estimates the legal moves per position to show the search's size."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "dl.digra.org",

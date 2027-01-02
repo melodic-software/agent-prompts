@@ -19,27 +19,15 @@
       "kind": "film",
       "year": 2003,
       "how": "The fate of the Ring is decided at Mount Doom."
-    },
-    {
-      "work": "Star Wars",
-      "kind": "film",
-      "year": 1977,
-      "how": "The attack on the Death Star decides the battle."
-    },
-    {
-      "work": "Rocky",
-      "kind": "film",
-      "year": 1976,
-      "how": "The whole story leads to the title fight."
-    },
-    {
-      "work": "High Noon",
-      "kind": "film",
-      "year": 1952,
-      "how": "The marshal finally faces the outlaws in the street."
     }
   ],
   "sources": [
+    {
+      "title": "pressbooks.palomar.edu",
+      "url": "https://pressbooks.palomar.edu/candacerose/?p=35",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
     {
       "title": "Climax (narrative)",
       "url": "https://en.wikipedia.org/wiki/Climax_(narrative)",
@@ -47,10 +35,10 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.com",
-      "url": "https://en.wikipedia.com/wiki/Screenwriting",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "How to Write a Gripping Climax for Your Story",
+      "url": "https://www.finaldraft.com/blog/how-to-write-a-gripping-climax-for-your-story",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

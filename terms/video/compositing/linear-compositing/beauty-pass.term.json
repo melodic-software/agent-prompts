@@ -1,0 +1,31 @@
+{
+  "term": "Beauty pass",
+  "aka": ["beauty", "beauty render"],
+  "meaning": "Among the many separate images that a 3D program saves for one shot, this is the full-color one with all light, shadow and reflection, looking like the finished picture.",
+  "definition": "Full-color render pass with all lighting and materials, as opposed to data or component passes.",
+  "phrases": [
+    "the full-color 3D image, not the depth or shadow ones",
+    "which 3D output already looks like the final picture",
+    "effects breakdown ends on the complete version after the gray ones",
+    "which of the twenty files from the 3d artist do i show the client as the real picture",
+    "blender calls it combined, the one with everything in it next to depth and shadow",
+    "one image looks finished, the others are gray, rainbow or almost black",
+    "complete color image from renderer",
+    "the glamour photo among all the x-rays of the same 3d car"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Intel Open Image Denoise Documentation",
+      "url": "https://www.openimagedenoise.org/documentation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "chrisbrejon.com",
+      "url": "https://chrisbrejon.com/cg-cinematography/chapter-7-lighting-techniques/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

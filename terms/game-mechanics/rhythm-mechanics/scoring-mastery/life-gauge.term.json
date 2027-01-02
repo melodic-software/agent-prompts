@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Guitar Hero",
-      "kind": "game",
-      "year": 2005,
-      "how": "A rock meter swings between red and green with the playing."
-    },
-    {
       "work": "Taiko no Tatsujin",
       "kind": "game",
       "year": 2001,
@@ -41,15 +35,15 @@
   ],
   "sources": [
     {
-      "title": "Beatmania IIDX",
-      "url": "https://en.wikipedia.org/wiki/Beatmania_IIDX",
-      "kind": "reference",
+      "title": "No Fail (osu! wiki)",
+      "url": "https://osu.ppy.sh/wiki/en/Gameplay/Game_modifier/No_Fail",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "No Fail (osu! wiki)",
-      "url": "https://osu.ppy.sh/wiki/en/Gameplay/Game_modifier/No_Fail",
-      "kind": "community",
+      "title": "Beatmania IIDX",
+      "url": "https://en.wikipedia.org/wiki/Beatmania_IIDX",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ],

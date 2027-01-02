@@ -1,0 +1,31 @@
+{
+  "term": "Contrast pivot",
+  "aka": ["pivot"],
+  "meaning": "The one brightness level that stays put when you make darks darker and brights brighter; move it, and the whole picture turns lighter or darker.",
+  "definition": "Tonal value around which contrast is expanded or compressed, itself remaining unchanged.",
+  "phrases": [
+    "adding contrast makes my whole video too dark",
+    "which brightness stays the same when I strengthen darks and lights",
+    "keep the face equally bright while making the shadows deeper",
+    "when i make the scene punchier her face gets darker, i want that level fixed",
+    "the 0.435 next to contrast in davinci resolve, what is it",
+    "i move this second knob and the contrast tips toward dark or bright",
+    "contrast middle point stays fixed",
+    "where do i put the middle of the seesaw so this gray stays level"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "docs.darktable.org",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/agx/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/correct-color/adjust-and-grade-color/available-style-modules.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Moonraker",
-      "kind": "book",
-      "year": 1955,
-      "how": "James Bond beats a cheat in a high-stakes bridge match."
-    },
-    {
       "work": "Contract bridge",
       "kind": "game",
       "year": 1925,
@@ -43,7 +37,7 @@
     {
       "title": "pagat.com",
       "url": "https://www.pagat.com/class/trick.html",
-      "kind": "trade",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ],

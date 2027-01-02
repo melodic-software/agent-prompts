@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Dorfromantik",
-      "kind": "game",
-      "year": 2021,
-      "how": "Hexagonal landscape pieces are laid to match forests, fields and rivers."
-    },
-    {
-      "work": "Azul",
-      "kind": "game",
-      "year": 2017,
-      "how": "Players arrange colored tiles on a wall pattern for points."
-    },
-    {
       "work": "Kingdomino",
       "kind": "game",
       "year": 2016,
@@ -41,16 +29,22 @@
   ],
   "sources": [
     {
+      "title": "topical media & game development",
+      "url": "https://math.vu.nl/~eliens/demo/pattern-tile-laying.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
       "title": "Game mechanics",
       "url": "https://en.wikipedia.org/wiki/Game_mechanics",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/Gamemode",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "Build villainous lairs and wreck others' dreams in this puzzly tile-placing game",
+      "url": "https://www.pcgamer.com/au/build-villainous-lairs-and-wreck-others-dreams-in-this-puzzly-tile-placing-game/",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ],
   "credit": "Mechanics Atlas"

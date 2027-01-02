@@ -13,20 +13,7 @@
     "width changed height not picture distorted",
     "why is grandpa so long and thin here, he does not look like that"
   ],
-  "examples": [
-    {
-      "work": "CSS",
-      "kind": "standard",
-      "year": 1996,
-      "how": "Its later object-fit value \"fill\" can distort images to fill a box."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Objects can be scaled along a single axis."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Scaling (geometry)",

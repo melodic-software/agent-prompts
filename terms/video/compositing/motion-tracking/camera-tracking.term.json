@@ -13,36 +13,29 @@
     "recover real camera path from video",
     "detective work, find out from the film alone where the cameraman stood each second"
   ],
-  "examples": [
-    {
-      "work": "After Effects",
-      "kind": "software",
-      "year": null,
-      "how": "The 3D Camera Tracker effect calculates a camera from footage."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "The Movie Clip Editor solves camera motion from followed markers."
-    },
-    {
-      "work": "Nuke",
-      "kind": "software",
-      "year": null,
-      "how": "The CameraTracker node creates a virtual camera from footage."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "Tracking 3D camera movement",
+      "url": "https://helpx.adobe.com/after-effects/using/tracking-3d-camera-movement.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Camera Tracking",
+      "url": "https://learn.foundry.com/NUKE/content/comp_environment/cameratracker/camera_tracking.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Camera Tracking",
+      "url": "https://help.autodesk.com/cloudhelp/2018/ENU/Flame-Compositingin3d/files/GUID-70B64EE8-0402-4842-ACF6-10D8492CCFC4.htm",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
     {
       "title": "Match moving",
       "url": "https://en.wikipedia.org/wiki/Match_moving",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/VFX",
       "kind": "reference",
       "checked": "2027-01-01"
     }

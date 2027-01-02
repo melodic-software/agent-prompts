@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Parasite",
-      "kind": "film",
-      "year": 2019,
-      "how": "The former housekeeper's return changes what the story is about"
-    },
-    {
       "work": "The Matrix",
       "kind": "film",
       "year": 1999,
@@ -29,16 +23,40 @@
   ],
   "sources": [
     {
-      "title": "Three-act structure - Wikipedia",
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1908.10328.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Three-act structure",
       "url": "https://en.wikipedia.org/wiki/Three-act_structure",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.com",
-      "url": "https://en.wikipedia.com/wiki/Screenwriting",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "Columns > Published on May 8th, 2014",
+      "url": "https://litreactor.com/columns/screenwriting-turn-turn-turn/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The Screenplay Midpoint, Explained",
+      "url": "https://www.finaldraft.com/blog/the-screenplay-midpoint-explained",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "VIDEO OVERVIEW",
+      "url": "https://www.studiobinder.com/videos/midpoint-in-film/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Turning Points in Screenwriting",
+      "url": "https://scriptangel.com/turning-points-in-screenwriting/",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

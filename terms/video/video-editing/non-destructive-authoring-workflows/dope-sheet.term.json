@@ -1,0 +1,31 @@
+{
+  "term": "Dope sheet",
+  "aka": [],
+  "meaning": "A grid with a row for each body part and a mark at every moment where a pose is set, so you can shift the timing without seeing any curves.",
+  "definition": "Animation editor view listing keyframes against frames, one row per animated channel.",
+  "phrases": [
+    "rows of little diamonds showing when each body part has a pose",
+    "I want to slide all my poses later to slow the movement down",
+    "the table with one line per frame that cartoon studios filled in",
+    "see all my poses as blocks in a table and retime them together",
+    "old disney paper charts telling the cameraman which drawing goes on which frame",
+    "window with dots in lines, one line for the arm, one for the head",
+    "table of pose marks per limb",
+    "like sheet music for a puppet, each limb has its own line"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dope Sheet, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/editors/dope_sheet/introduction.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.foundry.com",
+      "url": "https://learn.foundry.com/nuke/17.1/content/misc/available_preferences_studio.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

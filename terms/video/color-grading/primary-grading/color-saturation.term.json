@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Mad Max: Fury Road",
-      "kind": "film",
-      "year": 2015,
-      "how": "Its desert and sky have intensely strong orange and blue."
-    },
-    {
       "work": "Pleasantville",
       "kind": "film",
       "year": 1998,
       "how": "Strong colors gradually enter a black-and-white town."
-    },
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "Has a slider for it that runs down to gray."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Colorfulness",
+      "title": "Color saturation",
       "url": "https://en.wikipedia.org/wiki/Color_saturation",
       "kind": "reference",
       "checked": "2027-01-01"

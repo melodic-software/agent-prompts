@@ -19,24 +19,18 @@
       "kind": "film",
       "year": 1991,
       "how": "The opening glides through layers of painted forest toward the castle."
-    },
-    {
-      "work": "Bambi",
-      "kind": "film",
-      "year": 1942,
-      "how": "The view moves through layers of painted woodland."
     }
   ],
   "sources": [
     {
-      "title": "Multiplane camera",
-      "url": "https://en.wikipedia.org/wiki/Multiplane_camera",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "How to Create a Multiplane",
+      "url": "https://docs.toonboom.com/help/harmony-20/premium/getting-started/multiplane.html",
+      "kind": "official",
+      "checked": "2027-01-02"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/2D_Animation",
+      "title": "Multiplane camera",
+      "url": "https://en.wikipedia.org/wiki/Multiplane_camera",
       "kind": "reference",
       "checked": "2027-01-01"
     }

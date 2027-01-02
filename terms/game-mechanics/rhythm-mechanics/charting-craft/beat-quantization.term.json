@@ -1,0 +1,63 @@
+{
+  "term": "Beat quantization",
+  "aka": ["quantization", "quantize to beat"],
+  "meaning": "I press the button at a slightly wrong moment, but the sound is held back or shifted so that it lands exactly in time with the music.",
+  "definition": "Delaying or shifting a note, sound or action to a beat or beat subdivision.",
+  "phrases": [
+    "my shots always sound in time even when I press off the rhythm",
+    "shift sloppy notes so that they land exactly in time",
+    "in Rez every shot seems to fit the background music",
+    "i am a bad drummer, can the computer pull my hits to the right spot",
+    "garageband moves my clumsy piano notes onto the right time",
+    "i pressed too early but it still came out right with the song",
+    "auto correct timing of notes",
+    "like spell check, but for clapping at the wrong time"
+  ],
+  "examples": [
+    {
+      "work": "Hi-Fi Rush",
+      "kind": "game",
+      "year": 2023,
+      "how": "Attacks land on the beat even when the player presses off it."
+    },
+    {
+      "work": "Rez",
+      "kind": "game",
+      "year": 2001,
+      "how": "Shots and hits sound in time with the electronic music."
+    },
+    {
+      "work": "Ableton Live",
+      "kind": "software",
+      "year": null,
+      "how": "Moves recorded notes to the nearest chosen beat division."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dev.epicgames.com",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ableton.com",
+      "url": "https://www.ableton.com/en/live-manual/12/using-grooves/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quantization (music)",
+      "url": "https://en.wikipedia.org/wiki/Quantization_(music)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "edmprod.com",
+      "url": "https://www.edmprod.com/electronic-music-production-glossary/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

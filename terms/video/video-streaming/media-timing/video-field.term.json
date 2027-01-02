@@ -13,14 +13,7 @@
     "half picture, every other line",
     "two combs pushed into each other, each one is only half of the tv image"
   ],
-  "examples": [
-    {
-      "work": "PlayStation 2",
-      "kind": "device",
-      "year": null,
-      "how": "Many of its games send alternating half-pictures to the television."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Field (video) - Wikipedia",
+      "title": "Field (video)",
       "url": "https://en.wikipedia.org/wiki/Field_(video)",
       "kind": "reference",
       "checked": "2027-01-01"

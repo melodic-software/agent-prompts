@@ -13,33 +13,20 @@
     "two dice plus stat, ten succeeds",
     "something with doomsday on the back cover, a label that many story games carry"
   ],
-  "examples": [
-    {
-      "work": "Masks: A New Generation",
-      "kind": "book",
-      "year": 2016,
-      "how": "Teenage superheroes whose moves deal with feelings and influence."
-    },
-    {
-      "work": "Dungeon World",
-      "kind": "book",
-      "year": 2012,
-      "how": "Classic dungeon adventures with moves and playbooks."
-    },
-    {
-      "work": "Monsterhearts",
-      "kind": "book",
-      "year": 2012,
-      "how": "Teenage monsters and their messy relationships."
-    },
-    {
-      "work": "Apocalypse World",
-      "kind": "book",
-      "year": 2010,
-      "how": "The game that gave this family its name and design."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "lumpley.games",
+      "url": "https://lumpley.games/?p=2018",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "journalpub.escholarship.org",
+      "url": "https://journalpub.escholarship.org/analoggamestudies/article/64532/galley/50366/download/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
     {
       "title": "Powered by the Apocalypse",
       "url": "https://en.wikipedia.org/wiki/Powered_by_the_Apocalypse",
@@ -47,10 +34,10 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://www.wikipedia.com/wiki/Role-playing_game_system",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "github.com",
+      "url": "https://gist.github.com/ChristopherA/3bee513c4e67e174cc87f3c9a2c7d1a5",
+      "kind": "community",
+      "checked": "2027-01-02"
     }
   ],
   "credit": "Mechanics Atlas"

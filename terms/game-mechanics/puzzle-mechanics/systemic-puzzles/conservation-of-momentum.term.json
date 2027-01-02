@@ -1,0 +1,50 @@
+{
+  "term": "Conservation of momentum",
+  "aka": ["Momentum conservation"],
+  "meaning": "When things collide or push apart, whatever motion one loses the other gains, counting heavy things for more, so the total amount of motion stays the same.",
+  "definition": "Law that a system's total momentum stays constant unless an external force acts on it.",
+  "phrases": [
+    "Why does a rolling ball stop dead and the one it hits move off",
+    "I want my character to keep their speed when leaving a swing or doorway",
+    "In Portal you fall in fast and fly out just as fast",
+    "after two bumper cars crash in my game, the pair suddenly moves faster than before",
+    "those five hanging steel balls on a desk that click back and forth",
+    "i throw a heavy bag out of the boat and the boat slides back",
+    "total motion same before after crash",
+    "two ice skaters shove off each other and the light one goes farther, why"
+  ],
+  "examples": [
+    {
+      "work": "Portal",
+      "kind": "game",
+      "year": 2007,
+      "how": "Players fall into one portal and shoot out of another at speed."
+    },
+    {
+      "work": "Newton's cradle",
+      "kind": "device",
+      "year": null,
+      "how": "One ball strikes the row and the ball at the far end swings out."
+    }
+  ],
+  "sources": [
+    {
+      "title": "gamemath.com",
+      "url": "https://gamemath.com/book/dynamics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Conservation of momentum",
+      "url": "https://en.wikipedia.org/wiki/Conservation_of_momentum",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simscale.com",
+      "url": "https://www.simscale.com/docs/simwiki/numerics-background/what-are-the-navier-stokes-equations/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "Anamorphic lens",
+  "aka": ["anamorphic"],
+  "meaning": "Special camera glass that squeezes a very wide view sideways onto the film or sensor, to be stretched back later; known for long horizontal light streaks.",
+  "definition": "Lens that squeezes the image horizontally onto film or sensor, for later desqueeze to widescreen.",
+  "phrases": [
+    "what makes those long blue horizontal streaks across movie screens",
+    "get a very wide movie picture without cropping top and bottom",
+    "my raw footage looks squeezed and everybody is too thin",
+    "i want the super wide cinema picture straight from the camera, not black bars added later",
+    "the blue light streaks in the 2009 star trek film, what did they shoot that with",
+    "through this glass everyone looks like a beanpole until i stretch the picture",
+    "camera glass squeezes wide picture",
+    "like a funhouse mirror that makes you skinny, but mounted on a film camera"
+  ],
+  "examples": [
+    {
+      "work": "Star Trek",
+      "kind": "film",
+      "year": 2009,
+      "how": "Bright horizontal flares cross many shots on the starship."
+    },
+    {
+      "work": "The Robe",
+      "kind": "film",
+      "year": 1953,
+      "how": "The first feature film released in CinemaScope."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anamorphic format",
+      "url": "https://en.wikipedia.org/wiki/Anamorphic_format",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmsite.org",
+      "url": "https://www.filmsite.org/filmterms1.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-is-lens-flare-types-causes-control/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

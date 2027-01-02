@@ -13,23 +13,10 @@
     "second step fix single object color",
     "hairdresser, the whole head is done, now just the fringe, same job in a video"
   ],
-  "examples": [
-    {
-      "work": "O Brother, Where Art Thou?",
-      "kind": "film",
-      "year": 2000,
-      "how": "Digital grading turned lush green summer landscapes into dry, golden ones."
-    },
-    {
-      "work": "DaVinci Resolve",
-      "kind": "software",
-      "year": null,
-      "how": "Qualifiers, windows and hue curves change selected parts of the picture."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "figma.com",
+      "title": "color grading",
       "url": "https://www.figma.com/resource-library/color-grading/",
       "kind": "official",
       "checked": "2027-01-01"
@@ -37,12 +24,6 @@
     {
       "title": "Color grading",
       "url": "https://en.wikipedia.org/wiki/Color_grading",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/Color-timed",
       "kind": "reference",
       "checked": "2027-01-01"
     }

@@ -1,0 +1,50 @@
+{
+  "term": "Film gauge",
+  "aka": ["Gauge"],
+  "meaning": "How wide the physical strip of movie film is from edge to edge, measured in millimeters, as with 16, 35 or 70.",
+  "definition": "Width of motion picture film stock, measured in millimeters.",
+  "phrases": [
+    "what do the millimeters in 35 mm movies mean",
+    "which width of movie film should I shoot on",
+    "cinema poster says the movie is shown in 70 mm",
+    "found reels in the attic and need to know which projector they fit",
+    "tarantino shot the hateful eight on extra broad film, what is that size called",
+    "i held a ruler across the strip and it said 8 millimeters",
+    "film strip width 8 16 35",
+    "model railways have track widths, what is the same thing for movie reels"
+  ],
+  "examples": [
+    {
+      "work": "Oppenheimer",
+      "kind": "film",
+      "year": 2023,
+      "how": "Shot on 65 mm film and shown in some theaters on 70 mm prints."
+    },
+    {
+      "work": "The Hateful Eight",
+      "kind": "film",
+      "year": 2015,
+      "how": "Toured selected theaters as a 70 mm film print."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Film gauge",
+      "url": "https://en.wikipedia.org/wiki/Film_gauge",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "studiobinder.com",
+      "url": "https://www.studiobinder.com/blog/what-is-film-gauge-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-is-a-film-gauge-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

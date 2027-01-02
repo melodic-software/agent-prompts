@@ -1,0 +1,69 @@
+{
+  "term": "Score multiplier",
+  "aka": ["multiplier"],
+  "meaning": "A number such as x4 next to your points: as long as you keep doing well, everything you earn counts several times over.",
+  "definition": "Factor applied to points earned, usually raised by sustained good play and lost on mistakes.",
+  "phrases": [
+    "what does the x4 next to my points mean",
+    "make points count more when the player does well without mistakes",
+    "number in Guitar Hero that rises when you hit many notes",
+    "careful and daring players end up with equal points, i want streaks to pay",
+    "tony hawk, each extra trick pushes up the number beside my points until i fall",
+    "it said 2x, then 3x, then i missed and it dropped back",
+    "streak doubles triples points",
+    "overtime pay, double on sunday, triple on holidays, but for points"
+  ],
+  "examples": [
+    {
+      "work": "Balatro",
+      "kind": "game",
+      "year": 2024,
+      "how": "Poker hands score chips times a factor that jokers can raise."
+    },
+    {
+      "work": "Guitar Hero",
+      "kind": "game",
+      "year": 2005,
+      "how": "An unbroken row of notes raises the points for each note."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Get more points through the score multiplier",
+      "url": "https://help.netflix.com/en/node/578035066352228",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Discuss Scratch",
+      "url": "https://scratch.mit.edu/discuss/post/4228516/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Score (video games)",
+      "url": "https://en.wikipedia.org/wiki/Score_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sponsored By",
+      "url": "https://gamedeveloper.com/design/doom-arcade-feedback-loops-analysis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "tetris.wiki",
+      "url": "https://tetris.wiki/Grade_Recognition_System",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "itch.io",
+      "url": "https://itch.io/post/1671792",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

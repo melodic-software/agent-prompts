@@ -1,0 +1,31 @@
+{
+  "term": "Matte choke",
+  "aka": ["choke", "choking the matte", "matte erosion"],
+  "meaning": "A thin line of the old background still surrounds the cut-out person. I want the whole cutout outline pulled inward by a pixel or two.",
+  "definition": "Inward erosion of a matte's edge to remove fringes of the old background.",
+  "phrases": [
+    "thin bright line of the old wall around my actor",
+    "make the cutout slightly smaller on all sides",
+    "pasted person in my clip has a halo, trim it off",
+    "after removing the green a hairline of it is left all the way round",
+    "final cut has a shrink slider in the keyer against light borders",
+    "i turn the shrink knob up a tiny bit and the glow around her is gone",
+    "shave one dot off all around",
+    "like trimming the pie crust all around so the burnt rim goes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Matte effects (Adobe After Effects)",
+      "url": "https://helpx.adobe.com/after-effects/using/matte-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/guide-how-to-shoot-and-key-green-screen-footage/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

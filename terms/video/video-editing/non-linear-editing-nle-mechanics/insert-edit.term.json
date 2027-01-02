@@ -1,0 +1,31 @@
+{
+  "term": "Insert edit",
+  "aka": ["ripple insert", "splice-in"],
+  "meaning": "Putting a new clip into the middle of an unfinished video so that everything after it moves later and nothing is covered or lost.",
+  "definition": "Edit that places a clip into the timeline and shifts later clips, lengthening the sequence.",
+  "phrases": [
+    "add a clip in the middle without covering what is already there",
+    "everything after the new clip should slide later by itself",
+    "my music slipped out of place after I added a clip",
+    "when i drop my forgotten scene in, it eats the one that's there",
+    "premiere, the comma key puts my shot in and pushes the rest right",
+    "i put it between two others and the whole row jumps to the right",
+    "squeeze clip between, rest moves along",
+    "someone is let into the middle of the queue and everybody behind steps back"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/insert-clips-ver4e2eff6/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/intro-to-editing/add-media-to-the-timeline-using-source-patching.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

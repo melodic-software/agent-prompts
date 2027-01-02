@@ -1,0 +1,51 @@
+{
+  "term": "Bullet drop",
+  "aka": ["projectile drop"],
+  "meaning": "Your shot sinks on its way to a distant target, so you have to point above it to hit.",
+  "definition": "Vertical fall of a projectile below the line of departure due to gravity.",
+  "phrases": [
+    "my sniper shots land below far away enemies",
+    "how high above the head should I point at long range",
+    "make long shots harder by letting gravity pull them down",
+    "my rifle is dead on up close but hits the dirt at three hundred meters",
+    "sniper elite, you hold over the guy's head because the round falls",
+    "i put the cross on his face and the dust puffs up at his feet",
+    "shot falls over distance, aim higher",
+    "basketball player: you throw above the hoop, not at it, same with a rifle in games"
+  ],
+  "examples": [
+    {
+      "work": "Sniper Elite V2",
+      "kind": "game",
+      "year": 2012,
+      "how": "Gravity affects long shots, depending on the chosen difficulty."
+    }
+  ],
+  "sources": [
+    {
+      "title": "saami.org",
+      "url": "https://saami.org/saami-glossary/?letter=B",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "242 armour",
+      "url": "https://wiki.warthunder.com/mechanics/242-armour",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User-Generated Content and Editors in Games: A Comprehensive Survey",
+      "url": "https://arxiv.org/html/2412.13743v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bullet drop",
+      "url": "https://en.wikipedia.org/wiki/Bullet_drop",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

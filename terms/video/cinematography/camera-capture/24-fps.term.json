@@ -13,26 +13,37 @@
     "usual movie pictures per second",
     "how many photos are in one second of a film at the cinema, my daughter asks"
   ],
-  "examples": [
-    {
-      "work": "The Jazz Singer",
-      "kind": "film",
-      "year": 1927,
-      "how": "An early sound film, from when this speed became the cinema standard."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Characteristic curve (photography) - Wikipedia",
+      "title": "Characteristic curve (photography)",
       "url": "https://en.wikipedia.org/wiki/Characteristic_curve_(photography)",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/2D_Animation",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "RedShark News - Video technology news and analysis",
+      "url": "https://www.redsharknews.com/technology-computing/item/3881-why-24-frames-per-second-is-still-the-gold-standard-for-film?hs_amp=true",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "high frame rate video",
+      "url": "https://red.com/red-101/high-frame-rate-video",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "How 24fps Became the Standard & 8 Times You Should Not Use It",
+      "url": "https://www.slrlounge.com/how-24fps-became-the-standard-8-times-you-should-not-use-it/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "VIDEO OVERVIEW",
+      "url": "https://www.studiobinder.com/videos/frame-rate-explained/",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

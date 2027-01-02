@@ -1,0 +1,31 @@
+{
+  "term": "Ripple trim",
+  "aka": ["ripple edit"],
+  "meaning": "Making one clip shorter or longer so that everything after it moves along, leaving no gap and covering nothing.",
+  "definition": "Trim that changes a clip's start or end and shifts all later clips, altering total duration.",
+  "phrases": [
+    "shorten a clip and close the gap automatically",
+    "cut two seconds from the middle and pull everything after it forward",
+    "my music lost sync after I made an earlier clip shorter",
+    "whenever i shave a clip i have to drag the other fifty back by hand",
+    "in final cut i shorten one shot and all the later ones snap up to it",
+    "i pulled the edge of a clip and the whole rest came along",
+    "trim without leaving a hole",
+    "like taking a word out of a letter and the line closes up, but with film"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/ver90ba496f/10.6/mac/11.5.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/premiere-pro-keyboard-shortcuts-pc-mac/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

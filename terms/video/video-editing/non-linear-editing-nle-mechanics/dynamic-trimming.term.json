@@ -1,0 +1,31 @@
+{
+  "term": "Dynamic trimming",
+  "aka": ["JKL trimming"],
+  "meaning": "I want to move the start or end of a clip while the video is playing, with keys for backward, stop and forward, instead of dragging it.",
+  "definition": "Trimming during playback, in which the edit point moves to where playback stops.",
+  "phrases": [
+    "shorten a clip by ear while it plays, without the mouse",
+    "adjust where a shot ends using only three keyboard keys",
+    "professional editors stop playback and the clip ends exactly there",
+    "dragging edges with the mouse kills my feel for the tempo while watching",
+    "avid people loop around the join and hit a key when it feels right",
+    "i let it run, press k, and the shot now finishes where i stopped",
+    "adjust clip end live during playback",
+    "i'm a drummer, i want to hit a key and the shot ends right there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/perform-j-k-l-dynamic-trimming-in-trim-mode.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "derek-lieu.com",
+      "url": "https://www.derek-lieu.com/blog/2014/07/08/26-simple-tricks-for-faster-editing-premiere-pro-cc",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

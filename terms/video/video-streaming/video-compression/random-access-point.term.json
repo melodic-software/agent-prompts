@@ -13,14 +13,7 @@
     "spot where decoding can begin cleanly",
     "like doors along a train, you can only get on where there is one"
   ],
-  "examples": [
-    {
-      "work": "Media Source Extensions",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Requires browsers to start decoding at such places."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Media Source Extensions (W3C)",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Video compression picture types (Wikipedia)",
+      "title": "Video compression picture types",
       "url": "https://en.wikipedia.org/wiki/Video_compression_picture_types",
       "kind": "reference",
       "checked": "2027-01-01"

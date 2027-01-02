@@ -13,14 +13,7 @@
     "picture groups not independent, borrow backwards",
     "a chapter that starts mid-sentence, so you need the last page of the one before"
   ],
-  "examples": [
-    {
-      "work": "x265",
-      "kind": "software",
-      "year": null,
-      "how": "Offers this structure as an encoder option."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg Codecs Documentation",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Group of pictures (Wikipedia)",
+      "title": "Group of pictures",
       "url": "https://en.wikipedia.org/wiki/Group_of_pictures",
       "kind": "reference",
       "checked": "2027-01-01"

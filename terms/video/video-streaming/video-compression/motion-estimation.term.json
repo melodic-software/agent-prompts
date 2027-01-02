@@ -13,14 +13,7 @@
     "search matching blocks between pictures",
     "spot the difference, but the computer must say where each thing wandered"
   ],
-  "examples": [
-    {
-      "work": "x264",
-      "kind": "software",
-      "year": null,
-      "how": "Offers several search methods that trade encoding speed for file size."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Motion estimation (Wikipedia)",
+      "title": "Motion estimation",
       "url": "https://en.wikipedia.org/wiki/Motion_estimation",
       "kind": "reference",
       "checked": "2027-01-01"

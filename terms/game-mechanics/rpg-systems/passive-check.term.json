@@ -13,26 +13,7 @@
     "hidden comparison instead of rolling dice",
     "like a smoke detector, my hero notices things all the time without being asked"
   ],
-  "examples": [
-    {
-      "work": "Disco Elysium",
-      "kind": "game",
-      "year": 2019,
-      "how": "Skills interject in conversations when they are high enough."
-    },
-    {
-      "work": "Pathfinder: Kingmaker",
-      "kind": "game",
-      "year": 2018,
-      "how": "Characters notice hidden objects while the player simply walks past."
-    },
-    {
-      "work": "Dungeons & Dragons 5th edition",
-      "kind": "game",
-      "year": 2014,
-      "how": "The rules define a fixed score used without rolling dice."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Using Ability Scores - D&D Basic Rules",
@@ -41,10 +22,16 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "System Reference Document 5.1",
-      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
-      "kind": "official",
-      "checked": "2027-01-01"
+      "title": "dmdavid.com",
+      "url": "https://dmdavid.com/tag/tag/checks",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "D&D 5E (2014) Understanding Passive Checks",
+      "url": "https://www.enworld.org/threads/understanding-passive-checks.443975/",
+      "kind": "community",
+      "checked": "2027-01-02"
     }
   ],
   "credit": "Mechanics Atlas"

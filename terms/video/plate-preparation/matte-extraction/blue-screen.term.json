@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The Empire Strikes Back",
-      "kind": "film",
-      "year": 1980,
-      "how": "Spaceship models were filmed against blue and combined with other shots."
-    },
-    {
       "work": "The Thief of Bagdad",
       "kind": "film",
       "year": 1940,
@@ -35,14 +29,8 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Chroma key (Wikipedia)",
+      "title": "Chroma key",
       "url": "https://en.wikipedia.org/wiki/Chroma_key",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/VFX",
       "kind": "reference",
       "checked": "2027-01-01"
     }

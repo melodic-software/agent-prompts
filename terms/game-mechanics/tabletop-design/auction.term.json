@@ -1,0 +1,57 @@
+{
+  "term": "Auction",
+  "aka": ["auction mechanism"],
+  "meaning": "Players offer more and more for the same item. The one who offers the most pays and gets it.",
+  "definition": "Allocation mechanism in which players bid for an item, usually won by the highest bid.",
+  "phrases": [
+    "everyone offers money for the same card and the highest offer wins",
+    "I want the players to decide for themselves what an item is worth",
+    "board game about art dealers who outdo each other for paintings",
+    "i have one great card and five players who want it, who gets it",
+    "ebay, where someone always goes higher in the last second",
+    "a man with a hammer shouts numbers and the last raised hand gets the chair",
+    "highest offer gets the item",
+    "i give three stickers, i give four, i give five, okay it's yours"
+  ],
+  "examples": [
+    {
+      "work": "Power Grid",
+      "kind": "game",
+      "year": 2004,
+      "how": "Players compete for power plants before they build networks."
+    },
+    {
+      "work": "Ra",
+      "kind": "game",
+      "year": 1999,
+      "how": "Players use sun tiles to compete for groups of tiles."
+    },
+    {
+      "work": "Modern Art",
+      "kind": "game",
+      "year": 1992,
+      "how": "Players are art dealers who sell paintings to each other."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Game mechanics",
+      "url": "https://en.wikipedia.org/wiki/Game_mechanics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pagat.com",
+      "url": "https://www.pagat.com/invented/abundance.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamebalanceconcepts.wordpress.com",
+      "url": "https://gamebalanceconcepts.wordpress.com/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

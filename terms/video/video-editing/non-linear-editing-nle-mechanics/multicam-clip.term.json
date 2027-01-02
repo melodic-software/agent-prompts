@@ -1,0 +1,38 @@
+{
+  "term": "Multicam clip",
+  "aka": [],
+  "meaning": "Recordings of one event from several cameras are bundled into a single lined-up item, so you can change the angle at any moment.",
+  "definition": "Clip holding synchronized recordings from several cameras, with one angle shown at a time.",
+  "phrases": [
+    "bundle the recordings from all my cameras into one item that stays aligned",
+    "change to another angle of the concert later without lining up again",
+    "one piece of footage that contains all four views of an interview",
+    "i lined up four cameras by the clap, now they must never come apart",
+    "final cut pro turns all my cameras into one thing for the angle editor",
+    "i double-click this one block and there are all four cameras inside it",
+    "synced angles in single container",
+    "a four-color pen, just one pen, and i click the color i want"
+  ],
+  "examples": [
+    {
+      "work": "Final Cut Pro",
+      "kind": "software",
+      "year": null,
+      "how": "Several angles are aligned and grouped into one editable item."
+    }
+  ],
+  "sources": [
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/intro-to-multicam-editing-ver23c76439/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/collaborate-with-others/collaborate-using-productions/how-clips-markers-and-labels-work-in-a-production.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

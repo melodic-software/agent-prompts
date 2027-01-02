@@ -1,0 +1,44 @@
+{
+  "term": "Command queuing",
+  "aka": ["order queuing", "action queue"],
+  "meaning": "You give a unit several instructions in a row, such as walk here, then attack that, then come back, and it carries them out one after another.",
+  "definition": "Issuing units successive orders in advance, which they execute in sequence.",
+  "phrases": [
+    "tell my soldiers to do several things one after another",
+    "plan a path with several stops for one unit",
+    "StarCraft II holding shift to give many orders at once",
+    "i have to babysit my worker, after each house he stands there waiting for me",
+    "the sims, lining up shower, breakfast and work for one person",
+    "i hold a key, click three places, and little dots connect them",
+    "several orders lined up units",
+    "bakery, post office, then home, my husband gets a list, my tank should too"
+  ],
+  "examples": [
+    {
+      "work": "Supreme Commander",
+      "kind": "game",
+      "year": 2007,
+      "how": "Long chains of orders appear as lines on the map."
+    },
+    {
+      "work": "Total Annihilation",
+      "kind": "game",
+      "year": 1997,
+      "how": "Construction and movement orders can be lined up."
+    }
+  ],
+  "sources": [
+    {
+      "title": "zero-k.info",
+      "url": "https://zero-k.info/mediawiki/Newbie_Guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Old World Reference",
+      "url": "https://alcaras.github.io/owreference/concepts",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

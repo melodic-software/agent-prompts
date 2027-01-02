@@ -13,26 +13,7 @@
     "shared movie color standard cameras",
     "is there an esperanto for the colors of different film cameras"
   ],
-  "examples": [
-    {
-      "work": "Chappie",
-      "kind": "film",
-      "year": 2015,
-      "how": "An early feature film made with this system across its effects work."
-    },
-    {
-      "work": "DaVinci Resolve",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a color management choice for a project."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Its filmic tone mapper is based on this standard."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ACES Documentation",

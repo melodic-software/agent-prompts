@@ -13,26 +13,25 @@
     "one time effect happens later",
     "like a parcel ordered today that arrives tomorrow even if the shop has closed"
   ],
-  "examples": [
-    {
-      "work": "Slay the Spire",
-      "kind": "game",
-      "year": 2017,
-      "how": "Some cards give energy or cards at the start of the next turn."
-    },
-    {
-      "work": "Magic: The Gathering",
-      "kind": "game",
-      "year": 1993,
-      "how": "Some spells exile a creature and return it at end step."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Magic: The Gathering Comprehensive Rules, hyperlinked",
-      "url": "https://yawgatog.com/resources/magic-rules/",
+      "title": "abilities triggered abilities",
+      "url": "https://rules.gatcg.com/game-mechanics/game-mechanics-abilities/abilities-triggered-abilities",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Last updated on October 20, 2025",
+      "url": "https://draftsim.com/triggered-ability-mtg/",
       "kind": "trade",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "blogs.magicjudges.org",
+      "url": "https://blogs.magicjudges.org/rules/?p=10099",
+      "kind": "trade",
+      "checked": "2027-01-02"
     },
     {
       "title": "Triggered ability",

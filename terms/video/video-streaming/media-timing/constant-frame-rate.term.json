@@ -13,20 +13,7 @@
     "steady fps instead of varying",
     "pictures that change like a metronome, never early, never late"
   ],
-  "examples": [
-    {
-      "work": "FFmpeg",
-      "kind": "software",
-      "year": null,
-      "how": "Can duplicate or drop pictures to reach an even rate."
-    },
-    {
-      "work": "HandBrake",
-      "kind": "software",
-      "year": null,
-      "how": "The video settings offer a choice between constant and variable rate."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ffmpeg Documentation",

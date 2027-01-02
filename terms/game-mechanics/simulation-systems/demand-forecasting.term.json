@@ -13,20 +13,7 @@
     "predict next month's sales from history",
     "is there a weather report, but for what shoppers will want"
   ],
-  "examples": [
-    {
-      "work": "Supermarket Simulator",
-      "kind": "game",
-      "year": 2024,
-      "how": "Players decide how much stock to order before shelves run empty."
-    },
-    {
-      "work": "Recettear: An Item Shop's Tale",
-      "kind": "game",
-      "year": 2007,
-      "how": "The shopkeeper buys goods in advance, guessing what will sell."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Time-related feature engineering, scikit-learn",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Demand forecasting (Wikipedia)",
+      "title": "Demand forecasting",
       "url": "https://en.wikipedia.org/wiki/Demand_forecasting",
       "kind": "reference",
       "checked": "2027-01-01"

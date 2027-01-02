@@ -1,0 +1,31 @@
+{
+  "term": "Live edge",
+  "aka": [],
+  "meaning": "The newest moment of an ongoing broadcast that I can watch right now. If I paused, a button takes me forward to it again.",
+  "definition": "Latest playable point of a live stream, behind which players usually hold a safety margin.",
+  "phrases": [
+    "jump back to now after pausing a broadcast",
+    "my stream is a minute behind what my friend sees",
+    "chat reacts before I see the goal happen",
+    "i fell behind in the match and want to catch up to this very second",
+    "the red dot on youtube live that turns gray when you are behind",
+    "i press the button and the show skips ahead to the present",
+    "newest second of a running stream",
+    "the front end of a broadcast, where nothing comes after it yet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Live streaming - Media3 ExoPlayer, Android Developers",
+      "url": "https://developer.android.com/media/media3/exoplayer/live-streaming",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mux.com",
+      "url": "https://www.mux.com/video-glossary/live-edge",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Video keyframe",
+  "aka": ["Keyframe"],
+  "meaning": "A picture in a compressed film that is stored whole, so a player can start or jump there, while the pictures between mostly store only what changed.",
+  "definition": "Compressed frame coded without reference to others, where decoding can start and later frames build.",
+  "phrases": [
+    "jumping in the video always lands a few seconds off",
+    "make a clip start cleanly when I cut it without converting",
+    "OBS asks for an interval of two seconds for these pictures",
+    "dragging through my film is sluggish, i want more full pictures in it",
+    "the losslesscut app snaps my cut to the nearest one of these",
+    "when i press the arrow key the film always hops to the same places",
+    "whole picture stored every few seconds",
+    "the full photo between all the scribbled notes about what moved"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Keyframe",
+      "url": "https://en.wikipedia.org/wiki/Keyframe",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bloggeek.me",
+      "url": "https://bloggeek.me/webrtcglossary/keyframe/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

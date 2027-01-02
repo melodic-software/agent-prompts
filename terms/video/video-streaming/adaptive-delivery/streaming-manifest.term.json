@@ -13,14 +13,7 @@
     "index file listing video chunks, qualities",
     "the table of contents the player reads before it fetches any pages"
   ],
-  "examples": [
-    {
-      "work": "HTTP Live Streaming (RFC 8216)",
-      "kind": "standard",
-      "year": 2017,
-      "how": "Defines the text files that list segments and quality variants."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 8216: HTTP Live Streaming",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "HTTP Live Streaming (Wikipedia)",
+      "title": "HTTP Live Streaming",
       "url": "https://en.wikipedia.org/wiki/HTTP_Live_Streaming",
       "kind": "reference",
       "checked": "2027-01-01"

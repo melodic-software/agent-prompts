@@ -1,0 +1,44 @@
+{
+  "term": "Large-format cinematography",
+  "aka": ["Large format"],
+  "meaning": "Movies recorded on film or a chip much bigger than the usual cinema size, for very fine detail and a grand look on huge screens.",
+  "definition": "Shooting on film or sensor formats clearly larger than 35 mm motion picture film.",
+  "phrases": [
+    "movie made with giant cameras for the biggest screens",
+    "want huge landscapes with incredible detail and soft backgrounds",
+    "why Oppenheimer looks so detailed in an IMAX cinema",
+    "our mountain documentary runs on a screen six floors high, normal camera looks mushy",
+    "2001 a space odyssey in a 70 mm screening, why is it so crisp",
+    "the film strip is almost as wide as my palm and the camera rattles like mad",
+    "giant film strip, huge screen, detail",
+    "like painting on a much bigger canvas, but with a movie camera"
+  ],
+  "examples": [
+    {
+      "work": "Oppenheimer",
+      "kind": "film",
+      "year": 2023,
+      "how": "Shot on 65 mm film, partly with IMAX cameras"
+    },
+    {
+      "work": "Dunkirk",
+      "kind": "film",
+      "year": 2017,
+      "how": "Shot on 65 mm film, mostly with IMAX cameras"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Arri Alexa",
+      "url": "https://en.wikipedia.org/wiki/Arri_Alexa",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/cinematography/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

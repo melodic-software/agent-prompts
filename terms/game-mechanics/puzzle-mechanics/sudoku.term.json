@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Good Sudoku",
-      "kind": "game",
-      "year": 2020,
-      "how": "A digital version that teaches solving techniques."
-    },
-    {
       "work": "World Sudoku Championship",
       "kind": "event",
       "year": 2006,
@@ -29,15 +23,21 @@
   ],
   "sources": [
     {
-      "title": "Sudoku, Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Sudoku",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "Game rules",
+      "url": "https://help.gnome.org/gnome-sudoku/rules.html",
+      "kind": "official",
+      "checked": "2027-01-02"
     },
     {
-      "title": "dev.to",
-      "url": "https://dev.to/_a80b26c075279295b18e9/griductive-vs-sudoku-two-different-theories-of-what-a-logic-puzzle-is-2g3m",
-      "kind": "community",
+      "title": "7.8. Sudoku example decisions (complex pattern matching, callbacks, and GUI integration)",
+      "url": "https://access.redhat.com/documentation/ja-jp/red_hat_decision_manager/7.8/html/designing_a_decision_service_using_drl_rules/decision-examples-sudoku-ref_drl-rules",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Sudoku",
+      "url": "https://en.wikipedia.org/wiki/Sudoku",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ],

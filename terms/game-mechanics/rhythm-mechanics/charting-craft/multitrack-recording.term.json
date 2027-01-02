@@ -1,0 +1,44 @@
+{
+  "term": "Multitrack recording",
+  "aka": ["multitrack"],
+  "meaning": "I want every instrument and voice captured on its own separate strip, at the same time or one after another, so that each can be changed later.",
+  "definition": "Recording sources to separate synchronized tracks, simultaneously or by overdubbing, for later editing and mixing.",
+  "phrases": [
+    "one person plays all the instruments and sings with himself",
+    "capture each band member separately so I can fix one later",
+    "music game where only my instrument drops out when I miss",
+    "our drummer messed up but the others were perfect, how do we avoid redoing everything",
+    "how did the beatles layer so much on sgt pepper with four-track machines",
+    "i play the guitar first, then put on headphones and sing along to myself",
+    "every instrument on its own line",
+    "cartoonist draws on clear sheets and stacks them, can a band do that with sound"
+  ],
+  "examples": [
+    {
+      "work": "Tubular Bells",
+      "kind": "music",
+      "year": 1973,
+      "how": "Mike Oldfield plays most of the instruments himself, layered in the studio."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Multitrack recording",
+      "url": "https://en.wikipedia.org/wiki/Multitrack_recording",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "theatrecrafts.com",
+      "url": "https://theatrecrafts.com/pages/home/topics/sound/glossary/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "studiobinder.com",
+      "url": "https://www.studiobinder.com/blog/best-podcast-recording-software/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Per-title encoding",
+  "aka": [],
+  "meaning": "Choosing the data rates and picture sizes separately for every film or episode, because a simple cartoon needs far less data than a grainy action film.",
+  "definition": "Encoding that builds a separate bitrate ladder for each video according to its complexity.",
+  "phrases": [
+    "Cartoons waste data while action films look bad at the same settings",
+    "Choose quality steps to suit each film instead of one fixed table",
+    "Streaming service re-compressed its whole catalog to save data per show",
+    "we waste bandwidth giving talk shows the same settings as car chases",
+    "what netflix started in 2015 so that my little pony needs less data",
+    "every movie gets its own table of sizes and data rates after test runs",
+    "custom bitrate ladder for each film",
+    "a tailor-made suit for each movie instead of small, medium, large for everyone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "websites.fraunhofer.de",
+      "url": "https://websites.fraunhofer.de/video-dev/wp-json/wp/v2/posts/119",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Machine Learning for Per-Title Encoding",
+      "url": "https://journal.smpte.org/periodicals/SMPTE%20Motion%20Imaging%20Journal/131/3/14/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Towards AI-Assisted Sustainable Adaptive Video Streaming Systems: Tutorial and Survey",
+      "url": "https://arxiv.org/pdf/2406.02302",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "mux.com",
+      "url": "https://www.mux.com/video-glossary/per-title-encoding",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,14 +13,7 @@
     "tiny slice of unfinished live chunk",
     "eat the first bites while the rest of the sandwich is still being made"
   ],
-  "examples": [
-    {
-      "work": "hls.js",
-      "kind": "software",
-      "year": null,
-      "how": "This web player can load these slices for low-delay live streams."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HTTP Live Streaming 2nd Edition (IETF draft)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "HTTP Live Streaming (Wikipedia)",
+      "title": "HTTP Live Streaming",
       "url": "https://en.wikipedia.org/wiki/HTTP_Live_Streaming",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,31 @@
+{
+  "term": "Mezzanine codec",
+  "aka": ["Intermediate codec", "Editing codec"],
+  "meaning": "A large, high-quality file format for working on footage: it cuts smoothly and survives repeated saving with almost no loss, before the small final version is made.",
+  "definition": "Lightly compressed, edit-friendly codec preserving quality between capture and final delivery.",
+  "phrases": [
+    "Phone footage stutters on the timeline, need a smoother working format",
+    "Save a clip several times between programs without visible loss",
+    "What format to hand my cut over to the colorist in",
+    "my laptop chokes on drone footage while cutting, convert to something heavier but smoother",
+    "prores and dnxhd, what is that kind of format called",
+    "files became ten times bigger but now dragging through the timeline feels like butter",
+    "big working format between camera, export",
+    "the soft clay version you keep kneading before you fire the final pot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "How to Choose the Right Codec for Every Project",
+      "url": "https://blog.frame.io/2017/02/15/choose-the-right-codec/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/how-to-use-proxies-in-premiere-pro-an-illustrated-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

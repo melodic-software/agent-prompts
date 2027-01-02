@@ -1,0 +1,45 @@
+{
+  "term": "Operations points",
+  "aka": ["ops points"],
+  "meaning": "In history-based war games, a card carries a number you can spend on general tasks such as moving armies or spreading influence, instead of using its historical event.",
+  "definition": "Card value in card-driven games, spent on actions instead of triggering the event.",
+  "phrases": [
+    "number on the card that tells how much I can move",
+    "use a card for its value instead of its event",
+    "Cold War board game cards worth one to four",
+    "this event helps my enemy, can i just use the three printed in the corner",
+    "paths of glory: a world war one card moves armies or starts its event",
+    "my card says two, so i got two groups of soldiers going",
+    "war game card number spend armies",
+    "each card is a small budget for the general, what is that budget called"
+  ],
+  "examples": [
+    {
+      "work": "Twilight Struggle",
+      "kind": "game",
+      "year": 2005,
+      "how": "Card values buy influence, coups and other actions"
+    },
+    {
+      "work": "Paths of Glory",
+      "kind": "game",
+      "year": 1999,
+      "how": "Cards can activate armies for movement and combat"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Twilight Struggle",
+      "url": "https://en.wikipedia.org/wiki/Twilight_Struggle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "skeletoncodemachine.com",
+      "url": "https://www.skeletoncodemachine.com/p/combat-results-table",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

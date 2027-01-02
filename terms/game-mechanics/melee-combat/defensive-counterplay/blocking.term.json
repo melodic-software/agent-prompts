@@ -1,0 +1,45 @@
+{
+  "term": "Blocking",
+  "aka": ["guarding", "guard", "Block"],
+  "meaning": "Holding up your shield or weapon so that hits do little or no harm for as long as you keep it up, though you cannot strike meanwhile.",
+  "definition": "Held defensive action that reduces or negates damage from incoming hits.",
+  "phrases": [
+    "hold a button to put up my shield and take less damage",
+    "I want a simple way for players to stay safe when enemies hit them",
+    "crouching behind the shield in Dark Souls while an enemy pounds on it",
+    "my knight is too slow to run away, can he just cover himself",
+    "minecraft, right click and the arrows bounce off the wooden thing on my arm",
+    "i keep the button pressed and he hides behind his sword",
+    "hold shield up against hits",
+    "boxers cover their face with both gloves, what is that in a game"
+  ],
+  "examples": [
+    {
+      "work": "Dark Souls",
+      "kind": "game",
+      "year": 2011,
+      "how": "A raised shield stops hits but uses up stamina."
+    },
+    {
+      "work": "Street Fighter II",
+      "kind": "game",
+      "year": 1991,
+      "how": "Holding away from the opponent makes the fighter defend."
+    }
+  ],
+  "sources": [
+    {
+      "title": "gradex.staffs.ac.uk",
+      "url": "https://gradex.staffs.ac.uk/wp-content/uploads/2025/05/5486_Somber-Fighter-GDD.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fighting game",
+      "url": "https://en.wikipedia.org/wiki/Fighting_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

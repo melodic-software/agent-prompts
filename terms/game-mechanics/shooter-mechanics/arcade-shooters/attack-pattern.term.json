@@ -1,0 +1,50 @@
+{
+  "term": "Attack pattern",
+  "aka": [],
+  "meaning": "An enemy repeats the same recognizable series of moves, so after a few tries you know what comes next and when you can strike.",
+  "definition": "Repeatable, readable sequence of enemy attacks that players can learn and counter.",
+  "phrases": [
+    "boss always does the same moves in the same order",
+    "how do players learn when it is safe to hit an enemy",
+    "I beat the boxer in Punch-Out by memorizing what he does",
+    "i keep dying to the same enemy, can i learn the order of his moves",
+    "old mega man bosses jump and shoot in a rhythm you can memorize",
+    "he swings left, swings right, then jumps, and then i can hit him",
+    "repeating enemy moves to memorize",
+    "dance teacher watching my son play, that monster does the same steps every time"
+  ],
+  "examples": [
+    {
+      "work": "Punch-Out!!",
+      "kind": "game",
+      "year": 1987,
+      "how": "Every boxer has signals and habits that players learn."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shmup",
+      "url": "https://en.wikipedia.org/wiki/Shmup",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/design/the-interplay-of-fear-and-power-in-horror-games-or-how-to-make-manly-men-cry-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedesignskills.com",
+      "url": "https://gamedesignskills.com/game-design/rpg/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Making your game speedrunner-friendly",
+      "url": "https://kb.speeddemosarchive.com/Making_your_game_speedrunner-friendly",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Hitman",
-      "kind": "game",
-      "year": 2016,
-      "how": "Agent 47 passes as staff or guest and performs ordinary tasks."
-    },
-    {
       "work": "Assassin's Creed II",
       "kind": "game",
       "year": 2009,
@@ -35,16 +29,22 @@
   ],
   "sources": [
     {
-      "title": "Stealth game - Wikipedia",
+      "title": "Stealth game",
       "url": "https://en.wikipedia.org/wiki/Stealth_game",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "Stealth game",
-      "url": "https://www.Wikipedia.com/wiki/Stealth_game",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "Sponsored By",
+      "url": "https://gamedeveloper.com/design/why-assassin-s-creed-series-isn-t-social-stealth-and-what-to-do-about-that-",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "assassinscreedwiki.accesstheanimus.com",
+      "url": "https://assassinscreedwiki.accesstheanimus.com/wiki/Stealth",
+      "kind": "community",
+      "checked": "2027-01-02"
     }
   ],
   "credit": "Mechanics Atlas"

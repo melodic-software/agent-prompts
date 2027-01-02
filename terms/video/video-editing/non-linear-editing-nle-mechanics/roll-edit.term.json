@@ -1,0 +1,37 @@
+{
+  "term": "Roll edit",
+  "aka": ["rolling edit", "roll trim"],
+  "meaning": "Moving the exact moment where one shot changes to the next: the first gets longer and the second shorter by the same amount, so nothing else moves.",
+  "definition": "Trim that moves the cut between adjacent clips, lengthening one as the other shortens.",
+  "phrases": [
+    "move the switch between two shots without changing total length",
+    "make the first shot longer and the next one equally shorter",
+    "scene is timed to music but the change comes too early",
+    "the cut comes half a second after the beat but both shots sit right otherwise",
+    "key n in premiere, then i drag the border between two clips",
+    "i pull the line where they touch, one grows and the other shrinks",
+    "shift cut point, both neighbors adjust",
+    "moving the fence between two gardens, nobody else on the street notices, in editing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/make-roll-edits-ver1632d9ae/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/perform-rolling-edits.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/premiere-pro-keyboard-shortcuts-pc-mac/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

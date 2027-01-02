@@ -1,0 +1,39 @@
+{
+  "term": "Edge matching",
+  "aka": [],
+  "meaning": "Square or six-sided cards may only be laid next to each other if the sides that touch show the same thing, such as road to road.",
+  "definition": "Placement rule requiring the touching sides of adjacent pieces to share color, pattern or terrain.",
+  "phrases": [
+    "board game where roads and cities on the cards have to line up",
+    "I want a rule so neighboring map squares always fit together",
+    "puzzle with square cards where touching sides need the same color",
+    "my map squares look wrong when a river stops at a meadow",
+    "carcassonne, where a street must go on as a street",
+    "i turn the card until all four sides agree with the cards around it",
+    "tiles touching sides must agree",
+    "like laying patterned bathroom tiles so the flowers continue on the next one"
+  ],
+  "examples": [
+    {
+      "work": "Carcassonne",
+      "kind": "game",
+      "year": 2000,
+      "how": "Roads, cities and fields must continue across neighboring tiles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/cs/0106019",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "robspuzzlepage.com",
+      "url": "https://www.robspuzzlepage.com/pattern.htm",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

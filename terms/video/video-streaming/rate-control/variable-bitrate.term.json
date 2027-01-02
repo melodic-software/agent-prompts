@@ -19,12 +19,6 @@
       "kind": "standard",
       "year": 1996,
       "how": "Allows the video data rate to rise and fall with the scene."
-    },
-    {
-      "work": "HandBrake",
-      "kind": "software",
-      "year": null,
-      "how": "Its quality setting lets the data rate follow the content."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Variable bitrate - Wikipedia",
+      "title": "Variable bitrate",
       "url": "https://en.wikipedia.org/wiki/Variable_bitrate",
       "kind": "reference",
       "checked": "2027-01-01"

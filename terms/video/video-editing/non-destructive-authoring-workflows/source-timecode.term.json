@@ -1,0 +1,37 @@
+{
+  "term": "Source timecode",
+  "aka": [],
+  "meaning": "The running hours, minutes, seconds and frames number that the camera gave each original picture, which stays with it wherever that picture ends up in an edit.",
+  "definition": "Timecode of the original recording, usually written by camera or recorder, unlike record timecode.",
+  "phrases": [
+    "find the exact moment in the original camera file from an edited video",
+    "the clock numbers from the camera differ from the numbers in my edit",
+    "assistant needs camera clock numbers for every piece in our documentary",
+    "need the full take again from the card, which number tells me where it was",
+    "avid can print the original tape numbers over the picture while the cut plays",
+    "the camera display said 14:23 when i filmed it, where is that number now",
+    "original clock stamp from camera",
+    "the little numbers on the edge of a negative, is there something like that for digital clips"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/organize-media/apply-labeling/choose-timecode-display-format.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/navigate-using-timecode-ver1632d762/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "old tv stripes, odd even lines",
     "grandma's film looks like somebody ran a fork through the picture"
   ],
-  "examples": [
-    {
-      "work": "Doctor Who",
-      "kind": "series",
-      "year": 1963,
-      "how": "Its studio scenes were recorded on television video for decades."
-    },
-    {
-      "work": "PlayStation 2",
-      "kind": "device",
-      "year": null,
-      "how": "Many games send their picture to the television in two halves."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Interlaced video - Wikipedia",
+      "title": "Interlaced video",
       "url": "https://en.wikipedia.org/wiki/Interlaced_video",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,37 @@
+{
+  "term": "DRM key rotation",
+  "aka": ["Key rotation"],
+  "meaning": "During a protected live broadcast, the secret that unlocks the picture is swapped every so often, so a stolen one opens only a short part.",
+  "definition": "Periodic change of content encryption keys in a protected stream, limiting what each key decrypts.",
+  "phrases": [
+    "someone leaked the code that unlocks our live channel",
+    "change the unlocking secret every few minutes while the match is running",
+    "protected TV channel should lock out people whose subscription has ended",
+    "pirates pass around one code and then watch the entire match for free",
+    "satellite pay tv gets fresh codes every few seconds, how do web broadcasts do that",
+    "every ten minutes the player quietly asks for a new permission",
+    "new encryption secret periodically, live",
+    "our hotel recodes the door cards every day, same idea for a tv channel"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Shaka Packager: Widevine",
+      "url": "https://shaka-project.github.io/shaka-packager/html/tutorials/widevine.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using DRM with Key Rotation (HLS TS Only)",
+      "url": "https://docs.unified-streaming.com/documentation/drm/key-rotation.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "video dev",
+      "url": "https://websites.fraunhofer.de/video-dev/?p=1993",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

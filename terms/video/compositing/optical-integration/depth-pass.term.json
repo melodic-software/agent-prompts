@@ -13,20 +13,7 @@
     "grayscale distance image per pixel",
     "like shading on a sea chart, except it says how far each thing is from the camera"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Renders can include the distance of every pixel."
-    },
-    {
-      "work": "iPhone",
-      "kind": "device",
-      "year": null,
-      "how": "Portrait photos store depth, so blur can be changed afterward."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Depth map, Wikipedia",
+      "title": "Depth map",
       "url": "https://en.wikipedia.org/wiki/Depth_map",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "extra border pixels 3d output",
     "tailor leaves a seam allowance, how do i get that around my computer picture"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Its real-time renderer can render a margin around the frame."
-    },
-    {
-      "work": "Nuke",
-      "kind": "software",
-      "year": null,
-      "how": "The ScanlineRender node can render extra pixels beyond the frame."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ScanlineRender, Nuke Reference Guide",

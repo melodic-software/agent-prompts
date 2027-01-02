@@ -13,14 +13,7 @@
     "uneven pictures per second, phone clip",
     "the drummer speeds up and slows down, so the singer ends up out of time"
   ],
-  "examples": [
-    {
-      "work": "HandBrake",
-      "kind": "software",
-      "year": null,
-      "how": "Lets users keep an uneven picture rate or force a constant one."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Variable frame rate - Wikipedia",
+      "title": "Variable frame rate",
       "url": "https://en.wikipedia.org/wiki/Variable_frame_rate",
       "kind": "reference",
       "checked": "2027-01-01"

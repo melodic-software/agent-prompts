@@ -19,21 +19,15 @@
       "kind": "game",
       "year": 2021,
       "how": "Staff and security zones need a fitting disguise."
-    },
-    {
-      "work": "Watch Dogs",
-      "kind": "game",
-      "year": 2014,
-      "how": "Guards react when the player enters marked zones."
-    },
-    {
-      "work": "Grand Theft Auto V",
-      "kind": "game",
-      "year": 2013,
-      "how": "Entering the military base brings an armed response."
     }
   ],
   "sources": [
+    {
+      "title": "improving stealth in far cry 6",
+      "url": "https://news.ubisoft.com/en-us/article/1coXQaIzFcbrESiapwUQJK/improving-stealth-in-far-cry-6",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
     {
       "title": "Restricted area",
       "url": "https://en.wikipedia.org/wiki/Restricted_area",
@@ -41,10 +35,10 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "dev.to",
-      "url": "https://dev.to/whitecubestudios/programming-systemic-stealth-sandbox-ai-architecture-1ehm",
-      "kind": "community",
-      "checked": "2027-01-01"
+      "title": "Watch Dogs Legion: Restricted zones - what are they?",
+      "url": "https://www.gamepressure.com/watch-dogs-3/restricted-zones-what-are-they/z1db56",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

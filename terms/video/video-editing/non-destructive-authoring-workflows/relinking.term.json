@@ -13,20 +13,7 @@
     "reconnect project to moved clips",
     "like telling the post office my new address, but for the videos in my project"
   ],
-  "examples": [
-    {
-      "work": "Avid Media Composer",
-      "kind": "software",
-      "year": null,
-      "how": "Connects clips to matching media again after a move."
-    },
-    {
-      "work": "DaVinci Resolve",
-      "kind": "software",
-      "year": null,
-      "how": "Lets you point selected clips to a new folder."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DaVinci Resolve 17 Reference Manual",

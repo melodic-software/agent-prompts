@@ -1,0 +1,38 @@
+{
+  "term": "Ignition temperature",
+  "aka": ["ignition point"],
+  "meaning": "Something sits near a flame and gets hotter and hotter, yet only catches fire once it passes a certain heat.",
+  "definition": "Lowest temperature at which a material catches fire.",
+  "phrases": [
+    "how hot must wood get before it catches fire",
+    "make objects burn only after they have heated up enough",
+    "paper bursts into flames near a stove without being touched",
+    "how close can i hang laundry to the stove before it goes up",
+    "the number in the title of fahrenheit 451, what does it stand for",
+    "the log only smoked and smoked, then all at once there were flames",
+    "degrees needed to start burning",
+    "does wood get a fever before it burns, and how high"
+  ],
+  "examples": [
+    {
+      "work": "Fahrenheit 451",
+      "kind": "book",
+      "year": 1953,
+      "how": "The title refers to the temperature at which paper supposedly burns."
+    }
+  ],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/groundplane.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Autoignition temperature",
+      "url": "https://en.wikipedia.org/wiki/Autoignition_temperature",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

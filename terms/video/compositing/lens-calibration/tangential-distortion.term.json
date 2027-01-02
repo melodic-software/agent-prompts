@@ -13,14 +13,7 @@
     "off-center glass skews photo",
     "i'm an optician, somebody put this camera's glass into the frame slightly wonky"
   ],
-  "examples": [
-    {
-      "work": "OpenCV",
-      "kind": "software",
-      "year": null,
-      "how": "Camera calibration estimates it with two coefficients named p1 and p2."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Camera Calibration, OpenCV documentation",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Distortion (optics), Wikipedia",
+      "title": "Distortion (optics)",
       "url": "https://en.wikipedia.org/wiki/Distortion_(optics)",
       "kind": "reference",
       "checked": "2027-01-01"

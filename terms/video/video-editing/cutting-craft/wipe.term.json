@@ -1,0 +1,38 @@
+{
+  "term": "Wipe",
+  "aka": ["wipe transition"],
+  "meaning": "The next picture replaces the old one along a moving edge that travels across the screen, like a windshield blade clearing the view.",
+  "definition": "Transition in which a moving edge replaces one shot with the next across the frame.",
+  "phrases": [
+    "space adventure where a line slides across and reveals the next scene",
+    "change scenes with an edge moving across the picture",
+    "new picture replaces the old one from left to right, not fading",
+    "fading is too soft for my comic video, i want a hard line sweeping the old picture off",
+    "seven samurai, a vertical line passes over and we are somewhere else",
+    "a line goes over the picture and behind it is already the next place",
+    "line sweeps across, next scene",
+    "like a squeegee on a window, and behind the soap there's another scene"
+  ],
+  "examples": [
+    {
+      "work": "Star Wars",
+      "kind": "film",
+      "year": 1977,
+      "how": "Moving edges carry the story from one place to another."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wipe (transition)",
+      "url": "https://en.wikipedia.org/wiki/Wipe_(transition)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/scene-transitions-in-film-definition-types-how-they-work/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

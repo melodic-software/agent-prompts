@@ -1,0 +1,43 @@
+{
+  "term": "Bitrate",
+  "aka": [],
+  "meaning": "How much data each second of a video or song uses; too little looks blocky, too much makes it stall.",
+  "definition": "Amount of data used or transmitted per second of media.",
+  "phrases": [
+    "stream looks blocky when there is a lot of movement",
+    "how much data should my recording use per second",
+    "number in kbps to set before going live",
+    "my upload connection is slow, what quality number can it handle",
+    "the 320 kbps option when saving mp3 songs",
+    "picture turns into mushy squares during confetti or snow",
+    "data per second video quality",
+    "is it how fat the video pipe is each second"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 5104: Codec Control Messages in the RTP Audio-Visual Profile with Feedback (AVPF) | RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc5104",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bitrate Control | Cloudinary",
+      "url": "https://cloudinary.com/glossary/bitrate-control",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Export settings reference in Premiere | Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/render-and-export/export-files/overview-of-export-settings.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

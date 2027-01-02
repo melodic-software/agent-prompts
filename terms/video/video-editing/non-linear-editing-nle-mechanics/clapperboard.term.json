@@ -13,20 +13,7 @@
     "striped board, bang, scene number",
     "the zebra thing that goes clack before they say action"
   ],
-  "examples": [
-    {
-      "work": "Day for Night",
-      "kind": "film",
-      "year": 1973,
-      "how": "Story about a film shoot, with attempts marked before the camera."
-    },
-    {
-      "work": "Denecke Smart Slate",
-      "kind": "device",
-      "year": null,
-      "how": "An electronic version whose display shows a running clock code."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DaVinci Resolve 17 Reference Manual",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Clapperboard (Wikipedia)",
+      "title": "Clapperboard",
       "url": "https://en.wikipedia.org/wiki/Clapperboard",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "unlimited true light values exr",
     "astronomer, i need counts from the sky proportional to light, not prettified"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Renders and composites in this kind of values."
-    },
-    {
-      "work": "OpenEXR",
-      "kind": "software",
-      "year": null,
-      "how": "Image format commonly used to store such values."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "docs.krita.org",

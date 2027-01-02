@@ -1,0 +1,63 @@
+{
+  "term": "Cooperative board game",
+  "aka": ["Cooperative game", "co-op board game", "co-op game", "fully cooperative game"],
+  "meaning": "Nobody at the table is your rival: you all win together or lose together against the box itself, which makes things worse every turn.",
+  "definition": "Board game in which all players share one goal and win or lose together against the game.",
+  "phrases": [
+    "all four of us against the box, we win or lose as a team",
+    "my family hates competing, what can we play together",
+    "world map with spreading diseases that we fight as a team",
+    "my son cries every time his sister beats him, something without a loser between them",
+    "we all grab treasures before the ground sinks in forbidden island",
+    "we plan together, turn a card and everything gets worse for all of us",
+    "everyone same side, beat the game",
+    "table activity for my office where colleagues don't fight one another"
+  ],
+  "examples": [
+    {
+      "work": "The Crew: The Quest for Planet Nine",
+      "kind": "game",
+      "year": 2019,
+      "how": "Players win tricks for shared missions with little communication."
+    },
+    {
+      "work": "Spirit Island",
+      "kind": "game",
+      "year": 2017,
+      "how": "Island spirits together drive off invading settlers."
+    },
+    {
+      "work": "Forbidden Island",
+      "kind": "game",
+      "year": 2010,
+      "how": "The team collects treasures before the island sinks."
+    },
+    {
+      "work": "Pandemic",
+      "kind": "game",
+      "year": 2008,
+      "how": "The team searches for cures while diseases spread."
+    }
+  ],
+  "sources": [
+    {
+      "title": "wiredspace.wits.ac.za",
+      "url": "https://wiredspace.wits.ac.za/server/api/core/bitstreams/0a33937e-0cb0-4291-98ef-ff542034913b/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cooperative board game",
+      "url": "https://en.wikipedia.org/wiki/Cooperative_board_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "skeletoncodemachine.com",
+      "url": "https://www.skeletoncodemachine.com/p/is-kingmaking-cursed",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

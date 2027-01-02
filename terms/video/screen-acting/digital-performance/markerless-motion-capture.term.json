@@ -1,0 +1,44 @@
+{
+  "term": "Markerless motion capture",
+  "aka": ["Markerless mocap"],
+  "meaning": "Recording how a person moves from ordinary video alone, without a special suit, dots or sensors on the body, and putting it on a digital character.",
+  "definition": "Motion capture that estimates body pose from camera images without worn markers or sensors.",
+  "phrases": [
+    "turn a phone video of me dancing into a 3D character's movement",
+    "record body movement without wearing a suit with dots",
+    "game console camera that sees my body and copies my moves",
+    "i only have my phone and want my own moves on my game character",
+    "the move ai app, you film yourself and a 3d figure does it too",
+    "i dance in pyjamas in front of a webcam and the stick figure dances along",
+    "body tracking from plain video",
+    "can i film my football players in normal kit and get their skeletons moving"
+  ],
+  "examples": [
+    {
+      "work": "Kinect",
+      "kind": "device",
+      "year": null,
+      "how": "A camera unit follows players' bodies without anything worn."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dev.epicgames.com",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Motion capture",
+      "url": "https://en.wikipedia.org/wiki/Motion_capture",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "rebusfarm.net",
+      "url": "https://rebusfarm.net/blog/how-motion-capture-works-from-optical-markers-to-ai-powered-mocap",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

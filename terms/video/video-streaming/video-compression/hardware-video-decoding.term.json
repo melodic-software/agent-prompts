@@ -1,0 +1,44 @@
+{
+  "term": "Hardware video decoding",
+  "aka": ["Hardware decoding", "Hardware-accelerated decoding"],
+  "meaning": "A film plays smoothly for hours with the laptop cool and quiet, because a special part of the chip unpacks the video instead of the main processor.",
+  "definition": "Video decoding on dedicated fixed-function circuitry, typically in the GPU or system-on-chip.",
+  "phrases": [
+    "4K videos stutter and the laptop fan roars",
+    "play long films without draining my phone battery",
+    "browser uses the whole processor just to show one video",
+    "watching movies on the plane empties my laptop in two hours",
+    "chrome has a graphics acceleration switch and then youtube stopped stuttering",
+    "fan is silent, film runs, processor sits at three percent",
+    "graphics chip plays video, not cpu",
+    "a kitchen helper who only peels, so the cook stays free, but while a film plays"
+  ],
+  "examples": [
+    {
+      "work": "Chromecast",
+      "kind": "device",
+      "year": null,
+      "how": "Small low-power player that relies on a video circuit in its chip."
+    },
+    {
+      "work": "VLC media player",
+      "kind": "software",
+      "year": null,
+      "how": "Can pass video to the graphics chip for unpacking."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hardware acceleration introduction - FFmpeg wiki",
+      "url": "https://trac.ffmpeg.org/wiki/HWAccelIntro",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/gpu-and-gpu-driver-requirements.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

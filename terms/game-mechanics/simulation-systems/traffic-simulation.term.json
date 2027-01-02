@@ -1,0 +1,39 @@
+{
+  "term": "Traffic simulation",
+  "aka": [],
+  "meaning": "A computer imitates cars and drivers on a road map, each finding a route, stopping at lights and getting in each other's way.",
+  "definition": "Mathematical modeling of vehicles on a road network, for transport planning or game cities.",
+  "phrases": [
+    "game where every car really drives from home to work",
+    "test a new junction on the computer before building it",
+    "make believable cars that pick routes and queue at lights",
+    "i want to see what happens to my street if they close the bridge",
+    "little cars in mini motorways that find their own way to the right building",
+    "tiny cars on my screen brake, turn and wait for green on their own",
+    "virtual drivers on road map",
+    "i work at town hall and need pretend cars to try out a roundabout"
+  ],
+  "examples": [
+    {
+      "work": "Cities: Skylines",
+      "kind": "game",
+      "year": 2015,
+      "how": "Individual vehicles travel the roads that the player builds."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/urban-mobility",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Traffic simulation",
+      "url": "https://en.wikipedia.org/wiki/Traffic_simulation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -1,0 +1,51 @@
+{
+  "term": "Homing missile",
+  "aka": [],
+  "meaning": "A rocket that steers itself and keeps chasing its target around turns until it hits or is shaken off.",
+  "definition": "Missile that steers toward its target after launch, in games usually with a limited turn rate.",
+  "phrases": [
+    "rocket that follows my plane however hard I turn",
+    "projectile for my game that curves toward the enemy by itself",
+    "Ace Combat weapon that chases other jets after I fire it",
+    "nobody can hit my fast flying enemies, the rocket should do the steering",
+    "like a red shell in mario kart, but as a rocket",
+    "i fired past him, the thing made a turn and still got him",
+    "rocket chases target by itself",
+    "the rocket that runs after you like a dog after the postman"
+  ],
+  "examples": [
+    {
+      "work": "Ace Combat 7: Skies Unknown",
+      "kind": "game",
+      "year": 2019,
+      "how": "Jets fire missiles that follow locked aircraft."
+    },
+    {
+      "work": "Titanfall 2",
+      "kind": "game",
+      "year": 2016,
+      "how": "Some weapons lock on to Titans with guided rockets."
+    },
+    {
+      "work": "Descent",
+      "kind": "game",
+      "year": 1995,
+      "how": "One of the ship's missile types follows enemies through the tunnels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "warthunder.com",
+      "url": "https://warthunder.com/en/devblog/current/5947?page=3",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Homing missile",
+      "url": "https://en.wikipedia.org/wiki/Homing_missile",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

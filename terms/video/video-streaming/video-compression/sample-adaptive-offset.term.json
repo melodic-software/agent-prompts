@@ -13,26 +13,7 @@
     "hevc second cleanup after deblocking",
     "after sanding the tile borders, touch up each patch with a dab of lighter paint"
   ],
-  "examples": [
-    {
-      "work": "Versatile Video Coding (H.266)",
-      "kind": "standard",
-      "year": 2020,
-      "how": "Keeps this filter and adds a further one."
-    },
-    {
-      "work": "High Efficiency Video Coding (H.265)",
-      "kind": "standard",
-      "year": 2013,
-      "how": "Introduced this filter as a step after deblocking."
-    },
-    {
-      "work": "x265",
-      "kind": "software",
-      "year": null,
-      "how": "Lets users switch this filter on or off."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "x265 command line options",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "High Efficiency Video Coding (Wikipedia)",
+      "title": "High Efficiency Video Coding",
       "url": "https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding",
       "kind": "reference",
       "checked": "2027-01-01"

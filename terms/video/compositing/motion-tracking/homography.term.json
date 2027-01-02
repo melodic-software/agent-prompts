@@ -1,0 +1,38 @@
+{
+  "term": "Homography",
+  "aka": ["projective transformation", "planar homography"],
+  "meaning": "Any flat surface seen at a slant, such as a poster, can be matched to its straight-on view by one calculation that moves four corners and keeps lines straight.",
+  "definition": "Projective transformation between two views of a plane, preserving straight lines but not angles or parallelism.",
+  "phrases": [
+    "straighten a photo of a document taken at an angle",
+    "put a new picture onto a billboard filmed from the side",
+    "turn a slanted camera view of a field into a top view",
+    "i film a chessboard from the side and need it as a clean square from above",
+    "camscanner makes my crooked receipt into a straight page",
+    "i drag four corners and the tilted sign looks as if i stood right in front",
+    "four corner points flat surface warp",
+    "tennis coach wants the tv picture turned into a flat plan of the court"
+  ],
+  "examples": [
+    {
+      "work": "OpenCV",
+      "kind": "software",
+      "year": null,
+      "how": "findHomography calculates it from matching points."
+    }
+  ],
+  "sources": [
+    {
+      "title": "borisfx.com",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Homography (computer vision)",
+      "url": "https://en.wikipedia.org/wiki/Homography_(computer_vision)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

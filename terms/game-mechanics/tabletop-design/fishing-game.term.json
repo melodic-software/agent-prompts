@@ -13,31 +13,18 @@
     "match table cards, add up, collect",
     "my card can eat the cards on the table if they look the same"
   ],
-  "examples": [
-    {
-      "work": "Clubhouse Games: 51 Worldwide Classics",
-      "kind": "game",
-      "year": 2020,
-      "how": "Its hanafuda game matches flower cards from the table."
-    },
-    {
-      "work": "Summer Wars",
-      "kind": "film",
-      "year": 2009,
-      "how": "The climax is a game of koi-koi played with flower cards."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "en.wikipedia.org",
-      "url": "https://en.wikipedia.org/wiki/Card_game",
+      "title": "Fishing games",
+      "url": "https://www.pagat.com/fishing/",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "Fishing games",
-      "url": "https://www.pagat.com/fishing/",
-      "kind": "trade",
+      "title": "Card game",
+      "url": "https://en.wikipedia.org/wiki/Card_game",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ],

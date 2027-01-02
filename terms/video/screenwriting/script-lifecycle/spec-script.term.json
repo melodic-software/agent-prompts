@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Little Miss Sunshine",
-      "kind": "film",
-      "year": 2006,
-      "how": "Michael Arndt wrote it uncommissioned and then sold it"
-    },
-    {
-      "work": "Good Will Hunting",
-      "kind": "film",
-      "year": 1997,
-      "how": "Matt Damon and Ben Affleck sold their own screenplay"
-    },
-    {
       "work": "Lethal Weapon",
       "kind": "film",
       "year": 1987,
@@ -35,16 +23,34 @@
   ],
   "sources": [
     {
-      "title": "Spec script - Wikipedia",
+      "title": "how to write a killer spec script that sells",
+      "url": "https://www.nyfa.edu/student-resources/how-to-write-a-killer-spec-script-that-sells/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Spec script",
       "url": "https://en.wikipedia.org/wiki/Spec_script",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.com",
-      "url": "https://en.wikipedia.com/wiki/Screenwriting",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "writing spec script",
+      "url": "https://www.studiobinder.com/blog/writing-spec-script/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Celtx Blog",
+      "url": "https://blog.celtx.com/spec-scripts/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "how spec scripts can jump start your screenwriting career",
+      "url": "https://www.videomaker.com/how-to/planning/writing/how-spec-scripts-can-jump-start-your-screenwriting-career/?amp=1",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

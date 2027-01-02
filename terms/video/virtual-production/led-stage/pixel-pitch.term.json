@@ -1,0 +1,37 @@
+{
+  "term": "Pixel pitch",
+  "aka": ["dot pitch", "LED pitch"],
+  "meaning": "How many millimeters apart the tiny lights of a big screen sit, which decides how near you or a camera can come before seeing dots.",
+  "definition": "Center-to-center distance between adjacent pixels on a display, usually in millimeters.",
+  "phrases": [
+    "video wall shows single dots when I stand too close",
+    "how close can the camera get before the screen looks grainy",
+    "which LED wall is fine enough for filming or a shop window",
+    "renting a screen for our trade fair, visitors stand two meters away, how fine must it be",
+    "what p2.5 or p10 means in led wall offers",
+    "from far it's a picture, up close only little lamps with black gaps",
+    "gap between leds in millimeters",
+    "how tight the stitches are on a giant glowing carpet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LED Display for Virtual Production",
+      "url": "https://www.lg.com/global/business/commercial-display/led-signage/indoor-led/lbae026/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The Wall for Virtual Production",
+      "url": "https://www.samsung.com/ca/business/led-signage/the-wall/the-wall-for-virtual-production-lh016ivcmvs-xu",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Dot pitch",
+      "url": "https://en.wikipedia.org/wiki/Dot_pitch",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

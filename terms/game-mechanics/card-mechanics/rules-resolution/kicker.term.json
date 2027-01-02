@@ -19,26 +19,38 @@
       "kind": "game",
       "year": 2009,
       "how": "This Magic set brought back spells with an optional extra cost."
-    },
-    {
-      "work": "Invasion",
-      "kind": "game",
-      "year": 2000,
-      "how": "This Magic set introduced spells with an optional extra cost."
     }
   ],
   "sources": [
     {
-      "title": "Magic: The Gathering Comprehensive Rules, hyperlinked",
-      "url": "https://yawgatog.com/resources/magic-rules/",
+      "title": "Invasion (Magic: The Gathering)",
+      "url": "https://en.wikipedia.org/wiki/Invasion_(Magic:_The_Gathering)",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Last updated on August 12, 2026",
+      "url": "https://draftsim.com/mtg-kicker/",
       "kind": "trade",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
     },
     {
       "title": "Kicker (MTG Wiki)",
       "url": "https://mtg.wiki/page/Kicker",
       "kind": "community",
       "checked": "2027-01-01"
+    },
+    {
+      "title": "Pattern Recognition #167 - Kicker",
+      "url": "https://tappedout.net/mtg-articles/2020/sep/10/pattern-recognition-167-kicker",
+      "kind": "community",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "fextralife.com",
+      "url": "https://magiclegends.wiki.fextralife.com/Kicker",
+      "kind": "community",
+      "checked": "2027-01-02"
     }
   ]
 }

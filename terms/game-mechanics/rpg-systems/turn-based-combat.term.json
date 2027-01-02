@@ -1,0 +1,57 @@
+{
+  "term": "Turn-based combat",
+  "aka": ["turn-based battle"],
+  "meaning": "Fights where nobody moves at the same time: one side picks what to do, it happens, then the other side gets to act.",
+  "definition": "Combat in which characters or sides act one after another, and the game awaits each decision.",
+  "phrases": [
+    "fights where I have time to think before every move",
+    "RPG without quick reflexes, one acts and then the other",
+    "the battles in old Pokémon games where you choose an attack",
+    "i'm too slow for action games, which fights wait for me",
+    "chess but with wizards, the way fighting works in baldur's gate 3",
+    "the enemies just stand there breathing until i choose something from the menu",
+    "fights with alternating moves, no hurry",
+    "grandma plays cards, i go, you go, is there a monster game like that"
+  ],
+  "examples": [
+    {
+      "work": "Clair Obscur: Expedition 33",
+      "kind": "game",
+      "year": 2025,
+      "how": "Characters act one after another, with timed dodges and parries."
+    },
+    {
+      "work": "Honkai: Star Rail",
+      "kind": "game",
+      "year": 2023,
+      "how": "Team members and enemies act one after another."
+    },
+    {
+      "work": "Pokémon Red and Blue",
+      "kind": "game",
+      "year": 1996,
+      "how": "Both sides choose a move, then the moves play out."
+    }
+  ],
+  "sources": [
+    {
+      "title": "zenstudios.com",
+      "url": "https://zenstudios.com/news/3-hidden-game-design-choices-that-impact-turn-based-rpgs/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aaltodoc.aalto.fi",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/9eb57411-982e-4e64-ad57-377a5eb78f19/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mariowiki.com",
+      "url": "https://www.mariowiki.com/Mario_%2B_Rabbids_Kingdom_Battle",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

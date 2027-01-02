@@ -1,0 +1,37 @@
+{
+  "term": "Brake bias",
+  "aka": ["brake balance"],
+  "meaning": "A setting for how much of the stopping force goes to the front wheels and how much to the back ones.",
+  "definition": "Front-to-rear distribution of braking force, usually given as the front percentage.",
+  "phrases": [
+    "front wheels freeze first when I slow down, what do I adjust",
+    "shift stopping power toward the back so the car turns in better",
+    "dial F1 drivers change on the steering wheel before corners",
+    "the tail comes around whenever i slow down hard, so more to the front then",
+    "assetto corsa, i press a key and it says 58 percent front",
+    "there's a number like 56 on the wheel, i turn the knob and it stops differently",
+    "stopping power front versus rear split",
+    "cyclist asks how hard to squeeze the front lever compared with the back one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Brake balance",
+      "url": "https://en.wikipedia.org/wiki/Brake_balance",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "paradigmshiftracing.com",
+      "url": "https://www.paradigmshiftracing.com/racing-basics/the-truth-about-trail-braking-2-the-physics-of-trail-braking",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "drivingfast.net",
+      "url": "https://www.drivingfast.net/electronic-brake-force-distribution-ebd-explained/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

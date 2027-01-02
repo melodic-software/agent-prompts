@@ -13,20 +13,7 @@
     "recognizable corner or speck in frame",
     "freckles the computer remembers, so it knows how the picture has moved"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Its motion tracking detects such details and follows them through a clip."
-    },
-    {
-      "work": "SynthEyes",
-      "kind": "software",
-      "year": null,
-      "how": "Finds and follows many image details to solve camera movement."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenCV: Optical Flow",

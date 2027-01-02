@@ -13,20 +13,7 @@
     "dice roll plus strength versus difficulty",
     "arm wrestling with dice: am i strong enough for this gate"
   ],
-  "examples": [
-    {
-      "work": "Baldur's Gate 3",
-      "kind": "game",
-      "year": 2020,
-      "how": "Shows a rolling die when you attempt difficult actions or persuasion."
-    },
-    {
-      "work": "Dungeons & Dragons",
-      "kind": "game",
-      "year": 1974,
-      "how": "Players roll a twenty-sided die and add an ability modifier."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Using Ability Scores - D&D Basic Rules",
@@ -35,10 +22,16 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "System Reference Document 5.1",
-      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
-      "kind": "official",
-      "checked": "2027-01-01"
+      "title": "slyflourish.com",
+      "url": "https://slyflourish.com/subsystems.html?rss=1",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Unlock to Continue Reading",
+      "url": "https://roll20.net/compendium/dnd5e/Rules%3AResolving%20Outcomes?expansion=33359",
+      "kind": "community",
+      "checked": "2027-01-02"
     }
   ]
 }

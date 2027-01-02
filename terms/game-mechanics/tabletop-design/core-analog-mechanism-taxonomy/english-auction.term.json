@@ -1,0 +1,39 @@
+{
+  "term": "English auction",
+  "aka": ["open-cry ascending auction", "open ascending auction", "ascending-bid auction"],
+  "meaning": "Everyone keeps calling out a higher price for the item until nobody will top the last one, and that person gets it and pays that amount.",
+  "definition": "Open ascending-bid auction in which the last, highest bidder wins and pays that bid.",
+  "phrases": [
+    "people shout higher and higher prices until only one is left",
+    "fair way to sell a tile to whoever wants it most",
+    "the hammer comes down and the last person to raise wins the painting",
+    "clearing out grandpa's house, want buyers to outbid each other openly",
+    "men nodding and shouting numbers outside a locker on storage wars",
+    "he says fifty, i say sixty, he shakes his head and it's mine",
+    "going once, going twice, sold",
+    "farmers lift a finger, price goes up, last finger gets the cow"
+  ],
+  "examples": [
+    {
+      "work": "Power Grid",
+      "kind": "game",
+      "year": 2004,
+      "how": "Players outbid each other for power plants until all but one pass."
+    }
+  ],
+  "sources": [
+    {
+      "title": "gametheory.net",
+      "url": "https://www.gametheory.net/dictionary/Auctions/EnglishAuction.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "English auction",
+      "url": "https://en.wikipedia.org/wiki/English_auction",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

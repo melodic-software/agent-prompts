@@ -1,0 +1,43 @@
+{
+  "term": "Bitrate ladder",
+  "aka": ["ABR ladder", "Encoding ladder", "Adaptive bitrate ladder"],
+  "meaning": "The planned list of picture sizes and data rates, from rough to crisp, in which one online video is prepared so every connection finds a fitting version.",
+  "definition": "Set of video renditions, by resolution and bitrate, encoded for adaptive bitrate streaming.",
+  "phrases": [
+    "which resolutions and data rates should I offer for my online video",
+    "prepare one film for slow phones and big televisions",
+    "where does the 360p to 1080p quality menu come from",
+    "how many versions of each lecture do i have to make, and how big",
+    "apple's hls guide has a table of sizes from 234p up to 4k",
+    "a list that says 240p little data, 480p more, 1080p a lot",
+    "table of resolutions and kbps versions",
+    "we stock shoes in every size, which sizes does an online video need"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AT&T Developer",
+      "url": "https://developer.att.com/video-optimizer/docs/best-practices/adaptive-bitrate-video-streaming",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Encode with an auto-generated bitrate ladder",
+      "url": "https://learn.microsoft.com/da-dk/azure/media-services/latest/encode-autogen-bitrate-ladder",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/abs/2102.04550v1",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "mux.com",
+      "url": "https://www.mux.com/video-glossary/encoding-ladder",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

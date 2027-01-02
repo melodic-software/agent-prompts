@@ -1,0 +1,31 @@
+{
+  "term": "Slide edit",
+  "aka": ["slide", "slide trim"],
+  "meaning": "Moving one clip earlier or later between its two neighbors, which shrink or grow to make room. The clip itself and the total length stay the same.",
+  "definition": "Trim that moves a whole clip between its neighbors, which lengthen and shorten to fit.",
+  "phrases": [
+    "move one clip a bit earlier without leaving a gap",
+    "shift the middle shot and let the ones around it adjust",
+    "insert of the hands comes too late but is the right length",
+    "the clock shot is perfect but should come half a second sooner, everything else stays put",
+    "key u in premiere, the clip pushes into the ones beside it",
+    "i push the middle one left, the left one gets shorter and the right one longer",
+    "move clip, neighbors absorb change",
+    "somebody scoots over on a full bench, one side squeezed, other side roomier, but with clips"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/ver90ba496f/10.6/mac/11.5.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "derek-lieu.com",
+      "url": "https://www.derek-lieu.com/blog/2014/07/08/26-simple-tricks-for-faster-editing-premiere-pro-cc",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

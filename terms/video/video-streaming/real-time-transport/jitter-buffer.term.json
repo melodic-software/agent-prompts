@@ -1,0 +1,31 @@
+{
+  "term": "Jitter buffer",
+  "aka": ["De-jitter buffer", "Playout buffer"],
+  "meaning": "On a call, sound arrives in uneven bursts. The receiver holds it back a fraction of a second and releases it evenly, so voices don't chop or jump.",
+  "definition": "Receiver buffer that reorders packets and evens out arrival jitter before playout.",
+  "phrases": [
+    "voices on my internet call come out choppy and uneven",
+    "smooth out sound that arrives in bursts over bad wifi",
+    "why is there a slight delay before I hear my friend online",
+    "our office phones chop words although the connection is fast enough",
+    "discord holds my friends' voices back a moment when the packets come in clumps",
+    "my friend's voice speeds up and slows down for a second on calls",
+    "waiting room for late voice packets",
+    "water comes in spurts, but the tank makes the tap run evenly"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Jitter buffer",
+      "url": "https://en.wikipedia.org/wiki/Jitter_buffer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bloggeek.me",
+      "url": "https://bloggeek.me/webrtcglossary/nack/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

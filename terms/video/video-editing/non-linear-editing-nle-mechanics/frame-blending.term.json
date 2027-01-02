@@ -1,0 +1,43 @@
+{
+  "term": "Frame blending",
+  "aka": [],
+  "meaning": "Slowed-down video shows soft double images, because neighboring pictures are mixed together to fill the missing moments.",
+  "definition": "Retiming interpolation that mixes neighboring frames to synthesize in-between frames.",
+  "phrases": [
+    "my slowed-down video shows ghostly double edges on moving things",
+    "make slow motion less jerky by mixing neighboring pictures",
+    "runner has two faint outlines after I slowed the recording",
+    "no time for fancy calculation, just soften the stutter in my slowed clip",
+    "premiere has three choices for slow motion, the middle one gives see-through doubles",
+    "my dog has two tails when i slow him down",
+    "see-through doubles in slow motion",
+    "like two slides in the projector at once while the man runs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Time-stretching and time-remapping",
+      "url": "https://helpx.adobe.com/after-effects/using/time-stretching-time-remapping.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "borisfx.com",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/change-clip-speed-ver40b00150/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/guide-how-to-edit-awesome-slow-motion-video-with-video-examples/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

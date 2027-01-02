@@ -1,0 +1,37 @@
+{
+  "term": "WHEP",
+  "aka": ["WebRTC-HTTP Egress Protocol"],
+  "meaning": "A standard way for a player to fetch a live stream from a server with one simple web request and watch it with less than a second of delay.",
+  "definition": "HTTP-based signaling protocol by which a player receives a WebRTC stream from a server.",
+  "phrases": [
+    "watch a live stream in the browser with almost no delay",
+    "let any player fetch our real-time stream without custom code",
+    "live auction where viewers must see bids at once",
+    "viewers must see our webcam right away, and any player should be able to pull it",
+    "cloudflare stream gives a second webrtc link for watching, not for sending",
+    "i paste one link in the player and see the camera with no lag at all",
+    "watch webrtc stream, one http request",
+    "the drinking end of the straw for live video, not the end in the glass"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "WebRTC-HTTP Egress Protocol (WHEP) - IETF draft",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-wish-whep/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developers.cloudflare.com",
+      "url": "https://developers.cloudflare.com/stream/examples/browser-based-webrtc/index.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "optiview.dolby.com",
+      "url": "https://optiview.dolby.com/docs/millicast/software-encoders/gstreamer/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

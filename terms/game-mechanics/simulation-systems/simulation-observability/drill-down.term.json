@@ -13,20 +13,7 @@
     "click sum, see its parts",
     "like russian dolls, i open one number and there are smaller numbers in it"
   ],
-  "examples": [
-    {
-      "work": "Microsoft Power BI",
-      "kind": "software",
-      "year": null,
-      "how": "Charts with a hierarchy can open a value into its parts."
-    },
-    {
-      "work": "Tableau",
-      "kind": "software",
-      "year": null,
-      "how": "A hierarchy lets readers open a year into quarters and months."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Best practices for profiling game performance, Unity",

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Parasite",
-      "kind": "film",
-      "year": 2019,
-      "how": "The director drew the film in advance; the drawings became a book."
-    },
-    {
       "work": "Mad Max: Fury Road",
       "kind": "film",
       "year": 2015,
@@ -35,14 +29,14 @@
   ],
   "sources": [
     {
-      "title": "Storyboard - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Storyboard",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "What is a storyboard?",
+      "url": "https://www.adobe.com/in/products/firefly/discover/what-is-a-storyboard.html",
+      "kind": "official",
+      "checked": "2027-01-02"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/2D_Animation",
+      "title": "Storyboard",
+      "url": "https://en.wikipedia.org/wiki/Storyboard",
       "kind": "reference",
       "checked": "2027-01-01"
     }

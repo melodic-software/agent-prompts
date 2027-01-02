@@ -19,21 +19,21 @@
       "kind": "book",
       "year": 2005,
       "how": "Blake Snyder's screenwriting guide opens with this way to test an idea."
-    },
-    {
-      "work": "IMDb",
-      "kind": "website",
-      "year": null,
-      "how": "Film pages show a very short plot summary."
-    },
-    {
-      "work": "The Black List",
-      "kind": "website",
-      "year": null,
-      "how": "Scripts are listed for readers with a short summary."
     }
   ],
   "sources": [
+    {
+      "title": "Logline: Everything You Need to Know",
+      "url": "https://www.nfi.edu/logline/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "4 The Essence of Your Movie – The Logline",
+      "url": "https://ncstate.pressbooks.pub/screenwriting/?p=31",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
     {
       "title": "Logline",
       "url": "https://en.wikipedia.org/wiki/Logline",
@@ -41,10 +41,22 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.com",
-      "url": "https://en.wikipedia.com/wiki/Screenwriting",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "what is a logline",
+      "url": "https://www.studiobinder.com/blog/what-is-a-logline",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What you need to know about loglines",
+      "url": "https://www.videomaker.com/?p=73004057",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What is a Logline?",
+      "url": "https://writersdigest.com/formatting/what-is-a-logline",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

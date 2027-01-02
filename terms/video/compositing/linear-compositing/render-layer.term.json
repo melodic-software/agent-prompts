@@ -13,20 +13,7 @@
     "hero and background separate 3d outputs",
     "cartoon figures on clear foil and the scenery on paper, how is that done in 3d"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "The compositor's Render Layers node brings in each rendered view layer."
-    },
-    {
-      "work": "Maya",
-      "kind": "software",
-      "year": null,
-      "how": "Artists sort scene objects into layers that render separately."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Vector Blur Node, Blender Manual",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Render layers, Wikipedia",
+      "title": "Render layers",
       "url": "https://en.wikipedia.org/wiki/Render_layers",
       "kind": "reference",
       "checked": "2027-01-01"

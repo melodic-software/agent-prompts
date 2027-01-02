@@ -13,20 +13,7 @@
     "pawn reaches last row becomes queen",
     "the small guy walks all the way and then he turns into a lady"
   ],
-  "examples": [
-    {
-      "work": "Clubhouse Games: 51 Worldwide Classics",
-      "kind": "game",
-      "year": 2020,
-      "how": "The collection includes chess with its usual rules"
-    },
-    {
-      "work": "Chess.com",
-      "kind": "website",
-      "year": null,
-      "how": "Players choose the new piece when a pawn reaches the end"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FIDE Laws of Chess",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Promotion (chess)",
+      "title": "Pawn promotion",
       "url": "https://en.wikipedia.org/wiki/Pawn_promotion",
       "kind": "reference",
       "checked": "2027-01-01"

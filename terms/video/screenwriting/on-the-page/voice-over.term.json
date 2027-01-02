@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The Shawshank Redemption",
-      "kind": "film",
-      "year": 1994,
-      "how": "Red tells the story of his friend in prison"
-    },
-    {
-      "work": "Goodfellas",
-      "kind": "film",
-      "year": 1990,
-      "how": "Henry Hill comments on his life among gangsters"
-    },
-    {
       "work": "Sunset Boulevard",
       "kind": "film",
       "year": 1950,
@@ -47,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Voice-over - Wikipedia",
+      "title": "Voice-over",
       "url": "https://en.wikipedia.org/wiki/Voice-over",
       "kind": "reference",
       "checked": "2027-01-01"

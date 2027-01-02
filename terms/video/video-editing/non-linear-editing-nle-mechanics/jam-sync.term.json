@@ -1,0 +1,37 @@
+{
+  "term": "Jam sync",
+  "aka": ["timecode jam"],
+  "meaning": "Briefly connecting cameras and sound recorders so their running clocks show the same numbers, then letting each continue alone.",
+  "definition": "Momentary timecode transfer that sets one device's clock to another's, after which it free-runs without a cable.",
+  "phrases": [
+    "how do I make all cameras and the recorder show the same clock",
+    "my cameras slowly drift apart in time during a long concert",
+    "crew plugged a small box into every camera before filming started",
+    "matching footage from four cameras by hand takes me days, set their counters equal beforehand",
+    "tentacle boxes, you plug one into the next and the running numbers agree",
+    "assistant holds a cable between recorder and camera for a second, then unplugs it",
+    "match timecode once, then unplug",
+    "like soldiers setting their watches to the same second before they split up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/multicam-editing-workflow-ver10e087fd/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/set-up-multi-camera-sequences-for-editing/mark-clips-for-synchronization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

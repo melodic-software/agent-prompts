@@ -13,14 +13,7 @@
     "film lab color steps points",
     "semitones on a piano, but for making a film redder or bluer"
   ],
-  "examples": [
-    {
-      "work": "DaVinci Resolve",
-      "kind": "software",
-      "year": null,
-      "how": "Printer light controls shift red, green and blue in fixed steps."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DaVinci Resolve 17 Reference Manual",
@@ -31,12 +24,6 @@
     {
       "title": "Color grading",
       "url": "https://en.wikipedia.org/wiki/Color_grading",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/Color-timed",
       "kind": "reference",
       "checked": "2027-01-01"
     }

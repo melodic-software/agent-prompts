@@ -13,20 +13,7 @@
     "blur like real camera lens",
     "when i take my glasses off street lamps become big balls, do that to my clip"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "A compositor node blurs by distance from the focus."
-    },
-    {
-      "work": "Nuke",
-      "kind": "software",
-      "year": null,
-      "how": "Dedicated nodes blur images the way a lens does."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Defocus Node, Blender Manual",

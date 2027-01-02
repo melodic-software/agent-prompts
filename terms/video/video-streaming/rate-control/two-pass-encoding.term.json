@@ -1,0 +1,43 @@
+{
+  "term": "Two-pass encoding",
+  "aka": ["2-pass encoding"],
+  "meaning": "The program goes through the whole film once just to find the hard parts, then again to compress it, so the file hits a chosen size with even quality.",
+  "definition": "Encoding that analyzes content in a first pass to allocate bits in the second.",
+  "phrases": [
+    "converter runs through my whole film twice before the file is ready",
+    "fit a film into an exact file size with the best quality",
+    "option in HandBrake that doubles the work for better results",
+    "my film must fit on a 4.7 gb disc without looking bad at the end",
+    "in the old divx days a film was run through twice to fit one cd",
+    "progress bar goes to a hundred percent, then starts all over again",
+    "analyze first, then compress, exact size",
+    "walk the route once to learn the hills, then run it with your strength well shared"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "two pass encoding",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/wmformat/two-pass-encoding",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Two Pass Encoding for Live Video Streaming BEIT25",
+      "url": "https://athena.itec.aau.at/wp-content/uploads/sites/12/2025/01/Two_Pass_Encoding_for_Live_Video_Streaming_BEIT25.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Quality assessment of the MPEG-4 scalable video CODEC",
+      "url": "https://arxiv.org/pdf/0906.0667",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Two-pass encoding",
+      "url": "https://en.wikipedia.org/wiki/Two-pass_encoding",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

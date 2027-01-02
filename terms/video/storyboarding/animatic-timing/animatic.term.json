@@ -13,26 +13,37 @@
     "timed sketch slideshow with sound",
     "i compose film music and all they sent me was a clip of pencil pictures"
   ],
-  "examples": [
-    {
-      "work": "Toon Boom Storyboard Pro",
-      "kind": "software",
-      "year": null,
-      "how": "Artists time their drawn panels and add sound on a timeline."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Storyboard - Wikipedia",
+      "title": "What are animatics and how can I make them?",
+      "url": "https://www.adobe.com/uk/creativecloud/animation/discover/animatics.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Storyboard.html",
+      "url": "https://static.hlt.bme.hu/semantics/external/pages/KISS-alapelv/en.wikipedia.org/wiki/Storyboard.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Storyboard",
       "url": "https://en.wikipedia.org/wiki/Storyboard",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/2D_Animation",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "blog.celtx.com",
+      "url": "https://blog.celtx.com/?p=13141",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "what is an animatic",
+      "url": "https://www.studiobinder.com/blog/what-is-an-animatic/",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

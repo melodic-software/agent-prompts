@@ -1,0 +1,45 @@
+{
+  "term": "Player voting",
+  "aka": ["Peer voting", "voting"],
+  "meaning": "Everybody chooses a favorite among the entries of the others, and the one with the most hands or taps wins the round.",
+  "definition": "Mechanism in which players decide an outcome by majority, such as best answer or elimination.",
+  "phrases": [
+    "let the whole group decide which drawing is the best",
+    "phone party game where everyone picks the funniest answer",
+    "we all point at someone and the most pointed-at loses",
+    "nobody should decide alone whose story was best, we all should",
+    "quiplash: two answers on the tv and all of us tap the one we like",
+    "we all raise our hand for the painting we like most",
+    "everyone picks favorite most hands wins",
+    "we elected our class president, now we do it for the silliest sentence"
+  ],
+  "examples": [
+    {
+      "work": "Dress to Impress",
+      "kind": "game",
+      "year": 2023,
+      "how": "Players rate each other's outfits for a given theme."
+    },
+    {
+      "work": "The Werewolves of Millers Hollow",
+      "kind": "game",
+      "year": 2001,
+      "how": "The village decides by majority whom to cast out each day."
+    }
+  ],
+  "sources": [
+    {
+      "title": "File d1db0aac c17a 4112 a19b 7c93a420cad6",
+      "url": "https://repository.tudelft.nl/file/File_d1db0aac-c17a-4112-a19b-7c93a420cad6",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Jackbox Party Pack",
+      "url": "https://en.wikipedia.org/wiki/The_Jackbox_Party_Pack",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

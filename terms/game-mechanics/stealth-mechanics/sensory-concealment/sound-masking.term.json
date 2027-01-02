@@ -1,0 +1,38 @@
+{
+  "term": "Sound masking",
+  "aka": ["noise masking"],
+  "meaning": "A loud background, such as thunder or a running machine, covers the sounds you make, so nobody nearby hears them.",
+  "definition": "Perceptual effect in which a louder sound makes another sound hard or impossible to hear.",
+  "phrases": [
+    "fire my rifle when thunder rolls so nobody hears it",
+    "let players use a noisy generator to cover their steps",
+    "prisoner breaks a pipe in time with thunder",
+    "the floor creaks terribly, i need something louder going on at the same time",
+    "a quiet place, father and son can finally talk next to the waterfall",
+    "i only take a step when the train goes by, then they notice nothing",
+    "loud machine covers footsteps",
+    "soft hiss from the office ceiling so i don't understand my neighbor's phone calls"
+  ],
+  "examples": [
+    {
+      "work": "Tom Clancy's Splinter Cell: Chaos Theory",
+      "kind": "game",
+      "year": 2005,
+      "how": "A meter compares your noise with the surrounding sound level."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Auditory masking",
+      "url": "https://en.wikipedia.org/wiki/Auditory_masking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "acoustic-glossary.co.uk",
+      "url": "https://www.acoustic-glossary.co.uk/definitions-a.htm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "15 puzzle",
+  "aka": ["Fifteen puzzle"],
+  "meaning": "A small square frame holds numbered tiles and one empty spot; you shift tiles into the gap until the numbers run in order.",
+  "definition": "Sliding puzzle with fifteen numbered tiles and one gap in a four-by-four frame.",
+  "phrases": [
+    "little square toy with numbers you slide around one gap",
+    "how do I get the last two numbered tiles in the right order",
+    "old party favor with sliding numbers and one missing tile",
+    "found a plastic square with sliding digits in grandma's drawer and can't get it sorted",
+    "sam loyd's thousand dollar prize for swapping just the last two numbers",
+    "i push a square into the empty spot and then another spot is empty",
+    "four by four sliding numbers toy",
+    "that square thingy where you shove numbers around because one tooth is missing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/cs/0106019",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "15 puzzle",
+      "url": "https://en.wikipedia.org/wiki/15_puzzle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "robspuzzlepage.com",
+      "url": "https://www.robspuzzlepage.com/sliding.htm",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

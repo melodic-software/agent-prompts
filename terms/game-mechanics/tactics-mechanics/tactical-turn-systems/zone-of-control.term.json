@@ -13,26 +13,7 @@
     "can't walk past adjacent enemy",
     "nosy neighbor type of soldier, nobody gets past his fence without being held up"
   ],
-  "examples": [
-    {
-      "work": "Civilization VI",
-      "kind": "game",
-      "year": 2016,
-      "how": "Many units stop enemies that move next to them."
-    },
-    {
-      "work": "Battle for Wesnoth",
-      "kind": "game",
-      "year": 2003,
-      "how": "Most units halt enemies who step beside them."
-    },
-    {
-      "work": "Panzer General",
-      "kind": "game",
-      "year": 1994,
-      "how": "Units hinder enemies that move past them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Battle for Wesnoth Manual",

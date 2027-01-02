@@ -13,20 +13,7 @@
     "happy shoppers come back percentage",
     "granny says the hotel was lovely and she will book again, can you count that"
   ],
-  "examples": [
-    {
-      "work": "Two Point Hospital",
-      "kind": "game",
-      "year": 2018,
-      "how": "Patients' happiness depends on waiting, comfort and care."
-    },
-    {
-      "work": "RollerCoaster Tycoon",
-      "kind": "game",
-      "year": 1999,
-      "how": "Every guest has a happiness that rides, prices and litter change."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Word list - Google developer documentation style guide",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Customer satisfaction (Wikipedia)",
+      "title": "Customer satisfaction",
       "url": "https://en.wikipedia.org/wiki/Customer_satisfaction",
       "kind": "reference",
       "checked": "2027-01-01"

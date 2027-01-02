@@ -1,0 +1,38 @@
+{
+  "term": "Blob shadow",
+  "aka": ["shadow blob"],
+  "meaning": "A simple dark, soft circle on the ground directly under a character, whatever the light; in a jump, it shows where you will land.",
+  "definition": "Fake shadow drawn as a soft dark decal or quad on the ground beneath an object.",
+  "phrases": [
+    "round dark spot under the hero shows where I will land",
+    "cheap way to stop characters from looking like they float",
+    "old 3D platformers have a dark circle under every character",
+    "players misjudge where their jump will end, show it on the floor",
+    "round dark patch below mario in super mario 64",
+    "the sun is on the left, but the gray spot stays straight below my guy",
+    "fake circular ground shadow under character",
+    "my drawing teacher says put a smudge under the feet so he doesn't float"
+  ],
+  "examples": [
+    {
+      "work": "Super Mario 64",
+      "kind": "game",
+      "year": 1996,
+      "how": "A dark spot under Mario helps judge where he lands"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Godot documentation: Using decals",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/using_decals.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simonschreibt.de",
+      "url": "https://simonschreibt.de/gat/infinity-nikki-shadow/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

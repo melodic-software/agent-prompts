@@ -25,15 +25,15 @@
       "kind": "game",
       "year": 1994,
       "how": "Weapons and suit upgrades open previously blocked routes."
-    },
-    {
-      "work": "The Legend of Zelda",
-      "kind": "game",
-      "year": 1986,
-      "how": "Items such as the raft and the ladder open new places."
     }
   ],
   "sources": [
+    {
+      "title": "Gating Mechanism",
+      "url": "https://dgmiwiki.wpi.edu/mechanic/gating_mechanism",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
     {
       "title": "code.tutsplus.com",
       "url": "https://code.tutsplus.com/lets-spec-into-talent-trees-a-primer-for-game-designers--gamedev-6691a",
@@ -41,10 +41,10 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "dev.to",
-      "url": "https://dev.to/hiroshi_takamura_c851fe71/how-to-design-a-game-economy-sources-sinks-loops-and-balance-j05",
-      "kind": "community",
-      "checked": "2027-01-01"
+      "title": "Sponsored By",
+      "url": "https://gamedeveloper.com/design/teslagrad-and-progress-gating",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

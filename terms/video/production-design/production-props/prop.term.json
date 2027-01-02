@@ -1,0 +1,56 @@
+{
+  "term": "Prop",
+  "aka": ["property"],
+  "meaning": "Any object that an actor picks up or uses in a scene, such as a letter, a cup or a gun.",
+  "definition": "Movable object that a performer handles or the action requires, on stage or screen.",
+  "phrases": [
+    "what do you call the things actors hold in a scene",
+    "I need a list of every object my actors will pick up",
+    "the volleyball friend in Cast Away, what is such an object called",
+    "school play needs a phone, a basket and a fake knife, what's that stuff called",
+    "the golden idol indiana jones swaps for a bag of sand, what are such things called",
+    "he picks up the letter, reads it and tears it up, the letter is a what",
+    "things actors use in scenes",
+    "same short word as the spinner on a plane, but for stuff actors hold"
+  ],
+  "examples": [
+    {
+      "work": "Inception",
+      "kind": "film",
+      "year": 2010,
+      "how": "A small spinning top tells its owner whether he is dreaming."
+    },
+    {
+      "work": "Cast Away",
+      "kind": "film",
+      "year": 2000,
+      "how": "A volleyball with a painted face becomes the hero's companion."
+    },
+    {
+      "work": "Raiders of the Lost Ark",
+      "kind": "film",
+      "year": 1981,
+      "how": "The hero swaps a golden idol for a bag of sand."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prop",
+      "url": "https://en.wikipedia.org/wiki/Prop",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-is-a-prop-master-job-description-skills-salary/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "artdepartmental.com",
+      "url": "https://artdepartmental.com/resources/art-department-glossary-film-television/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

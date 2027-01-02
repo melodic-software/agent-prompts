@@ -1,0 +1,38 @@
+{
+  "term": "Retiming",
+  "aka": ["retime", "speed change"],
+  "meaning": "Making a recorded shot play faster, slower or backwards while editing, so that it lasts as long as you want.",
+  "definition": "Changing a recorded clip's playback speed by dropping, repeating or synthesizing frames.",
+  "phrases": [
+    "make one clip run at half pace after filming",
+    "play a clip backwards in my video",
+    "stretch a clip so it lasts until the song ends",
+    "the waterfall shot is only four seconds and i need eight",
+    "give my holiday film that hurried benny hill chase look",
+    "i want my cat's jump to take longer",
+    "change clip playback pace",
+    "i can slow a record down with my finger, how do i do that to a filmed shot"
+  ],
+  "examples": [
+    {
+      "work": "Mad Max: Fury Road",
+      "kind": "film",
+      "year": 2015,
+      "how": "Many action shots play faster or slower than they were filmed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/change-clip-speed-ver40b00150/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.foundry.com",
+      "url": "https://learn.foundry.com/nuke/17.1/content/timeline_environment/managetimelines/using_freeze_frames.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Dungeons & Dragons",
-      "kind": "game",
-      "year": 1974,
-      "how": "Ability scores from three summed dice cluster around the middle."
-    },
-    {
       "work": "Galton board",
       "kind": "device",
       "year": null,
@@ -29,16 +23,28 @@
   ],
   "sources": [
     {
+      "title": "aonprd.com",
+      "url": "https://aonprd.com/Rules.aspx?ID=545",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
       "title": "Normal distribution",
       "url": "https://en.wikipedia.org/wiki/Normal_distribution",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/Gamemode",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "www.quantamagazine.org",
+      "url": "https://www.quantamagazine.org/?p=160012",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Gaussian distribution means that the results in the",
+      "url": "https://groups.google.com/g/rec.games.roguelike.development/c/mc7IuREkXhI",
+      "kind": "community",
+      "checked": "2027-01-02"
     }
   ]
 }

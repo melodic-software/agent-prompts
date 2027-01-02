@@ -1,0 +1,31 @@
+{
+  "term": "Death spiral",
+  "aka": ["downward spiral"],
+  "meaning": "One small setback weakens you, which causes the next, bigger setback, until everything falls apart and catching up becomes impossible.",
+  "definition": "Reinforcing feedback loop in which each loss makes further losses likelier, ending in collapse.",
+  "phrases": [
+    "one shortage caused another until my whole colony collapsed",
+    "how to let players recover after the first big loss",
+    "workers fall ill, coal runs out, more fall ill, in Frostpunk",
+    "i lost one fight and since then i only get weaker, is my run over",
+    "monopoly, you mortgage one street, then the next, and never get back up",
+    "less money, so fewer workers, so even less money, until game over",
+    "losing makes you lose more",
+    "shop loses customers, cuts staff, service gets worse, even more customers leave"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Implementing health checks (Amazon Builders' Library)",
+      "url": "https://aws.amazon.com/builders-library/implementing-health-checks/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tink-Tink-Boom vs. the Death Spiral: The Damage Mechanic in RPGs",
+      "url": "https://www.enworld.org/threads/tink-tink-boom-vs-the-death-spiral-the-damage-mechanic-in-rpgs.665644/page-6",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

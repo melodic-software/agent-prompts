@@ -13,20 +13,7 @@
     "single line, value over time",
     "like the temperature chart on a hospital bed, but for how high a hand is"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Stores every animated property as such a curve."
-    },
-    {
-      "work": "Cinema 4D",
-      "kind": "software",
-      "year": null,
-      "how": "Animators shape the values between keys with them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "F-Curves, Blender Manual",

@@ -1,0 +1,39 @@
+{
+  "term": "Downtime action",
+  "aka": ["downtime activity"],
+  "meaning": "One thing your hero may do in the quiet time between two adventures, such as healing, training, crafting or working on a long project.",
+  "definition": "Limited between-adventures activity in a roleplaying game, such as recovering, training or crafting.",
+  "phrases": [
+    "what can my character do between two missions",
+    "only two things allowed before the next heist: heal or train",
+    "rules for crafting and training while the party rests in town",
+    "my wizard wants to brew potions while the others recover, how much can each do",
+    "paying coin to do one more thing before the next score in blades in the dark",
+    "back in town i get to pick one, sleep off my wounds or practise",
+    "train, heal or craft, choose one",
+    "one free afternoon for my hero, what may he use it for"
+  ],
+  "examples": [
+    {
+      "work": "Blades in the Dark",
+      "kind": "game",
+      "year": 2017,
+      "how": "Between scores, characters recover, train or indulge a vice."
+    }
+  ],
+  "sources": [
+    {
+      "title": "System Reference Document 5.1",
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bladesinthedark.com",
+      "url": "https://bladesinthedark.com/downtime-activities",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

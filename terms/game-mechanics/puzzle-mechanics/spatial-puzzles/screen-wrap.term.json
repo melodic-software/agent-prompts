@@ -1,0 +1,51 @@
+{
+  "term": "Screen wrap",
+  "aka": ["Screen wrapping", "Screen wraparound", "Wraparound"],
+  "meaning": "Something leaves the picture on the right and instantly comes back in on the left, as if the two edges were joined.",
+  "definition": "Topology in which objects leaving one screen edge reappear at the opposite edge.",
+  "phrases": [
+    "character walks off the right side and comes back on the left",
+    "I want the edges of my play area to be connected",
+    "the side tunnel in Pac-Man that brings you out opposite",
+    "my spaceship keeps flying out of view but i do not want walls around it",
+    "in asteroids the ship leaves at the top and shows up at the bottom",
+    "i went out on one side and there i was on the other, magic",
+    "exit one side appear opposite",
+    "go far enough west on a globe and you come in from the east, same here"
+  ],
+  "examples": [
+    {
+      "work": "Mario Bros.",
+      "kind": "game",
+      "year": 1983,
+      "how": "Characters leave at one side and return at the other."
+    },
+    {
+      "work": "Pac-Man",
+      "kind": "game",
+      "year": 1980,
+      "how": "A side tunnel connects the left and right edges of the maze."
+    },
+    {
+      "work": "Asteroids",
+      "kind": "game",
+      "year": 1979,
+      "how": "The ship and the rocks reappear at the opposite edge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wraparound (video games)",
+      "url": "https://en.wikipedia.org/wiki/Wraparound_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "create an asteroids like screen wrapping effect with unity gamedev 15055a",
+      "url": "https://code.tutsplus.com/create-an-asteroids-like-screen-wrapping-effect-with-unity--gamedev-15055a",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -13,20 +13,7 @@
     "mp4 in pieces, moof mdat",
     "a book where every chapter has its own table of contents, but it's a movie file"
   ],
-  "examples": [
-    {
-      "work": "CMAF",
-      "kind": "standard",
-      "year": 2018,
-      "how": "Builds its shared streaming segments on this file structure."
-    },
-    {
-      "work": "OBS Studio",
-      "kind": "software",
-      "year": null,
-      "how": "Can record in this form so that a crash spares the recording."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "C2PA Technical Specification",

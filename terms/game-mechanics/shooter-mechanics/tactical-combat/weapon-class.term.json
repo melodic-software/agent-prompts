@@ -1,0 +1,38 @@
+{
+  "term": "Weapon class",
+  "aka": ["weapon type", "weapon category"],
+  "meaning": "Guns come in groups, such as shotguns, sniper rifles and pistols, and those within a group feel and work alike.",
+  "definition": "Category of weapons sharing design and behavior, such as shotguns or sniper rifles.",
+  "phrases": [
+    "groups that guns are sorted into in the menu",
+    "shotguns, snipers and pistols, what is each such group called",
+    "sort dozens of guns so that players know what to expect",
+    "i have forty guns in my game and players get lost in the list",
+    "borderlands has a million guns but only a handful of kinds",
+    "this new gun feels just like my old one, both say smg underneath",
+    "gun families pistol rifle shotgun",
+    "kitchen has bread knives and paring knives, how do you sort guns that way"
+  ],
+  "examples": [
+    {
+      "work": "Borderlands",
+      "kind": "game",
+      "year": 2009,
+      "how": "Countless generated guns still fall into a few familiar types."
+    }
+  ],
+  "sources": [
+    {
+      "title": "doc.photonengine.com",
+      "url": "https://doc.photonengine.com/quantum/v3/video-tutorials/data-driven-polymorphism",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mass Effect 2",
+      "url": "https://en.wikipedia.org/wiki/Mass_Effect_2",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

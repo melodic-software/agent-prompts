@@ -13,20 +13,7 @@
     "same squeeze level every frame",
     "press every orange with the same force no matter how juicy, in a video encoder"
   ],
-  "examples": [
-    {
-      "work": "OBS Studio",
-      "kind": "software",
-      "year": null,
-      "how": "Offered as a rate control mode for recording with hardware encoders."
-    },
-    {
-      "work": "x264",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a fixed quantizer as an encoding mode."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg Codecs Documentation",

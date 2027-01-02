@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The Lion King",
-      "kind": "film",
-      "year": 1994,
-      "how": "An exiled prince grows up far away and returns to claim his place."
-    },
-    {
       "work": "Journey",
       "kind": "game",
       "year": 2012,
@@ -43,12 +37,6 @@
     {
       "title": "Hero's journey",
       "url": "https://en.wikipedia.org/wiki/Hero's_journey",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "en.wikipedia.com",
-      "url": "https://en.wikipedia.com/wiki/Screenwriting",
       "kind": "reference",
       "checked": "2027-01-01"
     },

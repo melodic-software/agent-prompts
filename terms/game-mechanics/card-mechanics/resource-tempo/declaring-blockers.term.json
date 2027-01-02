@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Legends of Runeterra",
-      "kind": "game",
-      "year": 2020,
-      "how": "The defender lines up units opposite the attackers."
-    },
-    {
       "work": "Magic: The Gathering",
       "kind": "game",
       "year": 1993,
@@ -29,15 +23,21 @@
   ],
   "sources": [
     {
+      "title": "media.wizards.com",
+      "url": "https://media.wizards.com/2018/downloads/MagicCompRules%2020180810.pdf",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
       "title": "Magic: The Gathering rules",
       "url": "https://en.wikipedia.org/wiki/Magic:_The_Gathering_rules",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "Magic: The Gathering Comprehensive Rules, hyperlinked",
-      "url": "https://yawgatog.com/resources/magic-rules/",
-      "kind": "trade",
+      "title": "Declare blockers step",
+      "url": "https://mtg.wiki/page/Blocked",
+      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

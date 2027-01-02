@@ -1,0 +1,31 @@
+{
+  "term": "Image container",
+  "aka": ["Container"],
+  "meaning": "The fixed pixel rectangle that a video or cinema file always has, even when the visible picture fills only part of it and the rest is black.",
+  "definition": "Full pixel raster of a delivery format, within which the active picture area may be smaller.",
+  "phrases": [
+    "file is 1920 by 1080 but the movie inside is less tall",
+    "which pixel size should the delivery have when my picture is wider",
+    "cinema file has a standard size with empty strips around my picture",
+    "theater rejected my file for its odd pixel size, what must it sit in",
+    "blu-ray is always 1920 by 1080 even for very wide movies, why",
+    "my program says 4096 by 2160 but my film uses just part of that",
+    "fixed pixel box around movie",
+    "i pack crates, the crate stays the same even if the goods are smaller, video too?"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "2K resolution",
+      "url": "https://en.wikipedia.org/wiki/2K_resolution",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-is-a-21-aspect-ratio-definition-workflow-film-examples/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

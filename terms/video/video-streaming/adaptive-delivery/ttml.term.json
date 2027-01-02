@@ -13,20 +13,7 @@
     "xml subtitles with position and color",
     "the fancy subtitle paperwork the broadcaster wants, not the plain text one"
   ],
-  "examples": [
-    {
-      "work": "Timed Text Markup Language 1 (TTML1)",
-      "kind": "standard",
-      "year": 2010,
-      "how": "The first W3C Recommendation of this subtitle language."
-    },
-    {
-      "work": "Netflix",
-      "kind": "website",
-      "year": null,
-      "how": "Accepts subtitle files from its suppliers in this format."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Timed Text Markup Language 2 - W3C",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Timed Text Markup Language - Wikipedia",
+      "title": "Timed Text Markup Language",
       "url": "https://en.wikipedia.org/wiki/Timed_Text_Markup_Language",
       "kind": "reference",
       "checked": "2027-01-01"

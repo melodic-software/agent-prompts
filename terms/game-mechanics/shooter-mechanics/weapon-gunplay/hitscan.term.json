@@ -13,29 +13,10 @@
     "instant bullet, straight line check",
     "like a laser pointer, the dot is there right when you press, only it hurts"
   ],
-  "examples": [
-    {
-      "work": "Overwatch",
-      "kind": "game",
-      "year": 2016,
-      "how": "Some heroes' guns hit at once, while others launch slower projectiles."
-    },
-    {
-      "work": "Team Fortress 2",
-      "kind": "game",
-      "year": 2007,
-      "how": "Shotguns hit at once, while rockets fly and can be dodged."
-    },
-    {
-      "work": "Quake III Arena",
-      "kind": "game",
-      "year": 1999,
-      "how": "The railgun hits immediately along a straight line."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Hitscan, Wikipedia",
+      "title": "Hitscan",
       "url": "https://en.wikipedia.org/wiki/Hitscan",
       "kind": "reference",
       "checked": "2027-01-01"

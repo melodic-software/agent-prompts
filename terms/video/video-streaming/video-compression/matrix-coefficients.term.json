@@ -19,12 +19,6 @@
       "kind": "standard",
       "year": 2016,
       "how": "Defines numbered codes for these formulas, shared by many video formats."
-    },
-    {
-      "work": "FFmpeg",
-      "kind": "software",
-      "year": null,
-      "how": "Lets users tag or convert this property of a video."
     }
   ],
   "sources": [
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "YCbCr - Wikipedia",
+      "title": "YCbCr",
       "url": "https://en.wikipedia.org/wiki/YCbCr",
       "kind": "reference",
       "checked": "2027-01-01"

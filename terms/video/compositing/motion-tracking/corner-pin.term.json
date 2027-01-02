@@ -13,26 +13,7 @@
     "skew picture into crooked frame",
     "fitted sheet on a crooked mattress, one end at a time, but with a picture"
   ],
-  "examples": [
-    {
-      "work": "After Effects",
-      "kind": "software",
-      "year": null,
-      "how": "An effect distorts a layer by moving its four corners."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "A compositor node moves the four corners of an image."
-    },
-    {
-      "work": "Nuke",
-      "kind": "software",
-      "year": null,
-      "how": "The CornerPin node maps four points to four others."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Corner Pin Node, Blender Manual",

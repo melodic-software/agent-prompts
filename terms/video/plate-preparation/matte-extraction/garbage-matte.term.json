@@ -13,14 +13,7 @@
     "crude crop shape around performer",
     "like tearing the magazine page roughly before taking scissors to the star"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Its keying node accepts such a mask to exclude areas."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Keying Node (Blender Manual)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Garbage matte (Wikipedia)",
+      "title": "Garbage matte",
       "url": "https://en.wikipedia.org/wiki/Garbage_matte",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -21,12 +21,6 @@
       "how": "The vast government warehouse in the final shot is largely a painting."
     },
     {
-      "work": "Star Wars",
-      "kind": "film",
-      "year": 1977,
-      "how": "Paintings extend several Death Star interiors beyond the built sets."
-    },
-    {
       "work": "The Wizard of Oz",
       "kind": "film",
       "year": 1939,
@@ -35,14 +29,20 @@
   ],
   "sources": [
     {
-      "title": "Matte painting (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Matte_painting",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "What is a matte painting?",
+      "url": "https://www.adobe.com/gr_el/creativecloud/design/discover/matte-painting",
+      "kind": "official",
+      "checked": "2027-01-02"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/VFX",
+      "title": "matte paintings what it is and how it works",
+      "url": "https://borisfx.com/blog/matte-paintings-what-it-is-and-how-it-works/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Matte painting",
+      "url": "https://en.wikipedia.org/wiki/Matte_painting",
       "kind": "reference",
       "checked": "2027-01-01"
     }

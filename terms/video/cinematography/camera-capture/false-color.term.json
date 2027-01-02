@@ -1,0 +1,31 @@
+{
+  "term": "False color",
+  "aka": ["false color overlay"],
+  "meaning": "A helper view on the camera monitor paints each brightness level in its own signal color, so that the crew sees what is too bright or dark.",
+  "definition": "Exposure monitoring tool that maps each brightness range to a fixed color.",
+  "phrases": [
+    "camera monitor shows faces in green and pink and the sky red",
+    "check whether skin is bright enough without trusting the screen",
+    "weird rainbow picture on the director's monitor on set",
+    "sun on my monitor fools me, need something that tells me if skin is overexposed",
+    "my atomos recorder has a mode that looks like a heat map of brightness",
+    "i pressed something and now people on the little screen are gray, blue and yellow patches",
+    "exposure colors on camera screen",
+    "like a weather map, but for how bright each bit of the picture is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "studiobinder.com",
+      "url": "https://www.studiobinder.com/blog/how-to-use-false-color-exposure/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/dynamic-range-in-cameras-video-film-photo-explained/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

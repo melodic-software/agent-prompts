@@ -1,0 +1,37 @@
+{
+  "term": "Bill of materials",
+  "aka": ["BOM"],
+  "meaning": "The full list of every part and raw material, with amounts, that you need to make one finished product.",
+  "definition": "Quantified list of raw materials, subassemblies and parts needed to manufacture an end product.",
+  "phrases": [
+    "list everything I need to build one robot, with amounts",
+    "how many screws and plates go into a single engine",
+    "total raw material for one rocket in Factorio",
+    "bought the wood for my shelf but forgot the hinges, i need one complete list",
+    "page in the ikea booklet that shows how many of each screw and board there are",
+    "click on the engine and it unfolds into plates, wires, then iron and copper with numbers",
+    "all components with quantities per product",
+    "cakes need flour, eggs and sugar in grams, what's that sheet for a machine"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/plm",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bill of materials",
+      "url": "https://en.wikipedia.org/wiki/Bill_of_materials",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "jamasoftware.com",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/systems-engineering/bom-management/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

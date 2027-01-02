@@ -13,20 +13,7 @@
     "self-contained picture inside compressed video",
     "the one page in the flip book that is drawn completely, not just what moved"
   ],
-  "examples": [
-    {
-      "work": "Evident Utensil",
-      "kind": "music",
-      "year": 2009,
-      "how": "Its video smears shots together by leaving out complete pictures."
-    },
-    {
-      "work": "Welcome to Heartbreak",
-      "kind": "music",
-      "year": 2009,
-      "how": "Its video melts shots into each other with compression glitches."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HTTP Live Streaming 2nd Edition (IETF draft)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "I-frame - Wikipedia",
+      "title": "I-frame",
       "url": "https://en.wikipedia.org/wiki/I-frame",
       "kind": "reference",
       "checked": "2027-01-01"

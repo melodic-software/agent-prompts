@@ -1,0 +1,51 @@
+{
+  "term": "Sliding puzzle",
+  "aka": ["Sliding block puzzle"],
+  "meaning": "Flat pieces fill a frame with only a little free room. You cannot lift them, only push them along until the picture is right or one piece can leave.",
+  "definition": "Puzzle of sliding pieces within a frame, without lifting them, into a target arrangement.",
+  "phrases": [
+    "picture cut into squares with one missing so you can push them around",
+    "I need to free the red car from a packed toy traffic jam",
+    "scrambled painting on a wall where tiles move into the empty spot",
+    "cheap party favor with a face in little squares, how do i get the last two right",
+    "resident evil 4, as ashley i had to shift stone squares to complete a picture",
+    "there's one hole and i keep pushing squares round and round to fix the face",
+    "scrambled picture, one empty space, push",
+    "packed elevator, one free spot, and everybody shuffles until they stand in order"
+  ],
+  "examples": [
+    {
+      "work": "Professor Layton and the Curious Village",
+      "kind": "game",
+      "year": 2007,
+      "how": "Several of its brain-teasers ask the player to slide blocks."
+    },
+    {
+      "work": "Rush Hour",
+      "kind": "game",
+      "year": 1996,
+      "how": "Toy cars slide to let the red car out."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/cs/0106019",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sliding puzzle",
+      "url": "https://en.wikipedia.org/wiki/Sliding_puzzle",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "robspuzzlepage.com",
+      "url": "https://www.robspuzzlepage.com/sliding.htm",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

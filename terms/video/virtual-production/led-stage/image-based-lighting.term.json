@@ -13,20 +13,7 @@
     "360 photo as light source",
     "put the teapot inside a painted ball and let the paint shine on it"
   ],
-  "examples": [
-    {
-      "work": "First Man",
-      "kind": "film",
-      "year": 2018,
-      "how": "A large LED screen outside the cockpits lit the actors and their visors."
-    },
-    {
-      "work": "Gravity",
-      "kind": "film",
-      "year": 2013,
-      "how": "A box of LED panels lit the actors with images of space."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering in Filament",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Image-based lighting (Wikipedia)",
+      "title": "Image-based lighting",
       "url": "https://en.wikipedia.org/wiki/Image-based_lighting",
       "kind": "reference",
       "checked": "2027-01-01"

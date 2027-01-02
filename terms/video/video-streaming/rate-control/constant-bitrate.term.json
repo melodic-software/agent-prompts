@@ -13,20 +13,7 @@
     "fixed kbps throughout whole file",
     "same scoop of soup for every plate, hungry or not, but with video data"
   ],
-  "examples": [
-    {
-      "work": "OBS Studio",
-      "kind": "software",
-      "year": null,
-      "how": "Offered as a rate control mode for streaming."
-    },
-    {
-      "work": "Twitch",
-      "kind": "website",
-      "year": null,
-      "how": "Streamers are advised to send at a steady data rate."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Constant bitrate",

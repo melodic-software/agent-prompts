@@ -1,0 +1,50 @@
+{
+  "term": "Production switcher",
+  "aka": ["switcher", "vision mixer", "video switcher"],
+  "meaning": "A desk with rows of lit buttons and a lever, used to choose which camera, video or graphic goes out live.",
+  "definition": "Device that selects, mixes and composites multiple live video sources into one program output.",
+  "phrases": [
+    "what is the big board with glowing buttons that changes the camera live",
+    "want to change between several cameras during my live stream",
+    "what do they press in the TV truck to fade between two shots",
+    "three cameras in my church, what box do i need to change between them",
+    "star wars, the death star firing panel was a real tv desk",
+    "rows of red and green lit keys, and a lever he pulls slowly to fade",
+    "box to change cameras live",
+    "dj desk, but with cameras instead of records"
+  ],
+  "examples": [
+    {
+      "work": "vMix",
+      "kind": "software",
+      "year": null,
+      "how": "It turns a computer into a switcher for cameras, clips and graphics."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vision mixer",
+      "url": "https://en.wikipedia.org/wiki/Vision_mixer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "theatrecrafts.com",
+      "url": "https://theatrecrafts.com/pages/home/topics/multimedia/multimedia-projection-for-drama/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "redsharknews.com",
+      "url": "https://www.redsharknews.com/your-guide-to-live-production-jargon-part-2",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "rundownstudio.app",
+      "url": "https://rundownstudio.app/blog/event-production-roles-explained/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

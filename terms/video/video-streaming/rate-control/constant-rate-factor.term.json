@@ -13,20 +13,7 @@
     "x265 quality number 0 to 51",
     "tell the painter how nice, not how much paint, but for shrinking videos"
   ],
-  "examples": [
-    {
-      "work": "HandBrake",
-      "kind": "software",
-      "year": null,
-      "how": "The constant quality slider uses it for the x264 encoder."
-    },
-    {
-      "work": "x264",
-      "kind": "software",
-      "year": null,
-      "how": "The default rate control mode of this encoder."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "H.264 Video Encoding Guide - FFmpeg wiki",

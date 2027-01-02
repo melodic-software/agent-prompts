@@ -1,0 +1,31 @@
+{
+  "term": "Record timecode",
+  "aka": [],
+  "meaning": "The clock position where a shot sits in the finished program, not the clock position it had on the camera recording.",
+  "definition": "Timecode giving a clip's position in the edited program, as opposed to source timecode.",
+  "phrases": [
+    "clock number that says where a shot sits in the finished film",
+    "which of the two time columns in this edit list is the program",
+    "note says 01:04:10:05 but the camera file shows another time",
+    "colorist and i read different numbers for one shot, which is the position in the show",
+    "edl lines have four clock numbers, what do the last two stand for",
+    "my film begins at one hour and this shot comes at one hour and four minutes",
+    "program side clock, not camera side",
+    "like the page number in the collected book, not in the original story, but for shots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/correct-color/get-started-with-color-mode/about-the-clip-grid.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

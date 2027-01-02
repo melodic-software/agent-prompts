@@ -1,0 +1,31 @@
+{
+  "term": "One-point tracking",
+  "aka": ["1-point track", "single-point tracking"],
+  "meaning": "Following a single small detail through a video to get only its left-right and up-down movement, without turning or size change.",
+  "definition": "Point tracking of one feature point, yielding position only, not rotation or scale.",
+  "phrases": [
+    "make a label follow a street lamp in my video",
+    "follow one spot in a clip, only its sideways and vertical movement",
+    "my added text follows the spot but does not turn or grow",
+    "my text just has to drift with the boat's mast, it never turns",
+    "after effects motion tracker with only the position box ticked",
+    "one little square sits on the bird's eye and my arrow goes where it goes",
+    "follow single spot position only",
+    "a balloon tied to one string comes along but doesn't tilt when i do, for video"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tracking and stabilizing motion, Adobe After Effects",
+      "url": "https://helpx.adobe.com/after-effects/using/tracking-stabilizing-motion-cs5.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/use-mtracker-surface-ver478943837/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

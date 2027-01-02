@@ -1,0 +1,37 @@
+{
+  "term": "Log encoding",
+  "aka": ["camera log", "log curve"],
+  "meaning": "Camera footage that looks flat, gray and washed out on purpose, because each doubling of light gets a similar share of numbers, keeping bright sky and deep shadow for later.",
+  "definition": "Logarithmic camera transfer function giving each stop a roughly equal share of code values.",
+  "phrases": [
+    "my camera footage looks gray and washed out before editing",
+    "record video that keeps both bright sky and dark shadows",
+    "what is the flat picture setting on Sony or Canon cameras",
+    "wedding at noon, dress burnt out and suits pitch black, how do pros film that",
+    "iphone 15 pro has a prores option that makes everything look milky",
+    "my clip looks as if someone laid fog over it, is the camera broken",
+    "foggy low contrast video for grading",
+    "vacuum-packed video, looks sad now but puffs up later in the edit"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "OpenColorIO documentation: How to author a config",
+      "url": "https://opencolorio.readthedocs.io/en/latest/guides/authoring/authoring.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/guide-look-log-lut-white-balance-picture-profile-raw/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "studiobinder.com",
+      "url": "https://www.studiobinder.com/blog/what-is-lut/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

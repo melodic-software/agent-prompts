@@ -1,0 +1,31 @@
+{
+  "term": "WebRTC simulcast",
+  "aka": ["Simulcast"],
+  "meaning": "In a video call, your computer sends your camera picture in several separate sizes at once, and the server passes each person the one that fits.",
+  "definition": "Sender encodes one video source at several qualities; a server forwards one to each receiver.",
+  "phrases": [
+    "one person with slow internet makes everyone's call picture blurry",
+    "send a large and a small camera picture at once in group calls",
+    "why my upload is higher in Google Meet with many people",
+    "our meeting server should choose between thumbnail and full size without converting anything",
+    "jitsi sends my webcam as 180, 360 and 720 at the same time",
+    "my laptop uploads my face three times, once tiny, once middle, once big",
+    "webcam sent in three sizes together",
+    "photographer hands in passport, postcard and poster size, the office gives out what fits"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 8853: Using Simulcast in SDP and RTP Sessions",
+      "url": "https://www.rfc-editor.org/rfc/rfc8853",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bloggeek.me",
+      "url": "https://bloggeek.me/webrtcglossary/simulcast/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

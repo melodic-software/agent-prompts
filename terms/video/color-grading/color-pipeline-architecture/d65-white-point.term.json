@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Rec. 2020",
-      "kind": "standard",
-      "year": 2012,
-      "how": "Sets it as the white of ultra-high-definition television."
-    },
-    {
-      "work": "sRGB (IEC 61966-2-1)",
-      "kind": "standard",
-      "year": 1999,
-      "how": "Sets it as the white of the usual web colors."
-    },
-    {
       "work": "Rec. 709",
       "kind": "standard",
       "year": 1990,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "sRGB (Wikipedia)",
+      "title": "SRGB",
       "url": "https://en.wikipedia.org/wiki/SRGB",
       "kind": "reference",
       "checked": "2027-01-01"

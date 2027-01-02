@@ -1,0 +1,37 @@
+{
+  "term": "Hue versus hue curve",
+  "aka": ["hue vs hue", "hue vs hue curve", "hue versus hue"],
+  "meaning": "A graph for turning one tint into another: pull the point for green, and all greens in the video become more yellow or blue.",
+  "definition": "Grading curve that shifts the hue of selected input hues, leaving others unchanged.",
+  "phrases": [
+    "I want all the green leaves to turn orange, nothing else",
+    "shift one color into a different color using a line",
+    "the sky in my travel video is too turquoise, make it bluer",
+    "client wants the purple bag to be blue, every purple moved over a notch",
+    "lush trees became dusty yellow in o brother where art thou, with one bendy line?",
+    "i pull a dot on the rainbow strip and the grass goes from green to yellowish",
+    "swap one color for its neighbor",
+    "make the frog in my film turquoise by bending the rainbow string"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/correct-color/adjust-and-grade-color/correct-color-using-hue-and-saturation-curves.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/use-the-huesaturation-curves-effect-ver463347c6b/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "premiumbeat.com",
+      "url": "https://www.premiumbeat.com/blog/grading-skin-tones-davinci-resolve",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

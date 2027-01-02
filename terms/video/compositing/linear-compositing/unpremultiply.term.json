@@ -13,20 +13,7 @@
     "remove black from soft edges first",
     "wash the black out of the frayed hem before you dye the cloth"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "The compositor can convert between premultiplied and straight alpha."
-    },
-    {
-      "work": "Nuke",
-      "kind": "software",
-      "year": null,
-      "how": "The Unpremult node divides the color channels by the alpha."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unpremult, Nuke Reference Guide",

@@ -13,37 +13,18 @@
     "play higher or pass, shed cards",
     "we put bigger and bigger cards till no one has a bigger one"
   ],
-  "examples": [
-    {
-      "work": "Scout",
-      "kind": "game",
-      "year": 2019,
-      "how": "Each show of cards must beat the one on the table."
-    },
-    {
-      "work": "The Great Dalmuti",
-      "kind": "game",
-      "year": 1995,
-      "how": "Ranks from peasant to ruler depend on who empties their hand first."
-    },
-    {
-      "work": "Tichu",
-      "kind": "game",
-      "year": 1991,
-      "how": "Partners beat combinations and try to go out first."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Fishing game",
-      "url": "https://en.wikipedia.org/wiki/Fishing_game",
+      "title": "Climbing Games (Pagat)",
+      "url": "https://www.pagat.com/climbing/",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "Climbing Games (Pagat)",
-      "url": "https://www.pagat.com/climbing/",
-      "kind": "trade",
+      "title": "Fishing game",
+      "url": "https://en.wikipedia.org/wiki/Fishing_game",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ],

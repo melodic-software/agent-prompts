@@ -1,0 +1,31 @@
+{
+  "term": "Server-side ad insertion",
+  "aka": ["SSAI", "Ad stitching"],
+  "meaning": "Commercials are built into an online show before it reaches the viewer, so they run without a break in the picture and blockers cannot easily remove them.",
+  "definition": "Server-side stitching of ads, often targeted per viewer, into one continuous stream.",
+  "phrases": [
+    "my blocker does not remove the commercials in this online TV channel",
+    "put commercials into our live stream without a loading pause",
+    "free internet TV channels where every viewer gets different commercials",
+    "viewers block our ads, can we bake them into the stream itself",
+    "pluto tv commercials flow straight out of the show with no loading, how",
+    "the advert comes without any black pause, as if it belonged to the film",
+    "ads merged into stream before delivery",
+    "raisins already baked in the bread, you can't pick them off the top anymore"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What is AWS Elemental MediaTailor?",
+      "url": "https://docs.aws.amazon.com/mediatailor/latest/ug/what-is.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "appsflyer.com",
+      "url": "https://www.appsflyer.com/glossary/avod/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

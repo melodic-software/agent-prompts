@@ -1,0 +1,37 @@
+{
+  "term": "Color space transform",
+  "aka": ["CST"],
+  "meaning": "Mathematically converting footage from one device's way of describing color to another's, so a flat, gray-looking clip appears natural on an ordinary screen.",
+  "definition": "Mathematical conversion of an image between color spaces and transfer functions, preserving intended color.",
+  "phrases": [
+    "camera footage looks gray and washed out until I convert it",
+    "convert my camera's color format to the one normal TVs use",
+    "which step turns flat camera clips into normal looking video",
+    "my sony s-log clips are milky, which effect turns them into normal tv colors",
+    "davinci resolve effect with menus for input gamma and output gamma",
+    "i choose which camera it came from and which screen it goes to, looks right",
+    "convert log to rec 709",
+    "changing inches into centimeters, but for the colors of my camera"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/after-effects/desktop/adjust-colors/work-with-color-correction-effects/color-correction-effects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/guide-look-log-lut-white-balance-picture-profile-raw/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

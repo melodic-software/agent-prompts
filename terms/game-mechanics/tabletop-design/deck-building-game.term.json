@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Slay the Spire",
-      "kind": "game",
-      "year": 2017,
-      "how": "After fights you add cards to the deck you fight with."
-    },
-    {
-      "work": "Clank!",
-      "kind": "game",
-      "year": 2016,
-      "how": "Cards bought for your deck move you through a dungeon."
-    },
-    {
       "work": "Star Realms",
       "kind": "game",
       "year": 2014,
@@ -41,16 +29,22 @@
   ],
   "sources": [
     {
+      "title": "slides 15",
+      "url": "https://www.cs.cornell.edu/courses/cs5152/2026sp/lectures/lecture15/slides-15.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
       "title": "Deck-building game",
       "url": "https://en.wikipedia.org/wiki/Deck-building_game",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.com",
-      "url": "https://en.wikipedia.com/wiki/Roguelike",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "The Gollop Chamber: Rise of the roguelike deck builder",
+      "url": "https://www.pcgamer.com/the-gollop-chamber-rise-of-the-roguelike-deck-builder",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ],
   "credit": "Mechanics Atlas"

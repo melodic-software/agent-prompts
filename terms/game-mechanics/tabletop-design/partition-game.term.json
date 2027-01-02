@@ -13,25 +13,18 @@
     "divide dealt cards into separate hands",
     "i coach football, here i split my cards into three squads that each play one match"
   ],
-  "examples": [
-    {
-      "work": "Pai gow poker",
-      "kind": "game",
-      "year": 1985,
-      "how": "Seven cards are split into a five-card and a two-card hand"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Fishing game",
-      "url": "https://en.wikipedia.org/wiki/Fishing_game",
+      "title": "Partition Games",
+      "url": "https://www.pagat.com/partition/",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "Partition Games",
-      "url": "https://www.pagat.com/partition/",
-      "kind": "trade",
+      "title": "Fishing game",
+      "url": "https://en.wikipedia.org/wiki/Fishing_game",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ],

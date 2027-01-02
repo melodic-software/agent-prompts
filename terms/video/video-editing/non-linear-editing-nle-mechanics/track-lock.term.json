@@ -1,0 +1,31 @@
+{
+  "term": "Track lock",
+  "aka": ["track locking"],
+  "meaning": "A padlock on one row of an edit that protects everything in it, so that nothing there can be moved, cut or deleted by accident while you work elsewhere.",
+  "definition": "Switch that protects a timeline track from changes while other tracks are edited.",
+  "phrases": [
+    "stop my finished music from moving while I edit the pictures",
+    "small padlock next to each row in my editing program",
+    "I keep accidentally deleting parts of the sound while cutting video",
+    "i nudged the music by mistake and only noticed after the export",
+    "premiere draws slanted stripes over a row and then i can't touch it",
+    "i click on the row and nothing happens, everything in it is stuck",
+    "protect audio row from changes",
+    "glue down the finished half of the puzzle while i work on the other half, in my editor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/change-clip-sequence/track-lock-to-prevent-changes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.foundry.com",
+      "url": "https://learn.foundry.com/nuke/17.1/content/timeline_environment/managetimelines/managing_timelines.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

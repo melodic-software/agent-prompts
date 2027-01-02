@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The Hunger Games",
-      "kind": "film",
-      "year": 2012,
-      "how": "A girl volunteers when her little sister is chosen for a deadly contest."
-    },
-    {
       "work": "Finding Nemo",
       "kind": "film",
       "year": 2003,
@@ -41,10 +35,22 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.com",
-      "url": "https://en.wikipedia.com/wiki/Screenwriting",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "VIDEO OVERVIEW",
+      "url": "https://www.studiobinder.com/videos/writing-an-inciting-incident/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "How to Write a Great Inciting Incident",
+      "url": "https://www.finaldraft.com/blog/how-to-write-a-great-inciting-incident",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "WRITING YOUR SCREENPLAY: INCITING INCIDENTS",
+      "url": "https://wgfoundation.org/blog/2020/10/22/writing-your-screenplay-while-social-distancing-ignition-points",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

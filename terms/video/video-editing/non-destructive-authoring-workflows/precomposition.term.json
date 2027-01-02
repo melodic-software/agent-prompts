@@ -1,0 +1,31 @@
+{
+  "term": "Precomposition",
+  "aka": ["precomp"],
+  "meaning": "Grouping several stacked pictures or clips into one item, so they can be moved or changed together while their contents stay editable inside.",
+  "definition": "Composition nested in another, acting as one layer while remaining editable inside.",
+  "phrases": [
+    "combine several stacked clips into one but keep them editable",
+    "apply one effect to five stacked pictures at once",
+    "my animation has too many rows, tidy them into groups",
+    "want the whole character to shrink at once, not arm, leg and head one by one",
+    "premiere calls it nest, i need the same in after effects",
+    "selected six rows, pressed ctrl shift c and they became one row",
+    "bundle several layers into one editable",
+    "russian doll, a small film sits inside the big one and i can open it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Precomposing, nesting, and pre-rendering (Adobe After Effects User Guide)",
+      "url": "https://helpx.adobe.com/after-effects/using/precomposing-nesting-pre-rendering.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "borisfx.com",
+      "url": "https://borisfx.com/documentation/mocha/2026.5.0/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

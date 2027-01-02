@@ -1,0 +1,37 @@
+{
+  "term": "Card selection",
+  "aka": ["card filtering"],
+  "meaning": "You look through several cards and keep only the best, so your hand gets better although it does not get bigger.",
+  "definition": "Card effects that improve the quality of cards held or drawn without increasing their number.",
+  "phrases": [
+    "draw two cards then throw two away, what good is that",
+    "I want players to find the right card without giving them more cards",
+    "blue spells in Magic that look at the top cards and keep one",
+    "i keep drawing junk at the wrong time, i'd like to look ahead and sort it",
+    "brainstorm in magic, draw three and put two back",
+    "i look at the top three, take one and the others go under the pile",
+    "better hand, not bigger hand",
+    "turn over five apples at the market, take the nicest, leave the rest, for cards"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Card advantage",
+      "url": "https://en.wikipedia.org/wiki/Card_advantage",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "draftsim.com",
+      "url": "https://draftsim.com/mtg-card-selection/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mtg.wiki",
+      "url": "https://mtg.wiki/page/Impulsive_draw",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

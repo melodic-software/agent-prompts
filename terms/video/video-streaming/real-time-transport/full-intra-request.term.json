@@ -1,0 +1,31 @@
+{
+  "term": "Full intra request",
+  "aka": ["FIR"],
+  "meaning": "Someone joins a video call late. The system orders the sender to transmit a complete fresh picture now, because changes alone would be useless to the newcomer.",
+  "definition": "RTCP feedback message requesting that the sender’s encoder send a decoder refresh point promptly.",
+  "phrases": [
+    "new person joining the call sees nothing for several seconds",
+    "make the camera send a whole picture right away when someone joins",
+    "group call picture goes sharp again the moment another viewer arrives",
+    "late guests stare at a grey tile until something big changes in the picture",
+    "chrome webrtc internals counts pli and another one much like it",
+    "i join and see black, then suddenly everybody is there at once",
+    "ask sender for new keyframe",
+    "came late to class, teacher please write the whole board again, but in a video call"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "RFC 5104: Codec Control Messages in AVPF",
+      "url": "https://www.rfc-editor.org/rfc/rfc5104",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bloggeek.me",
+      "url": "https://bloggeek.me/webrtcglossary/fir/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}
