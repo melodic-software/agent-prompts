@@ -35,7 +35,8 @@ describe("the terms of the library", () => {
       "the game still lets me jump just after I ran off the ledge": "Coyote time",
       "gray shapes that show where the text will be while the page loads": "Skeleton screen",
       "adjust the gap between two letters": "Kerning",
-      "writers say that a rifle on the wall must be fired later": "Chekhov's gun",
+      "the face stays the same size while the background behind it seems to stretch away":
+        "Dolly zoom",
     };
     for (const [description, name] of Object.entries(descriptions)) {
       const found = namesFor(description);
