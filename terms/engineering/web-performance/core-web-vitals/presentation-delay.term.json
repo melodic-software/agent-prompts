@@ -13,20 +13,7 @@
     "layout and paint lag after click",
     "the cook has finished but the waiter takes forever to bring the plate"
   ],
-  "examples": [
-    {
-      "work": "Chrome DevTools",
-      "kind": "software",
-      "year": null,
-      "how": "Shows it as the last part of a recorded interaction."
-    },
-    {
-      "work": "web-vitals",
-      "kind": "software",
-      "year": null,
-      "how": "Can report it as one of the parts of a slow interaction."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Optimize Interaction to Next Paint",

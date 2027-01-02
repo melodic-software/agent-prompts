@@ -13,20 +13,7 @@
     "all direct and indirect requirements together",
     "friends, their friends and their friends' friends, until nobody new turns up"
   ],
-  "examples": [
-    {
-      "work": "Bazel",
-      "kind": "software",
-      "year": null,
-      "how": "Its query language lists all direct and indirect dependencies of a target."
-    },
-    {
-      "work": "Nix",
-      "kind": "software",
-      "year": null,
-      "how": "Copies a package together with everything that it needs to run."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Bazel: Query language reference",

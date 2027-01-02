@@ -1,0 +1,49 @@
+{
+  "term": "API",
+  "aka": ["application programming interface"],
+  "meaning": "The agreed way one program asks another for something, such as a travel app fetching the weather from a weather service.",
+  "definition": "Software interface through which one program uses another's functions or data.",
+  "phrases": [
+    "let my app get weather from another service",
+    "how do two programs talk to each other",
+    "connect our shop to the payment provider by code",
+    "i want google maps showing inside my own website automatically",
+    "the sign in with google button that other sites borrow",
+    "i send a web address with a secret key and get data back",
+    "programs request data from another service",
+    "is it like a waiter carrying orders between two computer programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Transaction Locking and Row Versioning Guide - SQL Server | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ISTQB Glossary",
+      "url": "https://istqb-glossary.page/",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is SysML? Systems Modeling Language Explained",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/systems-engineering/sysml/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is an SDK? Software Development Kit Explained",
+      "url": "https://adapty.io/glossary/sdk/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

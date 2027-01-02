@@ -13,14 +13,7 @@
     "link causes complete page reload",
     "they tear down the whole stage for every scene, on websites"
   ],
-  "examples": [
-    {
-      "work": "Wikipedia",
-      "kind": "website",
-      "year": null,
-      "how": "Following a link between articles normally loads a new document."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Measuring soft navigations - Chrome for Developers",

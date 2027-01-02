@@ -1,0 +1,38 @@
+{
+  "term": "Multiple selection",
+  "aka": ["Multi-selection", "Multi-select"],
+  "meaning": "I want to pick several things in a list or folder and then delete, move or change them all in one go.",
+  "definition": "Selection of several items at once so that one command applies to all.",
+  "phrases": [
+    "delete lots of photos at once instead of one by one",
+    "let people tick more than one answer in a list",
+    "pick several files that are not next to each other",
+    "i have to clear 300 old emails and cannot do it one at a time",
+    "gmail has little boxes to tick and then one bin button for all",
+    "i put check marks on five pictures and threw them out together",
+    "choose many items, one action",
+    "like a shopping basket, first collect the files, then pay once for everything"
+  ],
+  "examples": [
+    {
+      "work": "Windows File Explorer",
+      "kind": "software",
+      "year": null,
+      "how": "Several files can be picked and then moved together."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Listbox Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/listbox/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "opentoonz.readthedocs.io",
+      "url": "https://opentoonz.readthedocs.io/en/latest/working_in_xsheet.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

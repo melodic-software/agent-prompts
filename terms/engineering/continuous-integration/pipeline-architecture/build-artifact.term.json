@@ -13,20 +13,7 @@
     "finished files produced by compile run",
     "carpenter calls it the finished chair, what do programmers call the finished file"
   ],
-  "examples": [
-    {
-      "work": "GitHub Actions",
-      "kind": "software",
-      "year": null,
-      "how": "Lets workflows upload files for later download."
-    },
-    {
-      "work": "Jenkins",
-      "kind": "software",
-      "year": null,
-      "how": "Can archive the files that a job produced."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Glossary - Jenkins",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Binary repository manager",
+      "title": "Binary repository manager",
       "url": "https://en.wikipedia.org/wiki/Binary_repository_manager",
       "kind": "reference",
       "checked": "2027-01-01"

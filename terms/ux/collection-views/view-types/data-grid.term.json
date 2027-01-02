@@ -13,20 +13,7 @@
     "excel-like cells inside website",
     "battleship board where you can type into each square, on a web page"
   ],
-  "examples": [
-    {
-      "work": "AG Grid",
-      "kind": "software",
-      "year": null,
-      "how": "A programming library that puts interactive, editable tables into web applications."
-    },
-    {
-      "work": "Airtable",
-      "kind": "software",
-      "year": null,
-      "how": "Records appear in cells that people move through and edit."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Grid (Interactive Tabular Data and Layout Containers) Pattern",

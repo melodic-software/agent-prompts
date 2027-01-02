@@ -13,14 +13,7 @@
     "javascript hogs browser over 50 milliseconds",
     "one giant shopping cart holds up the whole checkout line, but in the browser"
   ],
-  "examples": [
-    {
-      "work": "Chrome DevTools",
-      "kind": "software",
-      "year": null,
-      "how": "Marks the part of a task beyond 50 milliseconds in performance recordings."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Optimize long tasks - web.dev",

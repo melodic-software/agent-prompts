@@ -13,26 +13,7 @@
     "third party source copied into repo",
     "grow the neighbor's herbs in my own garden so i never stand at a closed shop, with code"
   ],
-  "examples": [
-    {
-      "work": "Cargo",
-      "kind": "software",
-      "year": null,
-      "how": "Has a command that copies all dependencies into the project."
-    },
-    {
-      "work": "Chromium",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps much outside code in a third_party folder."
-    },
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Can copy all needed modules into a vendor folder."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Go Modules Reference",

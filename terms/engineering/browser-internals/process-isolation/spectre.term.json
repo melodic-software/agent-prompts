@@ -13,20 +13,7 @@
     "chip predicts branch, leaks other memory",
     "the waiter brings my usual before i order, so a spy learns what i eat"
   ],
-  "examples": [
-    {
-      "work": "Spectre Attacks: Exploiting Speculative Execution",
-      "kind": "paper",
-      "year": 2018,
-      "how": "Describes the flaw and demonstrates attacks on common processors."
-    },
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps websites in separate processes, partly as a defense against this flaw."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Spectre (security vulnerability)",

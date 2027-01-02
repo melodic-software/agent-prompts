@@ -13,20 +13,7 @@
     "preliminary server reply listing files",
     "waiter brings bread and cutlery while the kitchen still cooks, for web servers"
   ],
-  "examples": [
-    {
-      "work": "RFC 8297",
-      "kind": "standard",
-      "year": 2017,
-      "how": "Defines the status code for sending hints before the final response."
-    },
-    {
-      "work": "Cloudflare",
-      "kind": "software",
-      "year": null,
-      "how": "Its network can send cached hints while the origin server still works."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 8297: An HTTP Status Code for Indicating Hints",

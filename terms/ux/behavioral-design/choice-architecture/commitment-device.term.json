@@ -1,0 +1,44 @@
+{
+  "term": "Commitment device",
+  "aka": ["Precommitment device"],
+  "meaning": "Something you set up now that limits what you can do later, so you cannot give in to temptation, such as locking your phone away.",
+  "definition": "Advance arrangement that restricts one's future options or penalizes deviation, enforcing self-control.",
+  "phrases": [
+    "lock my phone in a box so I cannot use it tonight",
+    "I know I will be weak later, how do I tie my own hands",
+    "savings account that will not let me take the money out early",
+    "i delete the game at night and reinstall it every morning, need something stricter",
+    "ulysses has himself tied to the mast so he can't follow the sirens",
+    "i gave my sister my credit card so i can't shop this weekend",
+    "block my future self from temptation",
+    "put a padlock on the cookie jar and throw the key to the neighbor"
+  ],
+  "examples": [
+    {
+      "work": "Freedom",
+      "kind": "software",
+      "year": null,
+      "how": "Blocks chosen websites and apps for a time set in advance."
+    },
+    {
+      "work": "stickK",
+      "kind": "website",
+      "year": null,
+      "how": "Lets people stake money on their own goals."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Commitment device",
+      "url": "https://en.wikipedia.org/wiki/Commitment_device",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "trophy.so",
+      "url": "https://trophy.so/blog/gamify-a-savings-app",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

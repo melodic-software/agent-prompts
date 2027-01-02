@@ -13,24 +13,11 @@
     "compiler error extra highlighted place note",
     "teacher circles the mistake and also the earlier sentence it contradicts, in code"
   ],
-  "examples": [
-    {
-      "work": "rustc",
-      "kind": "software",
-      "year": null,
-      "how": "Errors underline related code with its own label beside the main one."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Errors and lints, Rust Compiler Development Guide",
       "url": "https://rustc-dev-guide.rust-lang.org/diagnostics.html",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "RFC 1644: Default and expanded errors for rustc",
-      "url": "https://rust-lang.github.io/rfcs/1644-default-and-expanded-rustc-errors.html",
       "kind": "official",
       "checked": "2027-01-01"
     }

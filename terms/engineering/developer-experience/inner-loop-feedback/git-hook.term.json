@@ -13,26 +13,7 @@
     "start own script on git push",
     "tripwire that wakes my little program whenever somebody sends in their version"
   ],
-  "examples": [
-    {
-      "work": "Pro Git",
-      "kind": "book",
-      "year": 2009,
-      "how": "Explains scripts that run on the developer's computer or the server."
-    },
-    {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "Creates sample scripts in the hooks folder of a new repository."
-    },
-    {
-      "work": "Husky",
-      "kind": "software",
-      "year": null,
-      "how": "Helps JavaScript projects share such scripts with the whole team."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Git hooks - Pro Git",

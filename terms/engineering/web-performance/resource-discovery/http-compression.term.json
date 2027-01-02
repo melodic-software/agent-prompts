@@ -13,17 +13,10 @@
     "zip web pages during transfer",
     "vacuum bag for blankets, flat in the mail, fluffy at home, for web pages"
   ],
-  "examples": [
-    {
-      "work": "HTTP Semantics (RFC 9110)",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines the headers with which browser and server agree on a content coding."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "HTTP compression - Wikipedia",
+      "title": "HTTP compression",
       "url": "https://en.wikipedia.org/wiki/HTTP_compression",
       "kind": "reference",
       "checked": "2027-01-01"

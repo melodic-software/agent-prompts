@@ -13,14 +13,7 @@
     "round option only one answer",
     "why can't i have both, the dot always jumps to the other circle"
   ],
-  "examples": [
-    {
-      "work": "Google Forms",
-      "kind": "website",
-      "year": null,
-      "how": "Multiple-choice questions put a circle beside each answer."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Radio Group Pattern (ARIA Authoring Practices Guide)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Radio button (Wikipedia)",
+      "title": "Radio button",
       "url": "https://en.wikipedia.org/wiki/Radio_button",
       "kind": "reference",
       "checked": "2027-01-01"

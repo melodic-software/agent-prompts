@@ -13,14 +13,7 @@
     "script tag without async or defer",
     "reading a story aloud and having to stop mid sentence until somebody fetches the dictionary"
   ],
-  "examples": [
-    {
-      "work": "Lighthouse",
-      "kind": "software",
-      "year": null,
-      "how": "Points out scripts in the page head that delay the first display."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Optimize resource loading",
@@ -31,12 +24,6 @@
     {
       "title": "The cost of JavaScript in 2019 - V8",
       "url": "https://v8.dev/blog/cost-of-javascript-2019",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Cross-document view transitions for multi-page applications, Chrome for Developers",
-      "url": "https://developer.chrome.com/docs/web-platform/view-transitions/cross-document",
       "kind": "official",
       "checked": "2027-01-01"
     }

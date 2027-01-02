@@ -13,24 +13,11 @@
     "chunk javascript work, breathe in between",
     "my talkative uncle should stop for breath now and then so others can say something"
   ],
-  "examples": [
-    {
-      "work": "React",
-      "kind": "software",
-      "year": null,
-      "how": "Its concurrent rendering pauses between pieces of work for urgent updates."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Optimize long tasks - web.dev",
       "url": "https://web.dev/articles/optimize-long-tasks",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Use scheduler.yield() to break up long tasks - Chrome for Developers",
-      "url": "https://developer.chrome.com/blog/use-scheduler-yield",
       "kind": "official",
       "checked": "2027-01-01"
     },

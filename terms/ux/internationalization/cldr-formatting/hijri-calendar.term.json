@@ -16,14 +16,38 @@
   "examples": [],
   "sources": [
     {
-      "title": "Islamic calendar",
-      "url": "https://en.wikipedia.org/wiki/Islamic_calendar",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "HijriCalendar Class",
+      "url": "https://learn.microsoft.com/dotnet/api/system.globalization.hijricalendar",
+      "kind": "official",
+      "checked": "2027-01-02"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://Wikipedia.com/wiki/White",
+      "title": "Islamic Calendar Types",
+      "url": "https://cldr.unicode.org/development/development-process/design-proposals/islamic-calendar-types",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Tivoli UNICODE Calendar",
+      "url": "https://public.dhe.ibm.com/software/globalization/documents/Tivoli-UNICODE-Calendar.pdf",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Hi everyone,",
+      "url": "https://www.drupal.org/node/242965",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "System.Globalization.HijriCalendar Class",
+      "url": "https://www.cs.columbia.edu/~lok/csharp/refdocs/System.Globalization/types/HijriCalendar.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Islamic calendar",
+      "url": "https://en.wikipedia.org/wiki/Islamic_calendar",
       "kind": "reference",
       "checked": "2027-01-01"
     }

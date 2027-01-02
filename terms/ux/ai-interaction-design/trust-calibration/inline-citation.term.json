@@ -1,0 +1,37 @@
+{
+  "term": "Inline citation",
+  "aka": ["In-text citation"],
+  "meaning": "Right behind a statement there is a small number or link that takes me to the place it comes from, so I can check it.",
+  "definition": "Citation placed at the supported statement rather than only in a reference list.",
+  "phrases": [
+    "where did the chatbot get this claim from",
+    "put the source right behind each sentence, not only at the end",
+    "small numbers in brackets in Wikipedia articles",
+    "i want to check each claim without hunting through a list at the bottom",
+    "perplexity puts little numbers behind its sentences that you can click",
+    "after the sentence there's a tiny [3], i tap it and the article opens",
+    "clickable footnote number in answer",
+    "my professor wants (miller 2019) in the middle of the text, how do you do that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Inline Citation",
+      "url": "https://elements.ai-sdk.dev/components/inline-citation",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "inline citation",
+      "url": "https://ui.neon.com/agent/inline-citation",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Inline citation",
+      "url": "https://en.wikipedia.org/wiki/Inline_citation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

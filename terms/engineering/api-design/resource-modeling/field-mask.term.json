@@ -13,20 +13,7 @@
     "comma separated paths request parts",
     "house painter here: you tape off what must stay clean, can i tape off data too"
   ],
-  "examples": [
-    {
-      "work": "Google Cloud APIs",
-      "kind": "software",
-      "year": null,
-      "how": "Many update calls take a list of the fields to change."
-    },
-    {
-      "work": "Protocol Buffers",
-      "kind": "software",
-      "year": null,
-      "how": "Ships a ready-made FieldMask message type."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "AIP-161: Field masks",

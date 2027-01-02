@@ -13,24 +13,11 @@
     "single lane for all page work",
     "is my page a tiny restaurant where one man cooks, serves and takes the money"
   ],
-  "examples": [
-    {
-      "work": "Chrome DevTools",
-      "kind": "software",
-      "year": null,
-      "how": "Its Performance panel shows this thread's work as a track over time."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Optimize long tasks - web.dev",
       "url": "https://web.dev/articles/optimize-long-tasks",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Inside look at modern web browser, part 3",
-      "url": "https://developer.chrome.com/blog/inside-browser-part3",
       "kind": "official",
       "checked": "2027-01-01"
     },

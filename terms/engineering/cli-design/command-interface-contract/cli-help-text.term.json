@@ -13,20 +13,7 @@
     "list of options printed by command",
     "pills come with a leaflet, the program should print one about itself"
   ],
-  "examples": [
-    {
-      "work": "Docker",
-      "kind": "software",
-      "year": null,
-      "how": "Lists its commands and options when asked for help."
-    },
-    {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "Prints a list of common commands when asked for help."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Ninja build system",

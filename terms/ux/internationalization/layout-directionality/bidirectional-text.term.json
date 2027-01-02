@@ -19,12 +19,6 @@
       "kind": "standard",
       "year": 1991,
       "how": "Specifies how text of both directions is ordered for display"
-    },
-    {
-      "work": "Google Docs",
-      "kind": "software",
-      "year": null,
-      "how": "Handles paragraphs that mix Hebrew or Arabic with English"
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Bidirectional text (Wikipedia)",
+      "title": "Bidirectional text",
       "url": "https://en.wikipedia.org/wiki/Bidirectional_text",
       "kind": "reference",
       "checked": "2027-01-01"

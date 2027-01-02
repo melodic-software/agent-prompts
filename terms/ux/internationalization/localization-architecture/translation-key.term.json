@@ -1,0 +1,31 @@
+{
+  "term": "Translation key",
+  "aka": ["message key", "string key"],
+  "meaning": "Instead of the finished wording, the code holds a short name such as \"cart.empty\", and the program uses it to look up the wording in the user's language.",
+  "definition": "Identifier under which a localizable string is stored and looked up, identical across all locales.",
+  "phrases": [
+    "website shows home.title.welcome instead of a real heading",
+    "how to name entries so translators and programmers find them",
+    "app update shows odd words with dots where buttons had labels",
+    "two buttons both say close, what should the code call each of them",
+    "minecraft shows item.minecraft.something when a language file lacks the word",
+    "the button reads btn.ok.label instead of a normal word",
+    "dotted names instead of button text",
+    "like a cloakroom ticket, the code hands it in and gets the sentence in the right language"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/i18n/localization_using_spreadsheets.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simplelocalize.io",
+      "url": "https://simplelocalize.io/blog/posts/manage-translation-file-versioning-with-tags/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

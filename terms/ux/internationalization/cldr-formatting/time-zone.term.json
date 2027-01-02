@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Shows the same meeting at each guest's own local hour."
-    },
-    {
-      "work": "iPhone",
-      "kind": "device",
-      "year": null,
-      "how": "The Clock app compares the current time in chosen cities."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Time zone (Wikipedia)",
+      "title": "Time zone",
       "url": "https://en.wikipedia.org/wiki/Time_zone",
       "kind": "reference",
       "checked": "2027-01-01"

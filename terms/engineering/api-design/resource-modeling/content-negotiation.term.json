@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "RFC 9110: HTTP Semantics",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines the request headers and the kinds of negotiation."
-    },
-    {
       "work": "Apache HTTP Server",
       "kind": "software",
       "year": null,
       "how": "Can choose between stored language and format variants of a page."
-    },
-    {
-      "work": "GitHub REST API",
-      "kind": "software",
-      "year": null,
-      "how": "Returns different forms of content depending on the requested media type."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Content negotiation - Wikipedia",
+      "title": "Content negotiation",
       "url": "https://en.wikipedia.org/wiki/Content_negotiation",
       "kind": "reference",
       "checked": "2027-01-01"

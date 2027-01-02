@@ -13,14 +13,7 @@
     "settings for the final product's platform",
     "oven settings for the cake, not for the machine that made the baking tin"
   ],
-  "examples": [
-    {
-      "work": "Bazel",
-      "kind": "software",
-      "year": null,
-      "how": "Builds requested targets in it, and tools in the exec configuration."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Bazel: Rules",

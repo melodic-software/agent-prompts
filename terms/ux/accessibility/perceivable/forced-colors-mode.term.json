@@ -13,20 +13,7 @@
     "chrome discards my whole css palette",
     "i'm a painter, it's like the owner redoing all my walls with his four pots"
   ],
-  "examples": [
-    {
-      "work": "Firefox",
-      "kind": "software",
-      "year": null,
-      "how": "Can replace page colors with colors chosen by the user."
-    },
-    {
-      "work": "Microsoft Edge",
-      "kind": "software",
-      "year": null,
-      "how": "Applies the colors of a Windows contrast theme to web pages."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Adjustment Module Level 1",

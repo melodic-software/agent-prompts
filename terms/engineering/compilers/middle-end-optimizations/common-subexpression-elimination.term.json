@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Removes repeated calculations within and across blocks."
-    },
-    {
-      "work": "LLVM",
-      "kind": "software",
-      "year": null,
-      "how": "Has an early pass that removes simple repeated calculations."
     }
   ],
   "sources": [

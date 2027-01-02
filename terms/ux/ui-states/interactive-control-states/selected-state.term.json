@@ -13,20 +13,7 @@
     "picked items highlighted in list",
     "like putting a sticky note on the boxes the movers should take"
   ],
-  "examples": [
-    {
-      "work": "Google Photos",
-      "kind": "software",
-      "year": null,
-      "how": "Marks picked photos with a check mark."
-    },
-    {
-      "work": "Windows File Explorer",
-      "kind": "software",
-      "year": null,
-      "how": "Highlights the files that the next command will affect."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Navigation rail (Android Developers)",

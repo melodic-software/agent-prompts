@@ -13,30 +13,11 @@
     "time until anything is visible",
     "when does the curtain go up, even if only a lamp is on stage"
   ],
-  "examples": [
-    {
-      "work": "Lighthouse",
-      "kind": "software",
-      "year": null,
-      "how": "Reports it as one of the metrics in its performance score."
-    },
-    {
-      "work": "PageSpeed Insights",
-      "kind": "website",
-      "year": null,
-      "how": "Shows it for real users and for a test run."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "First Contentful Paint (FCP) - web.dev",
       "url": "https://web.dev/articles/fcp",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Measuring soft navigations - Chrome for Developers",
-      "url": "https://developer.chrome.com/docs/web-platform/soft-navigations-experiment",
       "kind": "official",
       "checked": "2027-01-01"
     },

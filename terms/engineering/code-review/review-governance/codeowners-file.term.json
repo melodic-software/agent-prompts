@@ -13,26 +13,7 @@
     "folder to approver list in repository",
     "list by the doorbells saying who lives on which floor, but for project folders"
   ],
-  "examples": [
-    {
-      "work": "Chromium",
-      "kind": "software",
-      "year": null,
-      "how": "OWNERS files in its folders name who may approve changes there."
-    },
-    {
-      "work": "GitHub",
-      "kind": "software",
-      "year": null,
-      "how": "Requests reviews from the listed owners when a pull request touches their files."
-    },
-    {
-      "work": "GitLab",
-      "kind": "software",
-      "year": null,
-      "how": "Uses the file to show owners and to ask for their approval."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "About code owners, GitHub Docs",

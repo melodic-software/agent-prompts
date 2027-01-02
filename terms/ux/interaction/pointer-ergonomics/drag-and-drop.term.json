@@ -13,29 +13,10 @@
     "hold, pull item, release elsewhere",
     "pick the toy up with my finger and put it in the box on the tablet"
   ],
-  "examples": [
-    {
-      "work": "Hearthstone",
-      "kind": "game",
-      "year": 2014,
-      "how": "Players pull cards from the hand onto the board to play them."
-    },
-    {
-      "work": "Scratch",
-      "kind": "software",
-      "year": null,
-      "how": "Children build programs by pulling blocks together."
-    },
-    {
-      "work": "Trello",
-      "kind": "software",
-      "year": null,
-      "how": "Cards are pulled from one column to another."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Drag and drop, Wikipedia",
+      "title": "Drag and drop",
       "url": "https://en.wikipedia.org/wiki/Drag_and_drop",
       "kind": "reference",
       "checked": "2027-01-01"

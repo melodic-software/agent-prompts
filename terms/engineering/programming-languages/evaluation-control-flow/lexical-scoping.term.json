@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Structure and Interpretation of Computer Programs",
-      "kind": "book",
-      "year": 1985,
-      "how": "Explains the rule with nested procedures."
-    },
-    {
       "work": "JavaScript",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Scope (computer science)",
+      "title": "Lexical scoping",
       "url": "https://en.wikipedia.org/wiki/Lexical_scoping",
       "kind": "reference",
       "checked": "2027-01-01"

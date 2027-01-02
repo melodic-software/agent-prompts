@@ -13,26 +13,7 @@
     "drag files into browser box",
     "is there a mailbox on this page where i can throw my picture in with the mouse"
   ],
-  "examples": [
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Files dragged onto a comment box are attached to it."
-    },
-    {
-      "work": "Google Drive",
-      "kind": "website",
-      "year": null,
-      "how": "Files dragged from the desktop onto the window are added to the folder."
-    },
-    {
-      "work": "WeTransfer",
-      "kind": "website",
-      "year": null,
-      "how": "Files can be dragged onto the page to add them to a transfer."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "File uploader, Carbon Design System",

@@ -13,20 +13,7 @@
     "replace call with body remove method",
     "why send me to page 90 if it just says yes there"
   ],
-  "examples": [
-    {
-      "work": "Refactoring",
-      "kind": "book",
-      "year": 1999,
-      "how": "Describes it as a step-by-step entry of its catalog."
-    },
-    {
-      "work": "IntelliJ IDEA",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as an automated refactoring."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Inline Function - Refactoring catalog",

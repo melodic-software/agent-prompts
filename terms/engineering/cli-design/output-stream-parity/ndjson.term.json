@@ -13,26 +13,7 @@
     "one object per line text file",
     "each line is a sealed parcel, tear one off and the rest still opens"
   ],
-  "examples": [
-    {
-      "work": "BigQuery",
-      "kind": "software",
-      "year": null,
-      "how": "Loads JSON files that hold one record per line."
-    },
-    {
-      "work": "Elasticsearch",
-      "kind": "software",
-      "year": null,
-      "how": "Its bulk interface takes actions and documents as separate lines of JSON."
-    },
-    {
-      "work": "OpenAI API",
-      "kind": "software",
-      "year": null,
-      "how": "Takes fine-tuning examples as a JSONL file."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "JSON Lines",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: JSON streaming",
+      "title": "JSON streaming",
       "url": "https://en.wikipedia.org/wiki/JSON_streaming",
       "kind": "reference",
       "checked": "2027-01-01"

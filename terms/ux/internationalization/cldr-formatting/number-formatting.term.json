@@ -13,20 +13,7 @@
     "comma or point in big amounts",
     "i do the books for five branches and each writes a million with other marks"
   ],
-  "examples": [
-    {
-      "work": "Google Sheets",
-      "kind": "software",
-      "year": null,
-      "how": "Decimal and thousands separators follow the locale of the spreadsheet."
-    },
-    {
-      "work": "Microsoft Excel",
-      "kind": "software",
-      "year": null,
-      "how": "Shows the same cell value with separators of the regional settings."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "UTS #35 Part 3: Numbers",

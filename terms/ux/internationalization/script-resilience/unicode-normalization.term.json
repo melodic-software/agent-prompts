@@ -13,20 +13,7 @@
     "same looking accents not equal",
     "twins in the same coat and the computer calls them strangers, é and é"
   ],
-  "examples": [
-    {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "Has a setting for accented file names that Macs store differently."
-    },
-    {
-      "work": "macOS",
-      "kind": "software",
-      "year": null,
-      "how": "Its older file system stored accented file names in split form."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "UAX #15: Unicode Normalization Forms",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Unicode equivalence (Wikipedia)",
+      "title": "Unicode normalization",
       "url": "https://en.wikipedia.org/wiki/Unicode_normalization",
       "kind": "reference",
       "checked": "2027-01-01"

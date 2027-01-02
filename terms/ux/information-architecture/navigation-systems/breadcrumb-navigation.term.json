@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "A file page shows its folder path as links above the code."
-    },
-    {
-      "work": "GOV.UK",
-      "kind": "website",
-      "year": null,
-      "how": "Many pages start with links to the topics above them."
-    },
-    {
       "work": "Windows File Explorer",
       "kind": "software",
       "year": null,
@@ -35,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Breadcrumb navigation - Wikipedia",
+      "title": "Breadcrumb navigation",
       "url": "https://en.wikipedia.org/wiki/Breadcrumb_navigation",
       "kind": "reference",
       "checked": "2027-01-01"

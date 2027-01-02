@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Can redirect this channel separately by its number, 2."
-    },
-    {
-      "work": "curl",
-      "kind": "software",
-      "year": null,
-      "how": "Shows its progress meter on this channel, apart from the downloaded data."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Standard streams",
+      "title": "Standard error (programming)",
       "url": "https://en.wikipedia.org/wiki/Standard_error_(programming)",
       "kind": "reference",
       "checked": "2027-01-01"

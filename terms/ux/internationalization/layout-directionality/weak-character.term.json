@@ -13,14 +13,7 @@
     "plus minus digits in hebrew line",
     "like shy kids, digits have a small wish where to walk but follow the letters around them"
   ],
-  "examples": [
-    {
-      "work": "The Unicode Standard",
-      "kind": "standard",
-      "year": 1991,
-      "how": "Gives every character a direction type, including the weak ones."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "UTS #35: Unicode Locale Data Markup Language",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Bidirectional text (Wikipedia)",
+      "title": "Bidirectional text",
       "url": "https://en.wikipedia.org/wiki/Bidirectional_text",
       "kind": "reference",
       "checked": "2027-01-01"

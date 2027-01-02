@@ -1,0 +1,43 @@
+{
+  "term": "Variable (programming)",
+  "aka": ["variable"],
+  "meaning": "A labeled box in a program that holds a piece of information, such as a score, so the code can use it later.",
+  "definition": "Named storage location whose value a program can read and, usually, change.",
+  "phrases": [
+    "how does code remember the player's score",
+    "a name in code that holds a number",
+    "store something in a program to use it later",
+    "i need my program to remember a total while it keeps running",
+    "the x and y in scratch blocks that you set and change by",
+    "i typed age = 12 and later print age and it shows 12",
+    "named box holding changing value",
+    "the letter thing from algebra but inside computer code, what is it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The Go Programming Language Specification - The Go Programming Language",
+      "url": "https://go.dev/ref/spec",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Avoid memory allocations and data copies - C# | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/performance/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designer 07 Traps and Damage in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/designer-07-traps-and-damage-in-unreal-engine?lang=en-US",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Labels & Control Flow — Ren'Py Documentation",
+      "url": "https://www.renpy.org/doc/html/label.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

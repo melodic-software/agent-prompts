@@ -13,14 +13,7 @@
     "addItem removeItem instead of exposing list",
     "only the librarian puts books on the shelf, visitors just look"
   ],
-  "examples": [
-    {
-      "work": "Refactoring",
-      "kind": "book",
-      "year": 1999,
-      "how": "Describes it as a step-by-step entry of its catalog."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Encapsulate Collection - Refactoring catalog",

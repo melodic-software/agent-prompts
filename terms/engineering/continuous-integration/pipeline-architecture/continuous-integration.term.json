@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Continuous Delivery",
-      "kind": "book",
-      "year": 2010,
-      "how": "Jez Humble and David Farley build their release approach on this practice"
-    },
-    {
-      "work": "Extreme Programming Explained",
-      "kind": "book",
-      "year": 1999,
-      "how": "Kent Beck presents it as one of the practices of Extreme Programming"
-    },
-    {
       "work": "Jenkins",
       "kind": "software",
       "year": null,
@@ -35,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Continuous integration, Wikipedia",
+      "title": "Continuous integration",
       "url": "https://en.wikipedia.org/wiki/Continuous_integration",
       "kind": "reference",
       "checked": "2027-01-01"

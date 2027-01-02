@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The Design and Evolution of C++",
-      "kind": "book",
-      "year": 1994,
-      "how": "Stroustrup describes the idiom and its name."
-    },
-    {
-      "work": "C++",
-      "kind": "software",
-      "year": null,
-      "how": "Standard library classes for files, locks and memory release in their destructors."
-    },
-    {
       "work": "Rust",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Resource acquisition is initialization",
+      "title": "Resource Acquisition Is Initialization",
       "url": "https://en.wikipedia.org/wiki/Resource_Acquisition_Is_Initialization",
       "kind": "reference",
       "checked": "2027-01-01"

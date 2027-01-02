@@ -13,26 +13,7 @@
     "copy function body into caller",
     "the recipe doesn't say 'see page 40', it repeats the sauce steps right there"
   ],
-  "examples": [
-    {
-      "work": "GCC",
-      "kind": "software",
-      "year": null,
-      "how": "Copies function bodies into callers at higher optimization levels."
-    },
-    {
-      "work": "Java HotSpot VM",
-      "kind": "software",
-      "year": null,
-      "how": "Copies small and frequently called methods into their callers at run time."
-    },
-    {
-      "work": "LLVM",
-      "kind": "software",
-      "year": null,
-      "how": "Its inliner replaces calls with function bodies when the cost seems worthwhile."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LLVM's Analysis and Transform Passes",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Inline expansion (Wikipedia)",
+      "title": "Inline expansion",
       "url": "https://en.wikipedia.org/wiki/Inline_expansion",
       "kind": "reference",
       "checked": "2027-01-01"

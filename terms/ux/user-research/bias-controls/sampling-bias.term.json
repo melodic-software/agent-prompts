@@ -1,0 +1,31 @@
+{
+  "term": "Sampling bias",
+  "aka": ["sample selection bias"],
+  "meaning": "The people in a study are not a fair picture of everyone, because some kinds were more likely to be included, so the results lean in one direction.",
+  "definition": "Selection bias in which some population members are likelier than others to enter the sample.",
+  "phrases": [
+    "we only asked loyal customers, and now the results look too good",
+    "online poll says ninety percent agree, but only fans voted",
+    "huge poll predicted the wrong president, how could that happen",
+    "only folks with lots of free time answered, can i still say this is what everybody thinks",
+    "on amazon mostly the thrilled and the furious write reviews, so the stars mislead",
+    "i asked people outside the gym how often they exercise and everyone was super fit",
+    "wrong mix of people asked",
+    "i only tasted the top of the stew and said it's all carrots"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sampling bias",
+      "url": "https://en.wikipedia.org/wiki/Sampling_bias",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "thedecisionlab.com",
+      "url": "https://thedecisionlab.com/biases/survivorship-bias",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

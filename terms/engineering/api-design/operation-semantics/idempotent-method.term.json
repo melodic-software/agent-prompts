@@ -13,14 +13,7 @@
     "put versus post, repeating harmless",
     "math teacher: rounding a rounded number changes nothing, do web calls have that too"
   ],
-  "examples": [
-    {
-      "work": "RFC 9110: HTTP Semantics",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines PUT, DELETE and the safe methods as idempotent."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9110: HTTP Semantics",

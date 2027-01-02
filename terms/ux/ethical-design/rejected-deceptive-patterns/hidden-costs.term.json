@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Dark Patterns at Scale",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Counts shops that revealed extra charges only at checkout."
-    },
-    {
       "work": "Ticketmaster",
       "kind": "website",
       "year": null,
@@ -29,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Wikipedia: Drip pricing",
+      "title": "Drip pricing",
       "url": "https://en.wikipedia.org/wiki/Drip_pricing",
       "kind": "reference",
       "checked": "2027-01-01"

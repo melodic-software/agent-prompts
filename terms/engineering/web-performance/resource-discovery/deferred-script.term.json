@@ -13,14 +13,7 @@
     "run scripts after page parsed",
     "costumes on now, but on stage only once the set is built, in order"
   ],
-  "examples": [
-    {
-      "work": "HTML5 (W3C Recommendation)",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Defines when scripts with the defer attribute run."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HTML Standard: Scripting",

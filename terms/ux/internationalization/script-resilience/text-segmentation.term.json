@@ -13,20 +13,7 @@
     "find word borders without spaces",
     "where do i cut, asks the butcher, when a chinese sentence has no gaps between its words"
   ],
-  "examples": [
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Double-clicking selects one word, also in languages without spaces."
-    },
-    {
-      "work": "Swift",
-      "kind": "software",
-      "year": null,
-      "how": "Counts text by visible characters instead of by stored codes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "UAX #29: Unicode Text Segmentation",
@@ -35,13 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Boundary Analysis, ICU User Guide",
-      "url": "https://unicode-org.github.io/icu/userguide/boundaryanalysis/",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Text segmentation (Wikipedia)",
+      "title": "Text segmentation",
       "url": "https://en.wikipedia.org/wiki/Text_segmentation",
       "kind": "reference",
       "checked": "2027-01-01"

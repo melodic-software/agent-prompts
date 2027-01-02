@@ -13,20 +13,7 @@
     "collect every validation problem before failing",
     "a teacher marks the whole dictation and doesn't hand it back at the first typo"
   ],
-  "examples": [
-    {
-      "work": "Cats",
-      "kind": "software",
-      "year": null,
-      "how": "Its Validated type combines failures instead of stopping at the first."
-    },
-    {
-      "work": "Pydantic",
-      "kind": "software",
-      "year": null,
-      "how": "One validation error lists the problems of all fields."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Working with typed errors, Arrow",

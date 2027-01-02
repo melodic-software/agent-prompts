@@ -21,12 +21,6 @@
       "how": "Keeps compiler results and returns them for identical compilations."
     },
     {
-      "work": "Docker",
-      "kind": "software",
-      "year": null,
-      "how": "Reuses unchanged image layers from earlier builds."
-    },
-    {
       "work": "Gradle",
       "kind": "software",
       "year": null,

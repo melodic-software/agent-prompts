@@ -13,20 +13,7 @@
     "tests before merge required pull request",
     "kids must pass the swim test before joining the others in the deep pool, for code"
   ],
-  "examples": [
-    {
-      "work": "Software Engineering at Google",
-      "kind": "book",
-      "year": 2020,
-      "how": "Explains which tests belong before a change is submitted and why."
-    },
-    {
-      "work": "Prow",
-      "kind": "software",
-      "year": null,
-      "how": "Kubernetes' automation system has a job type that tests proposed changes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ProwJobs (Prow documentation)",

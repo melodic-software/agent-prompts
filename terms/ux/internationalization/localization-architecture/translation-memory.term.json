@@ -1,0 +1,44 @@
+{
+  "term": "Translation memory",
+  "aka": ["TM"],
+  "meaning": "A store of all sentences translated before, which offers the old translation again whenever the same or a similar sentence comes up.",
+  "definition": "Database of previously translated source and target segments, proposed again for identical or similar text.",
+  "phrases": [
+    "we pay again and again for translating the same sentences",
+    "suggest how we translated a similar sentence last year",
+    "translator's program fills in sentences from the previous manual",
+    "new manual is nearly the same as the old one, why pay for all of it again",
+    "trados pops up with an 85% match from an old job",
+    "i begin a line and the program offers what i wrote for it last time",
+    "reuse old translated sentences",
+    "an elephant that never forgets how a sentence was put into french"
+  ],
+  "examples": [
+    {
+      "work": "OmegaT",
+      "kind": "software",
+      "year": null,
+      "how": "Free translation program that suggests earlier translations of similar sentences."
+    },
+    {
+      "work": "Trados Studio",
+      "kind": "software",
+      "year": null,
+      "how": "Professional translation program built around reuse of earlier sentences."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Translation memory",
+      "url": "https://en.wikipedia.org/wiki/Translation_memory",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simplelocalize.io",
+      "url": "https://simplelocalize.io/blog/posts/introducing-translation-memory/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

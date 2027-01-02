@@ -13,14 +13,7 @@
     "callback for new timing entries",
     "subscribe to the browser's stopwatch like to a newsletter"
   ],
-  "examples": [
-    {
-      "work": "web-vitals",
-      "kind": "software",
-      "year": null,
-      "how": "Receives its measurements from the browser through this interface."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Performance Timeline",

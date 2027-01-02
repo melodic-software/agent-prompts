@@ -13,20 +13,7 @@
     "open worldwide database of country formats",
     "an encyclopedia for computers about how every nation writes things"
   ],
-  "examples": [
-    {
-      "work": "Android",
-      "kind": "software",
-      "year": null,
-      "how": "Formats dates and numbers with its data"
-    },
-    {
-      "work": "ICU",
-      "kind": "software",
-      "year": null,
-      "how": "Carries the data inside its formatting libraries"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unicode CLDR Project",

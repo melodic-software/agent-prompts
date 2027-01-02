@@ -13,26 +13,7 @@
     "may two pointers overlap check",
     "i deliver mail, two names can share one mailbox, does a compiler notice that"
   ],
-  "examples": [
-    {
-      "work": "Points-to Analysis in Almost Linear Time",
-      "kind": "paper",
-      "year": 1996,
-      "how": "Presents a fast way to compute what pointers can refer to."
-    },
-    {
-      "work": "GCC",
-      "kind": "software",
-      "year": null,
-      "how": "Uses the types of pointers to rule out overlaps."
-    },
-    {
-      "work": "LLVM",
-      "kind": "software",
-      "year": null,
-      "how": "Optimization passes ask it whether two memory accesses can overlap."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LLVM Alias Analysis Infrastructure",

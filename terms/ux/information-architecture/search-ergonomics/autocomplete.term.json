@@ -19,12 +19,6 @@
       "kind": "website",
       "year": null,
       "how": "Suggests complete searches below the box during typing."
-    },
-    {
-      "work": "Visual Studio Code",
-      "kind": "software",
-      "year": null,
-      "how": "Suggests names and commands while a person writes code."
     }
   ],
   "sources": [
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Autocomplete, Wikipedia",
+      "title": "Autocomplete",
       "url": "https://en.wikipedia.org/wiki/Autocomplete",
       "kind": "reference",
       "checked": "2027-01-01"

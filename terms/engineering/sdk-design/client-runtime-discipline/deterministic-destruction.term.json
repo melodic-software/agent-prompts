@@ -1,0 +1,31 @@
+{
+  "term": "Deterministic destruction",
+  "aka": ["Deterministic finalization", "Deterministic cleanup"],
+  "meaning": "Files, locks and memory are given back at an exactly known moment, as soon as the thing using them goes out of use, not at some unpredictable later time.",
+  "definition": "Guaranteed destructor execution at a predictable point, typically when an object's scope ends.",
+  "phrases": [
+    "file stays locked until some random later moment",
+    "close the connection exactly when the block ends, even after an error",
+    "C++ cleans up at the closing brace, can my language too",
+    "the garbage collector closes my file whenever it likes, i need it closed right now",
+    "swift runs deinit the moment the last reference is gone, java takes its time",
+    "my object prints goodbye when it dies and it is always at the same line",
+    "predictable moment of cleanup",
+    "clean the hotel room the minute the guest leaves, not when housekeeping feels like it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "dev.epicgames.com",
+      "url": "https://dev.epicgames.com/documentation/fortnite/verse-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "C++/CLI",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B/CLI",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

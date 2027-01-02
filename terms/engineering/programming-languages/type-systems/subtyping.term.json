@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "A Behavioral Notion of Subtyping",
-      "kind": "paper",
-      "year": 1994,
-      "how": "Liskov and Wing define when objects of one type may replace another."
-    },
-    {
       "work": "Java",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Subtyping - Wikipedia",
+      "title": "Subtyping",
       "url": "https://en.wikipedia.org/wiki/Subtyping",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "browser sends wanted languages to server",
     "the browser whispers to the shopkeeper which tongues its owner can read"
   ],
-  "examples": [
-    {
-      "work": "RFC 9110: HTTP Semantics",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines the header and its preference weights"
-    },
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Sends the user's language preferences with page requests"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9110: HTTP Semantics",

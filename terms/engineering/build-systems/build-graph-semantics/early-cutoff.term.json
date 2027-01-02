@@ -13,26 +13,7 @@
     "unchanged output stops further rebuilding",
     "one domino wobbles but stays up, so the rest keep standing, for compiling"
   ],
-  "examples": [
-    {
-      "work": "Build Systems à la Carte",
-      "kind": "paper",
-      "year": 2018,
-      "how": "Uses the property to compare build systems."
-    },
-    {
-      "work": "Bazel",
-      "kind": "software",
-      "year": null,
-      "how": "Skips later actions when a rebuilt output is unchanged."
-    },
-    {
-      "work": "Shake",
-      "kind": "software",
-      "year": null,
-      "how": "Stops rebuilding when a result has not changed."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Build Systems à la Carte",

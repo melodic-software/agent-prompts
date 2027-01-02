@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Google Search",
-      "kind": "website",
-      "year": null,
-      "how": "Some information boxes switch between overview and details."
-    },
-    {
       "work": "Windows Task Manager",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Accordion (GUI), Wikipedia",
+      "title": "Accordion (GUI)",
       "url": "https://en.wikipedia.org/wiki/Accordion_(GUI)",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,61 @@
+{
+  "term": "Trust calibration",
+  "aka": [],
+  "meaning": "Helping people rely on a machine exactly as much as it deserves: neither believing everything it says nor ignoring it when it is right.",
+  "definition": "Alignment of a user's trust in a system with its actual reliability.",
+  "phrases": [
+    "people believe the AI even when it is obviously wrong",
+    "how do I get users to doubt the AI at the right moments",
+    "drivers rely too much on the car's assistance system",
+    "half my staff swallow whatever the computer says, the other half never listen to it",
+    "michael in the office drives into the lake because the gps said so",
+    "i never know when to believe it and when i'd better check myself",
+    "believe the machine, but not blindly",
+    "like knowing which friend's advice to follow and which to take with a grain of salt"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Effect of Confidence and Explanation on Accuracy and Trust Calibration in AI-Assisted Decision Making",
+      "url": "https://arxiv.org/abs/2001.02114",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "s11280 021 00916 0",
+      "url": "https://link.springer.com/doi/10.1007/s11280-021-00916-0",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "humanai capstonereport final",
+      "url": "https://ischool.berkeley.edu/sites/default/files/sproject_attachments/humanai_capstonereport-final.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "ojs.aaai.org",
+      "url": "https://ojs.aaai.org/index.php/AIES/article/download/43248/50808/47354",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The University of Southampton",
+      "url": "https://eprints.soton.ac.uk/455517",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Trust Calibration for AI Software Builders",
+      "url": "https://fly.io/blog/trust-calibration-for-ai-software-builders/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The Psychology Of Trust In AI: A Guide To Measuring And Designing For User Confidence",
+      "url": "https://smashingmagazine.com/2025/09/psychology-trust-ai-guide-measuring-designing-user-confidence/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

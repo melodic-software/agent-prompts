@@ -13,14 +13,7 @@
     "html tooltip without closing menu",
     "whispering a tip to someone without interrupting the talk, for little web bubbles"
   ],
-  "examples": [
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Supports the hint type of the popover attribute."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The popover attribute (HTML Standard)",

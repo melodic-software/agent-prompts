@@ -19,30 +19,12 @@
       "kind": "software",
       "year": null,
       "how": "Apps ask at the moment they need camera or location."
-    },
-    {
-      "work": "Claude Code",
-      "kind": "software",
-      "year": null,
-      "how": "Asks before running commands that are not yet allowed."
-    },
-    {
-      "work": "iOS",
-      "kind": "software",
-      "year": null,
-      "how": "Apps must ask before using camera, microphone or location."
     }
   ],
   "sources": [
     {
       "title": "Configure permissions",
       "url": "https://code.claude.com/docs/en/permissions",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Beyond permission prompts: making Claude Code more secure and autonomous",
-      "url": "https://www.anthropic.com/engineering/claude-code-sandboxing",
       "kind": "official",
       "checked": "2027-01-01"
     },

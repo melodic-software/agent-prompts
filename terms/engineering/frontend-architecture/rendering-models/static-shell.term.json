@@ -13,14 +13,7 @@
     "prebuilt page frame with holes",
     "the house frame is already standing when you arrive, the furniture comes by truck"
   ],
-  "examples": [
-    {
-      "work": "Next.js",
-      "kind": "software",
-      "year": null,
-      "how": "Its partial prerendering sends this first, then streams the rest."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Partial prerendering, Vercel",

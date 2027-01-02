@@ -13,26 +13,7 @@
     "js css name changes with content",
     "milk carton with a batch number so nobody drinks the old one, for website files"
   ],
-  "examples": [
-    {
-      "work": "Ruby on Rails",
-      "kind": "software",
-      "year": null,
-      "how": "Its asset pipeline adds a digest to the names of assets."
-    },
-    {
-      "work": "Vite",
-      "kind": "software",
-      "year": null,
-      "how": "Production builds write assets with hashed names."
-    },
-    {
-      "work": "webpack",
-      "kind": "software",
-      "year": null,
-      "how": "Can put a content hash into the names of output files."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Asset Pipeline - Ruby on Rails Guides",

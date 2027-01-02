@@ -13,26 +13,7 @@
     "function branches and loops diagram",
     "subway map of a program, with stations and lines"
   ],
-  "examples": [
-    {
-      "work": "Control Flow Analysis",
-      "kind": "paper",
-      "year": 1970,
-      "how": "Frances Allen's paper made the graph a basis for optimization."
-    },
-    {
-      "work": "Ghidra",
-      "kind": "software",
-      "year": null,
-      "how": "Draws the graph of a function in a decompiled program."
-    },
-    {
-      "work": "IDA Pro",
-      "kind": "software",
-      "year": null,
-      "how": "Its graph view shows a function as connected blocks."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "SPIR-V Specification",

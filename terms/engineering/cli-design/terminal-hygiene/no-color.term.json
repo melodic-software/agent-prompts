@@ -13,20 +13,7 @@
     "plain terminal text for every program",
     "black and white television setting for all my command programs"
   ],
-  "examples": [
-    {
-      "work": "Homebrew",
-      "kind": "software",
-      "year": null,
-      "how": "Prints without color when the variable is set."
-    },
-    {
-      "work": "no-color.org",
-      "kind": "website",
-      "year": null,
-      "how": "States the convention and lists software that follows it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "NO_COLOR",

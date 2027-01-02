@@ -13,26 +13,7 @@
     "child pages inside parent layout url",
     "russian dolls for pages: the outer doll stays while i swap the inner one"
   ],
-  "examples": [
-    {
-      "work": "Ember.js",
-      "kind": "software",
-      "year": null,
-      "how": "Its router places child templates inside the parent's outlet."
-    },
-    {
-      "work": "Next.js",
-      "kind": "software",
-      "year": null,
-      "how": "Folders inside folders create nested segments with their own layouts."
-    },
-    {
-      "work": "React Router",
-      "kind": "software",
-      "year": null,
-      "how": "Child routes appear in the parent's outlet."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Nested Routes, Vue Router",

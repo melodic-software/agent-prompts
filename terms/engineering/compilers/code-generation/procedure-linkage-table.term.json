@@ -13,25 +13,12 @@
     "elf jump stubs for external functions",
     "switchboard inside a program that forwards calls because nobody knew the extension beforehand"
   ],
-  "examples": [
-    {
-      "work": "Linkers and Loaders",
-      "kind": "book",
-      "year": 1999,
-      "how": "Explains how ELF programs call shared library functions through it."
-    },
-    {
-      "work": "GNU Binutils",
-      "kind": "software",
-      "year": null,
-      "how": "Its disassembler marks calls through this table with the suffix @plt."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ld.so(8)",
       "url": "https://man7.org/linux/man-pages/man8/ld.so.8.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {

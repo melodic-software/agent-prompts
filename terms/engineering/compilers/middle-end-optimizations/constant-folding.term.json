@@ -13,26 +13,7 @@
     "compiler precalculates literal numbers",
     "the sum was already solved before the computer got to it, who did that"
   ],
-  "examples": [
-    {
-      "work": "CPython",
-      "kind": "software",
-      "year": null,
-      "how": "Computes simple constant arithmetic when it compiles source to bytecode."
-    },
-    {
-      "work": "GCC",
-      "kind": "software",
-      "year": null,
-      "how": "Replaces constant arithmetic with its result."
-    },
-    {
-      "work": "javac",
-      "kind": "software",
-      "year": null,
-      "how": "Joins constant strings and computes constant expressions while compiling."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Microsoft Learn: Query processing architecture guide",

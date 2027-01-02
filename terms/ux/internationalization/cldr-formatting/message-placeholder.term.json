@@ -1,0 +1,31 @@
+{
+  "term": "Message placeholder",
+  "aka": ["placeholder", "message argument"],
+  "meaning": "In “Hello {name}, you have {count} letters”, the parts in braces are gaps that the program fills in, and translators may move but not translate.",
+  "definition": "Variable slot in a translatable message, filled at run time with a name, number or date.",
+  "phrases": [
+    "app greets me with “Hello {name}” instead of my name",
+    "leave a gap in a sentence for the user's name",
+    "translator changed the word in braces and the text broke",
+    "how do i tell translators which bits of the sentence they must leave alone",
+    "newsletter that started with dear %FIRSTNAME% at the top",
+    "there is a %s in the middle of the sentence, what is it for",
+    "curly brackets inside text to translate",
+    "like the blank line in a form letter where the name goes, but in software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LDML Part 9: MessageFormat (Unicode)",
+      "url": "https://www.unicode.org/reports/tr35/tr35-messageFormat.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simplelocalize.io",
+      "url": "https://simplelocalize.io/blog/posts/manage-arb-translation-files-flutter/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

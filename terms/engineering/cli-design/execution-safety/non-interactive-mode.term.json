@@ -13,26 +13,7 @@
     "never ask, just run through",
     "babysitter gets all instructions on the fridge, so that the program never has to call me"
   ],
-  "examples": [
-    {
-      "work": "Debian",
-      "kind": "software",
-      "year": null,
-      "how": "Its package configuration can run without asking any questions."
-    },
-    {
-      "work": "GnuPG",
-      "kind": "software",
-      "year": null,
-      "how": "Has a batch option under which it never asks."
-    },
-    {
-      "work": "OpenSSH",
-      "kind": "software",
-      "year": null,
-      "how": "Can be told to fail instead of asking for a password."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Linker (computing)",

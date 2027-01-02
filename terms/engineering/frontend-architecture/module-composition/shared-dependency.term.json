@@ -13,14 +13,7 @@
     "one common library for all bundles",
     "camping group agrees on one stove instead of everyone packing their own"
   ],
-  "examples": [
-    {
-      "work": "webpack",
-      "kind": "software",
-      "year": null,
-      "how": "Its Module Federation plugin lets builds declare common libraries."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Module Federation, webpack",

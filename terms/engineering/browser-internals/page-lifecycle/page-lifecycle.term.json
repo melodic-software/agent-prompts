@@ -13,14 +13,7 @@
     "tab active hidden asleep thrown away",
     "egg, caterpillar, cocoon, butterfly, what are the stages of a browser tab"
   ],
-  "examples": [
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Freezes or discards background tabs to save resources."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Page Lifecycle API",
@@ -31,12 +24,6 @@
     {
       "title": "Page Lifecycle",
       "url": "https://wicg.github.io/page-lifecycle/",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Back/forward cache, web.dev",
-      "url": "https://web.dev/articles/bfcache",
       "kind": "official",
       "checked": "2027-01-01"
     }

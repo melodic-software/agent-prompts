@@ -1,0 +1,37 @@
+{
+  "term": "Concrete syntax tree",
+  "aka": ["CST", "Parse tree"],
+  "meaning": "A branching breakdown of code that follows the language's grammar step by step and keeps every bracket, comma and keyword exactly as written.",
+  "definition": "Tree showing how grammar rules derive source text, retaining every token.",
+  "phrases": [
+    "keep every bracket and comma when turning code into a structure",
+    "tool must change one name and leave my formatting alone",
+    "diagram that shows how grammar rules produce a whole sentence of code",
+    "my formatter eats the comments, i need a structure that loses nothing",
+    "tree-sitter shows nodes even for the commas in my file",
+    "even the semicolon has its own little branch in the diagram",
+    "code tree with every single token",
+    "a watchmaker takes it apart but lays out every screw, now with source code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "web.mit.edu",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/18-regex-grammars/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "www-old.cs.utah.edu",
+      "url": "https://www-old.cs.utah.edu/plt/publications/ismm04-wf.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Parse tree",
+      "url": "https://en.wikipedia.org/wiki/Parse_tree",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

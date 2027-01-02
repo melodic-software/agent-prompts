@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Bazel",
-      "kind": "software",
-      "year": null,
-      "how": "Can read and write build results on a shared server."
-    },
-    {
       "work": "Gradle",
       "kind": "software",
       "year": null,
       "how": "Its build cache can be shared between machines over HTTP."
-    },
-    {
-      "work": "Turborepo",
-      "kind": "software",
-      "year": null,
-      "how": "Can share task results between team members and CI."
     }
   ],
   "sources": [
@@ -44,12 +32,6 @@
       "title": "Build Cache - Gradle User Manual",
       "url": "https://docs.gradle.org/current/userguide/build_cache.html",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Software Engineering at Google, chapter 18: Build Systems and Build Philosophy",
-      "url": "https://abseil.io/resources/swe-book/html/ch18.html",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

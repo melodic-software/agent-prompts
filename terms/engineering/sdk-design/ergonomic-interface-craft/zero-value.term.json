@@ -13,14 +13,7 @@
     "what unset variables contain go",
     "fresh scoreboard already shows 0 to 0 though nobody touched it"
   ],
-  "examples": [
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Variables declared without an initial value receive one determined by their type."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Go Programming Language Specification",

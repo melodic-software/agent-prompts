@@ -13,20 +13,7 @@
     "script tag curly brackets schema.org product",
     "baker here, somebody said my cake page needs a code note only google can read"
   ],
-  "examples": [
-    {
-      "work": "JSON-LD 1.1",
-      "kind": "standard",
-      "year": 2020,
-      "how": "The W3C Recommendation that defines the current format."
-    },
-    {
-      "work": "Google Search",
-      "kind": "website",
-      "year": null,
-      "how": "Reads such blocks in pages to build rich results."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "JSON-LD 1.1 - W3C",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "JSON-LD - Wikipedia",
+      "title": "JSON-LD",
       "url": "https://en.wikipedia.org/wiki/JSON-LD",
       "kind": "reference",
       "checked": "2027-01-01"

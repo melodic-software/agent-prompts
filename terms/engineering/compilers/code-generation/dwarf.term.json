@@ -13,26 +13,7 @@
     "debug information format elf files",
     "programmer thing named after snow white's little friends, goes together with elf"
   ],
-  "examples": [
-    {
-      "work": "DWARF Version 5",
-      "kind": "standard",
-      "year": 2017,
-      "how": "Defines the format and how tools read it."
-    },
-    {
-      "work": "GDB",
-      "kind": "software",
-      "year": null,
-      "how": "Reads it to show source lines and variables of a stopped program."
-    },
-    {
-      "work": "LLDB",
-      "kind": "software",
-      "year": null,
-      "how": "Reads it to link machine code back to the source."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DWARF Debugging Information Format",

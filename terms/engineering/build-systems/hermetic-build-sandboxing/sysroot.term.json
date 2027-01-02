@@ -13,26 +13,7 @@
     "pretend root folder for cross compiling",
     "doll's house copy of the other computer, so my tools think they live there"
   ],
-  "examples": [
-    {
-      "work": "Android NDK",
-      "kind": "software",
-      "year": null,
-      "how": "Includes the system headers and libraries of Android in such a folder."
-    },
-    {
-      "work": "GCC",
-      "kind": "software",
-      "year": null,
-      "how": "Accepts the folder through a command-line option."
-    },
-    {
-      "work": "Yocto Project",
-      "kind": "software",
-      "year": null,
-      "how": "Prepares one for each recipe that it builds."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cross-compilation using Clang",

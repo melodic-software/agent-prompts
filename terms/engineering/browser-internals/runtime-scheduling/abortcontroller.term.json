@@ -13,14 +13,7 @@
     "javascript cancel running request",
     "head chef calls off table six and every cook drops it, can code do that"
   ],
-  "examples": [
-    {
-      "work": "Node.js",
-      "kind": "software",
-      "year": null,
-      "how": "Its built-in fetch accepts the signal of such a controller to cancel requests."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DOM Standard",

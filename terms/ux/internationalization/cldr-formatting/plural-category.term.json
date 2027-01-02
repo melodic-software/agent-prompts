@@ -1,0 +1,31 @@
+{
+  "term": "Plural category",
+  "aka": ["CLDR plural category"],
+  "meaning": "One of up to six labeled boxes, such as one, few or many, into which a language sorts amounts that need the same word form.",
+  "definition": "One of zero, one, two, few, many or other, grouping numbers that take the same plural form.",
+  "phrases": [
+    "what do few and many mean in this translation file",
+    "why does Polish need more versions of \"5 files\" than English",
+    "translation tool asks me for zero, one, two, few, many and other",
+    "our arabic translator says two text slots are not enough, she needs six",
+    "android strings.xml has quantity=few and quantity=other in it",
+    "little boxes labeled one, two, few, many and i have to fill each of them",
+    "one few many other labels",
+    "sorting numbers into bins where the same word ending fits, like in maths class"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UTS #35 Part 3: Numbers",
+      "url": "https://www.unicode.org/reports/tr35/tr35-numbers.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simplelocalize.io",
+      "url": "https://simplelocalize.io/blog/posts/android-strings-localization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

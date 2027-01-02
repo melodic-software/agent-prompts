@@ -13,20 +13,7 @@
     "join adjacent loops same range",
     "the postman takes letters and parcels on one walk, my program goes down the street twice"
   ],
-  "examples": [
-    {
-      "work": "Halide",
-      "kind": "software",
-      "year": null,
-      "how": "Lets programmers merge the loops of image processing stages."
-    },
-    {
-      "work": "LLVM",
-      "kind": "software",
-      "year": null,
-      "how": "Contains a pass that merges neighboring loops."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LLVM's Analysis and Transform Passes",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Loop fission and fusion (Wikipedia)",
+      "title": "Loop fusion",
       "url": "https://en.wikipedia.org/wiki/Loop_fusion",
       "kind": "reference",
       "checked": "2027-01-01"

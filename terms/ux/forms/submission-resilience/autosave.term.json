@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "The Legend of Zelda: Breath of the Wild",
-      "kind": "game",
-      "year": 2017,
-      "how": "Progress is stored regularly, and recent states can be loaded after a mistake."
-    },
-    {
       "work": "Google Docs",
       "kind": "software",
       "year": null,
       "how": "Changes to a document are stored while the user types."
-    },
-    {
-      "work": "Visual Studio Code",
-      "kind": "software",
-      "year": null,
-      "how": "An option stores edited files without a save command."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Autosave, Wikipedia",
+      "title": "Autosave",
       "url": "https://en.wikipedia.org/wiki/Autosave",
       "kind": "reference",
       "checked": "2027-01-01"

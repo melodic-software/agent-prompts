@@ -1,0 +1,49 @@
+{
+  "term": "ASCII",
+  "aka": ["American Standard Code for Information Interchange"],
+  "meaning": "The old numbering of keyboard characters, where capital A is 65, which covers English but no accents, umlauts or emoji.",
+  "definition": "Seven-bit character encoding of 128 codes for English letters, digits, punctuation and control characters.",
+  "phrases": [
+    "why is capital A number 65",
+    "old text standard without accents or umlauts",
+    "username may only contain plain English letters and digits",
+    "accented names turn into garbage in our ancient system",
+    "the chart in the back of old basic manuals listing letter numbers",
+    "i print the code of a lowercase a and get 97",
+    "seven bit 128 characters english table",
+    "the alphabet secret numbers computers used before emoji"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ciir.cs.umass.edu",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RFC 3986: Uniform Resource Identifier (URI): Generic Syntax | RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc3986",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fuzzing with Grammars - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/Grammars.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Notation (IEKO)",
+      "url": "https://www.isko.org/cyclo/notation.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

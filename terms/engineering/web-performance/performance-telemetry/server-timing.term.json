@@ -13,14 +13,7 @@
     "response header backend step durations",
     "the kitchen prints on the bill how long chopping, cooking and plating took"
   ],
-  "examples": [
-    {
-      "work": "Chrome DevTools",
-      "kind": "software",
-      "year": null,
-      "how": "Lists durations reported by the server in a request's timing view."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Server Timing - W3C",

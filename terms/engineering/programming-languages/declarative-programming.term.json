@@ -1,0 +1,43 @@
+{
+  "term": "Declarative programming",
+  "aka": [],
+  "meaning": "Writing code that says what you want to end up with, and leaving the computer to work out the steps.",
+  "definition": "Programming paradigm that expresses the desired result without specifying the control flow that computes it.",
+  "phrases": [
+    "say what I want instead of how to do it in code",
+    "why does a database query not list the steps",
+    "code that describes the result and not the steps",
+    "i am tired of writing every step and just want to state the outcome",
+    "like sql select or html where you describe what should appear",
+    "my config file lists how things should be and the tool figures it out",
+    "describe desired result not steps",
+    "like ordering a dish instead of telling the chef how to cook"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pipeline Syntax",
+      "url": "https://www.jenkins.io/doc/book/pipeline/syntax/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GitHub - tc39/proposal-signals: A proposal to add signals to JavaScript. · GitHub",
+      "url": "https://github.com/tc39/proposal-signals",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

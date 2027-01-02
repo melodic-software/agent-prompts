@@ -1,0 +1,31 @@
+{
+  "term": "Sort order",
+  "aka": [],
+  "meaning": "The rule that decides which item comes first and which comes last, such as cheapest first, newest first or A to Z.",
+  "definition": "Ordering of a collection by sort key and ascending or descending direction.",
+  "phrases": [
+    "why is this product on top and not the cheapest one",
+    "choose whether newest or oldest comes first",
+    "online shop jumps back to \"recommended\" after I choose a size",
+    "newest mail hides at the very bottom and i go down each time",
+    "amazon menu with price low to high, newest arrivals or customer rating",
+    "i choose a to z and anna jumps to the top",
+    "which item comes first rule",
+    "kids lined up smallest to tallest or the other way, but things on a page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Apache Iceberg: Table Spec",
+      "url": "https://iceberg.apache.org/spec/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/browse-and-download-motionvfx-effects-ver6962d0413/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "term": "Accessible authentication",
+  "aka": [],
+  "meaning": "Signing in without having to remember a password, retype a code or solve a puzzle, so that people with memory or thinking difficulties can get in.",
+  "definition": "WCAG criterion barring cognitive function tests from login unless an alternative or assisting mechanism exists.",
+  "phrases": [
+    "login page blocks pasting my password and I cannot remember it",
+    "I want people with memory problems to be able to log in",
+    "puzzle with distorted letters keeps me out of my account",
+    "since my stroke i cannot remember codes, how can websites still let me in",
+    "opening my bank with just my face on the iphone, nothing to remember",
+    "i click a link in my email and i am in, no password needed",
+    "login without remembering or puzzles",
+    "sign-in that the lady i care for, who has dementia, can manage alone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 3.3.8: Accessible Authentication (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

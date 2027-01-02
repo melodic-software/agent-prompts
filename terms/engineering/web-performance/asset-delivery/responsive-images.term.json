@@ -13,15 +13,14 @@
     "browser picks picture size, crop, format",
     "one picture for the watch, one for the phone, one for the tv, website decides"
   ],
-  "examples": [
-    {
-      "work": "WordPress",
-      "kind": "software",
-      "year": null,
-      "how": "Offers several sizes of uploaded photos to the browser automatically."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "> Documentation index: https://web.dev/articles/llms.txt",
+      "url": "https://web.dev/articles/serve-responsive-images.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
     {
       "title": "Responsive images - MDN",
       "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images",
@@ -29,10 +28,10 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "dev.to",
-      "url": "https://dev.to/bnevilleoneill/jank-free-page-loading-with-media-aspect-ratios-3imn",
-      "kind": "community",
-      "checked": "2027-01-01"
+      "title": "responsive images",
+      "url": "https://www.debugbear.com/blog/responsive-images",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

@@ -13,20 +13,7 @@
     "evaluation keeps expression type theorem",
     "water may go from glass to glass but must never turn into sand on the way"
   ],
-  "examples": [
-    {
-      "work": "Types and Programming Languages",
-      "kind": "book",
-      "year": 2002,
-      "how": "Proves it for many small languages, together with progress."
-    },
-    {
-      "work": "A Syntactic Approach to Type Soundness",
-      "kind": "paper",
-      "year": 1994,
-      "how": "Wright and Felleisen base safety proofs on subject reduction."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "StlcProp: Properties of STLC, Software Foundations",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Type safety - Wikipedia",
+      "title": "Type safety",
       "url": "https://en.wikipedia.org/wiki/Type_safety",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "wrong stored reply served to everyone",
     "someone wrote a wrong number in the office phone list and we all called the crook"
   ],
-  "examples": [
-    {
-      "work": "Practical Web Cache Poisoning",
-      "kind": "paper",
-      "year": 2018,
-      "how": "Shows how unnoticed request parts can plant harmful pages in web caches."
-    },
-    {
-      "work": "Kaminsky DNS vulnerability",
-      "kind": "event",
-      "year": 2008,
-      "how": "Revealed an efficient way to plant false addresses in name servers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9111: HTTP Caching",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Cache poisoning, Wikipedia",
+      "title": "Cache poisoning",
       "url": "https://en.wikipedia.org/wiki/Cache_poisoning",
       "kind": "reference",
       "checked": "2027-01-01"

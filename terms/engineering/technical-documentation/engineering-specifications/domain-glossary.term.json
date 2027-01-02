@@ -13,14 +13,7 @@
     "project vocabulary with agreed definitions",
     "changing hospitals, where's the little booklet with all the words they use here"
   ],
-  "examples": [
-    {
-      "work": "Kubernetes documentation",
-      "kind": "website",
-      "year": null,
-      "how": "Includes a standardized list that defines the project's own terms."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "scikit-learn.org",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Glossary - Wikipedia",
+      "title": "Glossary",
       "url": "https://en.wikipedia.org/wiki/Glossary",
       "kind": "reference",
       "checked": "2027-01-01"

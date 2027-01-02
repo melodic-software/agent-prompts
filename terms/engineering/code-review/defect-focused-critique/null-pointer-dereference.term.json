@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Google Cloud outage of June 2025",
-      "kind": "event",
-      "year": 2025,
-      "how": "Blank policy fields crashed a central service and disrupted many products."
-    },
-    {
       "work": "Java",
       "kind": "software",
       "year": null,
@@ -47,7 +41,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Null pointer dereference (Wikipedia)",
+      "title": "Null pointer dereference",
       "url": "https://en.wikipedia.org/wiki/Null_pointer_dereference",
       "kind": "reference",
       "checked": "2027-01-01"

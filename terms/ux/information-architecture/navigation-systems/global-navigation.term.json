@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Apple",
-      "kind": "website",
-      "year": null,
-      "how": "One bar with the product families sits atop the site's pages."
-    },
-    {
       "work": "BBC",
       "kind": "website",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Web navigation - Wikipedia",
+      "title": "Web navigation",
       "url": "https://en.wikipedia.org/wiki/Web_navigation",
       "kind": "reference",
       "checked": "2027-01-01"

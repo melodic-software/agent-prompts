@@ -13,32 +13,7 @@
     "automatically run again on file change",
     "a dog that sleeps beside my files and jumps up whenever i change one"
   ],
-  "examples": [
-    {
-      "work": "Jest",
-      "kind": "software",
-      "year": null,
-      "how": "Can rerun the tests related to changed files."
-    },
-    {
-      "work": "Node.js",
-      "kind": "software",
-      "year": null,
-      "how": "Can restart a program when its files change."
-    },
-    {
-      "work": "TypeScript",
-      "kind": "software",
-      "year": null,
-      "how": "The compiler can stay running and recompile after each change."
-    },
-    {
-      "work": "Vitest",
-      "kind": "software",
-      "year": null,
-      "how": "Reruns affected tests during development when files change."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Command-line API, Node.js",

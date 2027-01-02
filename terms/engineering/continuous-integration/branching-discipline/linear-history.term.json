@@ -13,14 +13,7 @@
     "rebase no merge commits straight log",
     "our project's diary should go day after day with no side stories"
   ],
-  "examples": [
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "A branch rule can forbid merge commits"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "About protected branches - GitHub Docs",

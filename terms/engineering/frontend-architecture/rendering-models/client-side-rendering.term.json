@@ -1,0 +1,31 @@
+{
+  "term": "Client-side rendering",
+  "aka": ["CSR"],
+  "meaning": "The server sends an almost empty page, and the visitor's own browser builds everything you see with code, so the screen stays blank until that code has run.",
+  "definition": "Rendering in the browser, where JavaScript builds the DOM after loading code and data.",
+  "phrases": [
+    "page source is almost empty but the site shows content",
+    "white screen until all the JavaScript has loaded",
+    "web app where the browser builds the page itself",
+    "search engines see my site with no text because it comes out blank without scripts",
+    "create react app gives me a page with just one empty root element",
+    "i turned javascript off and the whole site was white",
+    "empty html, javascript draws everything",
+    "ikea style website, they send the parts and my computer has to put it together"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rendering on the Web - web.dev",
+      "url": "https://web.dev/articles/rendering-on-the-web",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simplelocalize.io",
+      "url": "https://simplelocalize.io/blog/posts/internationalization-guide-software-localization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

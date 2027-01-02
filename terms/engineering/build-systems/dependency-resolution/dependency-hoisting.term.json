@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "npm",
-      "kind": "software",
-      "year": null,
-      "how": "Shared packages are placed high in the node_modules tree."
-    },
-    {
       "work": "pnpm",
       "kind": "software",
       "year": null,
       "how": "Uses a linked layout by default and offers settings for hoisting."
-    },
-    {
-      "work": "Yarn",
-      "kind": "software",
-      "year": null,
-      "how": "Workspaces can share packages from the root folder."
     }
   ],
   "sources": [

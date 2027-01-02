@@ -13,14 +13,7 @@
     "host app loading other teams' apps",
     "like the mall building itself with entrance and signs, the shops inside belong to others"
   ],
-  "examples": [
-    {
-      "work": "single-spa",
-      "kind": "software",
-      "year": null,
-      "how": "Its root config registers the separate apps and starts them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Module Federation, webpack",

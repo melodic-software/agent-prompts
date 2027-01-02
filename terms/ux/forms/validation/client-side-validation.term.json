@@ -13,14 +13,7 @@
     "browser checks entries before sending",
     "doorman looks at my papers before i even get into the office, for a website"
   ],
-  "examples": [
-    {
-      "work": "HTML5 (W3C Recommendation)",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Defines rules that browsers can check before a form is sent."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Client-side form validation (MDN)",

@@ -1,0 +1,61 @@
+{
+  "term": "Object code",
+  "aka": [],
+  "meaning": "What comes out when one code file is translated for the computer: machine instructions, but not yet a finished program.",
+  "definition": "Compiler or assembler output, usually relocatable machine code not yet linked into an executable.",
+  "phrases": [
+    "what is inside the .o files my build creates",
+    "result of translating one source file, before it can run",
+    "half-finished machine instructions between source and program",
+    "do i have to rebuild everything or just the file i changed",
+    "the .obj files visual studio leaves in the debug folder",
+    "opening it shows unreadable bytes, and double clicking does nothing",
+    "compiled machine code not yet linked",
+    "puzzle pieces the computer can read but not joined up yet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "An Introduction to Speculative Optimization in V8 · Benedikt Meurer",
+      "url": "https://benediktmeurer.de/2017/12/13/an-introduction-to-speculative-optimization-in-v8/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Baseline Interpreter: a faster JS interpreter in Firefox 70 - Mozilla Hacks - the Web developer blog",
+      "url": "https://hacks.mozilla.org/2019/08/the-baseline-interpreter-a-faster-js-interpreter-in-firefox-70/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "User Guide for AMDGPU Backend - LLVM",
+      "url": "https://llvm.org/docs/AMDGPUUsage.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "License — Ren'Py Documentation",
+      "url": "https://www.renpy.org/doc/html/license.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mocha(R) 2026.5 User Guide | Boris FX",
+      "url": "https://borisfx.com/documentation/mocha/2026.5.0/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nuke Third Party Libraries and Fonts",
+      "url": "https://learn.foundry.com/nuke/17.1/content/resources/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

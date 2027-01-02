@@ -1,0 +1,43 @@
+{
+  "term": "Expression (programming)",
+  "aka": ["expression"],
+  "meaning": "A piece of code that works out to a result, like a small sum you could replace by its answer.",
+  "definition": "Combination of values, variables, operators and calls that evaluates to a value.",
+  "phrases": [
+    "piece of code that gives back a value",
+    "is 2 + 3 * x a statement or something else",
+    "what can I put on the right side of an equals sign",
+    "i want to put a calculation directly where a value goes",
+    "typing a formula in a spreadsheet cell that turns into a number",
+    "the console shows an answer as soon as i type a sum",
+    "code fragment that produces a result",
+    "like the part of a maths sentence you can work out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "State Chart XML (SCXML): State Machine Notation for Control Abstraction",
+      "url": "https://www.w3.org/TR/scxml/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cs.au.dk",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RBD Spring Constraint",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/rbdspringconstraint.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Query Processing Architecture Guide - SQL Server | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/query-processing-architecture-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

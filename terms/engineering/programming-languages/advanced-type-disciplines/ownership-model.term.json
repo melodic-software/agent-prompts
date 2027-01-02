@@ -13,20 +13,7 @@
     "who cleans up which object",
     "shared flat, a list of who washes which pot and who may only cook with it"
   ],
-  "examples": [
-    {
-      "work": "C++ Core Guidelines",
-      "kind": "website",
-      "year": null,
-      "how": "Advises showing ownership through smart pointers, not raw pointers."
-    },
-    {
-      "work": "Rust",
-      "kind": "software",
-      "year": null,
-      "how": "Every value has one owner, and is dropped when the owner goes away."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "What Is Ownership?, The Rust Programming Language",

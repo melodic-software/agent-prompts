@@ -13,26 +13,7 @@
     "old feature discouraged, still working",
     "the old road is still open, but the sign tells you to take the new one, for software"
   ],
-  "examples": [
-    {
-      "work": "Java",
-      "kind": "software",
-      "year": null,
-      "how": "Has an annotation that marks discouraged classes and methods."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Publishes rules for how long discouraged API versions stay available."
-    },
-    {
-      "work": "MDN Web Docs",
-      "kind": "website",
-      "year": null,
-      "how": "Marks web features that should no longer be used."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Kubernetes Deprecation Policy",

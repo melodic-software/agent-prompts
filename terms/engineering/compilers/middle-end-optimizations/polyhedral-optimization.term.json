@@ -13,20 +13,7 @@
     "geometry based loop nest reordering",
     "i teach geometry, can a slanted cut through a cube really speed up a program"
   ],
-  "examples": [
-    {
-      "work": "GCC",
-      "kind": "software",
-      "year": null,
-      "how": "Its Graphite framework transforms loops in this way."
-    },
-    {
-      "work": "LLVM Polly",
-      "kind": "software",
-      "year": null,
-      "how": "Optimizes loops and memory access with the polyhedral model."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Polly",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Polytope model",
+      "title": "Polyhedral model",
       "url": "https://en.wikipedia.org/wiki/Polyhedral_model",
       "kind": "reference",
       "checked": "2027-01-01"

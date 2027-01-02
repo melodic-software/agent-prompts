@@ -13,20 +13,7 @@
     "abbreviation for approving someone's code",
     "like the chef shouting plate is fine, send it out, only shortened by programmers"
   ],
-  "examples": [
-    {
-      "work": "Software Engineering at Google",
-      "kind": "book",
-      "year": 2020,
-      "how": "Describes it as one of the approvals a change needs at Google."
-    },
-    {
-      "work": "Gerrit",
-      "kind": "software",
-      "year": null,
-      "how": "Its highest code review vote reads \"Looks good to me, approved\"."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Speed of Code Reviews, Google Engineering Practices",

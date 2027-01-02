@@ -13,20 +13,7 @@
     "formal execution rules single steps",
     "a flipbook of a running program where each page changes just one bit"
   ],
-  "examples": [
-    {
-      "work": "WebAssembly Core Specification",
-      "kind": "standard",
-      "year": 2019,
-      "how": "Defines execution formally with reduction rules."
-    },
-    {
-      "work": "A Structural Approach to Operational Semantics",
-      "kind": "paper",
-      "year": 1981,
-      "how": "Gordon Plotkin's lecture notes define languages by rules for transitions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Smallstep - Software Foundations",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Operational semantics - Wikipedia",
+      "title": "Operational semantics",
       "url": "https://en.wikipedia.org/wiki/Operational_semantics",
       "kind": "reference",
       "checked": "2027-01-01"

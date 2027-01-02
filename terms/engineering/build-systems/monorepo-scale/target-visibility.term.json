@@ -13,37 +13,12 @@
     "allowed users list for build module",
     "guest list at the door of our code, other departments stay outside"
   ],
-  "examples": [
-    {
-      "work": "Bazel",
-      "kind": "software",
-      "year": null,
-      "how": "Targets have a visibility attribute that the build enforces."
-    },
-    {
-      "work": "Buck2",
-      "kind": "software",
-      "year": null,
-      "how": "Targets list the patterns of targets that may depend on them."
-    },
-    {
-      "work": "Pants",
-      "kind": "software",
-      "year": null,
-      "how": "Supports rules on which targets may depend on others."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Bazel: Visibility",
       "url": "https://bazel.build/concepts/visibility",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Software Engineering at Google, chapter 18: Build Systems and Build Philosophy",
-      "url": "https://abseil.io/resources/swe-book/html/ch18.html",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

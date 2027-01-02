@@ -13,20 +13,7 @@
     "code for language plus country habits",
     "one little label that tells the machine to talk and count like the swiss"
   ],
-  "examples": [
-    {
-      "work": "Java",
-      "kind": "software",
-      "year": null,
-      "how": "Represents language and region as a locale object"
-    },
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "Uses names such as en_US.UTF-8 for language settings"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "UTS #35: Unicode Locale Data Markup Language",

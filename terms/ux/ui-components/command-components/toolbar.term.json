@@ -13,26 +13,7 @@
     "row of icons common commands",
     "a rail over the workbench with the things you grab most, but in a program"
   ],
-  "examples": [
-    {
-      "work": "RollerCoaster Tycoon",
-      "kind": "game",
-      "year": 1999,
-      "how": "Rows of picture buttons open the building and management windows."
-    },
-    {
-      "work": "Adobe Acrobat",
-      "kind": "software",
-      "year": null,
-      "how": "Icons for common reading tasks stay beside or above the page."
-    },
-    {
-      "work": "Google Docs",
-      "kind": "software",
-      "year": null,
-      "how": "A row of formatting icons sits above the document."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Toolbar Pattern, ARIA Authoring Practices Guide",

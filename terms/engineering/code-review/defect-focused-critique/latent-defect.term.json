@@ -1,0 +1,37 @@
+{
+  "term": "Latent defect",
+  "aka": ["Latent bug", "Dormant defect"],
+  "meaning": "A mistake has been sitting in the program for years without anybody noticing, because nothing ever triggered it until now.",
+  "definition": "Defect present in a product that has not yet caused a failure.",
+  "phrases": [
+    "this error was always in the code but nobody ever hit it",
+    "a harmless change suddenly exposed a mistake that is years old",
+    "our rocket software worked for years, then failed on the newer model",
+    "customer found a fault that was there since version one, how did it hide",
+    "y2k, two-digit years slept in the programs for decades until the date came close",
+    "the wrong line is ten years old and only today somebody ran into it",
+    "hidden old bug never triggered",
+    "a crack in the program that was behind the wallpaper for years"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Avoiding fallback in distributed systems (Amazon Builders' Library)",
+      "url": "https://aws.amazon.com/builders-library/avoiding-fallback-in-distributed-systems/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "atlassian.com",
+      "url": "https://www.atlassian.com/incident-management/handbook/postmortems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sre.google",
+      "url": "https://sre.google/sre-book/example-postmortem/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

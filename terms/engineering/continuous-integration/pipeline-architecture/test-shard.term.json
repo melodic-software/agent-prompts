@@ -13,20 +13,7 @@
     "one numbered slice of tests",
     "four teachers share the exams to correct, what do you call my pile"
   ],
-  "examples": [
-    {
-      "work": "Bazel",
-      "kind": "software",
-      "year": null,
-      "how": "Tells each test process which portion it has to run."
-    },
-    {
-      "work": "Playwright",
-      "kind": "software",
-      "year": null,
-      "how": "Can run one numbered portion of the tests per machine."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Sharding (Playwright)",

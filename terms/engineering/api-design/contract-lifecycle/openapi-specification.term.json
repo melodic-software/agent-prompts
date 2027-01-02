@@ -19,18 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Generates an OpenAPI document and interactive documentation from Python code."
-    },
-    {
-      "work": "GitHub REST API",
-      "kind": "software",
-      "year": null,
-      "how": "GitHub publishes an OpenAPI description of it."
-    },
-    {
-      "work": "Swagger UI",
-      "kind": "software",
-      "year": null,
-      "how": "Turns a description into a web page with requests to try."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "OpenAPI Specification (Wikipedia)",
+      "title": "OpenAPI Specification",
       "url": "https://en.wikipedia.org/wiki/OpenAPI_Specification",
       "kind": "reference",
       "checked": "2027-01-01"

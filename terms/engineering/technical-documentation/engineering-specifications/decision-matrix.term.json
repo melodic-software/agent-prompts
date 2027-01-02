@@ -1,0 +1,31 @@
+{
+  "term": "Decision matrix",
+  "aka": [],
+  "meaning": "A table with the options on one side and what matters to us on the other; each box gets points, important columns count more, and totals are compared.",
+  "definition": "Table scoring options against shared criteria, usually weighted by importance, to rank them.",
+  "phrases": [
+    "give points to each apartment for price, size and noise, then add up",
+    "compare options fairly when some factors matter more than others",
+    "choosing between four laptops with a spreadsheet of scores",
+    "i cannot pick between three jobs, salary matters most but the commute counts too",
+    "consumer reports rates products in several categories and gives one overall score",
+    "i multiply each score by its importance and the highest sum wins",
+    "options versus criteria points table",
+    "my daughter rates puppies by fur, size and barking and then adds it all up"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "nasa.gov",
+      "url": "https://www.nasa.gov/reference/system-engineering-handbook-appendix/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Decision matrix",
+      "url": "https://en.wikipedia.org/wiki/Decision_matrix",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

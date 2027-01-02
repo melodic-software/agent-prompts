@@ -1,0 +1,31 @@
+{
+  "term": "Non-Gregorian calendar",
+  "aka": [],
+  "meaning": "Dates on the screen use another way of counting years and months than the usual January-to-December one, so this year has a completely different number.",
+  "definition": "Calendar other than the Gregorian, such as the Hijri, Hebrew, Persian or Buddhist calendar.",
+  "phrases": [
+    "why does my phone say the year is 2569",
+    "show dates the way people in Thailand, Iran or Israel count years",
+    "date picker needs different months and years for users in Saudi Arabia",
+    "our japanese client's form shows year 8 where we would write 2026",
+    "ethiopia celebrated the year 2000 when we already had 2007",
+    "i changed a phone setting and now it says we live in 1448",
+    "other countries count years differently",
+    "my jewish friend says it is 5787 and my thai friend says 2570, who is right"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unicode LDML Part 4: Dates",
+      "url": "https://www.unicode.org/reports/tr35/tr35-dates.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simplelocalize.io",
+      "url": "https://simplelocalize.io/blog/posts/handling-dates-times-numbers-localization/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

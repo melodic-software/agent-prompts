@@ -13,20 +13,7 @@
     "switch compile flags for subtree",
     "same road, but after the border the signs count in miles, for compile settings"
   ],
-  "examples": [
-    {
-      "work": "Bazel",
-      "kind": "software",
-      "year": null,
-      "how": "Lets rules change build settings along a dependency."
-    },
-    {
-      "work": "Buck2",
-      "kind": "software",
-      "year": null,
-      "how": "Lets rules transition dependencies to another configuration."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Configuration transitions - Buck2",

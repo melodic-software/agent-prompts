@@ -13,20 +13,7 @@
     "plug input into lambda body",
     "strike out the blank in a form letter and put the real name everywhere, but with functions"
   ],
-  "examples": [
-    {
-      "work": "Types and Programming Languages",
-      "kind": "book",
-      "year": 2002,
-      "how": "Uses it as the evaluation step of the lambda calculus."
-    },
-    {
-      "work": "Lean",
-      "kind": "software",
-      "year": null,
-      "how": "The proof checker reduces function applications when comparing expressions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Beta reduction",

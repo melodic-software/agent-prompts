@@ -13,20 +13,7 @@
     "four letters for the alphabet latn cyrl",
     "i catalog books, same language but some in cyrillic and some in latin letters, how to mark that"
   ],
-  "examples": [
-    {
-      "work": "BCP 47 (RFC 5646)",
-      "kind": "standard",
-      "year": 2009,
-      "how": "Defines this part of a language tag, with four-letter codes."
-    },
-    {
-      "work": "Serbian Wikipedia",
-      "kind": "website",
-      "year": null,
-      "how": "Readers can switch the same article between Cyrillic and Latin letters."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Language tags in HTML and XML (W3C)",

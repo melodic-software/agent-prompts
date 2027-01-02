@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Crafting Interpreters",
-      "kind": "book",
-      "year": 2021,
-      "how": "Its second half builds one in C."
-    },
-    {
       "work": "CPython",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Interpreter (computing)",
+      "title": "Bytecode interpreter",
       "url": "https://en.wikipedia.org/wiki/Bytecode_interpreter",
       "kind": "reference",
       "checked": "2027-01-01"

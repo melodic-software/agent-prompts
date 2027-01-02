@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Vite",
-      "kind": "software",
-      "year": null,
-      "how": "Splits lazily requested modules into their own files for production."
-    },
-    {
       "work": "webpack",
       "kind": "software",
       "year": null,

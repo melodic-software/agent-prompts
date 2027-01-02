@@ -19,24 +19,12 @@
       "kind": "software",
       "year": null,
       "how": "Uses it as a major part of the performance score."
-    },
-    {
-      "work": "PageSpeed Insights",
-      "kind": "website",
-      "year": null,
-      "how": "Lists it among the lab results of a tested page."
     }
   ],
   "sources": [
     {
       "title": "Total Blocking Time (TBT) - web.dev",
       "url": "https://web.dev/articles/tbt",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Total Blocking Time - Chrome for Developers",
-      "url": "https://developer.chrome.com/docs/lighthouse/performance/lighthouse-total-blocking-time",
       "kind": "official",
       "checked": "2027-01-01"
     }

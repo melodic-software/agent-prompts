@@ -13,14 +13,7 @@
     "touch handler that never blocks scrolling",
     "passenger promises not to grab the steering wheel, my swipe code should too"
   ],
-  "examples": [
-    {
-      "work": "Google Lighthouse",
-      "kind": "software",
-      "year": null,
-      "how": "Its audits have flagged touch and wheel handlers that may delay scrolling."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Use passive listeners to improve scrolling performance",

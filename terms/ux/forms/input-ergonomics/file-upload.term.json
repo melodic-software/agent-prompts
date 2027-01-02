@@ -1,0 +1,31 @@
+{
+  "term": "File upload",
+  "aka": ["File uploader"],
+  "meaning": "The part of a form where you choose a document or photo from your device and send it to the website, often with its name and progress shown.",
+  "definition": "Form control for selecting local files and sending them to a server.",
+  "phrases": [
+    "choose file button on a job application form",
+    "let customers send us a photo of the damaged item",
+    "attach my resume on a website, and see whether it went through",
+    "applicants should send us their certificate as a pdf through our web form",
+    "linkedin asks for my resume when i apply and then shows its name",
+    "i press choose, my folders open, i pick the scan and its name appears",
+    "attach document to web form",
+    "i want to hand my papers over the counter, but the counter is a website"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "File uploader, Carbon Design System",
+      "url": "https://carbondesignsystem.com/components/file-uploader/usage/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mobbin.com",
+      "url": "https://mobbin.com/glossary/file-uploader",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "edited not stored closing warning",
     "cake batter mixed but not baked, leave the kitchen now and it's wasted"
   ],
-  "examples": [
-    {
-      "work": "Microsoft Word",
-      "kind": "software",
-      "year": null,
-      "how": "Asks before closing a document whose edits are not stored."
-    },
-    {
-      "work": "Visual Studio Code",
-      "kind": "software",
-      "year": null,
-      "how": "Shows a dot on the tab of an edited file."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Back/forward cache, web.dev",

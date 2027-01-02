@@ -1,0 +1,31 @@
+{
+  "term": "Nagging",
+  "aka": [],
+  "meaning": "An app keeps asking you for the same thing, although you said no many times, and only offers \"not now\".",
+  "definition": "Deceptive pattern of repeated interrupting requests until users comply, often without permanent dismissal.",
+  "phrases": [
+    "app asks me to turn on notifications every time I open it",
+    "respect a no and stop asking the same question again",
+    "phone keeps begging me to rate it with five stars",
+    "i have refused about fifty times and tomorrow it will be back",
+    "the windows 10 upgrade window that kept coming back until people gave in",
+    "the same little window with maybe later pops up again each morning",
+    "repeated request, no never option",
+    "mum can i have a dog, can i, can i, but from my phone"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ftc.gov",
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deceptive Patterns: Nagging",
+      "url": "https://www.deceptive.design/types/nagging",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

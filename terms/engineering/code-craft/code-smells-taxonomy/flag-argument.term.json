@@ -13,14 +13,7 @@
     "bool parameter split into two functions",
     "a light switch on the wall without a label"
   ],
-  "examples": [
-    {
-      "work": "Clean Code",
-      "kind": "book",
-      "year": 2008,
-      "how": "Advises against passing a boolean that selects behavior."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Flag Argument - Martin Fowler",

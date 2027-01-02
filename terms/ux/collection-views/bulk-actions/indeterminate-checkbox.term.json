@@ -13,14 +13,7 @@
     "half selected parent tick box",
     "is that square yes or no, it looks like it says sort of"
   ],
-  "examples": [
-    {
-      "work": "Gmail",
-      "kind": "website",
-      "year": null,
-      "how": "The box above the list shows a dash when some messages are selected."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Checkbox Pattern (W3C ARIA Authoring Practices Guide)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Checkbox, Wikipedia",
+      "title": "Checkbox",
       "url": "https://en.wikipedia.org/wiki/Checkbox",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,37 @@
+{
+  "term": "Function (programming)",
+  "aka": ["function", "subroutine", "procedure", "routine"],
+  "meaning": "A piece of code with a name that you can run whenever you need it, giving it input and getting a result back.",
+  "definition": "Callable unit of code that can take arguments and return a result.",
+  "phrases": [
+    "reuse the same lines of code in several places",
+    "give a block of code a name and run it later",
+    "what does def or void before a name do",
+    "i keep copying and pasting the same chunk all over my program",
+    "like a custom block you make yourself in scratch",
+    "a word followed by round brackets and it runs some code",
+    "named reusable block with inputs outputs",
+    "like a recipe card you can pull out whenever you want"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Creator-Defined Statements — Ren'Py Documentation",
+      "url": "https://www.renpy.org/doc/html/cds.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designer 07 Traps and Damage in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/designer-07-traps-and-damage-in-unreal-engine?lang=en-US",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

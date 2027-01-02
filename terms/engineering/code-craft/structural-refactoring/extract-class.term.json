@@ -13,17 +13,10 @@
     "split responsibilities into new class",
     "the shop became too big, so the bakery moved out into its own shop"
   ],
-  "examples": [
-    {
-      "work": "Refactoring",
-      "kind": "book",
-      "year": 1999,
-      "how": "Describes it as a step-by-step entry of its catalog."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Code refactoring (Wikipedia)",
+      "title": "Code refactoring",
       "url": "https://en.wikipedia.org/wiki/Code_refactoring",
       "kind": "reference",
       "checked": "2027-01-01"

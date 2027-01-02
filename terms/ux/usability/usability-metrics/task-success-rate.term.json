@@ -1,0 +1,31 @@
+{
+  "term": "Task success rate",
+  "aka": ["Task completion rate", "Completion rate", "Success rate"],
+  "meaning": "Out of everyone who tried to get a certain thing done in a test, what share actually managed it?",
+  "definition": "Percentage of task attempts that participants complete successfully.",
+  "phrases": [
+    "percentage of testers who managed to finish what we asked",
+    "how to show that most people fail to check out",
+    "eight of ten people could do it, what is that number called",
+    "is the new menu better, i'd like to compare how many make it to the goal",
+    "like the share of penalty kicks that go in, but for people finding our contact form",
+    "she made it, he didn't, she did, i count the ticks at the end",
+    "share who reach the goal",
+    "driving school: how many pass, now the same for my ticket machine"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "stat.cmu.edu",
+      "url": "https://www.stat.cmu.edu/~brian/463-663/project-part-one/Optimizing%20Challenge.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Success Rate: The Simplest Usability Metric",
+      "url": "https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

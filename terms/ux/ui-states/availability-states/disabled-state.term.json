@@ -13,20 +13,7 @@
     "gray button not clickable yet",
     "the button is dead, like a hotel lift without the key card"
   ],
-  "examples": [
-    {
-      "work": "Civilization VI",
-      "kind": "game",
-      "year": 2016,
-      "how": "Actions that a unit cannot take at the moment appear grayed out."
-    },
-    {
-      "work": "Microsoft Word",
-      "kind": "software",
-      "year": null,
-      "how": "Commands that do not apply at the moment are grayed out."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Developing a Keyboard Interface (W3C ARIA Authoring Practices Guide)",

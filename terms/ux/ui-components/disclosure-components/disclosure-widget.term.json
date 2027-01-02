@@ -13,20 +13,7 @@
     "show more show less toggle",
     "peekaboo for text, press and it comes out, press and it hides"
   ],
-  "examples": [
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Collapsed details sections in issues and comments open in place."
-    },
-    {
-      "work": "macOS Finder",
-      "kind": "software",
-      "year": null,
-      "how": "Triangles beside folders in list view unfold their contents."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Disclosure Pattern (W3C ARIA Authoring Practices Guide)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Disclosure widget, Wikipedia",
+      "title": "Disclosure widget",
       "url": "https://en.wikipedia.org/wiki/Disclosure_widget",
       "kind": "reference",
       "checked": "2027-01-01"

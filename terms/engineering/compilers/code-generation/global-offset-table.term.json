@@ -13,20 +13,7 @@
     "elf table of addresses position independent",
     "hotel desk list: which guest sleeps in which room tonight, for program addresses"
   ],
-  "examples": [
-    {
-      "work": "GNU Binutils",
-      "kind": "software",
-      "year": null,
-      "how": "Its tools create and display the entries."
-    },
-    {
-      "work": "Linux",
-      "kind": "software",
-      "year": null,
-      "how": "Its ELF programs and shared libraries use such tables."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "GCC Wiki: Visibility",

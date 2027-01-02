@@ -13,14 +13,7 @@
     "which css selector wins points",
     "a letter with the full address beats one that just says to the neighbour, for styles"
   ],
-  "examples": [
-    {
-      "work": "Cascading Style Sheets, level 1",
-      "kind": "standard",
-      "year": 1996,
-      "how": "Already defines how to count ids, classes and element names."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Selectors Level 4",

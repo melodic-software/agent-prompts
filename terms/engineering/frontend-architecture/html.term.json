@@ -1,0 +1,49 @@
+{
+  "term": "HTML",
+  "aka": ["HyperText Markup Language"],
+  "meaning": "The code with words in angle brackets that tells a browser what is a heading, a paragraph, a picture or a link.",
+  "definition": "Markup language defining the structure and content of web pages.",
+  "phrases": [
+    "code with angle brackets that web pages are made of",
+    "what do I see when I view a page's source",
+    "how to mark headings and links on a web page",
+    "i want to make my very own web page from scratch",
+    "the <b> and <i> tags people typed on old forums",
+    "right click, view source, lots of <div> and <p> things",
+    "web page structure tags markup",
+    "the skeleton language of websites, is it a programming one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of internet-related terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_internet-related_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ciir.cs.umass.edu",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Language tags in HTML and XML",
+      "url": "https://www.w3.org/International/articles/language-tags/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hypertext (IEKO)",
+      "url": "https://www.isko.org/cyclo/hypertext.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MarioWiki:Glossary - Super Mario Wiki, the Mario encyclopedia",
+      "url": "https://www.mariowiki.com/MarioWiki:Glossary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

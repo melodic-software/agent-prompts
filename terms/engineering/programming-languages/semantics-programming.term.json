@@ -1,0 +1,31 @@
+{
+  "term": "Semantics (programming)",
+  "aka": ["semantics", "programming language semantics"],
+  "meaning": "What a piece of code actually means and does when it runs, apart from how it is spelled.",
+  "definition": "Meaning of a programming language's constructs, as distinct from their syntax.",
+  "phrases": [
+    "code is written correctly but means something different than I thought",
+    "two languages look the same but the code behaves differently",
+    "what the code means rather than how it is written",
+    "i copied code from another language and it silently does something else",
+    "like why == and === behave differently in javascript",
+    "it compiles fine but the result of this line surprises me",
+    "what constructs do when executed",
+    "the sentence is grammatical but what does it actually say, in code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "lamport.azurewebsites.net",
+      "url": "https://lamport.azurewebsites.net/tla/book-21-07-04.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

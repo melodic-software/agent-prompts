@@ -1,0 +1,37 @@
+{
+  "term": "Undo stack",
+  "aka": ["Undo history", "Command stack"],
+  "meaning": "The program keeps an ordered pile of everything you changed, newest on top, and takes steps back by removing one after another from that pile.",
+  "definition": "Last-in, first-out record of performed commands from which undo reverses the most recent.",
+  "phrases": [
+    "where a program remembers my steps so I can go back",
+    "store every change in order so the newest is reversed first",
+    "list of past steps in an image editor, newest one first",
+    "programming a paint app, where do i keep the strokes so people can go backwards",
+    "photoshop panel where every stroke i made is written down",
+    "a list at the side has all i did, and i click on an older line",
+    "ordered memory of past edits",
+    "pile of plates, i can only take off the one i put down last"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "QUndoStack Class",
+      "url": "https://doc.qt.io/qt-6/qundostack.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/logicpro/undo-and-redo-edits-lgcp1dbd67ab/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ableton.com",
+      "url": "https://www.ableton.com/en/live-manual/12/managing-files-and-sets/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

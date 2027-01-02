@@ -1,0 +1,49 @@
+{
+  "term": "Type system",
+  "aka": [],
+  "meaning": "The rules by which a coding language keeps track of what is a number, text or list, and refuses mix-ups.",
+  "definition": "Set of rules that assigns types to program constructs and restricts how they can be combined.",
+  "phrases": [
+    "language stops me from adding a number to text",
+    "how code knows a value is text and not a number",
+    "catch mixed-up kinds of values before the program runs",
+    "i keep passing the wrong kind of stuff into functions by accident",
+    "that red squiggle in typescript when a string goes where a number belongs",
+    "my code refuses to build and says expected int but got str",
+    "code rules allowed kinds of values",
+    "teacher, why can't the computer add the word five to 3"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Checker Framework Manual",
+      "url": "https://checkerframework.org/manual/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cs.au.dk",
+      "url": "https://cs.au.dk/~amoeller/spa/spa.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Type system concepts — typing documentation",
+      "url": "https://typing.python.org/en/latest/spec/concepts.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Academic Prototyping - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/AcademicPrototyping.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

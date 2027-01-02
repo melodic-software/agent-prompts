@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Paired commands step backward and forward through edits."
-    },
-    {
-      "work": "Microsoft Word",
-      "kind": "software",
-      "year": null,
-      "how": "Paired commands reverse edits and apply them again."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Undo, Wikipedia",
+      "title": "Undo",
       "url": "https://en.wikipedia.org/wiki/Undo",
       "kind": "reference",
       "checked": "2027-01-01"

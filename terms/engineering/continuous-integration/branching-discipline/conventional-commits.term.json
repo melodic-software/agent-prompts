@@ -13,20 +13,7 @@
     "commit message prefix rules feat fix",
     "our office mails must begin with urgent: or info:, programmers seem to do that too"
   ],
-  "examples": [
-    {
-      "work": "Angular",
-      "kind": "software",
-      "year": null,
-      "how": "Its commit message guidelines inspired the convention"
-    },
-    {
-      "work": "commitlint",
-      "kind": "software",
-      "year": null,
-      "how": "Checks commit messages against the convention"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Conventional Commits 1.0.0",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Conventional Commits",
       "url": "https://en.wikipedia.org/wiki/Conventional_Commits",
       "kind": "reference",
       "checked": "2027-01-01"

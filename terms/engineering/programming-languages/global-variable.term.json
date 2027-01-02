@@ -1,0 +1,31 @@
+{
+  "term": "Global variable",
+  "aka": [],
+  "meaning": "A stored value that every part of a program can read and change, no matter where it was created.",
+  "definition": "Variable with global scope, accessible throughout a program unless hidden by a local name.",
+  "phrases": [
+    "value that all my functions can see and change",
+    "some other part of the code keeps changing my value",
+    "share the score between all scripts of my game",
+    "i need a setting that any file in my program can reach",
+    "the for all sprites option when making a variable in scratch",
+    "it is written outside every block at the very top",
+    "variable visible everywhere in program",
+    "like a whiteboard in the office that anyone can rewrite"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 4: Code Review",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/04-code-review/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

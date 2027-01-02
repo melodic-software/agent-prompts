@@ -13,14 +13,7 @@
     "import export directly in the browser",
     "code files that borrow tools from each other, like neighbors sharing a shed"
   ],
-  "examples": [
-    {
-      "work": "Vite",
-      "kind": "software",
-      "year": null,
-      "how": "Serves source files to the browser in this form during development."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "JavaScript modules",

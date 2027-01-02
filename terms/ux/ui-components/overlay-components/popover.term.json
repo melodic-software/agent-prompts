@@ -13,20 +13,7 @@
     "small floating panel next to button",
     "the thing i touched blew a soap bubble with a few switches inside"
   ],
-  "examples": [
-    {
-      "work": "Apple Calendar",
-      "kind": "software",
-      "year": null,
-      "how": "On a Mac, an event's details open in a box attached to it."
-    },
-    {
-      "work": "Google Calendar",
-      "kind": "website",
-      "year": null,
-      "how": "Clicking an event opens its details in a box beside it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Buttons, Windows app design",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Popover (GUI) (Wikipedia)",
+      "title": "Popover (GUI)",
       "url": "https://en.wikipedia.org/wiki/Popover_(GUI)",
       "kind": "reference",
       "checked": "2027-01-01"

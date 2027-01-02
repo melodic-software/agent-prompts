@@ -13,14 +13,7 @@
     "offline database in browser javascript",
     "librarian asks, can a website keep its own card catalogue on my computer"
   ],
-  "examples": [
-    {
-      "work": "WhatsApp Web",
-      "kind": "website",
-      "year": null,
-      "how": "It keeps chat data in the browser's own database."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "IndexedDB API (MDN)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "IndexedDB",
       "url": "https://en.wikipedia.org/wiki/IndexedDB",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,14 +13,7 @@
     "old metric when page gets usable",
     "the shop lights are on, but when will somebody finally stand at the counter"
   ],
-  "examples": [
-    {
-      "work": "Lighthouse",
-      "kind": "software",
-      "year": null,
-      "how": "Earlier versions scored pages with this metric."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Time to Interactive (TTI) - web.dev",
@@ -29,10 +22,16 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Time to Interactive - Chrome for Developers",
-      "url": "https://developer.chrome.com/docs/lighthouse/performance/interactive",
+      "title": "time to interactive",
+      "url": "https://www.shopify.com/au/enterprise/blog/time-to-interactive",
       "kind": "official",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Time to Interactive (TTI)",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Time_to_Interactive",
+      "kind": "reference",
+      "checked": "2027-01-02"
     }
   ]
 }

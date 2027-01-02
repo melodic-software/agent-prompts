@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Preact",
-      "kind": "software",
-      "year": null,
-      "how": "Uses a small virtual DOM diff to update the page."
-    },
-    {
       "work": "React",
       "kind": "software",
       "year": null,
@@ -32,12 +26,6 @@
       "title": "Virtual DOM and Internals, React",
       "url": "https://legacy.reactjs.org/docs/faq-internals.html",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "dev.to",
-      "url": "https://dev.to/pavkode/optimizing-web-text-layout-reducing-memory-allocations-and-main-thread-blocking-for-efficient-519b",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

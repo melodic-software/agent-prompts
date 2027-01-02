@@ -13,26 +13,7 @@
     "block git commit if linter fails",
     "mom checks my hands before i may sit at the table, git does that too"
   ],
-  "examples": [
-    {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "Runs the script named pre-commit in the hooks folder."
-    },
-    {
-      "work": "Husky",
-      "kind": "software",
-      "year": null,
-      "how": "Sets up Git hooks for JavaScript projects."
-    },
-    {
-      "work": "pre-commit",
-      "kind": "software",
-      "year": null,
-      "how": "Installs and runs shared hooks from a configuration file."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Git hooks - Pro Git",

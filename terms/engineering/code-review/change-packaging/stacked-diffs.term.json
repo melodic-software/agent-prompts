@@ -13,20 +13,7 @@
     "chain of dependent small changes",
     "like pancakes, each code change lies on the one below and the bottom goes first"
   ],
-  "examples": [
-    {
-      "work": "Graphite",
-      "kind": "software",
-      "year": null,
-      "how": "Creates and updates chains of dependent pull requests on GitHub."
-    },
-    {
-      "work": "Phabricator",
-      "kind": "software",
-      "year": null,
-      "how": "Lets a code revision depend on another revision that is still in review."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Stacked Diffs",

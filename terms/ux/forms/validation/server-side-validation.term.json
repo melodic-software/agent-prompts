@@ -1,0 +1,31 @@
+{
+  "term": "Server-side validation",
+  "aka": ["Server-side form validation", "Backend validation"],
+  "meaning": "The website's own computer checks my entries again after I send them, because anyone can switch off or trick the checks in the browser.",
+  "definition": "Validation of submitted data on the server, regardless of client-side validation, before use or storage.",
+  "phrases": [
+    "someone got bad data past the checks in the browser",
+    "where must entries be checked so that nobody can bypass it",
+    "page reloads and then says the email is already registered",
+    "a kid ordered a laptop for 1 euro by editing the page, how to stop that",
+    "old flash game high scores were full of fakes because the site believed anything it got",
+    "everything had green ticks, i sent it, the page loaded and then it said no",
+    "never trust data from browser",
+    "the bouncer at the door can be fooled, so look at the tickets again inside"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Client-side form validation (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "trophy.so",
+      "url": "https://trophy.so/blog/best-leaderboard-apis-platforms",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "json list original to hashed filenames",
     "phone book for renamed website files: look up the old name, find the new one"
   ],
-  "examples": [
-    {
-      "work": "Ruby on Rails",
-      "kind": "software",
-      "year": null,
-      "how": "Asset compilation writes a manifest of digested file names."
-    },
-    {
-      "work": "Vite",
-      "kind": "software",
-      "year": null,
-      "how": "Can write a manifest so that a separate backend finds built files."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Backend Integration - Vite",

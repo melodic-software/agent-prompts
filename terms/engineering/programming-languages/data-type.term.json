@@ -1,0 +1,43 @@
+{
+  "term": "Data type",
+  "aka": ["type"],
+  "meaning": "The label that tells the computer whether something is a number, text or a date, and so what you can do with it.",
+  "definition": "Classification of values that determines which values are possible and which operations apply to them.",
+  "phrases": [
+    "why can I not add a number to text",
+    "tell the computer this value is a date, not text",
+    "choosing number or text for a column in a table",
+    "my spreadsheet sorts numbers wrongly because they are stored as words",
+    "excel cell format where you pick number, date or text",
+    "i get a message saying cannot concatenate str and int",
+    "what kind of value something is",
+    "is this a number or a word to the computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenAPI Specification v3.2.1",
+      "url": "https://spec.openapis.org/oas/latest.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shrinking | Kotest",
+      "url": "https://kotest.io/docs/proptest/property-test-shrinking.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "JSON Schema Validation: A Vocabulary for Structural Validation of JSON",
+      "url": "https://json-schema.org/draft/2020-12/json-schema-validation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

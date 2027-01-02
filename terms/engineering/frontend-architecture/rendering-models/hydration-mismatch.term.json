@@ -13,20 +13,7 @@
     "server and browser html differ error",
     "program booklet and actor on stage give different names, same with my page at the start"
   ],
-  "examples": [
-    {
-      "work": "Next.js",
-      "kind": "software",
-      "year": null,
-      "how": "Shows a development error when server and client output differ."
-    },
-    {
-      "work": "Vue",
-      "kind": "software",
-      "year": null,
-      "how": "Warns in development when server markup does not match."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Server-Side Rendering (SSR), Vue.js",

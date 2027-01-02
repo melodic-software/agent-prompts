@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "Opens long logs in a scrollable view."
-    },
-    {
       "work": "less",
       "kind": "software",
       "year": null,
@@ -35,14 +29,14 @@
   ],
   "sources": [
     {
-      "title": "Terminal pager",
-      "url": "https://en.wikipedia.org/wiki/Terminal_pager",
-      "kind": "reference",
+      "title": "environ(7), Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/environ.7.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "environ(7), Linux manual page",
-      "url": "https://man7.org/linux/man-pages/man7/environ.7.html",
+      "title": "Terminal pager",
+      "url": "https://en.wikipedia.org/wiki/Terminal_pager",
       "kind": "reference",
       "checked": "2027-01-01"
     },

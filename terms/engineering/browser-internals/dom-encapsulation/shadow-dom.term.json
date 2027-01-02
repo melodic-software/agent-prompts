@@ -13,14 +13,7 @@
     "isolated private html inside element",
     "dollhouse with its own wallpaper: painting the big house must not change it, on websites"
   ],
-  "examples": [
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Built-in video controls live in a hidden tree inside the element."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Using shadow DOM, MDN",

@@ -1,0 +1,31 @@
+{
+  "term": "Recent items",
+  "aka": ["Recents", "Most recently used list", "MRU list"],
+  "meaning": "The program keeps a short list of the files I opened last, so I can get back to them without searching.",
+  "definition": "System-maintained list of recently used files, apps or places, newest first.",
+  "phrases": [
+    "where is the file I had open yesterday",
+    "show people what they opened last when the app starts",
+    "reopen a document from the File menu without searching",
+    "i closed a letter last night and have no idea which folder it is in",
+    "google drive has a clock in the side list with what i looked at lately",
+    "my last five things are already there when i start it",
+    "list of last opened files",
+    "like the heap on my desk, what i touched last lies on top"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Taskbar Extensions",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/shell/taskbar-extensions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animation-keyframes/quick-apply.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

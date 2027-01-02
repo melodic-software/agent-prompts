@@ -13,26 +13,7 @@
     "environment variable to freeze build timestamp",
     "stop all clocks in the factory so that each product gets the same date stamp"
   ],
-  "examples": [
-    {
-      "work": "Debian",
-      "kind": "software",
-      "year": null,
-      "how": "Package builds set it from the latest changelog entry."
-    },
-    {
-      "work": "GCC",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it for the built-in date and time macros."
-    },
-    {
-      "work": "Sphinx",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it for dates in generated documentation."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "SOURCE_DATE_EPOCH",

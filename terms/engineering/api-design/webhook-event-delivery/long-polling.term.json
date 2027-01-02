@@ -13,26 +13,7 @@
     "server holds request until new data",
     "operator stays silent until there is news, then i hang up and call back"
   ],
-  "examples": [
-    {
-      "work": "RFC 6202",
-      "kind": "standard",
-      "year": 2011,
-      "how": "Describes known issues and best practices for the technique."
-    },
-    {
-      "work": "Amazon SQS",
-      "kind": "software",
-      "year": null,
-      "how": "Receivers can wait on a request until a message arrives."
-    },
-    {
-      "work": "Telegram Bot API",
-      "kind": "software",
-      "year": null,
-      "how": "Bots can fetch updates with a request that waits for news."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 6202: Known Issues and Best Practices for Long Polling and Streaming in Bidirectional HTTP",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Push technology: Long polling (Wikipedia)",
+      "title": "Long polling",
       "url": "https://en.wikipedia.org/wiki/Long_polling",
       "kind": "reference",
       "checked": "2027-01-01"

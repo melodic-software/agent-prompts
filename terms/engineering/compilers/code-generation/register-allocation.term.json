@@ -21,12 +21,6 @@
       "how": "The \"Dragon Book\" treats it as part of code generation."
     },
     {
-      "work": "Register Allocation & Spilling via Graph Coloring",
-      "kind": "paper",
-      "year": 1982,
-      "how": "Gregory Chaitin solves the problem by coloring a graph."
-    },
-    {
       "work": "LLVM",
       "kind": "software",
       "year": null,

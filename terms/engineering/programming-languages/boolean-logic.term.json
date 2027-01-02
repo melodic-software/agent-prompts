@@ -1,0 +1,43 @@
+{
+  "term": "Boolean logic",
+  "aka": ["Boolean algebra"],
+  "meaning": "Rules for combining yes-or-no statements with \"and\", \"or\" and \"not\" to get one yes-or-no answer.",
+  "definition": "Algebra of the truth values true and false, combined by logical operators.",
+  "phrases": [
+    "how to combine conditions with and, or, not",
+    "my check with several ands and ors gives the wrong answer",
+    "search filter with this AND that but NOT those",
+    "my permission check lets the wrong people in when conditions are combined",
+    "truth tables and and or gates from a digital electronics class",
+    "i see double ampersands and two upright bars between conditions",
+    "truth values operators combining rules",
+    "if mum says cake or ice cream can i have both in computer terms"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Media Queries Level 5",
+      "url": "https://www.w3.org/TR/mediaqueries-5/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fuzzy logic",
+      "url": "https://www.sidefx.com/docs/houdini/crowds/fuzzy.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boolean logic (IEKO)",
+      "url": "https://www.isko.org/cyclo/boolean.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

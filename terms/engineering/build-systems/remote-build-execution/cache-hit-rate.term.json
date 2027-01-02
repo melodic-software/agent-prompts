@@ -13,20 +13,7 @@
     "percentage served without the database",
     "how often the snack is already in my drawer and i need not walk to the shop"
   ],
-  "examples": [
-    {
-      "work": "Cloudflare",
-      "kind": "website",
-      "year": null,
-      "how": "Its analytics show how much traffic was served from cache."
-    },
-    {
-      "work": "Redis",
-      "kind": "software",
-      "year": null,
-      "how": "Counts hits and misses, from which the rate is calculated."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Fastly: Shielding",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Cache (computing) - Wikipedia",
+      "title": "Cache hit ratio",
       "url": "https://en.wikipedia.org/wiki/Cache_hit_ratio",
       "kind": "reference",
       "checked": "2027-01-01"

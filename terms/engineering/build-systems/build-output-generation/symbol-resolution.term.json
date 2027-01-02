@@ -13,26 +13,7 @@
     "match function names across object files",
     "every name somebody calls out must belong to precisely one person in the room, for .o files"
   ],
-  "examples": [
-    {
-      "work": "GNU ld",
-      "kind": "software",
-      "year": null,
-      "how": "Reports an undefined reference when it finds no definition."
-    },
-    {
-      "work": "LLD",
-      "kind": "software",
-      "year": null,
-      "how": "Matches names across object files and libraries when it links."
-    },
-    {
-      "work": "Microsoft Visual C++",
-      "kind": "software",
-      "year": null,
-      "how": "Reports an unresolved external symbol if a definition is missing."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LLVM Link Time Optimization: Design and Implementation",

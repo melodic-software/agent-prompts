@@ -13,20 +13,7 @@
     "widest type that includes all others",
     "say pet and you have cat, dog and hamster in it, which word is that for functions"
   ],
-  "examples": [
-    {
-      "work": "Principal Type-Schemes for Functional Programs",
-      "kind": "paper",
-      "year": 1982,
-      "how": "Damas and Milner show that their inference finds the most general type."
-    },
-    {
-      "work": "OCaml",
-      "kind": "software",
-      "year": null,
-      "how": "The interactive prompt shows an inferred general type for each definition."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "A Gentle Introduction to Haskell: Classes",

@@ -13,20 +13,7 @@
     "name of page in html head",
     "like the writing on the spine of a book, but for a website"
   ],
-  "examples": [
-    {
-      "work": "WCAG 2.0",
-      "kind": "standard",
-      "year": 2008,
-      "how": "Requires titles that describe the topic or purpose."
-    },
-    {
-      "work": "Wikipedia",
-      "kind": "website",
-      "year": null,
-      "how": "Each tab shows the article's name followed by the site's name."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Understanding Success Criterion 2.4.2: Page Titled - W3C",

@@ -19,18 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Workflows are defined as tasks with one-way dependencies."
-    },
-    {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "Commits point to their parents and form such a graph."
-    },
-    {
-      "work": "Make",
-      "kind": "software",
-      "year": null,
-      "how": "Targets and their prerequisites form such a graph."
     }
   ],
   "sources": [

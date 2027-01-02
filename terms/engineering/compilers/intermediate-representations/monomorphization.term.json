@@ -13,20 +13,7 @@
     "own version per concrete type",
     "the tailor sews one suit per customer and not one stretchy suit for everybody, in code"
   ],
-  "examples": [
-    {
-      "work": "MLton",
-      "kind": "software",
-      "year": null,
-      "how": "Turns polymorphic Standard ML programs into fully specialized ones."
-    },
-    {
-      "work": "Rust compiler",
-      "kind": "software",
-      "year": null,
-      "how": "Makes a copy of generic functions for each concrete type used."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Rust Compiler Development Guide: Monomorphization",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Monomorphization (Wikipedia)",
+      "title": "Monomorphization",
       "url": "https://en.wikipedia.org/wiki/Monomorphization",
       "kind": "reference",
       "checked": "2027-01-01"

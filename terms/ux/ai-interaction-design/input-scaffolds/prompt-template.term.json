@@ -13,20 +13,7 @@
     "reusable ai request with gaps",
     "form letter with 'dear so-and-so', only the reader is a computer"
   ],
-  "examples": [
-    {
-      "work": "LangChain",
-      "kind": "software",
-      "year": null,
-      "how": "Offers template objects whose variables are filled before the model is called."
-    },
-    {
-      "work": "Semantic Kernel",
-      "kind": "software",
-      "year": null,
-      "how": "Has its own syntax for variables inside prompts."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Prompt template syntax (Microsoft Semantic Kernel)",

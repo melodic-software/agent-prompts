@@ -13,14 +13,7 @@
     "index.ts export everything from folder",
     "one front desk for the whole code folder, everybody asks there, now there's a queue"
   ],
-  "examples": [
-    {
-      "work": "Material UI",
-      "kind": "software",
-      "year": null,
-      "how": "Its package root re-exports the components, so they can share one import."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Vite: Performance",

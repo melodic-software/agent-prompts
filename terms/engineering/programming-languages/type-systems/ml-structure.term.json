@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Purely Functional Data Structures",
-      "kind": "book",
-      "year": 1998,
-      "how": "Presents its implementations as modules in Standard ML."
-    },
-    {
-      "work": "OCaml",
-      "kind": "software",
-      "year": null,
-      "how": "Modules are written as definitions between \"struct\" and \"end\"."
-    },
-    {
       "work": "Standard ML",
       "kind": "software",
       "year": null,

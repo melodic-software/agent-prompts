@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "PEP 3134",
-      "kind": "standard",
-      "year": 2005,
-      "how": "Proposes linked exceptions and embedded tracebacks for Python."
-    },
-    {
       "work": "Java",
       "kind": "software",
       "year": null,
       "how": "Stack traces show linked exceptions after the words \"Caused by\"."
-    },
-    {
-      "work": "Python",
-      "kind": "software",
-      "year": null,
-      "how": "The statement \"raise from\" links a new exception to its cause."
     }
   ],
   "sources": [

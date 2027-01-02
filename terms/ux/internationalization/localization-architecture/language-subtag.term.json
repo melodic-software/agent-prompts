@@ -13,14 +13,7 @@
     "first letters of language code",
     "just the surname of the code, without the home town behind it"
   ],
-  "examples": [
-    {
-      "work": "BCP 47 (RFC 5646)",
-      "kind": "standard",
-      "year": 2009,
-      "how": "Defines the parts of a language tag and their order"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Choosing a language tag",

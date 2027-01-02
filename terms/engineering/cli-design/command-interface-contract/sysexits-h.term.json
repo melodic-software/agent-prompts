@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "FreeBSD",
-      "kind": "software",
-      "year": null,
-      "how": "Documents the list in its manual pages."
-    },
-    {
       "work": "sendmail",
       "kind": "software",
       "year": null,
@@ -35,14 +29,14 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Exit status",
-      "url": "https://en.wikipedia.org/wiki/Exit_status",
-      "kind": "reference",
+      "title": "sysexits.h(3head)",
+      "url": "https://man7.org/linux/man-pages/man3/sysexits.h.3head.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "sysexits.h(3head)",
-      "url": "https://man7.org/linux/man-pages/man3/sysexits.h.3head.html",
+      "title": "Exit status",
+      "url": "https://en.wikipedia.org/wiki/Exit_status",
       "kind": "reference",
       "checked": "2027-01-01"
     }

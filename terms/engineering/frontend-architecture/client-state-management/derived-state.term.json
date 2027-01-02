@@ -1,0 +1,38 @@
+{
+  "term": "Derived state",
+  "aka": ["computed state"],
+  "meaning": "A value like a cart total is always worked out from the items in the cart instead of being saved separately, so the two can never disagree.",
+  "definition": "State computed from other state or props instead of stored and updated separately.",
+  "phrases": [
+    "total is wrong because I forgot to update it",
+    "calculate the number of open tasks instead of saving it",
+    "cart sum should follow the items by itself",
+    "i store the list and its count, and they keep drifting apart",
+    "excel sum cell changes by itself when i edit a number, want that in my app",
+    "i delete an item and the sum at the bottom still shows the old price",
+    "calculate value, don't store it",
+    "don't write down your age, write down your birthday, but for app data"
+  ],
+  "examples": [
+    {
+      "work": "Svelte",
+      "kind": "software",
+      "year": null,
+      "how": "Its $derived rune declares values that are calculated from other state."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Svelte: $derived",
+      "url": "https://svelte.dev/docs/svelte/$derived",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "doc.photonengine.com",
+      "url": "https://doc.photonengine.com/fusion/v2/video-tutorials/network-properties",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

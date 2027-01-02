@@ -13,30 +13,17 @@
     "everyone commits to main daily small",
     "all painters on one wall together instead of each at home on his own piece"
   ],
-  "examples": [
-    {
-      "work": "Software Engineering at Google",
-      "kind": "book",
-      "year": 2020,
-      "how": "Argues for one main line without long-lived development branches."
-    },
-    {
-      "work": "Accelerate",
-      "kind": "book",
-      "year": 2018,
-      "how": "Names it among the practices that go with better software delivery."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Trunk Based Development",
-      "url": "https://trunkbaseddevelopment.com/",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
     {
       "title": "Trunk-based development (DORA)",
       "url": "https://dora.dev/capabilities/trunk-based-development/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Trunk Based Development",
+      "url": "https://trunkbaseddevelopment.com/",
       "kind": "trade",
       "checked": "2027-01-01"
     }

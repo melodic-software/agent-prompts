@@ -1,0 +1,37 @@
+{
+  "term": "Software library",
+  "aka": ["library", "code library"],
+  "meaning": "Ready-made code written by others that you add to your own program and call when needed, so you do not write everything yourself.",
+  "definition": "Collection of reusable code that programs call through its API.",
+  "phrases": [
+    "ready-made code I can add to my project",
+    "do not want to write date handling from scratch",
+    "difference between a framework and code I just call",
+    "someone must have already written the maths for drawing charts",
+    "like using numpy in python instead of coding matrices myself",
+    "i type import at the top and suddenly new functions work",
+    "reusable prewritten code add to project",
+    "a toolbox of code you borrow, not the place with books"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Nuke Third Party Libraries and Fonts",
+      "url": "https://learn.foundry.com/nuke/17.1/content/resources/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "License — Ren'Py Documentation",
+      "url": "https://www.renpy.org/doc/html/license.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2202.09450",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

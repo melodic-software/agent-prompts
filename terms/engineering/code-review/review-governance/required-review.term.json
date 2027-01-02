@@ -13,20 +13,7 @@
     "mandatory approval before merging",
     "at our bank two people sign each transfer, i want that lock for our code"
   ],
-  "examples": [
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Protected branches can demand approving reviews before merging."
-    },
-    {
-      "work": "GitLab",
-      "kind": "website",
-      "year": null,
-      "how": "Approval rules set who must approve a merge request."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "About protected branches - GitHub Docs",

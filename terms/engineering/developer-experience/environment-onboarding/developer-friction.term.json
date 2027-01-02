@@ -1,0 +1,31 @@
+{
+  "term": "Developer friction",
+  "aka": ["friction"],
+  "meaning": "All the little obstacles that slow programmers down in daily work: waiting, missing permissions, unclear instructions, repeated manual steps.",
+  "definition": "Obstacle in tools, processes or documentation that slows developers beyond the task's inherent difficulty.",
+  "phrases": [
+    "small annoyances eat up half of my programming day",
+    "find and remove whatever keeps slowing our programmers down",
+    "waiting for approvals, slow builds and outdated instructions on every task",
+    "i need three tickets and two approvals just to change one line",
+    "in every morning meeting somebody says they lost an hour to the broken test server",
+    "i wanted to fix one word and spent the day on passwords, installs and waiting",
+    "what slows programmers down every day",
+    "sand in the gears for the people who write our software"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Patterns for Managing Source Code Branches",
+      "url": "https://martinfowler.com/articles/branching-patterns.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "octopus.com",
+      "url": "https://octopus.com/devops/developer-experience/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

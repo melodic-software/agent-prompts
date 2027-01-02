@@ -13,14 +13,7 @@
     "react interactive part runs in browser",
     "which react bits sit at the guest's table and which stay in the kitchen"
   ],
-  "examples": [
-    {
-      "work": "Next.js",
-      "kind": "software",
-      "year": null,
-      "how": "Its App Router uses them for the interactive parts of a page."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "'use client', React",

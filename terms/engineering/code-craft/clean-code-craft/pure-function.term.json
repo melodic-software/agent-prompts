@@ -19,18 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Ordinary functions are pure; effects are marked in the type."
-    },
-    {
-      "work": "React",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation asks that components be pure while rendering."
-    },
-    {
-      "work": "Redux",
-      "kind": "software",
-      "year": null,
-      "how": "Reducers must compute the next state without side effects."
     }
   ],
   "sources": [

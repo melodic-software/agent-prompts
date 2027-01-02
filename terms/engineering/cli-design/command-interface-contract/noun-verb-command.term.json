@@ -18,20 +18,7 @@
     "object first action second terminal syntax",
     "like yoda talking to a computer: server stop, server restart"
   ],
-  "examples": [
-    {
-      "work": "Docker",
-      "kind": "software",
-      "year": null,
-      "how": "Groups commands by object, such as container, image and volume."
-    },
-    {
-      "work": "GitHub CLI",
-      "kind": "software",
-      "year": null,
-      "how": "Names the object first, such as pull request or issue, then the action."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "docs.rs",

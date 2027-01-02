@@ -13,26 +13,7 @@
     "run sample snippets inside descriptions",
     "i redo the solved problems printed in the math book to see if they're right, automate that"
   ],
-  "examples": [
-    {
-      "work": "Elixir",
-      "kind": "software",
-      "year": null,
-      "how": "Its test framework can run the examples in module documentation."
-    },
-    {
-      "work": "Python",
-      "kind": "software",
-      "year": null,
-      "how": "Its standard library includes a module that runs examples from docstrings."
-    },
-    {
-      "work": "Rust",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation tool runs code examples in comments as tests."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "doctest, Python documentation",

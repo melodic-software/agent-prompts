@@ -13,20 +13,7 @@
     "single config argument named fields",
     "hand over the whole folder, not page after page"
   ],
-  "examples": [
-    {
-      "work": "Refactoring",
-      "kind": "book",
-      "year": 1999,
-      "how": "Shows how to replace groups of inputs with such an object."
-    },
-    {
-      "work": "JavaScript",
-      "kind": "software",
-      "year": null,
-      "how": "Many functions, such as fetch, accept their settings as one object."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "jestjs.io",

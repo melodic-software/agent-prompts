@@ -13,20 +13,7 @@
     "seconds to wait in busy reply",
     "sign on the barber's door says back in 15 minutes, programs need such a sign"
   ],
-  "examples": [
-    {
-      "work": "RFC 9110: HTTP Semantics",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines the header and its two formats."
-    },
-    {
-      "work": "Slack API",
-      "kind": "software",
-      "year": null,
-      "how": "Tells apps that call too often how many seconds to wait."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9110: HTTP Semantics",

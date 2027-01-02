@@ -13,20 +13,7 @@
     "clickable words that name the destination",
     "receptionist: a door sign says 'dentist' and not 'door', do that on the web page"
   ],
-  "examples": [
-    {
-      "work": "GOV.UK",
-      "kind": "website",
-      "year": null,
-      "how": "Links generally name the service or guidance page that they lead to."
-    },
-    {
-      "work": "Wikipedia",
-      "kind": "website",
-      "year": null,
-      "how": "Linked words usually name the subject of the article that they open."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Link text - Google developer documentation style guide",

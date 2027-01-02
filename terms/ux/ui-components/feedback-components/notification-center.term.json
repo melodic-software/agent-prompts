@@ -1,0 +1,44 @@
+{
+  "term": "Notification center",
+  "aka": ["notification panel", "notification drawer"],
+  "meaning": "One place that collects all the alerts you got, so you can read the ones you missed after they vanished from the screen.",
+  "definition": "Panel or page collecting past notifications for later review, action or dismissal.",
+  "phrases": [
+    "a message flashed up and disappeared, where can I read it again",
+    "one list with all past alerts behind a bell",
+    "the list that comes down when I swipe from the top of my phone",
+    "i accidentally wiped away a message from my bank, where do old ones go",
+    "windows 11, i click the clock and all the missed messages are listed",
+    "i press the bell and get a long list, some gray, some still bold",
+    "history of missed alerts",
+    "like the pile of letters on the doormat after a holiday, all in one place"
+  ],
+  "examples": [
+    {
+      "work": "Android",
+      "kind": "software",
+      "year": null,
+      "how": "Swiping down from the top shows a list of current alerts."
+    },
+    {
+      "work": "macOS",
+      "kind": "software",
+      "year": null,
+      "how": "A panel at the right edge lists missed alerts from apps."
+    }
+  ],
+  "sources": [
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/collaborate-with-others/share-for-review-using-frame-io/add-collaborators-using-the-frameio-panel.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Notification Center",
+      "url": "https://en.wikipedia.org/wiki/Notification_Center",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

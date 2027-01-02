@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Makers must pass a conformance test suite to claim support."
-    },
-    {
       "work": "Acid3",
       "kind": "website",
       "year": null,
       "how": "Public test page that scored how well browsers followed web standards."
-    },
-    {
-      "work": "Test262",
-      "kind": "software",
-      "year": null,
-      "how": "Official test suite for implementations of the JavaScript language standard."
     }
   ],
   "sources": [

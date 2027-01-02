@@ -13,26 +13,7 @@
     "assumption fails, fast code discarded",
     "the shortcut is closed, so the taxi turns around and takes the main road, in my script"
   ],
-  "examples": [
-    {
-      "work": "Debugging Optimized Code with Dynamic Deoptimization",
-      "kind": "paper",
-      "year": 1992,
-      "how": "Describes how the Self system returns to unoptimized code for debugging."
-    },
-    {
-      "work": "HotSpot",
-      "kind": "software",
-      "year": null,
-      "how": "Discards compiled Java code when a newly loaded class breaks an assumption."
-    },
-    {
-      "work": "V8",
-      "kind": "software",
-      "year": null,
-      "how": "Returns to bytecode when optimized JavaScript meets an unexpected type."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Maglev - V8's Fastest Optimizing JIT (V8 blog)",

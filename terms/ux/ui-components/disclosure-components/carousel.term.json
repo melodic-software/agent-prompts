@@ -1,0 +1,38 @@
+{
+  "term": "Carousel",
+  "aka": ["content slider"],
+  "meaning": "A row of pictures or items in one spot where I see only a few and swipe or press arrows at the sides for more.",
+  "definition": "Component cycling through a set of slides, showing one or a few at a time.",
+  "phrases": [
+    "swipe sideways through several pictures in one post",
+    "show ten products in one row with arrows at both ends",
+    "Netflix rows that I move sideways to see more titles",
+    "i have twelve photos of the flat but room for only one on the page",
+    "app store screenshots that i push left to see the next one",
+    "i click the arrow at the edge and the next few things slide in",
+    "swipe pictures with side arrows",
+    "a merry-go-round of pictures, but i push it myself"
+  ],
+  "examples": [
+    {
+      "work": "Instagram",
+      "kind": "software",
+      "year": null,
+      "how": "One post can hold several pictures to swipe through."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Carousel Pattern, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/carousel/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mobbin.com",
+      "url": "https://mobbin.com/glossary/carousel",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

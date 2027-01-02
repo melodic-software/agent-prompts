@@ -13,14 +13,7 @@
     "link country versions for google",
     "a signpost for the search robot, austrians this way, swiss that way"
   ],
-  "examples": [
-    {
-      "work": "Google Search",
-      "kind": "website",
-      "year": null,
-      "how": "Uses these annotations to choose the language version in results."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Tell Google about localized versions of your page",

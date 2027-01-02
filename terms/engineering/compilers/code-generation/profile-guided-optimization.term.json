@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Its compiler accepts a CPU profile from production as build input."
-    },
-    {
       "work": "Google Chrome",
       "kind": "software",
       "year": null,
       "how": "Its release builds are optimized with profiles of typical browsing."
-    },
-    {
-      "work": "Mozilla Firefox",
-      "kind": "software",
-      "year": null,
-      "how": "Its release builds use a profile gathered from a training run."
     }
   ],
   "sources": [

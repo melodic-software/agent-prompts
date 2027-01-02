@@ -13,14 +13,7 @@
     "trigger on release, not on press",
     "like a bow and arrow, it flies only when you open your fingers"
   ],
-  "examples": [
-    {
-      "work": "WCAG 2.1",
-      "kind": "standard",
-      "year": 2018,
-      "how": "Uses the term in its rule about aborting a press."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Understanding Success Criterion 2.5.2: Pointer Cancellation",

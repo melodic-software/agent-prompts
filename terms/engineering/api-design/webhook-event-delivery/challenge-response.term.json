@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "WebAuthn",
-      "kind": "standard",
-      "year": 2019,
-      "how": "A device signs a random value sent by the website."
-    },
-    {
       "work": "NTLM",
       "kind": "software",
       "year": null,

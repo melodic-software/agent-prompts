@@ -13,14 +13,7 @@
     "two hostnames one browser connection",
     "two letters for different flats in one house, the postman climbs the stairs once"
   ],
-  "examples": [
-    {
-      "work": "Firefox",
-      "kind": "software",
-      "year": null,
-      "how": "Reuses HTTP/2 connections across hostnames that one certificate covers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HTTP/2 connection coalescing",

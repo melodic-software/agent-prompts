@@ -13,20 +13,7 @@
     "paragraph runs rightward or leftward setting",
     "the bricklayer has to know from which end of the wall the row begins"
   ],
-  "examples": [
-    {
-      "work": "HTML 4.0",
-      "kind": "standard",
-      "year": 1997,
-      "how": "Sets it with the dir attribute"
-    },
-    {
-      "work": "Google Docs",
-      "kind": "software",
-      "year": null,
-      "how": "Lets writers choose left-to-right or right-to-left paragraphs"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unicode Bidirectional Algorithm basics (W3C)",

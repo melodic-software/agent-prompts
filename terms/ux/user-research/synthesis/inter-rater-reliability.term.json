@@ -19,14 +19,7 @@
     "agreement score between two judges",
     "two doctors look at the same x-rays, how often do they say the same thing"
   ],
-  "examples": [
-    {
-      "work": "A Coefficient of Agreement for Nominal Scales",
-      "kind": "paper",
-      "year": 1960,
-      "how": "Jacob Cohen introduces kappa for agreement between two judges."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Guidelines for developing, translating, and validating a questionnaire in perioperative and pain medicine",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Inter-rater reliability - Wikipedia",
+      "title": "Inter-rater reliability",
       "url": "https://en.wikipedia.org/wiki/Inter-rater_reliability",
       "kind": "reference",
       "checked": "2027-01-01"

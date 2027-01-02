@@ -13,14 +13,7 @@
     "assistant asks back when unclear",
     "why does the computer say 'which anna?' when i tell it to ring anna"
   ],
-  "examples": [
-    {
-      "work": "Claude Code",
-      "kind": "software",
-      "year": null,
-      "how": "Can ask the user multiple-choice questions before it continues."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Writing effective tools for agents (Anthropic)",

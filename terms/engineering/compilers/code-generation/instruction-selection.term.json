@@ -13,20 +13,7 @@
     "map operations to cpu commands",
     "a translator picks the fitting word from a foreign dictionary, only the foreigner is a chip"
   ],
-  "examples": [
-    {
-      "work": "GCC",
-      "kind": "software",
-      "year": null,
-      "how": "Uses machine descriptions with patterns for each supported processor."
-    },
-    {
-      "work": "LLVM",
-      "kind": "software",
-      "year": null,
-      "how": "Matches operation graphs against instruction patterns described for each processor."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The LLVM Target-Independent Code Generator",

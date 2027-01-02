@@ -13,20 +13,7 @@
     "function does what name promises",
     "door has a handle but you must push it, which rule does that break"
   ],
-  "examples": [
-    {
-      "work": "The Art of Unix Programming",
-      "kind": "book",
-      "year": 2003,
-      "how": "Lists it among the rules of the Unix philosophy"
-    },
-    {
-      "work": "Ruby",
-      "kind": "software",
-      "year": null,
-      "how": "Its creator described the language as designed to minimize surprise"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Rails Doctrine",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Principle of least astonishment, Wikipedia",
+      "title": "Principle of least astonishment",
       "url": "https://en.wikipedia.org/wiki/Principle_of_least_astonishment",
       "kind": "reference",
       "checked": "2027-01-01"

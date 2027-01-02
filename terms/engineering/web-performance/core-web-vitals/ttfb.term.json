@@ -13,20 +13,7 @@
     "server reply wait too long",
     "i ring the doorbell and count the seconds until somebody says hello"
   ],
-  "examples": [
-    {
-      "work": "PageSpeed Insights",
-      "kind": "website",
-      "year": null,
-      "how": "Shows it for real visits when enough data exists."
-    },
-    {
-      "work": "WebPageTest",
-      "kind": "website",
-      "year": null,
-      "how": "Reports it for every tested page."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Time to First Byte (TTFB) - web.dev",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Time to first byte - Wikipedia",
+      "title": "Time to first byte",
       "url": "https://en.wikipedia.org/wiki/Time_to_first_byte",
       "kind": "reference",
       "checked": "2027-01-01"

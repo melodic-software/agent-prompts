@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Chrome DevTools",
-      "kind": "software",
-      "year": null,
-      "how": "The Elements panel shows the page's live tree and lets you edit it."
-    },
-    {
       "work": "jQuery",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Document Object Model",
       "url": "https://en.wikipedia.org/wiki/Document_Object_Model",
       "kind": "reference",
       "checked": "2027-01-01"

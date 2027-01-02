@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "GNU Make",
-      "kind": "software",
-      "year": null,
-      "how": "Builds prerequisites before the targets that need them."
-    },
-    {
-      "work": "Python",
-      "kind": "software",
-      "year": null,
-      "how": "Its standard library includes a module for it."
-    },
-    {
       "work": "tsort",
       "kind": "software",
       "year": null,

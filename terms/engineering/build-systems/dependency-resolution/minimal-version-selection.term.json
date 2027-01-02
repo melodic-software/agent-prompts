@@ -13,20 +13,7 @@
     "lowest acceptable library version wins",
     "each guest names the earliest hour they can come, and the party starts at the latest of those"
   ],
-  "examples": [
-    {
-      "work": "Bazel",
-      "kind": "software",
-      "year": null,
-      "how": "Its module system, Bzlmod, uses it to choose dependency versions."
-    },
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "The go command uses it to choose module versions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Go Modules Reference",

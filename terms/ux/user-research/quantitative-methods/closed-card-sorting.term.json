@@ -13,17 +13,10 @@
     "put items under given headings",
     "postman: the pigeonholes have names already, which web page would you put where"
   ],
-  "examples": [
-    {
-      "work": "OptimalSort",
-      "kind": "software",
-      "year": null,
-      "how": "Lets researchers set the categories before participants sort."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Card sorting - Wikipedia",
+      "title": "Card sorting",
       "url": "https://en.wikipedia.org/wiki/Card_sorting",
       "kind": "reference",
       "checked": "2027-01-01"

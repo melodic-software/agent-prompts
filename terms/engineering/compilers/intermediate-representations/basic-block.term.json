@@ -13,26 +13,7 @@
     "code chunk without any jumps",
     "i drive trains, a stretch of track without switches, but in a program"
   ],
-  "examples": [
-    {
-      "work": "Control Flow Analysis",
-      "kind": "paper",
-      "year": 1970,
-      "how": "Frances Allen's paper analyzes programs as graphs of such blocks."
-    },
-    {
-      "work": "Ghidra",
-      "kind": "software",
-      "year": null,
-      "how": "Its function graph draws them as boxes joined by arrows."
-    },
-    {
-      "work": "LLVM",
-      "kind": "software",
-      "year": null,
-      "how": "Every function in its intermediate representation is a list of them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LLVM Language Reference Manual",

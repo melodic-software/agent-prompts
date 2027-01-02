@@ -13,29 +13,10 @@
     "check preconditions first then return",
     "the bouncer at the door sends people away before they reach the bar"
   ],
-  "examples": [
-    {
-      "work": "Tidy First?",
-      "kind": "book",
-      "year": 2023,
-      "how": "Presents it as one of its small tidyings."
-    },
-    {
-      "work": "Refactoring",
-      "kind": "book",
-      "year": 1999,
-      "how": "Recommends it as a replacement for nested conditionals."
-    },
-    {
-      "work": "Swift",
-      "kind": "software",
-      "year": null,
-      "how": "Has a guard statement in the language for this purpose."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Guard clause - Wikipedia",
+      "title": "Guard clause",
       "url": "https://en.wikipedia.org/wiki/Guard_clause",
       "kind": "reference",
       "checked": "2027-01-01"

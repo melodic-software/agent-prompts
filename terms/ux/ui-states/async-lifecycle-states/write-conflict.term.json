@@ -1,0 +1,31 @@
+{
+  "term": "Write conflict",
+  "aka": ["Write-write conflict"],
+  "meaning": "Two people change the same record at the same time, and both changes cannot stand, so one has to wait, retry or lose.",
+  "definition": "Concurrent writes to the same data item by overlapping transactions, forcing ordering, blocking or abort.",
+  "phrases": [
+    "my save was rejected because someone else changed the record meanwhile",
+    "detect that two users edited the same row at once",
+    "MongoDB tells me to retry the transaction because of another update",
+    "my colleague and i saved the same customer and one of our edits had to go",
+    "wikipedia says somebody else edited the page while i was typing, same thing in my table",
+    "i press save and it says another user was faster, try again",
+    "concurrent updates same row one fails",
+    "two kids paint the same square at the same moment, whose color stays"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Write-write conflict",
+      "url": "https://en.wikipedia.org/wiki/Write-write_conflict",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "brooker.co.za",
+      "url": "https://brooker.co.za/blog/2025/04/17/decomposing.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

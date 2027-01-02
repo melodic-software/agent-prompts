@@ -13,14 +13,7 @@
     "patch exe in place after edit",
     "swap one page in the ring binder instead of binding the book anew, for programs"
   ],
-  "examples": [
-    {
-      "work": "Microsoft Visual C++",
-      "kind": "software",
-      "year": null,
-      "how": "Its linker can patch the previous program file during development builds."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "/INCREMENTAL (Link Incrementally)",

@@ -1,0 +1,31 @@
+{
+  "term": "Exception handling",
+  "aka": [],
+  "meaning": "When something goes wrong in the code, the program jumps to a prepared part that deals with the problem instead of crashing.",
+  "definition": "Language mechanism that transfers control from the point of an error to code designated to respond to it.",
+  "phrases": [
+    "stop my program from crashing when a file is missing",
+    "what do try and catch do",
+    "show a friendly message when something fails in code",
+    "my script dies on one bad input and the rest never runs",
+    "the windows unhandled error popup that a proper app should have caught",
+    "there is a try block followed by except or catch",
+    "catch errors and recover gracefully",
+    "like a safety net under the acrobat but for code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PEP 3134 – Exception Chaining and Embedded Tracebacks | peps.python.org",
+      "url": "https://peps.python.org/pep-3134/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

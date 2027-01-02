@@ -13,20 +13,7 @@
     "video running paused buffering sign",
     "what is the tape deck doing right now, spinning, stopped or winding"
   ],
-  "examples": [
-    {
-      "work": "Spotify",
-      "kind": "software",
-      "year": null,
-      "how": "The play button turns into a pause button while a song runs."
-    },
-    {
-      "work": "YouTube",
-      "kind": "website",
-      "year": null,
-      "how": "Shows a spinning circle while the video waits for data."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Selectors Level 4",

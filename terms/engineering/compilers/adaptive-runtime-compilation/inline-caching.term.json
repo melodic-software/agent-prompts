@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Efficient Implementation of the Smalltalk-80 System",
-      "kind": "paper",
-      "year": 1984,
-      "how": "Deutsch and Schiffman introduce the technique for Smalltalk method lookups."
-    },
-    {
-      "work": "CPython",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps small caches beside bytecode instructions for attribute lookups."
-    },
-    {
       "work": "V8",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Inline caching (Wikipedia)",
+      "title": "Inline caching",
       "url": "https://en.wikipedia.org/wiki/Inline_caching",
       "kind": "reference",
       "checked": "2027-01-01"

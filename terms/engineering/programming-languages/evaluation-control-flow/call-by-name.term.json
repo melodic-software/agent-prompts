@@ -13,20 +13,7 @@
     "argument re-run at every mention",
     "don't give me the cake, give me the recipe, and i bake again for each guest"
   ],
-  "examples": [
-    {
-      "work": "Report on the Algorithmic Language ALGOL 60",
-      "kind": "paper",
-      "year": 1960,
-      "how": "Defines it as the default way to pass parameters."
-    },
-    {
-      "work": "Scala",
-      "kind": "software",
-      "year": null,
-      "how": "By-name parameters are evaluated each time they are used."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LDML Part 9: MessageFormat (Unicode)",

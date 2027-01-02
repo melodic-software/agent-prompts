@@ -13,20 +13,7 @@
     "cpu vendor os string with dashes",
     "shipping label on a program that says chip, maker and system"
   ],
-  "examples": [
-    {
-      "work": "Clang",
-      "kind": "software",
-      "year": null,
-      "how": "Takes the platform to build for as a triple."
-    },
-    {
-      "work": "Rust",
-      "kind": "software",
-      "year": null,
-      "how": "Downloads and builds are named after the triple of the platform."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cross-compilation using Clang",

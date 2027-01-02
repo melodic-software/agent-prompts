@@ -13,26 +13,7 @@
     "compiler remembers previous work per function",
     "translator redoes only the sentence i changed in my letter, for source code"
   ],
-  "examples": [
-    {
-      "work": "Kotlin",
-      "kind": "software",
-      "year": null,
-      "how": "Its compiler can recompile only files affected by a change."
-    },
-    {
-      "work": "Rust compiler",
-      "kind": "software",
-      "year": null,
-      "how": "Saves query results and reuses them in later runs."
-    },
-    {
-      "work": "TypeScript",
-      "kind": "software",
-      "year": null,
-      "how": "Can store information about the last compilation for the next one."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Incremental compilation in detail",

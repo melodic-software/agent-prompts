@@ -1,0 +1,31 @@
+{
+  "term": "Logic programming",
+  "aka": [],
+  "meaning": "You write down what is true and which rules hold, then ask a question, and the computer works out the answers.",
+  "definition": "Declarative programming paradigm that expresses programs as facts and rules and answers queries by logical inference.",
+  "phrases": [
+    "code made of facts and rules you can ask questions",
+    "describe a family tree and ask who the cousins are",
+    "let the computer deduce the answer instead of writing the steps",
+    "i want to state rules about my data and query conclusions from them",
+    "like solving a who owns the zebra puzzle by listing clues",
+    "i write parent(tom, bob) and then ask with a question mark",
+    "facts rules queries inference style",
+    "like a detective working out who did it from statements"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

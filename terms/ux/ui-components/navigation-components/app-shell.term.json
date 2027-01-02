@@ -13,20 +13,7 @@
     "fixed header sidebar around content",
     "the stage stays built and only the scenery in the middle is swapped, for a web program"
   ],
-  "examples": [
-    {
-      "work": "Gmail",
-      "kind": "software",
-      "year": null,
-      "how": "Search bar and side menu stay while lists and messages change."
-    },
-    {
-      "work": "Slack",
-      "kind": "software",
-      "year": null,
-      "how": "The sidebar stays while the chosen conversation fills the main area."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "UI shell header, Carbon Design System",

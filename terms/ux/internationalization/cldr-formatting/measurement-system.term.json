@@ -1,0 +1,31 @@
+{
+  "term": "Measurement system",
+  "aka": ["system of measurement"],
+  "meaning": "Whether an app shows kilometers and kilograms or miles and pounds depends on which family of units the reader's country uses.",
+  "definition": "Coherent set of units for length, mass, volume and more, used by a country or trade.",
+  "phrases": [
+    "let users choose between kilometers and miles in my app",
+    "which countries use pounds and miles instead of kilograms",
+    "weather app shows Fahrenheit but I think in Celsius",
+    "american customers complain that our running app only shows km",
+    "google maps switched to miles when i landed in london",
+    "settings page asks whether i want kg or lb",
+    "km or miles by country setting",
+    "i drive a truck over the canadian border, should my dashboard switch to miles too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "System of measurement",
+      "url": "https://en.wikipedia.org/wiki/System_of_measurement",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "acoustic-glossary.co.uk",
+      "url": "https://www.acoustic-glossary.co.uk/definitions-m.htm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

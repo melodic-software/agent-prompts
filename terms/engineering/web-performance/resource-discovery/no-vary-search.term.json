@@ -13,14 +13,7 @@
     "response header ignore url parameters cache",
     "the mail carrier should ignore the scribble behind the address, it is still the same house"
   ],
-  "examples": [
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Honors the header when matching pages that it fetched in advance."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Prerender pages in Chrome - Chrome for Developers",

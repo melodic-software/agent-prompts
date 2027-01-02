@@ -1,0 +1,31 @@
+{
+  "term": "Hardcoded string",
+  "aka": ["hard-coded string"],
+  "meaning": "A button or message stays in English after switching the language, because its words were typed straight into the program instead of a separate text file.",
+  "definition": "User-facing text written directly in source code instead of an external resource that translators can change.",
+  "phrases": [
+    "one button is still English in the German version",
+    "find all the words typed directly into our program",
+    "some menu words never reach the translators",
+    "we translated every text file and the error message still comes up in english",
+    "fans who translate old console games must dig the words out of the program itself",
+    "i see the whole sentence between quotation marks in the middle of the code",
+    "text written directly inside source code",
+    "the words are carved in stone instead of written on a card you can swap"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Hardcoded text, Android Lint",
+      "url": "https://googlesamples.github.io/android-custom-lint-rules/checks/HardcodedText.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simplelocalize.io",
+      "url": "https://simplelocalize.io/blog/posts/i18n-decisions-localization-cost/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

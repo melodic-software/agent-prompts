@@ -13,20 +13,7 @@
     "tree chart of similar items joining",
     "looks like a tennis tournament chart, only it pairs up what is alike"
   ],
-  "examples": [
-    {
-      "work": "OptimalSort",
-      "kind": "software",
-      "year": null,
-      "how": "Draws one from the results of a card sort."
-    },
-    {
-      "work": "SciPy",
-      "kind": "software",
-      "year": null,
-      "how": "Includes a function that plots the result of hierarchical clustering."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "How HDBSCAN Works",

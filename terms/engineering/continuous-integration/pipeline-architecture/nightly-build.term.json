@@ -1,0 +1,37 @@
+{
+  "term": "Nightly build",
+  "aka": [],
+  "meaning": "Once a day, while everyone sleeps, a machine puts together the newest version of the program, so testers and curious users can try it in the morning.",
+  "definition": "Automated daily build of the latest code, usually run overnight.",
+  "phrases": [
+    "run our slow tests once a day while nobody is working",
+    "where can I try the newest unfinished version of a program",
+    "Firefox offers a separate unfinished version that updates every day",
+    "testers ask every morning for the latest state and someone builds it by hand",
+    "blender page with experimental versions dated yesterday",
+    "the version number has today's date in it and was made at 3 am",
+    "automatic version every day at 2am",
+    "the baker works while we sleep so rolls are fresh at seven, software has that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/release-engineering-continuous-integration",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "opentoonz.readthedocs.io",
+      "url": "https://opentoonz.readthedocs.io/en/latest/installing_opentoonz.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nightly build",
+      "url": "https://en.wikipedia.org/wiki/Nightly_build",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "call backend function from form react",
     "a buzzer at the counter that makes someone in the back office do the job"
   ],
-  "examples": [
-    {
-      "work": "Next.js",
-      "kind": "software",
-      "year": null,
-      "how": "Functions marked \"use server\" can be used in forms and event handlers."
-    },
-    {
-      "work": "React",
-      "kind": "software",
-      "year": null,
-      "how": "Documents them as Server Functions, used as actions in forms."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Server Functions, React",

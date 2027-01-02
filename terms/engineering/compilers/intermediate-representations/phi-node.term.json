@@ -13,20 +13,7 @@
     "choose value by incoming branch",
     "at the junction you ask which train just came in, red or blue, and take its cargo"
   ],
-  "examples": [
-    {
-      "work": "Efficiently Computing Static Single Assignment Form and the Control Dependence Graph",
-      "kind": "paper",
-      "year": 1991,
-      "how": "Shows how to place these functions only where they are needed."
-    },
-    {
-      "work": "LLVM",
-      "kind": "software",
-      "year": null,
-      "how": "Its intermediate code has a phi instruction at the start of blocks."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Maglev - V8's Fastest Optimizing JIT (V8 blog)",

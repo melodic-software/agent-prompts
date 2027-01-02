@@ -21,12 +21,6 @@
       "how": "Its standard collections return new versions instead of changing."
     },
     {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "Commits are never edited; amending one creates a new commit."
-    },
-    {
       "work": "Python",
       "kind": "software",
       "year": null,

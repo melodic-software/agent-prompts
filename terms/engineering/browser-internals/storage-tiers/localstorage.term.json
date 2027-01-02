@@ -13,20 +13,7 @@
     "save small text browser permanently",
     "like cookies but bigger and they never go stale, for my dark colors switch"
   ],
-  "examples": [
-    {
-      "work": "Wordle",
-      "kind": "game",
-      "year": 2021,
-      "how": "The original web version kept the player's statistics in the browser."
-    },
-    {
-      "work": "TodoMVC",
-      "kind": "website",
-      "year": null,
-      "how": "Example to-do apps keep their lists in the browser between visits."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HTML Standard: Web storage",

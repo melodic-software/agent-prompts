@@ -13,23 +13,10 @@
     "green line filling during download",
     "like a thermometer lying on its side that fills while the computer works"
   ],
-  "examples": [
-    {
-      "work": "Duolingo",
-      "kind": "software",
-      "year": null,
-      "how": "A strip at the top of a lesson fills with each correct answer."
-    },
-    {
-      "work": "Microsoft Windows",
-      "kind": "software",
-      "year": null,
-      "how": "Copying large files shows a strip that fills as data is moved."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Progress bar (Wikipedia)",
+      "title": "Progress bar",
       "url": "https://en.wikipedia.org/wiki/Progress_bar",
       "kind": "reference",
       "checked": "2027-01-01"

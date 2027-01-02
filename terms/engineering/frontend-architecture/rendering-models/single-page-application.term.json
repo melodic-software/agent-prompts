@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Gmail",
-      "kind": "website",
-      "year": null,
-      "how": "Messages and folders open without a full page load."
-    },
-    {
       "work": "Google Maps",
       "kind": "website",
       "year": null,
       "how": "Searching and moving around happen within one loaded page."
-    },
-    {
-      "work": "Trello",
-      "kind": "website",
-      "year": null,
-      "how": "Cards and boards open without reloading the document."
     }
   ],
   "sources": [

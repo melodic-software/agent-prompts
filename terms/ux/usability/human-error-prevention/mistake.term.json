@@ -1,0 +1,38 @@
+{
+  "term": "Mistake",
+  "aka": ["Planning failure"],
+  "meaning": "Someone does exactly what they meant to do, but the plan itself was wrong, because they misjudged the situation or misunderstood how the thing works.",
+  "definition": "Human error of planning: the action goes as intended, but the goal or plan is wrong.",
+  "phrases": [
+    "I did everything as I intended, but my whole idea was wrong",
+    "word for a wrong plan carried out correctly, not a fumble",
+    "people turn the thermostat way up because they think the room heats faster",
+    "our team did the project perfectly and only then saw we had misjudged everything",
+    "columbus sailed for india and was sure he had arrived there",
+    "i keep pressing the elevator button because i believe it comes faster that way",
+    "wrong intention, flawless execution",
+    "kid builds a lovely sandcastle right where the tide comes in, which kind of wrong is that"
+  ],
+  "examples": [
+    {
+      "work": "Three Mile Island accident",
+      "kind": "event",
+      "year": 1979,
+      "how": "Operators misjudged the reactor's state and cut back its emergency cooling water."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Preventing User Errors: Avoiding Conscious Mistakes (Nielsen Norman Group)",
+      "url": "https://www.nngroup.com/articles/user-mistakes/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ixdf.org",
+      "url": "https://ixdf.org/literature/topics/human-error",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

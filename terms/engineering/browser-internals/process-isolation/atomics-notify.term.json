@@ -13,14 +13,7 @@
     "wake sleeping thread shared array",
     "nap time is over only for the kids on mat three, how do scripts do it"
   ],
-  "examples": [
-    {
-      "work": "ECMAScript 2017",
-      "kind": "standard",
-      "year": 2017,
-      "how": "The edition introduced it under the name Atomics.wake, renamed afterwards."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ECMAScript Language Specification: Structured Data",

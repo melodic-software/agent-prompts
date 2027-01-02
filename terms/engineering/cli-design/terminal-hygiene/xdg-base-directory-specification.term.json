@@ -13,26 +13,7 @@
     "linux dotfiles standard config cache folders",
     "a plan that says which drawer each program should put its stuff in"
   ],
-  "examples": [
-    {
-      "work": "fish",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps its settings in the standard settings folder."
-    },
-    {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "Can read its user settings from the standard settings folder."
-    },
-    {
-      "work": "Neovim",
-      "kind": "software",
-      "year": null,
-      "how": "Keeps settings, data and state in separate standard folders."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "XDG Base Directory Specification",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "XDG Base Directory Specification, Wikipedia",
+      "title": "XDG Base Directory Specification",
       "url": "https://en.wikipedia.org/wiki/XDG_Base_Directory_Specification",
       "kind": "reference",
       "checked": "2027-01-01"

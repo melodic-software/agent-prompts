@@ -13,20 +13,7 @@
     "html hint for saved browser data",
     "name tag on the box so the browser knows whether to hand over street or phone"
   ],
-  "examples": [
-    {
-      "work": "Web Content Accessibility Guidelines 2.1",
-      "kind": "standard",
-      "year": 2018,
-      "how": "Asks that the purpose of personal data fields is readable by software."
-    },
-    {
-      "work": "HTML5 (W3C Recommendation)",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Defines the attribute and its list of permitted values."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Understanding Identify Input Purpose",

@@ -13,14 +13,7 @@
     "json in script tag, prefetch pages",
     "give the hotel porter a list of likely rooms so he can heat them already"
   ],
-  "examples": [
-    {
-      "work": "WordPress",
-      "kind": "software",
-      "year": null,
-      "how": "Prepares linked pages in advance in browsers that support it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Prerender pages in Chrome - Chrome for Developers",

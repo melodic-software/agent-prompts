@@ -13,14 +13,7 @@
     "persian and urdu number signs",
     "a taxi driver from tehran asks why our app writes his 6 like in cairo"
   ],
-  "examples": [
-    {
-      "work": "Persian Wikipedia",
-      "kind": "website",
-      "year": null,
-      "how": "Dates and numbers in articles appear in these digits."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unicode Core Specification, chapter 9: Middle East-I",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Bidirectional text (Wikipedia)",
+      "title": "Bidirectional text",
       "url": "https://en.wikipedia.org/wiki/Bidirectional_text",
       "kind": "reference",
       "checked": "2027-01-01"

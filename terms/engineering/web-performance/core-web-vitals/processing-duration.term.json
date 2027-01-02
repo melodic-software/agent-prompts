@@ -13,20 +13,7 @@
     "event handler run time milliseconds",
     "not the queue and not the delivery, just how long the cook actually cooks"
   ],
-  "examples": [
-    {
-      "work": "Chrome DevTools",
-      "kind": "software",
-      "year": null,
-      "how": "Shows it as the middle part of a recorded interaction."
-    },
-    {
-      "work": "web-vitals",
-      "kind": "software",
-      "year": null,
-      "how": "Can report it as one of the parts of a slow interaction."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Optimize Interaction to Next Paint",

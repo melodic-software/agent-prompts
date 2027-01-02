@@ -13,31 +13,18 @@
     "put sensors into software code",
     "mechanic's view: this software is an engine without sensors, how do i fit some"
   ],
-  "examples": [
-    {
-      "work": "OpenTelemetry",
-      "kind": "software",
-      "year": null,
-      "how": "Offers libraries and agents that make programs report data."
-    },
-    {
-      "work": "Prometheus",
-      "kind": "software",
-      "year": null,
-      "how": "Client libraries let developers add measurements to their own code."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Instrumentation (computer programming), Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Instrumentation_(computer_programming)",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "dora.dev",
       "url": "https://dora.dev/capabilities/monitoring-and-observability/",
-      "kind": "trade",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Instrumentation (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Instrumentation_(computer_programming)",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

@@ -19,18 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Its ffprobe tool can describe media files as JSON."
-    },
-    {
-      "work": "GitHub CLI",
-      "kind": "software",
-      "year": null,
-      "how": "Can return chosen fields as JSON."
-    },
-    {
-      "work": "kubectl",
-      "kind": "software",
-      "year": null,
-      "how": "Can return objects as JSON or YAML."
     }
   ],
   "sources": [

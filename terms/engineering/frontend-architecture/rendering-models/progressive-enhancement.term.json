@@ -19,12 +19,6 @@
       "kind": "book",
       "year": 2011,
       "how": "Aaron Gustafson's book is devoted to this strategy."
-    },
-    {
-      "work": "GOV.UK",
-      "kind": "website",
-      "year": null,
-      "how": "Its published guidance asks services to work from plain HTML upward."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Progressive enhancement, Wikipedia",
+      "title": "Progressive enhancement",
       "url": "https://en.wikipedia.org/wiki/Progressive_enhancement",
       "kind": "reference",
       "checked": "2027-01-01"

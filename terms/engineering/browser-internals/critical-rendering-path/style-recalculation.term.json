@@ -13,14 +13,7 @@
     "computed css values refreshed after change",
     "one actor changes role and wardrobe looks up everybody's costume rules again, for websites"
   ],
-  "examples": [
-    {
-      "work": "Chrome DevTools",
-      "kind": "software",
-      "year": null,
-      "how": "Its Performance panel records this step as a separate event."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Reduce the scope and complexity of style calculations",

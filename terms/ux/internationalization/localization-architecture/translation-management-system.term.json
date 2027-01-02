@@ -1,0 +1,31 @@
+{
+  "term": "Translation management system",
+  "aka": ["TMS"],
+  "meaning": "One online workplace where a company sends its wording to translators, sees how much of each language is done, and gets the results back.",
+  "definition": "Software managing translation workflow: collecting content, assigning work, providing translation tools and returning results.",
+  "phrases": [
+    "we email spreadsheets to ten translators and lose track of them",
+    "see which languages of our app are finished and who works on them",
+    "website where volunteers translate an open source app together",
+    "boss wants to know how far the spanish version is and i have no idea",
+    "crowdin, the site where minecraft players translate the game",
+    "green bars show 80 percent for italian and i click to do the next line",
+    "online tool organize translators and progress",
+    "like the board on a building site, who is translating what and which language is late"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Translation management system",
+      "url": "https://en.wikipedia.org/wiki/Translation_management_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simplelocalize.io",
+      "url": "https://simplelocalize.io/blog/posts/localization-maturity-model/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

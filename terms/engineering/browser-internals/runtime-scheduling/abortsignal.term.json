@@ -13,14 +13,7 @@
     "flag telling task it was cancelled",
     "runner hears the coach say stop but cannot answer, i need that for a function"
   ],
-  "examples": [
-    {
-      "work": "Node.js",
-      "kind": "software",
-      "year": null,
-      "how": "Many of its timer, file and stream functions accept this object as an option."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DOM Standard",

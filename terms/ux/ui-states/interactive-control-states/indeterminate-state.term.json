@@ -13,14 +13,7 @@
     "parent box partly ticked dash",
     "neither yes nor no, the box says sort of"
   ],
-  "examples": [
-    {
-      "work": "Gmail",
-      "kind": "website",
-      "year": null,
-      "how": "The box above the list shows a dash when only some messages are chosen."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Checkbox Pattern (W3C ARIA Authoring Practices Guide)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Checkbox, Wikipedia",
+      "title": "Checkbox",
       "url": "https://en.wikipedia.org/wiki/Checkbox",
       "kind": "reference",
       "checked": "2027-01-01"

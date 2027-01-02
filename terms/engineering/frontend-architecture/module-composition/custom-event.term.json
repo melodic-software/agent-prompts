@@ -13,14 +13,7 @@
     "send own named message with data",
     "can i invent my own bell on a web page and whoever cares listens"
   ],
-  "examples": [
-    {
-      "work": "htmx",
-      "kind": "software",
-      "year": null,
-      "how": "The library announces each stage of a request with events of its own."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DOM Standard",

@@ -13,26 +13,7 @@
     "rel next prev allowed words",
     "genealogist: a line between two people is useless unless it says mother or cousin"
   ],
-  "examples": [
-    {
-      "work": "RFC 8288: Web Linking",
-      "kind": "standard",
-      "year": 2017,
-      "how": "Defines link relation types and their registry."
-    },
-    {
-      "work": "HTML5 (W3C Recommendation)",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Web pages load style sheets through links marked stylesheet."
-    },
-    {
-      "work": "GitHub REST API",
-      "kind": "software",
-      "year": null,
-      "how": "Paged lists return links marked next, prev, first and last."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 8288: Web Linking",
@@ -47,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Link relation (Wikipedia)",
+      "title": "Link relation",
       "url": "https://en.wikipedia.org/wiki/Link_relation",
       "kind": "reference",
       "checked": "2027-01-01"

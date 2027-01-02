@@ -13,20 +13,7 @@
     "nav main article instead of div",
     "when moving house, label the boxes by what's inside, not by how they look, for web pages"
   ],
-  "examples": [
-    {
-      "work": "HTML5 (W3C Recommendation)",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Includes elements such as article, nav, header and footer."
-    },
-    {
-      "work": "GOV.UK",
-      "kind": "website",
-      "year": null,
-      "how": "Its pages are built on proper headings, lists, buttons and form labels."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.2",

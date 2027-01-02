@@ -13,14 +13,7 @@
     "second javascript thread heavy calculation",
     "cashier sends somebody to the cellar instead of leaving the till, for my web page"
   ],
-  "examples": [
-    {
-      "work": "Visual Studio Code for the Web",
-      "kind": "website",
-      "year": null,
-      "how": "It runs extensions and language features in background threads."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Web worker",

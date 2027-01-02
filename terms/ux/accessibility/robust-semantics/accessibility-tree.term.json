@@ -13,20 +13,7 @@
     "hidden page outline for read-aloud software",
     "skeleton of the page that only the blind person's computer looks at"
   ],
-  "examples": [
-    {
-      "work": "Chrome DevTools",
-      "kind": "software",
-      "year": null,
-      "how": "A panel shows the role, name and state of page elements."
-    },
-    {
-      "work": "Playwright",
-      "kind": "software",
-      "year": null,
-      "how": "Tests can find page elements by role and name."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Core Accessibility API Mappings 1.2",

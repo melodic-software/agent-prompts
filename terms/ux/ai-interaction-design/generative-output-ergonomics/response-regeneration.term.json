@@ -1,0 +1,31 @@
+{
+  "term": "Response regeneration",
+  "aka": ["Regenerate"],
+  "meaning": "Pressing a button to have the AI answer the same question again, because the first answer was not good enough.",
+  "definition": "Request for a new model response to an unchanged prompt, relying on nondeterministic sampling.",
+  "phrases": [
+    "button with circular arrow under the AI answer",
+    "get another answer without typing my question again",
+    "ChatGPT reply was bad, I want it to try once more",
+    "this reply is rubbish, give me a different one please",
+    "character ai, swipe sideways and the bot says something else",
+    "i clicked the round arrow, the text vanished and a new one came",
+    "same question, new reply, one click",
+    "roll the dice once more on what the robot said"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Regenerate",
+      "url": "https://www.shapeof.ai/patterns/regenerate",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "kromatic.com",
+      "url": "https://kromatic.com/real-startup-book/4-evaluative-product-experiments/wizard-of-oz/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

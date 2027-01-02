@@ -13,26 +13,7 @@
     "project parts arrows compile order",
     "socks before shoes, shirt before jacket, but for the parts of a program"
   ],
-  "examples": [
-    {
-      "work": "Software Engineering at Google",
-      "kind": "book",
-      "year": 2020,
-      "how": "Explains how build systems turn targets into a graph."
-    },
-    {
-      "work": "Ninja",
-      "kind": "software",
-      "year": null,
-      "how": "Reads a graph of files and commands and runs what is outdated."
-    },
-    {
-      "work": "Nx",
-      "kind": "software",
-      "year": null,
-      "how": "Draws the projects of a repository and their dependencies."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Bazel: Dependencies",

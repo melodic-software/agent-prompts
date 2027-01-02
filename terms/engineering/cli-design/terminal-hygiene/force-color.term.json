@@ -13,20 +13,7 @@
     "keep colored text in log files",
     "print shop apprentice, always use the colored ink even if nobody seems to be looking"
   ],
-  "examples": [
-    {
-      "work": "Chalk",
-      "kind": "software",
-      "year": null,
-      "how": "Reads it to switch colored text on."
-    },
-    {
-      "work": "Node.js",
-      "kind": "software",
-      "year": null,
-      "how": "Reads it to decide whether to print colored output."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FORCE_COLOR",

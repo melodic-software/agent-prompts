@@ -13,20 +13,7 @@
     "only functions, no types, church numerals",
     "the only toy is a machine that eats machines and spits out machines"
   ],
-  "examples": [
-    {
-      "work": "An Unsolvable Problem of Elementary Number Theory",
-      "kind": "paper",
-      "year": 1936,
-      "how": "Alonzo Church uses it to define what can be calculated."
-    },
-    {
-      "work": "Lisp",
-      "kind": "software",
-      "year": null,
-      "how": "Borrows its notation for anonymous functions from this calculus."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Well-typed programs can't be blamed",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Lambda calculus - Wikipedia",
+      "title": "Lambda calculus",
       "url": "https://en.wikipedia.org/wiki/Lambda_calculus",
       "kind": "reference",
       "checked": "2027-01-01"

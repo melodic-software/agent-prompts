@@ -13,20 +13,7 @@
     "token start offset end offset",
     "librarian here, like citing page and line where a quote starts and stops, for code"
   ],
-  "examples": [
-    {
-      "work": "Clang",
-      "kind": "software",
-      "year": null,
-      "how": "Diagnostics highlight source ranges beside the caret."
-    },
-    {
-      "work": "rustc",
-      "kind": "software",
-      "year": null,
-      "how": "Tokens and tree nodes carry a span that errors refer to."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Clang CFE Internals Manual",

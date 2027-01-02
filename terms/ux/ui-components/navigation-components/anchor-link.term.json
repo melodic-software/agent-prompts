@@ -13,17 +13,10 @@
     "same page jump to section",
     "like an elevator in a long page, press 5 and it drops me at part 5"
   ],
-  "examples": [
-    {
-      "work": "Wikipedia",
-      "kind": "website",
-      "year": null,
-      "how": "The contents list of an article jumps to its sections."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Anchor link, Wikipedia",
+      "title": "Anchor link",
       "url": "https://en.wikipedia.org/wiki/Anchor_link",
       "kind": "reference",
       "checked": "2027-01-01"

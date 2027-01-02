@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Crafting Interpreters",
-      "kind": "book",
-      "year": 2021,
-      "how": "Builds a scanner as the first part of a small language."
-    },
-    {
       "work": "Compilers: Principles, Techniques, and Tools",
       "kind": "book",
       "year": 1986,
       "how": "Devotes an early chapter to the topic."
-    },
-    {
-      "work": "Flex",
-      "kind": "software",
-      "year": null,
-      "how": "Generates programs that split text into tokens from written patterns."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Lexical analysis (Wikipedia)",
+      "title": "Lexical analysis",
       "url": "https://en.wikipedia.org/wiki/Lexical_analysis",
       "kind": "reference",
       "checked": "2027-01-01"

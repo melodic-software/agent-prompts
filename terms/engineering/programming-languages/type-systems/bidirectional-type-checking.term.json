@@ -13,20 +13,7 @@
     "check mode and infer mode together",
     "orders come down from the boss and reports go up from the workers, but about types"
   ],
-  "examples": [
-    {
-      "work": "Local Type Inference",
-      "kind": "paper",
-      "year": 1998,
-      "how": "Combines inference with downward propagation of expected types."
-    },
-    {
-      "work": "Agda",
-      "kind": "software",
-      "year": null,
-      "how": "Its checker switches between inferring and checking types."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Bidirectional Typing",

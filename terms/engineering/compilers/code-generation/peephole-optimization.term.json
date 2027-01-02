@@ -13,26 +13,7 @@
     "swap short clumsy instruction sequences",
     "a proofreader who only ever sees three words at a time, for machine code"
   ],
-  "examples": [
-    {
-      "work": "Peephole Optimization",
-      "kind": "paper",
-      "year": 1965,
-      "how": "William McKeeman describes and names the technique."
-    },
-    {
-      "work": "CPython",
-      "kind": "software",
-      "year": null,
-      "how": "Simplifies neighboring bytecode instructions when it compiles code."
-    },
-    {
-      "work": "GCC",
-      "kind": "software",
-      "year": null,
-      "how": "Applies machine-specific patterns to neighboring instructions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The LLVM Target-Independent Code Generator",
@@ -47,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Peephole optimization (Wikipedia)",
+      "title": "Peephole optimization",
       "url": "https://en.wikipedia.org/wiki/Peephole_optimization",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,26 +13,7 @@
     "either finished or another step possible",
     "you always have a legal move until the game is over, who proves that for programs"
   ],
-  "examples": [
-    {
-      "work": "Types and Programming Languages",
-      "kind": "book",
-      "year": 2002,
-      "how": "Proves safety of each language as progress plus preservation."
-    },
-    {
-      "work": "A Syntactic Approach to Type Soundness",
-      "kind": "paper",
-      "year": 1994,
-      "how": "Wright and Felleisen establish this style of soundness proof."
-    },
-    {
-      "work": "Software Foundations",
-      "kind": "website",
-      "year": null,
-      "how": "Readers prove progress for small typed languages in a proof assistant."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "StlcProp: Properties of STLC, Software Foundations",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Type safety - Wikipedia",
+      "title": "Type safety",
       "url": "https://en.wikipedia.org/wiki/Type_safety",
       "kind": "reference",
       "checked": "2027-01-01"

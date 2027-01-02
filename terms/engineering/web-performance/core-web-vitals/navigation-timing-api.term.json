@@ -13,30 +13,11 @@
     "javascript page load milliseconds breakdown",
     "like a train log, departure, border, arrival, but for opening a web page"
   ],
-  "examples": [
-    {
-      "work": "Navigation Timing",
-      "kind": "standard",
-      "year": 2012,
-      "how": "The W3C recommendation that first defined these times."
-    },
-    {
-      "work": "web-vitals",
-      "kind": "software",
-      "year": null,
-      "how": "Reads these times to report how long the first byte took."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Navigation Timing Level 2",
       "url": "https://www.w3.org/TR/navigation-timing-2/",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Service Workers - W3C",
-      "url": "https://w3c.github.io/ServiceWorker/",
       "kind": "official",
       "checked": "2027-01-01"
     },

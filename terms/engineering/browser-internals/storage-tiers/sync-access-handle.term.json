@@ -13,14 +13,7 @@
     "opfs worker read write without await",
     "clerk hands me the folder straight over the counter, no waiting slip, for browser files"
   ],
-  "examples": [
-    {
-      "work": "SQLite Wasm",
-      "kind": "software",
-      "year": null,
-      "how": "It can keep its database files in browser storage through these handles."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "File System Standard",

@@ -13,14 +13,7 @@
     "fake video player until click",
     "cardboard cutout of the salesman at the door, the real one comes when you ring"
   ],
-  "examples": [
-    {
-      "work": "Lite YouTube Embed",
-      "kind": "software",
-      "year": null,
-      "how": "Shows a thumbnail with a play button, then loads the player on click."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Lazy load third-party resources with facades - Chrome for Developers",

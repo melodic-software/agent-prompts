@@ -13,20 +13,7 @@
     "old untouched code copy far behind",
     "a rusty bike chained at the station for years, whose is it, but in git"
   ],
-  "examples": [
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "The branches page has its own view for branches without recent commits."
-    },
-    {
-      "work": "GitLab",
-      "kind": "website",
-      "year": null,
-      "how": "The branches page separates active branches from those without recent commits."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Branches (GitLab Docs)",

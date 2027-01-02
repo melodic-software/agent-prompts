@@ -1,0 +1,44 @@
+{
+  "term": "Relevance ranking",
+  "aka": ["Relevance sorting"],
+  "meaning": "Search results come in order of how well they fit what you typed, best fit at the top, instead of by date, price or name.",
+  "definition": "Ordering of search results by estimated relevance to the query.",
+  "phrases": [
+    "list the best matching results first instead of the newest",
+    "my shop search shows cheap junk before the product I typed",
+    "the default 'best match' order in an online store",
+    "exact product name is on page four while loosely related stuff comes before it",
+    "reddit search lets me choose new, top, or the one that fits my words best",
+    "the thing i was after is right at the top, and lower down it gets stranger",
+    "best fitting results first",
+    "mail clerk, please put the letters that really concern me on top, not the latest ones"
+  ],
+  "examples": [
+    {
+      "work": "Google Search",
+      "kind": "website",
+      "year": null,
+      "how": "Lists the pages that it estimates to be most useful first."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shape search results - Azure AI Search",
+      "url": "https://learn.microsoft.com/en-us/azure/search/search-pagination-page-layout",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "create.roblox.com",
+      "url": "https://create.roblox.com/docs/production/creator-store",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "isko.org",
+      "url": "https://www.isko.org/cyclo/ir.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

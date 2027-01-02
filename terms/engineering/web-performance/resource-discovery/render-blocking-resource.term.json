@@ -13,20 +13,7 @@
     "css and js holding first view",
     "no guest may enter until chairs, band and flowers have all arrived"
   ],
-  "examples": [
-    {
-      "work": "Lighthouse",
-      "kind": "software",
-      "year": null,
-      "how": "Reports files that delay the first display of a page."
-    },
-    {
-      "work": "WebPageTest",
-      "kind": "software",
-      "year": null,
-      "how": "Marks such files in its chart of downloads."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "web.dev",

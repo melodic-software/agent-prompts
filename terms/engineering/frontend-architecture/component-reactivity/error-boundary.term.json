@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Next.js",
-      "kind": "software",
-      "year": null,
-      "how": "Wraps a route segment when an error file is present."
-    },
-    {
       "work": "React",
       "kind": "software",
       "year": null,
@@ -35,10 +29,28 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "React: Component",
-      "url": "https://react.dev/reference/react/Component",
+      "title": "Documentation for automated readers",
+      "url": "https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/frontend-observability/instrument/faro-react/error-boundary/",
       "kind": "official",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Web Application Error Monitoring",
+      "url": "https://developers.sitecore.com/learn/accelerate/xm-cloud/implementation/developer-experience/web-application-error-handling",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Vercel Logo",
+      "url": "https://vercel.com/academy/nextjs-foundations/errors-and-not-found",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Building an Error Handling Layer in React",
+      "url": "https://semaphore.io/?p=20844",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

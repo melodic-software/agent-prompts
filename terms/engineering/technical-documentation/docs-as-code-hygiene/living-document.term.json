@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "HTML Living Standard",
-      "kind": "website",
-      "year": null,
-      "how": "The specification is updated continuously, without a final edition"
-    },
-    {
-      "work": "The GitLab Handbook",
-      "kind": "website",
-      "year": null,
-      "how": "A company's public handbook that staff edit continually"
-    },
-    {
       "work": "Wikipedia",
       "kind": "website",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Living document - Wikipedia",
+      "title": "Living document",
       "url": "https://en.wikipedia.org/wiki/Living_document",
       "kind": "reference",
       "checked": "2027-01-01"

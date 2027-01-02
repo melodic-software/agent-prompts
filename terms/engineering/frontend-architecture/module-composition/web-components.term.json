@@ -13,20 +13,7 @@
     "custom html tags without framework",
     "lego bricks for websites that fit whatever set they came from"
   ],
-  "examples": [
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "It uses small custom elements, for example for relative times."
-    },
-    {
-      "work": "YouTube",
-      "kind": "website",
-      "year": null,
-      "how": "Its desktop pages are built from many custom HTML elements."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Web Components",

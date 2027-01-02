@@ -13,20 +13,7 @@
     "brightness difference two colors number",
     "how many times brighter is the paper than the ink, but on a screen"
   ],
-  "examples": [
-    {
-      "work": "WCAG 2.0",
-      "kind": "standard",
-      "year": 2008,
-      "how": "Defines the formula and the values that text must reach."
-    },
-    {
-      "work": "Chrome DevTools",
-      "kind": "software",
-      "year": null,
-      "how": "The color picker shows the value for text and its background."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Web Content Accessibility Guidelines 2.2, contrast ratio",

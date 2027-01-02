@@ -13,14 +13,7 @@
     "isolate box from page css",
     "ships have watertight rooms so one leak stays there, can website boxes have that"
   ],
-  "examples": [
-    {
-      "work": "Visual Studio Code",
-      "kind": "software",
-      "year": null,
-      "how": "Its editor interface isolates parts of the layout to keep updates fast."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Containment Module Level 1",

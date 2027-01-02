@@ -13,26 +13,7 @@
     "leave code out per platform build",
     "print the cookbook without the meat pages for vegetarians, but with source code"
   ],
-  "examples": [
-    {
-      "work": "The C Programming Language",
-      "kind": "book",
-      "year": 1978,
-      "how": "Describes the preprocessor lines that include code conditionally."
-    },
-    {
-      "work": "Linux kernel",
-      "kind": "software",
-      "year": null,
-      "how": "Configuration options decide which code is built in."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Scripts can contain code only for the editor or one platform."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Conditional compilation - The Rust Reference",

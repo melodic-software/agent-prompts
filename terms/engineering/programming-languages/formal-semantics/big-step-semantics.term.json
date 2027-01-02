@@ -13,20 +13,7 @@
     "rules straight to the end result",
     "a travel diary that only says left berlin, arrived in rome, as rules for code"
   ],
-  "examples": [
-    {
-      "work": "The Definition of Standard ML",
-      "kind": "book",
-      "year": 1990,
-      "how": "Defines a whole language with evaluation rules in this style."
-    },
-    {
-      "work": "Natural Semantics",
-      "kind": "paper",
-      "year": 1987,
-      "how": "Gilles Kahn's paper gives the style its other name."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Smallstep - Software Foundations",

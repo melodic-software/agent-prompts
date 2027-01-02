@@ -13,20 +13,7 @@
     "link rel early fetch js imports",
     "lay out all the ingredients before the cook reads the recipe, but for javascript files"
   ],
-  "examples": [
-    {
-      "work": "SvelteKit",
-      "kind": "software",
-      "year": null,
-      "how": "Uses such links so that a page's code files load together."
-    },
-    {
-      "work": "Vite",
-      "kind": "software",
-      "year": null,
-      "how": "Adds these links for the code files that a page needs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Preload modules",

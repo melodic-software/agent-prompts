@@ -13,20 +13,7 @@
     "loop that waits for each item",
     "at running sushi i grab the next plate when it comes and keep chatting, as a loop"
   ],
-  "examples": [
-    {
-      "work": "ECMAScript 2018",
-      "kind": "standard",
-      "year": 2018,
-      "how": "Adds asynchronous iteration to the JavaScript language."
-    },
-    {
-      "work": "Python",
-      "kind": "software",
-      "year": null,
-      "how": "The async for statement loops over asynchronous iterators."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PEP 492",

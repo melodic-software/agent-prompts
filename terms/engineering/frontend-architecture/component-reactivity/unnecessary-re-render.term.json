@@ -13,14 +13,7 @@
     "component updates although nothing changed",
     "repainting the whole house because one light bulb was replaced"
   ],
-  "examples": [
-    {
-      "work": "React Developer Tools",
-      "kind": "software",
-      "year": null,
-      "how": "Can highlight components on the page as they update."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "memo, React",

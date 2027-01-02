@@ -13,30 +13,11 @@
     "wrap slow part with loading placeholder",
     "curtain around one corner of the stage while they are still setting up there"
   ],
-  "examples": [
-    {
-      "work": "Next.js",
-      "kind": "software",
-      "year": null,
-      "how": "Uses them to send slow page sections later."
-    },
-    {
-      "work": "React",
-      "kind": "software",
-      "year": null,
-      "how": "Built-in component that shows a fallback during loading."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Suspense, React",
       "url": "https://react.dev/reference/react/Suspense",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Code-Splitting, React",
-      "url": "https://legacy.reactjs.org/docs/code-splitting.html",
       "kind": "official",
       "checked": "2027-01-01"
     },

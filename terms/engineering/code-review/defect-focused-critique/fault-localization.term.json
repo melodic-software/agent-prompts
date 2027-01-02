@@ -13,14 +13,7 @@
     "pinpoint faulty part of large system",
     "plumber: it drips in the cellar, but which pipe behind the wall is it"
   ],
-  "examples": [
-    {
-      "work": "Empirical Evaluation of the Tarantula Automatic Fault-Localization Technique",
-      "kind": "paper",
-      "year": 2005,
-      "how": "Compares methods that rank code lines by suspicion."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "export.arxiv.org",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Formal verification",
+      "title": "Deductive Verification",
       "url": "https://en.wikipedia.org/wiki/Deductive_Verification",
       "kind": "reference",
       "checked": "2027-01-01"

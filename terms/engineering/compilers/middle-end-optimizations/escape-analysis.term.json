@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Escape Analysis for Java",
-      "kind": "paper",
-      "year": 1999,
-      "how": "Shows how to find objects that stay in a method or thread."
-    },
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Its compiler decides with it whether variables live on stack or heap."
-    },
-    {
       "work": "HotSpot",
       "kind": "software",
       "year": null,

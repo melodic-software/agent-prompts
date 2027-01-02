@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Design of a Separable Transition-Diagram Compiler",
-      "kind": "paper",
-      "year": 1963,
-      "how": "Melvin Conway publishes the concept and its name."
-    },
-    {
       "work": "Kotlin",
       "kind": "software",
       "year": null,
@@ -31,12 +25,6 @@
       "kind": "software",
       "year": null,
       "how": "Scripts can create, yield and resume them."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Scripts use them to spread actions over several frames."
     }
   ],
   "sources": [

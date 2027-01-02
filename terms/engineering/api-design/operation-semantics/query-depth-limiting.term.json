@@ -13,14 +13,7 @@
     "maximum nesting levels graphql request",
     "my kid asks who is his father's father's father's father, i stop answering after four"
   ],
-  "examples": [
-    {
-      "work": "GraphQL Ruby",
-      "kind": "software",
-      "year": null,
-      "how": "Lets developers set a maximum depth for incoming queries."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "GraphQL: Security",

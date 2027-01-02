@@ -13,26 +13,7 @@
     "formal rules for running each statement",
     "a board game rulebook says what happens on each turn, is there that for code"
   ],
-  "examples": [
-    {
-      "work": "Bringing the Web up to Speed with WebAssembly",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Defines how WebAssembly runs through formal reduction rules."
-    },
-    {
-      "work": "The Definition of Standard ML",
-      "kind": "book",
-      "year": 1990,
-      "how": "Specifies a whole language by formal evaluation rules."
-    },
-    {
-      "work": "A Structural Approach to Operational Semantics",
-      "kind": "paper",
-      "year": 1981,
-      "how": "Plotkin's lecture notes set out the rule-based style."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Smallstep - Software Foundations",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Operational semantics - Wikipedia",
+      "title": "Operational semantics",
       "url": "https://en.wikipedia.org/wiki/Operational_semantics",
       "kind": "reference",
       "checked": "2027-01-01"

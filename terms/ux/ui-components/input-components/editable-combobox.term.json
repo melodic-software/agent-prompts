@@ -13,20 +13,7 @@
     "dropdown that accepts custom text",
     "like ordering from the card or telling the cook your own wish, in one field"
   ],
-  "examples": [
-    {
-      "work": "Google Flights",
-      "kind": "website",
-      "year": null,
-      "how": "The airport fields suggest matches while the traveler types."
-    },
-    {
-      "work": "Microsoft Word",
-      "kind": "software",
-      "year": null,
-      "how": "The font box accepts typed names or a choice from its list."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Combobox Pattern, ARIA Authoring Practices Guide",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Combo box, Wikipedia",
+      "title": "Combo box",
       "url": "https://en.wikipedia.org/wiki/Combo_box",
       "kind": "reference",
       "checked": "2027-01-01"

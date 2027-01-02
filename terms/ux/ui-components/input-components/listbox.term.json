@@ -13,14 +13,7 @@
     "scrollable options field select several",
     "like the jukebox with all songs in view, and i mark the ones i want"
   ],
-  "examples": [
-    {
-      "work": "Microsoft Word",
-      "kind": "software",
-      "year": null,
-      "how": "The font dialog shows fonts and sizes in scrolling lists."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Listbox Pattern, ARIA Authoring Practices Guide",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "List box, Wikipedia",
+      "title": "List box",
       "url": "https://en.wikipedia.org/wiki/List_box",
       "kind": "reference",
       "checked": "2027-01-01"

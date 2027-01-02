@@ -1,0 +1,50 @@
+{
+  "term": "Folksonomy",
+  "aka": ["Social tagging", "Collaborative tagging"],
+  "meaning": "Ordinary users put their own keywords on photos, links or games, and the most used words together become the way everyone finds things, with no official category list.",
+  "definition": "Bottom-up classification emerging from users' free collaborative tagging.",
+  "phrases": [
+    "users label everything themselves and the popular labels become the categories",
+    "let our community sort the content with their own keywords",
+    "game store where players decide which labels describe a game",
+    "we can't label a million photos ourselves, let the visitors do it",
+    "flickr, strangers typed words under photos and that's how you found them",
+    "i add my own word under the picture and see that others used the same",
+    "user tags, no fixed categories, crowd",
+    "nobody officially named our village paths, people's words just stuck, same with labels"
+  ],
+  "examples": [
+    {
+      "work": "Flickr",
+      "kind": "website",
+      "year": null,
+      "how": "Members tag photos with free keywords that others can browse."
+    },
+    {
+      "work": "Last.fm",
+      "kind": "website",
+      "year": null,
+      "how": "Listeners tag artists and songs, which creates genre pages."
+    },
+    {
+      "work": "Steam",
+      "kind": "software",
+      "year": null,
+      "how": "Players tag games, and popular tags help others browse the store."
+    }
+  ],
+  "sources": [
+    {
+      "title": "isko.org",
+      "url": "https://www.isko.org/cyclo/tagging.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Folksonomy",
+      "url": "https://en.wikipedia.org/wiki/Folksonomy",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

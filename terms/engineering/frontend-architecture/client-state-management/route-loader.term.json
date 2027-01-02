@@ -13,20 +13,7 @@
     "function per url that fetches data",
     "stagehand who puts the furniture in place before the curtain opens on each scene"
   ],
-  "examples": [
-    {
-      "work": "React Router",
-      "kind": "software",
-      "year": null,
-      "how": "Routes can define loaders that provide data before rendering."
-    },
-    {
-      "work": "TanStack Router",
-      "kind": "software",
-      "year": null,
-      "how": "Route definitions accept a loader function."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Data Loading, React Router",

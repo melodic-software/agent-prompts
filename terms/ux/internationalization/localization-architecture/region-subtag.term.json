@@ -13,14 +13,7 @@
     "country letters after language code",
     "i sort parcels, is the AT in de-AT the same as on mail to austria"
   ],
-  "examples": [
-    {
-      "work": "BCP 47 (RFC 5646)",
-      "kind": "standard",
-      "year": 2009,
-      "how": "Defines this part of a language tag and its allowed codes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Language tags in HTML and XML (W3C)",

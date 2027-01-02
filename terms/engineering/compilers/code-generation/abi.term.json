@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Keeps its system call interface stable so that old programs keep running."
-    },
-    {
-      "work": "Rust",
-      "kind": "software",
-      "year": null,
-      "how": "Offers no stable one by default, so libraries often expose C functions."
     }
   ],
   "sources": [

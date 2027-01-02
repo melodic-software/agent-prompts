@@ -13,26 +13,7 @@
     "survey path changes with answers",
     "like those books where you choose and turn to page 47, but as a quiz"
   ],
-  "examples": [
-    {
-      "work": "Google Forms",
-      "kind": "software",
-      "year": null,
-      "how": "Can send people to different sections based on their answer."
-    },
-    {
-      "work": "Qualtrics",
-      "kind": "software",
-      "year": null,
-      "how": "Surveys can skip questions depending on earlier answers."
-    },
-    {
-      "work": "Typeform",
-      "kind": "software",
-      "year": null,
-      "how": "Authors can set rules that jump to different questions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Enable Conditional Logic",

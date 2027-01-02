@@ -13,20 +13,7 @@
     "managed languages compiled for browser smaller",
     "tenant uses the building's cleaning crew instead of hiring his own, for compiled web apps"
   ],
-  "examples": [
-    {
-      "work": "Flutter",
-      "kind": "software",
-      "year": null,
-      "how": "Its web apps can be compiled from Dart to this format."
-    },
-    {
-      "work": "Google Sheets",
-      "kind": "website",
-      "year": null,
-      "how": "Its calculation engine was moved from JavaScript to this technology."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "WebAssembly Garbage Collection (WasmGC) now enabled by default in Chrome",

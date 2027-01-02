@@ -13,20 +13,7 @@
     "passing props through middle components",
     "a note in class that ten kids pass on though only the last one may read it"
   ],
-  "examples": [
-    {
-      "work": "React",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation names the problem and offers context as a remedy."
-    },
-    {
-      "work": "Vue.js",
-      "kind": "software",
-      "year": null,
-      "how": "Its guide presents provide and inject as the remedy."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Passing Data Deeply with Context, React",

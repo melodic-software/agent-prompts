@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "SPIR-V",
-      "kind": "standard",
-      "year": 2015,
-      "how": "Defines a shared intermediate language for graphics shaders and compute kernels."
-    },
-    {
-      "work": "Compiler Explorer",
-      "kind": "website",
-      "year": null,
-      "how": "Can show a compiler's internal form beside the source code."
-    },
-    {
       "work": "LLVM",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Intermediate representation (Wikipedia)",
+      "title": "Intermediate representation",
       "url": "https://en.wikipedia.org/wiki/Intermediate_representation",
       "kind": "reference",
       "checked": "2027-01-01"

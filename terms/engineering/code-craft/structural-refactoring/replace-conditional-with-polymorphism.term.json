@@ -13,17 +13,10 @@
     "classes instead of long if chain",
     "boss shouldn't ask everybody's job, each worker just knows what to do, in code"
   ],
-  "examples": [
-    {
-      "work": "Refactoring",
-      "kind": "book",
-      "year": 1999,
-      "how": "Catalog entry with worked example and step-by-step mechanics."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Code refactoring (Wikipedia)",
+      "title": "Code refactoring",
       "url": "https://en.wikipedia.org/wiki/Code_refactoring",
       "kind": "reference",
       "checked": "2027-01-01"

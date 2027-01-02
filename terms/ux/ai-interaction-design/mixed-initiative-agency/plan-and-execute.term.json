@@ -13,20 +13,7 @@
     "ai lists steps first, then works",
     "architect draws the house before anybody lays a brick, my ai should too"
   ],
-  "examples": [
-    {
-      "work": "Plan-and-Solve Prompting",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Has the model devise a plan first and then carry it out."
-    },
-    {
-      "work": "Claude Code",
-      "kind": "software",
-      "year": null,
-      "how": "Its plan mode proposes a plan for approval before changing files."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",

@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Bitcoin Core",
-      "kind": "software",
-      "year": null,
-      "how": "Several contributors build each release and sign matching checksums."
-    },
-    {
       "work": "Debian",
       "kind": "software",
       "year": null,
       "how": "Tests its packages by building them twice and comparing the results."
-    },
-    {
-      "work": "Tor Browser",
-      "kind": "software",
-      "year": null,
-      "how": "Its releases can be rebuilt and compared by independent people."
     }
   ],
   "sources": [

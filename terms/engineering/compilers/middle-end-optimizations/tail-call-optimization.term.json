@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "ECMAScript 2015",
-      "kind": "standard",
-      "year": 2015,
-      "how": "Requires proper tail calls in strict mode; most engines never adopted them."
-    },
-    {
-      "work": "Revised5 Report on the Algorithmic Language Scheme",
-      "kind": "standard",
-      "year": 1998,
-      "how": "Requires implementations to support any number of active tail calls."
-    },
-    {
       "work": "Lua",
       "kind": "software",
       "year": null,

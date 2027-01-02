@@ -13,20 +13,7 @@
     "agree interface before coding starts",
     "measure first, then cupboards and worktop get built in two workshops, same with two programs"
   ],
-  "examples": [
-    {
-      "work": "gRPC",
-      "kind": "software",
-      "year": null,
-      "how": "Services are usually defined in a proto file, from which code is generated."
-    },
-    {
-      "work": "Spring Web Services",
-      "kind": "software",
-      "year": null,
-      "how": "Is built around starting from the message contract, not from Java code."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Why Contract First? - Spring Web Services",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "OpenAPI Specification (Wikipedia)",
+      "title": "OpenAPI Specification",
       "url": "https://en.wikipedia.org/wiki/OpenAPI_Specification",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "alphabetical order for each country",
     "i work in a library, does Čapek go on the shelf with c or after it"
   ],
-  "examples": [
-    {
-      "work": "MySQL",
-      "kind": "software",
-      "year": null,
-      "how": "Uses named collations to compare and sort text"
-    },
-    {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Lets each column use the ordering of a language"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "UTS #10: Unicode Collation Algorithm",

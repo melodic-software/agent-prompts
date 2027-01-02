@@ -13,14 +13,7 @@
     "one visible letter, many codes",
     "the scissors must never go through the middle of a smiley"
   ],
-  "examples": [
-    {
-      "work": "Swift",
-      "kind": "software",
-      "year": null,
-      "how": "Its Character type stands for one of these units."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "UAX #29: Unicode Text Segmentation",

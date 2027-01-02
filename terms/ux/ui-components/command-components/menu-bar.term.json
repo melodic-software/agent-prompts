@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "File, Edit, Image and Layer open long lists of commands."
-    },
-    {
-      "work": "Google Docs",
-      "kind": "website",
-      "year": null,
-      "how": "File, Edit and View stand in a row above the document."
-    },
-    {
       "work": "macOS",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Menu bar, Wikipedia",
+      "title": "Menu bar",
       "url": "https://en.wikipedia.org/wiki/Menu_bar",
       "kind": "reference",
       "checked": "2027-01-01"

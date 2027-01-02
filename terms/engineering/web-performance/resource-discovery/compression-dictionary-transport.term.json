@@ -13,20 +13,7 @@
     "send file changes against cached version",
     "don't reprint the book, mail the slip with corrected lines, for web files"
   ],
-  "examples": [
-    {
-      "work": "RFC 9842",
-      "kind": "standard",
-      "year": 2025,
-      "how": "Defines the headers and encodings for shared dictionaries."
-    },
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Supports dictionary-compressed responses from sites that offer them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9842: Compression Dictionary Transport",

@@ -13,20 +13,7 @@
     "text field plus dropdown together",
     "half writing field, half menu, what do you call that mongrel"
   ],
-  "examples": [
-    {
-      "work": "Google Docs",
-      "kind": "software",
-      "year": null,
-      "how": "The zoom level can be typed or picked from a list."
-    },
-    {
-      "work": "Microsoft Word",
-      "kind": "software",
-      "year": null,
-      "how": "The font size can be typed or picked from a list."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Combobox Pattern, ARIA Authoring Practices Guide",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Combo box, Wikipedia",
+      "title": "Combo box",
       "url": "https://en.wikipedia.org/wiki/Combo_box",
       "kind": "reference",
       "checked": "2027-01-01"

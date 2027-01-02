@@ -13,20 +13,7 @@
     "highlight shows where keyboard is",
     "\"you are here\" dot on the hiking map, but for pressing tab"
   ],
-  "examples": [
-    {
-      "work": "Apple TV",
-      "kind": "device",
-      "year": null,
-      "how": "The app under the remote's focus grows and lifts on the home screen."
-    },
-    {
-      "work": "Windows",
-      "kind": "software",
-      "year": null,
-      "how": "Pressing Tab moves an outline between the controls of a window."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Understanding Success Criterion 2.4.7: Focus Visible (W3C)",

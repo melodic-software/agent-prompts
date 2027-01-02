@@ -13,26 +13,7 @@
     "skip vtable search direct call",
     "why go through the switchboard when only one person can pick up anyway"
   ],
-  "examples": [
-    {
-      "work": "GCC",
-      "kind": "software",
-      "year": null,
-      "how": "Turns virtual C++ calls into direct ones when it knows the type."
-    },
-    {
-      "work": "HotSpot",
-      "kind": "software",
-      "year": null,
-      "how": "Calls Java methods directly while no loaded class overrides them."
-    },
-    {
-      "work": ".NET",
-      "kind": "software",
-      "year": null,
-      "how": "Its JIT compiler can guess the usual type and check it first."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LLVM Language Reference Manual",

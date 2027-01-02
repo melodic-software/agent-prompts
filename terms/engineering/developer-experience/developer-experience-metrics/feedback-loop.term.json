@@ -13,30 +13,17 @@
     "change, see result, adjust, repeat",
     "i taste, add salt, taste again, what do software people call that"
   ],
-  "examples": [
-    {
-      "work": "DevEx: What Actually Drives Productivity",
-      "kind": "paper",
-      "year": 2023,
-      "how": "Names it as one of three dimensions of programmers' working experience."
-    },
-    {
-      "work": "The DevOps Handbook",
-      "kind": "book",
-      "year": 2016,
-      "how": "Treats fast feedback as one of its three basic principles."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "The Official Guide to the Kanban Method",
-      "url": "https://kanban.university/kanban-guide/",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
     {
       "title": "dora.dev",
       "url": "https://dora.dev/capabilities/continuous-integration/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Official Guide to the Kanban Method",
+      "url": "https://kanban.university/kanban-guide/",
       "kind": "trade",
       "checked": "2027-01-01"
     }

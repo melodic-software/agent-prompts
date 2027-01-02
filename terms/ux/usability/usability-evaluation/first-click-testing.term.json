@@ -1,0 +1,31 @@
+{
+  "term": "First-click testing",
+  "aka": ["First-click test"],
+  "meaning": "Show people a picture of a page, give them a job, and record only the one spot they would press to begin it.",
+  "definition": "Usability testing method recording participants' first click toward a task on a page, screenshot or wireframe.",
+  "phrases": [
+    "check whether visitors start in the right place on our homepage",
+    "where do people go first when asked to find the opening hours",
+    "quick study with a screenshot that records one press per person",
+    "i want to know which button people reach for when they wish to cancel, from a screenshot",
+    "that chalkmark tool where i press once on a picture of a website",
+    "they showed me a screenshot, i pointed at one place and it was over",
+    "heat map of initial taps screenshot",
+    "museum guide wondering which door on our site visitors try before any other"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Testing Visual Design: A Comprehensive Guide",
+      "url": "https://www.nngroup.com/articles/testing-visual-design/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ixdf.org",
+      "url": "https://ixdf.org/literature/topics/a-b-testing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

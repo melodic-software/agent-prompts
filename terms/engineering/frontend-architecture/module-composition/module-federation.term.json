@@ -13,20 +13,7 @@
     "import code from another running build",
     "neighbors lend each other the drill over the fence instead of each buying one, for web apps"
   ],
-  "examples": [
-    {
-      "work": "Rspack",
-      "kind": "software",
-      "year": null,
-      "how": "This bundler supports it as a built-in feature."
-    },
-    {
-      "work": "webpack",
-      "kind": "software",
-      "year": null,
-      "how": "The bundler that introduced it, as a plugin, in its fifth major version."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Module Federation documentation",

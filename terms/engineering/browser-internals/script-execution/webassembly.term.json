@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Adobe Photoshop on the web",
-      "kind": "website",
-      "year": null,
-      "how": "It brings the desktop program's C++ code into the browser."
-    },
-    {
       "work": "Figma",
       "kind": "website",
       "year": null,
       "how": "The design editor runs compiled C++ code in the browser."
-    },
-    {
-      "work": "Google Earth",
-      "kind": "website",
-      "year": null,
-      "how": "Its web version runs compiled C++ code in the browser."
     }
   ],
   "sources": [

@@ -13,23 +13,10 @@
     "team in charge of each module",
     "farmer asks whose field is it and who may plough there, but with programs"
   ],
-  "examples": [
-    {
-      "work": "Don't Touch My Code! Examining the Effects of Ownership on Software Quality",
-      "kind": "paper",
-      "year": 2011,
-      "how": "Studies how ownership of Windows components relates to their failures."
-    },
-    {
-      "work": "Extreme Programming Explained",
-      "kind": "book",
-      "year": 1999,
-      "how": "Argues that anyone on the team may improve any part at any time."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "en.wikipedia.org",
+      "title": "Code ownership",
       "url": "https://en.wikipedia.org/wiki/Code_ownership",
       "kind": "reference",
       "checked": "2027-01-01"

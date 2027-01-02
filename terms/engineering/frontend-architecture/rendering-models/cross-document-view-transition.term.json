@@ -13,14 +13,7 @@
     "smooth fade between separate html pages",
     "i cut films, can following a link be a dissolve instead of a hard cut"
   ],
-  "examples": [
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Can animate between pages of the same origin when both opt in."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cross-document view transitions for multi-page applications, Chrome for Developers",

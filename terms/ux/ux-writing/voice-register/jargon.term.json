@@ -13,14 +13,7 @@
     "talk that only experts get",
     "my dad is a doctor and talks secret code with his friends"
   ],
-  "examples": [
-    {
-      "work": "The New Hacker's Dictionary",
-      "kind": "book",
-      "year": 1991,
-      "how": "Collects and explains the insider words of computer programmers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Jargon - Google developer documentation style guide",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Jargon - Wikipedia",
+      "title": "Jargon",
       "url": "https://en.wikipedia.org/wiki/Jargon",
       "kind": "reference",
       "checked": "2027-01-01"

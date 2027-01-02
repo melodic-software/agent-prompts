@@ -13,14 +13,7 @@
     "code still compiles after upgrade",
     "old recipe still works in the new oven, i only have to bake again"
   ],
-  "examples": [
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Promises that programs keep compiling across version 1 releases"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "AIP-180: Backwards compatibility",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Source-code compatibility, Wikipedia",
+      "title": "Source compatibility",
       "url": "https://en.wikipedia.org/wiki/Source_compatibility",
       "kind": "reference",
       "checked": "2027-01-01"

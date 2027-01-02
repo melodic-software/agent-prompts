@@ -13,14 +13,7 @@
     "javascript smooth movement every monitor refresh",
     "flipbook artist: tap me on the shoulder just before each page flips"
   ],
-  "examples": [
-    {
-      "work": "three.js",
-      "kind": "software",
-      "year": null,
-      "how": "Its animation loop is normally driven by this browser function."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "WebGPU",

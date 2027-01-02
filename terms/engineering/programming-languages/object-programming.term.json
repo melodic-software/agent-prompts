@@ -1,0 +1,31 @@
+{
+  "term": "Object (programming)",
+  "aka": ["object"],
+  "meaning": "One thing in a program that keeps its own data and knows what it can do, such as one particular player with health.",
+  "definition": "Entity combining state and methods, often an instance of a class.",
+  "phrases": [
+    "one thing in code with its own data and actions",
+    "what do I get when I write new in code",
+    "keep name, health and actions of each enemy together",
+    "i want each car in my game to remember its own speed",
+    "each sprite clone in a game having its own health",
+    "new Car() and then i use dots to get its stuff",
+    "single instance holding data and behaviour",
+    "a cookie made from the cookie cutter, in code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Typestate Pattern in Rust - Cliffle",
+      "url": "https://cliffle.com/blog/rust-typestate/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

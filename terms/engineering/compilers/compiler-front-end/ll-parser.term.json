@@ -1,0 +1,44 @@
+{
+  "term": "LL parser",
+  "aka": ["LL parsing"],
+  "meaning": "Code is read left to right and its structure is guessed from the top down: the next word or two decide which grammar rule must come, before reading its parts.",
+  "definition": "Top-down parser reading left to right, producing a leftmost derivation with fixed token lookahead.",
+  "phrases": [
+    "my grammar loops forever when a rule starts with itself",
+    "read code top down and choose each rule by the next word",
+    "compiler course table with rules chosen by the next symbol",
+    "i write one function per grammar rule by hand and must pick the right one early",
+    "antlr starts with the biggest rule and predicts, which family is that",
+    "i peek at the upcoming word and already know which rule i'm in",
+    "predict grammar rule by upcoming token",
+    "begin with the picture on the jigsaw box, then look for the pieces that fit, for grammar"
+  ],
+  "examples": [
+    {
+      "work": "Compilers: Principles, Techniques, and Tools",
+      "kind": "book",
+      "year": 1986,
+      "how": "Explains LL(1) grammars and predictive parsing tables."
+    },
+    {
+      "work": "ANTLR",
+      "kind": "software",
+      "year": null,
+      "how": "Generates parsers that work in the LL style."
+    }
+  ],
+  "sources": [
+    {
+      "title": "fuzzingbook.org",
+      "url": "https://www.fuzzingbook.org/html/Parser.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LL parser",
+      "url": "https://en.wikipedia.org/wiki/LL_parser",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

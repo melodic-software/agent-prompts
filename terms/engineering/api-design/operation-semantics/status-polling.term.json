@@ -1,0 +1,31 @@
+{
+  "term": "Status polling",
+  "aka": ["Polling"],
+  "meaning": "After starting a slow job on a server, the program asks again every few seconds whether it is finished, until the answer is yes.",
+  "definition": "Repeatedly requesting a long-running operation's status at intervals until it completes.",
+  "phrases": [
+    "video export takes minutes, how does my app learn when it is ready",
+    "keep asking the server until the job is finished",
+    "progress page that checks every few seconds if my file is converted",
+    "their server cannot call mine, so how do i notice that the job is through",
+    "openai batch says in_progress and i keep looking until it says completed",
+    "my script loops: sleep five seconds, look, not done, sleep again",
+    "repeated check until job done",
+    "are we there yet, are we there yet, only that a computer asks it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Asynchronous Request-Reply pattern - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/async-request-reply",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "buildkite.com",
+      "url": "https://buildkite.com/docs/platform/cli/preflight.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

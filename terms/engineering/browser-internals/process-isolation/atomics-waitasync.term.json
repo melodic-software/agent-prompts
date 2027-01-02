@@ -13,14 +13,7 @@
     "await shared memory change without blocking",
     "at the dentist i read until they call me, can my page wait for shared memory so"
   ],
-  "examples": [
-    {
-      "work": "ECMAScript 2024",
-      "kind": "standard",
-      "year": 2024,
-      "how": "The edition added this non-blocking way of waiting to the language."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ECMAScript Language Specification: Structured Data",

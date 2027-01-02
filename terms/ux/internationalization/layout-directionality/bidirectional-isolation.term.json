@@ -13,20 +13,7 @@
     "keep inserted name from scrambling surroundings",
     "give the guest his own room so he can't rearrange the neighbors' furniture"
   ],
-  "examples": [
-    {
-      "work": "HTML5 (W3C Recommendation)",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Offers the bdi element for text of unknown direction"
-    },
-    {
-      "work": "Unicode 6.3",
-      "kind": "standard",
-      "year": 2013,
-      "how": "Introduced invisible characters that isolate a run of text"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "UAX #9: Unicode Bidirectional Algorithm",

@@ -13,20 +13,7 @@
     "link opens specific screen inside app",
     "the taxi should stop at my flat door, not somewhere in the city, same for links"
   ],
-  "examples": [
-    {
-      "work": "Spotify",
-      "kind": "software",
-      "year": null,
-      "how": "A shared song link can open that song in the app."
-    },
-    {
-      "work": "YouTube",
-      "kind": "website",
-      "year": null,
-      "how": "A shared link can start a video at a chosen moment."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Deep Linking in the World Wide Web, W3C Technical Architecture Group",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Deep linking, Wikipedia",
+      "title": "Deep linking",
       "url": "https://en.wikipedia.org/wiki/Deep_linking",
       "kind": "reference",
       "checked": "2027-01-01"

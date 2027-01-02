@@ -13,20 +13,7 @@
     "database result that keeps itself current",
     "a scoreboard wired to the game, nobody has to walk over and change it"
   ],
-  "examples": [
-    {
-      "work": "Dexie.js",
-      "kind": "software",
-      "year": null,
-      "how": "Browser database library with queries that rerun when data changes."
-    },
-    {
-      "work": "PGlite",
-      "kind": "software",
-      "year": null,
-      "how": "Offers live queries on a Postgres database in the browser."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Live Queries",

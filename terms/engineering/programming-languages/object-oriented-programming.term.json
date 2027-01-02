@@ -1,0 +1,61 @@
+{
+  "term": "Object-oriented programming",
+  "aka": ["OOP"],
+  "meaning": "A style of writing code where the program is made of things that each hold their own data and actions and talk to each other.",
+  "definition": "Programming paradigm that structures programs as interacting objects, which combine data and methods.",
+  "phrases": [
+    "coding style with classes",
+    "organize code around things like customers and orders",
+    "what are encapsulation and polymorphism part of",
+    "my program is a tangle and i want to model it as real world things",
+    "the java or c++ course where everything is a car or animal class",
+    "code has class, new, this and dots everywhere",
+    "classes and instances programming style",
+    "like building with toy figures that each know their own moves"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Onion Architecture : part 1 | Programming with Palermo",
+      "url": "https://jeffreypalermo.com/2008/07/the-onion-architecture-part-1/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cs.cornell.edu",
+      "url": "https://cs.cornell.edu/courses/cs5152/2024sp/lectures/lecture5/slides-5.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2512.17429",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Verse Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/fortnite/verse-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Prototype · Design Patterns Revisited · Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/prototype.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aaltodoc.aalto.fi",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/9eb57411-982e-4e64-ad57-377a5eb78f19/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

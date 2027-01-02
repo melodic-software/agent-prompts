@@ -13,14 +13,7 @@
     "label phone box for autofill",
     "mum forgets her own zip code, can the website let her browser know what goes where"
   ],
-  "examples": [
-    {
-      "work": "WCAG 2.1",
-      "kind": "standard",
-      "year": 2018,
-      "how": "Requires fields about the user to state their purpose in code."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Understanding Success Criterion 1.3.5: Identify Input Purpose",

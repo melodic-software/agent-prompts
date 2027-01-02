@@ -13,20 +13,7 @@
     "many controls one keyboard stop",
     "a house with one front door and many rooms inside, but made of buttons"
   ],
-  "examples": [
-    {
-      "work": "WAI-ARIA 1.0",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Defines an abstract composite role behind grids, menus and tab lists."
-    },
-    {
-      "work": "Google Sheets",
-      "kind": "website",
-      "year": null,
-      "how": "Arrow keys move between cells inside one large grid."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Developing a Keyboard Interface (W3C ARIA Authoring Practices Guide)",

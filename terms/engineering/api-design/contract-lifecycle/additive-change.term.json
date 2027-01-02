@@ -13,20 +13,7 @@
     "only add, never remove, service update",
     "put new dishes on the menu but never strike or rename the old ones, for web services"
   ],
-  "examples": [
-    {
-      "work": "GitHub REST API",
-      "kind": "software",
-      "year": null,
-      "how": "Makes additions available in all supported versions instead of a new one."
-    },
-    {
-      "work": "Stripe API",
-      "kind": "software",
-      "year": null,
-      "how": "Treats new optional parameters and new response properties as compatible."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Breaking changes - GitHub Docs",

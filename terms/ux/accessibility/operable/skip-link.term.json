@@ -13,20 +13,7 @@
     "bypass header with first tab press",
     "like the skip intro button on netflix, but for the top of a website"
   ],
-  "examples": [
-    {
-      "work": "GOV.UK",
-      "kind": "website",
-      "year": null,
-      "how": "Shows one at the top when a keyboard user first presses Tab."
-    },
-    {
-      "work": "Wikipedia",
-      "kind": "website",
-      "year": null,
-      "how": "Offers a jump to the content that appears on keyboard focus."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "UI shell header, Carbon Design System",

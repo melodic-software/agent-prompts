@@ -1,0 +1,49 @@
+{
+  "term": "Method (programming)",
+  "aka": ["method"],
+  "meaning": "A piece of code that belongs to a particular thing in the program and is called on it, like telling a door to open.",
+  "definition": "Function that is a member of a class or object and operates on it.",
+  "phrases": [
+    "what is the part after the dot with brackets in code",
+    "function that belongs to a class",
+    "give my player object a jump action",
+    "i want my bank account object to have its own withdraw action",
+    "in unity calling a thing on your player like transform rotate",
+    "i type a dot after a variable and a list of actions pops up",
+    "function attached to object or class",
+    "a trick that only this kind of pet can do, in code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "weakref — Weak references — Python 3.15.3 documentation",
+      "url": "https://docs.python.org/3/library/weakref.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command · Design Patterns Revisited · Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/command.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Closures - JavaScript | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "r/roguelikedev summer tutorial",
+      "url": "https://www.redblobgames.com/x/2025-roguelike-dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Carving Unit Tests - The Fuzzing Book",
+      "url": "https://www.fuzzingbook.org/html/Carver.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

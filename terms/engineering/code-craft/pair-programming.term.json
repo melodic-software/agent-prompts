@@ -1,0 +1,37 @@
+{
+  "term": "Pair programming",
+  "aka": ["pairing"],
+  "meaning": "Two people write code together on one screen: one types while the other watches, thinks ahead and spots mistakes, and they swap often.",
+  "definition": "Agile practice in which two programmers work together on the same code at once.",
+  "phrases": [
+    "two people coding at one computer",
+    "one types, the other checks and thinks ahead",
+    "teach a new colleague our code by working side by side",
+    "only one person understands this code and that worries our team",
+    "like rally racing, one drives and the other reads ahead",
+    "two developers share a screen and keep passing the keyboard",
+    "two coders one task driver navigator",
+    "my kid says grown-ups do buddy reading but with computer code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Short-Lived Feature Branches - Trunk Based Development",
+      "url": "https://trunkbaseddevelopment.com/short-lived-feature-branches/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Effortless Pair Programming with GitHub Codespaces and VSCode - Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/agile-development/advanced-topics/collaboration/pair-programming-tools/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

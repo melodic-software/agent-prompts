@@ -13,20 +13,7 @@
     "new dll works with old exe",
     "new bulb fits the old socket, no electrician, what is that for finished programs"
   ],
-  "examples": [
-    {
-      "work": "GNU C Library",
-      "kind": "software",
-      "year": null,
-      "how": "Versioned symbols keep programs built against older releases running"
-    },
-    {
-      "work": "Microsoft Windows",
-      "kind": "software",
-      "year": null,
-      "how": "Many programs compiled for older versions still run on newer ones"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Binary Compatibility Issues With C++, KDE Community Wiki",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Binary-code compatibility, Wikipedia",
+      "title": "Binary compatibility",
       "url": "https://en.wikipedia.org/wiki/Binary_compatibility",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,25 @@
+{
+  "term": "Accessible name and description computation",
+  "aka": ["AccName"],
+  "meaning": "The fixed order of rules by which a browser decides which words reading-aloud software says for a button or field when several texts compete.",
+  "definition": "W3C algorithm by which browsers derive an element's accessible name and accessible description from markup and content.",
+  "phrases": [
+    "which text wins if a button has a label, a title and content",
+    "I want to predict exactly what the screen reader will say",
+    "wrong words are read for my field although the label looks right",
+    "i put two labels on one button and only one is spoken",
+    "chrome's inspector crosses out the label texts it did not use for my button",
+    "i added a tooltip but the voice still says the old words",
+    "which label wins spoken text",
+    "three texts on one button contradict each other, which takes legal precedence when spoken"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Accessible Name and Description Computation 1.2",
+      "url": "https://www.w3.org/TR/accname-1.2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

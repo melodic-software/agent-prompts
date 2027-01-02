@@ -13,26 +13,7 @@
     "shared sub library two versions wanted",
     "both my uncles want grandpa on christmas eve, but there is one grandpa, for libraries"
   ],
-  "examples": [
-    {
-      "work": "Software Engineering at Google",
-      "kind": "book",
-      "year": 2020,
-      "how": "Discusses the problem in its chapter on dependency management."
-    },
-    {
-      "work": "Apache Maven",
-      "kind": "software",
-      "year": null,
-      "how": "Chooses one version when several paths lead to the same library."
-    },
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Selects one version of each module when several are required."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Dependency Management",
@@ -43,12 +24,6 @@
     {
       "title": "What is a diamond dependency conflict?",
       "url": "https://jlbp.dev/what-is-a-diamond-dependency-conflict",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Software Engineering at Google, chapter 18: Build Systems and Build Philosophy",
-      "url": "https://abseil.io/resources/swe-book/html/ch18.html",
       "kind": "trade",
       "checked": "2027-01-01"
     }

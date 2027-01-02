@@ -1,0 +1,31 @@
+{
+  "term": "Reduced transparency",
+  "aka": ["reduce transparency", "prefers-reduced-transparency"],
+  "meaning": "A setting that turns frosted-glass, see-through menus and panels into solid ones, because text over a shining-through background is hard to read.",
+  "definition": "User preference, and responsive design, that makes translucent or blurred surfaces more opaque.",
+  "phrases": [
+    "Make the see-through menus on my phone solid",
+    "I can't read text on blurry glass panels",
+    "Wallpaper shines through the menu bar and makes the words unreadable",
+    "i get lost because one window bleeds into the next one",
+    "ios 26 liquid glass is a pain to read, i want the buttons filled in",
+    "i can see my holiday photo through the notification and can't make out the words",
+    "opaque panels instead of blurry ones",
+    "window fitter here, swap the clear panes in my computer for boards, please"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "figma.com",
+      "url": "https://www.figma.com/resource-library/glassmorphism/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "prefers-reduced-transparency",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-transparency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -19,18 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Keeps the number of the last command for scripts to check."
-    },
-    {
-      "work": "GitHub Actions",
-      "kind": "software",
-      "year": null,
-      "how": "Marks a step as failed when its command returns a nonzero number."
-    },
-    {
-      "work": "grep",
-      "kind": "software",
-      "year": null,
-      "how": "Returns different numbers for a match, no match and an error."
     }
   ],
   "sources": [

@@ -13,20 +13,7 @@
     "which declaration does this word mean",
     "two kids called anna in class, which one do you want, asks the compiler"
   ],
-  "examples": [
-    {
-      "work": "Crafting Interpreters",
-      "kind": "book",
-      "year": 2021,
-      "how": "Adds a pass that links each variable to its declaration."
-    },
-    {
-      "work": "Rust compiler",
-      "kind": "software",
-      "year": null,
-      "how": "Links names, imports and macros to their definitions early on."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Dafny Reference Manual",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Name resolution (programming languages) (Wikipedia)",
+      "title": "Name resolution (programming languages)",
       "url": "https://en.wikipedia.org/wiki/Name_resolution_(programming_languages)",
       "kind": "reference",
       "checked": "2027-01-01"

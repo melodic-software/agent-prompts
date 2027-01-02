@@ -13,20 +13,7 @@
     "small calendar in form field",
     "at reception i'd rather point at the wall planner than write 03/04 and get it wrong"
   ],
-  "examples": [
-    {
-      "work": "Booking.com",
-      "kind": "website",
-      "year": null,
-      "how": "Travelers choose arrival and departure days from a calendar."
-    },
-    {
-      "work": "Google Flights",
-      "kind": "website",
-      "year": null,
-      "how": "Travelers choose flight days from a calendar."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Date Picker Dialog Example, ARIA Authoring Practices Guide",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Date picker, Wikipedia",
+      "title": "Date picker",
       "url": "https://en.wikipedia.org/wiki/Date_picker",
       "kind": "reference",
       "checked": "2027-01-01"

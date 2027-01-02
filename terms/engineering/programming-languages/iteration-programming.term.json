@@ -1,0 +1,37 @@
+{
+  "term": "Iteration (programming)",
+  "aka": ["iteration"],
+  "meaning": "Doing the same steps in code again and again, each round working on the next item or getting closer to the result.",
+  "definition": "Repeated execution of a block of statements, typically by a loop.",
+  "phrases": [
+    "go through items one after another in code",
+    "repeat steps until the result is good enough",
+    "do it with a loop instead of a function calling itself",
+    "i need the program to keep refining a guess until it is close",
+    "each lap of a while block in a coding game",
+    "the counter goes up and the same lines run again",
+    "looping over steps repeatedly round by round",
+    "like doing laps, each time the same track"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ciir.cs.umass.edu",
+      "url": "https://ciir.cs.umass.edu/downloads/SEIRiP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RawPedia - Sharpening",
+      "url": "https://rawpedia.pixls.us/sharpening/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

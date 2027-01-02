@@ -1,0 +1,31 @@
+{
+  "term": "Arrow anti-pattern",
+  "aka": ["Arrow code"],
+  "meaning": "Conditions sit inside conditions inside conditions, so the lines drift further and further right and the real work hides at the deepest point.",
+  "definition": "Anti-pattern in which deeply nested conditionals and loops indent code into an arrowhead shape.",
+  "phrases": [
+    "my ifs are nested so deep the code runs off the screen",
+    "flatten code that keeps stepping to the right",
+    "the code outline looks like a sideways triangle",
+    "reviewers say my function has seven levels of braces, what is wrong with that",
+    "that meme with street fighter's ryu shooting a hadouken at indented code",
+    "my closing brackets go down like stairs at the end",
+    "too many nested if indentation",
+    "russian dolls of ifs, and the candy is in the smallest one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Flattening Arrow Code",
+      "url": "https://blog.codinghorror.com/flattening-arrow-code/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "fabiensanglard.net",
+      "url": "https://fabiensanglard.net/agent.md/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

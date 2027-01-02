@@ -1,0 +1,37 @@
+{
+  "term": "Facet",
+  "aka": ["Search facet"],
+  "meaning": "One property by which a list can be narrowed, such as brand, color or price, offered next to others, each with its own set of values.",
+  "definition": "One independent dimension of item attributes, with its own values, for refining search results.",
+  "phrases": [
+    "brand, size and color boxes beside the product list",
+    "which properties should people be able to narrow our products by",
+    "shop sidebar shows Brand with a count next to each name",
+    "wine shop with 900 bottles, grape and country should each be a way to cut down",
+    "amazon left side, brand, stars, price, what is each one of those called",
+    "one heading like 'color' with red, blue, green under it to tick",
+    "one filter property with its values",
+    "on the dating site height is one, hair color another, each with its own choices"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Search analytics metrics - Algolia documentation",
+      "url": "https://www.algolia.com/doc/guides/search-analytics/concepts/metrics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "isko.org",
+      "url": "https://www.isko.org/cyclo/ddc.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "dl.digra.org",
+      "url": "https://dl.digra.org/index.php/dl/article/download/924/924/921",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

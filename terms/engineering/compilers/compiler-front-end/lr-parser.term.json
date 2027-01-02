@@ -1,0 +1,38 @@
+{
+  "term": "LR parser",
+  "aka": ["LR parsing"],
+  "meaning": "Code is read left to right, pieces are stacked up, and once the top ones complete a grammar rule they are joined into a bigger piece, building structure upward.",
+  "definition": "Bottom-up parser reading left to right, using a state table to shift and reduce.",
+  "phrases": [
+    "parser tool reports a shift/reduce conflict in my grammar",
+    "build code structure from the smallest parts up, without guessing ahead",
+    "compiler course table of states with push and join actions",
+    "my grammar has left recursion and my top-down reader chokes, what else is there",
+    "the kind of reader that yacc and bison make from my grammar",
+    "it puts words on a pile and every so often swaps the top three for one",
+    "bottom up grammar with state table",
+    "click loose lego bricks together until it's a house, that's how it reads my code"
+  ],
+  "examples": [
+    {
+      "work": "GNU Bison",
+      "kind": "software",
+      "year": null,
+      "how": "Generates table-driven parsers of this family from a grammar."
+    }
+  ],
+  "sources": [
+    {
+      "title": "fuzzingbook.org",
+      "url": "https://www.fuzzingbook.org/html/Parser.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LR parser",
+      "url": "https://en.wikipedia.org/wiki/LR_parser",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

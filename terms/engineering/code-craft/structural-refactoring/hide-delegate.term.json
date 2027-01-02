@@ -13,14 +13,7 @@
     "wrapper method avoid chained access",
     "ask the waiter, you don't need to know the cook"
   ],
-  "examples": [
-    {
-      "work": "Refactoring",
-      "kind": "book",
-      "year": 1999,
-      "how": "Describes it with a person, a department and a manager."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Hide Delegate - Refactoring catalog",

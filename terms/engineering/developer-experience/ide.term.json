@@ -1,0 +1,31 @@
+{
+  "term": "IDE",
+  "aka": ["integrated development environment"],
+  "meaning": "One program for writing code that also runs it, points out mistakes, completes what you type and helps find bugs.",
+  "definition": "Application integrating a source code editor with build automation, a debugger and related tools.",
+  "phrases": [
+    "program to write, run and debug code in one place",
+    "editor that suggests code while I type",
+    "which software do I install to start coding",
+    "juggling notepad and a terminal is tiring, i want everything together",
+    "things like visual studio, pycharm or android studio",
+    "a big window with file tree, coloured code and a play button",
+    "all in one coding program",
+    "the homework app where my daughter writes code and presses run"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "What Is an SDK? Software Development Kit Explained",
+      "url": "https://adapty.io/glossary/sdk/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Composition",
+      "url": "https://qnx.com/developers/docs/8.0/com.qnx.doc.screen/topic/manual/cscreen_composition.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

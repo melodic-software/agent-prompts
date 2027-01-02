@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The C Programming Language",
-      "kind": "book",
-      "year": 1978,
-      "how": "Explains that functions receive copies of their arguments."
-    },
-    {
-      "work": "C++",
-      "kind": "software",
-      "year": null,
-      "how": "All function arguments are passed this way."
-    },
-    {
       "work": "Java",
       "kind": "software",
       "year": null,

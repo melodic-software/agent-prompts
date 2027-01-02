@@ -1,0 +1,49 @@
+{
+  "term": "Syntax error",
+  "aka": [],
+  "meaning": "The computer refuses to even start the code because something is written wrongly, such as a missing bracket or comma.",
+  "definition": "Violation of a programming language's grammar that prevents source code from being parsed.",
+  "phrases": [
+    "code will not start because I forgot a bracket",
+    "red underline says unexpected token in my script",
+    "typo in my program and the computer does not understand the line",
+    "python keeps complaining about my indent and won't run anything",
+    "like forgetting a semicolon in c and getting a wall of red",
+    "squiggly line under a missing quote mark before i even run",
+    "code typed wrong grammar won't parse",
+    "the spelling mistake kind of problem that makes the computer say huh"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "HTML Standard",
+      "url": "https://www.w3.org/TR/resource-hints/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 19: Parsers",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/19-parsers/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unicode Technical Standard #35: Unicode Common Locale Data & Rules (CLDR) Part 9: MessageFormat",
+      "url": "https://www.unicode.org/reports/tr35/tr35-messageFormat.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Tutorial:Modding tutorial - Factorio Wiki",
+      "url": "https://wiki.factorio.com/Tutorial:Modding_tutorial/Gangsir",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

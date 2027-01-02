@@ -13,20 +13,7 @@
     "underlined menu letter, alt, keyboard",
     "the f in file has a line under it, is that a spelling mistake"
   ],
-  "examples": [
-    {
-      "work": "Microsoft Word",
-      "kind": "software",
-      "year": null,
-      "how": "On Windows, pressing Alt shows letters on the ribbon for the next key press."
-    },
-    {
-      "work": "Wikipedia",
-      "kind": "website",
-      "year": null,
-      "how": "Letters combined with browser modifier keys open pages such as search or edit."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Access keys, Microsoft Learn",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Access key, Wikipedia",
+      "title": "Access key",
       "url": "https://en.wikipedia.org/wiki/Access_key",
       "kind": "reference",
       "checked": "2027-01-01"

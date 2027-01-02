@@ -1,0 +1,43 @@
+{
+  "term": "Contentinfo landmark",
+  "aka": ["content information landmark"],
+  "meaning": "The strip at the bottom of every page with copyright, privacy and legal links, marked in the code so that blind visitors can jump straight to it.",
+  "definition": "Landmark region for information about the site, such as copyright and privacy links, typically the footer.",
+  "phrases": [
+    "let blind visitors jump to the privacy links at the bottom",
+    "mark the copyright strip so screen readers recognize it",
+    "read-aloud software cannot find the bottom part of our site",
+    "blind customer wants our company details, which are all the way down",
+    "nvda hops between page areas with the letter d, never to our copyright line",
+    "last thing i hear is \"copyright, privacy, terms\", one key to get there please",
+    "mark page bottom legal links code",
+    "the last page of a book with the publisher's details, but on a website"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Contentinfo Landmark, ARIA Authoring Practices Guide",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/examples/contentinfo.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Contentinfo landmark must not be contained in another landmark",
+      "url": "https://dequeuniversity.com/rules/axe/3.5/landmark-contentinfo-is-top-level",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "ARIA: contentinfo role",
+      "url": "https://developer.mozilla.org/docs/Web/Accessibility/ARIA/Roles/contentinfo_role",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "contentinfo landmark",
+      "url": "https://www.browserstack.com/docs/accessibility/rules/a11y-engine/6.0/contentinfo-landmark",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

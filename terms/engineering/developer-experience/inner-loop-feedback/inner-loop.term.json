@@ -1,0 +1,31 @@
+{
+  "term": "Inner loop",
+  "aka": ["inner dev loop"],
+  "meaning": "The small cycle a programmer repeats all day alone at their own computer: change something, build it, try it, fix it, before sharing it with anyone.",
+  "definition": "Developer's repeated local cycle of editing, building, running and testing before sharing a change.",
+  "phrases": [
+    "name for the edit, build, run, debug cycle on my own machine",
+    "speed up the steps I repeat before I push my code",
+    "containers made my daily code and test cycle slow",
+    "before a colleague ever sees my code i've compiled it two hundred times, make that quicker",
+    "tilt and skaffold promise faster local coding for kubernetes, which phase of work do they mean",
+    "i type, press run, look, curse and type again, all day at my desk",
+    "local edit run fix cycle alone",
+    "a potter shapes and looks and shapes, long before the kiln, what is that for coders"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "microsoft.github.io",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/automated-testing/unit-testing/why-unit-tests/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "adapty.io",
+      "url": "https://adapty.io/glossary/react-native/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

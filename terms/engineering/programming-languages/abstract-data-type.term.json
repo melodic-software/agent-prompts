@@ -1,0 +1,31 @@
+{
+  "term": "Abstract data type",
+  "aka": ["ADT"],
+  "meaning": "Describing a stack or a list only by what you can do with it, while how it is stored inside stays hidden.",
+  "definition": "Data type defined by its operations and their behavior, independent of its representation.",
+  "phrases": [
+    "define a stack only by push and pop",
+    "hide how a list is stored from its users",
+    "swap the inside of a container without breaking other code",
+    "i want to change my list from array to linked without users noticing",
+    "like a vending machine, you press buttons and never see inside",
+    "my textbook lists push, pop and peek but no code",
+    "behaviour defined by operations hidden storage",
+    "a box that promises what it does, not how it's built"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 10: Abstract Data Types",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/10-abstract-data-types/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

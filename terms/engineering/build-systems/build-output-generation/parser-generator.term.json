@@ -25,12 +25,6 @@
       "kind": "software",
       "year": null,
       "how": "Generates parsers from a grammar file, in the tradition of Yacc."
-    },
-    {
-      "work": "Tree-sitter",
-      "kind": "software",
-      "year": null,
-      "how": "Generates parsers that code editors use for highlighting."
     }
   ],
   "sources": [
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Compiler-compiler (Wikipedia)",
+      "title": "Parser generator",
       "url": "https://en.wikipedia.org/wiki/Parser_generator",
       "kind": "reference",
       "checked": "2027-01-01"

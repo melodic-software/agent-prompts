@@ -13,26 +13,7 @@
     "remove useless instructions automatically",
     "marie kondo for programs, whatever nobody needs goes out"
   ],
-  "examples": [
-    {
-      "work": "Closure Compiler",
-      "kind": "software",
-      "year": null,
-      "how": "Removes unused JavaScript code to make downloads smaller."
-    },
-    {
-      "work": "LLVM",
-      "kind": "software",
-      "year": null,
-      "how": "Several passes remove instructions whose results are unused."
-    },
-    {
-      "work": "Terser",
-      "kind": "software",
-      "year": null,
-      "how": "Drops unused and unreachable JavaScript while it shrinks files."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Options That Control Optimization (GCC)",

@@ -13,23 +13,10 @@
     "separate teams one website independent deploys",
     "a mall where each shop is run by someone else but it all looks like one building"
   ],
-  "examples": [
-    {
-      "work": "Building Micro-Frontends",
-      "kind": "book",
-      "year": 2021,
-      "how": "Luca Mezzalira's book explains how to split and combine them."
-    },
-    {
-      "work": "single-spa",
-      "kind": "software",
-      "year": null,
-      "how": "A framework that runs several separately built apps on one page."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Micro frontend, Wikipedia",
+      "title": "Micro frontend",
       "url": "https://en.wikipedia.org/wiki/Micro_frontend",
       "kind": "reference",
       "checked": "2027-01-01"

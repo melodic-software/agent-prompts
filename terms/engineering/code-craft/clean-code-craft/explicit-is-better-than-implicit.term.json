@@ -13,14 +13,7 @@
     "no hidden magic spell it out",
     "say what you mean, don't make me guess it from your face"
   ],
-  "examples": [
-    {
-      "work": "PEP 20 - The Zen of Python",
-      "kind": "standard",
-      "year": 2004,
-      "how": "Contains the maxim as its second line."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PEP 20 - The Zen of Python",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Convention over configuration (Wikipedia)",
+      "title": "Convention over configuration",
       "url": "https://en.wikipedia.org/wiki/Convention_over_configuration",
       "kind": "reference",
       "checked": "2027-01-01"

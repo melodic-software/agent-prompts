@@ -13,14 +13,7 @@
     "marked zone with gaze statistics",
     "goalie coach: how often does he look at the ball, how often at the feet, mark both"
   ],
-  "examples": [
-    {
-      "work": "Tobii Pro Lab",
-      "kind": "software",
-      "year": null,
-      "how": "Researchers draw regions on a stimulus and export gaze measures for each."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Eye tracking - Wikipedia",
+      "title": "Eye tracking",
       "url": "https://en.wikipedia.org/wiki/Eye_tracking",
       "kind": "reference",
       "checked": "2027-01-01"

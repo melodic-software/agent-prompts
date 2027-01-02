@@ -1,0 +1,37 @@
+{
+  "term": "Context of use",
+  "aka": [],
+  "meaning": "Who uses something, for which job, with what equipment and in what surroundings: everything around the product that decides whether it is easy for them.",
+  "definition": "Users, goals, tasks, resources and the physical, technical, social and organizational environment of a product's use.",
+  "phrases": [
+    "app works fine at the desk but not outdoors with gloves and sunlight",
+    "describe the users, their tasks and their workplace before designing",
+    "nurses use our device at night in a hurry, how to capture that formally",
+    "i have to write down who works with our device, where, and with what tools",
+    "recipe app with dough on my fingers and the tablet next to the stove",
+    "i use the app on the bus with one hand and a bag in the other",
+    "who uses it where when",
+    "an architect asks who lives here and what they do before drawing a single wall"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1204.2138",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "link.springer.com",
+      "url": "https://link.springer.com/content/pdf/10.1007/978-3-642-02806-9_2.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Contexts of Use",
+      "url": "https://ixdf.org/literature/topics/context-of-use",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

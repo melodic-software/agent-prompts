@@ -25,12 +25,6 @@
       "kind": "software",
       "year": null,
       "how": "Rebuilds targets that are older than their prerequisites."
-    },
-    {
-      "work": "Ninja",
-      "kind": "software",
-      "year": null,
-      "how": "Is designed to make small rebuilds start very quickly."
     }
   ],
   "sources": [

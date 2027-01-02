@@ -13,14 +13,7 @@
     "dropdown currently showing menu visible",
     "the kiosk shutter is up and you can see everything on the counter"
   ],
-  "examples": [
-    {
-      "work": "Windows",
-      "kind": "software",
-      "year": null,
-      "how": "The Start menu stays above the desktop until it is dismissed."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Selectors Level 4",

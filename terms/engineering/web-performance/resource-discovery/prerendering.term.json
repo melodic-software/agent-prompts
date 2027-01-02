@@ -13,14 +13,7 @@
     "hidden full page load before click",
     "the next stage set is already built behind the curtain while this scene is still playing"
   ],
-  "examples": [
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Can build a probable page in advance while you type its address."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Prerender pages in Chrome - Chrome for Developers",

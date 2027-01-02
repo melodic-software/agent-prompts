@@ -13,14 +13,7 @@
     "hidden value for list order",
     "library shelf ignores the a at the start of a title, how do i tell the computer"
   ],
-  "examples": [
-    {
-      "work": "Wikipedia",
-      "kind": "website",
-      "year": null,
-      "how": "Categories list people by surname although titles start with the first name."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "UTS #10: Unicode Collation Algorithm",

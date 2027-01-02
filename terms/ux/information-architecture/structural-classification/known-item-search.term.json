@@ -13,23 +13,10 @@
     "looking for one specific thing quickly",
     "like going to the fridge for the milk, not to see what there is"
   ],
-  "examples": [
-    {
-      "work": "Spotify",
-      "kind": "software",
-      "year": null,
-      "how": "Listeners type a song title to play exactly that song."
-    },
-    {
-      "work": "WorldCat",
-      "kind": "website",
-      "year": null,
-      "how": "Library users enter a title to locate that very book."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Known-item search - Wikipedia",
+      "title": "Known-item search",
       "url": "https://en.wikipedia.org/wiki/Known-item_search",
       "kind": "reference",
       "checked": "2027-01-01"

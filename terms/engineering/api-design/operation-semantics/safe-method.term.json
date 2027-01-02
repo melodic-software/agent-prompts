@@ -13,14 +13,7 @@
     "get and head, look only",
     "museum guard: looking is always fine, touching is not, which web calls only look"
   ],
-  "examples": [
-    {
-      "work": "RFC 9110: HTTP Semantics",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines GET, HEAD, OPTIONS and TRACE as safe."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9110: HTTP Semantics",

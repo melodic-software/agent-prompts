@@ -13,17 +13,10 @@
     "show app is busy",
     "like the light on my washing machine that tells me it's still running"
   ],
-  "examples": [
-    {
-      "work": "iOS",
-      "kind": "software",
-      "year": null,
-      "how": "Turning wheels and filling bars show that something is loading or installing."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "en.wikipedia.org",
+      "title": "Progress indicator",
       "url": "https://en.wikipedia.org/wiki/Progress_indicator",
       "kind": "reference",
       "checked": "2027-01-01"

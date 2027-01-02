@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Axios",
-      "kind": "software",
-      "year": null,
-      "how": "Functions can be registered for all requests and all responses"
-    },
-    {
       "work": "gRPC",
       "kind": "software",
       "year": null,
       "how": "Client and server calls can be wrapped for logging or authentication"
-    },
-    {
-      "work": "OkHttp",
-      "kind": "software",
-      "year": null,
-      "how": "Registered objects can observe, rewrite and repeat calls"
     }
   ],
   "sources": [

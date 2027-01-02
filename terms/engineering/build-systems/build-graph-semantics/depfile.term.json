@@ -13,26 +13,7 @@
     "gcc header list for make",
     "cook notes each spice he really took, so somebody knows when to recook, for c"
   ],
-  "examples": [
-    {
-      "work": "GCC",
-      "kind": "software",
-      "year": null,
-      "how": "Options make the compiler write make rules for included headers."
-    },
-    {
-      "work": "GNU Make",
-      "kind": "software",
-      "year": null,
-      "how": "Makefiles can include generated dependency files."
-    },
-    {
-      "work": "Ninja",
-      "kind": "software",
-      "year": null,
-      "how": "Reads compiler-written dependency lists to learn about headers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Ninja build system",

@@ -1,0 +1,43 @@
+{
+  "term": "WCAG conformance level",
+  "aka": ["conformance level"],
+  "meaning": "One of three grades, from basic to strictest, that says how fully a web page meets the official rules for disabled visitors.",
+  "definition": "Grade of WCAG conformance, A, AA or AAA, each including the levels below.",
+  "phrases": [
+    "what do the single, double and triple A for websites mean",
+    "which of the three grades should our site aim for",
+    "report says our page only reached the lowest grade for disabled visitors",
+    "supplier promises the site follows the rules, but how far, a bit or all the way",
+    "like bronze, silver and gold, but with letters, for sites that disabled people use",
+    "behind each rule there is one a, two a's or three a's",
+    "how strict: one to three a's",
+    "hotels have stars, what do websites have for disabled guests"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "accessibility.education.gov.uk",
+      "url": "https://accessibility.education.gov.uk/guidelines/wcag",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "2. Introduction to WCAG",
+      "url": "https://pressbooks.library.torontomu.ca/pwaa/chapter/wcag-accessibility-conformance/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "WebAIM - Web Accessibility In Mind",
+      "url": "https://webaim.org/standards/wcag/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

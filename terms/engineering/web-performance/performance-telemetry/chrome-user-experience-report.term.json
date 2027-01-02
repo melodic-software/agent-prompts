@@ -19,24 +19,12 @@
       "kind": "website",
       "year": null,
       "how": "Its Core Web Vitals report uses this data."
-    },
-    {
-      "work": "PageSpeed Insights",
-      "kind": "website",
-      "year": null,
-      "how": "Its section on real users' experience draws on this dataset."
     }
   ],
   "sources": [
     {
       "title": "Overview of CrUX - Chrome for Developers",
       "url": "https://developer.chrome.com/docs/crux",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Web Vitals - web.dev",
-      "url": "https://web.dev/articles/vitals",
       "kind": "official",
       "checked": "2027-01-01"
     }

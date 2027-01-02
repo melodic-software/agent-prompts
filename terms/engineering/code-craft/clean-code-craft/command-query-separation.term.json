@@ -13,14 +13,7 @@
     "read or write never both function",
     "looking in the fridge shouldn't make the milk disappear"
   ],
-  "examples": [
-    {
-      "work": "Object-Oriented Software Construction",
-      "kind": "book",
-      "year": 1988,
-      "how": "Bertrand Meyer's book that made the principle known"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Command-query separation",

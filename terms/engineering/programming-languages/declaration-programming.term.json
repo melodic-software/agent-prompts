@@ -1,0 +1,49 @@
+{
+  "term": "Declaration (programming)",
+  "aka": ["declaration"],
+  "meaning": "The line in code where you first announce a name and say what kind of thing it will be, before you use it.",
+  "definition": "Language construct that introduces an identifier and specifies its properties to a program.",
+  "phrases": [
+    "error says my variable is undefined, where do I announce it",
+    "line that introduces a new name in code",
+    "why does C need the function named at the top first",
+    "the compiler says it has never heard of my variable",
+    "writing let or var followed by a name in javascript",
+    "at the top of the file there are names listed with types and no values",
+    "introduce name before using it",
+    "like introducing a guest by name before they can speak"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://www.w3.org/TR/WGSL/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "File: warnings.tex | Debian Sources",
+      "url": "https://sources.debian.org/src/checker-framework-java/3.2.0%2Bds-3/docs/manual/warnings.tex",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dafny Documentation",
+      "url": "https://dafny.org/latest/DafnyRef/DafnyRef",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Overview | Odin Programming Language",
+      "url": "https://odin-lang.org/docs/overview/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

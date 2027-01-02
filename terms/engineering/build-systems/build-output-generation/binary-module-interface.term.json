@@ -13,26 +13,7 @@
     "precompiled c++20 import description file",
     "summary card of a book so others need not read it all, for c++ imports"
   ],
-  "examples": [
-    {
-      "work": "Clang",
-      "kind": "software",
-      "year": null,
-      "how": "Writes them as precompiled module files."
-    },
-    {
-      "work": "GCC",
-      "kind": "software",
-      "year": null,
-      "how": "Calls them compiled module interfaces and keeps them in a module cache."
-    },
-    {
-      "work": "Microsoft Visual C++",
-      "kind": "software",
-      "year": null,
-      "how": "Writes them as IFC files for C++ modules."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Standard C++ Modules - Clang documentation",

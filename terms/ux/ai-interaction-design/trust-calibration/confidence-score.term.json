@@ -1,0 +1,31 @@
+{
+  "term": "Confidence score",
+  "aka": [],
+  "meaning": "A number beside an AI's result that tells how sure it is, such as 0.92 next to \"cat\".",
+  "definition": "Model-assigned value, often 0 to 1, estimating the likelihood that an output is correct.",
+  "phrases": [
+    "what does the 87% next to the AI's guess mean",
+    "show users how sure the AI is about each result",
+    "number above the box around each car in camera footage",
+    "which results should i check by hand, is there a number that tells me",
+    "plantnet puts a percentage beside every plant it might be",
+    "it wrote dog 0.87 under my photo, what is that",
+    "percent sure number beside result",
+    "how many marbles out of ten would the robot bet on its own guess"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Interpret and improve model accuracy and confidence scores",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/accuracy-confidence",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "medcitynews.com",
+      "url": "https://medcitynews.com/?p=131967",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -13,37 +13,12 @@
     "build unaffected by installed programs",
     "astronaut meal: everything is in the bag, nothing from the ship's kitchen, for making software"
   ],
-  "examples": [
-    {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Names it as a principle of release engineering at Google."
-    },
-    {
-      "work": "Bazel",
-      "kind": "software",
-      "year": null,
-      "how": "Aims to isolate builds from the machine they run on."
-    },
-    {
-      "work": "Nix",
-      "kind": "software",
-      "year": null,
-      "how": "Builds packages from declared inputs in isolation."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Hermeticity",
       "url": "https://bazel.build/basics/hermeticity",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Release Engineering",
-      "url": "https://sre.google/sre-book/release-engineering/",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

@@ -13,14 +13,7 @@
     "link rel tips for the browser",
     "whisper to the driver where we go next so he can warm up the engine"
   ],
-  "examples": [
-    {
-      "work": "Google Fonts",
-      "kind": "website",
-      "year": null,
-      "how": "Its embed code asks the browser to connect to the font servers early."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Assist the browser with resource hints - web.dev",

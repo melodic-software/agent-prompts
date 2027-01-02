@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "egg: Fast and Extensible Equality Saturation",
-      "kind": "paper",
-      "year": 2021,
-      "how": "Presents a fast reusable library for such graphs."
-    },
-    {
       "work": "Cranelift",
       "kind": "software",
       "year": null,
       "how": "This code generator uses an acyclic form in its optimizer."
-    },
-    {
-      "work": "Z3",
-      "kind": "software",
-      "year": null,
-      "how": "This theorem prover uses them to reason about equal terms."
     }
   ],
   "sources": [

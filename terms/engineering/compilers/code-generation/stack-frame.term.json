@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Lists the frames of a stopped program and lets you move between them."
-    },
-    {
-      "work": "Python Tutor",
-      "kind": "website",
-      "year": null,
-      "how": "Draws a box of variables for each active function call."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Call stack",
+      "title": "Stack frame",
       "url": "https://en.wikipedia.org/wiki/Stack_frame",
       "kind": "reference",
       "checked": "2027-01-01"

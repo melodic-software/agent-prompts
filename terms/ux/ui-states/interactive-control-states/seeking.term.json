@@ -13,20 +13,7 @@
     "jump to another time in video",
     "like lifting the record needle and putting it down at the next song"
   ],
-  "examples": [
-    {
-      "work": "VLC media player",
-      "kind": "software",
-      "year": null,
-      "how": "Dragging the time slider moves playback to another moment."
-    },
-    {
-      "work": "YouTube",
-      "kind": "website",
-      "year": null,
-      "how": "Clicking the progress bar jumps to that moment of the video."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Media Source Extensions (W3C)",

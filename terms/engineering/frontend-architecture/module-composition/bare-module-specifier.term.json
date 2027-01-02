@@ -13,14 +13,7 @@
     "import name without path or slash",
     "only the first name on the envelope and the browser can't deliver, for js imports"
   ],
-  "examples": [
-    {
-      "work": "Node.js",
-      "kind": "software",
-      "year": null,
-      "how": "Finds packages that are imported by name in the node_modules folders."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HTML Standard: Import maps",

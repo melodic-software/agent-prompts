@@ -13,14 +13,7 @@
     "remaining time passed between services",
     "soup not out by eight, then waiter and whole kitchen should drop the order"
   ],
-  "examples": [
-    {
-      "work": "gRPC",
-      "kind": "software",
-      "year": null,
-      "how": "Clients can set a deadline on every call; by default there is none."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "gRPC: Deadlines",

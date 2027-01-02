@@ -1,0 +1,38 @@
+{
+  "term": "Privacy settings",
+  "aka": ["Privacy controls"],
+  "meaning": "The page of switches where you choose who sees your posts, whether you can be found, and what the app may do with your information.",
+  "definition": "User controls over visibility, collection, use and sharing of their personal data.",
+  "phrases": [
+    "where do I choose who can see my posts",
+    "give users switches for what the app may share about them",
+    "page in a social app to hide my profile from strangers",
+    "my ex can see my pictures, where do i change that",
+    "the facebook page where you pick friends, friends of friends or everyone",
+    "gear icon, then a list of switches about who may find me",
+    "hide profile limit who sees posts",
+    "grandma asks how to close the curtains on her facebook"
+  ],
+  "examples": [
+    {
+      "work": "Facebook",
+      "kind": "website",
+      "year": null,
+      "how": "People choose who can see their posts and profile details."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ftc.gov",
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Privacy settings",
+      "url": "https://en.wikipedia.org/wiki/Privacy_settings",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

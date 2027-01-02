@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Purely Functional Data Structures",
-      "kind": "book",
-      "year": 1998,
-      "how": "Okasaki writes many data structures as functors in Standard ML."
-    },
-    {
-      "work": "The Definition of Standard ML",
-      "kind": "book",
-      "year": 1990,
-      "how": "Defines functors as part of the language."
-    },
-    {
       "work": "OCaml",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Modular programming – Wikipedia",
+      "title": "Modular programming",
       "url": "https://en.wikipedia.org/wiki/Modular_programming",
       "kind": "reference",
       "checked": "2027-01-01"

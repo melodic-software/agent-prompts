@@ -13,14 +13,7 @@
     "which commit broke tests automatic search",
     "detective wanted, who of us left the gate open last night, in the code i mean"
   ],
-  "examples": [
-    {
-      "work": "Software Engineering at Google",
-      "kind": "book",
-      "year": 2020,
-      "how": "Explains how Google isolates the change behind a failing test"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Test encyclopedia (Bazel)",
@@ -29,10 +22,22 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Software Engineering at Google: Continuous Integration",
-      "url": "https://abseil.io/resources/swe-book/html/ch23.html",
+      "title": "Flake Aware Culprit Finding",
+      "url": "https://research.google/pubs/pub52048/",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Flake Aware Culprit Finding",
+      "url": "https://hackthology.com/flake-aware-culprit-finding.html",
       "kind": "trade",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "What Breaks Google",
+      "url": "https://conf.researchr.org/details/icst-2023/cciw-2023-papers/5/What-Breaks-Google-",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

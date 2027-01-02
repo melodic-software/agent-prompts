@@ -1,0 +1,31 @@
+{
+  "term": "Comparison prevention",
+  "aka": ["price comparison prevention"],
+  "meaning": "A shop makes it hard to see which offer is better, because prices, units or features are shown differently or scattered over separate pages.",
+  "definition": "Deceptive pattern that impedes comparing options by obscuring, scattering or inconsistently presenting prices and features.",
+  "phrases": [
+    "can't tell which phone plan is cheaper, each lists different things",
+    "one pack priced per kilo and the other per piece",
+    "make our plans easy to weigh against each other",
+    "after an hour on the insurance site i still don't know which package is better",
+    "mattress stores rename the same bed so you can't check prices elsewhere",
+    "each plan has its own page, so i write the numbers on paper",
+    "plans mixed up, no side-by-side table",
+    "market trader here: one sells by the bag, one by the box, who's cheapest"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ftc.gov",
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Comparison prevention (Deceptive Patterns)",
+      "url": "https://www.deceptive.design/types/comparison-prevention",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

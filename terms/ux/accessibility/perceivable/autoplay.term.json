@@ -13,36 +13,11 @@
     "stop videos starting without click",
     "jukebox that goes off although nobody put in a coin, but on my computer"
   ],
-  "examples": [
-    {
-      "work": "Netflix",
-      "kind": "website",
-      "year": null,
-      "how": "The next episode can start after a short countdown."
-    },
-    {
-      "work": "TikTok",
-      "kind": "software",
-      "year": null,
-      "how": "Each clip starts as soon as it is swiped into view."
-    },
-    {
-      "work": "YouTube",
-      "kind": "website",
-      "year": null,
-      "how": "The next video can start when the current one ends."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Autoplay policy in Chrome",
       "url": "https://developer.chrome.com/blog/autoplay",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "About video ad formats",
-      "url": "https://support.google.com/google-ads/answer/2375464",
       "kind": "official",
       "checked": "2027-01-01"
     },

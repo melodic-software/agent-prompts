@@ -13,20 +13,7 @@
     "hidden required sequence of calls",
     "socks have to go on before shoes but the program never tells you"
   ],
-  "examples": [
-    {
-      "work": "Clean Code",
-      "kind": "book",
-      "year": 2008,
-      "how": "Warns about hidden couplings of this kind in its list of heuristics."
-    },
-    {
-      "work": "The Pragmatic Programmer",
-      "kind": "book",
-      "year": 1999,
-      "how": "First edition discusses coupling in time, mainly regarding concurrency."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Sequential coupling",

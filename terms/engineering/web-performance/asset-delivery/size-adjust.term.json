@@ -13,24 +13,11 @@
     "css percent scale fallback font",
     "the stunt double should be as tall as the actor, but for letters"
   ],
-  "examples": [
-    {
-      "work": "Next.js",
-      "kind": "software",
-      "year": null,
-      "how": "Its font feature creates a matched fallback to avoid text jumps."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS size-adjust for @font-face - web.dev",
       "url": "https://web.dev/articles/css-size-adjust",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Improved font fallbacks - Chrome for Developers",
-      "url": "https://developer.chrome.com/blog/font-fallbacks",
       "kind": "official",
       "checked": "2027-01-01"
     }

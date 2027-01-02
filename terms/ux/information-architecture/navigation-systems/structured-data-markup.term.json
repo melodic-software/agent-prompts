@@ -1,0 +1,32 @@
+{
+  "term": "Structured data markup",
+  "aka": ["Structured data", "Schema markup"],
+  "meaning": "Hidden labels in a web page that tell machines what things are, such as price, author or event date, so search engines can show those details.",
+  "definition": "Standardized machine-readable annotations in page code describing its entities and their properties.",
+  "phrases": [
+    "how do some Google results show stars, prices and cooking times",
+    "tell search engines that this number is a price, not a year",
+    "recipe results that show a photo and rating before I click",
+    "google shows our concert without date and place, how do i tell it what is what",
+    "imdb films show their rating right in google, i want that for my shop",
+    "i put itemprop and price in the html and see no difference on the page",
+    "invisible tags for price, author, date",
+    "like the barcode on a box, not for people but so machines know what it is"
+  ],
+  "examples": [
+    {
+      "work": "Schema.org",
+      "kind": "website",
+      "year": null,
+      "how": "Publishes the shared vocabulary that many websites use for such labels."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Introduction to structured data markup in Google Search",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

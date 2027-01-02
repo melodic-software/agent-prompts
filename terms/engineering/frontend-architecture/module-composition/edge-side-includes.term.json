@@ -21,12 +21,6 @@
       "how": "Defines the tags, published as a note by the W3C."
     },
     {
-      "work": "Symfony",
-      "kind": "software",
-      "year": null,
-      "how": "Can render page fragments as tags for a caching proxy."
-    },
-    {
       "work": "Varnish Cache",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Edge Side Includes",
+      "title": "Edge Side Includes",
       "url": "https://en.wikipedia.org/wiki/Edge_Side_Includes",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "only functions, typed inputs, always stops",
     "one sort of brick, each says which brick fits in, and the building always gets finished"
   ],
-  "examples": [
-    {
-      "work": "Types and Programming Languages",
-      "kind": "book",
-      "year": 2002,
-      "how": "Benjamin Pierce introduces functions and their types with it."
-    },
-    {
-      "work": "A Formulation of the Simple Theory of Types",
-      "kind": "paper",
-      "year": 1940,
-      "how": "Alonzo Church introduces the system as a basis for logic."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Stlc - Software Foundations",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Simply typed lambda calculus - Wikipedia",
+      "title": "Simply typed lambda calculus",
       "url": "https://en.wikipedia.org/wiki/Simply_typed_lambda_calculus",
       "kind": "reference",
       "checked": "2027-01-01"

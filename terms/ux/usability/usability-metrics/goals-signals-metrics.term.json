@@ -1,0 +1,31 @@
+{
+  "term": "Goals-Signals-Metrics",
+  "aka": ["GSM", "Goals-Signals-Metrics process"],
+  "meaning": "To decide what to measure, the team first writes down what it wants to achieve, then what behavior would show it, and only then which numbers to track.",
+  "definition": "Google's metric-selection framework deriving signals from goals, then metrics from signals.",
+  "phrases": [
+    "we track lots of numbers but none tells us if we succeeded",
+    "how to get from an aim to the right number to track",
+    "Google method for choosing what to measure about a product",
+    "boss wants a dashboard but nobody has agreed what we are trying to achieve",
+    "three column sheet that goes with google's heart: aim, behavior, number",
+    "we wrote the aim left, what people would do in the middle, the count right",
+    "aim, visible behavior, then number",
+    "like a fitness coach: first the wish, then what shows it, then what to count"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Measuring Engineering Productivity, Software Engineering at Google",
+      "url": "https://abseil.io/resources/swe-book/html/ch07.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ixdf.org",
+      "url": "https://ixdf.org/literature/topics/heart-framework",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

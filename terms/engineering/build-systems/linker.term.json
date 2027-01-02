@@ -1,0 +1,49 @@
+{
+  "term": "Linker",
+  "aka": ["link editor"],
+  "meaning": "The tool that joins separately translated pieces of code into one finished program and connects the names between them.",
+  "definition": "Build tool that combines object code and libraries into an executable or shared library, resolving symbols.",
+  "phrases": [
+    "error says undefined reference to a function",
+    "join several compiled files into one program",
+    "build fails at the very end although every file compiles",
+    "my program says a symbol is defined twice when i build it",
+    "the lnk2019 unresolved external thing in visual studio",
+    "lots of .o files go in and one exe comes out",
+    "combine object files libraries resolve symbols",
+    "the glue tool that sticks the code puzzle pieces into one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GitHub - rui314/mold: mold: A Modern Linker in Rust 🦀 · GitHub",
+      "url": "https://github.com/rui314/mold",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Link Options (Using the GNU Compiler Collection (GCC))",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Link-Options.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Driving Compilers",
+      "url": "https://fabiensanglard.net/dc/index.php",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

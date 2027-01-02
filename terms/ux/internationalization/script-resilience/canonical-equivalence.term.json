@@ -19,12 +19,6 @@
       "kind": "standard",
       "year": 1991,
       "how": "Defines which character sequences count as the same text"
-    },
-    {
-      "work": "Swift",
-      "kind": "software",
-      "year": null,
-      "how": "Compares strings by this rule, not by their stored codes"
     }
   ],
   "sources": [

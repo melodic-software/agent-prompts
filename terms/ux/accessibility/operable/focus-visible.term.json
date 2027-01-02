@@ -13,14 +13,7 @@
     "rule: mark selected link without mouse",
     "i'm a lawyer, must a site point out your spot when you have no mouse"
   ],
-  "examples": [
-    {
-      "work": "WCAG 2.0",
-      "kind": "standard",
-      "year": 2008,
-      "how": "Requires a visible keyboard focus indicator at level AA."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Understanding Success Criterion 2.4.7: Focus Visible (W3C)",

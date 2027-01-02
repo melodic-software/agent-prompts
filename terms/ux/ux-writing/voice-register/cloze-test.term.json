@@ -15,27 +15,15 @@
   ],
   "examples": [
     {
-      "work": "Cloze Procedure: A New Tool for Measuring Readability (Wilson L. Taylor)",
-      "kind": "paper",
-      "year": 1953,
-      "how": "Introduced the method as a way to measure how readable texts are."
-    },
-    {
       "work": "Anki",
       "kind": "software",
       "year": null,
       "how": "Offers flashcards that hide a word in a sentence for recall."
-    },
-    {
-      "work": "Duolingo",
-      "kind": "software",
-      "year": null,
-      "how": "Some exercises ask the learner to complete a sentence with a missing word."
     }
   ],
   "sources": [
     {
-      "title": "Cloze test - Wikipedia",
+      "title": "Cloze test",
       "url": "https://en.wikipedia.org/wiki/Cloze_test",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "core web vitals threshold which visitors",
     "class of 20 lined up by running time, we take number 15"
   ],
-  "examples": [
-    {
-      "work": "Google Search Console",
-      "kind": "website",
-      "year": null,
-      "how": "Its Core Web Vitals report rates groups of pages by this value."
-    },
-    {
-      "work": "PageSpeed Insights",
-      "kind": "website",
-      "year": null,
-      "how": "Grades a page by the value that three quarters of real visits meet."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Web Vitals - web.dev",

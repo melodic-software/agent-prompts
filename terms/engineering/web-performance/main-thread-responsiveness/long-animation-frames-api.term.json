@@ -13,14 +13,7 @@
     "observer entries slow redraw script names",
     "can the browser snitch on whichever script made the picture stutter"
   ],
-  "examples": [
-    {
-      "work": "web-vitals",
-      "kind": "software",
-      "year": null,
-      "how": "Uses these entries to explain which scripts delayed a slow interaction."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Long Animation Frames API - Chrome for Developers",

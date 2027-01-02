@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Crafting Interpreters",
-      "kind": "book",
-      "year": 2021,
-      "how": "Builds one for a small language and walks it to run programs."
-    },
-    {
       "work": "AST Explorer",
       "kind": "website",
       "year": null,
       "how": "Shows the tree of pasted code next to its text."
-    },
-    {
-      "work": "ESLint",
-      "kind": "software",
-      "year": null,
-      "how": "Its rules visit the nodes of the tree to find problems."
     }
   ],
   "sources": [

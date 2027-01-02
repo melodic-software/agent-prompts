@@ -13,20 +13,7 @@
     "section unfolded contents visible",
     "like a pulled-out drawer, you can see all the socks"
   ],
-  "examples": [
-    {
-      "work": "Visual Studio Code",
-      "kind": "software",
-      "year": null,
-      "how": "Open folders in the file explorer list their files below them."
-    },
-    {
-      "work": "Windows File Explorer",
-      "kind": "software",
-      "year": null,
-      "how": "Folders in the navigation pane unfold to show their subfolders."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Disclosure Pattern (W3C ARIA Authoring Practices Guide)",

@@ -13,20 +13,7 @@
     "maximum page weight team rule",
     "like a household money plan, but for kilobytes and seconds"
   ],
-  "examples": [
-    {
-      "work": "Angular CLI",
-      "kind": "software",
-      "year": null,
-      "how": "Warns or fails the build when files exceed configured sizes."
-    },
-    {
-      "work": "webpack",
-      "kind": "software",
-      "year": null,
-      "how": "Warns when built files are larger than a set limit."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Performance budgets 101",

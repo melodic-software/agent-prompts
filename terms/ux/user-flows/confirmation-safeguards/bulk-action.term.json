@@ -13,20 +13,7 @@
     "do same thing to many items",
     "post office stamps a whole stack in one go, my customer list should too"
   ],
-  "examples": [
-    {
-      "work": "Gmail",
-      "kind": "software",
-      "year": null,
-      "how": "Several selected messages can be archived or deleted together."
-    },
-    {
-      "work": "WordPress",
-      "kind": "software",
-      "year": null,
-      "how": "The list of posts offers commands for all ticked posts."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Posts Screen, WordPress documentation",

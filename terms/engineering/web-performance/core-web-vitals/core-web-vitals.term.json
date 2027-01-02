@@ -19,24 +19,12 @@
       "kind": "website",
       "year": null,
       "how": "Groups a site's pages as good, needing improvement or poor."
-    },
-    {
-      "work": "PageSpeed Insights",
-      "kind": "website",
-      "year": null,
-      "how": "States whether a page passes the assessment for real users."
     }
   ],
   "sources": [
     {
       "title": "Web Vitals - web.dev",
       "url": "https://web.dev/articles/vitals",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Measuring soft navigations - Chrome for Developers",
-      "url": "https://developer.chrome.com/docs/web-platform/soft-navigations-experiment",
       "kind": "official",
       "checked": "2027-01-01"
     },

@@ -13,26 +13,7 @@
     "tar fixed dates sorted file order",
     "two packers fill the same suitcase in exactly the same way, for zip files"
   ],
-  "examples": [
-    {
-      "work": "Debian",
-      "kind": "software",
-      "year": null,
-      "how": "Its reproducibility work normalizes details inside packages."
-    },
-    {
-      "work": "GNU Binutils",
-      "kind": "software",
-      "year": null,
-      "how": "The ar tool has a mode without dates and owner numbers."
-    },
-    {
-      "work": "Gradle",
-      "kind": "software",
-      "year": null,
-      "how": "Archive tasks can use a fixed file order and ignore timestamps."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Archive metadata",

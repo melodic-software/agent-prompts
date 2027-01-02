@@ -13,26 +13,7 @@
     "bytecode interpreter push pop operands",
     "plates in a pile, take the two top ones, put one back, that's how this pretend computer works"
   ],
-  "examples": [
-    {
-      "work": "WebAssembly Core Specification",
-      "kind": "standard",
-      "year": 2019,
-      "how": "Defines instructions by what they pop from and push to a stack."
-    },
-    {
-      "work": "The Java Virtual Machine Specification",
-      "kind": "book",
-      "year": 1996,
-      "how": "Gives each method call an operand stack for its calculations."
-    },
-    {
-      "work": "CPython",
-      "kind": "software",
-      "year": null,
-      "how": "Runs Python bytecode that works on a stack of values."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "WebAssembly",

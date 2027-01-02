@@ -1,0 +1,31 @@
+{
+  "term": "Human-readable output",
+  "aka": ["human-readable format"],
+  "meaning": "The command prints its results so that people can take them in at a glance, with neat columns, sizes like 2 GB and dates like yesterday.",
+  "definition": "Output laid out for people, with aligned columns and friendly units, rather than for parsing.",
+  "phrases": [
+    "file sizes show as huge numbers, I want them in MB or GB",
+    "make my command results pleasant to look at, not raw data",
+    "checking free disk space in Linux gives numbers I cannot judge",
+    "it says 4831838208 and i have to count digits to know how big that is",
+    "linux ls shows sizes like 4.5G once i add an h, my tool should too",
+    "before it was a wall of brackets and quotes, now it is a tidy table",
+    "tidy command results for people",
+    "bus timetable for passengers, not the computer file behind it, that is what my command should show"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "mcrl2.org",
+      "url": "https://www.mcrl2.org/web/user_manual/tools/release/bespp.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Command Line Interface Guidelines",
+      "url": "https://clig.dev/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

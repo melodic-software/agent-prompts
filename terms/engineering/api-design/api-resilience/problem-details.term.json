@@ -13,26 +13,7 @@
     "standard json layout for failures",
     "every hospital has its own accident form, web services surely have one common form"
   ],
-  "examples": [
-    {
-      "work": "RFC 9457: Problem Details for HTTP APIs",
-      "kind": "standard",
-      "year": 2023,
-      "how": "Defines the format and replaces RFC 7807."
-    },
-    {
-      "work": "ASP.NET Core",
-      "kind": "software",
-      "year": null,
-      "how": "Can return this format for failed API requests."
-    },
-    {
-      "work": "Spring Framework",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a ProblemDetail class for error responses."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9457: Problem Details for HTTP APIs",

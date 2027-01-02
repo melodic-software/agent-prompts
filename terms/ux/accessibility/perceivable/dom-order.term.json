@@ -1,0 +1,43 @@
+{
+  "term": "DOM order",
+  "aka": ["source order"],
+  "meaning": "The sequence in which the parts of a web page are written in its code, which can differ from how they are arranged on screen.",
+  "definition": "Sequence of elements in the document tree, normally followed by screen readers and focus order.",
+  "phrases": [
+    "page is read aloud in a different sequence than it looks",
+    "make the code sequence match what people see on screen",
+    "rearranged columns with CSS and now the Tab key jumps around",
+    "looks fine on screen, but the voice says the price before the product",
+    "css grid moves my box to the front, yet it is still read last",
+    "i switched off all the styling and the page parts came in another sequence",
+    "sequence of elements in html",
+    "scenes are shot in one sequence and shown in another, like my web page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "C27: Making the DOM order match the visual order",
+      "url": "https://www.w3.org/WAI/WCAG22/Techniques/css/C27",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "> Documentation index: https://developer.chrome.com/docs/lighthouse/llms.txt",
+      "url": "https://developer.chrome.com/docs/lighthouse/accessibility/visual-order-follows-dom.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "# Accessibility: Checking and Adjusting a Site's DOM Order",
+      "url": "https://support.wix.com/en/article/accessibility-checking-and-adjusting-your-sites-dom-order?tabs=Studio-Editor",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "WebAIM - Web Accessibility In Mind",
+      "url": "https://webaim.org/blog/flexbox-and-the-screen-reader-experience/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

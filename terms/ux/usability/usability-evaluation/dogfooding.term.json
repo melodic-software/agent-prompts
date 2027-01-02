@@ -1,0 +1,37 @@
+{
+  "term": "Dogfooding",
+  "aka": ["Eating your own dog food"],
+  "meaning": "The people who make a product use it themselves for their real daily work, before customers get it, so they feel its problems firsthand.",
+  "definition": "Organization's use of its own product, often prerelease, in real daily work.",
+  "phrases": [
+    "our developers should have to work with their own app every day",
+    "company runs the unfinished version internally before selling it",
+    "staff use the early build of their own email program at work",
+    "we only learn about our bugs from customers because nobody here uses the thing",
+    "microsoft people had to run windows nt on their own machines while building it",
+    "at work we all have to use our own messenger, even though it still crashes",
+    "employees use own product first",
+    "a cook should eat his own soup before it goes out to the guests"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Eating your own dog food",
+      "url": "https://en.wikipedia.org/wiki/Eating_your_own_dog_food",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "statsig.com",
+      "url": "https://www.statsig.com/glossary/dogfooding",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "kromatic.com",
+      "url": "https://kromatic.com/real-startup-book/3-generative-product-research/dogfooding/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

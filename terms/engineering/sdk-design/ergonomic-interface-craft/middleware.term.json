@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "ASP.NET Core",
-      "kind": "software",
-      "year": null,
-      "how": "Requests flow through a configured pipeline of components"
-    },
-    {
       "work": "Django",
       "kind": "software",
       "year": null,
       "how": "Hooks process requests and responses for the whole site"
-    },
-    {
-      "work": "Express",
-      "kind": "software",
-      "year": null,
-      "how": "Functions run in order on each request and call the next"
     }
   ],
   "sources": [

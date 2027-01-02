@@ -13,20 +13,7 @@
     "update rejected, record changed meanwhile",
     "sorry, someone else wrote on this card after you looked, says the computer at our library"
   ],
-  "examples": [
-    {
-      "work": "RFC 9110: HTTP Semantics",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines this status code among the client errors."
-    },
-    {
-      "work": "Amazon S3",
-      "kind": "software",
-      "year": null,
-      "how": "Returns it when the condition on a conditional request fails."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "412 Precondition Failed - MDN",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "412 Precondition Failed - Wikipedia",
+      "title": "HTTP 412",
       "url": "https://en.wikipedia.org/wiki/HTTP_412",
       "kind": "reference",
       "checked": "2027-01-01"

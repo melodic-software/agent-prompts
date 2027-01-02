@@ -13,26 +13,7 @@
     "preview box on mouse over",
     "like the small sign beside a painting that lights up when i stop in front of it"
   ],
-  "examples": [
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Resting on a user name shows a short profile."
-    },
-    {
-      "work": "LinkedIn",
-      "kind": "website",
-      "year": null,
-      "how": "Resting on a person's name shows a short profile."
-    },
-    {
-      "work": "Wikipedia",
-      "kind": "website",
-      "year": null,
-      "how": "Resting on a link to an article previews its opening and picture."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Hover Card, Radix Primitives",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Hovercard, Wikipedia",
+      "title": "Hovercard",
       "url": "https://en.wikipedia.org/wiki/Hovercard",
       "kind": "reference",
       "checked": "2027-01-01"

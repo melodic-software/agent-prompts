@@ -13,29 +13,10 @@
     "grab objects on screen, instant response",
     "like modeling with clay, only on the tablet and without typing anything"
   ],
-  "examples": [
-    {
-      "work": "The Sims",
-      "kind": "game",
-      "year": 2000,
-      "how": "In build mode, players place furniture and draw walls with the pointer."
-    },
-    {
-      "work": "Direct Manipulation: A Step Beyond Programming Languages",
-      "kind": "paper",
-      "year": 1983,
-      "how": "Ben Shneiderman describes the principles of this style."
-    },
-    {
-      "work": "Google Maps",
-      "kind": "software",
-      "year": null,
-      "how": "People drag and pinch the map itself to move and zoom."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Direct manipulation interface, Wikipedia",
+      "title": "Direct manipulation interface",
       "url": "https://en.wikipedia.org/wiki/Direct_manipulation_interface",
       "kind": "reference",
       "checked": "2027-01-01"

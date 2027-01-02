@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Dolphin",
-      "kind": "software",
-      "year": null,
-      "how": "Translates console processor code into PC machine code during emulation."
-    },
-    {
-      "work": "Java HotSpot VM",
-      "kind": "software",
-      "year": null,
-      "how": "Compiles frequently used Java methods during the run."
-    },
-    {
       "work": "LuaJIT",
       "kind": "software",
       "year": null,
@@ -47,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Just-in-time compilation (Wikipedia)",
+      "title": "Just-in-time compilation",
       "url": "https://en.wikipedia.org/wiki/Just-in-time_compilation",
       "kind": "reference",
       "checked": "2027-01-01"

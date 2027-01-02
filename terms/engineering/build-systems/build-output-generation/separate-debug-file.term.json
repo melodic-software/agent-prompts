@@ -13,26 +13,7 @@
     "crash line numbers outside the executable",
     "answer key comes in another booklet so the exam stays thin, only it is about crash reports"
   ],
-  "examples": [
-    {
-      "work": "Debian",
-      "kind": "software",
-      "year": null,
-      "how": "Offers debug symbols in packages apart from the programs."
-    },
-    {
-      "work": "GDB",
-      "kind": "software",
-      "year": null,
-      "how": "Looks up debug files by build ID or debug link."
-    },
-    {
-      "work": "Microsoft Visual Studio",
-      "kind": "software",
-      "year": null,
-      "how": "Writes debug information into PDB files beside the program."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Debugging with GDB: Separate Debug Files",

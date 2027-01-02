@@ -1,0 +1,55 @@
+{
+  "term": "Integer",
+  "aka": ["int"],
+  "meaning": "A kind of value in code for counting numbers and their negatives, without anything after the decimal point.",
+  "definition": "Data type for whole numbers, usually limited to a range by its size in bits.",
+  "phrases": [
+    "number type without decimals",
+    "why does 5 divided by 2 give 2 in code",
+    "which type do I use to count items",
+    "i only want to store a count that can never be a fraction",
+    "pokemon item count wrapping or capping at a maximum number",
+    "my result loses everything after the dot",
+    "whole number variable no decimals",
+    "numbers like 1 2 3 and minus 4, no bits"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Skinning / skin.ini · wiki | osu!",
+      "url": "https://osu.ppy.sh/wiki/en/Skinning/skin.ini",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bots - Official TF2 Wiki | Official Team Fortress Wiki",
+      "url": "https://wiki.teamfortress.com/wiki/Bots",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "agentclipsamplerate",
+      "url": "https://www.sidefx.com/docs/houdini/vex/functions/agentclipsamplerate.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GDScript reference — Godot Engine (stable) documentation in English",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,26 +13,7 @@
     "website with real page loads",
     "like turning to the next sheet in a binder instead of rubbing out the same one"
   ],
-  "examples": [
-    {
-      "work": "Astro",
-      "kind": "software",
-      "year": null,
-      "how": "The framework builds sites as separate HTML pages by default."
-    },
-    {
-      "work": "Hacker News",
-      "kind": "website",
-      "year": null,
-      "how": "Each story list and comment page is its own document."
-    },
-    {
-      "work": "Wikipedia",
-      "kind": "website",
-      "year": null,
-      "how": "Following a link to another article loads a new document."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cross-document view transitions for multi-page applications, Chrome for Developers",

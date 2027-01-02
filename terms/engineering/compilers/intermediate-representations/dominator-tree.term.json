@@ -13,26 +13,7 @@
     "must pass through first, graph",
     "i plan houses, no way into the bedroom except by the hallway, same with code steps"
   ],
-  "examples": [
-    {
-      "work": "A Fast Algorithm for Finding Dominators in a Flowgraph",
-      "kind": "paper",
-      "year": 1979,
-      "how": "Lengauer and Tarjan show how to compute the tree quickly."
-    },
-    {
-      "work": "Eclipse Memory Analyzer",
-      "kind": "software",
-      "year": null,
-      "how": "Shows which objects keep other objects in memory."
-    },
-    {
-      "work": "LLVM",
-      "kind": "software",
-      "year": null,
-      "how": "Many passes use the tree to check where values are available."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LLVM's Analysis and Transform Passes",

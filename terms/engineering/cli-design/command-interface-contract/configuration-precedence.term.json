@@ -18,26 +18,7 @@
     "which setting beats which",
     "mom says no, dad says yes, house rule says maybe, whom does the program obey"
   ],
-  "examples": [
-    {
-      "work": "AWS CLI",
-      "kind": "software",
-      "year": null,
-      "how": "Command-line options override environment variables and configuration files."
-    },
-    {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "Repository settings override the settings of the user."
-    },
-    {
-      "work": "Visual Studio Code",
-      "kind": "software",
-      "year": null,
-      "how": "Workspace settings override user settings."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Claude Code settings",

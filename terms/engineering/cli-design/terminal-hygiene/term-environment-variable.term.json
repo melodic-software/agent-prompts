@@ -13,37 +13,18 @@
     "xterm-256color variable wrong value",
     "a name tag that tells programs which screen they are talking to"
   ],
-  "examples": [
-    {
-      "work": "ncurses",
-      "kind": "software",
-      "year": null,
-      "how": "Looks up the terminal type in its database."
-    },
-    {
-      "work": "tmux",
-      "kind": "software",
-      "year": null,
-      "how": "Sets its own terminal type for the programs inside it."
-    },
-    {
-      "work": "Vim",
-      "kind": "software",
-      "year": null,
-      "how": "Reads the terminal type to choose its control codes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "GoogleTest: Advanced Topics",
-      "url": "https://google.github.io/googletest/advanced.html",
+      "title": "term(7)",
+      "url": "https://man7.org/linux/man-pages/man7/term.7.html",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "term(7)",
-      "url": "https://man7.org/linux/man-pages/man7/term.7.html",
-      "kind": "reference",
+      "title": "GoogleTest: Advanced Topics",
+      "url": "https://google.github.io/googletest/advanced.html",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {

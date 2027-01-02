@@ -13,20 +13,7 @@
     "language checker without loopholes proof",
     "airport security that truly never misses anything, only for source code"
   ],
-  "examples": [
-    {
-      "work": "RustBelt: Securing the Foundations of the Rust Programming Language",
-      "kind": "paper",
-      "year": 2018,
-      "how": "Proves safety for a realistic subset of Rust."
-    },
-    {
-      "work": "A Theory of Type Polymorphism in Programming",
-      "kind": "paper",
-      "year": 1978,
-      "how": "Robin Milner shows that \"well-typed programs cannot go wrong\"."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Static Program Analysis, Møller and Schwartzbach",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Type safety - Wikipedia",
+      "title": "Type safety",
       "url": "https://en.wikipedia.org/wiki/Type_safety",
       "kind": "reference",
       "checked": "2027-01-01"

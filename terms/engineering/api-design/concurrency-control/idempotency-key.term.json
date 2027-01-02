@@ -13,26 +13,7 @@
     "unique code against duplicate payment",
     "grandpa pressed buy three times, he should still get only one blender"
   ],
-  "examples": [
-    {
-      "work": "Amazon EC2",
-      "kind": "software",
-      "year": null,
-      "how": "Launch requests accept a client token that prevents duplicate instances."
-    },
-    {
-      "work": "Square API",
-      "kind": "software",
-      "year": null,
-      "how": "Payment requests must include an idempotency key."
-    },
-    {
-      "work": "Stripe API",
-      "kind": "software",
-      "year": null,
-      "how": "Accepts an Idempotency-Key header on POST requests."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Idempotency-Key HTTP Header Field (IETF draft)",

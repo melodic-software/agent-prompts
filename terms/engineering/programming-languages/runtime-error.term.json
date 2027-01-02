@@ -1,0 +1,31 @@
+{
+  "term": "Runtime error",
+  "aka": [],
+  "meaning": "The program starts normally, then hits something it cannot do, such as dividing by zero, and breaks off.",
+  "definition": "Fault that occurs while a program is executing.",
+  "phrases": [
+    "program starts fine and then crashes halfway through",
+    "it only breaks when someone enters zero",
+    "code was accepted without complaints but fails once I use it",
+    "my app works in testing then blows up for some users",
+    "the blue screen or app has stopped working popup mid use",
+    "a red traceback appears after it already printed some output",
+    "crash while program is running",
+    "the car started fine but broke down on the road, but for code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

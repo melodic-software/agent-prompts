@@ -13,20 +13,7 @@
     "browser reports screen details on request",
     "the tailor asks your size before sending the suit, the website asks the browser"
   ],
-  "examples": [
-    {
-      "work": "RFC 8942",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Defines the framework and the Accept-CH header."
-    },
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Sends basic browser details this way and more when asked."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 8942: HTTP Client Hints",

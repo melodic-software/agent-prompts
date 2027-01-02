@@ -13,14 +13,7 @@
     "hover or mousedown triggers early load",
     "should the cook start when you glance at the menu or when you order"
   ],
-  "examples": [
-    {
-      "work": "WordPress",
-      "kind": "software",
-      "year": null,
-      "how": "Loads linked pages ahead at a cautious level by default."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Prerender pages in Chrome - Chrome for Developers",

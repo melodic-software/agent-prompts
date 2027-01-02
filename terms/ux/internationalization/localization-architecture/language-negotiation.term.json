@@ -13,20 +13,7 @@
     "server picks best language automatically",
     "the waiter knows which menus he has and what you can read, and hands you one"
   ],
-  "examples": [
-    {
-      "work": "HTTP/1.1",
-      "kind": "standard",
-      "year": 1997,
-      "how": "Defines the request header that lists preferred languages"
-    },
-    {
-      "work": "Debian website",
-      "kind": "website",
-      "year": null,
-      "how": "Serves translated pages according to the browser's language preferences"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "When to use language negotiation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Content negotiation - Wikipedia",
+      "title": "Content negotiation",
       "url": "https://en.wikipedia.org/wiki/Content_negotiation",
       "kind": "reference",
       "checked": "2027-01-01"

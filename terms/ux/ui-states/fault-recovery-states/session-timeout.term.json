@@ -13,20 +13,7 @@
     "login expires after set time",
     "the parking meter ran out, but for being logged in"
   ],
-  "examples": [
-    {
-      "work": "PCI DSS",
-      "kind": "standard",
-      "year": 2004,
-      "how": "Requires signing in again after a period of inactivity"
-    },
-    {
-      "work": "Online banking",
-      "kind": "website",
-      "year": null,
-      "how": "Banks typically sign customers out after a short inactive period"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "NIST SP 800-63B",

@@ -13,20 +13,7 @@
     "update that ruins existing programs",
     "they changed the locks and now all the old keys are useless, same with this library"
   ],
-  "examples": [
-    {
-      "work": "Semantic Versioning 2.0.0",
-      "kind": "standard",
-      "year": 2013,
-      "how": "Requires a new major version for incompatible changes."
-    },
-    {
-      "work": "Python 3",
-      "kind": "software",
-      "year": null,
-      "how": "Deliberately changed the language so that much Python 2 code needed rewriting."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Breaking changes - GitHub Docs",

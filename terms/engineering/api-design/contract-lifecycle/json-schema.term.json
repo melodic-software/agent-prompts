@@ -13,20 +13,7 @@
     "rules for allowed keys and values",
     "customs officer wants a master form saying which boxes are mandatory, for computer files"
   ],
-  "examples": [
-    {
-      "work": "Model Context Protocol",
-      "kind": "standard",
-      "year": 2024,
-      "how": "Tools declare their inputs as schemas."
-    },
-    {
-      "work": "Visual Studio Code",
-      "kind": "software",
-      "year": null,
-      "how": "Uses schemas to check and complete settings files."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "JSON Schema",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "JSON Schema (Wikipedia)",
+      "title": "JSON Schema",
       "url": "https://en.wikipedia.org/wiki/JSON_Schema",
       "kind": "reference",
       "checked": "2027-01-01"

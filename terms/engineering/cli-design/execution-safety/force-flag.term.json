@@ -13,20 +13,7 @@
     "override warning and do it anyway",
     "crowbar option, the door is locked but i am the owner"
   ],
-  "examples": [
-    {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "Can overwrite the history of a remote branch when told to."
-    },
-    {
-      "work": "GNU rm",
-      "kind": "software",
-      "year": null,
-      "how": "Can remove write-protected files without asking."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "git-push documentation",

@@ -13,26 +13,7 @@
     "debug symbols separate .dwo files",
     "bookbinder leaves the heavy notes in side folders so binding goes quicker, for c++"
   ],
-  "examples": [
-    {
-      "work": "Bazel",
-      "kind": "software",
-      "year": null,
-      "how": "C++ builds can produce split debug data as separate outputs."
-    },
-    {
-      "work": "Clang",
-      "kind": "software",
-      "year": null,
-      "how": "It can split debug data out of each object file."
-    },
-    {
-      "work": "GCC",
-      "kind": "software",
-      "year": null,
-      "how": "A compiler option writes debug data to separate .dwo files."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DebugFission",

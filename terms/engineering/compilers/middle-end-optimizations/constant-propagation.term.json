@@ -13,20 +13,7 @@
     "swap variable names for fixed numbers",
     "if everybody knows lunch is at twelve, nobody has to look at the plan, for x in code"
   ],
-  "examples": [
-    {
-      "work": "Constant Propagation with Conditional Branches",
-      "kind": "paper",
-      "year": 1991,
-      "how": "Wegman and Zadeck track constants and dead branches together."
-    },
-    {
-      "work": "LLVM",
-      "kind": "software",
-      "year": null,
-      "how": "Has a pass that follows constants and ignores branches never taken."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The Checker Framework Manual",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Constant folding, with a section on propagation",
+      "title": "Constant propagation",
       "url": "https://en.wikipedia.org/wiki/Constant_propagation",
       "kind": "reference",
       "checked": "2027-01-01"

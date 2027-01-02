@@ -13,26 +13,7 @@
     "pretend mode without real changes",
     "fire drill for a command, everybody walks through it and nothing burns"
   ],
-  "examples": [
-    {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "Can show which untracked files a cleanup would remove."
-    },
-    {
-      "work": "GNU Make",
-      "kind": "software",
-      "year": null,
-      "how": "Can print the commands of a build without running them."
-    },
-    {
-      "work": "rsync",
-      "kind": "software",
-      "year": null,
-      "how": "Can list what it would transfer without transferring it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "git-clean documentation",

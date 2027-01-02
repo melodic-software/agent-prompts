@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Compiled translation files per language are loaded when a program runs."
-    },
-    {
-      "work": "Java",
-      "kind": "software",
-      "year": null,
-      "how": "Programs load language-specific property files by a shared base name."
     }
   ],
   "sources": [

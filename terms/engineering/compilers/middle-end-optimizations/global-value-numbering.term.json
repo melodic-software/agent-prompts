@@ -13,20 +13,7 @@
     "spot equal results despite other names",
     "twins with different name badges, and the compiler only feeds one of them"
   ],
-  "examples": [
-    {
-      "work": "Go compiler",
-      "kind": "software",
-      "year": null,
-      "how": "Removes repeated calculations by grouping equal values in a function."
-    },
-    {
-      "work": "LLVM",
-      "kind": "software",
-      "year": null,
-      "how": "Includes an optimization pass named GVN."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LLVM's Analysis and Transform Passes",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Value numbering (Wikipedia)",
+      "title": "Global value numbering",
       "url": "https://en.wikipedia.org/wiki/Global_value_numbering",
       "kind": "reference",
       "checked": "2027-01-01"

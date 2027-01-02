@@ -13,20 +13,7 @@
     "implicit interface match by shape",
     "if the plug fits the socket, the inspector does not ask for the brand"
   ],
-  "examples": [
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "A type satisfies an interface by having its methods, without declaring it."
-    },
-    {
-      "work": "TypeScript",
-      "kind": "software",
-      "year": null,
-      "how": "Object types are compatible when their members match."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Type Compatibility - TypeScript documentation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Structural type system - Wikipedia",
+      "title": "Structural type system",
       "url": "https://en.wikipedia.org/wiki/Structural_type_system",
       "kind": "reference",
       "checked": "2027-01-01"

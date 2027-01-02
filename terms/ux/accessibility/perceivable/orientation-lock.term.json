@@ -1,0 +1,37 @@
+{
+  "term": "Orientation lock",
+  "aka": ["screen orientation lock"],
+  "meaning": "The picture stays upright, or stays sideways, no matter how you turn the phone, because you or the app fixed it that way.",
+  "definition": "Restriction of display to portrait or landscape regardless of how the device is turned.",
+  "phrases": [
+    "stop my phone from flipping the picture when I lie down",
+    "app stays sideways even when I hold the phone upright",
+    "video game should always be shown in the wide position",
+    "reading in bed on my side and the page keeps tipping over",
+    "the iphone button with a padlock and a round arrow, what does it do",
+    "i flip the thing around but the film does not flip with it",
+    "stop screen from rotating",
+    "my kid says the tablet is stuck standing up and the film is tiny"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 1.3.4: Orientation - W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/orientation",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ScreenOrientation: lock() method - MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/ScreenOrientation/lock",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "orientation rules",
+      "url": "https://www.browserstack.com/docs/app-accessibility/rule-repository/rules-list/display-orientation/orientation-rules",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -19,17 +19,11 @@
       "kind": "standard",
       "year": 1989,
       "how": "Defines payment card numbers whose last digit is computed this way."
-    },
-    {
-      "work": "Mobile phone IMEI number",
-      "kind": "device",
-      "year": null,
-      "how": "The last digit of the phone's serial number is computed this way."
     }
   ],
   "sources": [
     {
-      "title": "Luhn algorithm (Wikipedia)",
+      "title": "Luhn algorithm",
       "url": "https://en.wikipedia.org/wiki/Luhn_algorithm",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,31 @@
+{
+  "term": "Link purpose",
+  "aka": [],
+  "meaning": "Ten times 'click here' or 'read more' on one page tells nobody where each leads; the clickable words should make clear what you will get.",
+  "definition": "WCAG criterion requiring each link's purpose to be clear from its text or programmatic context.",
+  "phrases": [
+    "every button on the page just says read more",
+    "how to word clickable text so people know where it goes",
+    "blind user hears 'click here' twenty times in a list",
+    "visitors open the wrong article because every teaser ends with the same word",
+    "on wikipedia the blue words tell me what article comes next, our blog just says here",
+    "there are seven blue words that all say more and i don't know which i need",
+    "vague click here wording fix",
+    "like a hallway where every door just says door, but on my website"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.4.4: Link Purpose (In Context) - W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "link purpose",
+      "url": "https://www.browserstack.com/docs/accessibility/rules/a11y-engine/2.3/link-purpose",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

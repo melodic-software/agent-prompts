@@ -13,20 +13,7 @@
     "http status nothing changed, no body",
     "mailman rings and only says no news today, keep yesterday's paper"
   ],
-  "examples": [
-    {
-      "work": "RFC 9110: HTTP Semantics",
-      "kind": "standard",
-      "year": 2022,
-      "how": "Defines the code and when a server may send it."
-    },
-    {
-      "work": "Chrome DevTools",
-      "kind": "software",
-      "year": null,
-      "how": "The network panel lists the status code of each request."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9110: HTTP Semantics",

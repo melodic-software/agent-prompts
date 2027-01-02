@@ -13,20 +13,7 @@
     "remaining time budget across services",
     "the guest has a train at eight, so waiter, cook and dishwasher should all know"
   ],
-  "examples": [
-    {
-      "work": "Site Reliability Engineering",
-      "kind": "book",
-      "year": 2016,
-      "how": "Recommends it in the chapter on cascading failures."
-    },
-    {
-      "work": "gRPC",
-      "kind": "software",
-      "year": null,
-      "how": "Can pass a deadline from an incoming call to outgoing calls."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "gRPC: Deadlines",

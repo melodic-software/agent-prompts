@@ -1,0 +1,31 @@
+{
+  "term": "Early return",
+  "aka": ["Return early"],
+  "meaning": "A routine stops and hands back its answer as soon as it knows it, in the middle, instead of carrying the answer down to the last line.",
+  "definition": "Control-flow style that exits a function as soon as its result is known, not through one exit.",
+  "phrases": [
+    "leave a routine in the middle once the answer is known",
+    "stop carrying a result variable all the way to the bottom",
+    "search loop keeps going although the item was already found",
+    "my teacher insists on one exit at the end but i want to leave sooner",
+    "the linux kernel and go code do this instead of a big else",
+    "i found the number in the loop, so why keep looking until the end",
+    "exit function before last line",
+    "stop searching for your keys as soon as you have them in your hand"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "std::result, Rust documentation",
+      "url": "https://doc.rust-lang.org/std/result/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "fabiensanglard.net",
+      "url": "https://fabiensanglard.net/agent.md/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

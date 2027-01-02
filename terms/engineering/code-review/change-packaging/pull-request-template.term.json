@@ -1,0 +1,31 @@
+{
+  "term": "Pull request template",
+  "aka": ["PR template", "Merge request template"],
+  "meaning": "A ready-made form with headings and checkboxes that appears by itself whenever someone proposes a code change, so that nobody forgets to explain it.",
+  "definition": "Repository file that prefills new pull request descriptions with headings, prompts or checklists.",
+  "phrases": [
+    "make everyone fill in the same questions when they send in code",
+    "people forget to say how they tested their code change",
+    "text with checkboxes is already there when I open a change on GitHub",
+    "i keep asking each person did you test this, can the form ask them instead",
+    "like the bug form on github with ready headings, but for sending in code",
+    "i open a new change and what, why, how tested is already there",
+    "prefilled form for code changes",
+    "doctor's office hands every patient the same form first, i want that for programmers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Creating a pull request template for your repository, GitHub Docs",
+      "url": "https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/creating-a-pull-request-template-for-your-repository",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "microsoft.github.io",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/code-reviews/pull-request-template/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

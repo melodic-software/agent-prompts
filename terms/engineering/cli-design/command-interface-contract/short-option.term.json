@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "GNU ls",
-      "kind": "software",
-      "year": null,
-      "how": "Single letters select details, hidden files and sorting."
-    },
-    {
       "work": "tar",
       "kind": "software",
       "year": null,
@@ -31,11 +25,11 @@
     {
       "title": "getopt(1)",
       "url": "https://man7.org/linux/man-pages/man1/getopt.1.html",
-      "kind": "reference",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Hyphen-minus",
       "url": "https://en.wikipedia.org/wiki/Hyphen-minus",
       "kind": "reference",
       "checked": "2027-01-01"

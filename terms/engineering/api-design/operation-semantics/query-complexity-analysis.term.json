@@ -13,20 +13,7 @@
     "calculate request cost before execution",
     "at the airport they weigh my suitcase first and refuse it, do that with graphql"
   ],
-  "examples": [
-    {
-      "work": "GitHub GraphQL API",
-      "kind": "software",
-      "year": null,
-      "how": "Gives every query a point cost that counts against an hourly budget."
-    },
-    {
-      "work": "Shopify GraphQL Admin API",
-      "kind": "software",
-      "year": null,
-      "how": "Calculates a cost for each query and limits apps by cost."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "GraphQL: Security",

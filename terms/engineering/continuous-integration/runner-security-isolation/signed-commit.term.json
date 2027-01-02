@@ -13,20 +13,7 @@
     "proof of author for each change",
     "painter: my thumbprint is on every canvas against fakes, what do coders use"
   ],
-  "examples": [
-    {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "Can sign each saved change with the author's key and check it."
-    },
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Shows a Verified badge next to changes whose signature it could check."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Pro Git: Signing Your Work",

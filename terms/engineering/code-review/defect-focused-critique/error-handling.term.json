@@ -13,14 +13,7 @@
     "exceptions catch recover show message",
     "a plan b for when the computer trips over something"
   ],
-  "examples": [
-    {
-      "work": "Clean Code",
-      "kind": "book",
-      "year": 2008,
-      "how": "Devotes a chapter to it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Error handling and Go - The Go Blog",

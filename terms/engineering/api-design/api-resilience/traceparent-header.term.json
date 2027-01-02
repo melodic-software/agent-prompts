@@ -13,20 +13,7 @@
     "http header version ids flags dashes",
     "like the delivery note taped to the box, saying which order and who sent it last"
   ],
-  "examples": [
-    {
-      "work": "Trace Context",
-      "kind": "standard",
-      "year": 2020,
-      "how": "Defines the header and its four parts."
-    },
-    {
-      "work": "OpenTelemetry",
-      "kind": "software",
-      "year": null,
-      "how": "Uses this header by default to pass traces between services."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Trace Context | W3C",

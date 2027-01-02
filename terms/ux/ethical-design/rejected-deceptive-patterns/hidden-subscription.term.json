@@ -1,0 +1,31 @@
+{
+  "term": "Hidden subscription",
+  "aka": ["forced continuity"],
+  "meaning": "You thought you paid once or tried something for free, but money leaves your account every month because nobody clearly said it would repeat.",
+  "definition": "Deceptive pattern enrolling users in recurring billing without clear disclosure or consent, often through free trials.",
+  "phrases": [
+    "free trial started charging my card without any warning",
+    "tell people clearly before a trial turns into regular payments",
+    "bought one thing online and now they bill me every month",
+    "9.99 on my bank statement from a company i bought from only once",
+    "the free credit report site with catchy ads that quietly billed you every month",
+    "i typed in my card for a one dollar test, a month later 40 were gone",
+    "one time purchase, secret monthly charge",
+    "i wanted one jar of honey and now the beekeeper sends a bill every month"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ftc.gov",
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deceptive Patterns: Hidden subscription",
+      "url": "https://www.deceptive.design/types/hidden-subscription",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,26 +13,7 @@
     "override libc function at load time",
     "teacher calls a name and another kid with that name answers first, same with my functions"
   ],
-  "examples": [
-    {
-      "work": "glibc",
-      "kind": "software",
-      "year": null,
-      "how": "Its dynamic loader supports preloading of replacement libraries."
-    },
-    {
-      "work": "jemalloc",
-      "kind": "software",
-      "year": null,
-      "how": "Can be preloaded to replace the system's memory allocator."
-    },
-    {
-      "work": "Valgrind",
-      "kind": "software",
-      "year": null,
-      "how": "Its memory checker replaces the program's allocation functions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Options That Control Optimization (GCC)",

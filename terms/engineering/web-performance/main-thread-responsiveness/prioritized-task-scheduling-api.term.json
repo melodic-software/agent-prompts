@@ -13,14 +13,7 @@
     "browser job queue with importance levels",
     "like the emergency room nurse who decides who goes first, but for code"
   ],
-  "examples": [
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Offers this interface to the code of web pages."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Use scheduler.yield() to break up long tasks - Chrome for Developers",

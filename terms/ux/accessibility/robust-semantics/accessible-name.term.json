@@ -13,14 +13,7 @@
     "spoken label for icon button",
     "what is the button called if you can't see it"
   ],
-  "examples": [
-    {
-      "work": "VoiceOver",
-      "kind": "software",
-      "year": null,
-      "how": "Speaks the name of each button, link and field."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Accessible Name and Description Computation 1.2",

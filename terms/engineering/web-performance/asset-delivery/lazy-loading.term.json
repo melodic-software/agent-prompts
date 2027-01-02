@@ -13,20 +13,7 @@
     "load photos only when scrolled near",
     "waiter brings the next course only when i've nearly finished, for pictures"
   ],
-  "examples": [
-    {
-      "work": "WordPress",
-      "kind": "software",
-      "year": null,
-      "how": "Adds the browser's delayed image loading to content images by default."
-    },
-    {
-      "work": "YouTube",
-      "kind": "website",
-      "year": null,
-      "how": "Thumbnails further down the page fill in as you scroll."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Lazy loading",

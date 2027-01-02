@@ -13,26 +13,7 @@
     "field speed data from live visitors",
     "ask every driver how long the trip took instead of testing the road once myself"
   ],
-  "examples": [
-    {
-      "work": "Chrome User Experience Report",
-      "kind": "website",
-      "year": null,
-      "how": "Publishes combined speed data from visits by Chrome users."
-    },
-    {
-      "work": "Datadog",
-      "kind": "software",
-      "year": null,
-      "how": "Offers monitoring of real visits beside server monitoring."
-    },
-    {
-      "work": "SpeedCurve",
-      "kind": "software",
-      "year": null,
-      "how": "Collects speed data from a site's visitors and shows it in charts."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Real user monitoring",

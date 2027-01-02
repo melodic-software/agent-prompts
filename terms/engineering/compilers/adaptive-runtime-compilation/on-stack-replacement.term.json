@@ -13,20 +13,7 @@
     "replace running function mid loop",
     "changing the tires while the car is still driving, only it's a program"
   ],
-  "examples": [
-    {
-      "work": "Java HotSpot VM",
-      "kind": "software",
-      "year": null,
-      "how": "Moves long-running loops into compiled code during their run."
-    },
-    {
-      "work": "V8",
-      "kind": "software",
-      "year": null,
-      "how": "Enters optimized code in the middle of long JavaScript loops."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HotSpot Glossary of Terms",

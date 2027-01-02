@@ -13,14 +13,7 @@
     "folding questions and answers list",
     "like a paper fan of headings, i pull one open and the other snaps shut"
   ],
-  "examples": [
-    {
-      "work": "GOV.UK",
-      "kind": "website",
-      "year": null,
-      "how": "Some long guidance pages fold their sections under headings that open."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Accordion Pattern, ARIA Authoring Practices Guide",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Accordion (GUI), Wikipedia",
+      "title": "Accordion (GUI)",
       "url": "https://en.wikipedia.org/wiki/Accordion_(GUI)",
       "kind": "reference",
       "checked": "2027-01-01"

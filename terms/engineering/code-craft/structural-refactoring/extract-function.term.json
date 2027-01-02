@@ -13,20 +13,7 @@
     "selected lines into new method",
     "take the sauce out of the recipe and give it its own card"
   ],
-  "examples": [
-    {
-      "work": "Refactoring",
-      "kind": "book",
-      "year": 1999,
-      "how": "Describes it as a step-by-step entry of its catalog."
-    },
-    {
-      "work": "IntelliJ IDEA",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as an automated refactoring for selected lines."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Extract Function - Refactoring catalog",

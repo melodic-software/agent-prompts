@@ -13,14 +13,7 @@
     "start over with empty chat",
     "like a second doctor who hasn't read the first one's opinion, but an ai"
   ],
-  "examples": [
-    {
-      "work": "Claude Code",
-      "kind": "software",
-      "year": null,
-      "how": "Subagents start with their own context window instead of the main conversation."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Best practices for Claude Code",
@@ -29,10 +22,10 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Effective harnesses for long-running agents (Anthropic)",
-      "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
-      "kind": "official",
-      "checked": "2027-01-01"
+      "title": "understanding context development lifecycle",
+      "url": "https://www.thoughtworks.com/en-br/insights/blog/generative-ai/understanding-context-development-lifecycle",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

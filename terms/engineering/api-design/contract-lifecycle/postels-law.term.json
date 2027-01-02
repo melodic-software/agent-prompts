@@ -13,26 +13,7 @@
     "conservative output liberal input rule",
     "speak clean grammar yourself but understand people who mumble, as a rule for programmers"
   ],
-  "examples": [
-    {
-      "work": "RFC 9413",
-      "kind": "standard",
-      "year": 2023,
-      "how": "Discusses the harm that tolerance of errors can do to protocols."
-    },
-    {
-      "work": "RFC 1122",
-      "kind": "standard",
-      "year": 1989,
-      "how": "Repeats the principle as advice for internet hosts."
-    },
-    {
-      "work": "RFC 761",
-      "kind": "standard",
-      "year": 1980,
-      "how": "States the principle in Postel's early TCP specification."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 1122: Requirements for Internet Hosts",

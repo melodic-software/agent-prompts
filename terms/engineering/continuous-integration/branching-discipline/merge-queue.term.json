@@ -13,32 +13,7 @@
     "approved changes line up tested before joining",
     "pull a number at the butcher's counter, but for getting code in"
   ],
-  "examples": [
-    {
-      "work": "Keeping Master Green at Scale",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Presents Uber's SubmitQueue, which orders and tests waiting changes"
-    },
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Repositories can require that pull requests go through one"
-    },
-    {
-      "work": "GitLab",
-      "kind": "software",
-      "year": null,
-      "how": "Offers the same idea under the name merge trains"
-    },
-    {
-      "work": "Zuul",
-      "kind": "software",
-      "year": null,
-      "how": "Tests waiting changes together in their future order"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Managing a merge queue, GitHub Docs",

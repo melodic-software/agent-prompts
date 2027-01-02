@@ -1,0 +1,38 @@
+{
+  "term": "Unit conversion",
+  "aka": ["measurement conversion"],
+  "meaning": "Turning a value such as 5 miles into 8 kilometers, so that the number itself changes but the real amount stays the same.",
+  "definition": "Recalculation of a quantity in another unit, such as miles to kilometers, usually by a factor.",
+  "phrases": [
+    "recipe uses cups and ounces but my scale only shows grams",
+    "show distances in kilometers to Europeans and in miles to Americans",
+    "typed miles to kilometers into a search engine",
+    "the doctor wants my weight in kilos but i only know pounds",
+    "nasa lost a mars probe because pound figures were never recalculated",
+    "i multiply by 1.6 and get the other distance",
+    "inches to cm calculator",
+    "plan from america says 3/4 inch, what is that on my carpenter's ruler"
+  ],
+  "examples": [
+    {
+      "work": "Google Search",
+      "kind": "website",
+      "year": null,
+      "how": "Answers questions such as miles to kilometers with a calculator."
+    }
+  ],
+  "sources": [
+    {
+      "title": "gamemath.com",
+      "url": "https://gamemath.com/book/kinematics_calculus.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unit conversion",
+      "url": "https://en.wikipedia.org/wiki/Unit_conversion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

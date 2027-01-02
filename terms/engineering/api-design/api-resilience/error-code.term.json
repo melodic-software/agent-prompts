@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "PostgreSQL",
-      "kind": "software",
-      "year": null,
-      "how": "Every server error carries a five-character SQLSTATE code."
-    },
-    {
-      "work": "Stripe API",
-      "kind": "software",
-      "year": null,
-      "how": "Failed requests return a short code, such as one for a declined card."
-    },
-    {
       "work": "Windows",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Error code (Wikipedia)",
+      "title": "Error code",
       "url": "https://en.wikipedia.org/wiki/Error_code",
       "kind": "reference",
       "checked": "2027-01-01"

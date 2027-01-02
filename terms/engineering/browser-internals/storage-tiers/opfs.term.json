@@ -13,20 +13,7 @@
     "hidden folder for web app files",
     "secret compartment in my computer where only that one website can put its papers"
   ],
-  "examples": [
-    {
-      "work": "Adobe Photoshop on the web",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it as fast working storage for large image files."
-    },
-    {
-      "work": "SQLite Wasm",
-      "kind": "software",
-      "year": null,
-      "how": "Can keep its database files in this private storage."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The origin private file system",

@@ -13,26 +13,7 @@
     "continue list after last item",
     "leave a ribbon where i stopped, page numbers shift when someone slips in new pages"
   ],
-  "examples": [
-    {
-      "work": "GitHub GraphQL API",
-      "kind": "software",
-      "year": null,
-      "how": "Lists are continued with a cursor taken from the previous answer."
-    },
-    {
-      "work": "Slack Web API",
-      "kind": "software",
-      "year": null,
-      "how": "Returns a next cursor with each portion of a long list."
-    },
-    {
-      "work": "Stripe API",
-      "kind": "software",
-      "year": null,
-      "how": "Continues a list after the identifier of a given object."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Pagination - GraphQL",

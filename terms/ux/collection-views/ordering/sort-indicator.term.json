@@ -13,20 +13,7 @@
     "small arrow beside column heading",
     "the up and down arrow over the elevator door, but on top of a list"
   ],
-  "examples": [
-    {
-      "work": "macOS Finder",
-      "kind": "software",
-      "year": null,
-      "how": "The header of the sorted column shows an arrow."
-    },
-    {
-      "work": "Windows File Explorer",
-      "kind": "software",
-      "year": null,
-      "how": "In the details view, a small mark in the header shows the sorted column."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "QHeaderView Class, Qt Documentation",

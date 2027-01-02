@@ -13,20 +13,7 @@
     "reload when user returns to tab",
     "as if the clerk checks the shelf again each time i walk back into the shop"
   ],
-  "examples": [
-    {
-      "work": "SWR",
-      "kind": "software",
-      "year": null,
-      "how": "Revalidates when the page is focused or the tab is switched to."
-    },
-    {
-      "work": "TanStack Query",
-      "kind": "software",
-      "year": null,
-      "how": "Refetches stale queries when the window regains focus."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Automatic Revalidation, SWR",

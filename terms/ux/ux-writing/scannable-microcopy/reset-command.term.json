@@ -1,0 +1,43 @@
+{
+  "term": "Reset command",
+  "aka": ["reset", "reset action"],
+  "meaning": "A button that undoes all your changes to a form or settings at once and brings back the values from before or from the factory.",
+  "definition": "Command that reverts fields or settings to default or last saved values.",
+  "phrases": [
+    "bring all settings back to how they were at first",
+    "button that throws away my changes and restores old values",
+    "I messed up the photo sliders and want the original values",
+    "i changed so many options that nothing works, make it like new out of the box",
+    "minecraft's controls page has a button beside each key to get the old one back",
+    "i turned all the knobs, pressed one thing and everything jumped back",
+    "back to standard values button",
+    "piano tuner: one press and every string is right again, i want that for my settings"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Common actions - Carbon Design System",
+      "url": "https://carbondesignsystem.com/patterns/common-actions/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/editor/project_settings.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "renpy.org",
+      "url": "https://www.renpy.org/doc/html/changelog.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/view-and-navigate-360-degree-video-ver3ff663721/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

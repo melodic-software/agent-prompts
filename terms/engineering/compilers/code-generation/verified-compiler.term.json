@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "CakeML: A Verified Implementation of ML",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Presents a proved compiler for a functional language."
-    },
-    {
       "work": "CompCert",
       "kind": "software",
       "year": null,

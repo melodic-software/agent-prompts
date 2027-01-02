@@ -13,20 +13,7 @@
     "redo only what the change touches",
     "i am a baker: new icing, so only redo the icing and not the entire cake, for programs"
   ],
-  "examples": [
-    {
-      "work": "Adaptive Functional Programming",
-      "kind": "paper",
-      "year": 2002,
-      "how": "Introduces change propagation over a recorded graph of dependencies."
-    },
-    {
-      "work": "Incremental",
-      "kind": "software",
-      "year": null,
-      "how": "Jane Street's OCaml library updates large calculations when their inputs change."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Build Systems à la Carte",

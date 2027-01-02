@@ -13,20 +13,7 @@
     "second folder, other branch, same repository",
     "one filing cabinet, three desks, a different draft of the same contract on each, for code"
   ],
-  "examples": [
-    {
-      "work": "Claude Code",
-      "kind": "software",
-      "year": null,
-      "how": "Can run parallel sessions in separate worktrees."
-    },
-    {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "The git worktree command adds, lists and removes linked folders."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "git-worktree documentation",

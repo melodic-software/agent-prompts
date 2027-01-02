@@ -21,12 +21,6 @@
       "how": "Uses it by default for service definitions and messages."
     },
     {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Its components can exchange objects in this encoding instead of JSON."
-    },
-    {
       "work": "TensorFlow",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Protocol Buffers (Wikipedia)",
+      "title": "Protocol Buffers",
       "url": "https://en.wikipedia.org/wiki/Protocol_Buffers",
       "kind": "reference",
       "checked": "2027-01-01"

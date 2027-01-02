@@ -13,14 +13,7 @@
     "only fields getters setters no logic",
     "a worker who only holds the tools while others do the job"
   ],
-  "examples": [
-    {
-      "work": "Refactoring, 2nd edition",
-      "kind": "book",
-      "year": 2018,
-      "how": "Lists it in the chapter on bad smells in code"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Data Class",

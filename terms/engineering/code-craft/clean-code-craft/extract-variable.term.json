@@ -13,20 +13,7 @@
     "pull subexpression into local variable",
     "do the sum in brackets first and write it down on its own line"
   ],
-  "examples": [
-    {
-      "work": "Refactoring",
-      "kind": "book",
-      "year": 1999,
-      "how": "Includes it under the name Introduce Explaining Variable."
-    },
-    {
-      "work": "IntelliJ IDEA",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as an automated refactoring for a selected expression."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Extract Variable - Refactoring catalog",

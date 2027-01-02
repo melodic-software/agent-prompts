@@ -13,20 +13,7 @@
     "was done, doer left out",
     "officer wrote 'the window was broken', that tells me nothing about the culprit"
   ],
-  "examples": [
-    {
-      "work": "Google developer documentation style guide",
-      "kind": "website",
-      "year": null,
-      "how": "Prefers active voice and lists cases where passive fits"
-    },
-    {
-      "work": "Hemingway Editor",
-      "kind": "software",
-      "year": null,
-      "how": "Highlights passive sentences in a text"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Active voice - Google developer documentation style guide",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Passive voice - Wikipedia",
+      "title": "Passive voice",
       "url": "https://en.wikipedia.org/wiki/Passive_voice",
       "kind": "reference",
       "checked": "2027-01-01"

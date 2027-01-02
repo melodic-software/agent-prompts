@@ -1,0 +1,44 @@
+{
+  "term": "Change impact analysis",
+  "aka": ["Impact analysis"],
+  "meaning": "Before altering one part of a program, you work out everything else that depends on it and could break or need adjusting as a result.",
+  "definition": "Analysis identifying the consequences of a proposed change and what else must be modified to accomplish it.",
+  "phrases": [
+    "I changed one function and three other screens stopped working",
+    "how do I find out what else breaks if I rename this column",
+    "need a list of everything affected before we alter the payment module",
+    "before i touch this old function i want to know who else relies on it",
+    "jenga with software, before i pull one block i want to know what falls",
+    "i search everywhere for the name and write down each spot that would be hit",
+    "what depends on this code",
+    "pharmacist checks what a new pill does to all the others, do programmers do that"
+  ],
+  "examples": [
+    {
+      "work": "ISO 26262",
+      "kind": "standard",
+      "year": 2011,
+      "how": "Requires an impact analysis when safety-related parts of a road vehicle are changed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Change impact analysis",
+      "url": "https://en.wikipedia.org/wiki/Change_impact_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "jamasoftware.com",
+      "url": "https://www.jamasoftware.com/requirements-management-guide/aerospace-and-defense/arp4754b/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "octopus.com",
+      "url": "https://octopus.com/devops/developer-experience/developer-platforms/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

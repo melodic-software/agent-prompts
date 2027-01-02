@@ -1,0 +1,50 @@
+{
+  "term": "Availability heuristic",
+  "aka": ["Availability bias"],
+  "meaning": "People think something happens often because examples come to mind easily, such as fearing plane crashes after seeing one on the news.",
+  "definition": "Heuristic judging frequency or likelihood by how easily instances come to mind.",
+  "phrases": [
+    "why do people fear sharks more than the drive to the beach",
+    "how do I stop one memorable complaint from deciding our priorities",
+    "after watching crime news I think my town is dangerous",
+    "since the big outage the whole team calls it our main problem, the numbers say otherwise",
+    "ever since jaws i think every beach is full of sharks",
+    "i know two people who won something, so winning must be pretty common, right",
+    "easily remembered, so it seems frequent",
+    "mom says the playground is dangerous because she saw one story on facebook"
+  ],
+  "examples": [
+    {
+      "work": "Thinking, Fast and Slow",
+      "kind": "book",
+      "year": 2011,
+      "how": "Explains how easily recalled examples distort our sense of frequency."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Availability heuristic",
+      "url": "https://en.wikipedia.org/wiki/Availability_heuristic",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "thedecisionlab.com",
+      "url": "https://thedecisionlab.com/biases/availability-heuristic",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "howtomarketagame.com",
+      "url": "https://howtomarketagame.com/2026/10/28/ai-cloners-are-here-are-indie-devs-cooked/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "brooker.co.za",
+      "url": "https://brooker.co.za/blog/2021/02/22/postmortem.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

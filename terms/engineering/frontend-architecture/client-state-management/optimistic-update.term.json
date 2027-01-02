@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Linear",
-      "kind": "software",
-      "year": null,
-      "how": "Issue changes appear locally first and then sync to the server."
-    },
-    {
       "work": "React",
       "kind": "software",
       "year": null,
       "how": "The useOptimistic hook exists for this purpose."
-    },
-    {
-      "work": "TanStack Query",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation has a guide for this pattern."
     }
   ],
   "sources": [

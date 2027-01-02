@@ -13,20 +13,7 @@
     "command verbs for instruction steps",
     "sit, stay, fetch, i talk like that to dogs, should manuals too"
   ],
-  "examples": [
-    {
-      "work": "ASD-STE100 Simplified Technical English",
-      "kind": "standard",
-      "year": 2005,
-      "how": "Requires instructions to be written as direct commands."
-    },
-    {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "The project asks contributors to phrase commit messages like orders."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "SubmittingPatches, Git documentation",

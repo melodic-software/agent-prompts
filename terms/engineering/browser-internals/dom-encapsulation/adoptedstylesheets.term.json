@@ -13,14 +13,7 @@
     "shared css list for sealed components",
     "decorator asks, can every room of a web page use the same roll of wallpaper"
   ],
-  "examples": [
-    {
-      "work": "Lit",
-      "kind": "software",
-      "year": null,
-      "how": "The library attaches component styles through this property where browsers support it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Constructable Stylesheets - web.dev",

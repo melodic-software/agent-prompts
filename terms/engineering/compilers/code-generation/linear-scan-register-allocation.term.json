@@ -13,20 +13,7 @@
     "registers by sorted lifetimes, single sweep",
     "hotel desk gives out rooms by arrival date, and late guests without one sleep elsewhere, but variables"
   ],
-  "examples": [
-    {
-      "work": "Linear Scan Register Allocation",
-      "kind": "paper",
-      "year": 1999,
-      "how": "Poletto and Sarkar present the method and compare it with graph coloring."
-    },
-    {
-      "work": "Java HotSpot VM",
-      "kind": "software",
-      "year": null,
-      "how": "Its fast client compiler assigns registers this way."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Register allocation",

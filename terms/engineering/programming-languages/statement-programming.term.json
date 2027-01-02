@@ -1,0 +1,31 @@
+{
+  "term": "Statement (programming)",
+  "aka": ["statement"],
+  "meaning": "One complete instruction in a program, like a single sentence telling the computer to do something.",
+  "definition": "Syntactic unit of an imperative program that expresses an action to carry out.",
+  "phrases": [
+    "what do you call one full instruction in code",
+    "a single line of code that does something",
+    "why do some code lines end with a semicolon",
+    "i want to know where one command ends and the next begins",
+    "each single block you drag into a scratch stack",
+    "the linter points at one line and calls it an instruction that does nothing",
+    "one complete command unit of code",
+    "like a sentence with a full stop but for computers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Statement Equivalents — Ren'Py Documentation",
+      "url": "https://www.renpy.org/doc/html/statement_equivalents.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

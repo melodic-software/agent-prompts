@@ -13,26 +13,7 @@
     "single letter triggers command without ctrl",
     "my cat walked over the keyboard and closed three support tickets"
   ],
-  "examples": [
-    {
-      "work": "WCAG 2.1",
-      "kind": "standard",
-      "year": 2018,
-      "how": "Adds a success criterion to turn off, remap or limit it."
-    },
-    {
-      "work": "Gmail",
-      "kind": "website",
-      "year": null,
-      "how": "Lone letters can archive, reply or compose when the setting is on."
-    },
-    {
-      "work": "YouTube",
-      "kind": "website",
-      "year": null,
-      "how": "Lone letters control the player, such as M for mute."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Understanding Success Criterion 2.1.4: Character Key Shortcuts",

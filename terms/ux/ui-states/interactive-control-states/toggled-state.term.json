@@ -13,20 +13,7 @@
     "button currently on stays lit",
     "like the blue high-beam lamp on the dashboard, it glows as long as it's on"
   ],
-  "examples": [
-    {
-      "work": "Microsoft Word",
-      "kind": "software",
-      "year": null,
-      "how": "The Bold button stays highlighted while bold type is on."
-    },
-    {
-      "work": "Spotify",
-      "kind": "software",
-      "year": null,
-      "how": "The shuffle button keeps another color while shuffle is on."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Button Pattern, W3C ARIA Authoring Practices Guide",

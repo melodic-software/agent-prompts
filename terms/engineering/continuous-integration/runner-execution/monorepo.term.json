@@ -13,20 +13,7 @@
     "one git repository, many projects",
     "the whole firm's code in one huge cupboard instead of a drawer per team"
   ],
-  "examples": [
-    {
-      "work": "Why Google Stores Billions of Lines of Code in a Single Repository",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Describes the reasons and the tools behind Google's shared repository."
-    },
-    {
-      "work": "Babel",
-      "kind": "software",
-      "year": null,
-      "how": "Its many packages are developed in one repository."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Lexicon",

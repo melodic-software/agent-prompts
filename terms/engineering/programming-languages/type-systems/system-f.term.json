@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Towards a Theory of Type Structure",
-      "kind": "paper",
-      "year": 1974,
-      "how": "John Reynolds introduces the polymorphic calculus."
-    },
-    {
       "work": "Glasgow Haskell Compiler",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "System F - Wikipedia",
+      "title": "System F",
       "url": "https://en.wikipedia.org/wiki/System_F",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,49 @@
+{
+  "term": "Functional programming",
+  "aka": ["FP"],
+  "meaning": "A style of writing code as small input-to-output steps chained together, without changing stored values along the way.",
+  "definition": "Declarative programming paradigm that builds programs by composing functions, favoring pure functions and immutable data.",
+  "phrases": [
+    "write code that never changes existing data",
+    "coding style with map, filter and reduce",
+    "bugs because some other code changed my variable",
+    "i want code that is easier to test because nothing gets changed behind my back",
+    "the way excel formulas work or how haskell programmers write",
+    "arrows and map chained one after another, no loops",
+    "pure functions immutable data coding style",
+    "like a factory line where each station hands on a new part"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer science",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software Engineering at Google",
+      "url": "https://abseil.io/resources/swe-book/html/ch18.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Reading 16: Map, Filter, Reduce",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/16-map-filter-reduce/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cmu-program-analysis.github.io",
+      "url": "https://cmu-program-analysis.github.io/2024/resources/program-analysis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

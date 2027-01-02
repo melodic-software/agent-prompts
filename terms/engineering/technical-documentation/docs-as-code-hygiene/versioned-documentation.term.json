@@ -1,0 +1,49 @@
+{
+  "term": "Versioned documentation",
+  "aka": ["Versioned docs"],
+  "meaning": "The help site has a menu to choose your release, so people who still use an older one read instructions that match what they have installed.",
+  "definition": "Documentation maintained as a separate set for each supported product release.",
+  "phrases": [
+    "help describes a feature that my older release does not have",
+    "let readers pick their release number on the help site",
+    "Python's help pages let me switch between 3.11 and 3.12",
+    "half our customers stay on last year's release and our site only explains the newest",
+    "django site has a small box in the corner to choose 4.2 or 5.0",
+    "i change a number at the top and the page text changes too",
+    "help site dropdown for older releases",
+    "i need the booklet for my 2015 car, not for this year's model, but for a program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Versioning - Docusaurus",
+      "url": "https://docusaurus.io/docs/versioning",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "versioning documentation",
+      "url": "https://docs.github.com/en/enterprise-server@3.20/contributing/writing-for-github-docs/versioning-documentation",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Versioned Docs",
+      "url": "https://posit-dev.github.io/great-docs/user-guide/multi-version-docs.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "docs.sentry.io",
+      "url": "https://docs.sentry.io/contributing/platforms/versioning/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "prodigy 0.4.4",
+      "url": "https://docs.rs/crate/prodigy/0.4.4/source/docs/automated-documentation/documentation-versioning.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

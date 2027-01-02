@@ -13,20 +13,7 @@
     "many calls bundled in one",
     "put all your letters in one big parcel instead of calling the mailman a hundred times, for servers"
   ],
-  "examples": [
-    {
-      "work": "Gmail API",
-      "kind": "software",
-      "year": null,
-      "how": "Lets programs combine several calls into one HTTP request."
-    },
-    {
-      "work": "Microsoft Graph",
-      "kind": "software",
-      "year": null,
-      "how": "Accepts several requests combined in one JSON message."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Combine multiple HTTP requests using JSON batching - Microsoft Graph",

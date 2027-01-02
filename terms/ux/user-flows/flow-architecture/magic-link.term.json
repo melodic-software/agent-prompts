@@ -13,14 +13,7 @@
     "email login one click no password",
     "grandma: the letter with the button that lets me in without my secret word"
   ],
-  "examples": [
-    {
-      "work": "Slack",
-      "kind": "software",
-      "year": null,
-      "how": "Can email people a way to sign in without a password."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Passwordless authentication with email magic links",

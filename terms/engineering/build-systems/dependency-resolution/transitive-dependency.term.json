@@ -19,18 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Adds the dependencies of your dependencies automatically."
-    },
-    {
-      "work": "Log4j",
-      "kind": "software",
-      "year": null,
-      "how": "Many projects contained it only through other packages."
-    },
-    {
-      "work": "npm",
-      "kind": "software",
-      "year": null,
-      "how": "Installs the dependencies of every package along with it."
     }
   ],
   "sources": [

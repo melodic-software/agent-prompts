@@ -1,0 +1,44 @@
+{
+  "term": "Termbase",
+  "aka": ["terminology database", "term base"],
+  "meaning": "A shared, searchable collection of a company's special words with meaning and the approved translation of each, so every translator uses the same word.",
+  "definition": "Database of concepts with approved terms per language, often with definitions, usage notes and forbidden terms.",
+  "phrases": [
+    "same button is called three different things in the German version",
+    "list of approved translations for our product's special words",
+    "the spell has a different name in the sequel's French version",
+    "five freelancers translate our software and each uses another word for dashboard",
+    "microsoft lets you look up how it officially says taskbar in other languages",
+    "i type a company word and a box tells me what it must be called in italian",
+    "approved company vocabulary for translators",
+    "like the pharmacy list of permitted names, one per thing, but for people who translate"
+  ],
+  "examples": [
+    {
+      "work": "IATE",
+      "kind": "website",
+      "year": null,
+      "how": "The European Union's public database of terms in its official languages."
+    },
+    {
+      "work": "TERMIUM Plus",
+      "kind": "website",
+      "year": null,
+      "how": "The Canadian government's public bank of terms in several languages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "isko.org",
+      "url": "https://www.isko.org/cyclo/provenance.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Termbase",
+      "url": "https://en.wikipedia.org/wiki/Termbase",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

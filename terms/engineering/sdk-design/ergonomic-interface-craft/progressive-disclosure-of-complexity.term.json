@@ -1,0 +1,31 @@
+{
+  "term": "Progressive disclosure of complexity",
+  "aka": ["Progressive disclosure"],
+  "meaning": "Ready-made code where the simple case takes one short line, and I meet advanced settings only once I need them.",
+  "definition": "API design principle in which simple uses require few concepts and advanced ones surface only when needed.",
+  "phrases": [
+    "library makes me learn twenty settings before the first simple result",
+    "keep the simple case simple but still allow expert control",
+    "SwiftUI button takes one line and I can add detail later",
+    "our api scares beginners, but the pros want every knob",
+    "keras lets me train with one fit call and write my own loop later",
+    "one line was enough on the first day, now i slowly find the extra settings",
+    "simple start, advanced options later",
+    "camera with an automatic button and hidden manual wheels, but as a programming library"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "ixdf.org",
+      "url": "https://ixdf.org/literature/topics/cognition",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simplelocalize.io",
+      "url": "https://simplelocalize.io/blog/posts/culture-aware-ux-patterns/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,26 +13,7 @@
     "react share value without props",
     "like wifi in the house, any room gets it without a cable, for react"
   ],
-  "examples": [
-    {
-      "work": "React",
-      "kind": "software",
-      "year": null,
-      "how": "createContext and useContext pass values deep into the component tree."
-    },
-    {
-      "work": "Svelte",
-      "kind": "software",
-      "year": null,
-      "how": "setContext and getContext share values with nested components."
-    },
-    {
-      "work": "Vue.js",
-      "kind": "software",
-      "year": null,
-      "how": "Offers the same idea under the names provide and inject."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "React: Context",
@@ -41,10 +22,16 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Passing Data Deeply with Context, React",
-      "url": "https://react.dev/learn/passing-data-deeply-with-context",
+      "title": "starting a new app with redux consider context api first",
+      "url": "https://auth0.com/blog/starting-a-new-app-with-redux-consider-context-api-first.md",
       "kind": "official",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "the context",
+      "url": "https://docs.commercetools.com/frontend-development/the-context.md",
+      "kind": "official",
+      "checked": "2027-01-02"
     }
   ]
 }

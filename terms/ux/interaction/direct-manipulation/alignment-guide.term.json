@@ -1,0 +1,31 @@
+{
+  "term": "Alignment guide",
+  "aka": ["Smart guide"],
+  "meaning": "While dragging a shape on a slide, a thin colored line appears for a moment when its edge or center lines up with another shape, then vanishes.",
+  "definition": "Transient line shown while dragging or resizing that marks alignment or equal spacing with other objects.",
+  "phrases": [
+    "pink lines pop up when I move a box next to another box",
+    "show people when the thing they drag is level with its neighbors",
+    "PowerPoint shows dashed lines when two pictures are even",
+    "my boxes on the slide are always one pixel off from each other",
+    "figma shows red lines when two layers sit level",
+    "a thin line flashes across the page while i move the logo, then it's gone",
+    "temporary line when moved edges match",
+    "carpenter's chalk line that pops up by itself when the picture hangs level"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Grid and guides, Adobe Photoshop Help",
+      "url": "https://helpx.adobe.com/photoshop/using/grid-guides.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "microsoft.design",
+      "url": "https://microsoft.design/articles/haptics-design-and-implementation/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

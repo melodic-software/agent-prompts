@@ -13,20 +13,7 @@
     "html tag around related radio buttons",
     "which tag is the fence around a bunch of boxes with a name sign on it"
   ],
-  "examples": [
-    {
-      "work": "HTML5 (W3C Recommendation)",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Defines the element and its caption."
-    },
-    {
-      "work": "GOV.UK Design System",
-      "kind": "website",
-      "year": null,
-      "how": "Uses it to group related form inputs, such as address lines."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Fieldset",

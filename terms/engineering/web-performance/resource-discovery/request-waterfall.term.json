@@ -13,20 +13,7 @@
     "chained fetches one by one",
     "i go out for milk, come home, go out for eggs, come home, go for bread"
   ],
-  "examples": [
-    {
-      "work": "Chrome DevTools",
-      "kind": "software",
-      "year": null,
-      "how": "Shows a page's requests as staggered bars along a time axis."
-    },
-    {
-      "work": "WebPageTest",
-      "kind": "software",
-      "year": null,
-      "how": "Draws the downloads of a tested page as a chart of bars."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Performance & Request Waterfalls",

@@ -21,12 +21,6 @@
       "how": "Builds one when a library is declared as STATIC."
     },
     {
-      "work": "GNU Binutils",
-      "kind": "software",
-      "year": null,
-      "how": "Its ar tool creates these archives."
-    },
-    {
       "work": "musl",
       "kind": "software",
       "year": null,

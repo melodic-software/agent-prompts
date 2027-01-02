@@ -13,20 +13,7 @@
     "scheme pair: mark boundary, grab rest",
     "two buttons: one puts down a marker, the other copies everything from here to the marker"
   ],
-  "examples": [
-    {
-      "work": "Abstracting Control",
-      "kind": "paper",
-      "year": 1990,
-      "how": "Danvy and Filinski present the two operators."
-    },
-    {
-      "work": "Racket",
-      "kind": "software",
-      "year": null,
-      "how": "Its control library offers both operators."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Koka language documentation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Delimited continuation - Wikipedia",
+      "title": "Delimited continuation",
       "url": "https://en.wikipedia.org/wiki/Delimited_continuation",
       "kind": "reference",
       "checked": "2027-01-01"

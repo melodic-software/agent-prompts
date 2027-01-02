@@ -13,26 +13,7 @@
     "program message option soon removed",
     "my computer grumbles that i talk to it in the old way, but it still obeys"
   ],
-  "examples": [
-    {
-      "work": "npm",
-      "kind": "software",
-      "year": null,
-      "how": "Warns when an installed package has been marked as outdated by its author."
-    },
-    {
-      "work": "Python",
-      "kind": "software",
-      "year": null,
-      "how": "Has a warning category of its own for outdated features."
-    },
-    {
-      "work": "React",
-      "kind": "software",
-      "year": null,
-      "how": "Warns in the browser console about outdated functions during development."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Warning: Helpful Warnings Ahead - Kubernetes Blog",

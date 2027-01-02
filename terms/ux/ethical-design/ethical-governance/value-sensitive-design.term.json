@@ -1,0 +1,38 @@
+{
+  "term": "Value sensitive design",
+  "aka": ["VSD"],
+  "meaning": "You want to build technology that respects what matters to people, such as dignity or fairness, by studying everyone affected from the start.",
+  "definition": "Design methodology that systematically accounts for human values, such as privacy and autonomy, throughout development.",
+  "phrases": [
+    "how do we build human principles into technology from the beginning",
+    "method to consider everyone affected by a product, not only its users",
+    "hospital robot project should respect patients' dignity and independence",
+    "our engineers want fairness and dignity in the requirements, not added at the end",
+    "dutch smart electricity meters were stopped over privacy, how to ask about that first",
+    "we list everyone the machine touches and ask what matters most to them",
+    "ethics built in, everyone affected asked",
+    "as an architect i ask the neighbors too, do software people do that"
+  ],
+  "examples": [
+    {
+      "work": "Value Sensitive Design: Shaping Technology with Moral Imagination",
+      "kind": "book",
+      "year": 2019,
+      "how": "Batya Friedman and David Hendry present the approach and its methods."
+    }
+  ],
+  "sources": [
+    {
+      "title": "tue.nl",
+      "url": "https://www.tue.nl/en/news-and-events/news-overview/06-10-2021-how-ethics-by-design-could-remedy-the-concerns-arising-from-behavior-change-technologies",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Value sensitive design",
+      "url": "https://en.wikipedia.org/wiki/Value_sensitive_design",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

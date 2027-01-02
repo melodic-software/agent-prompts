@@ -13,20 +13,7 @@
     "prefix for tiny optional code remark",
     "is it about lice eggs, my reviewer wrote that before a remark on a space"
   ],
-  "examples": [
-    {
-      "work": "Conventional Comments",
-      "kind": "website",
-      "year": null,
-      "how": "Lists \"nitpick\" among its labels for review comments."
-    },
-    {
-      "work": "Google Engineering Practices Documentation",
-      "kind": "website",
-      "year": null,
-      "how": "Advises reviewers to put this label before minor points."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "How to write code review comments, Google Engineering Practices",

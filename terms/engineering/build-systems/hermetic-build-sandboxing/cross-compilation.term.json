@@ -19,18 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Builds native code for phones on a desktop computer."
-    },
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "Two environment variables choose the target system and processor."
-    },
-    {
-      "work": "Zig",
-      "kind": "software",
-      "year": null,
-      "how": "Ships what it needs to build C programs for many platforms."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Cross compiler",
+      "title": "Cross-compilation",
       "url": "https://en.wikipedia.org/wiki/Cross-compilation",
       "kind": "reference",
       "checked": "2027-01-01"

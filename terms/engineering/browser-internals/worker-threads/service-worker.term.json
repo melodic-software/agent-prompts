@@ -13,14 +13,7 @@
     "site script intercepts requests, offline copy",
     "grandma asks why a news site sends her messages though she closed it"
   ],
-  "examples": [
-    {
-      "work": "Squoosh",
-      "kind": "website",
-      "year": null,
-      "how": "Google's image compressor keeps working offline after the first visit."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Service Workers",

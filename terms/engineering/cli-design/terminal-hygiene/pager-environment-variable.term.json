@@ -13,20 +13,7 @@
     "default scroll viewer for all commands",
     "one master switch for how every program turns its pages"
   ],
-  "examples": [
-    {
-      "work": "Git",
-      "kind": "software",
-      "year": null,
-      "how": "Uses the setting when no Git-specific viewer is configured."
-    },
-    {
-      "work": "man",
-      "kind": "software",
-      "year": null,
-      "how": "Uses the setting to choose how manual pages are shown."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "git-var documentation",

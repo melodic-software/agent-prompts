@@ -1,0 +1,31 @@
+{
+  "term": "Sensitivity analysis",
+  "aka": [],
+  "meaning": "Checking how much a result would change if the numbers you guessed were a bit different, to learn which guesses really matter.",
+  "definition": "Study of how strongly a model's output responds to plausible changes in each input.",
+  "phrases": [
+    "does our winner change if I shift the scores a little",
+    "find out which guess in my spreadsheet matters most",
+    "our budget forecast flips when one number changes slightly",
+    "our profit plan uses 5 percent interest, what if it is 6 or 4",
+    "excel's what-if data table that shows the outcome for many inputs",
+    "i wiggle one cell at a time and watch how far the total jumps",
+    "which input affects result most",
+    "a pinch more salt ruins the soup, more carrots hardly matter, how to test that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Sensitivity analysis",
+      "url": "https://en.wikipedia.org/wiki/Sensitivity_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "redblobgames.com",
+      "url": "https://www.redblobgames.com/dynamics/predator-prey/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

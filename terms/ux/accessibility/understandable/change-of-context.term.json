@@ -13,14 +13,7 @@
     "unexpected new window when selecting",
     "waiter brings the bill when i only touch the menu, but it's a website"
   ],
-  "examples": [
-    {
-      "work": "WCAG 2.0",
-      "kind": "standard",
-      "year": 2008,
-      "how": "Forbids triggering it merely by focus, or by input without warning."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Understanding Success Criterion 3.2.1: On Focus",

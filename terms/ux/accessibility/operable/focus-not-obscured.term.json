@@ -1,0 +1,25 @@
+{
+  "term": "Focus not obscured",
+  "aka": ["WCAG 2.4.11"],
+  "meaning": "While you move through a page by keyboard, the item you are on must not disappear behind a fixed header, cookie notice or chat bubble.",
+  "definition": "WCAG criterion requiring a focused component not to be entirely hidden by author-created content.",
+  "phrases": [
+    "the link I tabbed to is hidden behind the cookie banner",
+    "keep the sticky header from covering the selected item",
+    "pressing Tab on a news site and the highlighted link slides under the footer",
+    "our chat bubble sits on top of whatever the keyboard user has just reached",
+    "tall man sitting in front of me in the cinema, but over my button",
+    "something gets selected, but it is under the bar stuck to the top",
+    "sticky bar covers selected link",
+    "my button plays hide and seek under the cookie sign whenever tab gets there"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.4.11: Focus Not Obscured (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

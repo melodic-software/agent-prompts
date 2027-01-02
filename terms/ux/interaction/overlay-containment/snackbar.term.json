@@ -13,20 +13,7 @@
     "android bottom message strip brief",
     "it has something to eat in its name, the small text strip at the bottom of phone apps"
   ],
-  "examples": [
-    {
-      "work": "Gmail",
-      "kind": "software",
-      "year": null,
-      "how": "The mobile app confirms archiving in a strip at the bottom."
-    },
-    {
-      "work": "Material Design",
-      "kind": "software",
-      "year": null,
-      "how": "Defines this component and when to use it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Snackbar, Android Developers",

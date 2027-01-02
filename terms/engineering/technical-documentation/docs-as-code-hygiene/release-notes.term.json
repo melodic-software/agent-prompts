@@ -13,26 +13,7 @@
     "version news for users, fixes included",
     "leaflet at the bakery says the bread has a new recipe, we need one for our app"
   ],
-  "examples": [
-    {
-      "work": "Firefox",
-      "kind": "software",
-      "year": null,
-      "how": "Each version has a public page with its changes"
-    },
-    {
-      "work": "GitHub",
-      "kind": "website",
-      "year": null,
-      "how": "Projects publish notes with each release and can generate them"
-    },
-    {
-      "work": "Visual Studio Code",
-      "kind": "software",
-      "year": null,
-      "how": "Shows a page of highlights after an update"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "docs.nvidia.com",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Release notes - Wikipedia",
+      "title": "Release notes",
       "url": "https://en.wikipedia.org/wiki/Release_notes",
       "kind": "reference",
       "checked": "2027-01-01"

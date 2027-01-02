@@ -13,20 +13,7 @@
     "ordered edit operations with slash paths",
     "book editor: i send corrections by page and line, not a new manuscript"
   ],
-  "examples": [
-    {
-      "work": "RFC 6902: JSON Patch",
-      "kind": "standard",
-      "year": 2013,
-      "how": "Defines six operations: add, remove, replace, move, copy and test."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Accepts it as one way to update objects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 6902: JSON Patch",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "JSON Patch (Wikipedia)",
+      "title": "JSON Patch",
       "url": "https://en.wikipedia.org/wiki/JSON_Patch",
       "kind": "reference",
       "checked": "2027-01-01"

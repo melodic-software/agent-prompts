@@ -13,26 +13,7 @@
     "remove unreachable machine code final binary",
     "moving house: whatever no room needs stays off the truck, for finished programs"
   ],
-  "examples": [
-    {
-      "work": "GNU ld",
-      "kind": "software",
-      "year": null,
-      "how": "An option discards input sections that nothing references."
-    },
-    {
-      "work": "LLVM LLD",
-      "kind": "software",
-      "year": null,
-      "how": "The linker can drop unreferenced sections from its output."
-    },
-    {
-      "work": "Xcode",
-      "kind": "software",
-      "year": null,
-      "how": "A build setting removes unreachable code and data from Apple programs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Options (LD)",

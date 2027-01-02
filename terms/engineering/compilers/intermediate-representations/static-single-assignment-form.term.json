@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Efficiently Computing Static Single Assignment Form and the Control Dependence Graph",
-      "kind": "paper",
-      "year": 1991,
-      "how": "Gives the classic method for building it."
-    },
-    {
-      "work": "Go",
-      "kind": "software",
-      "year": null,
-      "how": "The compiler optimizes functions in this form before generating machine code."
-    },
-    {
       "work": "LLVM",
       "kind": "software",
       "year": null,

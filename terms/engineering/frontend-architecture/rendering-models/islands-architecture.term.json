@@ -13,26 +13,7 @@
     "static html with separate live widgets",
     "like a printed newspaper with a few tiny tv screens glued in"
   ],
-  "examples": [
-    {
-      "work": "Astro",
-      "kind": "software",
-      "year": null,
-      "how": "Sends static HTML and adds script only for marked components."
-    },
-    {
-      "work": "Fresh",
-      "kind": "software",
-      "year": null,
-      "how": "Sends script to the browser only for marked components."
-    },
-    {
-      "work": "The Guardian",
-      "kind": "website",
-      "year": null,
-      "how": "Renders articles on the server with separate interactive regions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Astro: Islands architecture",

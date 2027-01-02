@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Bundler",
-      "kind": "software",
-      "year": null,
-      "how": "Records the chosen Ruby gems in Gemfile.lock."
-    },
-    {
-      "work": "Cargo",
-      "kind": "software",
-      "year": null,
-      "how": "Records the chosen Rust packages in Cargo.lock."
-    },
-    {
       "work": "npm",
       "kind": "software",
       "year": null,

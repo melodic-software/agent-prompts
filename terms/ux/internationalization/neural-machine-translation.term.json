@@ -1,0 +1,49 @@
+{
+  "term": "Neural machine translation",
+  "aka": ["NMT"],
+  "meaning": "Automatic conversion of whole sentences into another language by a program that learned from many example pairs, so the result sounds fluent.",
+  "definition": "Machine translation that uses one end-to-end neural network to convert whole sentences between languages.",
+  "phrases": [
+    "why do online translators sound so much more fluent than before",
+    "computer turns whole sentences into another language, not word by word",
+    "AI that learned from millions of sentence pairs in two languages",
+    "i need to read a foreign contract and the old tools gave gibberish",
+    "like deepl turning a german paragraph into natural english",
+    "i paste french text and smooth english sentences appear",
+    "neural network translates whole sentences",
+    "a robot interpreter that learned by reading lots of matching books"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1802.08232",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A Challenge Set Approach to Evaluating Machine Translation - ACL Anthology",
+      "url": "https://aclanthology.org/D17-1263/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "AI and machine translation for software localization: The complete guide | SimpleLocalize",
+      "url": "https://simplelocalize.io/blog/posts/ai-machine-translation-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Research Synthesis With Machine-Translated Transcripts",
+      "url": "https://dovetail.com/research/research-synthesis-machine-translated-transcripts/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

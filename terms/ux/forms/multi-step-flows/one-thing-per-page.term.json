@@ -13,26 +13,7 @@
     "single question each screen form",
     "talk to me like a phone operator, ask, wait, then ask the next"
   ],
-  "examples": [
-    {
-      "work": "Form Design Patterns",
-      "kind": "book",
-      "year": 2018,
-      "how": "Adam Silver explains the pattern with a checkout flow."
-    },
-    {
-      "work": "GOV.UK",
-      "kind": "website",
-      "year": null,
-      "how": "Many public services ask their questions on separate pages."
-    },
-    {
-      "work": "Typeform",
-      "kind": "website",
-      "year": null,
-      "how": "Its forms typically show a single question at a time."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Question pages (GOV.UK Design System)",

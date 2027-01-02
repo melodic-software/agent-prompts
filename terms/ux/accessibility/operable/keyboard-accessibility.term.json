@@ -13,14 +13,7 @@
     "site fully works without mouse",
     "our customer presses keys with a stick in his mouth, can he do everything here"
   ],
-  "examples": [
-    {
-      "work": "WCAG 2.0",
-      "kind": "standard",
-      "year": 2008,
-      "how": "One of its guidelines asks for all functionality to work from a keyboard."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Developing a Keyboard Interface (W3C ARIA Authoring Practices Guide)",

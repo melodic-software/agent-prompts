@@ -19,18 +19,6 @@
       "kind": "standard",
       "year": 2024,
       "how": "Defines how an AI application asks a server to run a tool."
-    },
-    {
-      "work": "ChatGPT",
-      "kind": "software",
-      "year": null,
-      "how": "Searches the web or runs code while it answers."
-    },
-    {
-      "work": "Claude Code",
-      "kind": "software",
-      "year": null,
-      "how": "Shows its file reads, edits and commands as separate steps."
     }
   ],
   "sources": [
