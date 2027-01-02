@@ -1,0 +1,37 @@
+{
+  "term": "Multi-value register",
+  "aka": ["MV-register", "MVR"],
+  "meaning": "A single shared field that, when two devices change it at once, keeps both answers so a person or program can choose.",
+  "definition": "Register CRDT that keeps all concurrently written values until a later write supersedes them.",
+  "phrases": [
+    "keep both versions when two people edit one field",
+    "do not silently throw away a conflicting value",
+    "sync app shows me two titles and asks which to keep",
+    "shopping cart keeps both conflicting updates",
+    "conflict-free box that can hold several answers",
+    "alternative to newest change wins that loses nothing",
+    "Automerge getConflicts on a property, what type is that",
+    "multiple value variable for merging"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "lattice_registers/mv_register · lattice_registers · v2.0.1",
+      "url": "https://lattice-registers.hexdocs.pm/lattice_registers/mv_register.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Pure Operation-Based Replicated Data Types",
+      "url": "https://arxiv.org/pdf/1710.04469",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "MVRegister in crdt_kit - Rust",
+      "url": "https://docs.rs/crdt-kit/0.1.0/crdt_kit/struct.MVRegister.html",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

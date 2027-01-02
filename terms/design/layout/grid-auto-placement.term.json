@@ -1,0 +1,37 @@
+{
+  "term": "Grid auto-placement",
+  "aka": ["auto-placement"],
+  "meaning": "Items dropped into a grid fill the next free cells by themselves, in order, without anyone saying where each one goes.",
+  "definition": "CSS grid algorithm that puts unpositioned items into free cells, adding grid tracks as needed.",
+  "phrases": [
+    "boxes fill the next empty cell by themselves",
+    "let the gallery arrange cards without numbering each position",
+    "new rows appear automatically when I add more items",
+    "how to backfill holes in my tile grid",
+    "items land in weird order when some are bigger",
+    "css put things in order into columns automatically",
+    "I never told it where to go but it went there",
+    "dense packing of different sized tiles on a web page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Grid Layout Module Level 2",
+      "url": "https://www.w3.org/TR/css-grid-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Grid | web.dev",
+      "url": "https://web.dev/learn/css/grid?hl=en",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Auto-placement in grid layout - CSS | MDN",
+      "url": "https://developer.mozilla.org/docs/Web/CSS/CSS_grid_layout/Auto-placement_in_grid_layout",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

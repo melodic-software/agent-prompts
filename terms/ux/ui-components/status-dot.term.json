@@ -1,0 +1,37 @@
+{
+  "term": "Status dot",
+  "aka": [],
+  "meaning": "A tiny green, yellow or red circle next to something showing how it is doing.",
+  "definition": "Status indicator in the form of a small colored dot signaling an item’s state.",
+  "phrases": [
+    "tiny green circle next to a server name",
+    "red, yellow, green light in a list row",
+    "how to show which devices are up",
+    "little colored bullet showing build passed or failed",
+    "traffic light marker in a table",
+    "small round marker for state, not a count",
+    "grey circle means offline in my admin panel",
+    "add colored lamp beside each service"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "docs.tabler.io",
+      "url": "https://docs.tabler.io/ui/components/status.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Status Dot",
+      "url": "https://vercel.com/geist/status-dot",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Status Dot UI Design: Best practices, Design variants & Examples",
+      "url": "https://mobbin.com/glossary/status-dot",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Sync generator",
+  "aka": [],
+  "meaning": "A box that sends one steady beat to all equipment so cameras and screens tick exactly together.",
+  "definition": "Device that supplies a common reference signal so cameras, screens and servers run in step.",
+  "phrases": [
+    "What box keeps all cameras and screens in step?",
+    "Black bars roll across the filmed screen unless everything is timed",
+    "One clock signal sent to every device on set",
+    "Shutter and display are fighting each other on camera",
+    "common timing signal hardware video",
+    "Is it the timecode slate?",
+    "Multi camera picture jumps when switching between them",
+    "Agent should list hardware needed to lock devices to one beat"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AJA GEN10 and VIVE Mars CamTrack Keep Virtual Production in Sync at S4 Studios | VIVE Mars CamTrack",
+      "url": "https://mars.vive.com/post/aja-gen10-and-vive-mars-camtrack-keep-virtual-production-in-sync-at-s4-studios",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Set up for virtual production with Apple devices and genlock - Apple Support (AE)",
+      "url": "https://support.apple.com/en-ae/148292",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "SYNC-GENERATOR Definition & Meaning | Dictionary.com",
+      "url": "https://www.dictionary.com/browse/sync-cursor",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Grid area",
+  "aka": [],
+  "meaning": "A rectangular region of a page grid, such as header or sidebar, that an element is told to fill, often by a label.",
+  "definition": "Rectangular block of one or more CSS grid cells, bounded by four grid lines, often named.",
+  "phrases": [
+    "draw my page layout as words in the stylesheet",
+    "name regions header sidebar and footer then assign them",
+    "one element covers a block of several cells",
+    "rearrange sections on mobile by redrawing a text map",
+    "css template with quoted names for each zone",
+    "how to place a thing into a labeled region",
+    "rectangle of cells that a panel occupies",
+    "ascii art looking layout definition in css"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Grid Layout Module Level 2",
+      "url": "https://www.w3.org/TR/css-grid-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Grid | web.dev",
+      "url": "https://web.dev/learn/css/grid?hl=en",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Grid template areas - CSS | MDN",
+      "url": "https://developer.mozilla.org/docs/Web/CSS/CSS_Grid_Layout/Grid_Template_Areas",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}

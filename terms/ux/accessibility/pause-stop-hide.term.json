@@ -1,0 +1,43 @@
+{
+  "term": "Pause, Stop, Hide",
+  "aka": [],
+  "meaning": "Anything that moves or updates by itself beside other content must give people a way to halt it or remove it.",
+  "definition": "WCAG success criterion requiring user control over content that moves, blinks, scrolls or updates automatically.",
+  "phrases": [
+    "accessibility rule about carousels that move on their own",
+    "must I let users freeze a rotating banner",
+    "blinking ads make it impossible to read",
+    "auto scrolling ticker fails an audit",
+    "moving content longer than five seconds, what is required",
+    "do animated backgrounds need a button to turn off",
+    "live feed keeps updating while I try to read",
+    "guideline two point two point two about motion"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Understanding Success Criterion 2.2.2: Pause, Stop, Hide",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pause, Stop, Hide",
+      "url": "https://help.nfc.usda.gov/publications/Accessibility_Test_Procedure/67670.htm",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Accessibility Bytes No. 18: Avoid Auto-Playing Content | Section508.gov",
+      "url": "https://www.section508.gov/blog/avoid-auto-playing-content/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "WCAG 2.2.2: Pause, stop, hide (Level A) - Silktide",
+      "url": "https://silktide.com/accessibility-guide/the-wcag-standard/2-2/enough-time/2-2-2-pause-stop-hide",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

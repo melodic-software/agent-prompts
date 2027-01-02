@@ -1,0 +1,31 @@
+{
+  "term": "object-position",
+  "aka": [],
+  "meaning": "The web setting that chooses which part of a trimmed picture stays visible.",
+  "definition": "CSS property setting where an image or video sits within its box, deciding what gets clipped.",
+  "phrases": [
+    "faces get cut off when the photo is cropped",
+    "keep the top of the picture visible in the card",
+    "shift which part of an image shows in its box",
+    "css to align a photo inside its frame",
+    "banner crops the wrong side on phones",
+    "move the visible window of a picture left",
+    "companion setting to fill mode for alignment",
+    "center the crop on the person"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "object-position - Layout - Tailwind CSS",
+      "url": "https://tailwindcss.com/docs/object-position",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The image embed element, MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

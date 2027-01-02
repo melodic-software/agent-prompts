@@ -1,0 +1,37 @@
+{
+  "term": "Grid track",
+  "aka": [],
+  "meaning": "One whole row or column strip of a web page grid, whose size you set in the stylesheet.",
+  "definition": "Row or column of a CSS grid, the space between two adjacent grid lines.",
+  "phrases": [
+    "what is a single row or column of a grid called",
+    "strip between two grid lines in css",
+    "set the height of every new row automatically",
+    "developer tools show numbered lines and strips between them",
+    "spec says sizes of these lanes, what are they",
+    "define widths for each vertical strip of my layout",
+    "collective word for rows and columns in css layouts",
+    "extra unplanned rows are too small"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Grid Layout Module Level 2",
+      "url": "https://www.w3.org/TR/css-grid-2/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Grid | web.dev",
+      "url": "https://web.dev/learn/css/grid?hl=en",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Basic concepts of grid layout - CSS | MDN",
+      "url": "https://developer.mozilla.org/en-us/docs/Web/CSS/Guides/Grid_layout/Basic_concepts",
+      "kind": "reference",
+      "checked": "2027-01-02"
+    }
+  ]
+}
